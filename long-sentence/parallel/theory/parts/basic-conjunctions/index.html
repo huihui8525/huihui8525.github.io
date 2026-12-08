@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head><!--bf-offline--><script>window.__BG="../../../../../../..";</script><script src="../../../../../../../_offline-data.js"></script><script src="../../../../../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>基础并列连接词</title>
+    <link rel="stylesheet" href="../../../../../portal.css" />
+    <link rel="stylesheet" href="../../../../style.css" />
+  </head>
+  <body>
+    <main class="lesson-shell">
+      <a class="back" href="../index.html">返回并列成分目录</a>
+
+      <section class="hero lesson-hero">
+        <span class="kicker">并列单词或成分</span>
+        <h1>基础并列连接词</h1>
+        <p>基础并列连接词可以连接同类的词、短语或句子。考研里最重要的是看前后是否保持词性一致、结构一致。</p>
+      </section>
+
+      <section class="lesson-section">
+        <div class="section-title">
+          <span>01 基础并列连接词</span>
+          <h2>连接词表</h2>
+        </div>
+        <div class="mini-table">
+          <div class="mini-row"><b>and</b><span>和，与。表示并列或递进关系。</span></div>
+          <div class="mini-row"><b>but</b><span>但是，然而。表示转折或对比关系。</span></div>
+          <div class="mini-row"><b>or</b><span>或，或者。表示选择关系。</span></div>
+          <div class="mini-row"><b>so</b><span>所以，因此。表示因果关系。</span></div>
+          <div class="mini-row"><b>for</b><span>因为。表示原因，语气较正式。</span></div>
+          <div class="mini-row"><b>yet</b><span>然而，但是。表示转折，语气较强。</span></div>
+        </div>
+        <div class="lesson-flow">
+          <article class="lecture-card">
+            <h3>判断口径</h3>
+            <ul>
+              <li>先圈连接词，再看连接词前后的 A 和 B。</li>
+              <li>A 和 B 必须同类：可以是名词和名词、形容词和形容词、动词短语和动词短语，也可以是完整句子和完整句子。</li>
+              <li>如果 A 和 B 是完整句子，要按并列句断开处理。</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </main>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

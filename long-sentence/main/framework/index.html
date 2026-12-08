@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head><!--bf-offline--><script>window.__BG="../../../../..";</script><script src="../../../../../_offline-data.js"></script><script src="../../../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>找主干 - 框架图</title>
+    <link rel="stylesheet" href="../../../portal.css" />
+    <link rel="stylesheet" href="../../style.css" />
+  </head>
+  <body>
+    <main class="lesson-shell">
+      <a class="back" href="../index.html">返回找主干目录</a>
+
+      <section class="hero lesson-hero">
+        <span class="kicker">第一步 找主干</span>
+        <h1>框架图</h1>
+        <p>先用框架把主干、宾补、双宾和时态结构放清楚。</p>
+      </section>
+
+      <section class="lesson-section">
+        <div class="section-title">
+          <span>找主干</span>
+          <h2>框架图</h2>
+        </div>
+        <figure class="wide-figure">
+          <img src="../../assets/main-structure-frame.png" alt="找主干框架图" />
+        </figure>
+        <a class="grammar-topic-card" href="../../basic-grammar/nonfinite/index.html">
+          <span>相关补充</span>
+          <strong>非谓语动词（to do 不定式、动名词、分词）</strong>
+          <small>判断第二个动词时，回到这里看 01 总论、02 to do 不定式、03 动名词、04 分词。</small>
+        </a>
+      </section>
+    </main>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

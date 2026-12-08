@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head><!--bf-offline--><script>window.__BG="../../..";</script><script src="../../../_offline-data.js"></script><script src="../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>完形复盘</title>
+    <link rel="stylesheet" href="../portal.css?v=20260905-cloze-local4" />
+    <link rel="stylesheet" href="./style.css?v=20260905-cloze-local4" />
+  </head>
+  <body class="cloze-page">
+    <main>
+      <a class="back" href="../student-center/index.html">返回27考研英语学习中心</a>
+      <section class="hero">
+        <span class="kicker">06 完形复盘</span>
+        <h1>完形复盘</h1>
+        <p>选择考试类型，进入知识运用逐年复盘。</p>
+      </section>
+
+      <section class="cloze-directory-grid" aria-label="完形复盘考试类型">
+        <a class="cloze-directory-card" href="english1/index.html">
+          <span class="cloze-directory-index">01</span>
+          <div>
+            <strong>英语一</strong>
+            <small>2015—2026年</small>
+          </div>
+          <span class="cloze-directory-arrow" aria-hidden="true">›</span>
+        </a>
+
+        <a class="cloze-directory-card" href="english2/index.html">
+          <span class="cloze-directory-index">02</span>
+          <div>
+            <strong>英语二</strong>
+            <small>2015—2026年</small>
+          </div>
+          <span class="cloze-directory-arrow" aria-hidden="true">›</span>
+        </a>
+      </section>
+    </main>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!doctype html><html lang="zh-CN"><head><!--bf-offline--><script>window.__BG="../../..";</script><script src="../../../_offline-data.js"></script><script src="../../../_offline-api.js"></script><!--/bf-offline--><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>你的每日规划｜27考研英语</title><link rel="stylesheet" href="../portal.css"><link rel="stylesheet" href="style.css?v=20261015-visible3-split-student1"><script defer src="lesson-guides.js?v=20261015-visible3-split-student1"></script><link rel="stylesheet" href="start-date.css?v=20261016-new-start2-split-student1"><script defer src="start-date.js?v=20261016-new-start2-split-student1"></script><script defer src="app.js?v=20261016-new-start2-split-student1"></script></head><body class="daily-page"><main id="plan-content" aria-live="polite"><a class="back" href="../student-center/index.html">返回学习中心</a><p class="dp-loading">正在读取你的学习安排…</p></main><script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body></html>

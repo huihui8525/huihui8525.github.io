@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head><!--bf-offline--><script>window.__BG="../../../..";</script><script src="../../../../_offline-data.js"></script><script src="../../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>第一步 找主干</title>
+    <link rel="stylesheet" href="../../portal.css" />
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <main class="lesson-shell">
+      <a class="back" href="../index.html">返回四步法目录</a>
+
+      <section class="hero lesson-hero">
+        <span class="kicker">第一步</span>
+        <h1>找主干</h1>
+        <p>先看框架图，再进入真题演练。</p>
+      </section>
+
+      <section class="lesson-section">
+        <div class="section-title">
+          <span>找主干目录</span>
+          <h2>先选一项</h2>
+        </div>
+        <div class="toc-grid directory-grid vertical-directory">
+          <a href="./framework/index.html">
+            <span>01</span>
+            <strong>框架图</strong>
+          </a>
+          <a href="./practice/index.html">
+            <span>02</span>
+            <strong>真题演练</strong>
+          </a>
+        </div>
+      </section>
+    </main>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

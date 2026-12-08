@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head><!--bf-offline--><script>window.__BG="../../../../..";</script><script src="../../../../../_offline-data.js"></script><script src="../../../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>五大基本句型</title>
+    <link rel="stylesheet" href="../../../portal.css" />
+    <link rel="stylesheet" href="../../style.css" />
+  </head>
+  <body>
+    <main class="lesson-shell">
+      <a class="back" href="../index.html">返回基础语法专题</a>
+
+      <section class="hero lesson-hero">
+        <span class="kicker">基础语法专题</span>
+        <h1>五大基本句型</h1>
+        <p>先把 5 种句子骨架分清楚，再回到长难句里找主干。</p>
+      </section>
+
+
+      <section class="lesson-section">
+        <div class="section-title">
+          <span>五大基本句型</span>
+          <h2>目录</h2>
+        </div>
+        <div class="toc-grid directory-grid vertical-directory">
+          <a href="./svo/index.html"><span>01</span><strong>主谓宾</strong><small>有动作发生：主语 + 及物动词 + 宾语。</small></a>
+          <a href="./sv/index.html"><span>02</span><strong>主谓</strong><small>不及物动词作谓语，动作在主语自身完成。</small></a>
+          <a href="./svoc/index.html"><span>03</span><strong>主谓宾宾补</strong><small>对宾语进行补充说明，让句意完整。</small></a>
+          <a href="./svoo/index.html"><span>04</span><strong>主谓双宾</strong><small>人是间接宾语，物是直接宾语。</small></a>
+          <a href="./svc/index.html"><span>05</span><strong>主系表</strong><small>没有动作发生，表语说明主语如何。</small></a>
+          <a href="./practice/index.html"><span>06</span><strong>五大基本句型造句练习</strong><small>10 个讲义练习题，按句型拆主语、谓语、宾语和补足语。</small></a>
+        </div>
+      </section>
+
+    </main>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

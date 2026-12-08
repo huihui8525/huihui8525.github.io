@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head><!--bf-offline--><script>window.__BG="../../../..";</script><script src="../../../../_offline-data.js"></script><script src="../../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>闯关错题本</title>
+    <link rel="stylesheet" href="../../portal.css" />
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="../challenge/challenge.css?v=20260810-wrongbook1" />
+    <link rel="stylesheet" href="./wrongbook.css?v=20260810-wrongbook1" />
+  </head>
+  <body>
+    <main class="vocab-shell challenge-shell wrongbook-shell">
+      <a class="back" href="../index.html">返回核心词汇</a>
+      <section class="hero vocab-hero challenge-hero">
+        <span class="kicker">核心词汇</span>
+        <h1>闯关错题本</h1>
+        <p>集中查看你手动加入的闯关题。</p>
+      </section>
+
+      <section class="wrongbook-toolbar">
+        <a class="ghost-action toolbar-link" href="../challenge/index.html">返回词汇闯关</a>
+        <button id="clearWrongbookBtn" class="ghost-action" type="button">清空错题本</button>
+      </section>
+
+      <section id="wrongbookSummary" class="side-card wrongbook-summary">正在读取错题本</section>
+      <section id="wrongbookList" class="wrongbook-grid"></section>
+    </main>
+
+    <script src="../challenge/challenge-data.js?v=20260810-distractors1"></script>
+    <script src="./wrongbook.js?v=20260810-wrongbook1"></script>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

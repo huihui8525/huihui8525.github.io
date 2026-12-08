@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head><!--bf-offline--><script>window.__BG="../../../..";</script><script src="../../../../_offline-data.js"></script><script src="../../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>基础语法专题</title>
+    <link rel="stylesheet" href="../../portal.css" />
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <main class="lesson-shell">
+      <a class="back" href="../index.html">返回长难句总目录</a>
+
+      <section class="hero lesson-hero">
+        <span class="kicker">基础补充</span>
+        <h1>基础语法专题</h1>
+        <p>这里是四步法之外的基础语法查找入口，先补底层语法，再回到长难句四步法。</p>
+      </section>
+
+      <section class="lesson-section support-section">
+        <div class="section-title">
+          <span>基础语法专题</span>
+          <h2>选择一个专题</h2>
+        </div>
+        <div class="toc-grid directory-grid vertical-directory">
+          <a href="./basic-patterns/index.html">
+            <span>01</span>
+            <strong>五大基本句型</strong>
+            <small>主谓宾、主谓、主谓宾宾补、主谓双宾、主系表。</small>
+          </a>
+          <a href="./components/index.html">
+            <span>02</span>
+            <strong>句子成分</strong>
+            <small>主语、宾语、表语、谓语、定语、状语、同位语、插入语。</small>
+          </a>
+          <a href="./tense/index.html">
+            <span>03</span>
+            <strong>时态</strong>
+            <small>时态总论、九个常用时态与时态练习。</small>
+          </a>
+          <a href="./modals/index.html">
+            <span>04</span>
+            <strong>情态</strong>
+            <small>情态动词的分类、用法、推测与练习解析。</small>
+          </a>
+          <a href="./voice/index.html">
+            <span>05</span>
+            <strong>语态</strong>
+            <small>被动语态结构、使用场合、主动表被动与练习解析。</small>
+          </a>
+          <a href="./nonfinite/index.html">
+            <span>06</span>
+            <strong>非谓语动词（to do 不定式、动名词、分词）</strong>
+            <small>01 总论、02 to do 不定式、03 动名词、04 分词、05 练习题解析。</small>
+          </a>
+          <a href="./special-sentences/index.html">
+            <span>07</span>
+            <strong>特殊句型（强调、倒装、虚拟、祈使、感叹）</strong>
+            <small>强调句、倒装句、虚拟语气、祈使句、感叹句。</small>
+          </a>
+        </div>
+      </section>
+    </main>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

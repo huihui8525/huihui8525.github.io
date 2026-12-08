@@ -1,0 +1,106 @@
+.guide-page { -webkit-text-size-adjust:100%; }
+.guide-page main { max-width:760px; }
+.guide-page p { overflow-wrap:anywhere; }
+.guide-page h1 { line-height:1.3; }
+.heading-note { display:inline-block; font-size:.64em; color:var(--accent); }
+.public-label { display:inline-block; margin-top:12px; font-size:13px; font-weight:700; color:#28634f; padding:5px 10px; border-radius:6px; background:#e8f2eb; }
+.bottom-note { margin-top:22px; font-size:14px; }
+.exam-tabs { position:sticky; top:0; z-index:5; display:flex; gap:6px; padding:8px 0; background:var(--soft); }
+.exam-tabs button { flex:1; min-height:48px; border:1px solid var(--line); border-radius:9px; background:var(--paper); color:var(--muted); font:inherit; font-size:18px; font-weight:800; cursor:pointer; }
+.exam-tabs button[aria-selected=true] { background:var(--accent); color:white; border-color:var(--accent); }
+button:focus-visible,a:focus-visible,summary:focus-visible { outline:3px solid #3973a2; outline-offset:3px; }
+[hidden] { display:none!important; }
+.route-summary { display:flex; align-items:center; gap:16px; margin:20px 0; }
+.route-label { flex:none; color:var(--accent); font-size:20px; }
+.route-flow { display:grid; grid-template-columns:repeat(var(--steps),minmax(0,1fr)); gap:20px; flex:1; min-width:0; margin:0; padding:0; list-style:none; }
+.route-flow li { position:relative; text-align:center; }
+.route-flow li+li::before { content:'→'; position:absolute; top:50%; left:-17px; color:#b69e89; font-size:15px; transform:translateY(-50%); }
+.route-flow span { display:block; margin-bottom:5px; color:#79695b; font-size:12px; }
+.route-flow b { display:block; color:#513d30; font-size:16px; line-height:1.5; }
+.activation-notice { margin:20px 0; padding:16px 18px; border:2px solid #cf8b3b; border-left:6px solid #a43a2f; border-radius:9px; background:#fff0c7; }
+.activation-notice>strong { display:inline-block; margin-bottom:9px; padding:3px 12px; border-radius:5px; background:#a43a2f; color:#fff; font-size:18px; }
+.activation-notice p { color:#51391e; font-size:16px; line-height:1.85; }
+.activation-notice p strong { color:#9b3027; font-size:1.08em; font-weight:850; }
+.step { margin:18px 0; padding:20px; border:1px solid var(--line); border-radius:12px; background:var(--paper); box-shadow:0 8px 22px #50321408; scroll-margin-top:75px; }
+.step-heading { display:flex; align-items:baseline; gap:12px; margin-bottom:18px; }
+.step-heading h2 { min-width:0; font-size:22px; line-height:1.4; margin:0; }
+.step-number { flex:none; color:var(--accent); font-size:27px; font-weight:850; letter-spacing:0; line-height:1.4; }
+.step-lead { color:var(--ink); font-size:16px; line-height:1.8; }
+.step-lead strong { color:#8c3028; }
+.substep { margin-top:20px; }
+.substep+.substep { margin-top:26px; padding-top:24px; border-top:1px solid var(--line); }
+.substep h3 { display:flex; align-items:baseline; gap:8px; margin:0 0 10px; color:var(--ink); font-size:17px; line-height:1.7; }
+.circle-number { flex:none; color:var(--accent); font-size:21px; line-height:1.3; }
+.substep-copy { font-size:15px; line-height:1.8; color:#655a4e; }
+.substep-copy strong { color:inherit; }
+.sr-only { position:absolute!important; width:1px!important; height:1px!important; padding:0!important; margin:-1px!important; overflow:hidden!important; clip:rect(0,0,0,0)!important; white-space:nowrap!important; border:0!important; }
+.lesson-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:16px 0 12px; }
+.lesson-grid>div { display:flex; flex-direction:column; gap:6px; padding:13px; background:#f4e9dc; border-radius:9px; }
+.lesson-grid span { color:#67594c; font-size:13px; }
+.lesson-grid strong { font-size:23px; color:#8c3028; line-height:1.3; }
+.action-note { color:var(--ink); font-size:15px; line-height:1.8; }
+.pace { margin-top:6px; color:var(--accent); font-size:15px; font-weight:700; }
+.find-course { margin-top:0; }
+.guide-figure { width:90%; max-width:400px; margin:14px 0 0; border:1px solid #e3dacd; border-radius:9px; background:white; overflow:hidden; }
+.guide-figure[data-figure=find] { max-width:360px; }
+.guide-figure figcaption { padding:12px; background:#f6f1e9; font-size:14px; line-height:1.65; font-weight:750; }
+.entrance-figure { width:92%; max-width:360px; border:0; border-radius:0; background:transparent; }
+.entrance-figure .figure-button { padding:0; background:transparent; }
+.entrance-figure .zoom-hint { margin-top:5px; }
+.figure-button { display:block; width:100%; border:0; padding:9px; background:white; cursor:zoom-in; color:var(--muted); font:inherit; }
+.figure-button svg { display:block; width:100%; height:auto; }
+.figure-button svg+svg { margin-top:8px; }
+.mark { fill:none; stroke:#a43a2f; stroke-width:6; }
+.mark.skip { stroke:#84909a; stroke-dasharray:15 10; fill:#ffffff88; }
+.mark.grading { stroke:#28775b; }
+.mark.audio { stroke:#7e589b; }
+.figure-key { display:flex; gap:15px; padding:8px 12px 2px; flex-wrap:wrap; font-size:12px; font-weight:700; }
+.learn-key { color:var(--accent); }
+.skip-key { color:#69747e; }
+.zoom-hint { display:block; text-align:center; margin-top:8px; font-size:12px; color:#756b61; }
+.figure-note { padding:10px 12px; background:#fff8eb; font-size:13px; line-height:1.65; }
+.guide-button { display:flex; gap:8px; align-items:center; justify-content:space-between; padding:13px 15px; min-height:48px; border:1px solid var(--line); border-radius:8px; background:#f3e6d5; color:#73392b; font-size:15px; line-height:1.5; font-weight:800; text-decoration:none; }
+.permission-note { margin-top:10px; font-size:12px; }
+.entry-note { margin-top:18px; font-size:13px; line-height:1.7; }
+.weekly-goal { display:flex; gap:12px; margin:16px 0; }
+.weekly-goal>div { flex:1; padding:12px; border-radius:9px; background:#f3e9dc; }
+.weekly-goal b { display:block; font-size:30px; color:var(--accent); }
+.weekly-goal span { font-size:13px; color:var(--muted); }
+.reward-note { margin-top:15px; padding:17px; border-left:4px solid var(--accent); background:#f5e8d7; border-radius:4px 9px 9px 4px; }
+.reward-note>strong { color:#8c3028; font-size:20px; }
+.reward-note p { font-size:15px; margin-top:7px; color:var(--ink); }
+.bottom-links { display:flex; gap:12px; flex-wrap:wrap; margin-top:22px; }
+.bottom-links a,.inline-guide-link { color:var(--accent); font-size:14px; font-weight:700; text-decoration:none; min-height:44px; display:flex; align-items:center; }
+.inline-guide-link { margin-top:18px; }
+.image-dialog { width:min(950px,96vw); max-width:96vw; height:92dvh; max-height:92dvh; padding:0; border:1px solid var(--line); border-radius:12px; background:#fffaf1; }
+.image-dialog::backdrop { background:#16120fe0; }
+.dialog-toolbar { position:sticky; top:0; z-index:2; display:flex; justify-content:space-between; align-items:center; padding:10px 14px; background:#fffaf1; border-bottom:1px solid var(--line); }
+.close-dialog { min-height:40px; padding:6px 12px; border:1px solid var(--line); border-radius:7px; background:#f0e7db; font:inherit; cursor:pointer; }
+.dialog-content { padding:12px; overflow:auto; }
+.dialog-content svg { width:max(100%,660px); max-width:none; display:block; height:auto; margin:0 auto 12px; }
+.dialog-content p { font-size:14px; margin-bottom:12px; }
+.dialog-content .zoom-instruction { font-size:12px; color:var(--accent); }
+body.dialog-open { overflow:hidden; }
+@media(max-width:420px) {
+ .step { padding:15px; }
+ .step-heading { gap:9px; }
+ .step-heading h2 { font-size:20px; }
+ .step-number { font-size:24px; }
+ .route-summary { display:block; }
+ .route-label { display:block; margin-bottom:12px; font-size:18px; }
+ .route-flow { gap:14px; }
+ .route-flow li+li::before { left:-12px; font-size:12px; }
+ .route-flow b { font-size:14px; }
+ .activation-notice { padding:13px 14px; }
+ .lesson-grid strong { font-size:21px; }
+ .lesson-grid>div { padding:11px; }
+ .guide-page h1 { font-size:27px; }
+ .figure-button { padding:7px; }
+}
+@media(max-width:360px) {
+ .step-heading { gap:8px; }
+ .step-heading h2 { font-size:18px; }
+ .step-number { font-size:22px; }
+ .route-flow b { font-size:13px; }
+}
+@media(prefers-reduced-motion:reduce) { * { scroll-behavior:auto!important; } }

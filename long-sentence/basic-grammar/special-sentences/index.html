@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head><!--bf-offline--><script>window.__BG="../../../../..";</script><script src="../../../../../_offline-data.js"></script><script src="../../../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>特殊句型（强调、倒装、虚拟、祈使、感叹）</title>
+    <link rel="stylesheet" href="../../../portal.css" />
+    <link rel="stylesheet" href="../../style.css" />
+  </head>
+  <body>
+    <main class="lesson-shell">
+      <a class="back" href="../index.html">返回基础语法专题</a>
+
+      <section class="hero lesson-hero">
+        <span class="kicker">基础语法专题</span>
+        <h1>特殊句型（强调、倒装、虚拟、祈使、感叹）</h1>
+        <p>把常见特殊句型按“结构、触发条件、翻译口径”拆开，读长难句时先识别句型，再还原正常语序。</p>
+      </section>
+
+      <section class="lesson-section support-section">
+        <div class="section-title">
+          <span>07 特殊句型</span>
+          <h2>目录</h2>
+        </div>
+        <div class="toc-grid directory-grid vertical-directory">
+          <a href="./emphasis/index.html">
+            <span>01</span>
+            <strong>强调句</strong>
+            <small>It is/was + 被强调部分 + that/who + 其他成分。</small>
+          </a>
+          <a href="./inversion/index.html">
+            <span>02</span>
+            <strong>倒装句</strong>
+            <small>完全倒装、部分倒装，以及否定词、only、so...that 等触发条件。</small>
+          </a>
+          <a href="./subjunctive/index.html">
+            <span>03</span>
+            <strong>虚拟语气</strong>
+            <small>现在、过去、将来、混合虚拟，以及 as if、wish、would rather 等结构。</small>
+          </a>
+          <a href="./imperative/index.html">
+            <span>04</span>
+            <strong>祈使句</strong>
+            <small>动词原形开头，表达命令、请求、建议、劝告、警告和禁止。</small>
+          </a>
+          <a href="./exclamatory/index.html">
+            <span>05</span>
+            <strong>感叹句</strong>
+            <small>What 强调名词，How 强调形容词或副词。</small>
+          </a>
+        </div>
+      </section>
+    </main>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

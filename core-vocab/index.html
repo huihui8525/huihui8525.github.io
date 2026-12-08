@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head><!--bf-offline--><script>window.__BG="../../..";</script><script src="../../../_offline-data.js"></script><script src="../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>核心词汇</title>
+    <link rel="stylesheet" href="../portal.css" />
+    <link rel="stylesheet" href="../core-vocab/style.css" />
+  </head>
+  <body>
+    <main class="vocab-shell">
+      <a class="back" href="../index.html">返回学习中心</a>
+      <section class="hero vocab-hero">
+        <span class="kicker">第一编 词汇</span>
+        <h1>核心词汇</h1>
+        <p>按讲义顺序整理形近词、词根词缀、派生词和同义词。</p>
+      </section>
+      <section class="vocab-section">
+        <div class="section-title"><span>总目录</span><h2>核心词汇四大类</h2></div>
+        <div class="vocab-list">
+          <a class="vocab-card" href="similar/index.html">
+  <span class="num">01</span>
+  <span><strong>形近词</strong><small>按讲义顺序查看字母组合、读音提示、音标和对应词汇。共 27 组。</small></span>
+</a>
+          <a class="vocab-card" href="roots/index.html">
+  <span class="num">02</span>
+  <span><strong>词根词缀</strong><small>按讲义顺序查看词根拆解、记忆逻辑、释义、搭配和派生。共 28 组。</small></span>
+</a>
+          <a class="vocab-card" href="derivatives/index.html">
+  <span class="num">03</span>
+  <span><strong>派生词</strong><small>按讲义顺序查看核心词族、词性释义、同义表达和补充内容。共 29 组。</small></span>
+</a>
+          <a class="vocab-card" href="synonyms/index.html">
+  <span class="num">04</span>
+  <span><strong>同义词</strong><small>按讲义顺序查看阅读中常见的同义表达，每个词单独成行。共 33 组。</small></span>
+</a>
+        </div>
+      </section>
+
+      <section class="vocab-section">
+        <div class="section-title"><span>课程音频</span><h2>词汇课程音频</h2></div>
+        <div class="vocab-list">
+          <a class="vocab-card" href="course-audio/lesson1/index.html">
+  <span class="num">1</span>
+  <span><strong>词汇课1</strong><small>词汇第一次课 · 音频讲解</small></span>
+</a>
+          <a class="vocab-card" href="course-audio/lesson2/index.html">
+  <span class="num">2</span>
+  <span><strong>词汇课2</strong><small>词汇第二次课 · 音频讲解</small></span>
+</a>
+          <a class="vocab-card" href="course-audio/lesson3/index.html">
+  <span class="num">3</span>
+  <span><strong>词汇课3</strong><small>词汇第三次课 · 音频讲解</small></span>
+</a>
+          <a class="vocab-card" href="course-audio/lesson4/index.html">
+  <span class="num">4</span>
+  <span><strong>词汇课4</strong><small>词汇第四次课 · 音频讲解</small></span>
+</a>
+          <a class="vocab-card" href="course-audio/lesson5/index.html">
+  <span class="num">5</span>
+  <span><strong>词汇课5</strong><small>词汇第五次课 · 音频讲解</small></span>
+</a>
+          <a class="vocab-card" href="course-audio/lesson6/index.html">
+  <span class="num">6</span>
+  <span><strong>词汇课6</strong><small>词汇第六次课 · 音频讲解</small></span>
+</a>
+          <a class="vocab-card" href="course-audio/lesson7/index.html">
+  <span class="num">7</span>
+  <span><strong>词汇课7</strong><small>词汇第七次课 · 音频讲解</small></span>
+</a>
+        </div>
+      </section>
+
+      <section class="vocab-section challenge-entry-section">
+        <div class="section-title"><span>练习入口</span><h2>词汇闯关</h2></div>
+        <a class="vocab-card challenge-entry-card" href="challenge/index.html">
+          <span class="num challenge-num">练</span>
+          <span><strong>词汇闯关</strong><small>全量 1534 个词/词组；闯关精选 782 题。</small></span>
+        </a>
+        <a class="vocab-card challenge-entry-card" href="challenge-wrongbook/index.html">
+          <span class="num challenge-num">错</span>
+          <span><strong>闯关错题本</strong><small>查看手动加入的闯关题，集中回看和重练。</small></span>
+        </a>
+      </section>
+    </main>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

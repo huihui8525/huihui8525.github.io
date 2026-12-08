@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><!--bf-offline--><script>window.__BG="../../..";</script><script src="../../../_offline-data.js"></script><script src="../../../_offline-api.js"></script><!--/bf-offline-->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>我的背诵规划｜27考研英语学习中心</title>
+  <link rel="stylesheet" href="../portal.css">
+  <link rel="stylesheet" href="./style.css?v=20261022-1-split-student1">
+  <script defer src="./app.js?v=20261022-1-split-student1"></script>
+</head>
+<body>
+<main class="memory-main">
+  <a class="back" href="../student-center/index.html">← 返回学习中心</a>
+  <header class="hero">
+    <span class="kicker">写作带背 · 三轮巩固</span>
+    <h1>我的背诵规划</h1>
+    <p>从你选的那一天开始，把15次带背循序背熟。</p>
+    <div class="rhythms" aria-label="三轮节奏"><span>第一遍 <b>15天</b></span><i>→</i><span>第二遍 <b>7天</b></span><i>→</i><span>第三遍 <b>5天</b></span></div>
+  </header>
+  <div id="status" class="status" role="status" aria-live="polite">正在读取你的规划…</div>
+  <button id="retry" class="secondary" type="button" hidden>重新载入</button>
+  <section id="today-card" class="today-card" aria-labelledby="today-title" hidden></section>
+  <section id="saved-bar" class="saved-bar" hidden><div><strong>已保存到你的账号</strong><small id="saved-summary"></small></div><button id="edit" class="secondary" type="button">调整规划</button></section>
+  <section id="settings-card" class="settings-card" aria-labelledby="settings-title" hidden>
+    <h2 id="settings-title">设置我的开始日期</h2>
+    <p class="hint">开始当天算第1天。日期可以选在过去，也可以提前安排。</p>
+    <form id="settings-form">
+      <fieldset class="exam-choice"><legend>我的考试类型</legend><label><input type="radio" name="exam" value="english2" checked> 英语二</label><label><input type="radio" name="exam" value="english1"> 英语一</label></fieldset>
+      <div class="date-setting first">
+        <label for="start-date"><b>第一遍开始日期</b><span>15天 · 每天1次</span></label>
+        <input id="start-date" type="date" min="2000-01-01" max="2099-12-31" required>
+        <div class="quick-dates" aria-label="快捷选择开始日期"><button type="button" data-offset="0">今天开始</button><button type="button" data-offset="-1">昨天开始</button><button type="button" data-offset="-2">前天开始</button></div>
+      </div>
+      <details id="later-settings" class="later-settings">
+        <summary>调整第二、第三遍的开始日期 <small>默认连续安排</small></summary>
+        <div class="date-setting">
+          <label for="second-mode"><b>第二遍</b><span>7天 · 前6天每天2次，最后1天3次</span></label>
+          <select id="second-mode"><option value="auto">紧接第一遍</option><option value="custom">自选开始日期</option></select>
+          <label id="second-label" for="second-date" hidden>第二遍开始日期</label><input id="second-date" type="date" min="2000-01-01" max="2099-12-31" hidden>
+          <small id="second-auto" class="auto-note"></small>
+        </div>
+        <div class="date-setting">
+          <label for="third-mode"><b>第三遍</b><span>5天 · 每天3次</span></label>
+          <select id="third-mode"><option value="auto">紧接第二遍</option><option value="custom">自选开始日期</option></select>
+          <label id="third-label" for="third-date" hidden>第三遍开始日期</label><input id="third-date" type="date" min="2000-01-01" max="2099-12-31" hidden>
+          <small id="third-auto" class="auto-note"></small>
+        </div>
+      </details>
+      <div class="form-actions"><button id="generate" type="submit">生成我的背诵规划</button><button id="cancel" type="button" class="secondary" hidden>取消调整</button></div>
+    </form>
+  </section>
+  <section id="preview-actions" class="preview-actions" aria-label="确认新规划" hidden><div><strong>这是本次生成的规划</strong><p>核对下面的日期，保存后下次进入会继续保留。</p></div><button id="save" type="button">确认并保存</button></section>
+  <section id="plan" aria-label="我的三轮日程" hidden></section>
+  <p class="footnote">第3次带背按英语一、英语二匹配。日程仅表示安排，日期过去不代表已经完成背诵。</p>
+</main>
+<script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

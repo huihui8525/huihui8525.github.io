@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head><!--bf-offline--><script>window.__BG="../../../../../../..";</script><script src="../../../../../../../_offline-data.js"></script><script src="../../../../../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>关联连接词</title>
+    <link rel="stylesheet" href="../../../../../portal.css" />
+    <link rel="stylesheet" href="../../../../style.css" />
+  </head>
+  <body>
+    <main class="lesson-shell">
+      <a class="back" href="../index.html">返回并列成分目录</a>
+
+      <section class="hero lesson-hero">
+        <span class="kicker">并列单词或成分</span>
+        <h1>关联连接词</h1>
+        <p>关联连接词成对出现，必须搭配使用，用来连接相同性质的成分。它们本质上也是并列连接。</p>
+      </section>
+
+      <section class="lesson-section">
+        <div class="section-title">
+          <span>02 关联连接词</span>
+          <h2>常见结构</h2>
+        </div>
+        <div class="mini-table">
+          <div class="mini-row"><b>not only...but also</b><span>不仅……而且……。递进关系，强调后者。</span></div>
+          <div class="mini-row"><b>either...or</b><span>要么……要么……。选择关系；连接主语时注意就近原则。</span></div>
+          <div class="mini-row"><b>neither...nor</b><span>既不……也不……。全否定关系；连接主语时注意就近原则。</span></div>
+          <div class="mini-row"><b>not...but</b><span>不是……而是……。否定前者，肯定后者。</span></div>
+        </div>
+        <div class="practice-list sentence-sample-list">
+          <article class="practice-card">
+            <span class="tag">not only...but also</span>
+            <h3>1. He is not only intelligent but also hardworking.</h3>
+            <p>翻译：他不仅聪明，而且勤奋。</p>
+            <ul>
+              <li>并列形容词：intelligent 与 hardworking。</li>
+              <li>递进关系，强调后者。</li>
+            </ul>
+          </article>
+          <article class="practice-card">
+            <span class="tag">either...or</span>
+            <h3>2. Either you or I am responsible for the mistake.</h3>
+            <p>翻译：要么你要么我对这个错误负责。</p>
+            <ul>
+              <li>并列主语：Either you or I。</li>
+              <li>谓语 am 与最近的 I 保持一致，属于就近原则。</li>
+            </ul>
+          </article>
+          <article class="practice-card">
+            <span class="tag">neither...nor</span>
+            <h3>3. Neither he nor she knows the answer.</h3>
+            <p>翻译：他和她都不知道答案。</p>
+            <ul>
+              <li>并列主语：Neither he nor she。</li>
+              <li>谓语 knows 与最近的 she 保持一致。</li>
+            </ul>
+          </article>
+          <article class="practice-card">
+            <span class="tag">not...but</span>
+            <h3>4. He is not a teacher but a student.</h3>
+            <p>翻译：他不是老师，而是学生。</p>
+            <ul>
+              <li>并列表语：teacher 与 student。</li>
+              <li>否定前者，肯定后者。</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </main>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

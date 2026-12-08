@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head><!--bf-offline--><script>window.__BG="../../../../../../..";</script><script src="../../../../../../../_offline-data.js"></script><script src="../../../../../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>并列谓语的应用</title>
+    <link rel="stylesheet" href="../../../../../portal.css" />
+    <link rel="stylesheet" href="../../../../style.css" />
+  </head>
+  <body>
+    <main class="lesson-shell">
+      <a class="back" href="../index.html">返回并列成分目录</a>
+
+      <section class="hero lesson-hero">
+        <span class="kicker">并列单词或成分</span>
+        <h1>并列谓语的应用</h1>
+        <p>同一主语发出两个或多个动作时，常出现并列谓语。判断时要看共同主语、动作并列和时态一致。</p>
+      </section>
+
+      <section class="lesson-section">
+        <div class="section-title">
+          <span>04 并列谓语</span>
+          <h2>例句分析</h2>
+        </div>
+        <div class="practice-list sentence-sample-list">
+          <article class="practice-card">
+            <span class="tag">基础并列</span>
+            <h3>1. He woke up early and went for a morning run.</h3>
+            <p>翻译：他起得很早，然后去晨跑了。</p>
+            <ul>
+              <li>共同主语：He。</li>
+              <li>并列谓语：woke up 与 went。</li>
+              <li>两个动作都使用一般过去时。</li>
+            </ul>
+          </article>
+          <article class="practice-card">
+            <span class="tag">关联并列</span>
+            <h3>2. She not only sings beautifully but also dances gracefully.</h3>
+            <p>翻译：她不仅唱得很美，舞也跳得很优雅。</p>
+            <ul>
+              <li>关联连词：not only...but also。</li>
+              <li>并列谓语：sings 与 dances。</li>
+              <li>两个谓语都与主语 She 保持一致。</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </main>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

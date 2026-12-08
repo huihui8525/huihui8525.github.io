@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head><!--bf-offline--><script>window.__BG="../../../..";</script><script src="../../../../_offline-data.js"></script><script src="../../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>第四步 去修饰</title>
+    <link rel="stylesheet" href="../../portal.css" />
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <main class="lesson-shell">
+      <a class="back" href="../index.html">返回四步法目录</a>
+
+      <section class="hero lesson-hero">
+        <span class="kicker">第四步</span>
+        <h1>去修饰</h1>
+        <p>先选择修饰类型；进入下一页后，只显示该类修饰的框架和例句。</p>
+      </section>
+
+      <section class="lesson-section">
+        <div class="section-title">
+          <span>去修饰目录</span>
+          <h2>两类修饰</h2>
+        </div>
+        <div class="toc-grid directory-grid">
+          <a href="./attributive-adverbial/index.html">
+            <span>01</span>
+            <strong>定语和状语</strong>
+            <small>前置定义翻译方法、定语状语框架图、实战例句。</small>
+          </a>
+          <a href="./appositive-parenthesis/index.html">
+            <span>02</span>
+            <strong>同位语和插入语</strong>
+            <small>同位语插入语框架图、判断方法和实战例句。</small>
+          </a>
+        </div>
+      </section>
+    </main>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

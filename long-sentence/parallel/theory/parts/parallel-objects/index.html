@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head><!--bf-offline--><script>window.__BG="../../../../../../..";</script><script src="../../../../../../../_offline-data.js"></script><script src="../../../../../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>并列宾语的应用</title>
+    <link rel="stylesheet" href="../../../../../portal.css" />
+    <link rel="stylesheet" href="../../../../style.css" />
+  </head>
+  <body>
+    <main class="lesson-shell">
+      <a class="back" href="../index.html">返回并列成分目录</a>
+
+      <section class="hero lesson-hero">
+        <span class="kicker">并列单词或成分</span>
+        <h1>并列宾语的应用</h1>
+        <p>动词或介词后面连接两个或多个宾语时，要把并列宾语作为同一层级处理。</p>
+      </section>
+
+      <section class="lesson-section">
+        <div class="section-title">
+          <span>05 并列宾语</span>
+          <h2>例句分析</h2>
+        </div>
+        <div class="practice-list sentence-sample-list">
+          <article class="practice-card">
+            <span class="tag">动名词并列</span>
+            <h3>1. I like both reading novels and watching movies.</h3>
+            <p>翻译：我既喜欢读小说，也喜欢看电影。</p>
+            <ul>
+              <li>关联连词：both...and。</li>
+              <li>动名词并列：reading novels 与 watching movies。</li>
+              <li>二者共同作 like 的宾语。</li>
+            </ul>
+          </article>
+          <article class="practice-card">
+            <span class="tag">名词并列</span>
+            <h3>2. They discussed politics, economy, and culture.</h3>
+            <p>翻译：他们讨论了政治、经济和文化。</p>
+            <ul>
+              <li>三个名词并列：politics, economy, culture。</li>
+              <li>基础连词 and 连接最后一个并列项。</li>
+              <li>整体作 discussed 的宾语。</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </main>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

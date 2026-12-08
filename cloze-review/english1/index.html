@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head><!--bf-offline--><script>window.__BG="../../../..";</script><script src="../../../../_offline-data.js"></script><script src="../../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>英语一完形复盘</title>
+    <link rel="stylesheet" href="../../portal.css?v=20260905-cloze-local3" />
+    <link rel="stylesheet" href="../style.css?v=20260905-cloze-local3" />
+  </head>
+  <body class="cloze-page">
+    <main>
+      <a class="back" href="../index.html">返回完形复盘</a>
+      <section class="hero">
+        <span class="kicker">完形复盘 · 英语一</span>
+        <h1>英语一</h1>
+        <p>选择年份，进入当年知识运用复盘。</p>
+      </section>
+
+      <section class="cloze-year-grid" aria-label="英语一完形复盘年份">
+        <a class="cloze-year-card is-ready" href="2015/index.html">
+          <span>2015</span>
+          <strong>2015年</strong>
+          <small>进入复盘</small>
+        </a>
+        <a class="cloze-year-card is-ready" href="2016/index.html">
+          <span>2016</span>
+          <strong>2016年</strong>
+          <small>进入复盘</small>
+        </a>
+        <a class="cloze-year-card is-ready" href="2017/index.html">
+          <span>2017</span>
+          <strong>2017年</strong>
+          <small>进入复盘</small>
+        </a>
+        <a class="cloze-year-card is-ready" href="2018/index.html">
+          <span>2018</span>
+          <strong>2018年</strong>
+          <small>进入复盘</small>
+        </a>
+        <a class="cloze-year-card is-ready" href="2019/index.html">
+          <span>2019</span>
+          <strong>2019年</strong>
+          <small>进入复盘</small>
+        </a>
+        <a class="cloze-year-card is-ready" href="2020/index.html">
+          <span>2020</span>
+          <strong>2020年</strong>
+          <small>进入复盘</small>
+        </a>
+        <a class="cloze-year-card is-ready" href="2021/index.html">
+          <span>2021</span>
+          <strong>2021年</strong>
+          <small>进入复盘</small>
+        </a>
+        <a class="cloze-year-card is-ready" href="2022/index.html">
+          <span>2022</span>
+          <strong>2022年</strong>
+          <small>进入复盘</small>
+        </a>
+        <a class="cloze-year-card is-ready" href="2023/index.html">
+          <span>2023</span>
+          <strong>2023年</strong>
+          <small>进入复盘</small>
+        </a>
+        <a class="cloze-year-card is-ready" href="2024/index.html">
+          <span>2024</span>
+          <strong>2024年</strong>
+          <small>进入复盘</small>
+        </a>
+        <a class="cloze-year-card is-ready" href="2025/index.html">
+          <span>2025</span>
+          <strong>2025年</strong>
+          <small>进入复盘</small>
+        </a>
+        <a class="cloze-year-card is-ready" href="2026/index.html">
+          <span>2026</span>
+          <strong>2026年</strong>
+          <small>进入复盘</small>
+        </a>
+      </section>
+    </main>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

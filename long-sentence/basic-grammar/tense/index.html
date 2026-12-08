@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head><!--bf-offline--><script>window.__BG="../../../../..";</script><script src="../../../../../_offline-data.js"></script><script src="../../../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>时态</title>
+    <link rel="stylesheet" href="../../../portal.css" />
+    <link rel="stylesheet" href="../../style.css" />
+  </head>
+  <body>
+    <main class="lesson-shell">
+      <a class="back" href="../index.html">返回基础语法专题</a>
+
+      <section class="hero lesson-hero">
+        <span class="kicker">基础语法专题</span>
+        <h1>时态</h1>
+        <p>从时间和状态两个维度理解谓语变化，再分别进入具体时态。</p>
+      </section>
+
+
+      <section class="lesson-section">
+        <div class="section-title"><span>03 时态</span><h2>目录</h2></div>
+        <div class="toc-grid directory-grid vertical-directory">
+          <a href="./overview/index.html"><span>一</span><strong>时态总论</strong><small>时态 = 时间 + 状态，先建立总框架。</small></a>
+          <a href="./present-simple/index.html"><span>二</span><strong>一般现在时态</strong><small>习惯动作、客观事实，以及 be / 实义动词形式。</small></a>
+          <a href="./past-simple/index.html"><span>三</span><strong>一般过去时</strong><small>过去发生的动作或过去存在的状态。</small></a>
+          <a href="./future-simple/index.html"><span>四</span><strong>一般将来时</strong><small>将要发生的动作或将要存在的状态。</small></a>
+          <a href="./present-continuous/index.html"><span>五</span><strong>现在进行时</strong><small>此刻或现阶段正在进行。</small></a>
+          <a href="./past-continuous/index.html"><span>六</span><strong>过去进行时</strong><small>过去某时刻或某阶段正在进行。</small></a>
+          <a href="./present-perfect/index.html"><span>七</span><strong>现在完成时</strong><small>已完成并影响现在，或从过去持续到现在。</small></a>
+          <a href="./past-perfect/index.html"><span>八</span><strong>过去完成时</strong><small>过去的过去，过去某时之前已经完成。</small></a>
+          <a href="./present-perfect-continuous/index.html"><span>九</span><strong>现在完成进行时</strong><small>从过去持续到现在，并强调过程。</small></a>
+          <a href="./practice/index.html"><span>十</span><strong>时态练习</strong><small>10 道讲义练习题与逐题解析。</small></a>
+        </div>
+      </section>
+
+    </main>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+.daily-mount[hidden]{display:none!important}
+.daily-mount{margin:6px 0 24px;padding-bottom:23px;border-bottom:1px solid #d9c8b1}
+.daily-mount .daily-entry{display:flex;gap:17px;align-items:center;padding:23px 21px;border:1px solid #c8ac7c;border-left:5px solid #a43a2f;border-radius:12px;background:linear-gradient(105deg,#fff4db,#fffaf1);color:#25221f;text-decoration:none;box-shadow:0 7px 22px #64451508}
+.daily-mount .daily-symbol{align-self:flex-start;color:#a43a2f;font-size:23px;line-height:1.3}
+.daily-mount .daily-copy{flex:1;min-width:0}
+.daily-mount strong{display:block;font-size:23px;line-height:1.4}
+.daily-mount small{display:block;margin-top:6px;color:#71604b;font-size:13px;line-height:1.7}
+.daily-mount .daily-period{display:inline-block;margin-top:10px;font-size:12px;color:#945a30;line-height:1.5}
+.daily-mount .daily-arrow{color:#a43a2f;font-size:23px}
+.daily-mount a:focus-visible{outline:3px solid #a43a2f;outline-offset:3px}
+@media(max-width:420px){.daily-mount .daily-entry{padding:18px 15px;gap:12px}.daily-mount strong{font-size:22px}}

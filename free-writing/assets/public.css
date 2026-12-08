@@ -1,0 +1,25 @@
+.free-choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.free-choice { display:flex; align-items:center; justify-content:space-between; gap:8px; min-height:54px; padding:12px 16px; background:white; border:1px solid var(--border); border-radius:12px; color:var(--dark); font-weight:700; }
+.free-choice:hover { background:var(--soft); }
+dialog#course-consultation { padding:0; border:0; border-radius:20px; width:min(440px,calc(100vw - 28px)); max-height:85vh; max-height:85dvh; color:#263b32; background:#fffdf9; box-shadow:0 18px 60px #101f2345; overscroll-behavior:contain; }
+#course-consultation:not([open]) { display:none; }
+#course-consultation::backdrop { background:rgba(14,32,39,.57); }
+body:has(#course-consultation[open]) { overflow:hidden; }
+.consult-head { position:relative; padding:25px 60px 15px 22px; }
+.consult-head p { color:#5b655a; font-size:14px; line-height:1.5; }
+.consult-head h2 { margin:6px 0 0; font-size:24px; }
+.consult-close { position:absolute; top:12px; right:12px; width:44px; height:44px; border:0; border-radius:50%; color:#355c49; background:#edf2ec; font-size:26px; line-height:1; cursor:pointer; }
+.consult-body { padding:0 16px 16px; }
+.consult-body .consultation-card { padding:14px 16px; margin:0 0 10px; border-radius:14px; }
+.consult-body .consultation-card h2 { font-size:17px; margin:0 0 6px; }
+.consult-body .consultation-card h3 { font-size:14px; margin:10px 0 5px; }
+.consult-body .consultation-offer,.consult-body .consultation-benefits li { font-size:14px; }
+.consult-body .consultation-benefits { grid-template-columns:repeat(2,minmax(0,1fr)); gap:4px 8px; }
+.consult-body .consultation-benefits li { gap:6px; }
+.consult-body .consultation-benefits li::before { width:18px; height:18px; line-height:18px; }
+.consult-body .consultation-copy-row { display:flex; gap:6px; }
+.consult-body #consultation-wechat { flex:1 1 110px; font-size:17px; }
+.consult-body #copy-consultation-wechat { width:auto; font-size:14px; padding:8px 10px; }
+.consult-body .consultation-copy-status { margin:6px 0 0; font-size:12px; }
+@media(max-width:350px) { .free-choice { padding-inline:10px; font-size:14px; } }
+.consult-body .enrolled-guidance { margin:12px 0 0; padding-top:10px; border-top:1px solid #ded5c5; color:#355c49; font-size:14px; line-height:1.65; }

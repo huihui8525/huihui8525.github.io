@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head><!--bf-offline--><script>window.__BG="../../../../../..";</script><script src="../../../../../../_offline-data.js"></script><script src="../../../../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>谓语</title>
+    <link rel="stylesheet" href="../../../../portal.css" />
+    <link rel="stylesheet" href="../../../style.css" />
+  </head>
+  <body>
+    <main class="lesson-shell">
+      <a class="back" href="../index.html">返回句子成分</a>
+
+      <section class="hero lesson-hero">
+        <span class="kicker">基础语法专题</span>
+        <h1>谓语</h1>
+        <p>谓语说明主语做什么动作或处于什么状态，必须由动词担任。</p>
+      </section>
+
+
+      <section class="lesson-section">
+        <div class="section-title"><span>04 谓语</span><h2>谓语动词框架</h2></div>
+        <figure class="wide-figure"><img src="../../../assets/sentence-component-verb-frame.png" alt="谓语动词与非谓语动词框架图" /></figure>
+        <div class="lesson-flow">
+          <article class="lecture-card"><h3>定义</h3><p>谓语是说明主语做什么动作或处于什么状态的句子成分。谓语必须由动词担任，并与主语在人称和数上保持一致。</p></article>
+          <article class="lecture-card"><h3>实义动词作谓语</h3><div class="example-grid"><div class="example-line"><strong>Birds fly.</strong><span>鸟儿飞翔。不及物动词，不需要宾语。</span></div><div class="example-line"><strong>I love music.</strong><span>我爱音乐。及物动词，需要宾语。</span></div><div class="example-line"><strong>They are playing football.</strong><span>他们正在踢足球。</span></div></div></article>
+          <article class="lecture-card"><h3>谓语构成</h3><p>谓语 = 动词 + 时态 / 情态 / 语态。</p><div class="example-grid"><div class="example-line"><strong>I can speak English.</strong><span>我会说英语。</span></div><div class="example-line"><strong>He must finish the work today.</strong><span>他今天必须完成工作。</span></div></div></article>
+          <article class="lecture-card"><h3>常见时态例句</h3><div class="mini-table"><div class="mini-row"><b>一般现在时</b><span>I study English every day. He works in a bank.</span></div><div class="mini-row"><b>一般过去时</b><span>I studied English yesterday. He worked in a bank last year.</span></div><div class="mini-row"><b>一般将来时</b><span>I will study English tomorrow. He is going to work in a bank.</span></div><div class="mini-row"><b>现在进行时</b><span>I am studying English now. He is working on a project.</span></div><div class="mini-row"><b>过去进行时</b><span>I was studying English at this time yesterday. He was working when I called him.</span></div><div class="mini-row"><b>现在完成时</b><span>I have studied English for three years. He has worked here since 2010.</span></div></div></article>
+        </div>
+      </section>
+
+    </main>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

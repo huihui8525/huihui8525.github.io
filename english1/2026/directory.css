@@ -1,0 +1,52 @@
+/* Directory typography and colors follow the existing reading-review portal.css. */
+.directory {
+  --ink: #202124;
+  --muted: #6b6258;
+  --accent: #a43a2f;
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+}
+.directory .top-link {
+  color: var(--accent);
+  font-size: 15px;
+  font-weight: 800;
+}
+.directory .crumb {
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 850;
+}
+.directory .title {
+  color: var(--ink);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: 0;
+}
+.directory .note {
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.7;
+}
+.directory a.module,
+.directory a.module:link,
+.directory a.module:visited {
+  color: var(--ink);
+  font-family: inherit;
+  text-decoration: none;
+}
+.directory .module b {
+  color: var(--ink);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.22;
+  letter-spacing: 0;
+}
+.directory .module span {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.55;
+}
+@media (max-width: 620px) {
+  .directory .title { font-size: 29px; }
+}

@@ -1,0 +1,125 @@
+/* A: warm teaching sheets. Loaded only by the 86 chart-cause pages. */
+html[data-chart-warm] { --ink:#282b2a;--muted:#6d6c66;--line:#e3dfd5;--accent:#96633e;--dark:#292c28;--paper:#fffef9;--soft:#f5f2eb;-webkit-text-size-adjust:100%;text-size-adjust:100%; }
+html[data-chart-warm] body.writing-page { background:var(--soft);color:var(--ink); }
+.writing-page main { width:min(760px,100%);padding:20px 18px 56px; }
+.writing-page .back { color:#777064;font-size:13px;line-height:1.6;margin-bottom:12px; }
+.writing-page .hero { padding:16px 4px 12px;margin:0 0 12px;border:0;background:none;box-shadow:none; }
+.writing-page .hero .kicker { padding:0;border:0;border-radius:0;background:none;color:var(--accent);font-size:11px;letter-spacing:.08em;font-weight:600; }
+.writing-page .hero h1 { font-size:27px;line-height:1.4;margin:9px 0 8px;letter-spacing:-.02em;font-weight:750;color:var(--dark);overflow-wrap:anywhere; }
+.writing-page .hero p { font-size:13px;color:var(--muted);margin:0;line-height:1.7; }
+.content-stack,.writing-page .exam-stack,.writing-page .comment-exam-stack,.writing-page .full-essay-stack { gap:14px;margin:0; }
+.writing-page :is(.content-card,.category-card,.modifier-card,.step-card,.reason-exam-application-card,.combination-exam-card,.overview-exam-card,.comment-vocab-card) { border:1px solid var(--line);border-radius:16px;background:var(--paper);box-shadow:0 4px 15px #403a2809;overflow:visible; }
+.writing-page .content-head { padding:15px 17px 0;border:0;background:none;gap:9px;align-items:center;min-height:44px; }
+.writing-page .content-head > span:first-child { font:500 15px/1.5 Georgia,serif;color:var(--accent);background:transparent; }
+.writing-page .content-head h2 { min-width:0;flex:1;font-size:14px;font-weight:650;line-height:1.5;color:#48483f; }
+.writing-page .content-body { gap:0;padding:16px 17px; }
+.writing-page .content-head .word-count { font:500 11px/1.5 -apple-system,sans-serif;color:#7c7669; }
+.writing-page main .warm-expression { font:500 22px/1.88 Georgia,'Times New Roman',serif;text-align:justify;text-align-last:left;text-justify:inter-word;overflow-wrap:normal;word-break:normal;min-width:0; }
+.writing-page main .warm-expression.warm-phrase { font-size:20px;line-height:1.75;text-align:left; }
+.writing-page main .full-essay-english p { text-indent:2ch;margin:0 0 14px; }
+.writing-page main .full-essay-english p:last-child { margin-bottom:0; }
+.warm-cn { font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;font-size:.73em;line-height:1.6; }
+.warm-topic { display:block;width:fit-content;max-width:100%;margin:9px 0 0;padding:5px 9px;background:#f5efdf;border-radius:6px;font:500 15px/1.65 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;color:#706652;text-align:left;text-indent:0; }
+.writing-page :is(.translation,.comment-translation,.exam-template-translation,.reason-expression-cn,.reason-exam-template-cn,.comment-cn) { margin:10px 0 0;border:0;border-left:2px solid #dfd3bc;padding:0 0 0 10px;background:none;font-size:13px;color:#747165;line-height:1.8; }
+.writing-page :is(.exam-translation,.full-essay-translation) { background:transparent;border:0;border-top:1px solid var(--line);padding:12px 0 0;color:#747165;font-size:13px;line-height:1.85;margin-top:12px; }
+.writing-page :is(.exam-translation,.full-essay-translation) p { font-size:13px;color:#747165;line-height:1.85; }
+.writing-page :is(.translation,.exam-template-translation) strong { font-weight:500; }
+.writing-page .action-grid { margin:18px 0 0;grid-template-columns:1.35fr 1fr 1fr;gap:6px; }
+.writing-page .action-grid:has(> :only-child) { grid-template-columns:1fr; }
+.writing-page :is(.action-card,.reason-menu-action,.chart-entry-action,.reason-library-button,.comment-universal-entry) { min-height:44px;padding:8px 9px;font-size:13px;font-weight:600;line-height:1.5;border:1px solid #dfd4c2;background:#fdfaf3;border-radius:9px;color:#806241; }
+.writing-page .action-card { font-size:12px; }
+.writing-page :is(.action-card,.reason-menu-action,.chart-entry-action,.reason-library-button):focus-visible { outline:2px solid var(--accent);outline-offset:3px; }
+.writing-page :is(.section-heading,.category-head) { color:#47473f; }
+.writing-page .section-block { margin-top:24px; }
+.writing-page :is(.chart-entry-row,.reason-menu-row,.reason-directory-card,.reason-library-menu-item) { border:1px solid var(--line);background:var(--paper);border-radius:12px;box-shadow:none; }
+.writing-page :is(.chart-entry-label,.reason-menu-label) { color:#4f4a3f; }
+.writing-page :is(.chart-entry-label,.reason-menu-label) > span { color:#fff;background:var(--accent); }
+.writing-page :is(.chart-entry-list,.reason-menu-list,.reason-directory-list,.reason-library-menu) { gap:9px; }
+.writing-page .combination-switch { border-color:var(--line);background:#eee9de; }
+.writing-page :is(.combination-switch-link,.combination-d-switch-link) { color:#746853;min-width:0; }
+.writing-page :is(.combination-switch-link,.combination-d-switch-link).is-active { background:#806241;color:#fff; }
+.writing-page :is(.combination-exam-entry,.combination-exam-button,.hero-title-action) { background:#f3eadb;color:#806241;border-color:#d9c9b7;min-height:44px; }
+.writing-page .reason-source-table { border:1px solid var(--line);border-radius:10px;overflow:hidden; }
+.writing-page :is(.reason-source-table,.reason-2-framework-group,.reason-exam-fill-list,.comment-universal-card) { background:var(--paper);border-color:var(--line); }
+.writing-page .reason-2-framework-group h3 { background:#f4efe4;border-color:var(--line);color:#806241; }
+.writing-page .reason-2-framework-group .reason-source-row { border-color:var(--line); }
+.writing-page .reason-source-row { grid-template-columns:minmax(76px,.7fr) minmax(0,2fr);border-color:var(--line); }
+.writing-page .reason-source-key { background:#f4efe4;color:#6e5d44;padding:9px;font-size:13px;line-height:1.65; }
+.writing-page .reason-source-value { background:transparent;padding:9px;min-width:0; }
+.writing-page :is(.reason-applicability-strip,.combination-inline-meta,.comment-choice-card,.comment-library-card,.comment-fill-card) { background:#f7f1e5;border-color:#e4d7bf;color:#6d604b; }
+.writing-page :is(.reason-applicability-strip,.combination-inline-meta) strong { color:#806241; }
+.writing-page .reason-applicability-strip { box-shadow:none; }
+.writing-page :is(.reason-exam-application-list,.combination-exam-list,.overview-exam-list) { gap:18px; }
+.writing-page .reason-exam-application-card { padding:15px; }
+.writing-page .reason-exam-step { margin-top:12px;padding-top:10px;border-color:var(--line); }
+.writing-page :is(.reason-exam-step-title,.reason-exam-application-head,.overview-exam-head) { color:#665b46; }
+.writing-page .reason-exam-application-head { background:#f4efe4;border-color:var(--line);border-radius:8px; }
+.writing-page .reason-exam-application-head > span { background:var(--accent); }
+.writing-page .reason-exam-application-head strong { color:#806241; }
+.writing-page .reason-exam-fill-row { border-color:var(--line); }
+.writing-page .reason-exam-fill-row { padding:6px 0; }
+.writing-page .reason-exam-fill-row p { min-width:0;flex-wrap:wrap; }
+.writing-page .reason-exam-fill-row em { font-style:normal; }
+.writing-page :is(.exam-fill-copy,.comment-fill-card > div) { min-width:0; }
+.writing-page .exam-fill-inline { flex-wrap:wrap;gap:3px 9px; }
+.writing-page :is(.exam-fill-cn,.exam-fill-cn-text,.comment-fill-card small) { font-size:13px; }
+.writing-page .exam-template-list { gap:12px; }
+.writing-page .exam-template-pair { padding:0;border:0;background:none; }
+.writing-page .comment-sentence-pair { padding:0;border:0;border-radius:0;background:none; }
+.writing-page .comment-sentence-pair + .comment-sentence-pair { margin-top:18px;padding-top:18px;border-top:1px solid var(--line); }
+.writing-page .exam-directions { font-size:13px;line-height:1.8; }
+.writing-page :is(.exam-figure,.full-essay-figure,.comment-exam-figure,.reason-exam-chart,.overview-exam-figure,.combination-exam-figure) { width:min(100%,330px);max-width:330px;margin:2px auto 4px;padding:0;border:0;background:none; }
+.writing-page figure img { display:block;max-width:100%;height:auto;object-fit:contain;margin:auto; }
+.writing-page figure figcaption { font-size:11px;line-height:1.6;color:#7a766c;margin-top:7px; }
+.writing-page .inline-heading { display:flex;align-items:center;gap:10px;margin:23px 0 11px;font-size:12px;font-weight:700;letter-spacing:.06em;color:#737267; }
+.writing-page .inline-heading::after { content:'';flex:1;height:1px;background:var(--line); }
+.writing-page .word-grid { grid-template-columns:1fr;gap:0; }
+.writing-page :is(.word-card,.term-card,.reason-2-word-row) { border:0;border-radius:0;padding:13px 0;background:transparent;border-bottom:1px solid #ece7dc;box-shadow:none; }
+.writing-page :is(.word-card,.term-card,.reason-2-word-row):last-child { border-bottom:0; }
+.writing-page :is(.word-card h4,.term-card h3,.reason-2-word-head h4) { font-size:16px;font-weight:600;line-height:1.9;color:#393e37;margin:0; }
+.writing-page :is(.word-card .phonetic,.term-card .phonetic,.reason-2-word-head em) { font-weight:400;font-size:13px;color:#717269; }
+.writing-page :is(.memory,.reason-2-word-row > p,.comment-vocab-memory) { margin:7px 0 0;font-size:13px;line-height:1.8;color:#595e55; }
+.writing-page .memory strong { font-weight:650;color:#716045; }
+.writing-page .term-list { padding:6px 17px 13px; }
+.writing-page .category-head { padding:15px 17px 0;border:0;background:none; }
+.writing-page .category-head h2 { font-size:16px;line-height:1.6; }
+.writing-page :is(.category-list,.modifier-list,.comment-vocab-list) { gap:14px; }
+.writing-page .modifier-card { padding:16px 17px; }
+.writing-page .modifier-card h2 { font-size:16px; }
+.writing-page .modifier-card > p:not(.memory) { font-size:18px;line-height:1.85; }
+.writing-page .comment-vocab-card { padding:16px 17px; }
+.writing-page .comment-vocab-title h2 { font:600 21px/1.5 Georgia,serif; }
+.writing-page .comment-vocab-title em { font-size:13px; }
+.writing-page .comment-vocab-title p { font-size:14px; }
+.writing-page .mnemonic { background:#f1e9d9;border-color:#dfd0b7;color:#806241; }
+.writing-page .writing-audio-button { color:#806241;background:#f8f1e8;border-color:#d9c9b7; }
+.writing-page .writing-audio-button.is-playing { background:#806241;color:white; }
+.writing-page .warm-audio-row { display:flex;justify-content:flex-end;gap:6px;margin:7px 0 0; }
+.writing-page .warm-audio-row .writing-audio-button,.writing-page .content-head .writing-audio-button { min-height:44px;margin:0;padding:5px 9px;font:600 11px/1.4 -apple-system,sans-serif; }
+.writing-page .word-card .writing-audio-button { min-height:32px;margin:0 4px 0 7px;padding:4px 7px;font-size:10px; }
+.writing-page .writing-audio-panel { margin:8px 0; }
+.writing-page .w2-audio-button { color:#806241;background:#f8f1e8;border-color:#d9c9b7; }
+.writing-page .w2-audio-button.is-playing { background:#806241;color:white; }
+.writing-page .warm-audio-row .w2-audio-button,.writing-page .content-head .w2-audio-button { min-height:44px;margin:0;padding:5px 9px;font:600 11px/1.4 -apple-system,sans-serif; }
+.writing-page .warm-hint { font-size:12px;color:#777064;line-height:1.6;margin:0 4px 17px; }
+.warm-word { cursor:pointer;font:inherit;color:inherit;text-decoration:underline dotted #b2aa94 1px;text-underline-offset:5px;border-radius:3px;-webkit-tap-highlight-color:transparent;touch-action:manipulation;box-decoration-break:clone; }
+.warm-word:hover,.warm-word:focus-visible,.warm-word[aria-expanded=true] { background:#f3e6c9;text-decoration-color:#96633e; }
+.warm-word:focus-visible { outline:2px solid #96633e;outline-offset:2px; }
+.warm-tip { position:fixed;z-index:10000;box-sizing:border-box;width:min(350px,calc(100vw - 24px));padding:13px 15px 12px;background:#f1f6fc;border:1px solid #9cb3cb;border-radius:12px;box-shadow:0 9px 32px #203b5730;color:#292722;text-align:left;text-indent:0;font:15px/1.6 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;max-height:calc(100dvh - 24px);overflow:auto;overscroll-behavior:contain; }
+.warm-tip[hidden],.warm-tip [hidden] { display:none!important; }
+.warm-tip-header { display:flex;align-items:flex-start;gap:8px; }
+.warm-tip-heading { display:flex;align-items:baseline;flex:1;min-width:0;flex-wrap:wrap;gap:3px 10px; }
+.warm-tip-title { font:700 22px/1.35 Georgia,serif;margin:0;overflow-wrap:anywhere; }
+.warm-tip-ipa { color:#62675f;font:14px/1.5 Arial,sans-serif;overflow-wrap:anywhere; }
+.warm-tip-close { display:grid;place-items:center;flex:none;width:40px;height:40px;margin:-5px -7px 0 0;border:0;border-radius:7px;background:transparent;color:#686257;font-size:25px;cursor:pointer; }
+.warm-tip-brief { margin:7px 0 3px;font-size:15px; }
+.warm-tip-memory { margin:8px 0 0;padding-top:8px;border-top:1px solid #ccd9e7;font-size:15px;line-height:1.65;color:#171717;font-weight:500;overflow-wrap:anywhere; }
+.warm-tip-memory strong { display:block;margin-bottom:3px;color:#111;font-weight:800; }
+.warm-tip-memory strong::before { content:'!';color:#c32929;font:900 18px/1 Arial,sans-serif;margin-right:6px; }
+.warm-tip-context { margin:9px 0 0;padding-top:8px;border-top:1px solid #ccd9e7;color:#315e85;font-size:16px;line-height:1.6;overflow-wrap:anywhere; }
+.warm-tip[data-mode=meaning-only] .warm-tip-context { border:0;padding:0;margin-top:5px; }
+@media(min-width:700px) { .writing-page main { padding:28px 26px 70px; }.writing-page .content-body { padding:22px 28px; }.writing-page .content-head { padding:20px 28px 0; }.writing-page main .warm-expression { font-size:25px; }.writing-page main .warm-expression.warm-phrase { font-size:21px; } }
+@media(max-width:350px) { .writing-page main { padding:16px 12px 45px; }.writing-page .hero h1 { font-size:24px; }.writing-page .content-head { padding:14px 13px 0;gap:7px; }.writing-page .content-body { padding:15px 13px; }.writing-page main .warm-expression { font-size:20px;line-height:1.9; }.writing-page main .warm-expression.warm-phrase { font-size:18px; }.writing-page .content-head h2 { font-size:13px; }.writing-page .action-card { font-size:11px;padding:5px; }.writing-page .reason-exam-application-card { padding:12px; }.warm-topic { font-size:14px;padding:5px 6px; } }
+
+/* Dictionary detail popup; memory popups and page layout are unchanged. */
+.warm-tip-form{font-size:13px;line-height:1.65;color:#62675f;margin:5px 0 0}.warm-tip[data-mode="detailed"] .warm-tip-brief{line-height:1.75}.warm-tip[data-mode="detailed"] .warm-tip-context{font-size:15px;line-height:1.75}

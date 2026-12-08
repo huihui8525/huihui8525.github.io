@@ -1,0 +1,395 @@
+:root {
+  --challenge-green: #276b54;
+  --challenge-green-dark: #174b3b;
+  --challenge-red: #a43a2f;
+  --challenge-blue: #245a91;
+  --challenge-soft: #f7f1e8;
+}
+
+.challenge-shell {
+  width: min(1120px, 100%);
+}
+
+.challenge-hero {
+  padding-bottom: 6px;
+}
+
+.challenge-layout {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  gap: 14px;
+  align-items: start;
+}
+
+.challenge-side {
+  display: grid;
+  gap: 12px;
+}
+
+.side-card,
+.quiz-card {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fffdf8;
+  box-shadow: 0 10px 24px rgba(80, 50, 20, 0.07);
+}
+
+.side-card {
+  padding: 14px;
+}
+
+.side-label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.feedback-card {
+  border-color: rgba(36, 90, 145, 0.2);
+  background: #fff;
+}
+
+.feedback-card.correct {
+  border-color: rgba(39, 107, 84, 0.34);
+  background: #eef8f2;
+}
+
+.feedback-card.wrong {
+  border-color: rgba(164, 58, 47, 0.34);
+  background: #fff1ec;
+}
+
+.feedback-card h2 {
+  margin: 0 0 8px;
+  color: var(--dark);
+  font-size: 22px;
+  line-height: 1.28;
+  letter-spacing: 0;
+}
+
+.feedback-card p {
+  color: var(--dark);
+  font-size: 15px;
+  line-height: 1.62;
+}
+
+.source-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  margin-top: 10px;
+  color: var(--challenge-blue);
+  font-weight: 900;
+  text-decoration: none;
+}
+
+.category-filters {
+  display: grid;
+  gap: 8px;
+}
+
+.filter-btn,
+.ghost-action,
+.primary-action,
+.choice-btn {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.filter-btn {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+  align-items: center;
+  min-height: 42px;
+  padding: 9px 10px;
+  color: var(--dark);
+  background: #fff;
+  text-align: left;
+  font-weight: 900;
+}
+
+.filter-btn small {
+  color: var(--muted);
+  font-weight: 850;
+}
+
+.filter-btn.active {
+  border-color: rgba(39, 107, 84, 0.36);
+  background: #edf7f1;
+  color: var(--challenge-green-dark);
+}
+
+.progress-meter {
+  height: 10px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #eadfce;
+}
+
+.progress-meter span {
+  display: block;
+  width: 0;
+  height: 100%;
+  background: var(--challenge-green);
+  transition: width 0.2s ease;
+}
+
+.stat-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0 0;
+  color: var(--muted);
+  font-size: 15px;
+  font-weight: 850;
+}
+
+.stat-line strong {
+  color: var(--dark);
+}
+
+.wrong-list {
+  display: grid;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.wrong-item {
+  padding: 8px 9px;
+  border: 1px solid rgba(164, 58, 47, 0.18);
+  border-radius: 8px;
+  background: #fff;
+}
+
+.wrong-item strong {
+  display: block;
+  color: var(--challenge-red);
+  font-size: 15px;
+}
+
+.quiz-card {
+  min-width: 0;
+  padding: 18px;
+}
+
+.quiz-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  align-items: flex-start;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+.quiz-top h2 {
+  margin: 0;
+  color: var(--dark);
+  font-size: clamp(44px, 7vw, 84px);
+  line-height: 1;
+  letter-spacing: 0;
+  word-break: break-word;
+}
+
+.word-title-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 12px 0 8px;
+}
+
+.wrongbook-toggle {
+  flex: 0 0 auto;
+  min-height: 38px;
+  padding: 0 12px;
+  border: 1px solid rgba(164, 58, 47, 0.28);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--challenge-red);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.wrongbook-toggle.active {
+  border-color: rgba(39, 107, 84, 0.34);
+  background: #edf7f1;
+  color: var(--challenge-green-dark);
+}
+
+.quiz-top p {
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.choice-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.choice-btn {
+  display: grid;
+  grid-template-columns: 34px 1fr;
+  gap: 10px;
+  align-items: start;
+  min-height: 82px;
+  padding: 14px;
+  background: #fff;
+  color: var(--dark);
+  text-align: left;
+  font-size: 17px;
+  font-weight: 900;
+  line-height: 1.45;
+}
+
+.choice-btn:hover:not(:disabled) {
+  border-color: rgba(39, 107, 84, 0.45);
+  background: #f2faf5;
+}
+
+.choice-btn:disabled {
+  cursor: not-allowed;
+}
+
+.choice-letter {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  background: rgba(36, 90, 145, 0.1);
+  color: var(--challenge-blue);
+  font-size: 14px;
+}
+
+.choice-btn.correct {
+  border-color: rgba(39, 107, 84, 0.45);
+  background: #eaf8ef;
+  color: var(--challenge-green-dark);
+}
+
+.choice-btn.correct .choice-letter {
+  background: var(--challenge-green);
+  color: #fff;
+}
+
+.choice-btn.wrong {
+  border-color: rgba(164, 58, 47, 0.42);
+  background: #fff0eb;
+  color: #8b2d24;
+}
+
+.choice-btn.wrong .choice-letter {
+  background: var(--challenge-red);
+  color: #fff;
+}
+
+.choice-btn.dimmed {
+  opacity: 0.54;
+}
+
+.quiz-actions {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 220px);
+  grid-template-areas:
+    "review prev"
+    ". next";
+  gap: 10px;
+  margin-top: 16px;
+}
+
+#reviewWrongBtn {
+  grid-area: review;
+  align-self: start;
+  justify-self: start;
+}
+
+#prevBtn {
+  grid-area: prev;
+}
+
+#nextBtn {
+  grid-area: next;
+}
+
+.ghost-action,
+.primary-action {
+  min-height: 44px;
+  padding: 0 16px;
+  font-weight: 900;
+}
+
+.ghost-action {
+  color: var(--challenge-green-dark);
+  background: #fff;
+}
+
+.primary-action {
+  color: #fff;
+  border-color: var(--challenge-green);
+  background: var(--challenge-green);
+}
+
+.primary-action:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.ghost-action:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+@media (max-width: 760px) {
+  .challenge-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .quiz-card {
+    padding: 14px;
+  }
+
+  .quiz-top {
+    display: grid;
+  }
+
+  .word-title-row {
+    display: grid;
+  }
+
+  .wrongbook-toggle {
+    width: 100%;
+  }
+
+  .choice-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .quiz-actions {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "next"
+      "review"
+      "prev";
+  }
+
+  .ghost-action,
+  .primary-action {
+    width: 100%;
+  }
+
+  #reviewWrongBtn {
+    justify-self: stretch;
+  }
+}

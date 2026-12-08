@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head><!--bf-offline--><script>window.__BG="../../../../..";</script><script src="../../../../../_offline-data.js"></script><script src="../../../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>句子成分</title>
+    <link rel="stylesheet" href="../../../portal.css" />
+    <link rel="stylesheet" href="../../style.css" />
+  </head>
+  <body>
+    <main class="lesson-shell">
+      <a class="back" href="../index.html">返回基础语法专题</a>
+
+      <section class="hero lesson-hero">
+        <span class="kicker">基础语法专题</span>
+        <h1>句子成分</h1>
+        <p>把主、谓、宾、表、定、状、同、插分开看，回到长难句里就能判断谁是主干，谁是修饰。</p>
+      </section>
+
+
+      <section class="lesson-section">
+        <div class="section-title">
+          <span>句子成分</span>
+          <h2>目录</h2>
+        </div>
+        <div class="toc-grid directory-grid vertical-directory">
+          <a href="./subject/index.html"><span>01</span><strong>主语</strong><small>执行动作，或被描述的人和事物。</small></a>
+          <a href="./object/index.html"><span>02</span><strong>宾语</strong><small>动作的承受者，通常位于及物动词之后。</small></a>
+          <a href="./predicative/index.html"><span>03</span><strong>表语</strong><small>说明主语的身份、性质、状态和特征。</small></a>
+          <a href="./predicate/index.html"><span>04</span><strong>谓语</strong><small>说明主语做什么动作或处于什么状态。</small></a>
+          <a href="./attributive/index.html"><span>05</span><strong>定语</strong><small>修饰名词或代词，回答什么样的、多少个。</small></a>
+          <a href="./adverbial/index.html"><span>06</span><strong>状语</strong><small>修饰动词、形容词、副词或整个句子。</small></a>
+          <a href="./appositive/index.html"><span>07</span><strong>同位语</strong><small>对前面的名词进行解释说明。</small></a>
+          <a href="./parenthesis/index.html"><span>08</span><strong>插入语</strong><small>去掉后句子仍然完整的补充内容。</small></a>
+        </div>
+      </section>
+
+    </main>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

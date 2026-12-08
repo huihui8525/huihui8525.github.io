@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head><!--bf-offline--><script>window.__BG="../../../../..";</script><script src="../../../../../_offline-data.js"></script><script src="../../../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>语态</title>
+    <link rel="stylesheet" href="../../../portal.css" />
+    <link rel="stylesheet" href="../../style.css" />
+  </head>
+  <body>
+    <main class="lesson-shell">
+      <a class="back" href="../index.html">返回基础语法专题</a>
+
+      <section class="hero lesson-hero">
+        <span class="kicker">基础语法专题</span>
+        <h1>语态</h1>
+        <p>被动语态表示主语是动作承受者，核心结构是 be + 过去分词。</p>
+      </section>
+
+
+      <section class="lesson-section">
+        <div class="section-title"><span>05 语态</span><h2>被动语态详解</h2></div>
+        <div class="formula-strip">被动语态基本结构：be + 过去分词</div>
+        <div class="lesson-flow">
+          <article class="lecture-card"><h3>定义</h3><p>被动语态表示主语是动作的承受者，而不是执行者。</p><div class="example-grid"><div class="example-line"><strong>This book was written by me.</strong><span>这本书是我写的。</span></div><div class="example-line"><strong>The meeting was cancelled.</strong><span>会议被取消了。</span></div><div class="example-line"><strong>This problem is being discussed.</strong><span>这个问题正在被讨论。</span></div><div class="example-line"><strong>The house has been sold.</strong><span>房子已经被卖了。</span></div></div></article>
+          <article class="lecture-card"><h3>使用场合</h3><div class="mini-table"><div class="mini-row"><b>不知道或不需要说明执行者</b><span>The window was broken. 窗户被打碎了。</span></div><div class="mini-row"><b>强调动作承受者</b><span>This book was written by Lu Xun. 这本书是鲁迅写的。</span></div><div class="mini-row"><b>客观描述或新闻报道</b><span>The new policy has been announced. 新政策已经公布。</span></div><div class="mini-row"><b>习惯用法</b><span>He was born in 1990. 他出生在 1990 年。She is interested in music. 她对音乐感兴趣。</span></div></div></article>
+          <article class="lecture-card"><h3>主动形式表示被动意义</h3><div class="mini-table"><div class="mini-row"><b>感官动词</b><span>The flower smells sweet. 花闻起来很香。</span></div><div class="mini-row"><b>心理状态动词</b><span>The result is satisfying. 结果是令人满意的。</span></div><div class="mini-row"><b>某些不及物动词</b><span>The book sells well. 这本书卖得很好。</span></div><div class="mini-row"><b>worth 后动名词</b><span>The book is worth reading. 这本书值得一读。</span></div></div></article>
+          <article class="lecture-card"><h3>不能用于被动语态的动词</h3><div class="mini-table"><div class="mini-row"><b>不及物动词</b><span>happen, occur, take place, break out。不能说 The accident was happened.</span></div><div class="mini-row"><b>状态动词</b><span>have, hold, fit, cost, contain。不能说 50 people are held by the room.</span></div><div class="mini-row"><b>同源动词</b><span>live the life, dream the dream。不能说 A happy life was lived by him.</span></div></div></article>
+        </div>
+      </section>
+      <section class="lesson-section">
+        <div class="section-title"><span>被动语态练习</span><h2>题目与解析</h2></div>
+        <div class="practice-list sentence-sample-list"><article class="practice-card"><span class="tag">被动语态</span><h3>1. This book ________ by many students.</h3><ul><li>A. reads</li><li>B. is read</li><li>C. reading</li><li>D. read</li></ul><p>答案：B</p><ul><li>被动语态结构：be + 过去分词。</li><li>一般现在时用 am/is/are。</li><li>主语 This book 用 is，read 的过去分词是 read。</li></ul></article><article class="practice-card"><span class="tag">被动语态</span><h3>2. The meeting ________ tomorrow.</h3><ul><li>A. will hold</li><li>B. will be held</li><li>C. is held</li><li>D. holds</li></ul><p>答案：B</p><ul><li>一般将来时被动语态用 will be + 过去分词。</li><li>hold 的过去分词是 held。</li><li>will hold 是主动语态。</li></ul></article><article class="practice-card"><span class="tag">被动语态</span><h3>3. The bridge ________ by the workers last year.</h3><ul><li>A. built</li><li>B. was built</li><li>C. is built</li><li>D. builds</li></ul><p>答案：B</p><ul><li>一般过去时被动语态用 was/were + 过去分词。</li><li>主语 The bridge 用 was，build 的过去分词是 built。</li><li>built 单独出现是主动语态过去式。</li></ul></article></div>
+      </section>
+
+    </main>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

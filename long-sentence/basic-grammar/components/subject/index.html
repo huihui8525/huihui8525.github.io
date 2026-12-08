@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head><!--bf-offline--><script>window.__BG="../../../../../..";</script><script src="../../../../../../_offline-data.js"></script><script src="../../../../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>主语</title>
+    <link rel="stylesheet" href="../../../../portal.css" />
+    <link rel="stylesheet" href="../../../style.css" />
+  </head>
+  <body>
+    <main class="lesson-shell">
+      <a class="back" href="../index.html">返回句子成分</a>
+
+      <section class="hero lesson-hero">
+        <span class="kicker">基础语法专题</span>
+        <h1>主语</h1>
+        <p>主语是句子中执行动作，或被描述的人或事物。</p>
+      </section>
+
+
+      <section class="lesson-section">
+        <div class="section-title"><span>01 主语</span><h2>定义与构成</h2></div>
+        <div class="lesson-flow">
+          <article class="lecture-card"><h3>定义</h3><p>主语是句子中执行动作，或被描述的人或事物。主语通常位于句首，回答“谁”或“什么”的问题。</p><div class="example-grid"><div class="example-line"><strong>He played basketball yesterday.</strong><span>主谓宾中，he 是执行动作的人。</span></div><div class="example-line"><strong>He is handsome.</strong><span>主系表中，he 是被描述的人。</span></div></div></article>
+          <article class="lecture-card"><h3>单词作主语</h3><div class="mini-table"><div class="mini-row"><b>名词</b><span>Students study English every day. 学生每天学习英语。</span></div><div class="mini-row"><b>代词</b><span>He is a teacher. 他是一名老师。</span></div><div class="mini-row"><b>数词</b><span>Three of them are from China. 他们中有三个来自中国。</span></div></div></article>
+          <article class="lecture-card"><h3>短语作主语</h3><div class="example-grid"><div class="example-line"><strong>To learn English is important.</strong><span>学习英语很重要。</span></div><div class="example-line"><strong>Swimming is good exercise.</strong><span>游泳是很好的运动。</span></div></div><p>to do 不定式短语作主语过长，会后置。</p></article>
+          <article class="lecture-card"><h3>句子作主语</h3><div class="example-grid"><div class="example-line"><strong>What he said is true.</strong><span>他说的是真的。</span></div><div class="example-line"><strong>That he will come is certain.</strong><span>他会来这是确定的。</span></div><div class="example-line"><strong>When we will start remains unknown.</strong><span>我们什么时候开始还不知道。</span></div></div><p>主语从句常见引导词：that, whether/if, what, who, when, where, why, how。</p></article>
+        </div>
+      </section>
+
+    </main>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

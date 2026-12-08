@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head><!--bf-offline--><script>window.__BG="../../../..";</script><script src="../../../../_offline-data.js"></script><script src="../../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>英语一 2019</title>
+    <link rel="stylesheet" href="../../portal.css" />
+  </head>
+  <body>
+    <main>
+      <a class="back" href="../index.html">返回英语一年份</a>
+      <section class="hero">
+        <span class="kicker">英语一 2019</span>
+        <h1>选择文章</h1>
+        <p>当前开放 Text1-Text4，登录后进入本篇复盘主页。</p>
+      </section>
+      <section class="grid" aria-label="文章">
+        <a class="entry" href="text1/index.html">
+          <span>Text1</span>
+          <strong>Text1</strong>
+          <small>登录后进入本篇复盘主页。</small>
+        </a>
+        <a class="entry" href="text2/index.html">
+          <span>Text2</span>
+          <strong>Text2</strong>
+          <small>登录后进入本篇复盘主页。</small>
+        </a>
+        <a class="entry" href="text3/index.html">
+          <span>Text3</span>
+          <strong>Text3</strong>
+          <small>登录后进入本篇复盘主页。</small>
+        </a>
+        <a class="entry" href="text4/index.html">
+          <span>Text4</span>
+          <strong>Text4</strong>
+          <small>登录后进入本篇复盘主页。</small>
+        </a>
+      </section>
+    </main>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

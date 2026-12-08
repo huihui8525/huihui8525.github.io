@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head><!--bf-offline--><script>window.__BG="../../../../../..";</script><script src="../../../../../../_offline-data.js"></script><script src="../../../../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>并列单词或成分的连接</title>
+    <link rel="stylesheet" href="../../../../portal.css" />
+    <link rel="stylesheet" href="../../../style.css" />
+  </head>
+  <body>
+    <main class="lesson-shell">
+      <a class="back" href="../index.html">返回理论目录</a>
+
+      <section class="hero lesson-hero">
+        <span class="kicker">找并列 · 理论</span>
+        <h1>并列单词或成分的连接</h1>
+        <p>用并列连词或关联连词连接两个或多个性质相同、地位平等的单词或短语。英文并列要遵守平行原则：词性一致，结构一致。</p>
+      </section>
+
+      <section class="lesson-section support-section">
+        <div class="section-title">
+          <span>第一部分</span>
+          <h2>目录</h2>
+        </div>
+        <div class="toc-grid directory-grid vertical-directory">
+          <a href="./basic-conjunctions/index.html">
+            <span>01</span>
+            <strong>基础并列连接词</strong>
+            <small>and, but, or, so, for, yet 的含义和使用口径。</small>
+          </a>
+          <a href="./correlative-conjunctions/index.html">
+            <span>02</span>
+            <strong>关联连接词</strong>
+            <small>not only...but also, either...or, neither...nor, not...but。</small>
+          </a>
+          <a href="./parallel-subjects/index.html">
+            <span>03</span>
+            <strong>并列主语的应用</strong>
+            <small>两个或多个主语共同作句子主语，注意就近原则。</small>
+          </a>
+          <a href="./parallel-predicates/index.html">
+            <span>04</span>
+            <strong>并列谓语的应用</strong>
+            <small>同一主语发出两个或多个动作，注意时态和结构一致。</small>
+          </a>
+          <a href="./parallel-objects/index.html">
+            <span>05</span>
+            <strong>并列宾语的应用</strong>
+            <small>动词或介词后面连接两个或多个宾语。</small>
+          </a>
+          <a href="./parallel-predicatives/index.html">
+            <span>06</span>
+            <strong>并列表语的应用</strong>
+            <small>系动词后连接两个或多个表语，说明主语特征或状态。</small>
+          </a>
+          <a href="./parallel-complements/index.html">
+            <span>07</span>
+            <strong>并列补语的应用</strong>
+            <small>补语入口按要求保留，并补入讲义中的并列状语内容。</small>
+          </a>
+        </div>
+      </section>
+    </main>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

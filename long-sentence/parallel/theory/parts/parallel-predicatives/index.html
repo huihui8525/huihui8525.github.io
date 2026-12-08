@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head><!--bf-offline--><script>window.__BG="../../../../../../..";</script><script src="../../../../../../../_offline-data.js"></script><script src="../../../../../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>并列表语的应用</title>
+    <link rel="stylesheet" href="../../../../../portal.css" />
+    <link rel="stylesheet" href="../../../../style.css" />
+  </head>
+  <body>
+    <main class="lesson-shell">
+      <a class="back" href="../index.html">返回并列成分目录</a>
+
+      <section class="hero lesson-hero">
+        <span class="kicker">并列单词或成分</span>
+        <h1>并列表语的应用</h1>
+        <p>系动词后面连接两个或多个表语，用来说明主语的特征或状态。</p>
+      </section>
+
+      <section class="lesson-section">
+        <div class="section-title">
+          <span>06 并列表语</span>
+          <h2>例句分析</h2>
+        </div>
+        <div class="practice-list sentence-sample-list">
+          <article class="practice-card">
+            <span class="tag">关联并列</span>
+            <h3>1. The new policy is both practical and beneficial.</h3>
+            <p>翻译：这项新政策既实用又有益。</p>
+            <ul>
+              <li>关联连词：both...and。</li>
+              <li>形容词并列：practical 与 beneficial。</li>
+              <li>系动词 is 后面的两个词共同作表语。</li>
+            </ul>
+          </article>
+          <article class="practice-card">
+            <span class="tag">转折并列</span>
+            <h3>2. She felt tired but excited after the marathon.</h3>
+            <p>翻译：马拉松结束后，她感到疲惫但兴奋。</p>
+            <ul>
+              <li>基础连词：but。</li>
+              <li>形容词并列：tired 与 excited。</li>
+              <li>felt 是系动词，两个形容词作并列表语。</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </main>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

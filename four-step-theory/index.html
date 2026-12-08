@@ -1,0 +1,1704 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head><!--bf-offline--><script>window.__BG="../../..";</script><script src="../../../_offline-data.js"></script><script src="../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>阅读四步法理论</title>
+    <link rel="stylesheet" href="../portal.css" />
+    <link rel="stylesheet" href="./four-step.css" />
+  </head>
+  <body>
+    <main class="theory-main">
+      <a class="back" href="../review/index.html">返回阅读复盘</a>
+      <section class="hero theory-hero">
+        <span class="kicker">03 阅读四步法理论</span>
+        <h1 id="nodeTitle">阅读四步法理论</h1>
+        <p id="nodeNote">审题、定位、读句、比对四步目录。</p>
+      </section>
+
+      <nav class="crumbs" id="crumbs" aria-label="当前位置"></nav>
+
+      <section class="level-panel" aria-label="当前层级目录">
+        <div class="level-head" id="contentHead">
+          <div>
+            <span class="level-label" id="nodeLevel">顶层目录</span>
+            <h2 id="levelTitle">下一级目录</h2>
+          </div>
+          <span class="count-pill" id="childCount">0 项</span>
+        </div>
+        <div class="intro-panel" id="introPanel" hidden></div>
+        <div class="grid theory-grid" id="childGrid"></div>
+        <div class="same-page-panel" id="samePagePanel" hidden></div>
+        <div class="empty-state" id="emptyState" hidden>
+          <strong>内容待补</strong>
+          <span>这里先只确认目录结构，正文、例子和截图后续再加入。</span>
+        </div>
+      </section>
+
+    </main>
+
+    <script>
+      const STEP_2_CONTENT = {
+        easyPos: `
+          <section class="lesson-section">
+            <h4>词性变化（名词 / 动词 / 形容词）</h4>
+            <div class="example-block">
+              <h5>例子 1</h5>
+              <div class="field-row"><span class="field-label">题干</span><p><b>rate ourselves as</b><span>把我们自己评估为</span></p></div>
+              <div class="field-row"><span class="field-label">定位</span><p><b>our self-ratings</b><span>我们的自我评估</span></p></div>
+            </div>
+            <div class="example-block">
+              <h5>例子 2</h5>
+              <div class="field-row"><span class="field-label">定位</span><p><b>their unique value contribution</b><span>他们独特的贡献</span></p></div>
+              <div class="field-row"><span class="field-label">选项</span><p><b>contribute something unique</b><span>贡献一些独特的</span></p></div>
+            </div>
+          </section>
+        `,
+        easySyn: `
+          <section class="lesson-section">
+            <h4>同义词</h4>
+            <div class="example-block">
+              <h5>例子 1</h5>
+              <div class="field-row"><span class="field-label">题干</span><p><b>Which part of the jobs picture was neglected?</b><span>工作景象被忽视</span></p></div>
+              <div class="field-row"><span class="field-label">定位</span><p><b>the jobs picture that was largely overlooked</b><span>工作景象被忽视</span></p></div>
+              <p class="swap-note">同义替换：<b>neglect = overlook</b><span>忽视</span></p>
+            </div>
+            <div class="example-block">
+              <h5>例子 2</h5>
+              <div class="field-row"><span class="field-label">题干</span><p><b>What prompted the chancellor to develop his scheme?</b><span>什么促使他形成他的计划？</span></p></div>
+              <div class="field-row"><span class="field-label">定位</span><p><b>what motivated him</b><span>什么激励他的</span></p></div>
+              <p class="swap-note">同义替换：<b>prompt = motivate</b><span>促使 / 激励</span></p>
+            </div>
+          </section>
+        `,
+        easyPronoun: `
+          <section class="lesson-section">
+            <h4>代词</h4>
+            <div class="example-block">
+              <h5>例子</h5>
+              <div class="field-row"><span class="field-label">题干</span><p><b>What prompted the chancellor to develop his scheme?</b><span>什么促使财政大臣形成他的计划？</span></p></div>
+              <div class="field-row"><span class="field-label">定位</span><p><b>what motivated him</b><span>什么激励他的</span></p></div>
+              <p class="swap-note">代词替换：<b>the chancellor = him</b></p>
+            </div>
+          </section>
+        `,
+        mediumView: `
+          <section class="lesson-section">
+            <h4>观点句型（5 大观点句在“六大题型”）</h4>
+            <div class="example-block">
+              <h5>例子</h5>
+              <div class="field-row"><span class="field-label">题干</span><p><b>Mies held that elegance of architectural design ____</b><span>M 认为……</span></p></div>
+              <div class="field-row"><span class="field-label">定位</span><p><b>Elegance, he believed, did not derive from abundance.</b><span>他认为……</span></p></div>
+              <p class="swap-note">句型替换：<b>M held that... = he believed</b><span>插入语型观点</span></p>
+            </div>
+            <figure class="doc-figure">
+              <div class="doc-image-wrap"><img class="doc-image" src="./assets/step-02-five-viewpoints.png" alt="5大观点句" loading="lazy" /></div>
+            </figure>
+            <figure class="doc-figure">
+              <div class="doc-image-wrap"><img class="doc-image" src="./assets/step-02-viewpoint-words.png" alt="观点动词和观点名词对照表" loading="lazy" /></div>
+            </figure>
+          </section>
+        `,
+        mediumCause: `
+          <section class="lesson-section">
+            <h4>因果句型（5 大因果句在“六大题型”）</h4>
+            <div class="example-block">
+              <h5>例子</h5>
+              <div class="field-row"><span class="field-label">题干</span><p><b>A lot of students take up law as their profession due to _____.</b><span>很多学生把法律当作他们的职业，因为……</span></p></div>
+              <div class="field-row"><span class="field-label">选项</span><p><b>The best lawyers made skyscrapers-full of money, tempting ever more students to pile into law schools.</b><span>最好的律师赚了很多钱，吸引了更多学生扎堆进入法学院</span></p></div>
+              <p class="swap-note">句型替换：<b>原因状语 due to = 主干句 + doing 现在分词</b><span>结果状语</span></p>
+            </div>
+            <figure class="doc-figure">
+              <div class="doc-image-wrap"><img class="doc-image" src="./assets/step-02-five-causality.png" alt="5大因果句" loading="lazy" /></div>
+            </figure>
+          </section>
+        `,
+        mediumPassive: `
+          <section class="lesson-section">
+            <h4>主被动句</h4>
+            <div class="example-block">
+              <h5>题干定位句</h5>
+              <div class="field-row"><span class="field-label">题干</span><p><b>The author suggests that our perception of children’s psychological development was much influenced by_____.</b><span>我们的感知被……影响</span></p></div>
+              <div class="field-row"><span class="field-label">被动</span><p><b>our perception was influenced by...</b></p></div>
+              <div class="field-row"><span class="field-label">定位</span><p><b>I had not realized how profoundly marketing trends dictated our perception.</b></p></div>
+              <div class="field-row"><span class="field-label">主动</span><p><b>dictated our perception</b></p></div>
+              <p class="swap-note">同义替换：<b>influence = dictate</b><span>影响 / 决定</span></p>
+            </div>
+          </section>
+        `,
+        hardAbstract: `
+          <section class="lesson-section">
+            <h4>抽象具体</h4>
+            <div class="example-block">
+              <h5>例子</h5>
+              <div class="field-row"><span class="field-label">题干</span><p><b>The time needed in making decisions may ___</b><span>决策需要的时间可能……</span></p></div>
+              <div class="field-row"><span class="field-label">定位具体 1</span><p><b>if we are judging..., within milliseconds</b><span>毫秒</span></p></div>
+              <div class="field-row"><span class="field-label">定位具体 2</span><p><b>to tell whether someone is..., we need a minute</b><span>分钟</span></p></div>
+            </div>
+          </section>
+        `,
+        hardPositive: `
+          <section class="lesson-section">
+            <h4>肯定否定</h4>
+            <div class="example-block">
+              <h5>例子</h5>
+              <div class="field-row"><span class="field-label">题干</span><p><b>The author’s attitude toward Americans’ watching TV is...</b><span>看电视……</span></p></div>
+              <div class="field-row"><span class="field-label">定位</span><p><b>It seems most people would be better off if they could shorten their commutes to work, spend more time with friends and family and less of it watching television.</b><span>少看电视……</span></p></div>
+              <p class="swap-note">肯定否定替换：<b>少看电视好，看电视就是不好</b></p>
+            </div>
+          </section>
+        `,
+      };
+
+      const STEP_3_CONTENT = `
+        <section class="lesson-section read-sentence-section">
+          <h4>原因</h4>
+          <div class="reason-grid">
+            <article class="reason-card">
+              <span class="reason-index">01</span>
+              <div>
+                <h5>单词 / 长难句问题</h5>
+                <ul class="reason-list">
+                  <li><b>长难句</b><span>把握句子主干，去除修饰成分（长难句四步法）</span></li>
+                  <li><b>单词不会</b><span>急速复盘</span></li>
+                </ul>
+              </div>
+            </article>
+            <article class="reason-card">
+              <span class="reason-index">02</span>
+              <div>
+                <h5>句子结构 + 不熟悉话题</h5>
+                <p>把原话题，用生活类的话题替代。</p>
+              </div>
+            </article>
+          </div>
+        </section>
+      `;
+
+      const buildCorrectTransformChildren = () => [
+        {
+          id: "step-4-correct-easy",
+          title: "简单变形：词性 / 同义词 / 代词 / 原词",
+          note: "定位句到正确选项之间常见的是词性变化、同义词、代词和原词。",
+          tabsTitle: "三类简单变形",
+          tabs: [
+            {
+              id: "step-4-correct-easy-pos",
+              title: "① 词性变化",
+              tag: "例子",
+              html: STEP_2_CONTENT.easyPos,
+            },
+            {
+              id: "step-4-correct-easy-syn",
+              title: "② 同义词",
+              tag: "例子",
+              html: STEP_2_CONTENT.easySyn,
+            },
+            {
+              id: "step-4-correct-easy-pronoun",
+              title: "③ 代词",
+              tag: "例子",
+              html: STEP_2_CONTENT.easyPronoun,
+            },
+          ],
+        },
+        {
+          id: "step-4-correct-medium",
+          title: "中等变形：观点句 / 因果句 / 主被动句",
+          note: "定位句会变成观点句、因果句或主被动句，再对应正确选项。",
+          tabsTitle: "三类中等变形",
+          tabs: [
+            {
+              id: "step-4-correct-medium-view",
+              title: "一 观点句",
+              tag: "例子+图",
+              html: STEP_2_CONTENT.mediumView,
+            },
+            {
+              id: "step-4-correct-medium-cause",
+              title: "二 因果句",
+              tag: "例子+框架",
+              html: STEP_2_CONTENT.mediumCause,
+            },
+            {
+              id: "step-4-correct-medium-passive",
+              title: "三 主被动句",
+              tag: "题干定位句",
+              html: STEP_2_CONTENT.mediumPassive,
+            },
+          ],
+        },
+        {
+          id: "step-4-correct-hard",
+          title: "困难变形：抽象具体 / 肯定否定",
+          note: "定位句和正确选项会在抽象具体、肯定否定之间变化。",
+          tabsTitle: "两类困难变形",
+          tabs: [
+            {
+              id: "step-4-correct-hard-abstract",
+              title: "一 抽象具体",
+              tag: "例子",
+              html: STEP_2_CONTENT.hardAbstract,
+            },
+            {
+              id: "step-4-correct-hard-positive",
+              title: "二 肯定否定",
+              tag: "例子",
+              html: STEP_2_CONTENT.hardPositive,
+            },
+          ],
+        },
+      ];
+
+      const STEP_4_WRONG_CONTENT = {
+        location: `
+          <section class="lesson-section wrong-option-section">
+            <p class="wrong-definition">定位句上下句某个内容，出现在错误选项中。</p>
+            <div class="example-block">
+              <h5>原文 / 定位附近</h5>
+              <p class="source-text">IQ tests ask you to complete verbal and visual analogies, to envision paper after it has been folded and cut, and to deduce numerical sequences, among other similar tasks. So it is a bit confusing when vos Savant fields such queries from the average Joe (whose IQ is 100) as, What’s the difference between love and fondness? Or what is the nature of luck and coincidence? It’s not obvious how the capacity to visualize objects and to figure out numerical patterns suits one to answer questions that have eluded some of the best poets and philosophers.</p>
+            </div>
+            <div class="example-block">
+              <h5>题干</h5>
+              <p class="source-text"><b>Which of the following may be required in an intelligence test?</b></p>
+              <ul class="option-list">
+                <li>[A] Answering philosophical questions.</li>
+                <li>[B] Folding or cutting paper into different shapes.</li>
+                <li>[C] Telling the differences between certain concepts.</li>
+                <li>[D] Choosing words or graphs similar to the given ones.</li>
+              </ul>
+            </div>
+          </section>
+        `,
+        concept: `
+          <section class="lesson-section wrong-option-section">
+            <p class="wrong-definition">定位句“主谓宾表定状”某一成分被换掉，成为某个错误选项。</p>
+            <div class="example-block">
+              <h5>原文</h5>
+              <p class="source-text">She says that, unlike those for basketball, the length of military uniforms has not changed for some time.</p>
+            </div>
+            <div class="example-block">
+              <h5>题干与选项</h5>
+              <p class="source-text"><b>We learn from the last paragraph that in the near future ________.</b></p>
+              <ul class="option-list">
+                <li>[A] the garment industry will reconsider the uniform size</li>
+                <li>[B] the design of military uniforms will remain unchanged</li>
+                <li>[C] genetic testing will be employed in selecting sportsmen</li>
+                <li>[D] the existing data of human height will still be applicable</li>
+              </ul>
+            </div>
+            <div class="contrast-grid">
+              <div><span>定位句</span><b>the length of military uniforms</b><p>军队制服长度</p></div>
+              <div><span>错误选项</span><b>the design of military uniforms</b><p>军队制服设计</p></div>
+            </div>
+          </section>
+        `,
+        partial: `
+          <section class="lesson-section wrong-option-section">
+            <p class="wrong-definition">原文 = 具体 / 小词 / 下义词；选项 = 抽象 / 大词 / 上义词。</p>
+            <div class="example-block">
+              <h5>原文 / 定位附近</h5>
+              <p class="source-text">Many folks see silver linings to this slowdown. Potential home buyers would cheer for lower interest rates. Employers wouldn’t mind a little fewer bubbles in the job market. Many consumers seem to have been influenced by stock-market swings, which investors now view as a necessary ingredient to a sustained boom. Diners might see an upside, too. Getting a table at Manhattan’s hot new Alain Ducasse restaurant used to be impossible. Not anymore. For that, Greenspan &amp; Co. may still be worth toasting.</p>
+            </div>
+            <div class="example-block">
+              <h5>题干与选项</h5>
+              <p class="source-text"><b>Why can many people see “silver linings” to the economic slowdown?</b></p>
+              <ul class="option-list">
+                <li>[A] They would benefit in certain ways.</li>
+                <li>[B] The stock market shows signs of recovery.</li>
+                <li>[C] Such a slowdown usually precedes a boom.</li>
+                <li>[D] The purchasing power would be enhanced.</li>
+              </ul>
+            </div>
+            <div class="contrast-grid">
+              <div><span>定位句</span><b>Potential home buyers would cheer for lower interest rates.</b><p>潜在的购房者兴奋</p></div>
+              <div><span>错误选项</span><b>[D] The purchasing power would be enhanced.</b><p>购买力将会增强</p></div>
+            </div>
+          </section>
+        `,
+        subject: `
+          <section class="lesson-section wrong-option-section">
+            <p class="wrong-definition">原文客观信息，自己主观加工。</p>
+            <div class="example-block">
+              <h5>原文</h5>
+              <p class="source-text">In recent weeks the No.2 executives at Avon and American Express quit with the explanation that they were looking for a CEO post.</p>
+            </div>
+            <div class="example-block">
+              <h5>题干与选项</h5>
+              <p class="source-text"><b>According to Paragraph 2, senior executives’ quitting may be spurred by ________.</b></p>
+              <ul class="option-list">
+                <li>[A] their expectation of better financial status</li>
+                <li>[B] their need to reflect on their private life</li>
+                <li>[C] their strained relations with the boards</li>
+                <li>[D] their pursuit of new career goals</li>
+              </ul>
+            </div>
+            <div class="contrast-grid">
+              <div><span>定位句</span><b>they (No.2) were looking for a CEO post</b><p>二把手当 CEO 老大</p></div>
+              <div><span>客观推理</span><b>[D] their pursuit of new career goals</b><p>更高职位 / 新的职业目标</p></div>
+              <div><span>主观推理</span><b>[A] their expectation of better financial status</b><p>更好的经济状况</p></div>
+            </div>
+            <p class="swap-note"><b>二把手当老大 → 新的职业目标 → 赚更多钱</b></p>
+          </section>
+        `,
+        cause: `
+          <section class="lesson-section wrong-option-section">
+            <p class="wrong-definition">无因果，加因果；问原因，是结果。</p>
+            <div class="example-block">
+              <h5>题干与选项</h5>
+              <p class="source-text"><b>People nowadays can no longer achieve IQ scores as high as vos Savant’s because ________.</b></p>
+              <ul class="option-list">
+                <li>[A] the scores are obtained through different computational procedures.</li>
+                <li>[B] creativity rather than analytical skills is emphasized now.</li>
+                <li>[C] vos Savant’s case is an extreme one that will not repeat.</li>
+                <li>[D] the defining characteristic of IQ tests has changed.</li>
+              </ul>
+            </div>
+            <div class="contrast-grid">
+              <div><span>题干</span><b>人们如今不再能够获得像 S 这样高的分数了</b><p>问原因</p></div>
+              <div><span>错误选项</span><b>[C] vos Savant’s case is an extreme one that will not repeat.</b><p>S 的例子是一个不会重复的极端案例</p></div>
+            </div>
+          </section>
+        `,
+        opposite: `
+          <section class="lesson-section wrong-option-section">
+            <p class="wrong-definition">原文是肯定 / 否定，选项换成否定 / 肯定。</p>
+            <div class="example-block">
+              <h5>原文 / 定位附近</h5>
+              <p class="source-text">Stratford-on-Avon, as we all know, has only one industry -- William Shakespeare -- but there are two distinctly separate and increasingly hostile branches. There is the Royal Shakespeare Company (RSC), which presents superb productions of the plays at the Shakespeare Memorial Theatre on the Avon. And there are the townsfolk who largely live off the tourists who come, not to see the plays, but to look at Anne Hathaway’s Cottage, Shakespeare’s birthplace and the other sights.</p>
+            </div>
+            <div class="example-block">
+              <h5>题干与选项</h5>
+              <p class="source-text"><b>From the first two paragraphs, we learn that ________.</b></p>
+              <ul class="option-list">
+                <li>[A] the townsfolk deny the RSC’s contribution to the town’s revenue</li>
+                <li>[B] the actors of the RSC imitate Shakespeare on and off stage</li>
+                <li>[C] the two branches of the RSC are not on good terms</li>
+                <li>[D] the townsfolk earn little from tourism</li>
+              </ul>
+            </div>
+            <div class="contrast-grid">
+              <div><span>定位句</span><b>there are the townsfolk who largely live off the tourists</b><p>小镇居民很大程度以游客为生</p></div>
+              <div><span>错误选项</span><b>[D] the townsfolk earn little from tourism</b><p>小镇居民从旅游业赚的很少</p></div>
+            </div>
+          </section>
+        `,
+        none: `
+          <section class="lesson-section wrong-option-section">
+            <p class="wrong-definition">错误选项内容，原文没有任何体现。</p>
+          </section>
+        `,
+      };
+
+      const QUESTION_DETAIL_CONTENT = {
+        normal: `
+          <section class="lesson-section question-lesson">
+            <div class="question-focus">
+              <span>考点</span>
+              <strong>分析句子的能力</strong>
+            </div>
+            <article class="question-content-card">
+              <h4>1. 识别题干：灵活提取信息</h4>
+              <p>题干关键词：人名、地名、专有名词、数字、大写。</p>
+            </article>
+            <article class="question-content-card">
+              <h4>2. 回文做题：定位要变形</h4>
+              <div class="rule-grid">
+                <div>
+                  <span class="rule-index">01</span>
+                  <b>单词同义替换</b>
+                  <p>动词往往替换，名词往往不替换。</p>
+                </div>
+                <div>
+                  <span class="rule-index">02</span>
+                  <b>句型可以替换</b>
+                  <p>注意不同句型 / 表达同一个意思。</p>
+                </div>
+              </div>
+            </article>
+            <article class="question-content-card">
+              <h4>3. 做错原因</h4>
+              <div class="term-chip-row">
+                <span>题目看不懂</span>
+                <span>定位问题</span>
+                <span>句子读不懂</span>
+                <span>不会比对</span>
+              </div>
+            </article>
+          </section>
+        `,
+        cause: `
+          <section class="lesson-section question-lesson">
+            <div class="question-focus">
+              <span>考点</span>
+              <strong>1. 因果词　2. 因果句型　3. 多原因选最猛</strong>
+            </div>
+            <article class="question-content-card">
+              <h4>1. 识别题干：灵活提取信息</h4>
+              <div class="sub-rule-block">
+                <h5 class="tier-heading"><span>①</span>显性</h5>
+                <div class="cause-line"><b>原因</b><p>because / because of / since / for / as / due to / owing to / in that / reason 因为 / 由于</p></div>
+                <div class="cause-line"><b>结果</b><p>so 所以 / so...that 如此...以至于 / therefore 因为 / thus 因此 / hence 因此 / as a result 结果 / consequently 结果 / accordingly 结果 / consequence 结果</p></div>
+              </div>
+              <div class="sub-rule-block">
+                <h5 class="tier-heading"><span>②</span>隐性：题干出现以下 5 类因果动词</h5>
+                <div class="cause-patterns">
+                  <section>
+                    <span class="pattern-tag"><em>第一种</em>导致 / 造成</span>
+                    <strong>A X B（A 原因，B 结果）</strong>
+                    <p>Cause / lead to / result in / give rise to / bring about / contribute to / fuel 引起 / render 导致 / be responsible for / spur v. 刺激 / 引起</p>
+                    <p class="small-note">fuel n. 燃料；fuel-based vehicles；v. 点燃 / 引起 / 导致</p>
+                    <p class="small-note">be responsible for 为……负责</p>
+                    <div class="example-mini">
+                      <b>My diligence is responsible for my success.</b>
+                      <span>我的勤奋为我的成功负责。勤奋—造就了—我的成功</span>
+                    </div>
+                  </section>
+                  <section>
+                    <span class="pattern-tag"><em>第二种</em>源自于 / 由……引起</span>
+                    <strong>A X from B（A 结果，B 原因）</strong>
+                    <p>Come / result / stem / spring / originate / derive / initiate / arise / grow</p>
+                    <div class="example-mini">
+                      <b>My confidence comes from diligence.</b>
+                    </div>
+                  </section>
+                  <section>
+                    <span class="pattern-tag"><em>第三种</em>归因于</span>
+                    <strong>attribute A to B / A is attributed to B</strong>
+                    <p>主动：attribute A to B，把 A 归因于 B；被动：A is attributed to B，A 被归因于 B。（A 结果，B 原因）</p>
+                    <div class="example-mini">
+                      <b>I attribute my success to my diligence.</b>
+                      <b>My success is attributed to my diligence.</b>
+                    </div>
+                  </section>
+                  <section>
+                    <span class="pattern-tag"><em>第四种</em>考虑到 / 由于</span>
+                    <strong>given / on account of / in view of / thanks to / in light of / in terms of / after all</strong>
+                    <ul class="compact-example-list">
+                      <li><b>Given the heavy rain last night, the outdoor concert was cancelled.</b><span>鉴于昨晚的大雨，室外音乐会取消了。</span></li>
+                      <li><b>The flight was delayed on account of technical problems.</b><span>由于技术问题，航班延误了。</span></li>
+                      <li><b>In view of his excellent performance, he was promoted to manager.</b><span>考虑到他的出色表现，他被提升为经理。</span></li>
+                      <li><b>Thanks to modern technology, we can work more efficiently.</b><span>多亏了现代技术，我们能够更高效地工作。</span></li>
+                      <li><b>In light of the recent research findings, the policy was revised.</b><span>鉴于最近的研究发现，政策被修订了。</span></li>
+                    </ul>
+                  </section>
+                  <section>
+                    <span class="pattern-tag"><em>第五种</em>依靠</span>
+                    <strong>rely on / depend on / account on / on the ground that... 基于</strong>
+                    <div class="example-mini">
+                      <b>His success depends on his diligence.</b>
+                      <span>他的成功依靠的是他的勤奋。</span>
+                      <b>The plan was rejected on the ground that it was too expensive.</b>
+                      <span>该计划因太昂贵而被拒绝。</span>
+                    </div>
+                  </section>
+                </div>
+              </div>
+              <div class="sub-rule-block">
+                <h5 class="tier-heading"><span>③</span>逻辑上存在因果：时间先后</h5>
+                <div class="example-mini">
+                  <b>After an outside director’s surprise departure, the firm is likely to...</b>
+                  <span>前　后（前因，后果）</span>
+                  <span>定位句：1. 时间　2. 因果关系</span>
+                </div>
+              </div>
+            </article>
+            <article class="question-content-card">
+              <h4>2. 回文做题：定位要变形（因果句型）</h4>
+              <figure class="doc-figure">
+                <div class="doc-image-wrap">
+                  <img class="doc-image detail-doc-image scaled-detail-image" src="./assets/question-detail-five-causality.png" alt="5大因果句" loading="lazy" />
+                </div>
+              </figure>
+            </article>
+          </section>
+        `,
+        view: `
+          <section class="lesson-section question-lesson">
+            <div class="question-focus">
+              <span>考点 1</span>
+              <strong>观点句型找错：观点句 or 非观点句</strong>
+            </div>
+            <div class="question-focus">
+              <span>考点 2</span>
+              <strong>谁的观点找错：他人观点 or 作者观点</strong>
+            </div>
+            <article class="question-content-card">
+              <h4>1. 识别题干：灵活提取信息</h4>
+              <div class="rule-grid">
+                <div>
+                  <span class="rule-index">01</span>
+                  <b>人（作者 / 其他人）+ 动词 that 宾从</b>
+                  <p>The authors of Race Against the Machine argue that _____.</p>
+                </div>
+                <div>
+                  <span class="rule-index">02</span>
+                  <b>人（作者 / 其他人）+ 动词 that 宾从（其他细节）</b>
+                  <p>Epley found that people with higher self-esteem tended to _____.</p>
+                </div>
+                <div>
+                  <span class="rule-index">03</span>
+                  <b>According to 人，主干句</b>
+                  <p>According to Nancy Koehn, office language has become ____.</p>
+                </div>
+              </div>
+              <div class="word-bank-block">
+                <h5>观点词（动词）= sb X that 宾语从句</h5>
+                <p>say / believe / think / suspect / assume / claim / insist / assert / affirm / allege / hold / suggest / contend / argue / maintain / declare / advocate / perceive / acknowledge</p>
+                <p class="small-note">人 + 动词 + 宾从</p>
+              </div>
+              <div class="word-bank-block">
+                <h5>观点词（名词）= my X is that... / sb’s X</h5>
+                <p>Assertion / argument / contention / suspicion / belief / thought / assumption / perception</p>
+              </div>
+            </article>
+            <article class="question-content-card">
+              <h4>2. 回文做题：定位要变形（人 + 观点句型）</h4>
+              <div class="sub-rule-block">
+                <h5 class="tier-heading"><span>①</span>如何寻找其他人观点（简单）</h5>
+                <figure class="doc-figure">
+                  <div class="doc-image-wrap">
+                    <img class="doc-image detail-doc-image scaled-detail-image" src="./assets/question-detail-five-viewpoints.png" alt="5大观点句" loading="lazy" />
+                  </div>
+                </figure>
+              </div>
+              <div class="sub-rule-block">
+                <h5 class="tier-heading"><span>②</span>如何寻找作者观点（难）</h5>
+                <div class="rule-grid">
+                  <div>
+                    <span class="rule-index">01</span>
+                    <b>主语是 “I”</b>
+                    <p>文章几乎不用第一人称。</p>
+                  </div>
+                  <div>
+                    <span class="rule-index">02</span>
+                    <b>无人认领的观点就是作者观点</b>
+                  </div>
+                  <div>
+                    <span class="rule-index">03</span>
+                    <b>他人观点和作者观点关系</b>
+                    <p>他人观点和作者观点一致（支持他人）；他人观点和作者观点相反（反驳他人）。</p>
+                  </div>
+                </div>
+                <div class="attention-box">
+                  <h5>重点关注以下地方</h5>
+                  <div class="term-chip-row">
+                    <span>转折处 but / however / instead</span>
+                    <span>否定句 not / fail to / never / no longer</span>
+                    <span>问号句 ?????</span>
+                    <span>情态动词 should / may</span>
+                    <span>感情色彩 positive / happy / optimistic</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </section>
+        `,
+        example: `
+          <section class="lesson-section question-lesson question-example-section">
+            <div class="question-focus">
+              <span>核心逻辑</span>
+              <strong>提出 / 引用 / 提到 / 使用例子，是为了证明观点。</strong>
+            </div>
+            <div class="attention-box">
+              <h5>做题抓手</h5>
+              <div class="logic-arrow">
+                <span>细节</span>
+                <i>→</i>
+                <span>观点</span>
+              </div>
+            </div>
+            <article class="question-content-card">
+              <h4>1. 定义</h4>
+              <p>提出 / 引用 / 提到 / 使用——例子——证明——观点。</p>
+            </article>
+            <article class="question-content-card">
+              <h4>2. 分类</h4>
+              <div class="rule-grid">
+                <div>
+                  <span class="rule-index">01</span>
+                  <b>抛砖引玉</b>
+                  <p>开篇举例。</p>
+                </div>
+                <div>
+                  <span class="rule-index">02</span>
+                  <b>论点论据</b>
+                  <p>文中举例。</p>
+                </div>
+              </div>
+            </article>
+            <article class="question-content-card">
+              <h4>3. 识别题干：灵活提取信息</h4>
+              <div class="sub-rule-block">
+                <h5 class="tier-heading"><span>①</span>动作词</h5>
+                <div class="term-chip-row">
+                  <span>cite / quote 引用</span>
+                  <span>mention / refer to / bring up 提到</span>
+                  <span>introduce 引入</span>
+                  <span>use 使用</span>
+                </div>
+              </div>
+              <div class="sub-rule-block">
+                <h5 class="tier-heading"><span>②</span>例子词</h5>
+                <div class="term-chip-row">
+                  <span>example</span>
+                  <span>case</span>
+                  <span>story</span>
+                </div>
+              </div>
+              <div class="sub-rule-block">
+                <h5 class="tier-heading"><span>③</span>证明词</h5>
+                <div class="term-chip-row">
+                  <span>prove</span>
+                  <span>demonstrate</span>
+                  <span>illustrate</span>
+                </div>
+              </div>
+            </article>
+            <article class="question-content-card">
+              <h4>4. 回文做题：定位要走位</h4>
+              <div class="rule-grid">
+                <div>
+                  <span class="rule-index">01</span>
+                  <b>例子出现在开篇位置</b>
+                  <p>观点在例子下 1 句，可跨段；例子可能是 1 句，也可能是 2 句。</p>
+                </div>
+                <div>
+                  <span class="rule-index">02</span>
+                  <b>例子出现在文中位置</b>
+                  <p>观点在例子上 1 句。</p>
+                </div>
+              </div>
+            </article>
+            <article class="question-content-card">
+              <h4>5. 错误选项特征</h4>
+              <div class="rule-grid">
+                <div>
+                  <span class="rule-index">01</span>
+                  <b>例子本身</b>
+                  <p>选项来自例子本身那句话 / 那 2 句话的内容。</p>
+                </div>
+                <div>
+                  <span class="rule-index">02</span>
+                  <b>过度共情</b>
+                  <p>对于例子进行自我过度推理。</p>
+                </div>
+              </div>
+            </article>
+            <article class="question-content-card">
+              <h4>6. 中文例子</h4>
+              <div class="example-block">
+                <h5>原文</h5>
+                <p class="source-text">八哥真的想让学生快乐。上课的时候，学生学累了，八哥会假哭，会人造喷泉，会胡言乱语；课间休息的时候，八哥还会倒立；考前压力大的时候，八哥还会穿上女装和洛丽塔。</p>
+              </div>
+              <div class="example-block">
+                <h5>提问</h5>
+                <p class="source-text">文中提到倒立是为了什么？</p>
+                <ul class="option-list example-option-list">
+                  <li class="trap-option">A. 八哥喜欢洛丽塔 <span>例子本身 / 主观推理 / 过度推理</span></li>
+                  <li class="trap-option">B. 八哥喜欢锻炼身体 <span>倒立 / 主观推理 / 锻炼身体</span></li>
+                  <li class="correct-option">C. 八哥想让学生快乐</li>
+                  <li class="trap-option">D. 八哥会人造喷泉 <span>例子本身</span></li>
+                </ul>
+              </div>
+            </article>
+            <article class="question-content-card">
+              <h4>7. 真题例子：2008 Text4</h4>
+              <div class="example-block">
+                <h5>原文</h5>
+                <p class="source-text">In 1784, five years before he became president of the United States, George Washington, 52, was nearly toothless. So he hired a dentist to transplant nine teeth into his jaw - having extracted them from the mouths of his slaves.</p>
+                <p class="source-text">That’s a far different image from the cherry-tree-chopping George most people remember from their history books.</p>
+              </div>
+              <div class="example-block">
+                <h5>题干与选项</h5>
+                <p class="source-text"><b>36. George Washington’s dental surgery is mentioned to______</b></p>
+                <ul class="option-list example-option-list">
+                  <li class="trap-option">[A] show the primitive medical practice in the past.</li>
+                  <li class="trap-option">[B] demonstrate the cruelty of slavery in his days. <span>表明了奴隶制残忍：9 个牙齿 / 主观 / 残忍</span></li>
+                  <li class="trap-option">[C] stress the role of slaves in the U.S. history.</li>
+                  <li class="correct-option">[D] reveal some unknown aspect of his life.</li>
+                </ul>
+              </div>
+              <div class="example-mini">
+                <b>走位结果</b>
+                <span>例子之后一句：That’s a far different image... 对应 “reveal some unknown aspect of his life”。</span>
+              </div>
+            </article>
+          </section>
+        `,
+        attitude: `
+          <section class="lesson-section question-lesson question-attitude-section">
+            <div class="question-focus">
+              <span>核心抓手</span>
+              <strong>态度题先抓“谁对谁态度”，也就是主体 + 对象。</strong>
+            </div>
+            <article class="question-content-card">
+              <h4>1. 识别题干：灵活提取信息</h4>
+              <div class="sub-rule-block">
+                <h5 class="tier-heading"><span>①</span>题干信号</h5>
+                <p>题干出现 the author / attitude / the author feels / in the author’s opinion。</p>
+                <div class="example-mini">
+                  <b>The author’s attitude toward X is...</b>
+                  <span>谁对谁态度 = 主体 + 对象</span>
+                </div>
+              </div>
+              <div class="sub-rule-block">
+                <h5 class="tier-heading"><span>②</span>选项信号</h5>
+                <p>四个表示态度的形容词和名词。</p>
+              </div>
+            </article>
+            <article class="question-content-card">
+              <h4>2. 分类</h4>
+              <div class="rule-grid">
+                <div>
+                  <span class="rule-index">01</span>
+                  <b>局部态度题</b>
+                  <p>围绕题干主体和对象，在定位句周围找情感色彩。</p>
+                </div>
+                <div>
+                  <span class="rule-index">02</span>
+                  <b>全文态度题</b>
+                  <p>看文章中心思想，类似主旨题。</p>
+                </div>
+              </div>
+            </article>
+            <article class="question-content-card">
+              <h4>3. 回文做题：定位要“情感”</h4>
+              <div class="rule-grid">
+                <div>
+                  <span class="rule-index">01</span>
+                  <b>排除极端态度词</b>
+                  <p>先排除不可能的极端态度。</p>
+                </div>
+                <div>
+                  <span class="rule-index">02</span>
+                  <b>寻找作者 / 他人态度</b>
+                  <p>在“主体 + 对象”定位句周围，寻找情感色彩内容。</p>
+                </div>
+              </div>
+              <div class="attention-box">
+                <h5>重点找这 5 类情感信号</h5>
+                <div class="term-chip-row">
+                  <span>转折词 but / however / yet</span>
+                  <span>情态动词 should / must / be supposed to / ought to：怀疑</span>
+                  <span>情态动词 could / can / be able to：肯定</span>
+                  <span>否定句 not / fail to / never</span>
+                  <span>符号 ? 疑问</span>
+                  <span>情感色彩词：支持 / 反对 / 中立</span>
+                </div>
+              </div>
+            </article>
+            <article class="question-content-card">
+              <h4>4. 态度词汇总</h4>
+              <div class="attitude-vocab-grid">
+                <section class="attitude-vocab-card positive">
+                  <span class="pattern-tag"><em>第 1 类</em>正向：支持 / 肯定</span>
+                  <p>Supportive 支持的 / approval 赞同的 / appreciative 欣赏的 / consent 同意 / satisfied 满意 / agree 同意</p>
+                </section>
+                <section class="attitude-vocab-card negative">
+                  <span class="pattern-tag"><em>第 2 类</em>负向：反对 / 否定</span>
+                  <p>Resent 厌恶、反感 / disapproval 不赞同 / opposition 反对 / objection 反对 / doubt 怀疑 / skeptical、suspicious 怀疑 / suspicion = skepticism 怀疑</p>
+                </section>
+                <section class="attitude-vocab-card neutral">
+                  <span class="pattern-tag"><em>第 3 类</em>中立：客观</span>
+                  <p>Objective 客观的 / impartial 不偏不倚的 / detached = neutral 中立的</p>
+                </section>
+                <section class="attitude-vocab-card extreme">
+                  <span class="pattern-tag"><em>第 4 类</em>错误 / 极端词</span>
+                  <p>Indifferent 漠不关心的 / unconcerned、uninterested 不关心、无兴趣的 / confused = puzzled 困惑的 / contempt 鄙视 / prejudiced = biased 有偏见的 / subjective 主观的 / scorn 轻蔑、鄙视 / ambiguous 模糊的</p>
+                </section>
+              </div>
+            </article>
+          </section>
+        `,
+        inference: `
+          <section class="lesson-section question-lesson question-inference-section">
+            <div class="question-focus">
+              <span>核心抓手</span>
+              <strong>推理题分为细节、段落、全文；定位时要更“费事”。</strong>
+            </div>
+            <article class="question-content-card">
+              <h4>1. 题干识别：提取信息要灵活</h4>
+              <p>题干出现“推理”单词。</p>
+              <div class="term-chip-row">
+                <span>infer</span>
+                <span>conclude</span>
+                <span>deduce</span>
+                <span>learn from</span>
+                <span>suggest</span>
+                <span>imply</span>
+              </div>
+            </article>
+            <article class="question-content-card">
+              <h4>2. 回文做题：定位要“费事”</h4>
+              <div class="sub-rule-block">
+                <h5 class="tier-heading"><span>①</span>细节 + 推理</h5>
+                <p>考察细节句子的本质意思。题干有定位词，可以定位到 1 / 2 句。</p>
+                <div class="example-mini">
+                  <b>We can learn from paragraph 2 that X...</b>
+                </div>
+              </div>
+              <div class="sub-rule-block">
+                <h5 class="tier-heading"><span>②</span>段落 + 推理</h5>
+                <p>关注逻辑重要地方 / 段落概括。回文定位 3 / 4 句，对照 4 个选项。</p>
+                <div class="example-mini">
+                  <b>It can be inferred from paragraph 3 that...</b>
+                </div>
+              </div>
+              <div class="sub-rule-block">
+                <h5 class="tier-heading"><span>③</span>全文 + 推理</h5>
+                <p>回文定位 3 / 4 句，同时用主旨辅助判断。</p>
+                <div class="example-mini">
+                  <b>Which of the following is true?</b>
+                  <b>What can be inferred from the text?</b>
+                </div>
+              </div>
+            </article>
+            <article class="question-content-card">
+              <h4>3. 逻辑关系词汇总</h4>
+              <div class="logic-word-grid">
+                <section>
+                  <h5 class="tier-heading"><span>①</span>对立关系</h5>
+                  <div class="compact-example-list">
+                    <li><b>转折</b><span>however / but / yet / nevertheless</span></li>
+                    <li><b>让步</b><span>although / though / even though / even if / much as = as 虽然、尽管 / while 句首 / whereas</span></li>
+                    <li><b>其他</b><span>against 反对 / instead of 而不是 / rather than 而不是 / ignoring 忽略 / on the contrary 相反 / by contrast 相反的</span></li>
+                  </div>
+                </section>
+                <section>
+                  <h5 class="tier-heading"><span>②</span>递进关系</h5>
+                  <p>indeed 确实 / even 甚至 / above all 最重要的是 / moreover 此外、而且 / also 也 / likewise 同样地、而且</p>
+                </section>
+                <section>
+                  <h5 class="tier-heading"><span>③</span>并列关系</h5>
+                  <p>and / as well as / while 句中 / or / meanwhile / similarly 类似地 / likewise 同样地 / simultaneously 同时地</p>
+                </section>
+                <section>
+                  <h5 class="tier-heading"><span>④</span>因果关系</h5>
+                  <div class="compact-example-list">
+                    <li><b>表原因</b><span>because / in that / now that / since / as / for / as a result of / considering</span></li>
+                    <li><b>表结果</b><span>so that / as a result / consequently / therefore / hence / thus / so</span></li>
+                  </div>
+                </section>
+                <section>
+                  <h5 class="tier-heading"><span>⑤</span>总分关系</h5>
+                  <p>For example / for instance / such as</p>
+                </section>
+              </div>
+            </article>
+          </section>
+        `,
+        semantic: `
+          <section class="lesson-section question-lesson question-semantic-section">
+            <div class="question-focus">
+              <span>核心抓手</span>
+              <strong>语义题先判断引号内容能不能读懂；读不懂就看逻辑 + 感情色彩。</strong>
+            </div>
+            <article class="question-content-card">
+              <h4>1. 识别题干：提取信息要灵活</h4>
+              <div class="example-mini">
+                <b>By saying “猜测内容”, the author indicates / implies / means that...</b>
+              </div>
+              <div class="term-chip-row">
+                <span>单词</span>
+                <span>短语</span>
+                <span>句子</span>
+              </div>
+            </article>
+            <article class="question-content-card">
+              <h4>2. 回文做题：定位要“逻辑”</h4>
+              <div class="sub-rule-block">
+                <h5 class="tier-heading"><span>①</span>引号内容能读懂</h5>
+                <p>直接对比选择。</p>
+                <div class="example-block">
+                  <h5>2012 Text2 示例</h5>
+                  <p class="source-text"><b>28. By saying “Stratford cries poor traditionally” (Line 2-3, Paragraph 4), the author implies that ________. </b><span>哭穷</span></p>
+                  <ul class="option-list example-option-list">
+                    <li class="trap-option">[A] Stratford cannot afford the expansion projects</li>
+                    <li class="trap-option">[B] Stratford has long been in financial difficulties</li>
+                    <li class="correct-option">[C] the town is not really short of money</li>
+                    <li class="trap-option">[D] the townsfolk used to be poorly paid</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="sub-rule-block">
+                <h5 class="tier-heading"><span>②</span>引号内容读不懂</h5>
+                <p>需要看“逻辑 + 感情色彩”。</p>
+                <div class="logic-word-grid">
+                  <section>
+                    <h5 class="tier-heading"><span>①</span>顺承关系</h5>
+                    <div class="compact-example-list">
+                      <li><b>并列关系</b><span>并列连词 / 递进连词</span></li>
+                      <li><b>解释关系</b><span>定语 / 定语从句 / 同位语 / 同位语从句</span></li>
+                      <li><b>总分关系</b><span>举例 / 列举</span></li>
+                    </div>
+                  </section>
+                </div>
+              </div>
+            </article>
+          </section>
+        `,
+        mainIdea: `
+          <section class="lesson-section question-lesson question-main-idea-section">
+            <div class="question-focus">
+              <span>核心抓手</span>
+              <strong>主旨题定位要“抽象”，最后落到主题词 + 情感方向。</strong>
+            </div>
+            <article class="question-content-card">
+              <h4>1. 题干识别：提取信息要灵活</h4>
+              <div class="term-chip-row">
+                <span>Main ideas 主要观点</span>
+                <span>mainly about 主要关于</span>
+                <span>appropriate title 适合标题</span>
+                <span>summarize 总结</span>
+                <span>text 文章</span>
+                <span>subject 主题</span>
+                <span>primarily about 主要关于</span>
+                <span>main topic 主要话题</span>
+              </div>
+              <div class="example-mini">
+                <b>What is the author’s attitude toward the text?</b>
+              </div>
+            </article>
+            <article class="question-content-card">
+              <h4>2. 回文做题：定位要“抽象”</h4>
+              <div class="rule-grid">
+                <div>
+                  <span class="rule-index">01</span>
+                  <b>题干串线</b>
+                  <p>5 道题干 + 末题选项。</p>
+                </div>
+                <div>
+                  <span class="rule-index">02</span>
+                  <b>开篇方式</b>
+                  <p>开门见山、古今对比、抛砖引玉。</p>
+                </div>
+                <div>
+                  <span class="rule-index">03</span>
+                  <b>文中重复出现的主题词</b>
+                  <p>反复出现的核心名词、核心对象，要重点抓住。</p>
+                </div>
+                <div>
+                  <span class="rule-index">04</span>
+                  <b>全文串线</b>
+                  <p>把各段主线连起来，判断文章真正讨论的中心。</p>
+                </div>
+              </div>
+            </article>
+            <article class="question-content-card">
+              <h4>3. 最佳主题特征</h4>
+              <div class="logic-arrow">
+                <span>主题词</span>
+                <i>+</i>
+                <span>情感方向</span>
+              </div>
+            </article>
+            <article class="question-content-card">
+              <h4>4. 错误选项特征</h4>
+              <div class="term-chip-row">
+                <span>细节描述</span>
+                <span>以偏概全</span>
+              </div>
+            </article>
+          </section>
+        `,
+      };
+
+      const DATA = {
+        id: "root",
+        title: "阅读四步法理论",
+        note: "审题、定位、读句、比对四步目录。",
+        children: [
+          {
+            id: "step-1",
+            stepLabel: "（一）",
+            title: "审题：题干选项",
+            note: "点开后直接放解题福袋顺口溜图片，真题举例后续放在图片下方。",
+            hideContentHead: true,
+            imagePlaceholder: {
+              title: "解题时的福袋",
+              src: "./assets/step-01-jieti-fudai.png",
+              alt: "顺口溜：解题时的福袋",
+              note: "真题举例后续放在图片下方。",
+            },
+          },
+          {
+            id: "step-2",
+            stepLabel: "（二）",
+            title: "定位：定位句子",
+            note: "题干信息 → 三种变形 → 原文定位句。",
+            intro: {
+              label: "总论",
+              parts: [
+                { text: "题干信息" },
+                { text: "三种变形", emphasis: true },
+                { text: "原文定位句" },
+              ],
+            },
+            children: [
+              {
+                id: "step-2-easy",
+                title: "简单变形：词性 / 同义词 / 代词 / 原词",
+                note: "题干和定位句之间常见的是词性变化、同义词、代词和原词。",
+                tabsTitle: "三类简单变形",
+                tabs: [
+                  {
+                    id: "step-2-easy-pos",
+                    title: "① 词性变化",
+                    tag: "例子",
+                    html: STEP_2_CONTENT.easyPos,
+                  },
+                  {
+                    id: "step-2-easy-syn",
+                    title: "② 同义词",
+                    tag: "例子",
+                    html: STEP_2_CONTENT.easySyn,
+                  },
+                  {
+                    id: "step-2-easy-pronoun",
+                    title: "③ 代词",
+                    tag: "例子",
+                    html: STEP_2_CONTENT.easyPronoun,
+                  },
+                ],
+              },
+              {
+                id: "step-2-medium",
+                title: "中等变形：观点句 / 因果句 / 主被动句",
+                note: "题干信息会变成观点句、因果句或主被动句。",
+                tabsTitle: "三类中等变形",
+                tabs: [
+                  {
+                    id: "step-2-medium-view",
+                    title: "一 观点句",
+                    tag: "例子+图",
+                    html: STEP_2_CONTENT.mediumView,
+                  },
+                  {
+                    id: "step-2-medium-cause",
+                    title: "二 因果句",
+                    tag: "例子+框架",
+                    html: STEP_2_CONTENT.mediumCause,
+                  },
+                  {
+                    id: "step-2-medium-passive",
+                    title: "三 主被动句",
+                    tag: "题干定位句",
+                    html: STEP_2_CONTENT.mediumPassive,
+                  },
+                ],
+              },
+              {
+                id: "step-2-hard",
+                title: "困难变形：抽象具体 / 肯定否定",
+                note: "题干和定位句会在抽象具体、肯定否定之间变化。",
+                tabsTitle: "两类困难变形",
+                tabs: [
+                  {
+                    id: "step-2-hard-abstract",
+                    title: "一 抽象具体",
+                    tag: "例子",
+                    html: STEP_2_CONTENT.hardAbstract,
+                  },
+                  {
+                    id: "step-2-hard-positive",
+                    title: "二 肯定否定",
+                    tag: "例子",
+                    html: STEP_2_CONTENT.hardPositive,
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            id: "step-3",
+            stepLabel: "（三）",
+            title: "读句：读定位句",
+            note: "定位句读不懂时，先判断是单词、长难句，还是句子结构和话题不熟。",
+            hideContentHead: true,
+            htmlLabel: "第 3 步",
+            htmlTreeLabel: "原因",
+            html: STEP_3_CONTENT,
+          },
+          {
+            id: "step-4",
+            stepLabel: "（四）",
+            title: "比对：进行比对",
+            note: "先分正确选项、错误选项、选项之间三条线。",
+            children: [
+              {
+                id: "step-4-correct",
+                title: "定位句 → 变形 → 正确选项",
+                note: "定位句经过三种变形后，对应正确选项。",
+                intro: {
+                  label: "总论",
+                  parts: [
+                    { text: "定位句" },
+                    { text: "三种变形", emphasis: true },
+                    { text: "正确选项" },
+                  ],
+                },
+                children: buildCorrectTransformChildren(),
+              },
+              {
+                id: "step-4-wrong",
+                title: "定位句 → 变形 → 错误选项",
+                note: "错误选项类型按顺序列出，点开后直接看定义和例题。",
+                children: [
+                  {
+                    id: "step-4-wrong-location",
+                    title: "定位错误",
+                    note: "答非所问：定位句上下句某个内容出现在错误选项中。",
+                    htmlLabel: "错误类型 01",
+                    htmlTreeLabel: "定义+例题",
+                    html: STEP_4_WRONG_CONTENT.location,
+                  },
+                  {
+                    id: "step-4-wrong-concept",
+                    title: "偷换概念",
+                    note: "移花接木：定位句某一成分被换掉。",
+                    htmlLabel: "错误类型 02",
+                    htmlTreeLabel: "定义+例题",
+                    html: STEP_4_WRONG_CONTENT.concept,
+                  },
+                  {
+                    id: "step-4-wrong-partial",
+                    title: "以偏概全",
+                    note: "范围扩大：具体小词变成抽象大词。",
+                    htmlLabel: "错误类型 03",
+                    htmlTreeLabel: "定义+例题",
+                    html: STEP_4_WRONG_CONTENT.partial,
+                  },
+                  {
+                    id: "step-4-wrong-subject",
+                    title: "主客颠倒",
+                    note: "原文客观信息，被主观加工成错误选项。",
+                    htmlLabel: "错误类型 04",
+                    htmlTreeLabel: "定义+例题",
+                    html: STEP_4_WRONG_CONTENT.subject,
+                  },
+                  {
+                    id: "step-4-wrong-cause",
+                    title: "因果错乱",
+                    note: "无因果加因果，或问原因却给结果。",
+                    htmlLabel: "错误类型 05",
+                    htmlTreeLabel: "定义+例题",
+                    html: STEP_4_WRONG_CONTENT.cause,
+                  },
+                  {
+                    id: "step-4-wrong-opposite",
+                    title: "正反混淆",
+                    note: "原文肯定/否定，被选项换成反面意思。",
+                    htmlLabel: "错误类型 06",
+                    htmlTreeLabel: "定义+例题",
+                    html: STEP_4_WRONG_CONTENT.opposite,
+                  },
+                  {
+                    id: "step-4-wrong-none",
+                    title: "无中生有",
+                    note: "错误选项内容原文没有任何体现。",
+                    htmlLabel: "错误类型 07",
+                    htmlTreeLabel: "定义",
+                    html: STEP_4_WRONG_CONTENT.none,
+                  },
+                ],
+              },
+              {
+                id: "step-4-compare",
+                title: "选项之间比较：言差程客调情",
+                note: "用言、差、程、客、调、情六个维度比较选项。",
+                imagePlaceholder: {
+                  title: "言差程客调情",
+                  src: "./assets/step-04-compare-method.png",
+                  alt: "言差程客调情",
+                },
+              },
+            ],
+          },
+          {
+            id: "question-types",
+            variant: "question-types-launch",
+            hideIndex: true,
+            title: "六大题型",
+            note: "六大阅读题型目录框架，内容下一步逐项填入。",
+            children: [
+              {
+                id: "question-detail",
+                variant: "question-type-card",
+                title: "细节题",
+                note: "细节题先分为普通、因果、观点三类。",
+                children: [
+                  {
+                    id: "question-detail-normal",
+                    variant: "detail-type-card",
+                    title: "普通细节题",
+                    note: "后续放入普通细节题对应理论内容。",
+                    hideHtmlLabel: true,
+                    htmlLabel: "细节题 01",
+                    htmlTitle: "普通细节题",
+                    html: QUESTION_DETAIL_CONTENT.normal,
+                  },
+                  {
+                    id: "question-detail-cause",
+                    variant: "detail-type-card",
+                    title: "因果细节题",
+                    note: "后续放入因果细节题对应理论内容和 5 大因果句图片。",
+                    hideHtmlLabel: true,
+                    htmlLabel: "细节题 02",
+                    htmlTitle: "因果细节题",
+                    html: QUESTION_DETAIL_CONTENT.cause,
+                  },
+                  {
+                    id: "question-detail-view",
+                    variant: "detail-type-card",
+                    title: "观点细节题",
+                    note: "后续放入观点细节题对应理论内容和 5 大观点句图片。",
+                    hideHtmlLabel: true,
+                    htmlLabel: "细节题 03",
+                    htmlTitle: "观点细节题",
+                    html: QUESTION_DETAIL_CONTENT.view,
+                  },
+                ],
+              },
+              {
+                id: "question-example",
+                variant: "question-type-card",
+                title: "例证题",
+                note: "提出 / 引用 / 提到 / 使用例子，是为了证明观点。",
+                hideHtmlLabel: true,
+                htmlTitle: "例证题",
+                html: QUESTION_DETAIL_CONTENT.example,
+              },
+              {
+                id: "question-attitude",
+                variant: "question-type-card",
+                title: "态度题",
+                note: "谁对谁态度 = 主体 + 对象，回文找情感色彩。",
+                hideHtmlLabel: true,
+                htmlTitle: "态度题",
+                html: QUESTION_DETAIL_CONTENT.attitude,
+              },
+              {
+                id: "question-inference",
+                variant: "question-type-card",
+                title: "推理题",
+                note: "细节、段落、全文三类推理，定位要多看逻辑。",
+                hideHtmlLabel: true,
+                htmlTitle: "推理题",
+                html: QUESTION_DETAIL_CONTENT.inference,
+              },
+              {
+                id: "question-semantic",
+                variant: "question-type-card",
+                title: "语义题",
+                note: "引号内容能读懂就直接对比，读不懂就看逻辑和感情色彩。",
+                hideHtmlLabel: true,
+                htmlTitle: "语义题",
+                html: QUESTION_DETAIL_CONTENT.semantic,
+              },
+              {
+                id: "question-main-idea",
+                variant: "question-type-card",
+                title: "主旨题",
+                note: "定位要抽象，最佳主题是主题词 + 情感方向。",
+                hideHtmlLabel: true,
+                htmlTitle: "主旨题",
+                html: QUESTION_DETAIL_CONTENT.mainIdea,
+              },
+            ],
+          },
+        ],
+      };
+
+      const FRAMEWORK_NODE = {
+        id: "framework-map",
+        title: "四步法思维框架图",
+        note: "四步主线放大分层展示。",
+        hideContentHead: true,
+        frameworkMap: true,
+      };
+
+      const byId = new Map();
+      const parentOf = new Map();
+
+      function walk(node, parent = null) {
+        byId.set(node.id, node);
+        if (parent) parentOf.set(node.id, parent);
+        (node.children || []).forEach((child) => walk(child, node));
+      }
+
+      function getPath(node) {
+        const path = [node];
+        let current = node;
+        while (parentOf.has(current.id)) {
+          current = parentOf.get(current.id);
+          path.unshift(current);
+        }
+        return path;
+      }
+
+      function go(id) {
+        window.location.hash = id === "root" ? "" : id;
+        render();
+      }
+
+      function displayTitle(node) {
+        return node.stepLabel ? `${node.stepLabel}${node.title}` : node.title;
+      }
+
+      function renderCrumbs(path) {
+        const crumbs = document.getElementById("crumbs");
+        crumbs.innerHTML = "";
+        crumbs.hidden = true;
+        path.forEach((item, index) => {
+          const button = document.createElement("button");
+          button.type = "button";
+          button.textContent = index === 0 ? "03 阅读四步法理论" : displayTitle(item);
+          button.addEventListener("click", () => go(item.id));
+          crumbs.appendChild(button);
+          if (index < path.length - 1) {
+            const slash = document.createElement("span");
+            slash.textContent = "/";
+            crumbs.appendChild(slash);
+          }
+        });
+      }
+
+      function renderIntro(node) {
+        const intro = document.getElementById("introPanel");
+        intro.innerHTML = "";
+        intro.hidden = !node.intro;
+        if (!node.intro) return;
+
+        const label = document.createElement("span");
+        label.className = "flow-label";
+        label.textContent = node.intro.label || "总论";
+        const text = document.createElement("strong");
+        if (node.intro.parts?.length) {
+          text.className = "flow-line";
+          node.intro.parts.forEach((part, index) => {
+            const segment = document.createElement("span");
+            segment.textContent = part.text;
+            if (part.emphasis) segment.className = "flow-emphasis";
+            text.appendChild(segment);
+            if (index < node.intro.parts.length - 1) {
+              const arrow = document.createElement("i");
+              arrow.textContent = "→";
+              text.appendChild(arrow);
+            }
+          });
+        } else {
+          text.textContent = node.intro.text;
+        }
+        intro.append(label, text);
+      }
+
+      function renderSamePage(node) {
+        const panel = document.getElementById("samePagePanel");
+        panel.innerHTML = "";
+        panel.hidden = !(node.tabs?.length || node.rows?.length || node.html || node.placeholder || node.imagePlaceholder);
+        if (panel.hidden) return;
+
+        if (node.imagePlaceholder) {
+          const imageBox = document.createElement("div");
+          imageBox.className = "image-placeholder";
+          if (node.imagePlaceholder.src) {
+            imageBox.classList.add("has-image");
+            const imageWrap = document.createElement("div");
+            imageWrap.className = "doc-image-wrap";
+            const image = document.createElement("img");
+            image.className = "doc-image";
+            image.src = node.imagePlaceholder.src;
+            image.alt = node.imagePlaceholder.alt || node.imagePlaceholder.title || "文档截图";
+            image.loading = "lazy";
+            imageWrap.appendChild(image);
+            imageBox.appendChild(imageWrap);
+          } else {
+            const badge = document.createElement("span");
+            badge.className = "level-label";
+            badge.textContent = "图片位";
+            const title = document.createElement("strong");
+            title.textContent = node.imagePlaceholder.title;
+            const frame = document.createElement("div");
+            frame.className = "mock-image-frame";
+            frame.textContent = "后续放文档原图截图";
+            imageBox.append(badge, title, frame);
+          }
+          const note = document.createElement("p");
+          note.textContent = node.imagePlaceholder.note;
+          if (node.imagePlaceholder.note) imageBox.appendChild(note);
+          panel.appendChild(imageBox);
+          return;
+        }
+
+        if (node.html) {
+          const body = document.createElement("div");
+          body.className = "same-page-body has-rich-content";
+          const isWrongType = node.id?.startsWith("step-4-wrong-");
+          const badge = document.createElement("span");
+          badge.className = "level-label";
+          badge.textContent = node.htmlLabel || "正文";
+          const title = document.createElement("strong");
+          title.textContent = node.htmlTitle || node.title;
+          if (isWrongType) {
+            body.classList.add("wrong-type-body");
+            const titleRow = document.createElement("div");
+            titleRow.className = "wrong-type-title";
+            title.className = "wrong-type-name";
+            titleRow.append(badge, title);
+            body.appendChild(titleRow);
+          } else {
+            if (node.hideHtmlLabel) {
+              body.append(title);
+            } else {
+              body.append(badge, title);
+            }
+          }
+          const content = document.createElement("div");
+          content.className = "lesson-content";
+          content.innerHTML = node.html;
+          body.appendChild(content);
+          panel.appendChild(body);
+          return;
+        }
+
+        if (node.tabs?.length) {
+          const switcher = document.createElement("div");
+          switcher.className = "same-page-tabs";
+          const body = document.createElement("div");
+          body.className = "same-page-body";
+
+          const setActive = (activeIndex) => {
+            switcher.querySelectorAll("button").forEach((button, index) => {
+              button.classList.toggle("active", index === activeIndex);
+            });
+            const tab = node.tabs[activeIndex];
+            body.innerHTML = "";
+            body.classList.toggle("has-rich-content", Boolean(tab.html));
+            const badge = document.createElement("span");
+            badge.className = "level-label";
+            badge.textContent = tab.tag || "内容位";
+            const title = document.createElement("strong");
+            title.textContent = tab.title;
+            body.append(badge, title);
+            if (tab.html) {
+              const content = document.createElement("div");
+              content.className = "lesson-content";
+              content.innerHTML = tab.html;
+              body.appendChild(content);
+            } else {
+              const note = document.createElement("p");
+              note.textContent = `${tab.note || "后续补入对应内容。"} 这一项在当前页面内切换，不再进入子目录。`;
+              body.appendChild(note);
+            }
+          };
+
+          node.tabs.forEach((tab, index) => {
+            const button = document.createElement("button");
+            button.type = "button";
+            button.textContent = tab.title;
+            button.addEventListener("click", () => setActive(index));
+            switcher.appendChild(button);
+          });
+
+          panel.append(switcher, body);
+          setActive(0);
+          return;
+        }
+
+        if (node.rows?.length) {
+          const rows = document.createElement("div");
+          rows.className = "same-page-rows";
+          node.rows.forEach((row) => {
+            const block = document.createElement("div");
+            block.className = "same-page-row";
+            const title = document.createElement("strong");
+            title.textContent = row.title;
+            const chips = document.createElement("div");
+            chips.className = "chip-row";
+            row.items.forEach((item) => {
+              const chip = document.createElement("span");
+              chip.textContent = item;
+              chips.appendChild(chip);
+            });
+            block.append(title, chips);
+            rows.appendChild(block);
+          });
+          panel.appendChild(rows);
+          return;
+        }
+
+        const placeholder = document.createElement("div");
+        placeholder.className = "same-page-body";
+        const title = document.createElement("strong");
+        title.textContent = node.placeholderTitle || "当前页直接放内容";
+        const note = document.createElement("p");
+        note.textContent = node.placeholder;
+        placeholder.append(title, note);
+        panel.appendChild(placeholder);
+      }
+
+      function renderChildren(node) {
+        const grid = document.getElementById("childGrid");
+        const emptyState = document.getElementById("emptyState");
+        const count = document.getElementById("childCount");
+        const children = node.children || [];
+        const samePageCount = node.tabs?.length || node.rows?.length || (node.html || node.placeholder || node.imagePlaceholder ? 1 : 0);
+
+        grid.innerHTML = "";
+        const visibleCount = node.id === "root" && children.length ? children.length + 1 : children.length;
+        count.textContent = children.length ? `${visibleCount} 项` : samePageCount ? `${samePageCount} 项` : "0 项";
+        emptyState.hidden = children.length > 0 || samePageCount > 0;
+        grid.hidden = children.length === 0;
+
+        children.forEach((child, index) => {
+          const card = document.createElement("a");
+          card.href = `#${child.id}`;
+          card.className = "entry theory-card";
+          if (child.variant) {
+            card.classList.add(child.variant);
+          }
+          if (children.length === 1 || child.title.length > 18) {
+            card.classList.add("wide");
+          }
+          card.addEventListener("click", (event) => {
+            event.preventDefault();
+            go(child.id);
+          });
+
+          const head = document.createElement("div");
+          head.className = "theory-card-head";
+          const strong = document.createElement("strong");
+          strong.textContent = child.title;
+          if (child.hideIndex) {
+            card.classList.add("no-card-index");
+            head.append(strong);
+          } else {
+            const number = document.createElement("span");
+            number.className = child.tag ? "card-tag" : "card-index";
+            number.textContent = child.tag || String(index + 1).padStart(2, "0");
+            head.append(number, strong);
+          }
+          const small = document.createElement("small");
+          small.textContent = child.note || (child.children ? "继续进入下一级目录。" : "内容待补。");
+
+          card.append(head, small);
+          grid.appendChild(card);
+        });
+
+        if (node.id === "root") {
+          const launcher = document.createElement("a");
+          launcher.href = `#${FRAMEWORK_NODE.id}`;
+          launcher.className = "framework-launch-card";
+          launcher.addEventListener("click", (event) => {
+            event.preventDefault();
+            go(FRAMEWORK_NODE.id);
+          });
+
+          const title = document.createElement("strong");
+          title.textContent = "四步法思维框架图";
+          const note = document.createElement("small");
+          note.textContent = "把四步目录展开成横向分层图。";
+          const arrow = document.createElement("i");
+          arrow.textContent = "→";
+
+          launcher.append(title, note, arrow);
+          grid.appendChild(launcher);
+          grid.hidden = false;
+        }
+      }
+
+      function renderFrameworkMap() {
+        const grid = document.getElementById("childGrid");
+        const emptyState = document.getElementById("emptyState");
+        const intro = document.getElementById("introPanel");
+        const count = document.getElementById("childCount");
+        const panel = document.getElementById("samePagePanel");
+
+        grid.innerHTML = "";
+        grid.hidden = true;
+        emptyState.hidden = true;
+        intro.innerHTML = "";
+        intro.hidden = true;
+        count.textContent = "1 项";
+        panel.hidden = false;
+        panel.innerHTML = `
+          <section class="framework-map-panel" aria-label="四步法思维框架图">
+            <div class="framework-map-head">
+              <strong>四步法思维框架图</strong>
+            </div>
+            <figure class="framework-image-figure">
+              <div class="framework-image-scroll">
+                <img class="framework-map-image" src="./assets/four-step-framework-map.png" alt="阅读四步法思维框架图" loading="lazy" />
+              </div>
+            </figure>
+          </section>
+        `;
+      }
+
+      function render() {
+        const id = window.location.hash.replace("#", "") || "root";
+        const node = byId.get(id) || DATA;
+        const path = getPath(node);
+        const isRoot = node.id === "root";
+        const contentHead = document.getElementById("contentHead");
+        contentHead.hidden = true;
+        const nodeTitle = document.getElementById("nodeTitle");
+        nodeTitle.textContent = displayTitle(node);
+        nodeTitle.hidden = !isRoot;
+        const nodeNote = document.getElementById("nodeNote");
+        nodeNote.textContent = node.note || "内容待补。";
+        nodeNote.hidden = true;
+        document.getElementById("nodeLevel").textContent = path.length === 1 ? "顶层目录" : `第 ${path.length} 层`;
+        const levelTitleText = node.children?.length
+          ? "下一级目录"
+          : node.tabs?.length
+            ? node.tabsTitle || "内容"
+            : node.rows?.length
+              ? "同页结构"
+              : node.html
+                ? "当前内容"
+                : node.imagePlaceholder
+                  ? node.imagePlaceholder.src
+                    ? ""
+                    : "图片占位"
+                  : "内容占位";
+        const levelTitle = document.getElementById("levelTitle");
+        levelTitle.textContent = levelTitleText;
+        levelTitle.hidden = !levelTitleText;
+        renderCrumbs(path);
+        if (node.frameworkMap) {
+          renderFrameworkMap();
+          return;
+        }
+        renderIntro(node);
+        renderChildren(node);
+        renderSamePage(node);
+      }
+
+      walk(DATA);
+      byId.set(FRAMEWORK_NODE.id, FRAMEWORK_NODE);
+      parentOf.set(FRAMEWORK_NODE.id, DATA);
+      render();
+      window.addEventListener("hashchange", render);
+    </script>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

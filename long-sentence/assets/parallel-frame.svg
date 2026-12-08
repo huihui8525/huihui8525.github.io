@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 640" role="img" aria-labelledby="title desc">
+  <title id="title">第二步找并列框架图</title>
+  <desc id="desc">从并列连接词向前回推，判断 A 和 B 是句子、短语还是单词。</desc>
+  <rect width="1160" height="640" fill="#fffdf8"/>
+  <style>
+    .title{font:700 42px Arial,"PingFang SC","Microsoft YaHei",sans-serif;fill:#202124}
+    .label{font:700 28px Arial,"PingFang SC","Microsoft YaHei",sans-serif;fill:#202124}
+    .small{font:600 23px Arial,"PingFang SC","Microsoft YaHei",sans-serif;fill:#4c463f}
+    .red{fill:#a43a2f}.blue{fill:#245a91}.green{fill:#276b54}.gold{fill:#9a6a1c}
+    .box{fill:#fff;stroke:#ded2c2;stroke-width:4;rx:18}
+    .line{stroke:#6b6258;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .arrow{stroke:#a43a2f;stroke-width:5;fill:none;marker-end:url(#arrow)}
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#a43a2f"/>
+    </marker>
+  </defs>
+
+  <text class="title" x="56" y="70">第二步：找并列</text>
+  <text class="small" x="56" y="112">核心动作：看到并列连接词，先从后往前推，找到 A 和 B。</text>
+
+  <rect class="box" x="66" y="160" width="306" height="104"/>
+  <text class="label red" x="100" y="205">并列连接词</text>
+  <text class="small" x="100" y="242">and / but / or / yet</text>
+
+  <path class="line" d="M 374 212 H 462"/>
+  <rect class="box" x="462" y="146" width="260" height="132"/>
+  <text class="label blue" x="500" y="195">A + 连接词 + B</text>
+  <text class="small" x="500" y="234">A、B 成分相同</text>
+
+  <path class="arrow" d="M 592 286 V 348"/>
+  <rect class="box" x="92" y="366" width="280" height="154"/>
+  <text class="label green" x="124" y="414">大并列</text>
+  <text class="small" x="124" y="456">A 和 B 是完整句子</text>
+  <text class="small" x="124" y="492">处理：断句再分析</text>
+
+  <rect class="box" x="446" y="366" width="280" height="154"/>
+  <text class="label gold" x="478" y="414">小并列</text>
+  <text class="small" x="478" y="456">A 和 B 是词或短语</text>
+  <text class="small" x="478" y="492">处理：合并成分</text>
+
+  <rect class="box" x="800" y="366" width="280" height="154"/>
+  <text class="label red" x="832" y="414">特殊小并列</text>
+  <text class="small" x="832" y="456">not only ... but also</text>
+  <text class="small" x="832" y="492">either ... or / not ... but</text>
+
+  <path class="arrow" d="M 544 348 C 420 330 300 330 232 360"/>
+  <path class="arrow" d="M 592 348 V 360"/>
+  <path class="arrow" d="M 640 348 C 760 330 880 330 940 360"/>
+
+  <text class="small" x="56" y="586">口诀：先找连接词，再定 A/B；A/B 是句子就断句，A/B 是词短语就合并。</text>
+</svg>

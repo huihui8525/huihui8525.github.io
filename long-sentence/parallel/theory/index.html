@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head><!--bf-offline--><script>window.__BG="../../../../..";</script><script src="../../../../../_offline-data.js"></script><script src="../../../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>找并列：理论</title>
+    <link rel="stylesheet" href="../../../portal.css" />
+    <link rel="stylesheet" href="../../style.css" />
+  </head>
+  <body>
+    <main class="lesson-shell">
+      <a class="back" href="../index.html">返回找并列目录</a>
+
+      <section class="hero lesson-hero">
+        <span class="kicker">02 找并列</span>
+        <h1>理论</h1>
+        <p>并列结构分两层：词或成分之间的并列，以及完整句子之间的并列。判断时先看连接方式，再看前后是否同类。</p>
+      </section>
+
+      <section class="lesson-section support-section">
+        <div class="section-title">
+          <span>理论目录</span>
+          <h2>选择一个部分</h2>
+        </div>
+        <div class="toc-grid directory-grid vertical-directory">
+          <a href="./parts/index.html">
+            <span>01</span>
+            <strong>并列单词或成分的连接</strong>
+            <small>基础并列连接词、关联连接词，以及并列主语、谓语、宾语、表语、补语。</small>
+          </a>
+          <a href="./sentences/index.html">
+            <span>02</span>
+            <strong>并列句子的连接</strong>
+            <small>并列连词连接句子、过渡词连接句子、分号连接句子。</small>
+          </a>
+        </div>
+      </section>
+    </main>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

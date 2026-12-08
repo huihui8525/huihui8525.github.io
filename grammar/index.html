@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head><!--bf-offline--><script>window.__BG="../../..";</script><script src="../../../_offline-data.js"></script><script src="../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>语法长难句</title>
+    <link rel="stylesheet" href="../portal.css" />
+  </head>
+  <body>
+    <main>
+      <a class="back" href="../index.html">返回考研学习中心</a>
+      <section class="hero">
+        <span class="kicker">语法长难句</span>
+        <h1>语法长难句</h1>
+        <p>长难句四步法用于实战拆句，基础语法7大专题用于补底层语法。</p>
+      </section>
+
+      <section class="grid" aria-label="语法长难句入口">
+        <a class="entry" href="../long-sentence/index.html">
+          <span>01</span>
+          <strong>长难句四步法</strong>
+          <small>找主干、找并列、找从句、去修饰。</small>
+        </a>
+
+        <a class="entry" href="../long-sentence/basic-grammar/index.html">
+          <span>02</span>
+          <strong>基础语法7大专题</strong>
+          <small>五大基本句型、句子成分、时态、情态、语态、非谓语、特殊句型。</small>
+        </a>
+      </section>
+    </main>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

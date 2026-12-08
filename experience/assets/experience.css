@@ -1,0 +1,45 @@
+[hidden] { display: none !important; }
+.member-overlay { position:fixed; inset:0; z-index:10000; display:flex; align-items:center; justify-content:center; padding:20px; background:rgba(30,30,28,.38); backdrop-filter:blur(2px); }
+.member-panel { box-sizing:border-box; width:min(100%,340px); padding:28px 24px 22px; border:1px solid #ded5c5; border-radius:18px; background:#fffdf8; color:#3c4137; box-shadow:0 18px 60px rgba(26,29,20,.16); text-align:center; }
+.member-panel h2 { margin:0 0 12px; font:700 21px/1.4 system-ui,sans-serif; }
+.member-panel p { margin:0 0 23px; font:15px/1.7 system-ui,sans-serif; color:#68705e; }
+.member-panel button { width:100%; min-height:44px; border:0; border-radius:10px; background:#355c49; color:white; font:600 16px/1.4 system-ui,sans-serif; cursor:pointer; }
+.member-dialog-open { overflow:hidden; }
+[data-member-only],button { touch-action:manipulation; }
+.experience-intro { color:#66705e; font-size:15px; line-height:1.7; }
+.experience-row { text-decoration:none; display:flex; justify-content:space-between; align-items:center; }
+a.practice-item { text-decoration:none; color:inherit; }
+.question-zoom { display:block; width:100%; border:0; padding:0; background:transparent; cursor:zoom-in; }
+.question-zoom img { display:block; max-width:100%; height:auto; }
+.experience-image-overlay { position:fixed; inset:0; z-index:10000; background:rgba(20,23,18,.94); overflow:auto; padding:70px 16px 24px; display:flex; flex-direction:column; align-items:center; }
+.experience-image-overlay button { position:fixed; top:16px; right:18px; padding:10px 18px; border:0; border-radius:10px; background:white; color:#263829; font-size:16px; }
+.experience-image-overlay img { max-width:100%; height:auto; background:white; }
+#preview-audio { display:block; width:100%; margin:15px 0; }
+.experience-sentence { padding:20px 0; border-top:1px solid #e4e4e8; }
+.sentence-number { font-weight:700; color:#66509c; font-size:14px; margin-bottom:10px; }
+.experience-sentence .sentence-text { font-family:Georgia,"Times New Roman",serif; font-size:21px; line-height:1.8; margin:0 0 10px; overflow-wrap:anywhere; }
+.experience-sentence .sentence-zh { color:#697083; font-size:15px; line-height:1.8; }
+.experience-audio-actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:15px; }
+.experience-audio-actions button { min-height:44px; padding:10px 18px; border:1px solid #c5b6dd; border-radius:10px; background:#f4effb; color:#5c4083; font-weight:650; font-size:15px; cursor:pointer; }
+.experience-audio-actions button.is-playing { background:#65509a; color:white; border-color:#65509a; }
+.experience-audio-actions button:focus-visible, [data-member-only]:focus-visible { outline:3px solid #9a8c52; outline-offset:3px; }
+#preview-stop { margin:0; padding:8px 12px; }
+@media(max-width:380px) { .experience-sentence .sentence-text {font-size:19px;} .experience-audio-actions button {flex:1;padding:10px;} }
+.experience-labelled .experience-availability { display:inline-block !important; margin:0 0 0 3px !important; color:#55714d !important; font:600 12px/1.6 system-ui,sans-serif !important; white-space:nowrap; vertical-align:baseline; }
+.chart-entry-action.experience-labelled { flex-direction:column; white-space:normal; gap:1px; padding-left:4px; padding-right:4px; }
+.chart-entry-action.experience-labelled .experience-availability { display:block !important; margin:0 !important; }
+.consultation-card { margin:18px 0; padding:24px; border:1px solid #ded5c5; border-radius:18px; background:#fffdf8; color:#3c4137; }
+.consultation-card h2 { margin:0 0 16px; font-size:20px; line-height:1.5; }
+.consultation-card h3 { margin:24px 0 12px; font-size:16px; }
+.consultation-offer { margin:0; font-size:17px; line-height:1.9; }
+.consultation-offer strong { color:#9a5b13; white-space:nowrap; }
+.consultation-benefits { list-style:none; padding:0; margin:0; display:grid; gap:12px; }
+.consultation-benefits li { display:flex; align-items:center; gap:12px; font-size:16px; line-height:1.7; }
+.consultation-benefits li::before { content:'✓'; color:#45694d; background:#edf3e8; border-radius:50%; width:26px; height:26px; flex-shrink:0; text-align:center; font-weight:700; }
+.consultation-copy-row { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+#consultation-wechat { box-sizing:border-box; flex:1 1 170px; min-width:0; width:100%; padding:12px; border:1px solid #cfc8b5; border-radius:10px; background:white; color:#355c49; font:600 21px/1.4 system-ui,sans-serif; user-select:text; -webkit-user-select:text; }
+#copy-consultation-wechat { flex:0 0 auto; min-height:48px; padding:12px 18px; border:0; border-radius:10px; background:#355c49; color:#fff; font:600 16px/1.5 system-ui,sans-serif; cursor:pointer; }
+#copy-consultation-wechat:disabled { opacity:.65; cursor:wait; }
+.consultation-copy-status { margin:14px 0 0; color:#66705e; font-size:14px; line-height:1.8; }
+.consultation-entry { border-color:#c2ceb8; }
+@media(max-width:380px) { .consultation-card {padding:18px;} #copy-consultation-wechat {width:100%;} }

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head><!--bf-offline--><script>window.__BG="../../../..";</script><script src="../../../../_offline-data.js"></script><script src="../../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>核心词汇闯关</title>
+    <link rel="stylesheet" href="../../portal.css" />
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="./challenge.css?v=20260923-mobile-order1" />
+  </head>
+  <body>
+    <main class="vocab-shell challenge-shell">
+      <a class="back" href="../index.html">返回核心词汇</a>
+      <section class="hero vocab-hero challenge-hero">
+        <span class="kicker">核心词汇</span>
+        <h1>词汇闯关</h1>
+        <p>看英语单词，选择对应汉语意思。</p>
+      </section>
+
+      <section class="challenge-layout">
+        <aside class="challenge-side">
+          <section id="feedbackCard" class="side-card feedback-card">
+            <span class="side-label">答题反馈</span>
+            <h2 id="feedbackTitle">先选一个答案</h2>
+            <p id="feedbackDetail">选错后，这里会显示正确释义。</p>
+            <a id="sourceLink" class="source-link" href="#" hidden>查看原词条</a>
+          </section>
+
+          <section class="side-card">
+            <span class="side-label">闯关范围</span>
+            <div id="categoryFilters" class="category-filters"></div>
+          </section>
+
+          <section class="side-card progress-card">
+            <span class="side-label">当前进度</span>
+            <div class="progress-meter"><span id="progressBar"></span></div>
+            <div class="stat-line"><span>已答</span><strong id="answeredCount">0</strong></div>
+            <div class="stat-line"><span>正确</span><strong id="correctCount">0</strong></div>
+            <div class="stat-line"><span>错误</span><strong id="wrongCount">0</strong></div>
+          </section>
+
+          <section class="side-card">
+            <span class="side-label">错题</span>
+            <div id="wrongList" class="wrong-list">暂无错题</div>
+          </section>
+        </aside>
+
+        <section class="quiz-card">
+          <header class="quiz-top">
+            <div>
+              <span id="questionMeta" class="sample-mark">准备中</span>
+              <div class="word-title-row">
+                <h2 id="challengeWord">loading</h2>
+                <button id="wrongbookToggleBtn" class="wrongbook-toggle" type="button">加入错题本</button>
+              </div>
+              <p id="groupText">正在载入题库</p>
+            </div>
+            <button id="restartBtn" class="ghost-action">从头开始</button>
+          </header>
+
+          <div id="choiceGrid" class="choice-grid"></div>
+
+          <div class="quiz-actions">
+            <button id="nextBtn" class="primary-action" disabled>下一题</button>
+            <button id="reviewWrongBtn" class="ghost-action">重练错题</button>
+            <button id="prevBtn" class="ghost-action" disabled>上一题</button>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script src="./challenge-data.js?v=20260810-distractors1"></script>
+    <script src="./challenge.js?v=20260810-wrongbook1"></script>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

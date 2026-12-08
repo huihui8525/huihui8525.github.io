@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head><!--bf-offline--><script>window.__BG="../../../..";</script><script src="../../../../_offline-data.js"></script><script src="../../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>第三步 找从句</title>
+    <link rel="stylesheet" href="../../portal.css" />
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <main class="lesson-shell">
+      <a class="back" href="../index.html">返回四步法目录</a>
+
+      <section class="hero lesson-hero">
+        <span class="kicker">第三步</span>
+        <h1>找从句</h1>
+        <p>先选择从句类型；进入下一页后，只显示该从句的图和对应例句。</p>
+      </section>
+
+      <section class="lesson-section">
+        <div class="section-title">
+          <span>六大从句目录</span>
+          <h2>主宾表同定状</h2>
+        </div>
+        <div class="toc-grid directory-grid">
+          <a href="./subject/index.html">
+            <span>01</span>
+            <strong>主语从句</strong>
+            <small>主语从句思维导图 + 例句 28-32。</small>
+          </a>
+          <a href="./object/index.html">
+            <span>02</span>
+            <strong>宾语从句</strong>
+            <small>宾语从句思维导图 + 例句 33-35。</small>
+          </a>
+          <a href="./predicative/index.html">
+            <span>03</span>
+            <strong>表语从句</strong>
+            <small>使用你提供的表语从句图 + 例句 36。</small>
+          </a>
+          <a href="./appositive/index.html">
+            <span>04</span>
+            <strong>同位语从句</strong>
+            <small>同位语从句思维导图 + 例句 25-27。</small>
+          </a>
+          <a href="./attributive/index.html">
+            <span>05</span>
+            <strong>定语从句</strong>
+            <small>定语从句思维导图 + 例句 18-24。</small>
+          </a>
+          <a href="./adverbial/index.html">
+            <span>06</span>
+            <strong>状语从句</strong>
+            <small>状语从句提示 + 例句 37-39。</small>
+          </a>
+        </div>
+      </section>
+    </main>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><!--bf-offline--><script>window.__BG="../../../../..";</script><script src="../../../../../_offline-data.js"></script><script src="../../../../../_offline-api.js"></script><!--/bf-offline-->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>词汇课4 - 词汇课程音频</title>
+<link rel="stylesheet" href="../../style.css">
+<style>
+  .player-hero { text-align:center; padding:20px 20px 8px; }
+  .player-hero .kicker { display:inline-block; background:#f0f4ff; color:#4a6cf7; padding:4px 16px; border-radius:20px; font-size:13px; margin-bottom:8px; }
+  .player-hero h1 { font-size:26px; color:#1a1a2e; margin:4px 0; }
+  .player-container { max-width:800px; margin:0 auto; padding:0 16px 40px; }
+
+  .collapsible-section { margin:12px 0 24px; background:#fff; border-radius:16px; box-shadow:0 4px 24px rgba(0,0,0,0.06); border:2px solid #ffeaa7; overflow:hidden; }
+  .collapsible-section summary { padding:14px 20px; font-size:15px; font-weight:600; color:#e67e22; cursor:pointer; list-style:none; display:flex; align-items:center; gap:8px; user-select:none; }
+  .collapsible-section summary::-webkit-details-marker { display:none; }
+  .collapsible-section summary::after { content:"▸"; margin-left:auto; transition:transform 0.2s; color:#e67e22; font-size:14px; }
+  .collapsible-section[open] summary::after { transform:rotate(90deg); }
+  .collapsible-section .text-preview-card { border:none; box-shadow:none; border-radius:0; border-top:1px solid #ffeaa7; background:#fff; overflow:hidden; }
+  .collapsible-section .text-preview-card img { width:100%; display:block; }
+  .collapsible-section .text-preview-tip { text-align:center; padding:8px; background:#fff8e1; color:#e67e22; font-size:12px; }
+
+  .section-divider { text-align:center; margin:28px 0 16px; position:relative; }
+  .section-divider::before { content:""; position:absolute; left:0; right:0; top:50%; border-top:1px solid #e0e0e0; }
+  .section-divider span { position:relative; background:#f5f7fb; padding:0 16px; color:#999; font-size:13px; }
+
+  .player-box { background:#fff; border-radius:16px; padding:24px 20px; box-shadow:0 4px 24px rgba(0,0,0,0.06); text-align:center; margin-bottom:12px; }
+  .player-box .ep-tag { display:inline-block; background:#e8f0fe; color:#4a6cf7; padding:4px 14px; border-radius:12px; font-size:13px; font-weight:600; margin-bottom:10px; }
+  .player-box h3 { font-size:17px; color:#1a1a2e; margin:0 0 14px; }
+  audio { width:100%; max-width:500px; outline:none; }
+
+  .player-nav { display:flex; justify-content:space-between; margin:20px 0; }
+  .player-nav a { color:#4a6cf7; text-decoration:none; font-size:14px; padding:10px 20px; border-radius:10px; background:#f0f4ff; transition:background .2s; }
+  .player-nav a:hover { background:#dde5ff; }
+  .player-nav span { width:80px; }
+  .back { display:inline-block; padding:8px 0; color:#4a6cf7; text-decoration:none; font-size:14px; margin:12px 16px 0; }
+</style>
+</head>
+<body>
+<main class="vocab-shell">
+  <a class="back" href="../index.html">← 返回课程列表</a>
+  <section class="hero vocab-hero player-hero">
+    <span class="kicker">第一编 词汇 / 核心词汇 / 词汇课程音频</span>
+    <h1>词汇课4</h1>
+  </section>
+  <div class="player-container">
+
+    <details class="collapsible-section">
+      <summary>📖 本节词汇课所讲文本，提前看</summary>
+      <div class="text-preview-card">
+        <img src="handout.png" alt="词汇课4 讲义内容" />
+        <div class="text-preview-tip">👆 向上滑动查看完整讲义</div>
+      </div>
+    </details>
+
+    <div class="section-divider"><span>开始听课</span></div>
+
+    <div class="player-box">
+      <div class="ep-tag">上集</div>
+      <h3>词汇课4 上集</h3>
+      <audio controls preload="none">
+        <source src="vocab-lesson4-a.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+
+    <div class="player-box">
+      <div class="ep-tag">下集</div>
+      <h3>词汇课4 下集</h3>
+      <audio controls preload="none">
+        <source src="vocab-lesson4-b.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+
+    <div class="player-nav">
+      <a href="../lesson3/index.html">← 上一课</a>
+      <a href="../lesson5/index.html">下一课 →</a>
+    </div>
+  </div>
+</main>
+<script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

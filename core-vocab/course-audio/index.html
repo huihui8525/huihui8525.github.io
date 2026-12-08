@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><!--bf-offline--><script>window.__BG="../../../..";</script><script src="../../../../_offline-data.js"></script><script src="../../../../_offline-api.js"></script><!--/bf-offline-->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>词汇课程音频 - 核心词汇</title>
+<link rel="stylesheet" href="../style.css">
+<style>
+  .audio-hero { text-align:center; padding:32px 20px 20px; }
+  .audio-hero .kicker { display:inline-block; background:#f0f4ff; color:#4a6cf7; padding:4px 16px; border-radius:20px; font-size:13px; margin-bottom:10px; }
+  .audio-hero h1 { font-size:28px; color:#1a1a2e; margin:8px 0 4px; }
+  .audio-hero p { color:#666; font-size:14px; }
+  .back { display:inline-block; padding:8px 0; color:#4a6cf7; text-decoration:none; font-size:14px; margin:16px 20px 0; }
+</style>
+</head>
+<body>
+<main class="vocab-shell">
+  <a class="back" href="../index.html">← 返回核心词汇</a>
+  <section class="hero vocab-hero audio-hero">
+    <span class="kicker">第一编 词汇 / 核心词汇</span>
+    <h1>词汇课程音频</h1>
+    <p>共 7 节词汇课程，每课分为上集 / 下集</p>
+  </section>
+  <section class="vocab-section">
+    <div class="section-title"><span>课程列表</span><h2>全部课程</h2></div>
+    <div class="vocab-list">
+      <a class="vocab-card" href="lesson1/index.html">
+        <span class="num">1</span>
+        <span><strong>词汇课1</strong><small>词汇第一次课 · 上集 / 下集</small></span>
+      </a>
+      <a class="vocab-card" href="lesson2/index.html">
+        <span class="num">2</span>
+        <span><strong>词汇课2</strong><small>词汇第二次课 · 上集 / 下集</small></span>
+      </a>
+      <a class="vocab-card" href="lesson3/index.html">
+        <span class="num">3</span>
+        <span><strong>词汇课3</strong><small>词汇第三次课 · 上集 / 下集</small></span>
+      </a>
+      <a class="vocab-card" href="lesson4/index.html">
+        <span class="num">4</span>
+        <span><strong>词汇课4</strong><small>词汇第四次课 · 上集 / 下集</small></span>
+      </a>
+      <a class="vocab-card" href="lesson5/index.html">
+        <span class="num">5</span>
+        <span><strong>词汇课5</strong><small>词汇第五次课 · 上集 / 下集</small></span>
+      </a>
+      <a class="vocab-card" href="lesson6/index.html">
+        <span class="num">6</span>
+        <span><strong>词汇课6</strong><small>词汇第六次课 · 上集 / 下集</small></span>
+      </a>
+      <a class="vocab-card" href="lesson7/index.html">
+        <span class="num">7</span>
+        <span><strong>词汇课7</strong><small>词汇第七次课 · 上集 / 下集</small></span>
+      </a>
+    </div>
+  </section>
+</main>
+<script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

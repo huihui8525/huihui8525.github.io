@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head><!--bf-offline--><script>window.__BG="../../../../../../..";</script><script src="../../../../../../../_offline-data.js"></script><script src="../../../../../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>并列主语的应用</title>
+    <link rel="stylesheet" href="../../../../../portal.css" />
+    <link rel="stylesheet" href="../../../../style.css" />
+  </head>
+  <body>
+    <main class="lesson-shell">
+      <a class="back" href="../index.html">返回并列成分目录</a>
+
+      <section class="hero lesson-hero">
+        <span class="kicker">并列单词或成分</span>
+        <h1>并列主语的应用</h1>
+        <p>两个或多个主语由并列连词连接，共同作为句子的主语。重点看谓语动词如何配合主语。</p>
+      </section>
+
+      <section class="lesson-section">
+        <div class="section-title">
+          <span>03 并列主语</span>
+          <h2>例句分析</h2>
+        </div>
+        <div class="practice-list sentence-sample-list">
+          <article class="practice-card">
+            <span class="tag">基础并列</span>
+            <h3>1. Tom and Jerry are good friends.</h3>
+            <p>翻译：汤姆和杰瑞是好朋友。</p>
+            <ul>
+              <li>基础并列：Tom and Jerry。</li>
+              <li>复数主语，谓语用 are。</li>
+              <li>中英文结构基本一致。</li>
+            </ul>
+          </article>
+          <article class="practice-card">
+            <span class="tag">关联并列</span>
+            <h3>2. Neither money nor fame can bring true happiness.</h3>
+            <p>翻译：既不是金钱也不是名声能带来真正的幸福。</p>
+            <ul>
+              <li>关联连词：Neither...nor。</li>
+              <li>并列主语：money 与 fame。</li>
+              <li>can 不受单复数影响，后接动词原形 bring。</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </main>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

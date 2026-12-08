@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><!--bf-offline--><script>window.__BG="../../../..";</script><script src="../../../../_offline-data.js"></script><script src="../../../../_offline-api.js"></script><!--/bf-offline-->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>作文批改</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles.css?v=20261127-chart161718-teacher1">
+  <link rel="stylesheet" href="./report.css?v=20261127-chart161718-teacher1">
+</head>
+<body>
+  <header class="topbar">
+    <button id="backButton" class="back-button" type="button" hidden aria-label="返回练习列表">返回</button>
+    <div>
+      <div class="brand">作文批改</div>
+      <div class="environment">作文课后批改</div>
+    </div>
+  </header>
+
+  <main>
+    <section id="homeView" class="view">
+      <a class="back-button home-back-link" href="../../writing-templates/index.html">返回作文模版</a>
+      <h1 id="homeTitle">作文批改</h1>
+      <section class="upload-notice" aria-labelledby="homeUploadNoticeHeading">
+        <h2 id="homeUploadNoticeHeading">图片上传注意事项</h2>
+        <p>‼️上传的图片一定:完整图片+画质清晰</p>
+        <p>拍照时请完整拍摄, 否则不能进行批改</p>
+      </section>
+      <button id="bookEntry" class="wrongbook-entry" type="button" hidden>
+        <span><strong>作文错题集</strong><small>小作文、大作文分开整理；每天自己改几条</small></span>
+        <span id="bookEntryCount">0 条 ›</span>
+      </button>
+      <div id="categoryList" class="practice-list" aria-label="练习分类">
+        <button class="practice-item category-item" type="button" data-category="past"><span>真题练习</span><span class="arrow" aria-hidden="true">›</span></button>
+        <button class="practice-item category-item" type="button" data-category="prediction" hidden><span>预测练习</span><span class="arrow" aria-hidden="true">›</span></button>
+      </div>
+      <div id="practiceList" class="practice-list" aria-live="polite"></div>
+    </section>
+
+    <section id="practiceView" class="view" hidden>
+      <div class="practice-heading">
+        <h1 id="practiceTitle"></h1>
+        <dl class="practice-meta">
+          <div><dt>字数要求</dt><dd id="wordRequirement"></dd></div>
+          <div id="scoreMeta"><dt>满分</dt><dd><span id="maxScore"></span></dd></div>
+        </dl>
+      </div>
+
+      <section class="prompt-section" aria-labelledby="promptHeading">
+        <h2 id="promptHeading">题干</h2>
+        <p id="questionTitle" class="question-title" hidden></p>
+        <div id="promptText" class="prompt-text"></div>
+        <div id="promptAssets" class="prompt-assets"></div>
+      </section>
+
+      <aside id="practiceGradingNotice" class="grading-notice" aria-labelledby="practiceGradingNoticeHeading">
+        <h2 id="practiceGradingNoticeHeading"><span class="grading-notice-alert" aria-hidden="true">!</span>批改注意事项</h2>
+        <p class="grading-notice-intro">我们的批改较为严格，会尽量模拟真实考试中试卷扫描到电脑后的阅卷效果。提交作文前，请先了解以下五点：</p>
+        <ol>
+          <li><strong>字母书写要清晰。</strong>字母拼写不清晰、有模糊连笔或难以辨认的情况，我们会按错误标出。</li>
+          <li><strong>符合规范的断词换行，不算错误。</strong>单词在行末没有写完，又接到下一行继续写，我们会按错误标出。<span class="grading-notice-key">这是本次训练的严格要求，但实际考试中不算错误。</span></li>
+          <li><strong>优化建议，不代表基础版写错。</strong>我们会按照较高标准给出改善建议。例如，第二段第一句关于数据特征的表达，我们可能会推荐更高级的写法，但并不代表基础版就是错误的。</li>
+          <li><strong>平时严格，是为了考场上更稳。</strong>希望通过较严格的批改，帮助大家提前规避语法、单词拼写和标点符号等常见问题。感谢大家的理解与配合。</li>
+          <li><strong>上传图片要完整、清晰。</strong>上传的图片一定要完整、画质清晰。拍照时请完整拍摄作文，避免漏拍或裁掉文字。</li>
+        </ol>
+      </aside>
+
+      <section class="submission-section" aria-labelledby="submissionHeading">
+        <h2 id="submissionHeading">提交作文</h2>
+        <input id="imageInput" type="file" accept="image/jpeg,image/jpg,image/png,image/webp,image/heic,image/heif,image/avif,image/mpo,.jpg,.jpeg,.png,.webp,.heic,.heif,.avif,.mpo" multiple hidden>
+        <div id="previewList" class="preview-list"></div>
+        <div class="action-row">
+          <button id="chooseButton" class="secondary-button" type="button">选择作文照片</button>
+          <button id="submitButton" class="primary-button" type="button" disabled>提交批改</button>
+        </div>
+        <p id="uploadMessage" class="message" role="status"></p>
+      </section>
+
+      <section id="modelSection" class="model-section" aria-label="本次作文/范文讲解" hidden>
+        <button id="pendingModelButton" class="model-link" type="button" hidden>查看范文 <small>待更新</small><span aria-hidden="true">›</span></button>
+        <p id="modelMessage" class="message" role="status" hidden></p>
+        <a id="modelLink" class="model-link" href="#">本次作文/范文讲解 <span aria-hidden="true">›</span></a>
+      </section>
+
+
+
+      <section id="resultSection" class="result-section" aria-labelledby="resultHeading">
+        <div class="result-header">
+          <h2 id="resultHeading">批改结果</h2>
+          <span id="statusBadge" class="status-badge">尚未提交</span>
+          <button id="addWrongbookButton" class="primary-button" type="button" hidden>加入错题集</button>
+        </div>
+        <p id="addWrongbookMessage" class="message" role="status" hidden></p>
+        <div id="resultContent" class="empty-result">提交作文后，批改结果将在这里显示。</div>
+        <!-- Optional failure help: native details remain usable with the previous app.js. -->
+        <section id="failureHelp" class="failure-help" aria-label="上传与批改帮助">
+          <div id="failureHelpCurrent" class="failure-help-current" hidden role="status">
+            <p id="failureHelpMessage"></p>
+            <button id="failureHelpAction" type="button" class="primary-button" hidden></button>
+            <div id="failureHelpRecord" class="failure-help-record" hidden>
+              <p>练习：<span id="failureHelpPractice"></span></p>
+              <p>记录编号：<span id="failureHelpNumber"></span></p>
+              <button id="failureHelpDirectCopy" class="secondary-button" type="button">复制求助信息</button>
+              <textarea id="failureHelpDirectText" readonly hidden aria-label="求助信息，可长按复制" rows="5"></textarea>
+            </div>
+            <p id="failureHelpFeedback" class="message"></p>
+          </div>
+          <details id="failureHelpDetails">
+            <summary>上传／批改失败怎么办<span aria-hidden="true">＋</span></summary>
+            <div class="failure-help-list">
+              <details data-help-case="system"><summary>1．系统批改失败</summary><ol><li>若页面显示“使用原照片重新批改”，直接点击，无需重新上传；正在批改就继续等待。</li><li>若重新批改仍失败，点击“复制求助信息”发给老师，不必反复重拍。</li></ol></details>
+              <details data-help-case="size"><summary>2．图片像素太大</summary><ol><li>在相册打开作文照片，截图，裁掉黑边和多余空白。</li><li>放大确认文字清楚、正文完整；替换上方旧照片后再提交。</li></ol><p>截图后文字太小就重新拍；两页分开上传，最多2张。</p></details>
+              <details data-help-case="wrong"><summary>3．作文与题目不一致</summary><ol><li>核对本次题目和照片；选错照片就更换，进错练习就返回正确练习。</li><li>确认没有传错却仍被提示不符，请联系老师核查。</li></ol></details>
+              <details data-help-case="incomplete"><summary>4．作文或照片不完整</summary><ol><li>检查第一行、最后一段和第二页有没有漏拍。</li><li>漏拍就补拍；没写完就补写，再上传完整照片。</li></ol></details>
+              <details data-help-case="blur"><summary>5．照片看不清</summary><ol><li>纸放平，避开反光和阴影，正对纸面、对焦后拍照。</li><li>在相册放大检查，文字清楚后再上传。</li></ol><p>模糊照片要重拍，截图不会让它变清楚。</p></details>
+              <details data-help-case="network"><summary>6．网络或登录异常</summary><ol><li>换到稳定网络；登录失效时，回到小程序入口重新登录。</li><li>回来后先查看批改进度，已经提交就等待，避免重复上传。</li></ol></details>
+              <details data-help-case="framing"><summary>7．留白太多、照片歪了</summary><ol><li>裁掉桌面和大块空白，保留整篇作文，将照片转正。</li><li>严重斜拍就重新拍，不拉伸，不把多页拼成长图。</li></ol><p>没有固定宽高比要求，正文完整、文字清楚即可。</p></details>
+              <div class="failure-help-contact" id="failureHelpContact" hidden><p>按说明处理后仍有问题？</p><button id="failureHelpCopy" class="secondary-button" type="button">复制求助信息</button><p id="failureHelpCopyStatus" role="status"></p><textarea id="failureHelpCopyFallback" readonly hidden aria-label="求助信息"></textarea></div>
+            </div>
+          </details>
+        </section>
+
+      </section>
+    </section>
+    <section id="wrongbookView" class="view" hidden>
+      <div id="wrongbookApp" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <dialog id="imageDialog" class="image-dialog" aria-labelledby="imageDialogTitle">
+    <div class="image-dialog-bar"><strong id="imageDialogTitle">题图</strong><button id="closeImageButton" class="secondary-button" type="button">关闭</button></div>
+    <div class="image-dialog-scroll"><img id="largeQuestionImage" alt=""></div>
+  </dialog>
+  <script src="./report.js?v=20261127-chart161718-teacher1" defer></script>
+  <script src="./wrongbook.js?v=20261127-chart161718-teacher1" defer></script>
+  <script src="./app.js?v=20261127-chart161718-teacher1" defer></script>
+<script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

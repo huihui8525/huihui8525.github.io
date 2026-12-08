@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head><!--bf-offline--><script>window.__BG="../../../../..";</script><script src="../../../../../_offline-data.js"></script><script src="./_api-data.js"></script><script src="../../../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>英语二 2017 Text2 阅读复盘</title>
+    <link rel="stylesheet" href="./style.css?v=20260810-classnotes-english2-2017-text2-repair-prod1" />
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="app">
+        <header class="top">
+          <a class="top-link" href="../index.html">返回 Text 列表</a>
+          <div class="crumb" id="crumb">考研阅读复盘 / 英语二 / 2017 / Text2</div>
+          <div class="title" id="title">英语二 2017 Text2</div>
+          <div class="note" id="note">选择一个模块开始复盘。</div>
+          <button class="back-btn" id="backBtn" type="button">返回本篇主页</button>
+        </header>
+        <main class="content">
+          <section class="screen active" id="home"></section>
+          <section class="screen" id="vocab"></section>
+          <section class="screen" id="sentence"></section>
+          <section class="screen" id="reading"></section>
+          <section class="screen" id="translation"></section>
+          <section class="screen" id="classNotes"></section>
+        </main>
+      </div>
+    </div>
+    <script src="./app.js?v=20260908-translation-audio-continuity-batch1"></script>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>
