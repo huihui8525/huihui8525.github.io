@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-CN"><head><!--bf-offline--><script>window.__BG="../../../../..";</script><script src="../../../../../_offline-data.js"></script><script src="../../../../../_offline-api.js"></script><!--/bf-offline--><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><link rel="stylesheet" href="../../release-assets/portal.css"><link rel="stylesheet" href="../universal.css?v=20261028-3"><title>图表类万能模板</title></head><body><main class="universal-main"><a class="back" href="../index.html">‹ 返回万能模板</a><header class="page-head compact"><span class="eyebrow">万能模板 · 大作文</span><h1>大作文万能模板</h1></header><nav class="type-tabs" aria-label="大作文类型"><button data-template-type="chart" class="active" aria-current="page">图表</button><button data-template-type="cartoon">漫画</button><button data-template-type="material">文字材料</button></nav><div class="section-intro"><div><h2 id="topic-title">图表类万能模板</h2><p id="topic-intro">各段英文均可点词查看意思和记忆提示；第二段选择一版使用。</p></div><button class="text-button" data-instructions>使用说明</button></div><div id="template-blocks"></div><section class="translation-section" aria-labelledby="translation-title"><div class="translation-heading"><span>中</span><div><h2 id="translation-title">中文翻译与填空说明</h2><p>与上方各段对应</p></div></div><div id="translations"></div><div class="fill-note" id="fill-notes"><strong>填写时这样检查</strong><p>动态图填写起止年份与数值；静态图只替换第一段。rose / fell、increased / decreased 按实际变化二选一，industry / sector 按题意选用。获益A、B、C填写与题意相关的表达；X、相关设施或服务、重视内容都要与主题一致。</p></div></section><a class="back bottom-back" href="../index.html">‹ 返回万能模板</a></main><dialog id="instructions"><div class="dialog-top"><h2>注意事项与使用说明</h2><button class="close" data-close aria-label="关闭使用说明">×</button></div><ol id="instruction-list"></ol></dialog>
+<dialog id="word-dialog"><div class="dialog-top"><h2 id="word-title"></h2><button class="close" data-close aria-label="关闭单词释义">×</button></div><p id="word-meaning"></p><div class="memory"><span>记忆提示</span><p id="word-memory"></p></div></dialog><div id="play-status" class="sr-only" aria-live="polite"></div><script src="../app.js?v=20261104-wordtips1"></script><script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body></html>

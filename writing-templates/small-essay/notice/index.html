@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN" data-small-warm="20260911-small-warm1">
+  <head><!--bf-offline--><script>window.__BG="../../../../..";</script><script src="../../../../../_offline-data.js"></script><script src="../../../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小作文告示</title>
+    <link rel="stylesheet" href="../../release-assets/portal.css?v=20260912-small-homework-release1">
+    <link rel="stylesheet" href="../../style.css?v=20260912-small-homework-release1">
+    <link rel="stylesheet" href="notice.css?v=20260912-small-homework-release1">
+  <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="../warm-wordtips/warm.css?v=20260912-small-homework-release1">
+  </head>
+  <body class="writing-page notice-page">
+    <main>
+      <a class="back" href="../../index.html?v=20260912-small-homework-release1">返回作文模版</a>
+      <section class="hero">
+        <span class="kicker">小作文 · 02</span>
+        <h1>告示</h1>
+        <p>先看格式，再学正文三段，最后看真题示范。</p>
+      </section>
+      <nav class="letter-menu-list" aria-label="告示学习目录">
+        <a class="letter-menu-card" href="format/index.html?v=20260912-small-homework-release1">
+          <span>01</span>
+          <span class="letter-menu-copy"><strong>告示的格式</strong><small>标题、日期、三段正文与落款</small></span>
+        </a>
+        <a class="letter-menu-card" href="body/index.html?v=20260912-small-homework-release1">
+          <span>02</span>
+          <span class="letter-menu-copy"><strong>正文三段</strong><small>通知目的、九大插件与收尾</small></span>
+        </a>
+        <a class="letter-menu-card" href="exams/index.html?v=20260912-small-homework-release1">
+          <span>03</span>
+          <span class="letter-menu-copy"><strong>真题示范</strong><small>2020年英语一 · 歌唱比赛通知</small></span>
+        </a>
+      </nav>
+    </main>
+  <script src="../warm-wordtips/select.js?v=20260912-small-homework-release1"></script>
+    <script src="../warm-wordtips/warm.js?v=20260912-small-homework-release1"></script>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

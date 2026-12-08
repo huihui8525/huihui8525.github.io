@@ -1,0 +1,1486 @@
+{
+  "route": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/applications/english1-2026/",
+  "blocks": [
+    {
+      "index": 0,
+      "text": "this pattern",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "数据特征",
+      "items": [
+        {
+          "id": "b0-w0",
+          "start": 5,
+          "end": 12,
+          "surface": "pattern",
+          "lemma": "pattern",
+          "context": "上述图表呈现的数据格局；用来概括前文描述的数据特征。此处“this pattern”表示“上述数据格局”。",
+          "detail": {
+            "ipa": "/ˈpætərn/",
+            "pos": "n.",
+            "common": "模式；规律；图案；分布格局",
+            "context": "上述图表呈现的数据格局；用来概括前文描述的数据特征。此处“this pattern”表示“上述数据格局”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "respondents' generally positive views",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "数据特征",
+      "items": [
+        {
+          "id": "b1-w0",
+          "start": 0,
+          "end": 11,
+          "surface": "respondents",
+          "lemma": "respondent",
+          "context": "受访者；指参加调查并作出回答的人。此处“respondents' generally positive views”表示“受访者总体积极的看法”。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-9",
+          "ipa": "/rɪˈspɒndənt/",
+          "pos": "n.",
+          "meaning": "受访者；回答者",
+          "memory": "respond 回答；回应 + ent 人：负责 respond、作出回答的那个人，就是 respondent → 受访者；回答者。",
+          "sourceWord": "respondent"
+        },
+        {
+          "id": "b1-w1",
+          "start": 13,
+          "end": 22,
+          "surface": "generally",
+          "lemma": "generally",
+          "context": "总体上、普遍地；修饰 positive，概括受访者整体的评价倾向。此处“respondents' generally positive views”表示“受访者总体积极的看法”。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-10",
+          "ipa": "/ˈdʒenrəli/",
+          "pos": "adv.",
+          "meaning": "总体上；通常",
+          "memory": "gene 基因 + rally 集会：把各种 gene 都 rally 聚到一起，从整体来看 → 总体上；通常。",
+          "sourceWord": "generally"
+        },
+        {
+          "id": "b1-w2",
+          "start": 23,
+          "end": 31,
+          "surface": "positive",
+          "lemma": "positive",
+          "context": "积极的、正面的；这里形容受访者对主题的评价。此处“respondents' generally positive views”表示“受访者总体积极的看法”。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-11",
+          "ipa": "/ˈpɒzətɪv/",
+          "pos": "adj.",
+          "meaning": "积极的；正面的",
+          "memory": "po + sit 坐 + ive：sit 坐得端正，心态也摆正，给出正面的评价 → 积极的；正面的。",
+          "sourceWord": "positive"
+        },
+        {
+          "id": "b1-w3",
+          "start": 32,
+          "end": 37,
+          "surface": "views",
+          "lemma": "view",
+          "context": "看法、评价；这里指受访者对图表主题的意见，不是景色。此处“respondents' generally positive views”表示“受访者总体积极的看法”。",
+          "detail": {
+            "ipa": "/vjuːz/",
+            "pos": "n.",
+            "common": "看法；观点；视野；景色",
+            "form": "view 的复数形式",
+            "context": "看法、评价；这里指受访者对图表主题的意见，不是景色。此处“respondents' generally positive views”表示“受访者总体积极的看法”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "the relatively high proportion of consumers who fully or partly accept elderly-care robots",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "数据特征",
+      "items": [
+        {
+          "id": "b2-w0",
+          "start": 4,
+          "end": 14,
+          "surface": "relatively",
+          "lemma": "relatively",
+          "context": "相对地。此处“the relatively high proportion of consumers who fully or partly accept elderly-care robots”表示“完全或部分接受养老机器人的消费者所占的相对较高比例”。",
+          "detail": {
+            "ipa": "/ˈrelətɪvli/",
+            "pos": "adv.",
+            "common": "相对地；比较而言",
+            "context": "相对地。此处“the relatively high proportion of consumers who fully or partly accept elderly-care robots”表示“完全或部分接受养老机器人的消费者所占的相对较高比例”。"
+          }
+        },
+        {
+          "id": "b2-w1",
+          "start": 15,
+          "end": 19,
+          "surface": "high",
+          "lemma": "high",
+          "context": "高的。此处“the relatively high proportion of consumers who fully or partly accept elderly-care robots”表示“完全或部分接受养老机器人的消费者所占的相对较高比例”。",
+          "detail": {
+            "ipa": "/haɪ/",
+            "pos": "adj.",
+            "common": "高的；程度高的；数量大的",
+            "context": "高的。此处“the relatively high proportion of consumers who fully or partly accept elderly-care robots”表示“完全或部分接受养老机器人的消费者所占的相对较高比例”。"
+          }
+        },
+        {
+          "id": "b2-w2",
+          "start": 20,
+          "end": 30,
+          "surface": "proportion",
+          "lemma": "proportion",
+          "context": "比例、占比；表示某一类人在受访者或总体中所占的份额。此处“the relatively high proportion of consumers who fully or partly accept elderly-care robots”表示“完全或部分接受养老机器人的消费者所占的相对较高比例”。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-8",
+          "ipa": "/prəˈpɔːʃn/",
+          "pos": "n.",
+          "meaning": "比例；占比",
+          "memory": "portion 部分；份额：看每一个 portion 部分到底占多少，就是看 proportion → 比例；占比。",
+          "sourceWord": "proportion"
+        },
+        {
+          "id": "b2-w3",
+          "start": 34,
+          "end": 43,
+          "surface": "consumers",
+          "lemma": "consumer",
+          "context": "消费者。此处“the relatively high proportion of consumers who fully or partly accept elderly-care robots”表示“完全或部分接受养老机器人的消费者所占的相对较高比例”。",
+          "detail": {
+            "ipa": "/kənˈsuːmərz/",
+            "pos": "n.",
+            "common": "消费者；用户；使用者",
+            "form": "consumer 的复数形式",
+            "context": "消费者。此处“the relatively high proportion of consumers who fully or partly accept elderly-care robots”表示“完全或部分接受养老机器人的消费者所占的相对较高比例”。"
+          }
+        },
+        {
+          "id": "b2-w4",
+          "start": 48,
+          "end": 53,
+          "surface": "fully",
+          "lemma": "fully",
+          "context": "充分地。此处“the relatively high proportion of consumers who fully or partly accept elderly-care robots”表示“完全或部分接受养老机器人的消费者所占的相对较高比例”。",
+          "detail": {
+            "ipa": "/ˈfʊli/",
+            "pos": "adv.",
+            "common": "充分地；完全地",
+            "context": "充分地。此处“the relatively high proportion of consumers who fully or partly accept elderly-care robots”表示“完全或部分接受养老机器人的消费者所占的相对较高比例”。"
+          }
+        },
+        {
+          "id": "b2-w5",
+          "start": 57,
+          "end": 63,
+          "surface": "partly",
+          "lemma": "partly",
+          "context": "在一定程度上；说明益处可以解释这一现象的一部分原因，并不是唯一原因。此处“the relatively high proportion of consumers who fully or partly accept elderly-care robots”表示“完全或部分接受养老机器人的消费者所占的相对较高比例”。",
+          "detail": {
+            "ipa": "/ˈpɑːrtli/",
+            "pos": "adv.",
+            "common": "部分地；在一定程度上",
+            "context": "在一定程度上；说明益处可以解释这一现象的一部分原因，并不是唯一原因。此处“the relatively high proportion of consumers who fully or partly accept elderly-care robots”表示“完全或部分接受养老机器人的消费者所占的相对较高比例”。"
+          }
+        },
+        {
+          "id": "b2-w6",
+          "start": 64,
+          "end": 70,
+          "surface": "accept",
+          "lemma": "accept",
+          "context": "接受。此处“the relatively high proportion of consumers who fully or partly accept elderly-care robots”表示“完全或部分接受养老机器人的消费者所占的相对较高比例”。",
+          "detail": {
+            "ipa": "/əkˈsept/",
+            "pos": "v.",
+            "common": "接受；认可；同意",
+            "context": "接受。此处“the relatively high proportion of consumers who fully or partly accept elderly-care robots”表示“完全或部分接受养老机器人的消费者所占的相对较高比例”。"
+          }
+        },
+        {
+          "id": "b2-w7",
+          "start": 71,
+          "end": 83,
+          "surface": "elderly-care",
+          "lemma": "elderly-care",
+          "context": "养老的。此处“the relatively high proportion of consumers who fully or partly accept elderly-care robots”表示“完全或部分接受养老机器人的消费者所占的相对较高比例”。",
+          "detail": {
+            "ipa": "/ˌeldərliˈker/",
+            "pos": "adj.",
+            "common": "养老的；老年照护的（复合修饰语）",
+            "context": "养老的。此处“the relatively high proportion of consumers who fully or partly accept elderly-care robots”表示“完全或部分接受养老机器人的消费者所占的相对较高比例”。"
+          }
+        },
+        {
+          "id": "b2-w8",
+          "start": 84,
+          "end": 90,
+          "surface": "robots",
+          "lemma": "robot",
+          "context": "机器人。此处“the relatively high proportion of consumers who fully or partly accept elderly-care robots”表示“完全或部分接受养老机器人的消费者所占的相对较高比例”。",
+          "detail": {
+            "ipa": "/ˈroʊbɑːts/",
+            "pos": "n.",
+            "common": "机器人；自动装置",
+            "form": "robot 的复数形式",
+            "context": "机器人。此处“the relatively high proportion of consumers who fully or partly accept elderly-care robots”表示“完全或部分接受养老机器人的消费者所占的相对较高比例”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "saving time and labor",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "ABC 短语 · 三档共用",
+      "items": [
+        {
+          "id": "b3-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "saving",
+          "lemma": "save",
+          "context": "节省。此处“saving time and labor”表示“节省时间和人力”。",
+          "detail": {
+            "ipa": "/seɪvɪŋ/",
+            "pos": "v.",
+            "common": "节省；储存；挽救",
+            "form": "save 的 -ing 形式，表示相应动作或持续状态",
+            "context": "节省。此处“saving time and labor”表示“节省时间和人力”。"
+          }
+        },
+        {
+          "id": "b3-w1",
+          "start": 7,
+          "end": 11,
+          "surface": "time",
+          "lemma": "time",
+          "context": "时间。此处“saving time and labor”表示“节省时间和人力”。",
+          "detail": {
+            "ipa": "/taɪm/",
+            "pos": "n.",
+            "common": "时间；时候；次数",
+            "context": "时间。此处“saving time and labor”表示“节省时间和人力”。"
+          }
+        },
+        {
+          "id": "b3-w2",
+          "start": 16,
+          "end": 21,
+          "surface": "labor",
+          "lemma": "labor",
+          "context": "劳力、人力；saving labor 表示减少需要付出的劳动。此处“saving time and labor”表示“节省时间和人力”。",
+          "detail": {
+            "ipa": "/ˈleɪbər/",
+            "pos": "n.",
+            "common": "劳动；劳力；人力",
+            "context": "劳力、人力；saving labor 表示减少需要付出的劳动。此处“saving time and labor”表示“节省时间和人力”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "improving care efficiency",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "ABC 短语 · 三档共用",
+      "items": [
+        {
+          "id": "b4-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "improving",
+          "lemma": "improve",
+          "context": "改善。此处“improving care efficiency”表示“提高照护效率”。",
+          "detail": {
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "form": "improve 的 -ing 形式，表示相应动作或持续状态",
+            "context": "改善。此处“improving care efficiency”表示“提高照护效率”。"
+          }
+        },
+        {
+          "id": "b4-w1",
+          "start": 10,
+          "end": 14,
+          "surface": "care",
+          "lemma": "care",
+          "context": "照护、护理；这里是面向老年人的日常照料。此处“improving care efficiency”表示“提高照护效率”。",
+          "detail": {
+            "ipa": "/ker/",
+            "pos": "n.",
+            "common": "照顾；护理；小心；关心",
+            "context": "照护、护理；这里是面向老年人的日常照料。此处“improving care efficiency”表示“提高照护效率”。"
+          }
+        },
+        {
+          "id": "b4-w2",
+          "start": 15,
+          "end": 25,
+          "surface": "efficiency",
+          "lemma": "efficiency",
+          "context": "效率。此处“improving care efficiency”表示“提高照护效率”。",
+          "detail": {
+            "ipa": "/ɪˈfɪʃənsi/",
+            "pos": "n.",
+            "common": "效率；效能",
+            "context": "效率。此处“improving care efficiency”表示“提高照护效率”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "making older people's lives more convenient",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "ABC 短语 · 三档共用",
+      "items": [
+        {
+          "id": "b5-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "making",
+          "lemma": "make",
+          "context": "制作。此处“making older people's lives more convenient”表示“便利老年人的生活”。",
+          "detail": {
+            "ipa": "/meɪkɪŋ/",
+            "pos": "v.",
+            "common": "制作；使；让；作出",
+            "form": "make 的 -ing 形式，表示相应动作或持续状态",
+            "context": "制作。此处“making older people's lives more convenient”表示“便利老年人的生活”。"
+          }
+        },
+        {
+          "id": "b5-w1",
+          "start": 7,
+          "end": 12,
+          "surface": "older",
+          "lemma": "old",
+          "context": "年纪更大的。此处“making older people's lives more convenient”表示“便利老年人的生活”。",
+          "detail": {
+            "ipa": "/ˈoʊldər/",
+            "pos": "adj.",
+            "common": "年纪更大的；较年长的；年代更久的",
+            "form": "old 的比较级，指年龄更大或较年长",
+            "context": "年纪更大的。此处“making older people's lives more convenient”表示“便利老年人的生活”。"
+          }
+        },
+        {
+          "id": "b5-w2",
+          "start": 13,
+          "end": 21,
+          "surface": "people's",
+          "lemma": "people",
+          "context": "人。此处“making older people's lives more convenient”表示“便利老年人的生活”。",
+          "detail": {
+            "ipa": "/ˈpiːpəlz/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "form": "people 的所有格，表示“人们的”",
+            "context": "人。此处“making older people's lives more convenient”表示“便利老年人的生活”。"
+          }
+        },
+        {
+          "id": "b5-w3",
+          "start": 22,
+          "end": 27,
+          "surface": "lives",
+          "lemma": "life",
+          "context": "生命。此处“making older people's lives more convenient”表示“便利老年人的生活”。",
+          "detail": {
+            "ipa": "/laɪvz/",
+            "pos": "n.",
+            "common": "生命；生活；人生",
+            "form": "life 的复数，此处表示不同人的生活",
+            "context": "生命。此处“making older people's lives more convenient”表示“便利老年人的生活”。"
+          }
+        },
+        {
+          "id": "b5-w4",
+          "start": 33,
+          "end": 43,
+          "surface": "convenient",
+          "lemma": "convenient",
+          "context": "方便的。此处“making older people's lives more convenient”表示“便利老年人的生活”。",
+          "detail": {
+            "ipa": "/kənˈviːniənt/",
+            "pos": "adj.",
+            "common": "方便的；便利的；合适的",
+            "context": "方便的。此处“making older people's lives more convenient”表示“便利老年人的生活”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "First and foremost, this pattern can partly be explained by the tangible benefits, including saving time and labor, improving care efficiency and making older people's lives more convenient.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "reason-english-block",
+      "section": "三档完整句",
+      "items": [
+        {
+          "id": "b6-w0",
+          "start": 10,
+          "end": 18,
+          "surface": "foremost",
+          "lemma": "foremost",
+          "context": "与 first and 构成“首先／首要的是”，用来引出第一个原因。",
+          "detail": {
+            "ipa": "/ˈfɔːrmoʊst/",
+            "pos": "adv.",
+            "common": "首先；首要地",
+            "context": "与 first and 构成“首先／首要的是”，用来引出第一个原因。"
+          }
+        },
+        {
+          "id": "b6-w1",
+          "start": 25,
+          "end": 32,
+          "surface": "pattern",
+          "lemma": "pattern",
+          "context": "上述图表呈现的数据格局；用来概括前文描述的数据特征。此处“this pattern”表示“上述数据格局”。",
+          "detail": {
+            "ipa": "/ˈpætərn/",
+            "pos": "n.",
+            "common": "模式；规律；图案；分布格局",
+            "context": "上述图表呈现的数据格局；用来概括前文描述的数据特征。此处“this pattern”表示“上述数据格局”。"
+          }
+        },
+        {
+          "id": "b6-w2",
+          "start": 37,
+          "end": 43,
+          "surface": "partly",
+          "lemma": "partly",
+          "context": "在一定程度上；说明益处可以解释这一现象的一部分原因，并不是唯一原因。",
+          "detail": {
+            "ipa": "/ˈpɑːrtli/",
+            "pos": "adv.",
+            "common": "部分地；在一定程度上",
+            "context": "在一定程度上；说明益处可以解释这一现象的一部分原因，并不是唯一原因。"
+          }
+        },
+        {
+          "id": "b6-w3",
+          "start": 47,
+          "end": 56,
+          "surface": "explained",
+          "lemma": "explain",
+          "context": "解释；此处为被动表达 explained by，表示数据特征可以用后面的益处来解释。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-0",
+          "ipa": "/ɪkˈspleɪn/",
+          "pos": "v.",
+          "meaning": "解释；说明",
+          "memory": "plain 清楚的；明白的：把一件事情说得 plain、说清楚，就是 explain → 解释；说明。",
+          "sourceWord": "explain"
+        },
+        {
+          "id": "b6-w4",
+          "start": 64,
+          "end": 72,
+          "surface": "tangible",
+          "lemma": "tangible",
+          "context": "切实的、实际可感受到的；修饰 benefits，强调实际好处。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-1",
+          "ipa": "/ˈtændʒəbl/",
+          "pos": "adj.",
+          "meaning": "切实的；有形的",
+          "memory": "tang “烫” + ible 能……的：能“烫”到手、能真切感受到，说明不是虚的 → 切实的；有形的。",
+          "sourceWord": "tangible"
+        },
+        {
+          "id": "b6-w5",
+          "start": 73,
+          "end": 81,
+          "surface": "benefits",
+          "lemma": "benefit",
+          "context": "益处、好处；这里指人们从产品、服务或活动中获得的实际好处。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-2",
+          "ipa": "/ˈbenɪfɪt/",
+          "pos": "n.",
+          "meaning": "益处；好处",
+          "memory": "Be 变 + ne 能 + fit，重点抓 fit 健康的；合适的：能让你变得更 fit，就是一种 benefit → 益处；好处。",
+          "sourceWord": "benefit"
+        },
+        {
+          "id": "b6-w6",
+          "start": 83,
+          "end": 92,
+          "surface": "including",
+          "lemma": "including",
+          "context": "包括；引出三项具体益处 A、B 和 C。",
+          "detail": {
+            "ipa": "/ɪnˈkluːdɪŋ/",
+            "pos": "prep.",
+            "common": "包括；包含在内",
+            "context": "包括；引出三项具体益处 A、B 和 C。"
+          }
+        },
+        {
+          "id": "b6-w7",
+          "start": 93,
+          "end": 99,
+          "surface": "saving",
+          "lemma": "save",
+          "context": "节省。此处“saving time and labor”表示“节省时间和人力”。",
+          "detail": {
+            "ipa": "/seɪvɪŋ/",
+            "pos": "v.",
+            "common": "节省；储存；挽救",
+            "form": "save 的 -ing 形式，表示相应动作或持续状态",
+            "context": "节省。此处“saving time and labor”表示“节省时间和人力”。"
+          }
+        },
+        {
+          "id": "b6-w8",
+          "start": 100,
+          "end": 104,
+          "surface": "time",
+          "lemma": "time",
+          "context": "时间。此处“saving time and labor”表示“节省时间和人力”。",
+          "detail": {
+            "ipa": "/taɪm/",
+            "pos": "n.",
+            "common": "时间；时候；次数",
+            "context": "时间。此处“saving time and labor”表示“节省时间和人力”。"
+          }
+        },
+        {
+          "id": "b6-w9",
+          "start": 109,
+          "end": 114,
+          "surface": "labor",
+          "lemma": "labor",
+          "context": "劳力、人力；saving labor 表示减少需要付出的劳动。此处“saving time and labor”表示“节省时间和人力”。",
+          "detail": {
+            "ipa": "/ˈleɪbər/",
+            "pos": "n.",
+            "common": "劳动；劳力；人力",
+            "context": "劳力、人力；saving labor 表示减少需要付出的劳动。此处“saving time and labor”表示“节省时间和人力”。"
+          }
+        },
+        {
+          "id": "b6-w10",
+          "start": 116,
+          "end": 125,
+          "surface": "improving",
+          "lemma": "improve",
+          "context": "改善。此处“improving care efficiency”表示“提高照护效率”。",
+          "detail": {
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "form": "improve 的 -ing 形式，表示相应动作或持续状态",
+            "context": "改善。此处“improving care efficiency”表示“提高照护效率”。"
+          }
+        },
+        {
+          "id": "b6-w11",
+          "start": 126,
+          "end": 130,
+          "surface": "care",
+          "lemma": "care",
+          "context": "照护、护理；这里是面向老年人的日常照料。此处“improving care efficiency”表示“提高照护效率”。",
+          "detail": {
+            "ipa": "/ker/",
+            "pos": "n.",
+            "common": "照顾；护理；小心；关心",
+            "context": "照护、护理；这里是面向老年人的日常照料。此处“improving care efficiency”表示“提高照护效率”。"
+          }
+        },
+        {
+          "id": "b6-w12",
+          "start": 131,
+          "end": 141,
+          "surface": "efficiency",
+          "lemma": "efficiency",
+          "context": "效率。此处“improving care efficiency”表示“提高照护效率”。",
+          "detail": {
+            "ipa": "/ɪˈfɪʃənsi/",
+            "pos": "n.",
+            "common": "效率；效能",
+            "context": "效率。此处“improving care efficiency”表示“提高照护效率”。"
+          }
+        },
+        {
+          "id": "b6-w13",
+          "start": 146,
+          "end": 152,
+          "surface": "making",
+          "lemma": "make",
+          "context": "制作。此处“making older people's lives more convenient”表示“便利老年人的生活”。",
+          "detail": {
+            "ipa": "/meɪkɪŋ/",
+            "pos": "v.",
+            "common": "制作；使；让；作出",
+            "form": "make 的 -ing 形式，表示相应动作或持续状态",
+            "context": "制作。此处“making older people's lives more convenient”表示“便利老年人的生活”。"
+          }
+        },
+        {
+          "id": "b6-w14",
+          "start": 153,
+          "end": 158,
+          "surface": "older",
+          "lemma": "old",
+          "context": "年纪更大的。此处“making older people's lives more convenient”表示“便利老年人的生活”。",
+          "detail": {
+            "ipa": "/ˈoʊldər/",
+            "pos": "adj.",
+            "common": "年纪更大的；较年长的；年代更久的",
+            "form": "old 的比较级，指年龄更大或较年长",
+            "context": "年纪更大的。此处“making older people's lives more convenient”表示“便利老年人的生活”。"
+          }
+        },
+        {
+          "id": "b6-w15",
+          "start": 159,
+          "end": 167,
+          "surface": "people's",
+          "lemma": "people",
+          "context": "人。此处“making older people's lives more convenient”表示“便利老年人的生活”。",
+          "detail": {
+            "ipa": "/ˈpiːpəlz/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "form": "people 的所有格，表示“人们的”",
+            "context": "人。此处“making older people's lives more convenient”表示“便利老年人的生活”。"
+          }
+        },
+        {
+          "id": "b6-w16",
+          "start": 168,
+          "end": 173,
+          "surface": "lives",
+          "lemma": "life",
+          "context": "生命。此处“making older people's lives more convenient”表示“便利老年人的生活”。",
+          "detail": {
+            "ipa": "/laɪvz/",
+            "pos": "n.",
+            "common": "生命；生活；人生",
+            "form": "life 的复数，此处表示不同人的生活",
+            "context": "生命。此处“making older people's lives more convenient”表示“便利老年人的生活”。"
+          }
+        },
+        {
+          "id": "b6-w17",
+          "start": 179,
+          "end": 189,
+          "surface": "convenient",
+          "lemma": "convenient",
+          "context": "方便的。此处“making older people's lives more convenient”表示“便利老年人的生活”。",
+          "detail": {
+            "ipa": "/kənˈviːniənt/",
+            "pos": "adj.",
+            "common": "方便的；便利的；合适的",
+            "context": "方便的。此处“making older people's lives more convenient”表示“便利老年人的生活”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "First and foremost, respondents' generally positive views can partly be explained by the tangible benefits, including saving time and labor, improving care efficiency and making older people's lives more convenient.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "reason-english-block",
+      "section": "三档完整句",
+      "items": [
+        {
+          "id": "b7-w0",
+          "start": 10,
+          "end": 18,
+          "surface": "foremost",
+          "lemma": "foremost",
+          "context": "与 first and 构成“首先／首要的是”，用来引出第一个原因。",
+          "detail": {
+            "ipa": "/ˈfɔːrmoʊst/",
+            "pos": "adv.",
+            "common": "首先；首要地",
+            "context": "与 first and 构成“首先／首要的是”，用来引出第一个原因。"
+          }
+        },
+        {
+          "id": "b7-w1",
+          "start": 20,
+          "end": 31,
+          "surface": "respondents",
+          "lemma": "respondent",
+          "context": "受访者；指参加调查并作出回答的人。此处“respondents' generally positive views”表示“受访者总体积极的看法”。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-9",
+          "ipa": "/rɪˈspɒndənt/",
+          "pos": "n.",
+          "meaning": "受访者；回答者",
+          "memory": "respond 回答；回应 + ent 人：负责 respond、作出回答的那个人，就是 respondent → 受访者；回答者。",
+          "sourceWord": "respondent"
+        },
+        {
+          "id": "b7-w2",
+          "start": 33,
+          "end": 42,
+          "surface": "generally",
+          "lemma": "generally",
+          "context": "总体上、普遍地；修饰 positive，概括受访者整体的评价倾向。此处“respondents' generally positive views”表示“受访者总体积极的看法”。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-10",
+          "ipa": "/ˈdʒenrəli/",
+          "pos": "adv.",
+          "meaning": "总体上；通常",
+          "memory": "gene 基因 + rally 集会：把各种 gene 都 rally 聚到一起，从整体来看 → 总体上；通常。",
+          "sourceWord": "generally"
+        },
+        {
+          "id": "b7-w3",
+          "start": 43,
+          "end": 51,
+          "surface": "positive",
+          "lemma": "positive",
+          "context": "积极的、正面的；这里形容受访者对主题的评价。此处“respondents' generally positive views”表示“受访者总体积极的看法”。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-11",
+          "ipa": "/ˈpɒzətɪv/",
+          "pos": "adj.",
+          "meaning": "积极的；正面的",
+          "memory": "po + sit 坐 + ive：sit 坐得端正，心态也摆正，给出正面的评价 → 积极的；正面的。",
+          "sourceWord": "positive"
+        },
+        {
+          "id": "b7-w4",
+          "start": 52,
+          "end": 57,
+          "surface": "views",
+          "lemma": "view",
+          "context": "看法、评价；这里指受访者对图表主题的意见，不是景色。此处“respondents' generally positive views”表示“受访者总体积极的看法”。",
+          "detail": {
+            "ipa": "/vjuːz/",
+            "pos": "n.",
+            "common": "看法；观点；视野；景色",
+            "form": "view 的复数形式",
+            "context": "看法、评价；这里指受访者对图表主题的意见，不是景色。此处“respondents' generally positive views”表示“受访者总体积极的看法”。"
+          }
+        },
+        {
+          "id": "b7-w5",
+          "start": 62,
+          "end": 68,
+          "surface": "partly",
+          "lemma": "partly",
+          "context": "在一定程度上；说明益处可以解释这一现象的一部分原因，并不是唯一原因。",
+          "detail": {
+            "ipa": "/ˈpɑːrtli/",
+            "pos": "adv.",
+            "common": "部分地；在一定程度上",
+            "context": "在一定程度上；说明益处可以解释这一现象的一部分原因，并不是唯一原因。"
+          }
+        },
+        {
+          "id": "b7-w6",
+          "start": 72,
+          "end": 81,
+          "surface": "explained",
+          "lemma": "explain",
+          "context": "解释；此处为被动表达 explained by，表示数据特征可以用后面的益处来解释。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-0",
+          "ipa": "/ɪkˈspleɪn/",
+          "pos": "v.",
+          "meaning": "解释；说明",
+          "memory": "plain 清楚的；明白的：把一件事情说得 plain、说清楚，就是 explain → 解释；说明。",
+          "sourceWord": "explain"
+        },
+        {
+          "id": "b7-w7",
+          "start": 89,
+          "end": 97,
+          "surface": "tangible",
+          "lemma": "tangible",
+          "context": "切实的、实际可感受到的；修饰 benefits，强调实际好处。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-1",
+          "ipa": "/ˈtændʒəbl/",
+          "pos": "adj.",
+          "meaning": "切实的；有形的",
+          "memory": "tang “烫” + ible 能……的：能“烫”到手、能真切感受到，说明不是虚的 → 切实的；有形的。",
+          "sourceWord": "tangible"
+        },
+        {
+          "id": "b7-w8",
+          "start": 98,
+          "end": 106,
+          "surface": "benefits",
+          "lemma": "benefit",
+          "context": "益处、好处；这里指人们从产品、服务或活动中获得的实际好处。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-2",
+          "ipa": "/ˈbenɪfɪt/",
+          "pos": "n.",
+          "meaning": "益处；好处",
+          "memory": "Be 变 + ne 能 + fit，重点抓 fit 健康的；合适的：能让你变得更 fit，就是一种 benefit → 益处；好处。",
+          "sourceWord": "benefit"
+        },
+        {
+          "id": "b7-w9",
+          "start": 108,
+          "end": 117,
+          "surface": "including",
+          "lemma": "including",
+          "context": "包括；引出三项具体益处 A、B 和 C。",
+          "detail": {
+            "ipa": "/ɪnˈkluːdɪŋ/",
+            "pos": "prep.",
+            "common": "包括；包含在内",
+            "context": "包括；引出三项具体益处 A、B 和 C。"
+          }
+        },
+        {
+          "id": "b7-w10",
+          "start": 118,
+          "end": 124,
+          "surface": "saving",
+          "lemma": "save",
+          "context": "节省。此处“saving time and labor”表示“节省时间和人力”。",
+          "detail": {
+            "ipa": "/seɪvɪŋ/",
+            "pos": "v.",
+            "common": "节省；储存；挽救",
+            "form": "save 的 -ing 形式，表示相应动作或持续状态",
+            "context": "节省。此处“saving time and labor”表示“节省时间和人力”。"
+          }
+        },
+        {
+          "id": "b7-w11",
+          "start": 125,
+          "end": 129,
+          "surface": "time",
+          "lemma": "time",
+          "context": "时间。此处“saving time and labor”表示“节省时间和人力”。",
+          "detail": {
+            "ipa": "/taɪm/",
+            "pos": "n.",
+            "common": "时间；时候；次数",
+            "context": "时间。此处“saving time and labor”表示“节省时间和人力”。"
+          }
+        },
+        {
+          "id": "b7-w12",
+          "start": 134,
+          "end": 139,
+          "surface": "labor",
+          "lemma": "labor",
+          "context": "劳力、人力；saving labor 表示减少需要付出的劳动。此处“saving time and labor”表示“节省时间和人力”。",
+          "detail": {
+            "ipa": "/ˈleɪbər/",
+            "pos": "n.",
+            "common": "劳动；劳力；人力",
+            "context": "劳力、人力；saving labor 表示减少需要付出的劳动。此处“saving time and labor”表示“节省时间和人力”。"
+          }
+        },
+        {
+          "id": "b7-w13",
+          "start": 141,
+          "end": 150,
+          "surface": "improving",
+          "lemma": "improve",
+          "context": "改善。此处“improving care efficiency”表示“提高照护效率”。",
+          "detail": {
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "form": "improve 的 -ing 形式，表示相应动作或持续状态",
+            "context": "改善。此处“improving care efficiency”表示“提高照护效率”。"
+          }
+        },
+        {
+          "id": "b7-w14",
+          "start": 151,
+          "end": 155,
+          "surface": "care",
+          "lemma": "care",
+          "context": "照护、护理；这里是面向老年人的日常照料。此处“improving care efficiency”表示“提高照护效率”。",
+          "detail": {
+            "ipa": "/ker/",
+            "pos": "n.",
+            "common": "照顾；护理；小心；关心",
+            "context": "照护、护理；这里是面向老年人的日常照料。此处“improving care efficiency”表示“提高照护效率”。"
+          }
+        },
+        {
+          "id": "b7-w15",
+          "start": 156,
+          "end": 166,
+          "surface": "efficiency",
+          "lemma": "efficiency",
+          "context": "效率。此处“improving care efficiency”表示“提高照护效率”。",
+          "detail": {
+            "ipa": "/ɪˈfɪʃənsi/",
+            "pos": "n.",
+            "common": "效率；效能",
+            "context": "效率。此处“improving care efficiency”表示“提高照护效率”。"
+          }
+        },
+        {
+          "id": "b7-w16",
+          "start": 171,
+          "end": 177,
+          "surface": "making",
+          "lemma": "make",
+          "context": "制作。此处“making older people's lives more convenient”表示“便利老年人的生活”。",
+          "detail": {
+            "ipa": "/meɪkɪŋ/",
+            "pos": "v.",
+            "common": "制作；使；让；作出",
+            "form": "make 的 -ing 形式，表示相应动作或持续状态",
+            "context": "制作。此处“making older people's lives more convenient”表示“便利老年人的生活”。"
+          }
+        },
+        {
+          "id": "b7-w17",
+          "start": 178,
+          "end": 183,
+          "surface": "older",
+          "lemma": "old",
+          "context": "年纪更大的。此处“making older people's lives more convenient”表示“便利老年人的生活”。",
+          "detail": {
+            "ipa": "/ˈoʊldər/",
+            "pos": "adj.",
+            "common": "年纪更大的；较年长的；年代更久的",
+            "form": "old 的比较级，指年龄更大或较年长",
+            "context": "年纪更大的。此处“making older people's lives more convenient”表示“便利老年人的生活”。"
+          }
+        },
+        {
+          "id": "b7-w18",
+          "start": 184,
+          "end": 192,
+          "surface": "people's",
+          "lemma": "people",
+          "context": "人。此处“making older people's lives more convenient”表示“便利老年人的生活”。",
+          "detail": {
+            "ipa": "/ˈpiːpəlz/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "form": "people 的所有格，表示“人们的”",
+            "context": "人。此处“making older people's lives more convenient”表示“便利老年人的生活”。"
+          }
+        },
+        {
+          "id": "b7-w19",
+          "start": 193,
+          "end": 198,
+          "surface": "lives",
+          "lemma": "life",
+          "context": "生命。此处“making older people's lives more convenient”表示“便利老年人的生活”。",
+          "detail": {
+            "ipa": "/laɪvz/",
+            "pos": "n.",
+            "common": "生命；生活；人生",
+            "form": "life 的复数，此处表示不同人的生活",
+            "context": "生命。此处“making older people's lives more convenient”表示“便利老年人的生活”。"
+          }
+        },
+        {
+          "id": "b7-w20",
+          "start": 204,
+          "end": 214,
+          "surface": "convenient",
+          "lemma": "convenient",
+          "context": "方便的。此处“making older people's lives more convenient”表示“便利老年人的生活”。",
+          "detail": {
+            "ipa": "/kənˈviːniənt/",
+            "pos": "adj.",
+            "common": "方便的；便利的；合适的",
+            "context": "方便的。此处“making older people's lives more convenient”表示“便利老年人的生活”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "First and foremost, the relatively high proportion of consumers who fully or partly accept elderly-care robots can partly be explained by the tangible benefits, including saving time and labor, improving care efficiency and making older people's lives more convenient.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "reason-english-block",
+      "section": "三档完整句",
+      "items": [
+        {
+          "id": "b8-w0",
+          "start": 10,
+          "end": 18,
+          "surface": "foremost",
+          "lemma": "foremost",
+          "context": "与 first and 构成“首先／首要的是”，用来引出第一个原因。",
+          "detail": {
+            "ipa": "/ˈfɔːrmoʊst/",
+            "pos": "adv.",
+            "common": "首先；首要地",
+            "context": "与 first and 构成“首先／首要的是”，用来引出第一个原因。"
+          }
+        },
+        {
+          "id": "b8-w1",
+          "start": 24,
+          "end": 34,
+          "surface": "relatively",
+          "lemma": "relatively",
+          "context": "相对地。此处“the relatively high proportion of consumers who fully or partly accept elderly-care robots”表示“完全或部分接受养老机器人的消费者所占的相对较高比例”。",
+          "detail": {
+            "ipa": "/ˈrelətɪvli/",
+            "pos": "adv.",
+            "common": "相对地；比较而言",
+            "context": "相对地。此处“the relatively high proportion of consumers who fully or partly accept elderly-care robots”表示“完全或部分接受养老机器人的消费者所占的相对较高比例”。"
+          }
+        },
+        {
+          "id": "b8-w2",
+          "start": 35,
+          "end": 39,
+          "surface": "high",
+          "lemma": "high",
+          "context": "高的。此处“the relatively high proportion of consumers who fully or partly accept elderly-care robots”表示“完全或部分接受养老机器人的消费者所占的相对较高比例”。",
+          "detail": {
+            "ipa": "/haɪ/",
+            "pos": "adj.",
+            "common": "高的；程度高的；数量大的",
+            "context": "高的。此处“the relatively high proportion of consumers who fully or partly accept elderly-care robots”表示“完全或部分接受养老机器人的消费者所占的相对较高比例”。"
+          }
+        },
+        {
+          "id": "b8-w3",
+          "start": 40,
+          "end": 50,
+          "surface": "proportion",
+          "lemma": "proportion",
+          "context": "比例、占比；表示某一类人在受访者或总体中所占的份额。此处“the relatively high proportion of consumers who fully or partly accept elderly-care robots”表示“完全或部分接受养老机器人的消费者所占的相对较高比例”。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-8",
+          "ipa": "/prəˈpɔːʃn/",
+          "pos": "n.",
+          "meaning": "比例；占比",
+          "memory": "portion 部分；份额：看每一个 portion 部分到底占多少，就是看 proportion → 比例；占比。",
+          "sourceWord": "proportion"
+        },
+        {
+          "id": "b8-w4",
+          "start": 54,
+          "end": 63,
+          "surface": "consumers",
+          "lemma": "consumer",
+          "context": "消费者。此处“the relatively high proportion of consumers who fully or partly accept elderly-care robots”表示“完全或部分接受养老机器人的消费者所占的相对较高比例”。",
+          "detail": {
+            "ipa": "/kənˈsuːmərz/",
+            "pos": "n.",
+            "common": "消费者；用户；使用者",
+            "form": "consumer 的复数形式",
+            "context": "消费者。此处“the relatively high proportion of consumers who fully or partly accept elderly-care robots”表示“完全或部分接受养老机器人的消费者所占的相对较高比例”。"
+          }
+        },
+        {
+          "id": "b8-w5",
+          "start": 68,
+          "end": 73,
+          "surface": "fully",
+          "lemma": "fully",
+          "context": "充分地。此处“the relatively high proportion of consumers who fully or partly accept elderly-care robots”表示“完全或部分接受养老机器人的消费者所占的相对较高比例”。",
+          "detail": {
+            "ipa": "/ˈfʊli/",
+            "pos": "adv.",
+            "common": "充分地；完全地",
+            "context": "充分地。此处“the relatively high proportion of consumers who fully or partly accept elderly-care robots”表示“完全或部分接受养老机器人的消费者所占的相对较高比例”。"
+          }
+        },
+        {
+          "id": "b8-w6",
+          "start": 77,
+          "end": 83,
+          "surface": "partly",
+          "lemma": "partly",
+          "context": "在一定程度上；说明益处可以解释这一现象的一部分原因，并不是唯一原因。此处“the relatively high proportion of consumers who fully or partly accept elderly-care robots”表示“完全或部分接受养老机器人的消费者所占的相对较高比例”。",
+          "detail": {
+            "ipa": "/ˈpɑːrtli/",
+            "pos": "adv.",
+            "common": "部分地；在一定程度上",
+            "context": "在一定程度上；说明益处可以解释这一现象的一部分原因，并不是唯一原因。此处“the relatively high proportion of consumers who fully or partly accept elderly-care robots”表示“完全或部分接受养老机器人的消费者所占的相对较高比例”。"
+          }
+        },
+        {
+          "id": "b8-w7",
+          "start": 84,
+          "end": 90,
+          "surface": "accept",
+          "lemma": "accept",
+          "context": "接受。此处“the relatively high proportion of consumers who fully or partly accept elderly-care robots”表示“完全或部分接受养老机器人的消费者所占的相对较高比例”。",
+          "detail": {
+            "ipa": "/əkˈsept/",
+            "pos": "v.",
+            "common": "接受；认可；同意",
+            "context": "接受。此处“the relatively high proportion of consumers who fully or partly accept elderly-care robots”表示“完全或部分接受养老机器人的消费者所占的相对较高比例”。"
+          }
+        },
+        {
+          "id": "b8-w8",
+          "start": 91,
+          "end": 103,
+          "surface": "elderly-care",
+          "lemma": "elderly-care",
+          "context": "养老的。此处“the relatively high proportion of consumers who fully or partly accept elderly-care robots”表示“完全或部分接受养老机器人的消费者所占的相对较高比例”。",
+          "detail": {
+            "ipa": "/ˌeldərliˈker/",
+            "pos": "adj.",
+            "common": "养老的；老年照护的（复合修饰语）",
+            "context": "养老的。此处“the relatively high proportion of consumers who fully or partly accept elderly-care robots”表示“完全或部分接受养老机器人的消费者所占的相对较高比例”。"
+          }
+        },
+        {
+          "id": "b8-w9",
+          "start": 104,
+          "end": 110,
+          "surface": "robots",
+          "lemma": "robot",
+          "context": "机器人。此处“the relatively high proportion of consumers who fully or partly accept elderly-care robots”表示“完全或部分接受养老机器人的消费者所占的相对较高比例”。",
+          "detail": {
+            "ipa": "/ˈroʊbɑːts/",
+            "pos": "n.",
+            "common": "机器人；自动装置",
+            "form": "robot 的复数形式",
+            "context": "机器人。此处“the relatively high proportion of consumers who fully or partly accept elderly-care robots”表示“完全或部分接受养老机器人的消费者所占的相对较高比例”。"
+          }
+        },
+        {
+          "id": "b8-w10",
+          "start": 115,
+          "end": 121,
+          "surface": "partly",
+          "lemma": "partly",
+          "context": "在一定程度上；说明益处可以解释这一现象的一部分原因，并不是唯一原因。",
+          "detail": {
+            "ipa": "/ˈpɑːrtli/",
+            "pos": "adv.",
+            "common": "部分地；在一定程度上",
+            "context": "在一定程度上；说明益处可以解释这一现象的一部分原因，并不是唯一原因。"
+          }
+        },
+        {
+          "id": "b8-w11",
+          "start": 125,
+          "end": 134,
+          "surface": "explained",
+          "lemma": "explain",
+          "context": "解释；此处为被动表达 explained by，表示数据特征可以用后面的益处来解释。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-0",
+          "ipa": "/ɪkˈspleɪn/",
+          "pos": "v.",
+          "meaning": "解释；说明",
+          "memory": "plain 清楚的；明白的：把一件事情说得 plain、说清楚，就是 explain → 解释；说明。",
+          "sourceWord": "explain"
+        },
+        {
+          "id": "b8-w12",
+          "start": 142,
+          "end": 150,
+          "surface": "tangible",
+          "lemma": "tangible",
+          "context": "切实的、实际可感受到的；修饰 benefits，强调实际好处。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-1",
+          "ipa": "/ˈtændʒəbl/",
+          "pos": "adj.",
+          "meaning": "切实的；有形的",
+          "memory": "tang “烫” + ible 能……的：能“烫”到手、能真切感受到，说明不是虚的 → 切实的；有形的。",
+          "sourceWord": "tangible"
+        },
+        {
+          "id": "b8-w13",
+          "start": 151,
+          "end": 159,
+          "surface": "benefits",
+          "lemma": "benefit",
+          "context": "益处、好处；这里指人们从产品、服务或活动中获得的实际好处。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-2",
+          "ipa": "/ˈbenɪfɪt/",
+          "pos": "n.",
+          "meaning": "益处；好处",
+          "memory": "Be 变 + ne 能 + fit，重点抓 fit 健康的；合适的：能让你变得更 fit，就是一种 benefit → 益处；好处。",
+          "sourceWord": "benefit"
+        },
+        {
+          "id": "b8-w14",
+          "start": 161,
+          "end": 170,
+          "surface": "including",
+          "lemma": "including",
+          "context": "包括；引出三项具体益处 A、B 和 C。",
+          "detail": {
+            "ipa": "/ɪnˈkluːdɪŋ/",
+            "pos": "prep.",
+            "common": "包括；包含在内",
+            "context": "包括；引出三项具体益处 A、B 和 C。"
+          }
+        },
+        {
+          "id": "b8-w15",
+          "start": 171,
+          "end": 177,
+          "surface": "saving",
+          "lemma": "save",
+          "context": "节省。此处“saving time and labor”表示“节省时间和人力”。",
+          "detail": {
+            "ipa": "/seɪvɪŋ/",
+            "pos": "v.",
+            "common": "节省；储存；挽救",
+            "form": "save 的 -ing 形式，表示相应动作或持续状态",
+            "context": "节省。此处“saving time and labor”表示“节省时间和人力”。"
+          }
+        },
+        {
+          "id": "b8-w16",
+          "start": 178,
+          "end": 182,
+          "surface": "time",
+          "lemma": "time",
+          "context": "时间。此处“saving time and labor”表示“节省时间和人力”。",
+          "detail": {
+            "ipa": "/taɪm/",
+            "pos": "n.",
+            "common": "时间；时候；次数",
+            "context": "时间。此处“saving time and labor”表示“节省时间和人力”。"
+          }
+        },
+        {
+          "id": "b8-w17",
+          "start": 187,
+          "end": 192,
+          "surface": "labor",
+          "lemma": "labor",
+          "context": "劳力、人力；saving labor 表示减少需要付出的劳动。此处“saving time and labor”表示“节省时间和人力”。",
+          "detail": {
+            "ipa": "/ˈleɪbər/",
+            "pos": "n.",
+            "common": "劳动；劳力；人力",
+            "context": "劳力、人力；saving labor 表示减少需要付出的劳动。此处“saving time and labor”表示“节省时间和人力”。"
+          }
+        },
+        {
+          "id": "b8-w18",
+          "start": 194,
+          "end": 203,
+          "surface": "improving",
+          "lemma": "improve",
+          "context": "改善。此处“improving care efficiency”表示“提高照护效率”。",
+          "detail": {
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "form": "improve 的 -ing 形式，表示相应动作或持续状态",
+            "context": "改善。此处“improving care efficiency”表示“提高照护效率”。"
+          }
+        },
+        {
+          "id": "b8-w19",
+          "start": 204,
+          "end": 208,
+          "surface": "care",
+          "lemma": "care",
+          "context": "照护、护理；这里是面向老年人的日常照料。此处“improving care efficiency”表示“提高照护效率”。",
+          "detail": {
+            "ipa": "/ker/",
+            "pos": "n.",
+            "common": "照顾；护理；小心；关心",
+            "context": "照护、护理；这里是面向老年人的日常照料。此处“improving care efficiency”表示“提高照护效率”。"
+          }
+        },
+        {
+          "id": "b8-w20",
+          "start": 209,
+          "end": 219,
+          "surface": "efficiency",
+          "lemma": "efficiency",
+          "context": "效率。此处“improving care efficiency”表示“提高照护效率”。",
+          "detail": {
+            "ipa": "/ɪˈfɪʃənsi/",
+            "pos": "n.",
+            "common": "效率；效能",
+            "context": "效率。此处“improving care efficiency”表示“提高照护效率”。"
+          }
+        },
+        {
+          "id": "b8-w21",
+          "start": 224,
+          "end": 230,
+          "surface": "making",
+          "lemma": "make",
+          "context": "制作。此处“making older people's lives more convenient”表示“便利老年人的生活”。",
+          "detail": {
+            "ipa": "/meɪkɪŋ/",
+            "pos": "v.",
+            "common": "制作；使；让；作出",
+            "form": "make 的 -ing 形式，表示相应动作或持续状态",
+            "context": "制作。此处“making older people's lives more convenient”表示“便利老年人的生活”。"
+          }
+        },
+        {
+          "id": "b8-w22",
+          "start": 231,
+          "end": 236,
+          "surface": "older",
+          "lemma": "old",
+          "context": "年纪更大的。此处“making older people's lives more convenient”表示“便利老年人的生活”。",
+          "detail": {
+            "ipa": "/ˈoʊldər/",
+            "pos": "adj.",
+            "common": "年纪更大的；较年长的；年代更久的",
+            "form": "old 的比较级，指年龄更大或较年长",
+            "context": "年纪更大的。此处“making older people's lives more convenient”表示“便利老年人的生活”。"
+          }
+        },
+        {
+          "id": "b8-w23",
+          "start": 237,
+          "end": 245,
+          "surface": "people's",
+          "lemma": "people",
+          "context": "人。此处“making older people's lives more convenient”表示“便利老年人的生活”。",
+          "detail": {
+            "ipa": "/ˈpiːpəlz/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "form": "people 的所有格，表示“人们的”",
+            "context": "人。此处“making older people's lives more convenient”表示“便利老年人的生活”。"
+          }
+        },
+        {
+          "id": "b8-w24",
+          "start": 246,
+          "end": 251,
+          "surface": "lives",
+          "lemma": "life",
+          "context": "生命。此处“making older people's lives more convenient”表示“便利老年人的生活”。",
+          "detail": {
+            "ipa": "/laɪvz/",
+            "pos": "n.",
+            "common": "生命；生活；人生",
+            "form": "life 的复数，此处表示不同人的生活",
+            "context": "生命。此处“making older people's lives more convenient”表示“便利老年人的生活”。"
+          }
+        },
+        {
+          "id": "b8-w25",
+          "start": 257,
+          "end": 267,
+          "surface": "convenient",
+          "lemma": "convenient",
+          "context": "方便的。此处“making older people's lives more convenient”表示“便利老年人的生活”。",
+          "detail": {
+            "ipa": "/kənˈviːniənt/",
+            "pos": "adj.",
+            "common": "方便的；便利的；合适的",
+            "context": "方便的。此处“making older people's lives more convenient”表示“便利老年人的生活”。"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-9",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 9,
+      "heading": "respondent  n. 受访者；回答者",
+      "word": "respondent",
+      "lemmas": [
+        "respondent"
+      ],
+      "ipa": "/rɪˈspɒndənt/",
+      "pos": "n.",
+      "meaning": "受访者；回答者",
+      "memory": "respond 回答；回应 + ent 人：负责 respond、作出回答的那个人，就是 respondent → 受访者；回答者。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-10",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 10,
+      "heading": "generally  adv. 总体上；通常",
+      "word": "generally",
+      "lemmas": [
+        "generally"
+      ],
+      "ipa": "/ˈdʒenrəli/",
+      "pos": "adv.",
+      "meaning": "总体上；通常",
+      "memory": "gene 基因 + rally 集会：把各种 gene 都 rally 聚到一起，从整体来看 → 总体上；通常。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-11",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 11,
+      "heading": "positive  adj. 积极的；正面的",
+      "word": "positive",
+      "lemmas": [
+        "positive"
+      ],
+      "ipa": "/ˈpɒzətɪv/",
+      "pos": "adj.",
+      "meaning": "积极的；正面的",
+      "memory": "po + sit 坐 + ive：sit 坐得端正，心态也摆正，给出正面的评价 → 积极的；正面的。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-8",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 8,
+      "heading": "proportion  n. 比例；占比",
+      "word": "proportion",
+      "lemmas": [
+        "proportion"
+      ],
+      "ipa": "/prəˈpɔːʃn/",
+      "pos": "n.",
+      "meaning": "比例；占比",
+      "memory": "portion 部分；份额：看每一个 portion 部分到底占多少，就是看 proportion → 比例；占比。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-0",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 0,
+      "heading": "explain  v. 解释；说明",
+      "word": "explain",
+      "lemmas": [
+        "explain"
+      ],
+      "ipa": "/ɪkˈspleɪn/",
+      "pos": "v.",
+      "meaning": "解释；说明",
+      "memory": "plain 清楚的；明白的：把一件事情说得 plain、说清楚，就是 explain → 解释；说明。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-1",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 1,
+      "heading": "tangible  adj. 切实的；有形的",
+      "word": "tangible",
+      "lemmas": [
+        "tangible"
+      ],
+      "ipa": "/ˈtændʒəbl/",
+      "pos": "adj.",
+      "meaning": "切实的；有形的",
+      "memory": "tang “烫” + ible 能……的：能“烫”到手、能真切感受到，说明不是虚的 → 切实的；有形的。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-2",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 2,
+      "heading": "benefit  n. 益处；好处",
+      "word": "benefit",
+      "lemmas": [
+        "benefit"
+      ],
+      "ipa": "/ˈbenɪfɪt/",
+      "pos": "n.",
+      "meaning": "益处；好处",
+      "memory": "Be 变 + ne 能 + fit，重点抓 fit 健康的；合适的：能让你变得更 fit，就是一种 benefit → 益处；好处。"
+    }
+  ],
+  "detailVersion": "20260917-benefit1"
+}

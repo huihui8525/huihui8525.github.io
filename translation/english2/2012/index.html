@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-CN"><head><!--bf-offline--><script>window.__BG="../../../../..";</script><script src="../../../../../_offline-data.js"></script><script src="../../../../../_offline-api.js"></script><!--/bf-offline--><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>2012 年英语二翻译</title><style>
+body{margin:0;background:#f4f0e8;color:#202124;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",Arial,sans-serif}.wrap{max-width:760px;margin:0 auto;padding:18px}.top,.card{background:#fffaf1;border:1px solid #ded2c2;border-radius:14px;padding:16px;margin-bottom:12px}a{color:#a43a2f;font-weight:850;text-decoration:none}h1{font-size:28px;margin:10px 0}.grid{display:grid;gap:12px}.card{display:block;color:#202124}.card b{display:block;font-size:20px;color:#174a7c;margin-bottom:6px}.card span{color:#6b6258;line-height:1.55}@media(max-width:560px){.wrap{padding:0}.top,.card{border-radius:0;border-left:0;border-right:0}}
+</style></head><body><div class="wrap"><header class="top"><a href="../../../index.html">返回上一级</a><h1>2012 年英语二翻译</h1><p>选择翻译词汇、句子分析或全文翻译。</p></header><main class="grid"><a class="card" href="./vocab/index.html"><b>01 翻译词汇</b><span>核心词、固定搭配与八哥发音。</span></a><a class="card" href="./sentence-analysis/index.html"><b>02 句子分析</b><span>每一句翻译原句的四步法分析与读音。</span></a><a class="card" href="./full-translation/index.html"><b>03 全文翻译</b><span>整篇英文、整篇中文和合并后的整篇读音。</span></a></main></div><script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body></html>

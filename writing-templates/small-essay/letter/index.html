@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN" data-small-warm="20260911-small-warm1">
+  <head><!--bf-offline--><script>window.__BG="../../../../..";</script><script src="../../../../../_offline-data.js"></script><script src="../../../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小作文书信</title>
+    <link rel="stylesheet" href="../../release-assets/portal.css?v=20260912-small-homework-release1">
+    <link rel="stylesheet" href="../../style.css?v=20260912-small-homework-release1">
+    <style>
+      #letter-body .letter-paragraph-link {
+        grid-template-columns: minmax(0, 1fr) auto;
+      }
+      #letter-body .letter-paragraph-heading {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    </style>
+  <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="../warm-wordtips/warm.css?v=20260912-small-homework-release1">
+  </head>
+  <body class="writing-page">
+    <main>
+      <a class="back" href="../../index.html?v=20260912-small-homework-release1">返回作文模版</a>
+      <section class="hero">
+        <span class="kicker">小作文 · 01</span>
+        <h1>书信</h1>
+        <p>先看完整框架，再学习人称落款和三段正文。</p>
+      </section>
+
+      <div class="letter-menu-list" aria-label="书信学习目录">
+        <a class="letter-menu-card" href="framework/index.html?v=20260912-small-homework-release1">
+          <span>01</span>
+          <span class="letter-menu-copy"><strong>书信框架</strong><small>竖版查看完整三段结构</small></span>
+        </a>
+        <a class="letter-menu-card" href="salutation-signoff/index.html?v=20260912-small-homework-release1">
+          <span>02</span>
+          <span class="letter-menu-copy"><strong>人称落款</strong><small>写给谁与谁写的</small></span>
+        </a>
+        <section class="letter-body-overview" id="letter-body">
+          <div class="letter-paragraph-stack">
+            <a class="letter-paragraph-card letter-paragraph-link" href="body/opening/index.html?v=20260912-small-homework-release1">
+              <span class="letter-paragraph-copy"><strong>第一段</strong><small>生人介绍／熟人客套＋写作＋目的</small></span>
+              <span class="letter-paragraph-arrow" aria-hidden="true">›</span>
+            </a>
+
+            <section class="letter-paragraph-card letter-paragraph-plugin-card">
+              <div class="letter-paragraph-heading">
+                <span class="letter-paragraph-copy"><strong>第二段</strong><small>九大正文插件</small></span>
+              </div>
+              <nav class="letter-plugin-grid" aria-label="九大正文插件">
+                <a class="letter-plugin-card" href="body/plugins/explanation/index.html?v=20260912-small-homework-release1"><span>01</span><strong>说明</strong></a>
+                <a class="letter-plugin-card" href="body/plugins/suggestion/index.html?v=20260912-small-homework-release1"><span>02</span><strong>建议</strong></a>
+                <a class="letter-plugin-card" href="body/plugins/reason/index.html?v=20260912-small-homework-release1"><span>03</span><strong>理由</strong></a>
+                <a class="letter-plugin-card" href="body/plugins/response/index.html?v=20260912-small-homework-release1"><span>04</span><strong>回应</strong></a>
+                <a class="letter-plugin-card" href="body/plugins/inquiry/index.html?v=20260912-small-homework-release1"><span>05</span><strong>询问</strong></a>
+                <a class="letter-plugin-card" href="body/plugins/recruitment/index.html?v=20260912-small-homework-release1"><span>06</span><strong>招募</strong></a>
+                <a class="letter-plugin-card" href="body/plugins/arrangement/index.html?v=20260912-small-homework-release1"><span>07</span><strong>安排</strong></a>
+                <a class="letter-plugin-card" href="body/plugins/assistance/index.html?v=20260912-small-homework-release1"><span>08</span><strong>协助</strong></a>
+                <a class="letter-plugin-card" href="body/plugins/complaint/index.html?v=20260912-small-homework-release1"><span>09</span><strong>投诉</strong></a>
+              </nav>
+            </section>
+
+            <a class="letter-paragraph-card letter-paragraph-link" href="body/closing/index.html?v=20260912-small-homework-release1">
+              <span class="letter-paragraph-copy"><strong>第三段</strong><small>第一句功能四选一＋第二句期待回复</small></span>
+              <span class="letter-paragraph-arrow" aria-hidden="true">›</span>
+            </a>
+          </div>
+        </section>
+      </div>
+    </main>
+  <script src="../warm-wordtips/select.js?v=20260912-small-homework-release1"></script>
+    <script src="../warm-wordtips/warm.js?v=20260912-small-homework-release1"></script>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

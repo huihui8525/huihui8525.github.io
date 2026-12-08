@@ -1,0 +1,514 @@
+{
+  "runId": "writing-audio-static-chart-sample-20260909",
+  "module": "writing-templates",
+  "vocabulary": {
+    "coreWords": [
+      {
+        "itemId": "static-word-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+        "blockId": "sentence-word-1",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 0
+        },
+        "displayText": "Chart",
+        "elementText": "Chart /tʃɑːrt/ n. 图表；图示",
+        "spokenText": "chart",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/audio-sample-v1/instant/vocab/static-word-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "static-word-02",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+        "blockId": "sentence-word-2",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 1
+        },
+        "displayText": "Table",
+        "elementText": "Table /ˈteɪbəl/ n. 表格",
+        "spokenText": "table",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/audio-sample-v1/instant/vocab/static-word-02-instant.m4a"
+        }
+      },
+      {
+        "itemId": "static-word-03",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+        "blockId": "sentence-word-3",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 2
+        },
+        "displayText": "Present",
+        "elementText": "Present /prɪˈzent/ v. 展示；呈现",
+        "spokenText": "present",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/audio-sample-v1/instant/vocab/static-word-03-instant.m4a"
+        }
+      },
+      {
+        "itemId": "static-word-04",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+        "blockId": "sentence-word-4",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 3
+        },
+        "displayText": "Data",
+        "elementText": "Data /ˈdeɪtə/ n. 数据；资料",
+        "spokenText": "data",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/audio-sample-v1/instant/vocab/static-word-04-data-ei-v2-instant.m4a"
+        }
+      },
+      {
+        "itemId": "static-word-05",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+        "blockId": "sentence-word-5",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 4
+        },
+        "displayText": "Rank",
+        "elementText": "Rank /ræŋk/ v. 排名；位列",
+        "spokenText": "rank",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/audio-sample-v1/instant/vocab/static-word-05-instant.m4a"
+        }
+      },
+      {
+        "itemId": "static-word-06",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+        "blockId": "sentence-word-6",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 5
+        },
+        "displayText": "Follow",
+        "elementText": "Follow /ˈfɑːloʊ/ v. 跟随；位居其后",
+        "spokenText": "follow",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/audio-sample-v1/instant/vocab/static-word-06-instant.m4a"
+        }
+      },
+      {
+        "itemId": "central-word-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/central-words/",
+        "blockId": "central-word-1",
+        "locator": {
+          "selector": ".term-card h3",
+          "index": 0
+        },
+        "displayText": "Percentage",
+        "elementText": "Percentage /pərˈsentɪdʒ/ n. 百分比；比例",
+        "spokenText": "percentage",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/audio-sample-v1/instant/vocab/central-word-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "central-word-02",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/central-words/",
+        "blockId": "central-word-2",
+        "locator": {
+          "selector": ".term-card h3",
+          "index": 1
+        },
+        "displayText": "Share",
+        "elementText": "Share /ʃer/ n. 份额；占比",
+        "spokenText": "share",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/audio-sample-v1/instant/vocab/central-word-02-instant.m4a"
+        }
+      },
+      {
+        "itemId": "central-word-03",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/central-words/",
+        "blockId": "central-word-3",
+        "locator": {
+          "selector": ".term-card h3",
+          "index": 2
+        },
+        "displayText": "Distribution",
+        "elementText": "Distribution /ˌdɪstrɪˈbjuːʃən/ n. 分布；分配",
+        "spokenText": "distribution",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/audio-sample-v1/instant/vocab/central-word-03-instant.m4a"
+        }
+      },
+      {
+        "itemId": "central-word-04",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/central-words/",
+        "blockId": "central-word-4",
+        "locator": {
+          "selector": ".term-card h3",
+          "index": 3
+        },
+        "displayText": "Rate",
+        "elementText": "Rate n. 比率",
+        "spokenText": "rate",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/audio-sample-v1/instant/vocab/central-word-04-instant.m4a"
+        }
+      },
+      {
+        "itemId": "central-word-05",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/central-words/",
+        "blockId": "central-word-5",
+        "locator": {
+          "selector": ".term-card h3",
+          "index": 4
+        },
+        "displayText": "Way(s)",
+        "elementText": "Way(s) 方式",
+        "spokenText": "way",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/audio-sample-v1/instant/vocab/central-word-05-instant.m4a"
+        }
+      },
+      {
+        "itemId": "central-word-06",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/central-words/",
+        "blockId": "central-word-6",
+        "locator": {
+          "selector": ".term-card h3",
+          "index": 5
+        },
+        "displayText": "Activity／activities",
+        "elementText": "Activity／activities 活动",
+        "spokenText": "activity, activities",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/audio-sample-v1/instant/vocab/central-word-06-instant.m4a"
+        }
+      },
+      {
+        "itemId": "central-word-07",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/central-words/",
+        "blockId": "central-word-7",
+        "locator": {
+          "selector": ".term-card h3",
+          "index": 6
+        },
+        "displayText": "Method(s)",
+        "elementText": "Method(s) 方法",
+        "spokenText": "method",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/audio-sample-v1/instant/vocab/central-word-07-instant.m4a"
+        }
+      },
+      {
+        "itemId": "central-word-08",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/central-words/",
+        "blockId": "central-word-8",
+        "locator": {
+          "selector": ".term-card h3",
+          "index": 7
+        },
+        "displayText": "Mode(s)",
+        "elementText": "Mode(s) 模式；方式",
+        "spokenText": "mode",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/audio-sample-v1/instant/vocab/central-word-08-instant.m4a"
+        }
+      },
+      {
+        "itemId": "central-word-09",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/central-words/",
+        "blockId": "central-word-9",
+        "locator": {
+          "selector": ".term-card h3",
+          "index": 8
+        },
+        "displayText": "Form(s)",
+        "elementText": "Form(s) 形式",
+        "spokenText": "form",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/audio-sample-v1/instant/vocab/central-word-09-instant.m4a"
+        }
+      },
+      {
+        "itemId": "central-word-10",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/central-words/",
+        "blockId": "central-word-10",
+        "locator": {
+          "selector": ".term-card h3",
+          "index": 9
+        },
+        "displayText": "Number",
+        "elementText": "Number 数量",
+        "spokenText": "number",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/audio-sample-v1/instant/vocab/central-word-10-instant.m4a"
+        }
+      },
+      {
+        "itemId": "central-word-11",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/central-words/",
+        "blockId": "central-word-11",
+        "locator": {
+          "selector": ".term-card h3",
+          "index": 10
+        },
+        "displayText": "Subscription(s)",
+        "elementText": "Subscription(s) 用户订阅量；用户量",
+        "spokenText": "subscription",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/audio-sample-v1/instant/vocab/central-word-11-instant.m4a"
+        }
+      },
+      {
+        "itemId": "central-word-12",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/central-words/",
+        "blockId": "central-word-12",
+        "locator": {
+          "selector": ".term-card h3",
+          "index": 11
+        },
+        "displayText": "Volume",
+        "elementText": "Volume 业务量；总量",
+        "spokenText": "volume",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/audio-sample-v1/instant/vocab/central-word-12-instant.m4a"
+        }
+      },
+      {
+        "itemId": "central-word-13",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/central-words/",
+        "blockId": "central-word-13",
+        "locator": {
+          "selector": ".term-card h3",
+          "index": 12
+        },
+        "displayText": "Ownership",
+        "elementText": "Ownership 拥有量",
+        "spokenText": "ownership",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/audio-sample-v1/instant/vocab/central-word-13-instant.m4a"
+        }
+      },
+      {
+        "itemId": "central-word-14",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/central-words/",
+        "blockId": "central-word-14",
+        "locator": {
+          "selector": ".term-card h3",
+          "index": 13
+        },
+        "displayText": "Sales",
+        "elementText": "Sales 销量",
+        "spokenText": "sales",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/audio-sample-v1/instant/vocab/central-word-14-instant.m4a"
+        }
+      },
+      {
+        "itemId": "central-word-15",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/central-words/",
+        "blockId": "central-word-15",
+        "locator": {
+          "selector": ".term-card h3",
+          "index": 14
+        },
+        "displayText": "Output",
+        "elementText": "Output 产量；产出",
+        "spokenText": "output",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/audio-sample-v1/instant/vocab/central-word-15-instant.m4a"
+        }
+      },
+      {
+        "itemId": "central-word-16",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/central-words/",
+        "blockId": "central-word-16",
+        "locator": {
+          "selector": ".term-card h3",
+          "index": 15
+        },
+        "displayText": "Consumption",
+        "elementText": "Consumption 消费量",
+        "spokenText": "consumption",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/audio-sample-v1/instant/vocab/central-word-16-instant.m4a"
+        }
+      },
+      {
+        "itemId": "central-word-17",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/central-words/",
+        "blockId": "central-word-17",
+        "locator": {
+          "selector": ".term-card h3",
+          "index": 16
+        },
+        "displayText": "Purpose",
+        "elementText": "Purpose /ˈpɜːrpəs/ n. 目的；用途",
+        "spokenText": "purpose",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/audio-sample-v1/instant/vocab/central-word-17-instant.m4a"
+        }
+      },
+      {
+        "itemId": "central-word-18",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/central-words/",
+        "blockId": "central-word-18",
+        "locator": {
+          "selector": ".term-card h3",
+          "index": 17
+        },
+        "displayText": "Destination",
+        "elementText": "Destination /ˌdestɪˈneɪʃən/ n. 目的地；去向",
+        "spokenText": "destination",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/audio-sample-v1/instant/vocab/central-word-18-instant.m4a"
+        }
+      },
+      {
+        "itemId": "central-word-19",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/central-words/",
+        "blockId": "central-word-19",
+        "locator": {
+          "selector": ".term-card h3",
+          "index": 18
+        },
+        "displayText": "Change",
+        "elementText": "Change n. 变化",
+        "spokenText": "change",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/audio-sample-v1/instant/vocab/central-word-19-instant.m4a"
+        }
+      },
+      {
+        "itemId": "central-word-20",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/central-words/",
+        "blockId": "central-word-20",
+        "locator": {
+          "selector": ".term-card h3",
+          "index": 19
+        },
+        "displayText": "Attitude(s)",
+        "elementText": "Attitude(s) 态度",
+        "spokenText": "attitude",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/audio-sample-v1/instant/vocab/central-word-20-instant.m4a"
+        }
+      },
+      {
+        "itemId": "central-word-21",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/central-words/",
+        "blockId": "central-word-21",
+        "locator": {
+          "selector": ".term-card h3",
+          "index": 20
+        },
+        "displayText": "Satisfaction",
+        "elementText": "Satisfaction 满意度",
+        "spokenText": "satisfaction",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/audio-sample-v1/instant/vocab/central-word-21-instant.m4a"
+        }
+      },
+      {
+        "itemId": "central-word-22",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/central-words/",
+        "blockId": "central-word-22",
+        "locator": {
+          "selector": ".term-card h3",
+          "index": 21
+        },
+        "displayText": "Factor(s)",
+        "elementText": "Factor(s) 因素",
+        "spokenText": "factor",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/audio-sample-v1/instant/vocab/central-word-22-instant.m4a"
+        }
+      },
+      {
+        "itemId": "central-word-23",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/central-words/",
+        "blockId": "central-word-23",
+        "locator": {
+          "selector": ".term-card h3",
+          "index": 22
+        },
+        "displayText": "View(s)",
+        "elementText": "View(s) 看法；观点",
+        "spokenText": "view",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/audio-sample-v1/instant/vocab/central-word-23-instant.m4a"
+        }
+      },
+      {
+        "itemId": "central-word-24",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/central-words/",
+        "blockId": "central-word-24",
+        "locator": {
+          "selector": ".term-card h3",
+          "index": 23
+        },
+        "displayText": "Acceptance",
+        "elementText": "Acceptance 接受度",
+        "spokenText": "acceptance",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/audio-sample-v1/instant/vocab/central-word-24-instant.m4a"
+        }
+      },
+      {
+        "itemId": "central-word-25",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/central-words/",
+        "blockId": "central-word-25",
+        "locator": {
+          "selector": ".term-card h3",
+          "index": 24
+        },
+        "displayText": "Concern(s)",
+        "elementText": "Concern(s) 担忧；关注点",
+        "spokenText": "concern",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/audio-sample-v1/instant/vocab/central-word-25-instant.m4a"
+        }
+      }
+    ]
+  },
+  "sentenceAnalysis": [
+    {
+      "itemId": "static-sentence-01",
+      "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+      "blockId": "sentence-one",
+      "locator": {
+        "selector": ".template-en",
+        "index": 0
+      },
+      "displayText": "The chart(s)/table present(s) data concerning 【主题T＝中心词＋修饰词】.",
+      "elementText": "The chart(s)/table present(s) data concerning 【主题T＝中心词＋修饰词】.",
+      "spokenText": "The chart presents data concerning topic T.",
+      "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/audio-sample-v1/instant/sentence/static-sentence-01-data-ei-v2-instant.m4a"
+    },
+    {
+      "itemId": "static-sentence-02",
+      "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+      "blockId": "sentence-two",
+      "locator": {
+        "selector": ".template-en",
+        "index": 1
+      },
+      "displayText": "As can be seen, A1 ranks first at 比例%, followed by A2 at 比例%, A3 at 比例% and A4 at 比例%.",
+      "elementText": "As can be seen, A1 ranks first at 比例%, followed by A2 at 比例%, A3 at 比例% and A4 at 比例%.",
+      "spokenText": "As can be seen, A one ranks first at X percent, followed by A two at X percent, A three at X percent and A four at X percent.",
+      "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/audio-sample-v1/instant/sentence/static-sentence-02-instant.m4a"
+    },
+    {
+      "itemId": "static-sentence-03",
+      "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+      "blockId": "sentence-three",
+      "locator": {
+        "selector": ".template-en",
+        "index": 2
+      },
+      "displayText": "Meanwhile/by contrast, the figure for B1 is the highest/lowest at 比例%, with B2 and B3 following at 比例% and 比例% respectively.",
+      "elementText": "Meanwhile/by contrast, the figure for B1 is the highest/lowest at 比例%, with B2 and B3 following at 比例% and 比例% respectively.",
+      "spokenText": "Meanwhile, the figure for B one is the highest at X percent, with B two and B three following at X percent and X percent respectively.",
+      "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/audio-sample-v1/instant/sentence/static-sentence-03-instant.m4a"
+    }
+  ]
+}

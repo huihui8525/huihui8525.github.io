@@ -1,0 +1,476 @@
+{
+  "version": "20260923-homework-combined-latest1",
+  "route": "/baoge/reading-review/writing-templates/homework/combined/exercises/1/",
+  "sources": [],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "Directions:",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "Directions",
+          "lemma": "direction",
+          "id": "w0-0",
+          "detail": {
+            "ipa": "/dəˈrekʃənz/",
+            "pos": "n.",
+            "common": "方向；指示；说明",
+            "context": "写作要求；引出题目规定的任务与限制。此处用于“Directions”这一表达。",
+            "form": "direction 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Write an e-mail of about 100 words to a foreign teacher in your college, inviting him/her to be a judge for the upcoming English speech contest.You should include the details you think necessary.You should write neatly on the ANSWER SHEET.Do not sign your own name at the end of the e-mail. Use “Li Ming” instead.Do not write the address. (10 points)",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "Write",
+          "lemma": "write",
+          "id": "w1-0",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。本处 Write an e-mail 表示“写一封电子邮件”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 9,
+          "end": 15,
+          "surface": "e-mail",
+          "lemma": "e-mail",
+          "id": "w1-9",
+          "detail": {
+            "ipa": "/ˈiːmeɪl/",
+            "pos": "n./v.",
+            "common": "电子邮件；发电子邮件",
+            "context": "电子邮件。本处 Write an e-mail 表示“写一封电子邮件”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 29,
+          "end": 34,
+          "surface": "words",
+          "lemma": "word",
+          "id": "w1-29",
+          "detail": {
+            "ipa": "/wɜːrdz/",
+            "pos": "n.",
+            "common": "单词；词；话语",
+            "context": "单词；这里用于计算题目要求的写作长度。本处 about 100 words 表示“大约一百词，规定写作长度”。",
+            "form": "word 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 40,
+          "end": 47,
+          "surface": "foreign",
+          "lemma": "foreign",
+          "id": "w1-40",
+          "detail": {
+            "ipa": "/ˈfɔːrən/",
+            "pos": "adj.",
+            "common": "外国的；外来的",
+            "context": "外国的。此处用于“a foreign teacher in”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 48,
+          "end": 55,
+          "surface": "teacher",
+          "lemma": "teacher",
+          "id": "w1-48",
+          "detail": {
+            "ipa": "/ˈtiːtʃər/",
+            "pos": "n.",
+            "common": "教师；老师",
+            "context": "教师。此处用于“foreign teacher in your”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 64,
+          "end": 71,
+          "surface": "college",
+          "lemma": "college",
+          "id": "w1-64",
+          "detail": {
+            "ipa": "/ˈkɑːlɪdʒ/",
+            "pos": "n.",
+            "common": "学院；大学",
+            "context": "学院。此处用于“your college, inviting him”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 73,
+          "end": 81,
+          "surface": "inviting",
+          "lemma": "invite",
+          "id": "w1-73",
+          "detail": {
+            "ipa": "/ɪnˈvaɪtɪŋ/",
+            "pos": "v.",
+            "common": "邀请",
+            "context": "邀请。此处用于“college, inviting him/her”这一表达。",
+            "form": "invite 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 98,
+          "end": 103,
+          "surface": "judge",
+          "lemma": "judge",
+          "id": "w1-98",
+          "detail": {
+            "ipa": "/dʒʌdʒ/",
+            "pos": "n.",
+            "common": "评委；裁判；法官",
+            "context": "评委。此处用于“a judge for the”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 112,
+          "end": 120,
+          "surface": "upcoming",
+          "lemma": "upcoming",
+          "id": "w1-112",
+          "detail": {
+            "ipa": "/ˈʌpkʌmɪŋ/",
+            "pos": "adj.",
+            "common": "即将到来的",
+            "context": "即将到来的。此处用于“the upcoming English speech”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 121,
+          "end": 128,
+          "surface": "English",
+          "lemma": "english",
+          "id": "w1-121",
+          "detail": {
+            "ipa": "/ˈɪŋɡlɪʃ/",
+            "pos": "adj.",
+            "common": "英语的；英国的",
+            "context": "英语的；用来说明后面名词的语言或学科属性。本处 English speech contest 表示“英语演讲比赛”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 129,
+          "end": 135,
+          "surface": "speech",
+          "lemma": "speech",
+          "id": "w1-129",
+          "detail": {
+            "ipa": "/spiːtʃ/",
+            "pos": "n.",
+            "common": "演讲；言语",
+            "context": "演讲。本处 English speech contest 表示“英语演讲比赛”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 136,
+          "end": 143,
+          "surface": "contest",
+          "lemma": "contest",
+          "id": "w1-136",
+          "detail": {
+            "ipa": "/ˈkɑːntest/",
+            "pos": "n.",
+            "common": "比赛；竞赛",
+            "context": "比赛。本处 English speech contest 表示“英语演讲比赛”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 155,
+          "end": 162,
+          "surface": "include",
+          "lemma": "include",
+          "id": "w1-155",
+          "detail": {
+            "ipa": "/ɪnˈkluːd/",
+            "pos": "v.",
+            "common": "包括；包含",
+            "context": "包括；列举活动安排、故事内容或主要职责。此处用于“should include the details”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 167,
+          "end": 174,
+          "surface": "details",
+          "lemma": "detail",
+          "id": "w1-167",
+          "detail": {
+            "ipa": "/ˈdiːteɪlz/",
+            "pos": "n.",
+            "common": "细节；具体信息",
+            "context": "细节。此处用于“the details you think”这一表达。",
+            "form": "detail 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 179,
+          "end": 184,
+          "surface": "think",
+          "lemma": "think",
+          "id": "w1-179",
+          "detail": {
+            "ipa": "/θɪŋk/",
+            "pos": "v.",
+            "common": "认为；思考；觉得",
+            "context": "认为。此处用于“you think necessary.You”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 185,
+          "end": 194,
+          "surface": "necessary",
+          "lemma": "necessary",
+          "id": "w1-185",
+          "detail": {
+            "ipa": "/ˈnesəseri/",
+            "pos": "adj.",
+            "common": "必要的；必需的",
+            "context": "必要的。此处用于“think necessary.You should”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 206,
+          "end": 211,
+          "surface": "write",
+          "lemma": "write",
+          "id": "w1-206",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。本处 write neatly 表示“书写工整”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 212,
+          "end": 218,
+          "surface": "neatly",
+          "lemma": "neatly",
+          "id": "w1-212",
+          "detail": {
+            "ipa": "/ˈniːtli/",
+            "pos": "adv.",
+            "common": "整齐地；工整地",
+            "context": "工整地；说明答题时应把字写整齐。本处 write neatly 表示“书写工整”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 226,
+          "end": 232,
+          "surface": "ANSWER",
+          "lemma": "answer",
+          "id": "w1-226",
+          "detail": {
+            "ipa": "/ˈænsər/",
+            "pos": "n.",
+            "common": "答案；答复；回答",
+            "context": "答案。本处 the ANSWER SHEET 表示“答题纸，不是普通床单”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 233,
+          "end": 238,
+          "surface": "SHEET",
+          "lemma": "sheet",
+          "id": "w1-233",
+          "detail": {
+            "ipa": "/ʃiːt/",
+            "pos": "n.",
+            "common": "纸张；表单；薄片",
+            "context": "纸张；ANSWER SHEET 指答题纸。本处 the ANSWER SHEET 表示“答题纸，不是普通床单”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 246,
+          "end": 250,
+          "surface": "sign",
+          "lemma": "sign",
+          "id": "w1-246",
+          "detail": {
+            "ipa": "/saɪn/",
+            "pos": "v.",
+            "common": "签名；署名；签署",
+            "context": "署名；题干要求不要写自己的真实姓名。本处 sign your own name 表示“署上你自己的姓名”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 260,
+          "end": 264,
+          "surface": "name",
+          "lemma": "name",
+          "id": "w1-260",
+          "detail": {
+            "ipa": "/neɪm/",
+            "pos": "n./v.",
+            "common": "名字；名称；命名",
+            "context": "名字。本处 sign your own name 表示“署上你自己的姓名”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 272,
+          "end": 275,
+          "surface": "end",
+          "lemma": "end",
+          "id": "w1-272",
+          "detail": {
+            "ipa": "/end/",
+            "pos": "n./v.",
+            "common": "结尾；结束；末端",
+            "context": "结尾。本处 the end of the e-mail 表示“电子邮件的结尾”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 283,
+          "end": 289,
+          "surface": "e-mail",
+          "lemma": "e-mail",
+          "id": "w1-283",
+          "detail": {
+            "ipa": "/ˈiːmeɪl/",
+            "pos": "n./v.",
+            "common": "电子邮件；发电子邮件",
+            "context": "电子邮件。本处 the end of the e-mail 表示“电子邮件的结尾”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 291,
+          "end": 294,
+          "surface": "Use",
+          "lemma": "use",
+          "id": "w1-291",
+          "detail": {
+            "ipa": "/juːz/",
+            "pos": "v.",
+            "common": "使用；利用",
+            "context": "使用。本处 Use “Li Ming” instead 表示“用“李明”代替真实姓名”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 305,
+          "end": 312,
+          "surface": "instead",
+          "lemma": "instead",
+          "id": "w1-305",
+          "detail": {
+            "ipa": "/ɪnˈsted/",
+            "pos": "adv.",
+            "common": "代替；反而",
+            "context": "代替。本处 Use “Li Ming” instead 表示“用“李明”代替真实姓名”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 320,
+          "end": 325,
+          "surface": "write",
+          "lemma": "write",
+          "id": "w1-320",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。本处 write the address 表示“写出地址”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 330,
+          "end": 337,
+          "surface": "address",
+          "lemma": "address",
+          "id": "w1-330",
+          "detail": {
+            "ipa": "/ˈædres/",
+            "pos": "n.",
+            "common": "地址；通信地址",
+            "context": "地址；题干说明不必写通信地址。本处 write the address 表示“写出地址”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 343,
+          "end": 349,
+          "surface": "points",
+          "lemma": "point",
+          "id": "w1-343",
+          "detail": {
+            "ipa": "/pɔɪnts/",
+            "pos": "n.",
+            "common": "分数；要点；观点",
+            "context": "分；这里表示这道题的分值。此处用于“points”这一表达。",
+            "form": "point 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    }
+  ]
+}

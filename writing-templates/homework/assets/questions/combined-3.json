@@ -1,0 +1,371 @@
+{
+  "version": "20260923-homework-combined-latest1",
+  "route": "/baoge/reading-review/writing-templates/homework/combined/exercises/3/",
+  "sources": [],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "Directions:",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "Directions",
+          "lemma": "direction",
+          "id": "w2-0",
+          "detail": {
+            "ipa": "/dəˈrekʃənz/",
+            "pos": "n.",
+            "common": "方向；指示；说明",
+            "context": "写作要求；引出题目规定的任务与限制。此处用于“Directions”这一表达。",
+            "form": "direction 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Write a letter to a friend of yours to1) recommend one of your favorite movies and2) give reasons for your recommendation.You should write about 100 words on ANSWER SHEET 2.Do not sign your own name at the end of the letter. Use “Li Ming” instead.Do not write the address. (10 points)",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "Write",
+          "lemma": "write",
+          "id": "w3-0",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。本处 Write a letter 表示“写一封信”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 8,
+          "end": 14,
+          "surface": "letter",
+          "lemma": "letter",
+          "id": "w3-8",
+          "detail": {
+            "ipa": "/ˈletər/",
+            "pos": "n.",
+            "common": "信；字母",
+            "context": "信。本处 Write a letter 表示“写一封信”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 20,
+          "end": 26,
+          "surface": "friend",
+          "lemma": "friend",
+          "id": "w3-20",
+          "detail": {
+            "ipa": "/frend/",
+            "pos": "n.",
+            "common": "朋友；友人",
+            "context": "朋友。此处用于“a friend of yours”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 41,
+          "end": 50,
+          "surface": "recommend",
+          "lemma": "recommend",
+          "id": "w3-41",
+          "detail": {
+            "ipa": "/ˌrekəˈmend/",
+            "pos": "v.",
+            "common": "推荐；建议",
+            "context": "推荐。此处用于“to1) recommend one of”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 63,
+          "end": 71,
+          "surface": "favorite",
+          "lemma": "favorite",
+          "id": "w3-63",
+          "detail": {
+            "ipa": "/ˈfeɪvərɪt/",
+            "pos": "adj.",
+            "common": "最喜欢的；特别喜爱的",
+            "context": "最喜欢的。本处 favorite movies 表示“最喜欢的电影”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 72,
+          "end": 78,
+          "surface": "movies",
+          "lemma": "movie",
+          "id": "w3-72",
+          "detail": {
+            "ipa": "/ˈmuːviz/",
+            "pos": "n.",
+            "common": "电影",
+            "context": "电影。本处 favorite movies 表示“最喜欢的电影”。",
+            "form": "movie 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 85,
+          "end": 89,
+          "surface": "give",
+          "lemma": "give",
+          "id": "w3-85",
+          "detail": {
+            "ipa": "/ɡɪv/",
+            "pos": "v.",
+            "common": "给；提供；作出",
+            "context": "给出、提供；此处用于提出建议、理由或信息。本处 give reasons for your recommendation 表示“说明推荐理由”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 90,
+          "end": 97,
+          "surface": "reasons",
+          "lemma": "reason",
+          "id": "w3-90",
+          "detail": {
+            "ipa": "/ˈriːzənz/",
+            "pos": "n.",
+            "common": "原因；理由",
+            "context": "原因。本处 give reasons for your recommendation 表示“说明推荐理由”。",
+            "form": "reason 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 107,
+          "end": 121,
+          "surface": "recommendation",
+          "lemma": "recommendation",
+          "id": "w3-107",
+          "detail": {
+            "ipa": "/ˌrekəmenˈdeɪʃən/",
+            "pos": "n.",
+            "common": "推荐；建议",
+            "context": "推荐。本处 give reasons for your recommendation 表示“说明推荐理由”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 133,
+          "end": 138,
+          "surface": "write",
+          "lemma": "write",
+          "id": "w3-133",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。此处用于“should write about 100 words”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 149,
+          "end": 154,
+          "surface": "words",
+          "lemma": "word",
+          "id": "w3-149",
+          "detail": {
+            "ipa": "/wɜːrdz/",
+            "pos": "n.",
+            "common": "单词；词；话语",
+            "context": "单词；这里用于计算题目要求的写作长度。本处 about 100 words 表示“大约一百词，规定写作长度”。",
+            "form": "word 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 158,
+          "end": 164,
+          "surface": "ANSWER",
+          "lemma": "answer",
+          "id": "w3-158",
+          "detail": {
+            "ipa": "/ˈænsər/",
+            "pos": "n.",
+            "common": "答案；答复；回答",
+            "context": "答案。此处用于“on ANSWER SHEET 2.Do”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 165,
+          "end": 170,
+          "surface": "SHEET",
+          "lemma": "sheet",
+          "id": "w3-165",
+          "detail": {
+            "ipa": "/ʃiːt/",
+            "pos": "n.",
+            "common": "纸张；表单；薄片",
+            "context": "纸张；ANSWER SHEET 指答题纸。此处用于“ANSWER SHEET 2.Do not”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 180,
+          "end": 184,
+          "surface": "sign",
+          "lemma": "sign",
+          "id": "w3-180",
+          "detail": {
+            "ipa": "/saɪn/",
+            "pos": "v.",
+            "common": "签名；署名；签署",
+            "context": "署名；题干要求不要写自己的真实姓名。本处 sign your own name 表示“署上你自己的姓名”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 194,
+          "end": 198,
+          "surface": "name",
+          "lemma": "name",
+          "id": "w3-194",
+          "detail": {
+            "ipa": "/neɪm/",
+            "pos": "n./v.",
+            "common": "名字；名称；命名",
+            "context": "名字。本处 sign your own name 表示“署上你自己的姓名”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 206,
+          "end": 209,
+          "surface": "end",
+          "lemma": "end",
+          "id": "w3-206",
+          "detail": {
+            "ipa": "/end/",
+            "pos": "n./v.",
+            "common": "结尾；结束；末端",
+            "context": "结尾。本处 the end of the letter 表示“书信的结尾”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 217,
+          "end": 223,
+          "surface": "letter",
+          "lemma": "letter",
+          "id": "w3-217",
+          "detail": {
+            "ipa": "/ˈletər/",
+            "pos": "n.",
+            "common": "信；字母",
+            "context": "信。本处 the end of the letter 表示“书信的结尾”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 225,
+          "end": 228,
+          "surface": "Use",
+          "lemma": "use",
+          "id": "w3-225",
+          "detail": {
+            "ipa": "/juːz/",
+            "pos": "v.",
+            "common": "使用；利用",
+            "context": "使用。本处 Use “Li Ming” instead 表示“用“李明”代替真实姓名”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 239,
+          "end": 246,
+          "surface": "instead",
+          "lemma": "instead",
+          "id": "w3-239",
+          "detail": {
+            "ipa": "/ɪnˈsted/",
+            "pos": "adv.",
+            "common": "代替；反而",
+            "context": "代替。本处 Use “Li Ming” instead 表示“用“李明”代替真实姓名”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 254,
+          "end": 259,
+          "surface": "write",
+          "lemma": "write",
+          "id": "w3-254",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。本处 write the address 表示“写出地址”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 264,
+          "end": 271,
+          "surface": "address",
+          "lemma": "address",
+          "id": "w3-264",
+          "detail": {
+            "ipa": "/ˈædres/",
+            "pos": "n.",
+            "common": "地址；通信地址",
+            "context": "地址；题干说明不必写通信地址。本处 write the address 表示“写出地址”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 277,
+          "end": 283,
+          "surface": "points",
+          "lemma": "point",
+          "id": "w3-277",
+          "detail": {
+            "ipa": "/pɔɪnts/",
+            "pos": "n.",
+            "common": "分数；要点；观点",
+            "context": "分；这里表示这道题的分值。此处用于“points”这一表达。",
+            "form": "point 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,588 @@
+{
+  "route": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/exams/english1-2025/",
+  "blocks": [
+    {
+      "index": 0,
+      "text": "On the supply side, technological advances have fueled growth and innovation in the X industry / sector, making its products and services more efficient, reliable and affordable.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "科技行业",
+      "items": [
+        {
+          "id": "b0-w0",
+          "start": 7,
+          "end": 13,
+          "surface": "supply",
+          "lemma": "supply",
+          "context": "供给；on the supply side 表示从生产者、服务提供者一方来分析。",
+          "sourceId": "cause2-technology-1",
+          "ipa": "/səˈplaɪ/",
+          "pos": "n./v.",
+          "meaning": "供应；供给",
+          "memory": "su “输” + ply “铺”：把货物输出来，再铺到市场上给大家使用 → 供应；供给。",
+          "sourceWord": "supply"
+        },
+        {
+          "id": "b0-w1",
+          "start": 14,
+          "end": 18,
+          "surface": "side",
+          "lemma": "side",
+          "context": "一方、方面；supply side 表示供给端。",
+          "detail": {
+            "ipa": "/saɪd/",
+            "pos": "n.",
+            "common": "一边；一面；方面",
+            "context": "一方、方面；supply side 表示供给端。"
+          }
+        },
+        {
+          "id": "b0-w2",
+          "start": 20,
+          "end": 33,
+          "surface": "technological",
+          "lemma": "technological",
+          "context": "技术的；technological advances 表示技术进步。",
+          "sourceId": "cause2-technology-2",
+          "ipa": "/ˌteknəˈlɒdʒɪkl/",
+          "pos": "adj.",
+          "meaning": "技术的；科技的",
+          "memory": "tech 技术 + no + log 日志 + ical 形容词尾巴：技术人员天天写 tech log，里面全是技术内容 → 技术的；科技的。",
+          "sourceWord": "technological"
+        },
+        {
+          "id": "b0-w3",
+          "start": 34,
+          "end": 42,
+          "surface": "advances",
+          "lemma": "advance",
+          "context": "进步；这里是名词，指技术取得的进展。",
+          "detail": {
+            "ipa": "/ədˈvænsɪz/",
+            "pos": "n.",
+            "common": "进步；进展；前进",
+            "form": "advance 的复数形式",
+            "context": "进步；这里是名词，指技术取得的进展。"
+          }
+        },
+        {
+          "id": "b0-w4",
+          "start": 48,
+          "end": 54,
+          "surface": "fueled",
+          "lemma": "fuel",
+          "context": "推动、促进；比喻技术进步为行业的增长和创新提供动力。",
+          "sourceId": "cause2-technology-4",
+          "ipa": "/ˈfjuːəl/",
+          "pos": "v.",
+          "meaning": "推动；刺激；促进",
+          "memory": "fuel 燃料：给机器加燃料，机器才能继续向前；给行业“加燃料”就是推动它发展",
+          "sourceWord": "fuel"
+        },
+        {
+          "id": "b0-w5",
+          "start": 55,
+          "end": 61,
+          "surface": "growth",
+          "lemma": "growth",
+          "context": "增长、发展；这里指相关行业的发展。",
+          "detail": {
+            "ipa": "/ɡroʊθ/",
+            "pos": "n.",
+            "common": "增长；成长；发展",
+            "context": "增长、发展；这里指相关行业的发展。"
+          }
+        },
+        {
+          "id": "b0-w6",
+          "start": 66,
+          "end": 76,
+          "surface": "innovation",
+          "lemma": "innovation",
+          "context": "创新；这里指行业在技术、产品或服务方面的创新。",
+          "sourceId": "cause2-technology-5",
+          "ipa": "/ˌɪnəˈveɪʃn/",
+          "pos": "n.",
+          "meaning": "创新",
+          "memory": "nov = new 新 + ation 名词后缀：核心就是出现 new 新东西 → 创新。",
+          "sourceWord": "innovation"
+        },
+        {
+          "id": "b0-w7",
+          "start": 86,
+          "end": 94,
+          "surface": "industry",
+          "lemma": "industry",
+          "context": "行业、产业；这里是所分析的产品或服务所属的领域。",
+          "detail": {
+            "ipa": "/ˈɪndəstri/",
+            "pos": "n.",
+            "common": "工业；行业；产业；勤奋",
+            "context": "行业、产业；这里是所分析的产品或服务所属的领域。"
+          }
+        },
+        {
+          "id": "b0-w8",
+          "start": 97,
+          "end": 103,
+          "surface": "sector",
+          "lemma": "sector",
+          "context": "领域、行业；与 industry 构成可替换的行业表达。",
+          "sourceId": "cause2-technology-6",
+          "ipa": "/ˈsektə/",
+          "pos": "n.",
+          "meaning": "行业；部门",
+          "memory": "sect 分开；切分（词根） + or：把整个经济切分成不同部分，每一部分就是一个 sector → 行业；部门。",
+          "sourceWord": "sector"
+        },
+        {
+          "id": "b0-w9",
+          "start": 105,
+          "end": 111,
+          "surface": "making",
+          "lemma": "make",
+          "context": "使、让；making 引出技术进步带来的结果。",
+          "detail": {
+            "ipa": "/meɪkɪŋ/",
+            "pos": "v.",
+            "common": "制作；使；让；作出",
+            "form": "make 的 -ing 形式，表示相应动作或持续状态",
+            "context": "使、让；making 引出技术进步带来的结果。"
+          }
+        },
+        {
+          "id": "b0-w10",
+          "start": 116,
+          "end": 124,
+          "surface": "products",
+          "lemma": "product",
+          "context": "产品；这里指相关行业生产和提供的产品。此处“its products”表示“其产品”。",
+          "detail": {
+            "ipa": "/ˈprɑːdʌkts/",
+            "pos": "n.",
+            "common": "产品；产物；结果",
+            "form": "product 的复数形式",
+            "context": "产品；这里指相关行业生产和提供的产品。此处“its products”表示“其产品”。"
+          }
+        },
+        {
+          "id": "b0-w11",
+          "start": 129,
+          "end": 137,
+          "surface": "services",
+          "lemma": "service",
+          "context": "服务；这里指面向公众或消费者提供的服务。",
+          "detail": {
+            "ipa": "/ˈsɜːrvɪsɪz/",
+            "pos": "n.",
+            "common": "服务；服务业；公共事业",
+            "form": "service 的复数形式",
+            "context": "服务；这里指面向公众或消费者提供的服务。"
+          }
+        },
+        {
+          "id": "b0-w12",
+          "start": 143,
+          "end": 152,
+          "surface": "efficient",
+          "lemma": "efficient",
+          "context": "高效的；表示产品或服务能更有效地完成工作、节省时间和资源。",
+          "detail": {
+            "ipa": "/ɪˈfɪʃnt/",
+            "pos": "adj.",
+            "common": "高效的；效率高的",
+            "context": "高效的；表示产品或服务能更有效地完成工作、节省时间和资源。"
+          }
+        },
+        {
+          "id": "b0-w13",
+          "start": 154,
+          "end": 162,
+          "surface": "reliable",
+          "lemma": "reliable",
+          "context": "可靠的；用于信息时指可信，用于产品和服务时指性能稳定、值得信赖。此处“reliable”表示“可靠的”。",
+          "sourceId": "cause2-technology-8",
+          "ipa": "/rɪˈlaɪəbl/",
+          "pos": "adj.",
+          "meaning": "可靠的；可信赖的",
+          "memory": "rely 依赖；信赖 → reliable 可靠的",
+          "sourceWord": "reliable"
+        },
+        {
+          "id": "b0-w14",
+          "start": 167,
+          "end": 177,
+          "surface": "affordable",
+          "lemma": "affordable",
+          "context": "价格可负担的；说明消费者更有能力购买或使用产品与服务。此处“affordable”表示“可负担的”。",
+          "sourceId": "cause2-technology-9",
+          "ipa": "/əˈfɔːdəbl/",
+          "pos": "adj.",
+          "meaning": "买得起的；价格可承受的",
+          "memory": "Ford 福特汽车 + able 能够的：价格低到你能够买得起 Ford ",
+          "sourceWord": "affordable"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "home-appliance industry",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "科技行业",
+      "items": [
+        {
+          "id": "b1-w0",
+          "start": 0,
+          "end": 14,
+          "surface": "home-appliance",
+          "lemma": "home-appliance",
+          "context": "家用电器的（复合修饰语）。此处“home-appliance industry”表示“家电”。",
+          "detail": {
+            "ipa": "/ˌhoʊməˈplaɪəns/",
+            "pos": "adj.",
+            "common": "家用电器的（复合修饰语）",
+            "context": "家用电器的（复合修饰语）。此处“home-appliance industry”表示“家电”。"
+          }
+        },
+        {
+          "id": "b1-w1",
+          "start": 15,
+          "end": 23,
+          "surface": "industry",
+          "lemma": "industry",
+          "context": "行业、产业；这里是所分析的产品或服务所属的领域。此处“home-appliance industry”表示“家电”。",
+          "detail": {
+            "ipa": "/ˈɪndəstri/",
+            "pos": "n.",
+            "common": "工业；行业；产业；勤奋",
+            "context": "行业、产业；这里是所分析的产品或服务所属的领域。此处“home-appliance industry”表示“家电”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "its products",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "科技行业",
+      "items": [
+        {
+          "id": "b2-w0",
+          "start": 4,
+          "end": 12,
+          "surface": "products",
+          "lemma": "product",
+          "context": "产品；这里指相关行业生产和提供的产品。此处“its products”表示“其产品”。",
+          "detail": {
+            "ipa": "/ˈprɑːdʌkts/",
+            "pos": "n.",
+            "common": "产品；产物；结果",
+            "form": "product 的复数形式",
+            "context": "产品；这里指相关行业生产和提供的产品。此处“its products”表示“其产品”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "On the supply side, technological advances have fueled growth and innovation in the home-appliance industry, making its products more efficient, reliable and affordable.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "科技行业",
+      "items": [
+        {
+          "id": "b3-w0",
+          "start": 7,
+          "end": 13,
+          "surface": "supply",
+          "lemma": "supply",
+          "context": "供给；on the supply side 表示从生产者、服务提供者一方来分析。",
+          "sourceId": "cause2-technology-1",
+          "ipa": "/səˈplaɪ/",
+          "pos": "n./v.",
+          "meaning": "供应；供给",
+          "memory": "su “输” + ply “铺”：把货物输出来，再铺到市场上给大家使用 → 供应；供给。",
+          "sourceWord": "supply"
+        },
+        {
+          "id": "b3-w1",
+          "start": 14,
+          "end": 18,
+          "surface": "side",
+          "lemma": "side",
+          "context": "一方、方面；supply side 表示供给端。",
+          "detail": {
+            "ipa": "/saɪd/",
+            "pos": "n.",
+            "common": "一边；一面；方面",
+            "context": "一方、方面；supply side 表示供给端。"
+          }
+        },
+        {
+          "id": "b3-w2",
+          "start": 20,
+          "end": 33,
+          "surface": "technological",
+          "lemma": "technological",
+          "context": "技术的；technological advances 表示技术进步。",
+          "sourceId": "cause2-technology-2",
+          "ipa": "/ˌteknəˈlɒdʒɪkl/",
+          "pos": "adj.",
+          "meaning": "技术的；科技的",
+          "memory": "tech 技术 + no + log 日志 + ical 形容词尾巴：技术人员天天写 tech log，里面全是技术内容 → 技术的；科技的。",
+          "sourceWord": "technological"
+        },
+        {
+          "id": "b3-w3",
+          "start": 34,
+          "end": 42,
+          "surface": "advances",
+          "lemma": "advance",
+          "context": "进步；这里是名词，指技术取得的进展。",
+          "detail": {
+            "ipa": "/ədˈvænsɪz/",
+            "pos": "n.",
+            "common": "进步；进展；前进",
+            "form": "advance 的复数形式",
+            "context": "进步；这里是名词，指技术取得的进展。"
+          }
+        },
+        {
+          "id": "b3-w4",
+          "start": 48,
+          "end": 54,
+          "surface": "fueled",
+          "lemma": "fuel",
+          "context": "推动、促进；比喻技术进步为行业的增长和创新提供动力。",
+          "sourceId": "cause2-technology-4",
+          "ipa": "/ˈfjuːəl/",
+          "pos": "v.",
+          "meaning": "推动；刺激；促进",
+          "memory": "fuel 燃料：给机器加燃料，机器才能继续向前；给行业“加燃料”就是推动它发展",
+          "sourceWord": "fuel"
+        },
+        {
+          "id": "b3-w5",
+          "start": 55,
+          "end": 61,
+          "surface": "growth",
+          "lemma": "growth",
+          "context": "增长、发展；这里指相关行业的发展。",
+          "detail": {
+            "ipa": "/ɡroʊθ/",
+            "pos": "n.",
+            "common": "增长；成长；发展",
+            "context": "增长、发展；这里指相关行业的发展。"
+          }
+        },
+        {
+          "id": "b3-w6",
+          "start": 66,
+          "end": 76,
+          "surface": "innovation",
+          "lemma": "innovation",
+          "context": "创新；这里指行业在技术、产品或服务方面的创新。",
+          "sourceId": "cause2-technology-5",
+          "ipa": "/ˌɪnəˈveɪʃn/",
+          "pos": "n.",
+          "meaning": "创新",
+          "memory": "nov = new 新 + ation 名词后缀：核心就是出现 new 新东西 → 创新。",
+          "sourceWord": "innovation"
+        },
+        {
+          "id": "b3-w7",
+          "start": 84,
+          "end": 98,
+          "surface": "home-appliance",
+          "lemma": "home-appliance",
+          "context": "家用电器的（复合修饰语）。此处“home-appliance industry”表示“家电”。",
+          "detail": {
+            "ipa": "/ˌhoʊməˈplaɪəns/",
+            "pos": "adj.",
+            "common": "家用电器的（复合修饰语）",
+            "context": "家用电器的（复合修饰语）。此处“home-appliance industry”表示“家电”。"
+          }
+        },
+        {
+          "id": "b3-w8",
+          "start": 99,
+          "end": 107,
+          "surface": "industry",
+          "lemma": "industry",
+          "context": "行业、产业；这里是所分析的产品或服务所属的领域。此处“home-appliance industry”表示“家电”。",
+          "detail": {
+            "ipa": "/ˈɪndəstri/",
+            "pos": "n.",
+            "common": "工业；行业；产业；勤奋",
+            "context": "行业、产业；这里是所分析的产品或服务所属的领域。此处“home-appliance industry”表示“家电”。"
+          }
+        },
+        {
+          "id": "b3-w9",
+          "start": 109,
+          "end": 115,
+          "surface": "making",
+          "lemma": "make",
+          "context": "使、让；making 引出技术进步带来的结果。",
+          "detail": {
+            "ipa": "/meɪkɪŋ/",
+            "pos": "v.",
+            "common": "制作；使；让；作出",
+            "form": "make 的 -ing 形式，表示相应动作或持续状态",
+            "context": "使、让；making 引出技术进步带来的结果。"
+          }
+        },
+        {
+          "id": "b3-w10",
+          "start": 120,
+          "end": 128,
+          "surface": "products",
+          "lemma": "product",
+          "context": "产品；这里指相关行业生产和提供的产品。此处“its products”表示“其产品”。",
+          "detail": {
+            "ipa": "/ˈprɑːdʌkts/",
+            "pos": "n.",
+            "common": "产品；产物；结果",
+            "form": "product 的复数形式",
+            "context": "产品；这里指相关行业生产和提供的产品。此处“its products”表示“其产品”。"
+          }
+        },
+        {
+          "id": "b3-w11",
+          "start": 134,
+          "end": 143,
+          "surface": "efficient",
+          "lemma": "efficient",
+          "context": "高效的；表示产品或服务能更有效地完成工作、节省时间和资源。",
+          "detail": {
+            "ipa": "/ɪˈfɪʃnt/",
+            "pos": "adj.",
+            "common": "高效的；效率高的",
+            "context": "高效的；表示产品或服务能更有效地完成工作、节省时间和资源。"
+          }
+        },
+        {
+          "id": "b3-w12",
+          "start": 145,
+          "end": 153,
+          "surface": "reliable",
+          "lemma": "reliable",
+          "context": "可靠的；用于信息时指可信，用于产品和服务时指性能稳定、值得信赖。此处“reliable”表示“可靠的”。",
+          "sourceId": "cause2-technology-8",
+          "ipa": "/rɪˈlaɪəbl/",
+          "pos": "adj.",
+          "meaning": "可靠的；可信赖的",
+          "memory": "rely 依赖；信赖 → reliable 可靠的",
+          "sourceWord": "reliable"
+        },
+        {
+          "id": "b3-w13",
+          "start": 158,
+          "end": 168,
+          "surface": "affordable",
+          "lemma": "affordable",
+          "context": "价格可负担的；说明消费者更有能力购买或使用产品与服务。此处“affordable”表示“可负担的”。",
+          "sourceId": "cause2-technology-9",
+          "ipa": "/əˈfɔːdəbl/",
+          "pos": "adj.",
+          "meaning": "买得起的；价格可承受的",
+          "memory": "Ford 福特汽车 + able 能够的：价格低到你能够买得起 Ford ",
+          "sourceWord": "affordable"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "word": "supply",
+      "ipa": "/səˈplaɪ/",
+      "meaning": "供应；供给",
+      "memory": "su “输” + ply “铺”：把货物输出来，再铺到市场上给大家使用 → 供应；供给。",
+      "sourceIndex": 481,
+      "id": "cause2-technology-1",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/technology/",
+      "category": "technology",
+      "cardIndex": 0,
+      "pos": "n./v."
+    },
+    {
+      "word": "technological",
+      "ipa": "/ˌteknəˈlɒdʒɪkl/",
+      "meaning": "技术的；科技的",
+      "memory": "tech 技术 + no + log 日志 + ical 形容词尾巴：技术人员天天写 tech log，里面全是技术内容 → 技术的；科技的。",
+      "sourceIndex": 483,
+      "id": "cause2-technology-2",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/technology/",
+      "category": "technology",
+      "cardIndex": 1,
+      "pos": "adj."
+    },
+    {
+      "word": "fuel",
+      "ipa": "/ˈfjuːəl/",
+      "meaning": "推动；刺激；促进",
+      "memory": "fuel 燃料：给机器加燃料，机器才能继续向前；给行业“加燃料”就是推动它发展",
+      "sourceIndex": 486,
+      "id": "cause2-technology-4",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/technology/",
+      "category": "technology",
+      "cardIndex": 3,
+      "pos": "v."
+    },
+    {
+      "word": "innovation",
+      "ipa": "/ˌɪnəˈveɪʃn/",
+      "meaning": "创新",
+      "memory": "nov = new 新 + ation 名词后缀：核心就是出现 new 新东西 → 创新。",
+      "sourceIndex": 488,
+      "id": "cause2-technology-5",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/technology/",
+      "category": "technology",
+      "cardIndex": 4,
+      "pos": "n."
+    },
+    {
+      "word": "sector",
+      "ipa": "/ˈsektə/",
+      "meaning": "行业；部门",
+      "memory": "sect 分开；切分（词根） + or：把整个经济切分成不同部分，每一部分就是一个 sector → 行业；部门。",
+      "sourceIndex": 490,
+      "id": "cause2-technology-6",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/technology/",
+      "category": "technology",
+      "cardIndex": 5,
+      "pos": "n."
+    },
+    {
+      "word": "reliable",
+      "ipa": "/rɪˈlaɪəbl/",
+      "meaning": "可靠的；可信赖的",
+      "memory": "rely 依赖；信赖 → reliable 可靠的",
+      "sourceIndex": 493,
+      "id": "cause2-technology-8",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/technology/",
+      "category": "technology",
+      "cardIndex": 7,
+      "pos": "adj."
+    },
+    {
+      "word": "affordable",
+      "ipa": "/əˈfɔːdəbl/",
+      "meaning": "买得起的；价格可承受的",
+      "memory": "Ford 福特汽车 + able 能够的：价格低到你能够买得起 Ford ",
+      "sourceIndex": 495,
+      "id": "cause2-technology-9",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/technology/",
+      "category": "technology",
+      "cardIndex": 8,
+      "pos": "adj."
+    }
+  ],
+  "detailVersion": "20260917-cause2-1"
+}

@@ -1,0 +1,48 @@
+.new-lesson .learning-block{scroll-margin-top:15px;margin-bottom:18px}
+.new-lesson .expression{padding:14px 0;border-top:1px solid #e8dfd3}
+.new-lesson .expression:first-of-type{padding-top:0;border-top:0}
+.new-lesson .expression:last-child{padding-bottom:0}
+.new-lesson .expression-label{margin:0 0 8px;color:#85334f;font-size:16px}
+.new-lesson .english{font-family:Georgia,'Times New Roman',serif;font-size:21px;line-height:1.85;white-space:pre-line;overflow-wrap:break-word;color:#292520;margin:7px 0}
+.new-lesson .theme-block .english{color:#28613a;font-weight:700}
+.new-lesson .cause-block .english{color:#285d8a}
+.new-lesson .prompt .english{font-size:17px;line-height:1.75;color:#5b5148}
+.new-lesson .excerpt .english,.new-lesson .sentence .english{text-align:justify}
+.new-lesson .word-token{display:inline;background:none;border:0;border-radius:3px;padding:0;color:inherit;font:inherit;line-height:inherit;cursor:pointer;text-align:inherit}
+.new-lesson .word-unit{white-space:nowrap}
+.new-lesson .word-token:hover,.new-lesson .word-token:focus-visible{background:#f6e3c1;color:#692f46}
+.new-lesson .speaker{min-width:42px;min-height:42px;border:1px solid #d9bbc6;background:#fff7fa;color:#85334f;border-radius:8px;font-size:17px;cursor:pointer;padding:7px 11px}
+.new-lesson .audio-slot{margin-top:8px}.new-lesson .audio-slot:empty{display:none}
+.new-lesson .audio-slot audio{width:min(100%,350px);height:42px;display:block}
+.new-lesson .translation{margin-top:16px;border-top:1px dashed #d9c6bb;padding-top:12px;font-size:16px;line-height:1.9}
+.new-lesson .translation summary{cursor:pointer;color:#85334f;font-weight:700;min-height:40px;padding-top:6px}
+.new-lesson .translation p{margin-top:8px;color:#5a5149}
+.new-lesson .bottom-back{display:inline-block;margin-top:18px}
+.word-tip{position:fixed;z-index:1000;width:min(340px,calc(100vw - 24px));padding:17px;background:#fffdf9;border:1px solid #cdb6a4;border-radius:12px;box-shadow:0 12px 45px #2e1c1933;box-sizing:border-box;color:#292520}
+.word-tip[hidden]{display:none}.word-tip .tip-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.word-tip strong{font-family:Georgia,serif;font-size:24px;overflow-wrap:anywhere}.word-tip .tip-meaning{font-size:17px;line-height:1.8;margin:10px 0 0}
+.word-tip .tip-close{min-width:40px;min-height:40px;background:#f7f0e8;border:0;border-radius:7px;font-size:20px;cursor:pointer}.word-tip .tip-actions{display:flex;gap:8px}
+.new-lesson .audio-error{font-size:13px;color:#a13131;margin-top:6px}
+@media(max-width:540px){.new-lesson .english{font-size:20px;line-height:1.85}.new-lesson .prompt .english{font-size:16px}.new-lesson .cn-phrase{font-size:16px}.new-lesson .expression{padding:15px 0}}
+.new-lesson .compact-elements .expression{display:grid;grid-template-columns:44px minmax(76px,.8fr) minmax(0,1.6fr);column-gap:10px;align-items:baseline;padding:9px 0}
+.new-lesson .compact-elements .expression:first-of-type{padding-top:0}
+.new-lesson .compact-elements .expression:last-child{padding-bottom:0}
+.new-lesson .compact-elements .expression-label,.new-lesson .compact-elements .cn-phrase{font-size:16px;line-height:1.6;margin:0;min-width:0}
+.new-lesson .compact-elements .expression-label{white-space:nowrap}
+.new-lesson .compact-elements .english{font-size:19px;line-height:1.55;margin:0;min-width:0;text-align:left}
+.new-lesson .compact-elements .audio-slot:not(:empty){grid-column:3;margin-top:5px}
+@media(max-width:540px){.new-lesson .compact-elements .expression{grid-template-columns:42px minmax(72px,.8fr) minmax(0,1.6fr);column-gap:8px;padding:8px 0}.new-lesson .compact-elements .english{font-size:18px;line-height:1.55}.new-lesson .compact-elements .expression-label,.new-lesson .compact-elements .cn-phrase{font-size:15px;line-height:1.7}}
+.new-lesson .compact-phrases .expression{display:grid;grid-template-columns:22px minmax(90px,.9fr) minmax(0,1.6fr);column-gap:10px;align-items:baseline;padding:9px 0}
+.new-lesson .compact-theme .expression{display:grid;grid-template-columns:minmax(90px,.9fr) minmax(0,1.6fr);column-gap:12px;align-items:baseline;padding:0}
+.new-lesson .compact-phrases .expression:first-of-type{padding-top:0}
+.new-lesson .compact-phrases .expression:last-child{padding-bottom:0}
+.new-lesson .compact-phrases .expression-label,.new-lesson .compact-phrases .cn-phrase,.new-lesson .compact-theme .cn-phrase{margin:0;font-size:16px;line-height:1.6;min-width:0}
+.new-lesson .compact-phrases .english,.new-lesson .compact-theme .english{margin:0;font-size:19px;line-height:1.55;min-width:0;text-align:left}
+.new-lesson .compact-phrases .audio-slot:not(:empty){grid-column:3;margin-top:5px}
+.new-lesson .compact-theme .audio-slot:not(:empty){grid-column:2;margin-top:5px}
+.new-lesson .compact-elements .actor-one .expression-label{color:#366484}
+.new-lesson .compact-elements .actor-two .expression-label{color:#47734d}
+.new-lesson .compact-elements .actor-start{margin-top:9px;border-top:1px solid #c8d6df;padding-top:12px}
+.new-lesson .compact-elements .actor-two.actor-start{margin-top:13px;border-top-color:#c8d7c5}
+.new-lesson .compact-elements .actor-caption{margin-top:8px;border-top-color:#d4c7b9;padding-top:11px}
+@media(max-width:540px){.new-lesson .compact-phrases .expression{grid-template-columns:18px minmax(78px,.9fr) minmax(0,1.6fr);column-gap:8px;padding:8px 0}.new-lesson .compact-theme .expression{column-gap:10px}.new-lesson .compact-phrases .english,.new-lesson .compact-theme .english{font-size:18px;line-height:1.55}.new-lesson .compact-phrases .expression-label,.new-lesson .compact-phrases .cn-phrase,.new-lesson .compact-theme .cn-phrase{font-size:15px;line-height:1.7}}

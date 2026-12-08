@@ -1,0 +1,1167 @@
+{
+  "route": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/attitudes/",
+  "blocks": [
+    {
+      "index": 0,
+      "text": "Equally important, changing attitudes and priorities regarding 话题 have led people/consumers/students to place greater emphasis on X.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现代观念转变",
+      "items": [
+        {
+          "id": "b0-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "Equally",
+          "lemma": "equally",
+          "context": "同样地；equally important 表示接下来的原因同样重要。",
+          "sourceId": "cause2-attitudes-1",
+          "ipa": "/ˈiːkwəli/",
+          "pos": "adv.",
+          "meaning": "同样地；同等地",
+          "memory": "equal 相等的；同等的 + ly：两边 equal、一样重要 → 同样地；同等地。",
+          "sourceWord": "equally"
+        },
+        {
+          "id": "b0-w1",
+          "start": 8,
+          "end": 17,
+          "surface": "important",
+          "lemma": "important",
+          "context": "重要的；用来强调观念转变也是重要原因。",
+          "detail": {
+            "ipa": "/ɪmˈpɔːrtənt/",
+            "pos": "adj.",
+            "common": "重要的；有重大影响的",
+            "context": "重要的；用来强调观念转变也是重要原因。"
+          }
+        },
+        {
+          "id": "b0-w2",
+          "start": 19,
+          "end": 27,
+          "surface": "changing",
+          "lemma": "change",
+          "context": "变化、转变；这里涉及态度、关注重点或行为的改变。",
+          "detail": {
+            "ipa": "/ˈtʃeɪndʒɪŋ/",
+            "pos": "adj.",
+            "common": "变化中的；不断改变的",
+            "form": "change 的现在分词在此修饰 attitudes 和 priorities",
+            "context": "变化、转变；这里涉及态度、关注重点或行为的改变。"
+          }
+        },
+        {
+          "id": "b0-w3",
+          "start": 28,
+          "end": 37,
+          "surface": "attitudes",
+          "lemma": "attitude",
+          "context": "态度、观念；这里指人们对消费、教育、休闲等话题的看法。",
+          "sourceId": "cause2-attitudes-2",
+          "ipa": "/ˈætɪtjuːd/",
+          "pos": "n.",
+          "meaning": "态度；看法",
+          "memory": "at 爱+ ti踢 + tu兔 + de的，一个人态度是，爱踢兔子的。",
+          "sourceWord": "attitude"
+        },
+        {
+          "id": "b0-w4",
+          "start": 42,
+          "end": 52,
+          "surface": "priorities",
+          "lemma": "priority",
+          "context": "优先关注的事项；这里指人们对某一话题最看重的事情。",
+          "sourceId": "cause2-attitudes-3",
+          "ipa": "/praɪˈɒrəti/",
+          "pos": "n.",
+          "meaning": "优先事项；优先级",
+          "memory": "prior 在先的；优先的 + ity 名词后缀：必须 prior、先处理的事情，就是 priority → 优先事项；优先级。",
+          "sourceWord": "priority"
+        },
+        {
+          "id": "b0-w5",
+          "start": 53,
+          "end": 62,
+          "surface": "regarding",
+          "lemma": "regarding",
+          "context": "关于、就……而言；后接消费、健康、教育等话题。",
+          "sourceId": "cause2-attitudes-4",
+          "ipa": "/rɪˈɡɑːdɪŋ/",
+          "pos": "prep.",
+          "meaning": "关于；就……而言",
+          "memory": "regard 关注；看待 → regarding 关于：你正在 regard、关注哪个话题，你说的内容就是 regarding 它 → 关于；就……而言。",
+          "sourceWord": "regarding"
+        },
+        {
+          "id": "b0-w6",
+          "start": 71,
+          "end": 74,
+          "surface": "led",
+          "lemma": "led",
+          "context": "使、促使；have led somebody to do 表示已经促使某人做某事。",
+          "sourceId": "cause2-attitudes-5",
+          "ipa": "/led/",
+          "pos": "v.",
+          "meaning": "导致了；引领了",
+          "memory": "lead 导致；引领：led 就是 lead 的过去式 → 导致了；引领了。",
+          "sourceWord": "led"
+        },
+        {
+          "id": "b0-w7",
+          "start": 75,
+          "end": 81,
+          "surface": "people",
+          "lemma": "people",
+          "context": "人们；在本题中指相关活动、消费或调查涉及的人群。",
+          "detail": {
+            "ipa": "/ˈpiːpəl/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "context": "人们；在本题中指相关活动、消费或调查涉及的人群。"
+          }
+        },
+        {
+          "id": "b0-w8",
+          "start": 82,
+          "end": 91,
+          "surface": "consumers",
+          "lemma": "consumer",
+          "context": "消费者；指作出购买或消费选择的人。",
+          "detail": {
+            "ipa": "/kənˈsuːmərz/",
+            "pos": "n.",
+            "common": "消费者；用户；使用者",
+            "form": "consumer 的复数形式",
+            "context": "消费者；指作出购买或消费选择的人。"
+          }
+        },
+        {
+          "id": "b0-w9",
+          "start": 92,
+          "end": 100,
+          "surface": "students",
+          "lemma": "student",
+          "context": "学生；指接受教育、参加学习或实践活动的人。此处“students”表示“学生”。",
+          "detail": {
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生；学习者",
+            "form": "student 的复数形式",
+            "context": "学生；指接受教育、参加学习或实践活动的人。此处“students”表示“学生”。"
+          }
+        },
+        {
+          "id": "b0-w10",
+          "start": 104,
+          "end": 129,
+          "surface": "place greater emphasis on",
+          "lemma": "place greater emphasis on",
+          "context": "更加重视；on 后接人们重视的内容 X。",
+          "sourceId": "cause2-attitudes-6",
+          "ipa": "/pleɪs ˌɡreɪtər ˈemfəsɪs ɒn/",
+          "pos": "phr.",
+          "meaning": "更加重视",
+          "memory": "place 放置 + greater 更大的 + emphasis 强调 + on 在……上 → place greater emphasis on 更加重视：把更大的“强调”放到某件事上 → 更加重视。",
+          "sourceWord": "place greater emphasis on"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "regarding consumption",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现代观念转变",
+      "items": [
+        {
+          "id": "b1-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "regarding",
+          "lemma": "regarding",
+          "context": "关于、就……而言；后接消费、健康、教育等话题。此处“regarding consumption”表示“关于消费”。",
+          "sourceId": "cause2-attitudes-4",
+          "ipa": "/rɪˈɡɑːdɪŋ/",
+          "pos": "prep.",
+          "meaning": "关于；就……而言",
+          "memory": "regard 关注；看待 → regarding 关于：你正在 regard、关注哪个话题，你说的内容就是 regarding 它 → 关于；就……而言。",
+          "sourceWord": "regarding"
+        },
+        {
+          "id": "b1-w1",
+          "start": 10,
+          "end": 21,
+          "surface": "consumption",
+          "lemma": "consumption",
+          "context": "消费。此处“regarding consumption”表示“关于消费”。",
+          "detail": {
+            "ipa": "/kənˈsʌmpʃən/",
+            "pos": "n.",
+            "common": "消费；消费量；消耗",
+            "context": "消费。此处“regarding consumption”表示“关于消费”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "consumers",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现代观念转变",
+      "items": [
+        {
+          "id": "b2-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "consumers",
+          "lemma": "consumer",
+          "context": "消费者；指作出购买或消费选择的人。",
+          "detail": {
+            "ipa": "/kənˈsuːmərz/",
+            "pos": "n.",
+            "common": "消费者；用户；使用者",
+            "form": "consumer 的复数形式",
+            "context": "消费者；指作出购买或消费选择的人。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "quality and consumer experience",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现代观念转变",
+      "items": [
+        {
+          "id": "b3-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "quality",
+          "lemma": "quality",
+          "context": "品质、质量；这里指消费者对产品品质的关注。此处“quality and consumer experience”表示“品质和消费体验”。",
+          "detail": {
+            "ipa": "/ˈkwɑːləti/",
+            "pos": "n.",
+            "common": "质量；品质；素质；特性",
+            "context": "品质、质量；这里指消费者对产品品质的关注。此处“quality and consumer experience”表示“品质和消费体验”。"
+          }
+        },
+        {
+          "id": "b3-w1",
+          "start": 12,
+          "end": 20,
+          "surface": "consumer",
+          "lemma": "consumer",
+          "context": "消费者；指作出购买或消费选择的人。此处“quality and consumer experience”表示“品质和消费体验”。",
+          "detail": {
+            "ipa": "/kənˈsuːmər/",
+            "pos": "n.",
+            "common": "消费者；用户；使用者",
+            "context": "消费者；指作出购买或消费选择的人。此处“quality and consumer experience”表示“品质和消费体验”。"
+          }
+        },
+        {
+          "id": "b3-w2",
+          "start": 21,
+          "end": 31,
+          "surface": "experience",
+          "lemma": "experience",
+          "context": "体验；这里强调亲身参加活动或使用产品服务获得的感受。此处“quality and consumer experience”表示“品质和消费体验”。",
+          "detail": {
+            "ipa": "/ɪkˈspɪriəns/",
+            "pos": "n.",
+            "common": "经验；经历；体验",
+            "context": "体验；这里强调亲身参加活动或使用产品服务获得的感受。此处“quality and consumer experience”表示“品质和消费体验”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "regarding health",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现代观念转变",
+      "items": [
+        {
+          "id": "b4-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "regarding",
+          "lemma": "regarding",
+          "context": "关于、就……而言；后接消费、健康、教育等话题。此处“regarding health”表示“关于健康”。",
+          "sourceId": "cause2-attitudes-4",
+          "ipa": "/rɪˈɡɑːdɪŋ/",
+          "pos": "prep.",
+          "meaning": "关于；就……而言",
+          "memory": "regard 关注；看待 → regarding 关于：你正在 regard、关注哪个话题，你说的内容就是 regarding 它 → 关于；就……而言。",
+          "sourceWord": "regarding"
+        },
+        {
+          "id": "b4-w1",
+          "start": 10,
+          "end": 16,
+          "surface": "health",
+          "lemma": "health",
+          "context": "健康。此处“regarding health”表示“关于健康”。",
+          "detail": {
+            "ipa": "/helθ/",
+            "pos": "n.",
+            "common": "健康；健康状况；健全状态",
+            "context": "健康。此处“regarding health”表示“关于健康”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "people / residents",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现代观念转变",
+      "items": [
+        {
+          "id": "b5-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "people",
+          "lemma": "people",
+          "context": "人们；在本题中指相关活动、消费或调查涉及的人群。",
+          "detail": {
+            "ipa": "/ˈpiːpəl/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "context": "人们；在本题中指相关活动、消费或调查涉及的人群。"
+          }
+        },
+        {
+          "id": "b5-w1",
+          "start": 9,
+          "end": 18,
+          "surface": "residents",
+          "lemma": "resident",
+          "context": "居民。",
+          "detail": {
+            "ipa": "/ˈrezɪdənts/",
+            "pos": "n.",
+            "common": "居民；住户；居住者",
+            "form": "resident 的复数形式",
+            "context": "居民。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "health and well-being",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现代观念转变",
+      "items": [
+        {
+          "id": "b6-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "health",
+          "lemma": "health",
+          "context": "健康。此处“health and well-being”表示“健康和福祉”。",
+          "detail": {
+            "ipa": "/helθ/",
+            "pos": "n.",
+            "common": "健康；健康状况；健全状态",
+            "context": "健康。此处“health and well-being”表示“健康和福祉”。"
+          }
+        },
+        {
+          "id": "b6-w1",
+          "start": 11,
+          "end": 21,
+          "surface": "well-being",
+          "lemma": "well-being",
+          "context": "身心健康。此处“health and well-being”表示“健康和福祉”。",
+          "detail": {
+            "ipa": "/ˌwelˈbiːɪŋ/",
+            "pos": "n.",
+            "common": "身心健康；幸福；安康",
+            "context": "身心健康。此处“health and well-being”表示“健康和福祉”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "regarding education",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现代观念转变",
+      "items": [
+        {
+          "id": "b7-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "regarding",
+          "lemma": "regarding",
+          "context": "关于、就……而言；后接消费、健康、教育等话题。此处“regarding education”表示“关于教育”。",
+          "sourceId": "cause2-attitudes-4",
+          "ipa": "/rɪˈɡɑːdɪŋ/",
+          "pos": "prep.",
+          "meaning": "关于；就……而言",
+          "memory": "regard 关注；看待 → regarding 关于：你正在 regard、关注哪个话题，你说的内容就是 regarding 它 → 关于；就……而言。",
+          "sourceWord": "regarding"
+        },
+        {
+          "id": "b7-w1",
+          "start": 10,
+          "end": 19,
+          "surface": "education",
+          "lemma": "education",
+          "context": "教育。此处“regarding education”表示“关于教育”。",
+          "detail": {
+            "ipa": "/ˌedʒuˈkeɪʃən/",
+            "pos": "n.",
+            "common": "教育；培养；教育程度",
+            "context": "教育。此处“regarding education”表示“关于教育”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "students",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现代观念转变",
+      "items": [
+        {
+          "id": "b8-w0",
+          "start": 0,
+          "end": 8,
+          "surface": "students",
+          "lemma": "student",
+          "context": "学生；指接受教育、参加学习或实践活动的人。此处“students”表示“学生”。",
+          "detail": {
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生；学习者",
+            "form": "student 的复数形式",
+            "context": "学生；指接受教育、参加学习或实践活动的人。此处“students”表示“学生”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "practical skills and all-round development",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现代观念转变",
+      "items": [
+        {
+          "id": "b9-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "practical",
+          "lemma": "practical",
+          "context": "实践的、实用的；practical skills 指可实际运用的技能。此处“practical skills and all-round development”表示“实践能力和全面发展”。",
+          "detail": {
+            "ipa": "/ˈpræktɪkəl/",
+            "pos": "adj.",
+            "common": "实际的；实践的；实用的",
+            "context": "实践的、实用的；practical skills 指可实际运用的技能。此处“practical skills and all-round development”表示“实践能力和全面发展”。"
+          }
+        },
+        {
+          "id": "b9-w1",
+          "start": 10,
+          "end": 16,
+          "surface": "skills",
+          "lemma": "skill",
+          "context": "技能。此处“practical skills and all-round development”表示“实践能力和全面发展”。",
+          "detail": {
+            "ipa": "/skɪlz/",
+            "pos": "n.",
+            "common": "技能；技巧；能力",
+            "form": "skill 的复数形式",
+            "context": "技能。此处“practical skills and all-round development”表示“实践能力和全面发展”。"
+          }
+        },
+        {
+          "id": "b9-w2",
+          "start": 21,
+          "end": 30,
+          "surface": "all-round",
+          "lemma": "all-round",
+          "context": "全面的。此处“practical skills and all-round development”表示“实践能力和全面发展”。",
+          "detail": {
+            "ipa": "/ˌɔːlˈraʊnd/",
+            "pos": "adj.",
+            "common": "全面的；多方面的；多才多艺的",
+            "context": "全面的。此处“practical skills and all-round development”表示“实践能力和全面发展”。"
+          }
+        },
+        {
+          "id": "b9-w3",
+          "start": 31,
+          "end": 42,
+          "surface": "development",
+          "lemma": "development",
+          "context": "发展、成长；这里描述相关活动的发展或个人的全面成长。此处“practical skills and all-round development”表示“实践能力和全面发展”。",
+          "detail": {
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展、成长；这里描述相关活动的发展或个人的全面成长。此处“practical skills and all-round development”表示“实践能力和全面发展”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "regarding employment",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现代观念转变",
+      "items": [
+        {
+          "id": "b10-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "regarding",
+          "lemma": "regarding",
+          "context": "关于、就……而言；后接消费、健康、教育等话题。此处“regarding employment”表示“关于就业”。",
+          "sourceId": "cause2-attitudes-4",
+          "ipa": "/rɪˈɡɑːdɪŋ/",
+          "pos": "prep.",
+          "meaning": "关于；就……而言",
+          "memory": "regard 关注；看待 → regarding 关于：你正在 regard、关注哪个话题，你说的内容就是 regarding 它 → 关于；就……而言。",
+          "sourceWord": "regarding"
+        },
+        {
+          "id": "b10-w1",
+          "start": 10,
+          "end": 20,
+          "surface": "employment",
+          "lemma": "employment",
+          "context": "就业。此处“regarding employment”表示“关于就业”。",
+          "detail": {
+            "ipa": "/ɪmˈplɔɪmənt/",
+            "pos": "n.",
+            "common": "就业；工作；雇用",
+            "context": "就业。此处“regarding employment”表示“关于就业”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "graduates",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现代观念转变",
+      "items": [
+        {
+          "id": "b11-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "graduates",
+          "lemma": "graduate",
+          "context": "毕业生。",
+          "detail": {
+            "ipa": "/ˈɡrædʒuəts/",
+            "pos": "n.",
+            "common": "毕业生；大学毕业生",
+            "form": "graduate 的复数形式",
+            "context": "毕业生。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "long-term competitiveness and career development",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现代观念转变",
+      "items": [
+        {
+          "id": "b12-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "long-term",
+          "lemma": "long-term",
+          "context": "长期的。此处“long-term competitiveness and career development”表示“长期竞争力和职业发展”。",
+          "detail": {
+            "ipa": "/ˌlɔːŋˈtɜːrm/",
+            "pos": "adj.",
+            "common": "长期的；长远的",
+            "context": "长期的。此处“long-term competitiveness and career development”表示“长期竞争力和职业发展”。"
+          }
+        },
+        {
+          "id": "b12-w1",
+          "start": 10,
+          "end": 25,
+          "surface": "competitiveness",
+          "lemma": "competitiveness",
+          "context": "竞争力。此处“long-term competitiveness and career development”表示“长期竞争力和职业发展”。",
+          "detail": {
+            "ipa": "/kəmˈpetətɪvnəs/",
+            "pos": "n.",
+            "common": "竞争力；竞争能力；好胜心",
+            "context": "竞争力。此处“long-term competitiveness and career development”表示“长期竞争力和职业发展”。"
+          }
+        },
+        {
+          "id": "b12-w2",
+          "start": 30,
+          "end": 36,
+          "surface": "career",
+          "lemma": "career",
+          "context": "职业。此处“long-term competitiveness and career development”表示“长期竞争力和职业发展”。",
+          "detail": {
+            "ipa": "/kəˈrɪr/",
+            "pos": "n.",
+            "common": "职业；事业；职业生涯",
+            "context": "职业。此处“long-term competitiveness and career development”表示“长期竞争力和职业发展”。"
+          }
+        },
+        {
+          "id": "b12-w3",
+          "start": 37,
+          "end": 48,
+          "surface": "development",
+          "lemma": "development",
+          "context": "发展、成长；这里描述相关活动的发展或个人的全面成长。此处“long-term competitiveness and career development”表示“长期竞争力和职业发展”。",
+          "detail": {
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展、成长；这里描述相关活动的发展或个人的全面成长。此处“long-term competitiveness and career development”表示“长期竞争力和职业发展”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "regarding parenting",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现代观念转变",
+      "items": [
+        {
+          "id": "b13-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "regarding",
+          "lemma": "regarding",
+          "context": "关于、就……而言；后接消费、健康、教育等话题。此处“regarding parenting”表示“关于育儿”。",
+          "sourceId": "cause2-attitudes-4",
+          "ipa": "/rɪˈɡɑːdɪŋ/",
+          "pos": "prep.",
+          "meaning": "关于；就……而言",
+          "memory": "regard 关注；看待 → regarding 关于：你正在 regard、关注哪个话题，你说的内容就是 regarding 它 → 关于；就……而言。",
+          "sourceWord": "regarding"
+        },
+        {
+          "id": "b13-w1",
+          "start": 10,
+          "end": 19,
+          "surface": "parenting",
+          "lemma": "parenting",
+          "context": "育儿。此处“regarding parenting”表示“关于育儿”。",
+          "detail": {
+            "ipa": "/ˈperəntɪŋ/",
+            "pos": "n.",
+            "common": "育儿；养育子女；父母教养",
+            "context": "育儿。此处“regarding parenting”表示“关于育儿”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "parents",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现代观念转变",
+      "items": [
+        {
+          "id": "b14-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "parents",
+          "lemma": "parent",
+          "context": "父母、家长；指为儿童成长和户外活动作出选择的人。此处“parents”表示“父母”。",
+          "detail": {
+            "ipa": "/ˈperənts/",
+            "pos": "n.",
+            "common": "父亲或母亲；家长",
+            "form": "parent 的复数形式",
+            "context": "父母、家长；指为儿童成长和户外活动作出选择的人。此处“parents”表示“父母”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "children's experience, exploration and all-round development",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现代观念转变",
+      "items": [
+        {
+          "id": "b15-w0",
+          "start": 0,
+          "end": 10,
+          "surface": "children's",
+          "lemma": "child",
+          "context": "孩子。此处“children's experience, exploration and all-round development”表示“体验、探索和全面发展”。",
+          "detail": {
+            "ipa": "/ˈtʃɪldrənz/",
+            "pos": "n.",
+            "common": "孩子；儿童；子女",
+            "form": "children 的所有格，表示“孩子们的”",
+            "context": "孩子。此处“children's experience, exploration and all-round development”表示“体验、探索和全面发展”。"
+          }
+        },
+        {
+          "id": "b15-w1",
+          "start": 11,
+          "end": 21,
+          "surface": "experience",
+          "lemma": "experience",
+          "context": "体验；这里强调亲身参加活动或使用产品服务获得的感受。此处“children's experience, exploration and all-round development”表示“体验、探索和全面发展”。",
+          "detail": {
+            "ipa": "/ɪkˈspɪriəns/",
+            "pos": "n.",
+            "common": "经验；经历；体验",
+            "context": "体验；这里强调亲身参加活动或使用产品服务获得的感受。此处“children's experience, exploration and all-round development”表示“体验、探索和全面发展”。"
+          }
+        },
+        {
+          "id": "b15-w2",
+          "start": 23,
+          "end": 34,
+          "surface": "exploration",
+          "lemma": "exploration",
+          "context": "探索。此处“children's experience, exploration and all-round development”表示“体验、探索和全面发展”。",
+          "detail": {
+            "ipa": "/ˌekspləˈreɪʃən/",
+            "pos": "n.",
+            "common": "探索；探究；勘探",
+            "context": "探索。此处“children's experience, exploration and all-round development”表示“体验、探索和全面发展”。"
+          }
+        },
+        {
+          "id": "b15-w3",
+          "start": 39,
+          "end": 48,
+          "surface": "all-round",
+          "lemma": "all-round",
+          "context": "全面的。此处“children's experience, exploration and all-round development”表示“体验、探索和全面发展”。",
+          "detail": {
+            "ipa": "/ˌɔːlˈraʊnd/",
+            "pos": "adj.",
+            "common": "全面的；多方面的；多才多艺的",
+            "context": "全面的。此处“children's experience, exploration and all-round development”表示“体验、探索和全面发展”。"
+          }
+        },
+        {
+          "id": "b15-w4",
+          "start": 49,
+          "end": 60,
+          "surface": "development",
+          "lemma": "development",
+          "context": "发展、成长；这里描述相关活动的发展或个人的全面成长。此处“children's experience, exploration and all-round development”表示“体验、探索和全面发展”。",
+          "detail": {
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展、成长；这里描述相关活动的发展或个人的全面成长。此处“children's experience, exploration and all-round development”表示“体验、探索和全面发展”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": "regarding leisure",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现代观念转变",
+      "items": [
+        {
+          "id": "b16-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "regarding",
+          "lemma": "regarding",
+          "context": "关于、就……而言；后接消费、健康、教育等话题。此处“regarding leisure”表示“关于休闲”。",
+          "sourceId": "cause2-attitudes-4",
+          "ipa": "/rɪˈɡɑːdɪŋ/",
+          "pos": "prep.",
+          "meaning": "关于；就……而言",
+          "memory": "regard 关注；看待 → regarding 关于：你正在 regard、关注哪个话题，你说的内容就是 regarding 它 → 关于；就……而言。",
+          "sourceWord": "regarding"
+        },
+        {
+          "id": "b16-w1",
+          "start": 10,
+          "end": 17,
+          "surface": "leisure",
+          "lemma": "leisure",
+          "context": "闲暇。此处“regarding leisure”表示“关于休闲”。",
+          "detail": {
+            "ipa": "/ˈliːʒər/",
+            "pos": "n.",
+            "common": "闲暇；空闲时间；休闲",
+            "context": "闲暇。此处“regarding leisure”表示“关于休闲”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": "people / students",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现代观念转变",
+      "items": [
+        {
+          "id": "b17-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "people",
+          "lemma": "people",
+          "context": "人们；在本题中指相关活动、消费或调查涉及的人群。",
+          "detail": {
+            "ipa": "/ˈpiːpəl/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "context": "人们；在本题中指相关活动、消费或调查涉及的人群。"
+          }
+        },
+        {
+          "id": "b17-w1",
+          "start": 9,
+          "end": 17,
+          "surface": "students",
+          "lemma": "student",
+          "context": "学生；指接受教育、参加学习或实践活动的人。此处“students”表示“学生”。",
+          "detail": {
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生；学习者",
+            "form": "student 的复数形式",
+            "context": "学生；指接受教育、参加学习或实践活动的人。此处“students”表示“学生”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": "personal growth and emotional well-being",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现代观念转变",
+      "items": [
+        {
+          "id": "b18-w0",
+          "start": 0,
+          "end": 8,
+          "surface": "personal",
+          "lemma": "personal",
+          "context": "个人的。此处“personal growth and emotional well-being”表示“个人成长和身心福祉”。",
+          "detail": {
+            "ipa": "/ˈpɜːrsənəl/",
+            "pos": "adj.",
+            "common": "个人的；私人的；亲自的",
+            "context": "个人的。此处“personal growth and emotional well-being”表示“个人成长和身心福祉”。"
+          }
+        },
+        {
+          "id": "b18-w1",
+          "start": 9,
+          "end": 15,
+          "surface": "growth",
+          "lemma": "growth",
+          "context": "增长、发展；这里指相关行业的发展。此处“personal growth and emotional well-being”表示“个人成长和身心福祉”。",
+          "detail": {
+            "ipa": "/ɡroʊθ/",
+            "pos": "n.",
+            "common": "增长；成长；发展",
+            "context": "增长、发展；这里指相关行业的发展。此处“personal growth and emotional well-being”表示“个人成长和身心福祉”。"
+          }
+        },
+        {
+          "id": "b18-w2",
+          "start": 20,
+          "end": 29,
+          "surface": "emotional",
+          "lemma": "emotional",
+          "context": "情绪的、情感的；emotional well-being 指情绪健康和良好感受。此处“personal growth and emotional well-being”表示“个人成长和身心福祉”。",
+          "detail": {
+            "ipa": "/ɪˈmoʊʃənəl/",
+            "pos": "adj.",
+            "common": "情感的；情绪的；易激动的",
+            "context": "情绪的、情感的；emotional well-being 指情绪健康和良好感受。此处“personal growth and emotional well-being”表示“个人成长和身心福祉”。"
+          }
+        },
+        {
+          "id": "b18-w3",
+          "start": 30,
+          "end": 40,
+          "surface": "well-being",
+          "lemma": "well-being",
+          "context": "身心健康。此处“personal growth and emotional well-being”表示“个人成长和身心福祉”。",
+          "detail": {
+            "ipa": "/ˌwelˈbiːɪŋ/",
+            "pos": "n.",
+            "common": "身心健康；幸福；安康",
+            "context": "身心健康。此处“personal growth and emotional well-being”表示“个人成长和身心福祉”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "text": " equally  adv. 同样地；同等地",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b19-w0",
+          "start": 1,
+          "end": 8,
+          "surface": "equally",
+          "lemma": "equally",
+          "context": "同样地；同等地。",
+          "sourceId": "cause2-attitudes-1",
+          "ipa": "/ˈiːkwəli/",
+          "pos": "adv.",
+          "meaning": "同样地；同等地",
+          "memory": "equal 相等的；同等的 + ly：两边 equal、一样重要 → 同样地；同等地。",
+          "sourceWord": "equally"
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "text": " attitude  n. 态度；看法",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b20-w0",
+          "start": 1,
+          "end": 9,
+          "surface": "attitude",
+          "lemma": "attitude",
+          "context": "态度；看法。",
+          "sourceId": "cause2-attitudes-2",
+          "ipa": "/ˈætɪtjuːd/",
+          "pos": "n.",
+          "meaning": "态度；看法",
+          "memory": "at 爱+ ti踢 + tu兔 + de的，一个人态度是，爱踢兔子的。",
+          "sourceWord": "attitude"
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "text": " priority  n. 优先事项；优先级",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b21-w0",
+          "start": 1,
+          "end": 9,
+          "surface": "priority",
+          "lemma": "priority",
+          "context": "优先事项；优先级。",
+          "sourceId": "cause2-attitudes-3",
+          "ipa": "/praɪˈɒrəti/",
+          "pos": "n.",
+          "meaning": "优先事项；优先级",
+          "memory": "prior 在先的；优先的 + ity 名词后缀：必须 prior、先处理的事情，就是 priority → 优先事项；优先级。",
+          "sourceWord": "priority"
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "text": " regarding  prep. 关于；就……而言",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b22-w0",
+          "start": 1,
+          "end": 10,
+          "surface": "regarding",
+          "lemma": "regarding",
+          "context": "关于；就……而言。",
+          "sourceId": "cause2-attitudes-4",
+          "ipa": "/rɪˈɡɑːdɪŋ/",
+          "pos": "prep.",
+          "meaning": "关于；就……而言",
+          "memory": "regard 关注；看待 → regarding 关于：你正在 regard、关注哪个话题，你说的内容就是 regarding 它 → 关于；就……而言。",
+          "sourceWord": "regarding"
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "text": " led  v. 导致了；引领了",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b23-w0",
+          "start": 1,
+          "end": 4,
+          "surface": "led",
+          "lemma": "led",
+          "context": "导致了；引领了。",
+          "sourceId": "cause2-attitudes-5",
+          "ipa": "/led/",
+          "pos": "v.",
+          "meaning": "导致了；引领了",
+          "memory": "lead 导致；引领：led 就是 lead 的过去式 → 导致了；引领了。",
+          "sourceWord": "led"
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "text": " place greater emphasis on  phr. 更加重视",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b24-w0",
+          "start": 1,
+          "end": 26,
+          "surface": "place greater emphasis on",
+          "lemma": "place greater emphasis on",
+          "context": "更加重视；on 后接人们重视的内容 X。",
+          "sourceId": "cause2-attitudes-6",
+          "ipa": "/pleɪs ˌɡreɪtər ˈemfəsɪs ɒn/",
+          "pos": "phr.",
+          "meaning": "更加重视",
+          "memory": "place 放置 + greater 更大的 + emphasis 强调 + on 在……上 → place greater emphasis on 更加重视：把更大的“强调”放到某件事上 → 更加重视。",
+          "sourceWord": "place greater emphasis on"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "word": "equally",
+      "ipa": "/ˈiːkwəli/",
+      "meaning": "同样地；同等地",
+      "memory": "equal 相等的；同等的 + ly：两边 equal、一样重要 → 同样地；同等地。",
+      "sourceIndex": 554,
+      "id": "cause2-attitudes-1",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/attitudes/",
+      "category": "attitudes",
+      "cardIndex": 0,
+      "pos": "adv."
+    },
+    {
+      "word": "attitude",
+      "ipa": "/ˈætɪtjuːd/",
+      "meaning": "态度；看法",
+      "memory": "at 爱+ ti踢 + tu兔 + de的，一个人态度是，爱踢兔子的。",
+      "sourceIndex": 556,
+      "id": "cause2-attitudes-2",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/attitudes/",
+      "category": "attitudes",
+      "cardIndex": 1,
+      "pos": "n."
+    },
+    {
+      "word": "priority",
+      "ipa": "/praɪˈɒrəti/",
+      "meaning": "优先事项；优先级",
+      "memory": "prior 在先的；优先的 + ity 名词后缀：必须 prior、先处理的事情，就是 priority → 优先事项；优先级。",
+      "sourceIndex": 558,
+      "id": "cause2-attitudes-3",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/attitudes/",
+      "category": "attitudes",
+      "cardIndex": 2,
+      "pos": "n."
+    },
+    {
+      "word": "regarding",
+      "ipa": "/rɪˈɡɑːdɪŋ/",
+      "meaning": "关于；就……而言",
+      "memory": "regard 关注；看待 → regarding 关于：你正在 regard、关注哪个话题，你说的内容就是 regarding 它 → 关于；就……而言。",
+      "sourceIndex": 560,
+      "id": "cause2-attitudes-4",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/attitudes/",
+      "category": "attitudes",
+      "cardIndex": 3,
+      "pos": "prep."
+    },
+    {
+      "word": "led",
+      "ipa": "/led/",
+      "meaning": "导致了；引领了",
+      "memory": "lead 导致；引领：led 就是 lead 的过去式 → 导致了；引领了。",
+      "sourceIndex": 562,
+      "id": "cause2-attitudes-5",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/attitudes/",
+      "category": "attitudes",
+      "cardIndex": 4,
+      "pos": "v."
+    },
+    {
+      "word": "place greater emphasis on",
+      "ipa": "/pleɪs ˌɡreɪtər ˈemfəsɪs ɒn/",
+      "meaning": "更加重视",
+      "memory": "place 放置 + greater 更大的 + emphasis 强调 + on 在……上 → place greater emphasis on 更加重视：把更大的“强调”放到某件事上 → 更加重视。",
+      "sourceIndex": 564,
+      "id": "cause2-attitudes-6",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/attitudes/",
+      "category": "attitudes",
+      "cardIndex": 5,
+      "pos": "phr."
+    }
+  ],
+  "detailVersion": "20260917-cause2-1"
+}

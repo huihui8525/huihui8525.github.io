@@ -1,0 +1,46 @@
+/* Local reason-2 pages only. Existing styles and pages remain untouched. */
+.cause-two-page .content-stack { gap:10px; }
+.cause-two-page .content-body { padding:10px 14px 14px; gap:0; }
+.cause-two-page .content-head { padding:12px 14px 0; }
+.cause-two-page .content-head h2 { font-size:17px; }
+.cause-two-page .c2-directory-row { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:12px 0; text-decoration:none; color:#514937; border-bottom:1px solid #e9e0d2; }
+.cause-two-page .c2-directory-row:last-child { border-bottom:0; }
+.c2-directory-row strong { display:block; font-size:17px; line-height:1.55; }
+.c2-directory-row small { display:block; margin-top:3px; color:#797264; font-size:12px; line-height:1.6; }
+.c2-directory-row > span { flex-shrink:0; border:1px solid #ded0bb; border-radius:8px; padding:8px 11px; color:#85613e; font-size:13px; }
+.cause-two-page .c2-topics { margin:0 0 8px; padding:8px 10px; background:#f7f1e5; border-radius:7px; font-size:13px; color:#75664e; line-height:1.65; }
+.cause-two-page main .template-en { margin:0; font-size:22px; line-height:1.75; }
+.cause-two-page .translation { margin:3px 0 0; line-height:1.6; font-size:13px; }
+.c2-slot { font-weight:650; }
+.c2-slot-0 { color:#ad473c; }
+.c2-slot-1 { color:#8b662d; }
+.c2-slot-2 { color:#256b77; }
+.cause-two-page[data-category='technology'] .c2-slot-1 { color:#256b77; text-decoration:underline; text-underline-offset:4px; text-decoration-thickness:1px; }
+.cause-two-page .c2-mini-heading { display:flex; align-items:center; gap:8px; margin:16px 0 6px; color:#765334; font-size:15px; line-height:1.5; }
+.c2-mini-heading span:empty { display:none; }
+.c2-mini-heading span { font:700 14px/1.5 Georgia,serif; }
+.cause-two-page .c2-small-cn { margin:1px 0 0; font-size:13px; color:#797165; line-height:1.5; }
+.c2-fill-list { display:grid; gap:0; }
+.c2-fill-row { display:grid; grid-template-columns:64px minmax(0,1fr); gap:9px; padding:4px 0; }
+.c2-fill-row > strong { font-size:12px; line-height:1.65; color:#896747; padding-top:5px; }
+.c2-fill-row > strong:empty { display:none; }
+.c2-fill-row:has(> strong:empty) { grid-template-columns:minmax(0,1fr); }
+.cause-two-page main .c2-fill-row .template-en { font-size:21px; line-height:1.6; text-align:left; }
+.c2-quality-box { border:1px solid #e3d7c6; border-radius:9px; background:#faf6ed; padding:0 12px 10px; margin-top:15px; }
+.cause-two-page .c2-quality-box h4,.cause-two-page .c2-topic-case h4 { margin:9px 0 3px; color:#765a3c; font-size:14px; }
+.c2-topic-case + .c2-topic-case { border-top:1px solid #e8dfd0; margin-top:10px; padding-top:3px; }
+.c2-figure { margin:4px 0 0; }
+.c2-figure img { display:block; width:100%; height:auto; border:1px solid #e5dfd4; border-radius:8px; background:#fff; }
+.c2-figure figcaption { text-align:center; font-size:12px; color:#797165; line-height:1.5; margin-top:5px; }
+.cause-two-page .c2-exam-variant .c2-mini-heading:first-child { margin-top:3px; }
+.c2-answer + .c2-answer { border-top:1px solid #e8dfd0; margin-top:12px; padding-top:10px; }
+.c2-answer h4 { font-size:14px; color:#7d6246; margin:0 0 5px; }
+@media(max-width:350px) { .cause-two-page main .template-en { font-size:20px; } .cause-two-page main .c2-fill-row .template-en { font-size:19px; } .c2-fill-row { grid-template-columns:57px minmax(0,1fr); gap:7px; } }
+@media(min-width:700px) { .cause-two-page main .template-en { font-size:25px; } .c2-figure img { max-width:670px; margin:auto; } }
+/* Compact topic substitutions only; preserve core sentences and other categories. */
+.cause-two-page[data-category='attitudes'] .c2-topic-case h4 { margin:6px 0 2px; }
+.cause-two-page[data-category='attitudes'] .c2-topic-case .c2-fill-row { grid-template-columns:42px minmax(0,1fr); gap:7px; padding:2px 0; }
+.cause-two-page[data-category='attitudes'] .c2-topic-case .c2-fill-row > strong { padding-top:3px; line-height:1.5; }
+.cause-two-page[data-category='attitudes'] main .c2-topic-case .template-en { line-height:1.45; }
+.cause-two-page[data-category='attitudes'] .c2-topic-case .c2-small-cn { margin:0; font-size:12px; line-height:1.4; }
+.cause-two-page[data-category='attitudes'] .c2-topic-case + .c2-topic-case { margin-top:7px; padding-top:2px; }

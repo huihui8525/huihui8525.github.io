@@ -1,0 +1,1395 @@
+{
+  "route": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/demand/",
+  "blocks": [
+    {
+      "index": 0,
+      "text": "At a deeper level, 【social change】 has/have generated a growing need for X.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求变化 · 社会背景",
+      "items": [
+        {
+          "id": "b0-w0",
+          "start": 5,
+          "end": 11,
+          "surface": "deeper",
+          "lemma": "deep",
+          "context": "更深层次的；引出益处背后的社会背景原因。",
+          "detail": {
+            "ipa": "/ˈdiːpər/",
+            "pos": "adj.",
+            "common": "更深的；更深层的；更深刻的",
+            "form": "deep 的比较级，表示“更深层的”",
+            "context": "更深层次的；引出益处背后的社会背景原因。"
+          }
+        },
+        {
+          "id": "b0-w1",
+          "start": 12,
+          "end": 17,
+          "surface": "level",
+          "lemma": "level",
+          "context": "层次、层面；at a deeper level 表示从更深层次分析。",
+          "detail": {
+            "ipa": "/ˈlevəl/",
+            "pos": "n.",
+            "common": "水平；层次；程度",
+            "context": "层次、层面；at a deeper level 表示从更深层次分析。"
+          }
+        },
+        {
+          "id": "b0-w2",
+          "start": 44,
+          "end": 53,
+          "surface": "generated",
+          "lemma": "generate",
+          "context": "产生、催生；说明社会变化带来新的需求。",
+          "detail": {
+            "ipa": "/ˈdʒenəreɪtɪd/",
+            "pos": "v.",
+            "common": "产生；引起；创造",
+            "form": "generate 的过去式／过去分词",
+            "context": "产生、催生；说明社会变化带来新的需求。"
+          }
+        },
+        {
+          "id": "b0-w3",
+          "start": 56,
+          "end": 63,
+          "surface": "growing",
+          "lemma": "grow",
+          "context": "不断增长的；用于 need 时指需求越来越大。",
+          "detail": {
+            "ipa": "/ɡroʊɪŋ/",
+            "pos": "v.",
+            "common": "增长；成长；种植",
+            "form": "grow 的 -ing 形式，这里表示“不断增长的”",
+            "context": "不断增长的；用于 need 时指需求越来越大。"
+          }
+        },
+        {
+          "id": "b0-w4",
+          "start": 64,
+          "end": 68,
+          "surface": "need",
+          "lemma": "need",
+          "context": "需求；a growing need for X 指对 X 日益增长的需求。",
+          "detail": {
+            "ipa": "/niːd/",
+            "pos": "n.",
+            "common": "需要；需求",
+            "context": "需求；a growing need for X 指对 X 日益增长的需求。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "population aging",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求变化 · 社会背景",
+      "items": [
+        {
+          "id": "b1-w0",
+          "start": 0,
+          "end": 10,
+          "surface": "population",
+          "lemma": "population",
+          "context": "人口；population aging 指人口结构逐渐老龄化。此处“population aging”表示“人口老龄化”。",
+          "detail": {
+            "ipa": "/ˌpɑːpjuˈleɪʃən/",
+            "pos": "n.",
+            "common": "人口；全体居民；特定群体",
+            "context": "人口；population aging 指人口结构逐渐老龄化。此处“population aging”表示“人口老龄化”。"
+          }
+        },
+        {
+          "id": "b1-w1",
+          "start": 11,
+          "end": 16,
+          "surface": "aging",
+          "lemma": "aging",
+          "context": "老龄化；在这里描述人口年龄结构的变化。此处“population aging”表示“人口老龄化”。",
+          "detail": {
+            "ipa": "/ˈeɪdʒɪŋ/",
+            "pos": "n.",
+            "common": "衰老；老化；人口老龄化",
+            "context": "老龄化；在这里描述人口年龄结构的变化。此处“population aging”表示“人口老龄化”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "elderly-care services and assistive technologies",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求变化 · 社会背景",
+      "items": [
+        {
+          "id": "b2-w0",
+          "start": 0,
+          "end": 12,
+          "surface": "elderly-care",
+          "lemma": "elderly-care",
+          "context": "养老的。此处“elderly-care services and assistive technologies”表示“养老服务和辅助技术”。",
+          "detail": {
+            "ipa": "/ˌeldərliˈker/",
+            "pos": "adj.",
+            "common": "养老的；老年照护的（复合修饰语）",
+            "context": "养老的。此处“elderly-care services and assistive technologies”表示“养老服务和辅助技术”。"
+          }
+        },
+        {
+          "id": "b2-w1",
+          "start": 13,
+          "end": 21,
+          "surface": "services",
+          "lemma": "service",
+          "context": "服务。此处“elderly-care services and assistive technologies”表示“养老服务和辅助技术”。",
+          "detail": {
+            "ipa": "/ˈsɜːrvɪsɪz/",
+            "pos": "n.",
+            "common": "服务；服务业；公共事业",
+            "form": "service 的复数形式",
+            "context": "服务。此处“elderly-care services and assistive technologies”表示“养老服务和辅助技术”。"
+          }
+        },
+        {
+          "id": "b2-w2",
+          "start": 26,
+          "end": 35,
+          "surface": "assistive",
+          "lemma": "assistive",
+          "context": "辅助性的。此处“elderly-care services and assistive technologies”表示“养老服务和辅助技术”。",
+          "detail": {
+            "ipa": "/əˈsɪstɪv/",
+            "pos": "adj.",
+            "common": "辅助性的；起辅助作用的",
+            "context": "辅助性的。此处“elderly-care services and assistive technologies”表示“养老服务和辅助技术”。"
+          }
+        },
+        {
+          "id": "b2-w3",
+          "start": 36,
+          "end": 48,
+          "surface": "technologies",
+          "lemma": "technology",
+          "context": "技术。此处“elderly-care services and assistive technologies”表示“养老服务和辅助技术”。",
+          "detail": {
+            "ipa": "/tekˈnɑːlədʒiz/",
+            "pos": "n.",
+            "common": "技术；科技；工艺",
+            "form": "technology 的复数形式",
+            "context": "技术。此处“elderly-care services and assistive technologies”表示“养老服务和辅助技术”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "changes in family structure",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求变化 · 社会背景",
+      "items": [
+        {
+          "id": "b3-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "changes",
+          "lemma": "change",
+          "context": "变化；这里说明现实社会背景发生改变。此处“changes in family structure”表示“家庭结构改变”。",
+          "detail": {
+            "ipa": "/tʃeɪndʒɪz/",
+            "pos": "n.",
+            "common": "变化；改变；转变",
+            "form": "change 的复数形式",
+            "context": "变化；这里说明现实社会背景发生改变。此处“changes in family structure”表示“家庭结构改变”。"
+          }
+        },
+        {
+          "id": "b3-w1",
+          "start": 11,
+          "end": 17,
+          "surface": "family",
+          "lemma": "family",
+          "context": "家庭的；family structure 指家庭成员及其组成形式。此处“changes in family structure”表示“家庭结构改变”。",
+          "detail": {
+            "ipa": "/ˈfæməli/",
+            "pos": "n.",
+            "common": "家庭；家人；家族",
+            "context": "家庭的；family structure 指家庭成员及其组成形式。此处“changes in family structure”表示“家庭结构改变”。"
+          }
+        },
+        {
+          "id": "b3-w2",
+          "start": 18,
+          "end": 27,
+          "surface": "structure",
+          "lemma": "structure",
+          "context": "结构；family structure 指家庭成员及其组成形式。此处“changes in family structure”表示“家庭结构改变”。",
+          "detail": {
+            "ipa": "/ˈstrʌktʃər/",
+            "pos": "n.",
+            "common": "结构；构成；组织方式",
+            "context": "结构；family structure 指家庭成员及其组成形式。此处“changes in family structure”表示“家庭结构改变”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "professional care services",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求变化 · 社会背景",
+      "items": [
+        {
+          "id": "b4-w0",
+          "start": 0,
+          "end": 12,
+          "surface": "professional",
+          "lemma": "professional",
+          "context": "专业的。此处“professional care services”表示“专业护理服务”。",
+          "detail": {
+            "ipa": "/prəˈfeʃənəl/",
+            "pos": "adj.",
+            "common": "专业的；职业的；有专业水准的",
+            "context": "专业的。此处“professional care services”表示“专业护理服务”。"
+          }
+        },
+        {
+          "id": "b4-w1",
+          "start": 13,
+          "end": 17,
+          "surface": "care",
+          "lemma": "care",
+          "context": "照顾。此处“professional care services”表示“专业护理服务”。",
+          "detail": {
+            "ipa": "/ker/",
+            "pos": "n.",
+            "common": "照顾；护理；小心；关心",
+            "context": "照顾。此处“professional care services”表示“专业护理服务”。"
+          }
+        },
+        {
+          "id": "b4-w2",
+          "start": 18,
+          "end": 26,
+          "surface": "services",
+          "lemma": "service",
+          "context": "服务。此处“professional care services”表示“专业护理服务”。",
+          "detail": {
+            "ipa": "/ˈsɜːrvɪsɪz/",
+            "pos": "n.",
+            "common": "服务；服务业；公共事业",
+            "form": "service 的复数形式",
+            "context": "服务。此处“professional care services”表示“专业护理服务”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "a faster pace of life",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求变化 · 社会背景",
+      "items": [
+        {
+          "id": "b5-w0",
+          "start": 2,
+          "end": 8,
+          "surface": "faster",
+          "lemma": "fast",
+          "context": "更快的。此处“a faster pace of life”表示“更快的生活节奏”。",
+          "detail": {
+            "ipa": "/ˈfæstər/",
+            "pos": "adj.",
+            "common": "更快的；更迅速的",
+            "form": "fast 的比较级，表示“更快的”",
+            "context": "更快的。此处“a faster pace of life”表示“更快的生活节奏”。"
+          }
+        },
+        {
+          "id": "b5-w1",
+          "start": 9,
+          "end": 13,
+          "surface": "pace",
+          "lemma": "pace",
+          "context": "节奏；a faster pace of life 表示生活节奏变快。此处“a faster pace of life”表示“更快的生活节奏”。",
+          "detail": {
+            "ipa": "/peɪs/",
+            "pos": "n.",
+            "common": "速度；步伐；节奏",
+            "context": "节奏；a faster pace of life 表示生活节奏变快。此处“a faster pace of life”表示“更快的生活节奏”。"
+          }
+        },
+        {
+          "id": "b5-w2",
+          "start": 17,
+          "end": 21,
+          "surface": "life",
+          "lemma": "life",
+          "context": "生活；也可在 life stage 中指人生阶段。此处“a faster pace of life”表示“更快的生活节奏”。",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生命；生活；人生",
+            "context": "生活；也可在 life stage 中指人生阶段。此处“a faster pace of life”表示“更快的生活节奏”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "time-saving products",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求变化 · 社会背景",
+      "items": [
+        {
+          "id": "b6-w0",
+          "start": 0,
+          "end": 11,
+          "surface": "time-saving",
+          "lemma": "time-saving",
+          "context": "省时的。此处“time-saving products”表示“节省时间的产品”。",
+          "detail": {
+            "ipa": "/ˈtaɪmˌseɪvɪŋ/",
+            "pos": "adj.",
+            "common": "省时的；节约时间的",
+            "context": "省时的。此处“time-saving products”表示“节省时间的产品”。"
+          }
+        },
+        {
+          "id": "b6-w1",
+          "start": 12,
+          "end": 20,
+          "surface": "products",
+          "lemma": "product",
+          "context": "产品。此处“time-saving products”表示“节省时间的产品”。",
+          "detail": {
+            "ipa": "/ˈprɑːdʌkts/",
+            "pos": "n.",
+            "common": "产品；产物；结果",
+            "form": "product 的复数形式",
+            "context": "产品。此处“time-saving products”表示“节省时间的产品”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "digital services",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求变化 · 社会背景",
+      "items": [
+        {
+          "id": "b7-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "digital",
+          "lemma": "digital",
+          "context": "数字的。此处“digital services”表示“数字服务”。",
+          "detail": {
+            "ipa": "/ˈdɪdʒɪtəl/",
+            "pos": "adj.",
+            "common": "数字的；数码的；数字化的",
+            "context": "数字的。此处“digital services”表示“数字服务”。"
+          }
+        },
+        {
+          "id": "b7-w1",
+          "start": 8,
+          "end": 16,
+          "surface": "services",
+          "lemma": "service",
+          "context": "服务。此处“digital services”表示“数字服务”。",
+          "detail": {
+            "ipa": "/ˈsɜːrvɪsɪz/",
+            "pos": "n.",
+            "common": "服务；服务业；公共事业",
+            "form": "service 的复数形式",
+            "context": "服务。此处“digital services”表示“数字服务”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "stress relief",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求变化 · 社会背景",
+      "items": [
+        {
+          "id": "b8-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "stress",
+          "lemma": "stress",
+          "context": "压力。此处“stress relief”表示“缓解压力”。",
+          "detail": {
+            "ipa": "/stres/",
+            "pos": "n.",
+            "common": "压力；紧张；重音；强调",
+            "context": "压力。此处“stress relief”表示“缓解压力”。"
+          }
+        },
+        {
+          "id": "b8-w1",
+          "start": 7,
+          "end": 13,
+          "surface": "relief",
+          "lemma": "relief",
+          "context": "缓解。此处“stress relief”表示“缓解压力”。",
+          "detail": {
+            "ipa": "/rɪˈliːf/",
+            "pos": "n.",
+            "common": "缓解；减轻；宽慰；救济",
+            "context": "缓解。此处“stress relief”表示“缓解压力”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "recreational activities",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求变化 · 社会背景",
+      "items": [
+        {
+          "id": "b9-w0",
+          "start": 0,
+          "end": 12,
+          "surface": "recreational",
+          "lemma": "recreational",
+          "context": "娱乐的。此处“recreational activities”表示“娱乐活动”。",
+          "detail": {
+            "ipa": "/ˌrekriˈeɪʃənəl/",
+            "pos": "adj.",
+            "common": "娱乐的；消遣的；休闲的",
+            "context": "娱乐的。此处“recreational activities”表示“娱乐活动”。"
+          }
+        },
+        {
+          "id": "b9-w1",
+          "start": 13,
+          "end": 23,
+          "surface": "activities",
+          "lemma": "activity",
+          "context": "活动。此处“recreational activities”表示“娱乐活动”。",
+          "detail": {
+            "ipa": "/ækˈtɪvətiz/",
+            "pos": "n.",
+            "common": "活动；行动；活跃状态",
+            "form": "activity 的复数形式",
+            "context": "活动。此处“recreational activities”表示“娱乐活动”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "rising health/cultural awareness",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求变化 · 社会背景",
+      "items": [
+        {
+          "id": "b10-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "rising",
+          "lemma": "rise",
+          "context": "不断增强的；这里修饰 awareness，指健康或文化意识逐渐增强。此处“rising health/cultural awareness”表示“不断增强的健康／文化意识”。",
+          "detail": {
+            "ipa": "/ˈraɪzɪŋ/",
+            "pos": "adj.",
+            "common": "上升的；增长的",
+            "form": "rise 的现在分词在此修饰 awareness",
+            "context": "不断增强的；这里修饰 awareness，指健康或文化意识逐渐增强。此处“rising health/cultural awareness”表示“不断增强的健康／文化意识”。"
+          }
+        },
+        {
+          "id": "b10-w1",
+          "start": 7,
+          "end": 13,
+          "surface": "health",
+          "lemma": "health",
+          "context": "健康。此处“rising health/cultural awareness”表示“不断增强的健康／文化意识”。",
+          "detail": {
+            "ipa": "/helθ/",
+            "pos": "n.",
+            "common": "健康；健康状况；健全状态",
+            "context": "健康。此处“rising health/cultural awareness”表示“不断增强的健康／文化意识”。"
+          }
+        },
+        {
+          "id": "b10-w2",
+          "start": 14,
+          "end": 22,
+          "surface": "cultural",
+          "lemma": "cultural",
+          "context": "文化的。此处“rising health/cultural awareness”表示“不断增强的健康／文化意识”。",
+          "detail": {
+            "ipa": "/ˈkʌltʃərəl/",
+            "pos": "adj.",
+            "common": "文化的；与文化或艺术有关的",
+            "context": "文化的。此处“rising health/cultural awareness”表示“不断增强的健康／文化意识”。"
+          }
+        },
+        {
+          "id": "b10-w3",
+          "start": 23,
+          "end": 32,
+          "surface": "awareness",
+          "lemma": "awareness",
+          "context": "意识；指人们对健康或文化的重视和认识。此处“rising health/cultural awareness”表示“不断增强的健康／文化意识”。",
+          "detail": {
+            "ipa": "/əˈwernəs/",
+            "pos": "n.",
+            "common": "意识；认识；知晓程度",
+            "context": "意识；指人们对健康或文化的重视和认识。此处“rising health/cultural awareness”表示“不断增强的健康／文化意识”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "fitness facilities",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求变化 · 社会背景",
+      "items": [
+        {
+          "id": "b11-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "fitness",
+          "lemma": "fitness",
+          "context": "身体健康。此处“fitness facilities”表示“健身设施”。",
+          "detail": {
+            "ipa": "/ˈfɪtnəs/",
+            "pos": "n.",
+            "common": "身体健康；体能；适合程度",
+            "context": "身体健康。此处“fitness facilities”表示“健身设施”。"
+          }
+        },
+        {
+          "id": "b11-w1",
+          "start": 8,
+          "end": 18,
+          "surface": "facilities",
+          "lemma": "facility",
+          "context": "设施。此处“fitness facilities”表示“健身设施”。",
+          "detail": {
+            "ipa": "/fəˈsɪlətiz/",
+            "pos": "n.",
+            "common": "设施；设备；场所",
+            "form": "facility 的复数形式",
+            "context": "设施。此处“fitness facilities”表示“健身设施”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "preventive healthcare",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求变化 · 社会背景",
+      "items": [
+        {
+          "id": "b12-w0",
+          "start": 0,
+          "end": 10,
+          "surface": "preventive",
+          "lemma": "preventive",
+          "context": "预防性的。此处“preventive healthcare”表示“预防性医疗”。",
+          "detail": {
+            "ipa": "/prɪˈventɪv/",
+            "pos": "adj.",
+            "common": "预防性的；防范的",
+            "context": "预防性的。此处“preventive healthcare”表示“预防性医疗”。"
+          }
+        },
+        {
+          "id": "b12-w1",
+          "start": 11,
+          "end": 21,
+          "surface": "healthcare",
+          "lemma": "healthcare",
+          "context": "医疗。此处“preventive healthcare”表示“预防性医疗”。",
+          "detail": {
+            "ipa": "/ˈhelθker/",
+            "pos": "n.",
+            "common": "医疗；卫生保健；医疗服务",
+            "context": "医疗。此处“preventive healthcare”表示“预防性医疗”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "health information",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求变化 · 社会背景",
+      "items": [
+        {
+          "id": "b13-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "health",
+          "lemma": "health",
+          "context": "健康。此处“health information”表示“健康信息”。",
+          "detail": {
+            "ipa": "/helθ/",
+            "pos": "n.",
+            "common": "健康；健康状况；健全状态",
+            "context": "健康。此处“health information”表示“健康信息”。"
+          }
+        },
+        {
+          "id": "b13-w1",
+          "start": 7,
+          "end": 18,
+          "surface": "information",
+          "lemma": "information",
+          "context": "信息。此处“health information”表示“健康信息”。",
+          "detail": {
+            "ipa": "/ˌɪnfərˈmeɪʃən/",
+            "pos": "n.",
+            "common": "信息；资料；消息",
+            "context": "信息。此处“health information”表示“健康信息”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "cultural services",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求变化 · 社会背景",
+      "items": [
+        {
+          "id": "b14-w0",
+          "start": 0,
+          "end": 8,
+          "surface": "cultural",
+          "lemma": "cultural",
+          "context": "文化的。此处“cultural services”表示“文化服务”。",
+          "detail": {
+            "ipa": "/ˈkʌltʃərəl/",
+            "pos": "adj.",
+            "common": "文化的；与文化或艺术有关的",
+            "context": "文化的。此处“cultural services”表示“文化服务”。"
+          }
+        },
+        {
+          "id": "b14-w1",
+          "start": 9,
+          "end": 17,
+          "surface": "services",
+          "lemma": "service",
+          "context": "服务。此处“cultural services”表示“文化服务”。",
+          "detail": {
+            "ipa": "/ˈsɜːrvɪsɪz/",
+            "pos": "n.",
+            "common": "服务；服务业；公共事业",
+            "form": "service 的复数形式",
+            "context": "服务。此处“cultural services”表示“文化服务”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "growing environmental pressure",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求变化 · 社会背景",
+      "items": [
+        {
+          "id": "b15-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "growing",
+          "lemma": "grow",
+          "context": "不断增长的；用于 need 时指需求越来越大。此处“growing environmental pressure”表示“日益增长的环境压力”。",
+          "detail": {
+            "ipa": "/ɡroʊɪŋ/",
+            "pos": "v.",
+            "common": "增长；成长；种植",
+            "form": "grow 的 -ing 形式，这里表示“不断增长的”",
+            "context": "不断增长的；用于 need 时指需求越来越大。此处“growing environmental pressure”表示“日益增长的环境压力”。"
+          }
+        },
+        {
+          "id": "b15-w1",
+          "start": 8,
+          "end": 21,
+          "surface": "environmental",
+          "lemma": "environmental",
+          "context": "环境的。此处“growing environmental pressure”表示“日益增长的环境压力”。",
+          "detail": {
+            "ipa": "/ɪnˌvaɪrənˈmentəl/",
+            "pos": "adj.",
+            "common": "环境的；有关环境保护的",
+            "context": "环境的。此处“growing environmental pressure”表示“日益增长的环境压力”。"
+          }
+        },
+        {
+          "id": "b15-w2",
+          "start": 22,
+          "end": 30,
+          "surface": "pressure",
+          "lemma": "pressure",
+          "context": "压力；这里包括环境压力、就业压力等现实背景。此处“growing environmental pressure”表示“日益增长的环境压力”。",
+          "detail": {
+            "ipa": "/ˈpreʃər/",
+            "pos": "n.",
+            "common": "压力；压强；紧迫感",
+            "context": "压力；这里包括环境压力、就业压力等现实背景。此处“growing environmental pressure”表示“日益增长的环境压力”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": "clean energy and green products",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求变化 · 社会背景",
+      "items": [
+        {
+          "id": "b16-w0",
+          "start": 0,
+          "end": 5,
+          "surface": "clean",
+          "lemma": "clean",
+          "context": "清洁的。此处“clean energy and green products”表示“清洁能源和绿色产品”。",
+          "detail": {
+            "ipa": "/kliːn/",
+            "pos": "adj.",
+            "common": "清洁的；干净的；无污染的",
+            "context": "清洁的。此处“clean energy and green products”表示“清洁能源和绿色产品”。"
+          }
+        },
+        {
+          "id": "b16-w1",
+          "start": 6,
+          "end": 12,
+          "surface": "energy",
+          "lemma": "energy",
+          "context": "能源。此处“clean energy and green products”表示“清洁能源和绿色产品”。",
+          "detail": {
+            "ipa": "/ˈenərdʒi/",
+            "pos": "n.",
+            "common": "能源；能量；精力",
+            "context": "能源。此处“clean energy and green products”表示“清洁能源和绿色产品”。"
+          }
+        },
+        {
+          "id": "b16-w2",
+          "start": 17,
+          "end": 22,
+          "surface": "green",
+          "lemma": "green",
+          "context": "绿色的。此处“clean energy and green products”表示“清洁能源和绿色产品”。",
+          "detail": {
+            "ipa": "/ɡriːn/",
+            "pos": "adj.",
+            "common": "绿色的；环保的；不成熟的",
+            "context": "绿色的。此处“clean energy and green products”表示“清洁能源和绿色产品”。"
+          }
+        },
+        {
+          "id": "b16-w3",
+          "start": 23,
+          "end": 31,
+          "surface": "products",
+          "lemma": "product",
+          "context": "产品。此处“clean energy and green products”表示“清洁能源和绿色产品”。",
+          "detail": {
+            "ipa": "/ˈprɑːdʌkts/",
+            "pos": "n.",
+            "common": "产品；产物；结果",
+            "form": "product 的复数形式",
+            "context": "产品。此处“clean energy and green products”表示“清洁能源和绿色产品”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": "employment pressure",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求变化 · 社会背景",
+      "items": [
+        {
+          "id": "b17-w0",
+          "start": 0,
+          "end": 10,
+          "surface": "employment",
+          "lemma": "employment",
+          "context": "就业。此处“employment pressure”表示“就业压力”。",
+          "detail": {
+            "ipa": "/ɪmˈplɔɪmənt/",
+            "pos": "n.",
+            "common": "就业；工作；雇用",
+            "context": "就业。此处“employment pressure”表示“就业压力”。"
+          }
+        },
+        {
+          "id": "b17-w1",
+          "start": 11,
+          "end": 19,
+          "surface": "pressure",
+          "lemma": "pressure",
+          "context": "压力；这里包括环境压力、就业压力等现实背景。此处“employment pressure”表示“就业压力”。",
+          "detail": {
+            "ipa": "/ˈpreʃər/",
+            "pos": "n.",
+            "common": "压力；压强；紧迫感",
+            "context": "压力；这里包括环境压力、就业压力等现实背景。此处“employment pressure”表示“就业压力”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": "practical education and skills training",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求变化 · 社会背景",
+      "items": [
+        {
+          "id": "b18-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "practical",
+          "lemma": "practical",
+          "context": "实践的、实用的；这里形容教育或技能，强调能够在实际工作生活中运用。此处“practical education and skills training”表示“实践教育和技能培训”。",
+          "detail": {
+            "ipa": "/ˈpræktɪkəl/",
+            "pos": "adj.",
+            "common": "实际的；实践的；实用的",
+            "context": "实践的、实用的；这里形容教育或技能，强调能够在实际工作生活中运用。此处“practical education and skills training”表示“实践教育和技能培训”。"
+          }
+        },
+        {
+          "id": "b18-w1",
+          "start": 10,
+          "end": 19,
+          "surface": "education",
+          "lemma": "education",
+          "context": "教育。此处“practical education and skills training”表示“实践教育和技能培训”。",
+          "detail": {
+            "ipa": "/ˌedʒuˈkeɪʃən/",
+            "pos": "n.",
+            "common": "教育；培养；教育程度",
+            "context": "教育。此处“practical education and skills training”表示“实践教育和技能培训”。"
+          }
+        },
+        {
+          "id": "b18-w2",
+          "start": 24,
+          "end": 30,
+          "surface": "skills",
+          "lemma": "skill",
+          "context": "技能。此处“practical education and skills training”表示“实践教育和技能培训”。",
+          "detail": {
+            "ipa": "/skɪlz/",
+            "pos": "n.",
+            "common": "技能；技巧；能力",
+            "form": "skill 的复数形式",
+            "context": "技能。此处“practical education and skills training”表示“实践教育和技能培训”。"
+          }
+        },
+        {
+          "id": "b18-w3",
+          "start": 31,
+          "end": 39,
+          "surface": "training",
+          "lemma": "training",
+          "context": "训练。此处“practical education and skills training”表示“实践教育和技能培训”。",
+          "detail": {
+            "ipa": "/ˈtreɪnɪŋ/",
+            "pos": "n.",
+            "common": "训练；培训；培养",
+            "context": "训练。此处“practical education and skills training”表示“实践教育和技能培训”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "text": "rapid urbanization",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求变化 · 社会背景",
+      "items": [
+        {
+          "id": "b19-w0",
+          "start": 0,
+          "end": 5,
+          "surface": "rapid",
+          "lemma": "rapid",
+          "context": "快速的。此处“rapid urbanization”表示“快速城市化”。",
+          "detail": {
+            "ipa": "/ˈræpɪd/",
+            "pos": "adj.",
+            "common": "快速的；迅速的",
+            "context": "快速的。此处“rapid urbanization”表示“快速城市化”。"
+          }
+        },
+        {
+          "id": "b19-w1",
+          "start": 6,
+          "end": 18,
+          "surface": "urbanization",
+          "lemma": "urbanization",
+          "context": "城市化。此处“rapid urbanization”表示“快速城市化”。",
+          "detail": {
+            "ipa": "/ˌɜːrbənəˈzeɪʃən/",
+            "pos": "n.",
+            "common": "城市化；城镇化",
+            "context": "城市化。此处“rapid urbanization”表示“快速城市化”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "text": "public infrastructure and community services",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求变化 · 社会背景",
+      "items": [
+        {
+          "id": "b20-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "public",
+          "lemma": "public",
+          "context": "公众的。此处“public infrastructure and community services”表示“公共基础设施和社区服务”。",
+          "detail": {
+            "ipa": "/ˈpʌblɪk/",
+            "pos": "adj.",
+            "common": "公众的；公共的；公开的",
+            "context": "公众的。此处“public infrastructure and community services”表示“公共基础设施和社区服务”。"
+          }
+        },
+        {
+          "id": "b20-w1",
+          "start": 7,
+          "end": 21,
+          "surface": "infrastructure",
+          "lemma": "infrastructure",
+          "context": "基础设施。此处“public infrastructure and community services”表示“公共基础设施和社区服务”。",
+          "detail": {
+            "ipa": "/ˈɪnfrəstrʌktʃər/",
+            "pos": "n.",
+            "common": "基础设施；基础建设",
+            "context": "基础设施。此处“public infrastructure and community services”表示“公共基础设施和社区服务”。"
+          }
+        },
+        {
+          "id": "b20-w2",
+          "start": 26,
+          "end": 35,
+          "surface": "community",
+          "lemma": "community",
+          "context": "社区。此处“public infrastructure and community services”表示“公共基础设施和社区服务”。",
+          "detail": {
+            "ipa": "/kəˈmjuːnəti/",
+            "pos": "n.",
+            "common": "社区；群体；共同体",
+            "context": "社区。此处“public infrastructure and community services”表示“公共基础设施和社区服务”。"
+          }
+        },
+        {
+          "id": "b20-w3",
+          "start": 36,
+          "end": 44,
+          "surface": "services",
+          "lemma": "service",
+          "context": "服务。此处“public infrastructure and community services”表示“公共基础设施和社区服务”。",
+          "detail": {
+            "ipa": "/ˈsɜːrvɪsɪz/",
+            "pos": "n.",
+            "common": "服务；服务业；公共事业",
+            "form": "service 的复数形式",
+            "context": "服务。此处“public infrastructure and community services”表示“公共基础设施和社区服务”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "text": "digital transformation",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求变化 · 社会背景",
+      "items": [
+        {
+          "id": "b21-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "digital",
+          "lemma": "digital",
+          "context": "数字的。此处“digital transformation”表示“数字化转型”。",
+          "detail": {
+            "ipa": "/ˈdɪdʒɪtəl/",
+            "pos": "adj.",
+            "common": "数字的；数码的；数字化的",
+            "context": "数字的。此处“digital transformation”表示“数字化转型”。"
+          }
+        },
+        {
+          "id": "b21-w1",
+          "start": 8,
+          "end": 22,
+          "surface": "transformation",
+          "lemma": "transformation",
+          "context": "转变。此处“digital transformation”表示“数字化转型”。",
+          "detail": {
+            "ipa": "/ˌtrænsfərˈmeɪʃən/",
+            "pos": "n.",
+            "common": "转变；转型；变革",
+            "context": "转变。此处“digital transformation”表示“数字化转型”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "text": "intelligent products and online services/learning",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求变化 · 社会背景",
+      "items": [
+        {
+          "id": "b22-w0",
+          "start": 0,
+          "end": 11,
+          "surface": "intelligent",
+          "lemma": "intelligent",
+          "context": "聪明的。此处“intelligent products and online services/learning”表示“智能产品和在线服务／学习”。",
+          "detail": {
+            "ipa": "/ɪnˈtelɪdʒənt/",
+            "pos": "adj.",
+            "common": "聪明的；有智能的；智能化的",
+            "context": "聪明的。此处“intelligent products and online services/learning”表示“智能产品和在线服务／学习”。"
+          }
+        },
+        {
+          "id": "b22-w1",
+          "start": 12,
+          "end": 20,
+          "surface": "products",
+          "lemma": "product",
+          "context": "产品。此处“intelligent products and online services/learning”表示“智能产品和在线服务／学习”。",
+          "detail": {
+            "ipa": "/ˈprɑːdʌkts/",
+            "pos": "n.",
+            "common": "产品；产物；结果",
+            "form": "product 的复数形式",
+            "context": "产品。此处“intelligent products and online services/learning”表示“智能产品和在线服务／学习”。"
+          }
+        },
+        {
+          "id": "b22-w2",
+          "start": 25,
+          "end": 31,
+          "surface": "online",
+          "lemma": "online",
+          "context": "在线的。此处“intelligent products and online services/learning”表示“智能产品和在线服务／学习”。",
+          "detail": {
+            "ipa": "/ˌɑːnˈlaɪn/",
+            "pos": "adj.",
+            "common": "在线的；网络上的",
+            "context": "在线的。此处“intelligent products and online services/learning”表示“智能产品和在线服务／学习”。"
+          }
+        },
+        {
+          "id": "b22-w3",
+          "start": 32,
+          "end": 40,
+          "surface": "services",
+          "lemma": "service",
+          "context": "服务。此处“intelligent products and online services/learning”表示“智能产品和在线服务／学习”。",
+          "detail": {
+            "ipa": "/ˈsɜːrvɪsɪz/",
+            "pos": "n.",
+            "common": "服务；服务业；公共事业",
+            "form": "service 的复数形式",
+            "context": "服务。此处“intelligent products and online services/learning”表示“智能产品和在线服务／学习”。"
+          }
+        },
+        {
+          "id": "b22-w4",
+          "start": 41,
+          "end": 49,
+          "surface": "learning",
+          "lemma": "learn",
+          "context": "学习；lifelong learning 指贯穿一生的学习。此处“intelligent products and online services/learning”表示“智能产品和在线服务／学习”。",
+          "detail": {
+            "ipa": "/lɜːrnɪŋ/",
+            "pos": "v.",
+            "common": "学习；学会；得知",
+            "form": "learn 的 -ing 形式，表示相应动作或持续状态",
+            "context": "学习；lifelong learning 指贯穿一生的学习。此处“intelligent products and online services/learning”表示“智能产品和在线服务／学习”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "text": "consumption upgrading",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求变化 · 社会背景",
+      "items": [
+        {
+          "id": "b23-w0",
+          "start": 0,
+          "end": 11,
+          "surface": "consumption",
+          "lemma": "consumption",
+          "context": "消费。此处“consumption upgrading”表示“消费升级”。",
+          "detail": {
+            "ipa": "/kənˈsʌmpʃən/",
+            "pos": "n.",
+            "common": "消费；消费量；消耗",
+            "context": "消费。此处“consumption upgrading”表示“消费升级”。"
+          }
+        },
+        {
+          "id": "b23-w1",
+          "start": 12,
+          "end": 21,
+          "surface": "upgrading",
+          "lemma": "upgrade",
+          "context": "升级；consumption upgrading 指消费升级。此处“consumption upgrading”表示“消费升级”。",
+          "detail": {
+            "ipa": "/ʌpˈɡreɪdɪŋ/",
+            "pos": "v.",
+            "common": "升级；改进；提升",
+            "form": "upgrade 的 -ing 形式，表示相应动作或持续状态",
+            "context": "升级；consumption upgrading 指消费升级。此处“consumption upgrading”表示“消费升级”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "text": "high-quality and personalized services",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求变化 · 社会背景",
+      "items": [
+        {
+          "id": "b24-w0",
+          "start": 0,
+          "end": 12,
+          "surface": "high-quality",
+          "lemma": "high-quality",
+          "context": "高质量的。此处“high-quality and personalized services”表示“高质量和个性化的服务”。",
+          "detail": {
+            "ipa": "/ˌhaɪˈkwɑːləti/",
+            "pos": "adj.",
+            "common": "高质量的；优质的",
+            "context": "高质量的。此处“high-quality and personalized services”表示“高质量和个性化的服务”。"
+          }
+        },
+        {
+          "id": "b24-w1",
+          "start": 17,
+          "end": 29,
+          "surface": "personalized",
+          "lemma": "personalized",
+          "context": "个性化的。此处“high-quality and personalized services”表示“高质量和个性化的服务”。",
+          "detail": {
+            "ipa": "/ˈpɜːrsənəlaɪzd/",
+            "pos": "adj.",
+            "common": "个性化的；按个人需求定制的",
+            "context": "个性化的。此处“high-quality and personalized services”表示“高质量和个性化的服务”。"
+          }
+        },
+        {
+          "id": "b24-w2",
+          "start": 30,
+          "end": 38,
+          "surface": "services",
+          "lemma": "service",
+          "context": "服务。此处“high-quality and personalized services”表示“高质量和个性化的服务”。",
+          "detail": {
+            "ipa": "/ˈsɜːrvɪsɪz/",
+            "pos": "n.",
+            "common": "服务；服务业；公共事业",
+            "form": "service 的复数形式",
+            "context": "服务。此处“high-quality and personalized services”表示“高质量和个性化的服务”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "text": "increasing screen exposure",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求变化 · 社会背景",
+      "items": [
+        {
+          "id": "b25-w0",
+          "start": 0,
+          "end": 10,
+          "surface": "increasing",
+          "lemma": "increase",
+          "context": "增加。此处“increasing screen exposure”表示“接触屏幕的时间或机会增加”。",
+          "detail": {
+            "ipa": "/ɪnˈkriːsɪŋ/",
+            "pos": "v.",
+            "common": "增加；增长；提高",
+            "form": "increase 的 -ing 形式；这里作前置修饰语，表示“不断增加的”",
+            "context": "增加。此处“increasing screen exposure”表示“接触屏幕的时间或机会增加”。"
+          }
+        },
+        {
+          "id": "b25-w1",
+          "start": 11,
+          "end": 17,
+          "surface": "screen",
+          "lemma": "screen",
+          "context": "屏幕。此处“increasing screen exposure”表示“接触屏幕的时间或机会增加”。",
+          "detail": {
+            "ipa": "/skriːn/",
+            "pos": "n.",
+            "common": "屏幕；荧幕；屏风",
+            "context": "屏幕。此处“increasing screen exposure”表示“接触屏幕的时间或机会增加”。"
+          }
+        },
+        {
+          "id": "b25-w2",
+          "start": 18,
+          "end": 26,
+          "surface": "exposure",
+          "lemma": "exposure",
+          "context": "接触；screen exposure 指接触屏幕，不是摄影曝光。此处“increasing screen exposure”表示“接触屏幕的时间或机会增加”。",
+          "detail": {
+            "ipa": "/ɪkˈspoʊʒər/",
+            "pos": "n.",
+            "common": "接触；暴露；曝光",
+            "context": "接触；screen exposure 指接触屏幕，不是摄影曝光。此处“increasing screen exposure”表示“接触屏幕的时间或机会增加”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "text": "outdoor activities and real-world experiences",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求变化 · 社会背景",
+      "items": [
+        {
+          "id": "b26-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "outdoor",
+          "lemma": "outdoor",
+          "context": "户外的。此处“outdoor activities and real-world experiences”表示“户外活动和真实体验”。",
+          "detail": {
+            "ipa": "/ˈaʊtdɔːr/",
+            "pos": "adj.",
+            "common": "户外的；室外的",
+            "context": "户外的。此处“outdoor activities and real-world experiences”表示“户外活动和真实体验”。"
+          }
+        },
+        {
+          "id": "b26-w1",
+          "start": 8,
+          "end": 18,
+          "surface": "activities",
+          "lemma": "activity",
+          "context": "活动。此处“outdoor activities and real-world experiences”表示“户外活动和真实体验”。",
+          "detail": {
+            "ipa": "/ækˈtɪvətiz/",
+            "pos": "n.",
+            "common": "活动；行动；活跃状态",
+            "form": "activity 的复数形式",
+            "context": "活动。此处“outdoor activities and real-world experiences”表示“户外活动和真实体验”。"
+          }
+        },
+        {
+          "id": "b26-w2",
+          "start": 23,
+          "end": 33,
+          "surface": "real-world",
+          "lemma": "real-world",
+          "context": "现实世界的。此处“outdoor activities and real-world experiences”表示“户外活动和真实体验”。",
+          "detail": {
+            "ipa": "/ˈriːəl wɜːrld/",
+            "pos": "adj.",
+            "common": "现实世界的；实际生活中的",
+            "context": "现实世界的。此处“outdoor activities and real-world experiences”表示“户外活动和真实体验”。"
+          }
+        },
+        {
+          "id": "b26-w3",
+          "start": 34,
+          "end": 45,
+          "surface": "experiences",
+          "lemma": "experience",
+          "context": "经验。此处“outdoor activities and real-world experiences”表示“户外活动和真实体验”。",
+          "detail": {
+            "ipa": "/ɪkˈspɪriənsɪz/",
+            "pos": "n.",
+            "common": "经验；经历；体验",
+            "form": "experience 的复数形式",
+            "context": "经验。此处“outdoor activities and real-world experiences”表示“户外活动和真实体验”。"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [],
+  "detailVersion": "20260917-cause3-1"
+}

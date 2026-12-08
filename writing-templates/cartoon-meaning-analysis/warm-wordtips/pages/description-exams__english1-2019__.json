@@ -1,0 +1,1241 @@
+{
+  "version": "20260911-cartoon-warm1",
+  "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-exams/english1-2019/",
+  "sources": [
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-1",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/",
+      "lemma": "vividly",
+      "memory": "viv 联想“生命” + id 身份证 + ly 副词后缀：画面像有生命一样，连人物的 ID 都看得清清楚楚 → 生动地；逼真地。",
+      "head": "vividly /ˈvɪvɪdli/ adv. 生动地；逼真地"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-2",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/",
+      "lemma": "depict",
+      "memory": "de 画下 + pict 联想 picture 图片：把 picture 图片里的内容一笔一笔“画出来、说出来” → 描绘；描述。",
+      "head": "depict /dɪˈpɪkt/ v. 描绘；描述"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-3",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/",
+      "lemma": "meanwhile",
+      "memory": "mean 意思；意味着 + while 一段时间；当……时候：一件事正在进行的 while，另一件事也同时发生 → 与此同时；同时。",
+      "head": "meanwhile /ˈmiːnwaɪl/ adv. 与此同时；同时"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-4",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/",
+      "lemma": "reply",
+      "memory": "re 再；回 + ply 联想“扑来”：别人一句话“扑来”，你再把一句话“扑回去” → 回复；回答。",
+      "head": "reply /rɪˈplaɪ/ v./n. 回复；回答"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-5",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/",
+      "lemma": "caption",
+      "memory": "cap 帽子 + tion 名词后缀：图片上面像戴了一顶“文字帽子”，用一句话说明图片内容 → 标题；图片说明文字。",
+      "head": "caption /ˈkæpʃn/ n. 标题；图片说明文字"
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "1. As is vividly depicted, on the way up the mountain, a tired hiker is sitting on the steps with his head in his hands and saying, “I’m exhausted. I don’t want to go any farther.”",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 9,
+          "end": 16,
+          "surface": "vividly",
+          "lemma": "vividly",
+          "id": "w0-9",
+          "detail": {
+            "ipa": "/ˈvɪvɪdli/",
+            "pos": "adv.",
+            "common": "生动地；逼真地",
+            "context": "生动地；形容漫画把人物和动作描绘得鲜明。本处“as is vividly depicted”表示“如图生动地描绘的那样”。"
+          },
+          "memory": "viv 联想“生命” + id 身份证 + ly 副词后缀：画面像有生命一样，连人物的 ID 都看得清清楚楚 → 生动地；逼真地。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-1",
+          "memoryHeadword": "vividly"
+        },
+        {
+          "start": 17,
+          "end": 25,
+          "surface": "depicted",
+          "lemma": "depict",
+          "id": "w0-17",
+          "detail": {
+            "ipa": "/dɪˈpɪktɪd/",
+            "pos": "v.",
+            "common": "描绘；描述",
+            "context": "描绘；用于引出漫画中呈现的画面。本处“as is vividly depicted”表示“如图生动地描绘的那样”。",
+            "form": "depict 的过去式／过去分词"
+          },
+          "memory": "de 画下 + pict 联想 picture 图片：把 picture 图片里的内容一笔一笔“画出来、说出来” → 描绘；描述。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-2",
+          "memoryHeadword": "depict"
+        },
+        {
+          "start": 34,
+          "end": 37,
+          "surface": "way",
+          "lemma": "way",
+          "id": "w0-34",
+          "detail": {
+            "ipa": "/weɪ/",
+            "pos": "n.",
+            "common": "方式；方法；道路；方向",
+            "context": "途中、路上；on the way 描述登山途中的情境。本处“on the way up the mountain”表示“在上山途中”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 45,
+          "end": 53,
+          "surface": "mountain",
+          "lemma": "mountain",
+          "id": "w0-45",
+          "detail": {
+            "ipa": "/ˈmaʊntən/",
+            "pos": "n.",
+            "common": "山；山岳",
+            "context": "山。本处“on the way up the mountain”表示“在上山途中”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 57,
+          "end": 62,
+          "surface": "tired",
+          "lemma": "tired",
+          "id": "w0-57",
+          "detail": {
+            "ipa": "/ˈtaɪərd/",
+            "pos": "adj.",
+            "common": "疲倦的；疲惫的",
+            "context": "疲倦的。本处“a tired hiker”表示“一位疲惫的徒步登山者”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 63,
+          "end": 68,
+          "surface": "hiker",
+          "lemma": "hiker",
+          "id": "w0-63",
+          "detail": {
+            "ipa": "/ˈhaɪkər/",
+            "pos": "n.",
+            "common": "徒步旅行者",
+            "context": "徒步旅行者。本处“a tired hiker”表示“一位疲惫的徒步登山者”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 72,
+          "end": 79,
+          "surface": "sitting",
+          "lemma": "sit",
+          "id": "w0-72",
+          "detail": {
+            "ipa": "/sɪtɪŋ/",
+            "pos": "v.",
+            "common": "坐；坐下",
+            "context": "坐。这里用于“is sitting on the”。",
+            "form": "sit 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 87,
+          "end": 92,
+          "surface": "steps",
+          "lemma": "step",
+          "id": "w0-87",
+          "detail": {
+            "ipa": "/steps/",
+            "pos": "n.",
+            "common": "台阶；步骤；迈步",
+            "context": "台阶；这里描述登山者坐下休息的位置，不是操作步骤。本处“steps”表示“台阶”。",
+            "form": "step 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 102,
+          "end": 106,
+          "surface": "head",
+          "lemma": "head",
+          "id": "w0-102",
+          "detail": {
+            "ipa": "/hed/",
+            "pos": "n.",
+            "common": "头；首脑；顶端",
+            "context": "头。本处“head in his hands”表示“双手抱着头”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 114,
+          "end": 119,
+          "surface": "hands",
+          "lemma": "hand",
+          "id": "w0-114",
+          "detail": {
+            "ipa": "/hændz/",
+            "pos": "n.",
+            "common": "递给；手",
+            "context": "手；这里描述登山者双手抱头的姿势。本处“head in his hands”表示“双手抱着头”。",
+            "form": "hand 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 124,
+          "end": 130,
+          "surface": "saying",
+          "lemma": "say",
+          "id": "w0-124",
+          "detail": {
+            "ipa": "/seɪɪŋ/",
+            "pos": "v.",
+            "common": "说；表达；写着",
+            "context": "说。这里用于“and saying, “I’m exhausted”。",
+            "form": "say 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 137,
+          "end": 146,
+          "surface": "exhausted",
+          "lemma": "exhausted",
+          "id": "w0-137",
+          "detail": {
+            "ipa": "/ɪɡˈzɔːstɪd/",
+            "pos": "adj.",
+            "common": "筋疲力尽的；耗尽的",
+            "context": "筋疲力尽的。这里用于“I’m exhausted. I don’t”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 156,
+          "end": 160,
+          "surface": "want",
+          "lemma": "want",
+          "id": "w0-156",
+          "detail": {
+            "ipa": "/wɑːnt/",
+            "pos": "v.",
+            "common": "想要；需要",
+            "context": "想要。这里用于“don’t want to go”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 164,
+          "end": 166,
+          "surface": "go",
+          "lemma": "go",
+          "id": "w0-164",
+          "detail": {
+            "ipa": "/ɡoʊ/",
+            "pos": "v.",
+            "common": "去；前往；进行；进展",
+            "context": "走、继续前行；这里描述登山者是否继续登山。本处“go any farther”表示“继续往更远处走”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 171,
+          "end": 178,
+          "surface": "farther",
+          "lemma": "farther",
+          "id": "w0-171",
+          "detail": {
+            "ipa": "/ˈfɑːrðər/",
+            "pos": "adv./adj.",
+            "common": "更远；更远的",
+            "context": "更远。本处“go any farther”表示“继续往更远处走”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "2. Meanwhile, another hiker is handing him a bottle of water and replying, “Come on! Take a break and then keep going.”",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 12,
+          "surface": "Meanwhile",
+          "lemma": "meanwhile",
+          "id": "w1-3",
+          "detail": {
+            "ipa": "/ˈmiːnwaɪl/",
+            "pos": "adv.",
+            "common": "与此同时；同时",
+            "context": "与此同时；用来衔接画面中同时发生的另一件事。这里用于“Meanwhile, another hiker”。"
+          },
+          "memory": "mean 意思；意味着 + while 一段时间；当……时候：一件事正在进行的 while，另一件事也同时发生 → 与此同时；同时。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-3",
+          "memoryHeadword": "meanwhile"
+        },
+        {
+          "start": 22,
+          "end": 27,
+          "surface": "hiker",
+          "lemma": "hiker",
+          "id": "w1-22",
+          "detail": {
+            "ipa": "/ˈhaɪkər/",
+            "pos": "n.",
+            "common": "徒步旅行者",
+            "context": "徒步旅行者。这里用于“another hiker is handing”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 31,
+          "end": 38,
+          "surface": "handing",
+          "lemma": "hand",
+          "id": "w1-31",
+          "detail": {
+            "ipa": "/hændɪŋ/",
+            "pos": "v.",
+            "common": "递给；手",
+            "context": "递给；这里指向同伴递水。这里用于“is handing him a”。",
+            "form": "hand 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 45,
+          "end": 51,
+          "surface": "bottle",
+          "lemma": "bottle",
+          "id": "w1-45",
+          "detail": {
+            "ipa": "/ˈbɑːtəl/",
+            "pos": "n.",
+            "common": "瓶子；一瓶的量",
+            "context": "瓶子。本处“a bottle of water”表示“一瓶水”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 55,
+          "end": 60,
+          "surface": "water",
+          "lemma": "water",
+          "id": "w1-55",
+          "detail": {
+            "ipa": "/ˈwɔːtər/",
+            "pos": "n.",
+            "common": "水",
+            "context": "水。本处“a bottle of water”表示“一瓶水”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 65,
+          "end": 73,
+          "surface": "replying",
+          "lemma": "reply",
+          "id": "w1-65",
+          "detail": {
+            "ipa": "/rɪˈplaɪɪŋ/",
+            "pos": "v.",
+            "common": "回复；回答",
+            "context": "回答、回应；描述另一位人物说的话。这里用于“and replying, “Come on”。",
+            "form": "reply 的-ing 形式"
+          },
+          "memory": "re 再；回 + ply 联想“扑来”：别人一句话“扑来”，你再把一句话“扑回去” → 回复；回答。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-4",
+          "memoryHeadword": "reply"
+        },
+        {
+          "start": 76,
+          "end": 80,
+          "surface": "Come",
+          "lemma": "come",
+          "id": "w1-76",
+          "detail": {
+            "ipa": "/kʌm/",
+            "pos": "v.",
+            "common": "来；来到；出现",
+            "context": "来。本处“come on”表示“加油；振作起来”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 85,
+          "end": 89,
+          "surface": "Take",
+          "lemma": "take",
+          "id": "w1-85",
+          "detail": {
+            "ipa": "/teɪk/",
+            "pos": "v.",
+            "common": "拿；采取；进行；花费",
+            "context": "休息；take a break 表示休息一下。本处“take a break”表示“休息一下”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 92,
+          "end": 97,
+          "surface": "break",
+          "lemma": "break",
+          "id": "w1-92",
+          "detail": {
+            "ipa": "/breɪk/",
+            "pos": "n.",
+            "common": "休息；间歇；打破",
+            "context": "休息。本处“take a break”表示“休息一下”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 107,
+          "end": 111,
+          "surface": "keep",
+          "lemma": "keep",
+          "id": "w1-107",
+          "detail": {
+            "ipa": "/kiːp/",
+            "pos": "v.",
+            "common": "保持；继续；保留",
+            "context": "保持。本处“keep going”表示“继续前行”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 112,
+          "end": 117,
+          "surface": "going",
+          "lemma": "go",
+          "id": "w1-112",
+          "detail": {
+            "ipa": "/ɡoʊɪŋ/",
+            "pos": "v.",
+            "common": "去；前往；进行；进展",
+            "context": "走、继续前行；这里描述登山者是否继续登山。本处“keep going”表示“继续前行”。",
+            "form": "go 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "3. The caption reads, “On the Way.”",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 7,
+          "end": 14,
+          "surface": "caption",
+          "lemma": "caption",
+          "id": "w2-7",
+          "detail": {
+            "ipa": "/ˈkæpʃn/",
+            "pos": "n.",
+            "common": "标题；图片说明文字",
+            "context": "图注；漫画下方用于点明画面主题的文字。本处“the caption reads”表示“图注写道”。"
+          },
+          "memory": "cap 帽子 + tion 名词后缀：图片上面像戴了一顶“文字帽子”，用一句话说明图片内容 → 标题；图片说明文字。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-5",
+          "memoryHeadword": "caption"
+        },
+        {
+          "start": 15,
+          "end": 20,
+          "surface": "reads",
+          "lemma": "read",
+          "id": "w2-15",
+          "detail": {
+            "ipa": "/riːdz/",
+            "pos": "v.",
+            "common": "阅读；读出；写着；内容是",
+            "context": "写道、内容是；用于说明漫画图注写了什么。本处“the caption reads”表示“图注写道”。",
+            "form": "read 的第三人称单数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 30,
+          "end": 33,
+          "surface": "Way",
+          "lemma": "way",
+          "id": "w2-30",
+          "detail": {
+            "ipa": "/weɪ/",
+            "pos": "n.",
+            "common": "方式；方法；道路；方向",
+            "context": "途中、路上；on the way 描述登山途中的情境。本处“on the way”表示“在路上；途中”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "1. As is vividly depicted, on the steps, a tired man is sitting and saying, “I’m tired. I don’t want to go on.”",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 9,
+          "end": 16,
+          "surface": "vividly",
+          "lemma": "vividly",
+          "id": "w3-9",
+          "detail": {
+            "ipa": "/ˈvɪvɪdli/",
+            "pos": "adv.",
+            "common": "生动地；逼真地",
+            "context": "生动地；形容漫画把人物和动作描绘得鲜明。本处“as is vividly depicted”表示“如图生动地描绘的那样”。"
+          },
+          "memory": "viv 联想“生命” + id 身份证 + ly 副词后缀：画面像有生命一样，连人物的 ID 都看得清清楚楚 → 生动地；逼真地。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-1",
+          "memoryHeadword": "vividly"
+        },
+        {
+          "start": 17,
+          "end": 25,
+          "surface": "depicted",
+          "lemma": "depict",
+          "id": "w3-17",
+          "detail": {
+            "ipa": "/dɪˈpɪktɪd/",
+            "pos": "v.",
+            "common": "描绘；描述",
+            "context": "描绘；用于引出漫画中呈现的画面。本处“as is vividly depicted”表示“如图生动地描绘的那样”。",
+            "form": "depict 的过去式／过去分词"
+          },
+          "memory": "de 画下 + pict 联想 picture 图片：把 picture 图片里的内容一笔一笔“画出来、说出来” → 描绘；描述。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-2",
+          "memoryHeadword": "depict"
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "surface": "steps",
+          "lemma": "step",
+          "id": "w3-34",
+          "detail": {
+            "ipa": "/steps/",
+            "pos": "n.",
+            "common": "台阶；步骤；迈步",
+            "context": "台阶；这里描述登山者坐下休息的位置，不是操作步骤。本处“steps”表示“台阶”。",
+            "form": "step 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 43,
+          "end": 48,
+          "surface": "tired",
+          "lemma": "tired",
+          "id": "w3-43",
+          "detail": {
+            "ipa": "/ˈtaɪərd/",
+            "pos": "adj.",
+            "common": "疲倦的；疲惫的",
+            "context": "疲倦的。本处“tired”表示“疲惫的”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 49,
+          "end": 52,
+          "surface": "man",
+          "lemma": "man",
+          "id": "w3-49",
+          "detail": {
+            "ipa": "/mæn/",
+            "pos": "n.",
+            "common": "男人；人",
+            "context": "男人。这里用于“tired man is sitting”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 56,
+          "end": 63,
+          "surface": "sitting",
+          "lemma": "sit",
+          "id": "w3-56",
+          "detail": {
+            "ipa": "/sɪtɪŋ/",
+            "pos": "v.",
+            "common": "坐；坐下",
+            "context": "坐。这里用于“is sitting and saying”。",
+            "form": "sit 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 68,
+          "end": 74,
+          "surface": "saying",
+          "lemma": "say",
+          "id": "w3-68",
+          "detail": {
+            "ipa": "/seɪɪŋ/",
+            "pos": "v.",
+            "common": "说；表达；写着",
+            "context": "说。这里用于“and saying, “I’m tired”。",
+            "form": "say 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 81,
+          "end": 86,
+          "surface": "tired",
+          "lemma": "tired",
+          "id": "w3-81",
+          "detail": {
+            "ipa": "/ˈtaɪərd/",
+            "pos": "adj.",
+            "common": "疲倦的；疲惫的",
+            "context": "疲倦的。本处“tired”表示“疲惫的”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 96,
+          "end": 100,
+          "surface": "want",
+          "lemma": "want",
+          "id": "w3-96",
+          "detail": {
+            "ipa": "/wɑːnt/",
+            "pos": "v.",
+            "common": "想要；需要",
+            "context": "想要。这里用于“don’t want to go”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 104,
+          "end": 106,
+          "surface": "go",
+          "lemma": "go",
+          "id": "w3-104",
+          "detail": {
+            "ipa": "/ɡoʊ/",
+            "pos": "v.",
+            "common": "去；前往；进行；进展",
+            "context": "走、继续前行；这里描述登山者是否继续登山。这里用于“to go on”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "2. Meanwhile, another man is giving him a bottle of water and replying, “Come on! Have a rest and then keep going.”",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 12,
+          "surface": "Meanwhile",
+          "lemma": "meanwhile",
+          "id": "w4-3",
+          "detail": {
+            "ipa": "/ˈmiːnwaɪl/",
+            "pos": "adv.",
+            "common": "与此同时；同时",
+            "context": "与此同时；用来衔接画面中同时发生的另一件事。这里用于“Meanwhile, another man”。"
+          },
+          "memory": "mean 意思；意味着 + while 一段时间；当……时候：一件事正在进行的 while，另一件事也同时发生 → 与此同时；同时。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-3",
+          "memoryHeadword": "meanwhile"
+        },
+        {
+          "start": 22,
+          "end": 25,
+          "surface": "man",
+          "lemma": "man",
+          "id": "w4-22",
+          "detail": {
+            "ipa": "/mæn/",
+            "pos": "n.",
+            "common": "男人；人",
+            "context": "男人。这里用于“another man is giving”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "surface": "giving",
+          "lemma": "give",
+          "id": "w4-29",
+          "detail": {
+            "ipa": "/ɡɪvɪŋ/",
+            "pos": "v.",
+            "common": "给；提供；作出",
+            "context": "递给、给予；在漫画中指给同伴递水。这里用于“is giving him a”。",
+            "form": "give 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 42,
+          "end": 48,
+          "surface": "bottle",
+          "lemma": "bottle",
+          "id": "w4-42",
+          "detail": {
+            "ipa": "/ˈbɑːtəl/",
+            "pos": "n.",
+            "common": "瓶子；一瓶的量",
+            "context": "瓶子。本处“a bottle of water”表示“一瓶水”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 52,
+          "end": 57,
+          "surface": "water",
+          "lemma": "water",
+          "id": "w4-52",
+          "detail": {
+            "ipa": "/ˈwɔːtər/",
+            "pos": "n.",
+            "common": "水",
+            "context": "水。本处“a bottle of water”表示“一瓶水”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 62,
+          "end": 70,
+          "surface": "replying",
+          "lemma": "reply",
+          "id": "w4-62",
+          "detail": {
+            "ipa": "/rɪˈplaɪɪŋ/",
+            "pos": "v.",
+            "common": "回复；回答",
+            "context": "回答、回应；描述另一位人物说的话。这里用于“and replying, “Come on”。",
+            "form": "reply 的-ing 形式"
+          },
+          "memory": "re 再；回 + ply 联想“扑来”：别人一句话“扑来”，你再把一句话“扑回去” → 回复；回答。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-4",
+          "memoryHeadword": "reply"
+        },
+        {
+          "start": 73,
+          "end": 77,
+          "surface": "Come",
+          "lemma": "come",
+          "id": "w4-73",
+          "detail": {
+            "ipa": "/kʌm/",
+            "pos": "v.",
+            "common": "来；来到；出现",
+            "context": "来。本处“come on”表示“加油；振作起来”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 89,
+          "end": 93,
+          "surface": "rest",
+          "lemma": "rest",
+          "id": "w4-89",
+          "detail": {
+            "ipa": "/rest/",
+            "pos": "n.",
+            "common": "休息；剩余部分；歇息",
+            "context": "休息。本处“have a rest”表示“休息一下”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 103,
+          "end": 107,
+          "surface": "keep",
+          "lemma": "keep",
+          "id": "w4-103",
+          "detail": {
+            "ipa": "/kiːp/",
+            "pos": "v.",
+            "common": "保持；继续；保留",
+            "context": "保持。本处“keep going”表示“继续前行”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 108,
+          "end": 113,
+          "surface": "going",
+          "lemma": "go",
+          "id": "w4-108",
+          "detail": {
+            "ipa": "/ɡoʊɪŋ/",
+            "pos": "v.",
+            "common": "去；前往；进行；进展",
+            "context": "走、继续前行；这里描述登山者是否继续登山。本处“keep going”表示“继续前行”。",
+            "form": "go 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "3. The caption reads, “On the Way.”",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 7,
+          "end": 14,
+          "surface": "caption",
+          "lemma": "caption",
+          "id": "w5-7",
+          "detail": {
+            "ipa": "/ˈkæpʃn/",
+            "pos": "n.",
+            "common": "标题；图片说明文字",
+            "context": "图注；漫画下方用于点明画面主题的文字。本处“the caption reads”表示“图注写道”。"
+          },
+          "memory": "cap 帽子 + tion 名词后缀：图片上面像戴了一顶“文字帽子”，用一句话说明图片内容 → 标题；图片说明文字。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-5",
+          "memoryHeadword": "caption"
+        },
+        {
+          "start": 15,
+          "end": 20,
+          "surface": "reads",
+          "lemma": "read",
+          "id": "w5-15",
+          "detail": {
+            "ipa": "/riːdz/",
+            "pos": "v.",
+            "common": "阅读；读出；写着；内容是",
+            "context": "写道、内容是；用于说明漫画图注写了什么。本处“the caption reads”表示“图注写道”。",
+            "form": "read 的第三人称单数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 30,
+          "end": 33,
+          "surface": "Way",
+          "lemma": "way",
+          "id": "w5-30",
+          "detail": {
+            "ipa": "/weɪ/",
+            "pos": "n.",
+            "common": "方式；方法；道路；方向",
+            "context": "途中、路上；on the way 描述登山途中的情境。本处“on the way”表示“在路上；途中”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "1. As is vividly depicted, on the steps, a man is sitting and saying, “I’m tired. I don’t want to go.”",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 9,
+          "end": 16,
+          "surface": "vividly",
+          "lemma": "vividly",
+          "id": "w6-9",
+          "detail": {
+            "ipa": "/ˈvɪvɪdli/",
+            "pos": "adv.",
+            "common": "生动地；逼真地",
+            "context": "生动地；形容漫画把人物和动作描绘得鲜明。本处“as is vividly depicted”表示“如图生动地描绘的那样”。"
+          },
+          "memory": "viv 联想“生命” + id 身份证 + ly 副词后缀：画面像有生命一样，连人物的 ID 都看得清清楚楚 → 生动地；逼真地。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-1",
+          "memoryHeadword": "vividly"
+        },
+        {
+          "start": 17,
+          "end": 25,
+          "surface": "depicted",
+          "lemma": "depict",
+          "id": "w6-17",
+          "detail": {
+            "ipa": "/dɪˈpɪktɪd/",
+            "pos": "v.",
+            "common": "描绘；描述",
+            "context": "描绘；用于引出漫画中呈现的画面。本处“as is vividly depicted”表示“如图生动地描绘的那样”。",
+            "form": "depict 的过去式／过去分词"
+          },
+          "memory": "de 画下 + pict 联想 picture 图片：把 picture 图片里的内容一笔一笔“画出来、说出来” → 描绘；描述。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-2",
+          "memoryHeadword": "depict"
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "surface": "steps",
+          "lemma": "step",
+          "id": "w6-34",
+          "detail": {
+            "ipa": "/steps/",
+            "pos": "n.",
+            "common": "台阶；步骤；迈步",
+            "context": "台阶；这里描述登山者坐下休息的位置，不是操作步骤。本处“steps”表示“台阶”。",
+            "form": "step 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 43,
+          "end": 46,
+          "surface": "man",
+          "lemma": "man",
+          "id": "w6-43",
+          "detail": {
+            "ipa": "/mæn/",
+            "pos": "n.",
+            "common": "男人；人",
+            "context": "男人。这里用于“a man is sitting”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 50,
+          "end": 57,
+          "surface": "sitting",
+          "lemma": "sit",
+          "id": "w6-50",
+          "detail": {
+            "ipa": "/sɪtɪŋ/",
+            "pos": "v.",
+            "common": "坐；坐下",
+            "context": "坐。这里用于“is sitting and saying”。",
+            "form": "sit 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 62,
+          "end": 68,
+          "surface": "saying",
+          "lemma": "say",
+          "id": "w6-62",
+          "detail": {
+            "ipa": "/seɪɪŋ/",
+            "pos": "v.",
+            "common": "说；表达；写着",
+            "context": "说。这里用于“and saying, “I’m tired”。",
+            "form": "say 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 75,
+          "end": 80,
+          "surface": "tired",
+          "lemma": "tired",
+          "id": "w6-75",
+          "detail": {
+            "ipa": "/ˈtaɪərd/",
+            "pos": "adj.",
+            "common": "疲倦的；疲惫的",
+            "context": "疲倦的。本处“tired”表示“疲惫的”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 90,
+          "end": 94,
+          "surface": "want",
+          "lemma": "want",
+          "id": "w6-90",
+          "detail": {
+            "ipa": "/wɑːnt/",
+            "pos": "v.",
+            "common": "想要；需要",
+            "context": "想要。这里用于“don’t want to go”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 98,
+          "end": 100,
+          "surface": "go",
+          "lemma": "go",
+          "id": "w6-98",
+          "detail": {
+            "ipa": "/ɡoʊ/",
+            "pos": "v.",
+            "common": "去；前往；进行；进展",
+            "context": "走、继续前行；这里描述登山者是否继续登山。这里用于“to go”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "2. Meanwhile, another man is giving him some water and replying, “Come on! Have a rest and keep going.”",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 12,
+          "surface": "Meanwhile",
+          "lemma": "meanwhile",
+          "id": "w7-3",
+          "detail": {
+            "ipa": "/ˈmiːnwaɪl/",
+            "pos": "adv.",
+            "common": "与此同时；同时",
+            "context": "与此同时；用来衔接画面中同时发生的另一件事。这里用于“Meanwhile, another man”。"
+          },
+          "memory": "mean 意思；意味着 + while 一段时间；当……时候：一件事正在进行的 while，另一件事也同时发生 → 与此同时；同时。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-3",
+          "memoryHeadword": "meanwhile"
+        },
+        {
+          "start": 22,
+          "end": 25,
+          "surface": "man",
+          "lemma": "man",
+          "id": "w7-22",
+          "detail": {
+            "ipa": "/mæn/",
+            "pos": "n.",
+            "common": "男人；人",
+            "context": "男人。这里用于“another man is giving”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "surface": "giving",
+          "lemma": "give",
+          "id": "w7-29",
+          "detail": {
+            "ipa": "/ɡɪvɪŋ/",
+            "pos": "v.",
+            "common": "给；提供；作出",
+            "context": "递给、给予；在漫画中指给同伴递水。这里用于“is giving him some”。",
+            "form": "give 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 45,
+          "end": 50,
+          "surface": "water",
+          "lemma": "water",
+          "id": "w7-45",
+          "detail": {
+            "ipa": "/ˈwɔːtər/",
+            "pos": "n.",
+            "common": "水",
+            "context": "水。这里用于“some water and replying”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 55,
+          "end": 63,
+          "surface": "replying",
+          "lemma": "reply",
+          "id": "w7-55",
+          "detail": {
+            "ipa": "/rɪˈplaɪɪŋ/",
+            "pos": "v.",
+            "common": "回复；回答",
+            "context": "回答、回应；描述另一位人物说的话。这里用于“and replying, “Come on”。",
+            "form": "reply 的-ing 形式"
+          },
+          "memory": "re 再；回 + ply 联想“扑来”：别人一句话“扑来”，你再把一句话“扑回去” → 回复；回答。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-4",
+          "memoryHeadword": "reply"
+        },
+        {
+          "start": 66,
+          "end": 70,
+          "surface": "Come",
+          "lemma": "come",
+          "id": "w7-66",
+          "detail": {
+            "ipa": "/kʌm/",
+            "pos": "v.",
+            "common": "来；来到；出现",
+            "context": "来。本处“come on”表示“加油；振作起来”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 82,
+          "end": 86,
+          "surface": "rest",
+          "lemma": "rest",
+          "id": "w7-82",
+          "detail": {
+            "ipa": "/rest/",
+            "pos": "n.",
+            "common": "休息；剩余部分；歇息",
+            "context": "休息。本处“have a rest”表示“休息一下”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 91,
+          "end": 95,
+          "surface": "keep",
+          "lemma": "keep",
+          "id": "w7-91",
+          "detail": {
+            "ipa": "/kiːp/",
+            "pos": "v.",
+            "common": "保持；继续；保留",
+            "context": "保持。本处“keep going”表示“继续前行”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 96,
+          "end": 101,
+          "surface": "going",
+          "lemma": "go",
+          "id": "w7-96",
+          "detail": {
+            "ipa": "/ɡoʊɪŋ/",
+            "pos": "v.",
+            "common": "去；前往；进行；进展",
+            "context": "走、继续前行；这里描述登山者是否继续登山。本处“keep going”表示“继续前行”。",
+            "form": "go 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "3. The caption reads, “On the Way.”",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 7,
+          "end": 14,
+          "surface": "caption",
+          "lemma": "caption",
+          "id": "w8-7",
+          "detail": {
+            "ipa": "/ˈkæpʃn/",
+            "pos": "n.",
+            "common": "标题；图片说明文字",
+            "context": "图注；漫画下方用于点明画面主题的文字。本处“the caption reads”表示“图注写道”。"
+          },
+          "memory": "cap 帽子 + tion 名词后缀：图片上面像戴了一顶“文字帽子”，用一句话说明图片内容 → 标题；图片说明文字。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-5",
+          "memoryHeadword": "caption"
+        },
+        {
+          "start": 15,
+          "end": 20,
+          "surface": "reads",
+          "lemma": "read",
+          "id": "w8-15",
+          "detail": {
+            "ipa": "/riːdz/",
+            "pos": "v.",
+            "common": "阅读；读出；写着；内容是",
+            "context": "写道、内容是；用于说明漫画图注写了什么。本处“the caption reads”表示“图注写道”。",
+            "form": "read 的第三人称单数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 30,
+          "end": 33,
+          "surface": "Way",
+          "lemma": "way",
+          "id": "w8-30",
+          "detail": {
+            "ipa": "/weɪ/",
+            "pos": "n.",
+            "common": "方式；方法；道路；方向",
+            "context": "途中、路上；on the way 描述登山途中的情境。本处“on the way”表示“在路上；途中”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    }
+  ]
+}

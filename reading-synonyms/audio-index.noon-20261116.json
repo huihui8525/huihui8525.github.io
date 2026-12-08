@@ -1,0 +1,3305 @@
+{
+  "version": "20261116.audio.1",
+  "vocabulary": [
+    {
+      "key": "shrink",
+      "text": "shrink",
+      "audioSrc": "audio/instant/syn-0001-instant.m4a"
+    },
+    {
+      "key": "slump",
+      "text": "slump",
+      "audioSrc": "audio/instant/syn-0002-instant.m4a"
+    },
+    {
+      "key": "plummet",
+      "text": "plummet",
+      "audioSrc": "audio/instant/syn-0003-instant.m4a"
+    },
+    {
+      "key": "crash",
+      "text": "crash",
+      "audioSrc": "audio/instant/syn-0004-instant.m4a"
+    },
+    {
+      "key": "decline",
+      "text": "decline",
+      "audioSrc": "audio/instant/syn-0005-instant.m4a"
+    },
+    {
+      "key": "fall",
+      "text": "fall",
+      "audioSrc": "audio/instant/syn-0006-instant.m4a"
+    },
+    {
+      "key": "come down",
+      "text": "come down",
+      "audioSrc": "audio/instant/syn-0007-instant.m4a"
+    },
+    {
+      "key": "slow down",
+      "text": "slow down",
+      "audioSrc": "audio/instant/syn-0008-instant.m4a"
+    },
+    {
+      "key": "reduce",
+      "text": "reduce",
+      "audioSrc": "audio/instant/syn-0009-instant.m4a"
+    },
+    {
+      "key": "cut",
+      "text": "cut",
+      "audioSrc": "audio/instant/syn-0010-instant.m4a"
+    },
+    {
+      "key": "downturn",
+      "text": "downturn",
+      "audioSrc": "audio/instant/syn-0011-instant.m4a"
+    },
+    {
+      "key": "recession",
+      "text": "recession",
+      "audioSrc": "audio/instant/syn-0012-instant.m4a"
+    },
+    {
+      "key": "stagnation",
+      "text": "stagnation",
+      "audioSrc": "audio/instant/syn-0013-instant.m4a"
+    },
+    {
+      "key": "diminish",
+      "text": "diminish",
+      "audioSrc": "audio/instant/syn-0014-instant.m4a"
+    },
+    {
+      "key": "narrow",
+      "text": "narrow",
+      "audioSrc": "audio/instant/syn-0015-instant.m4a"
+    },
+    {
+      "key": "weaken",
+      "text": "weaken",
+      "audioSrc": "audio/instant/syn-0016-instant.m4a"
+    },
+    {
+      "key": "augment",
+      "text": "augment",
+      "audioSrc": "audio/instant/syn-0017-instant.m4a"
+    },
+    {
+      "key": "proliferate",
+      "text": "proliferate",
+      "audioSrc": "audio/instant/syn-0018-instant.m4a"
+    },
+    {
+      "key": "widespread",
+      "text": "widespread",
+      "audioSrc": "audio/instant/syn-0019-instant.m4a"
+    },
+    {
+      "key": "prevalence",
+      "text": "prevalence",
+      "audioSrc": "audio/instant/syn-0020-instant.m4a"
+    },
+    {
+      "key": "expand",
+      "text": "expand",
+      "audioSrc": "audio/instant/syn-0021-instant.m4a"
+    },
+    {
+      "key": "extend",
+      "text": "extend",
+      "audioSrc": "audio/instant/syn-0022-instant.m4a"
+    },
+    {
+      "key": "grow",
+      "text": "grow",
+      "audioSrc": "audio/instant/syn-0023-instant.m4a"
+    },
+    {
+      "key": "rise",
+      "text": "rise",
+      "audioSrc": "audio/instant/syn-0024-instant.m4a"
+    },
+    {
+      "key": "increase",
+      "text": "increase",
+      "audioSrc": "audio/instant/syn-0025-instant.m4a"
+    },
+    {
+      "key": "ever-rising",
+      "text": "ever-rising",
+      "audioSrc": "audio/instant/syn-0026-instant.m4a"
+    },
+    {
+      "key": "spike",
+      "text": "spike",
+      "audioSrc": "audio/instant/syn-0027-instant.m4a"
+    },
+    {
+      "key": "change",
+      "text": "change",
+      "audioSrc": "audio/instant/syn-0028-instant.m4a"
+    },
+    {
+      "key": "shift",
+      "text": "shift",
+      "audioSrc": "audio/instant/syn-0029-instant.m4a"
+    },
+    {
+      "key": "transform",
+      "text": "transform",
+      "audioSrc": "audio/instant/syn-0030-instant.m4a"
+    },
+    {
+      "key": "adjust",
+      "text": "adjust",
+      "audioSrc": "audio/instant/syn-0031-instant.m4a"
+    },
+    {
+      "key": "adapt",
+      "text": "adapt",
+      "audioSrc": "audio/instant/syn-0032-instant.m4a"
+    },
+    {
+      "key": "reform",
+      "text": "reform",
+      "audioSrc": "audio/instant/syn-0033-instant.m4a"
+    },
+    {
+      "key": "rethink",
+      "text": "rethink",
+      "audioSrc": "audio/instant/syn-0034-instant.m4a"
+    },
+    {
+      "key": "reframe",
+      "text": "reframe",
+      "audioSrc": "audio/instant/syn-0035-instant.m4a"
+    },
+    {
+      "key": "redefine",
+      "text": "redefine",
+      "audioSrc": "audio/instant/syn-0036-instant.m4a"
+    },
+    {
+      "key": "transition",
+      "text": "transition",
+      "audioSrc": "audio/instant/syn-0037-instant.m4a"
+    },
+    {
+      "key": "reverse",
+      "text": "reverse",
+      "audioSrc": "audio/instant/syn-0038-instant.m4a"
+    },
+    {
+      "key": "reshape",
+      "text": "reshape",
+      "audioSrc": "audio/instant/syn-0039-instant.m4a"
+    },
+    {
+      "key": "convert",
+      "text": "convert",
+      "audioSrc": "audio/instant/syn-0040-instant.m4a"
+    },
+    {
+      "key": "cause",
+      "text": "cause",
+      "audioSrc": "audio/instant/syn-0041-instant.m4a"
+    },
+    {
+      "key": "lead to",
+      "text": "lead to",
+      "audioSrc": "audio/instant/syn-0042-instant.m4a"
+    },
+    {
+      "key": "trigger",
+      "text": "trigger",
+      "audioSrc": "audio/instant/syn-0043-instant.m4a"
+    },
+    {
+      "key": "result in",
+      "text": "result in",
+      "audioSrc": "audio/instant/syn-0044-instant.m4a"
+    },
+    {
+      "key": "produce",
+      "text": "produce",
+      "audioSrc": "audio/instant/syn-0045-instant.m4a"
+    },
+    {
+      "key": "bring about",
+      "text": "bring about",
+      "audioSrc": "audio/instant/syn-0046-instant.m4a"
+    },
+    {
+      "key": "spark",
+      "text": "spark",
+      "audioSrc": "audio/instant/syn-0047-instant.m4a"
+    },
+    {
+      "key": "criticize",
+      "text": "criticize",
+      "audioSrc": "audio/instant/syn-0048-instant.m4a"
+    },
+    {
+      "key": "oppose",
+      "text": "oppose",
+      "audioSrc": "audio/instant/syn-0049-instant.m4a"
+    },
+    {
+      "key": "fight against",
+      "text": "fight against",
+      "audioSrc": "audio/instant/syn-0050-instant.m4a"
+    },
+    {
+      "key": "accuse",
+      "text": "accuse",
+      "audioSrc": "audio/instant/syn-0051-instant.m4a"
+    },
+    {
+      "key": "indict",
+      "text": "indict",
+      "audioSrc": "audio/instant/syn-0052-instant.m4a"
+    },
+    {
+      "key": "disapproval",
+      "text": "disapproval",
+      "audioSrc": "audio/instant/syn-0053-instant.m4a"
+    },
+    {
+      "key": "under fire",
+      "text": "under fire",
+      "audioSrc": "audio/instant/syn-0054-instant.m4a"
+    },
+    {
+      "key": "scold",
+      "text": "scold",
+      "audioSrc": "audio/instant/syn-0055-instant.m4a"
+    },
+    {
+      "key": "biased against",
+      "text": "biased against",
+      "audioSrc": "audio/instant/syn-0056-instant.m4a"
+    },
+    {
+      "key": "prejudice",
+      "text": "prejudice",
+      "audioSrc": "audio/instant/syn-0057-instant.m4a"
+    },
+    {
+      "key": "scorn",
+      "text": "scorn",
+      "audioSrc": "audio/instant/syn-0058-instant.m4a"
+    },
+    {
+      "key": "support",
+      "text": "support",
+      "audioSrc": "audio/instant/syn-0059-instant.m4a"
+    },
+    {
+      "key": "approve",
+      "text": "approve",
+      "audioSrc": "audio/instant/syn-0060-instant.m4a"
+    },
+    {
+      "key": "favor",
+      "text": "favor",
+      "audioSrc": "audio/instant/syn-0061-instant.m4a"
+    },
+    {
+      "key": "welcome",
+      "text": "welcome",
+      "audioSrc": "audio/instant/syn-0062-instant.m4a"
+    },
+    {
+      "key": "acclaim",
+      "text": "acclaim",
+      "audioSrc": "audio/instant/syn-0063-instant.m4a"
+    },
+    {
+      "key": "enthusiastic",
+      "text": "enthusiastic",
+      "audioSrc": "audio/instant/syn-0064-instant.m4a"
+    },
+    {
+      "key": "positive",
+      "text": "positive",
+      "audioSrc": "audio/instant/syn-0065-instant.m4a"
+    },
+    {
+      "key": "favourable",
+      "text": "favourable",
+      "audioSrc": "audio/instant/syn-0066-instant.m4a"
+    },
+    {
+      "key": "hinder",
+      "text": "hinder",
+      "audioSrc": "audio/instant/syn-0067-instant.m4a"
+    },
+    {
+      "key": "hold back",
+      "text": "hold back",
+      "audioSrc": "audio/instant/syn-0068-instant.m4a"
+    },
+    {
+      "key": "restrict",
+      "text": "restrict",
+      "audioSrc": "audio/instant/syn-0069-instant.m4a"
+    },
+    {
+      "key": "suppress",
+      "text": "suppress",
+      "audioSrc": "audio/instant/syn-0070-instant.m4a"
+    },
+    {
+      "key": "damage",
+      "text": "damage",
+      "audioSrc": "audio/instant/syn-0071-instant.m4a"
+    },
+    {
+      "key": "harm",
+      "text": "harm",
+      "audioSrc": "audio/instant/syn-0072-instant.m4a"
+    },
+    {
+      "key": "wreak havoc",
+      "text": "wreak havoc",
+      "audioSrc": "audio/instant/syn-0073-instant.m4a"
+    },
+    {
+      "key": "transgression",
+      "text": "transgression",
+      "audioSrc": "audio/instant/syn-0074-instant.m4a"
+    },
+    {
+      "key": "hamper",
+      "text": "hamper",
+      "audioSrc": "audio/instant/syn-0075-instant.m4a"
+    },
+    {
+      "key": "constraint",
+      "text": "constraint",
+      "audioSrc": "audio/instant/syn-0076-instant.m4a"
+    },
+    {
+      "key": "curb",
+      "text": "curb",
+      "audioSrc": "audio/instant/syn-0077-instant.m4a"
+    },
+    {
+      "key": "cost",
+      "text": "cost",
+      "audioSrc": "audio/instant/syn-0078-instant.m4a"
+    },
+    {
+      "key": "price",
+      "text": "price",
+      "audioSrc": "audio/instant/syn-0079-instant.m4a"
+    },
+    {
+      "key": "revenue",
+      "text": "revenue",
+      "audioSrc": "audio/instant/syn-0080-instant.m4a"
+    },
+    {
+      "key": "income",
+      "text": "income",
+      "audioSrc": "audio/instant/syn-0081-instant.m4a"
+    },
+    {
+      "key": "profit",
+      "text": "profit",
+      "audioSrc": "audio/instant/syn-0082-instant.m4a"
+    },
+    {
+      "key": "financial reward",
+      "text": "financial reward",
+      "audioSrc": "audio/instant/syn-0083-instant.m4a"
+    },
+    {
+      "key": "subsidy",
+      "text": "subsidy",
+      "audioSrc": "audio/instant/syn-0084-instant.m4a"
+    },
+    {
+      "key": "tax",
+      "text": "tax",
+      "audioSrc": "audio/instant/syn-0085-instant.m4a"
+    },
+    {
+      "key": "levy",
+      "text": "levy",
+      "audioSrc": "audio/instant/syn-0086-instant.m4a"
+    },
+    {
+      "key": "expense",
+      "text": "expense",
+      "audioSrc": "audio/instant/syn-0087-instant.m4a"
+    },
+    {
+      "key": "expenditure",
+      "text": "expenditure",
+      "audioSrc": "audio/instant/syn-0088-instant.m4a"
+    },
+    {
+      "key": "earnings",
+      "text": "earnings",
+      "audioSrc": "audio/instant/syn-0089-instant.m4a"
+    },
+    {
+      "key": "problem",
+      "text": "problem",
+      "audioSrc": "audio/instant/syn-0090-instant.m4a"
+    },
+    {
+      "key": "difficulty",
+      "text": "difficulty",
+      "audioSrc": "audio/instant/syn-0091-instant.m4a"
+    },
+    {
+      "key": "challenge",
+      "text": "challenge",
+      "audioSrc": "audio/instant/syn-0092-instant.m4a"
+    },
+    {
+      "key": "crisis",
+      "text": "crisis",
+      "audioSrc": "audio/instant/syn-0093-instant.m4a"
+    },
+    {
+      "key": "pressure",
+      "text": "pressure",
+      "audioSrc": "audio/instant/syn-0094-instant.m4a"
+    },
+    {
+      "key": "shortage",
+      "text": "shortage",
+      "audioSrc": "audio/instant/syn-0095-instant.m4a"
+    },
+    {
+      "key": "gap",
+      "text": "gap",
+      "audioSrc": "audio/instant/syn-0096-instant.m4a"
+    },
+    {
+      "key": "concern",
+      "text": "concern",
+      "audioSrc": "audio/instant/syn-0097-instant.m4a"
+    },
+    {
+      "key": "headache",
+      "text": "headache",
+      "audioSrc": "audio/instant/syn-0098-instant.m4a"
+    },
+    {
+      "key": "insufficient",
+      "text": "insufficient",
+      "audioSrc": "audio/instant/syn-0099-instant.m4a"
+    },
+    {
+      "key": "limited",
+      "text": "limited",
+      "audioSrc": "audio/instant/syn-0100-instant.m4a"
+    },
+    {
+      "key": "not enough",
+      "text": "not enough",
+      "audioSrc": "audio/instant/syn-0101-instant.m4a"
+    },
+    {
+      "key": "fail to",
+      "text": "fail to",
+      "audioSrc": "audio/instant/syn-0102-instant.m4a"
+    },
+    {
+      "key": "hardly",
+      "text": "hardly",
+      "audioSrc": "audio/instant/syn-0103-instant.m4a"
+    },
+    {
+      "key": "less severe",
+      "text": "less severe",
+      "audioSrc": "audio/instant/syn-0104-instant.m4a"
+    },
+    {
+      "key": "unqualified",
+      "text": "unqualified",
+      "audioSrc": "audio/instant/syn-0105-instant.m4a"
+    },
+    {
+      "key": "scarcity",
+      "text": "scarcity",
+      "audioSrc": "audio/instant/syn-0106-instant.m4a"
+    },
+    {
+      "key": "inadequate",
+      "text": "inadequate",
+      "audioSrc": "audio/instant/syn-0107-instant.m4a"
+    },
+    {
+      "key": "deficiency",
+      "text": "deficiency",
+      "audioSrc": "audio/instant/syn-0108-instant.m4a"
+    },
+    {
+      "key": "absence",
+      "text": "absence",
+      "audioSrc": "audio/instant/syn-0109-instant.m4a"
+    },
+    {
+      "key": "dearth",
+      "text": "dearth",
+      "audioSrc": "audio/instant/syn-0110-instant.m4a"
+    },
+    {
+      "key": "shortfall",
+      "text": "shortfall",
+      "audioSrc": "audio/instant/syn-0111-instant.m4a"
+    },
+    {
+      "key": "not",
+      "text": "not",
+      "audioSrc": "audio/instant/syn-0112-instant.m4a"
+    },
+    {
+      "key": "no",
+      "text": "no",
+      "audioSrc": "audio/instant/syn-0113-instant.m4a"
+    },
+    {
+      "key": "without",
+      "text": "without",
+      "audioSrc": "audio/instant/syn-0114-instant.m4a"
+    },
+    {
+      "key": "un-",
+      "text": "un-",
+      "audioSrc": "audio/instant/syn-0115-instant.m4a"
+    },
+    {
+      "key": "avoid",
+      "text": "avoid",
+      "audioSrc": "audio/instant/syn-0116-instant.m4a"
+    },
+    {
+      "key": "deny",
+      "text": "deny",
+      "audioSrc": "audio/instant/syn-0117-instant.m4a"
+    },
+    {
+      "key": "unreasonable",
+      "text": "unreasonable",
+      "audioSrc": "audio/instant/syn-0118-instant.m4a"
+    },
+    {
+      "key": "questionable",
+      "text": "questionable",
+      "audioSrc": "audio/instant/syn-0119-instant.m4a"
+    },
+    {
+      "key": "fair",
+      "text": "fair",
+      "audioSrc": "audio/instant/syn-0120-instant.m4a"
+    },
+    {
+      "key": "equality",
+      "text": "equality",
+      "audioSrc": "audio/instant/syn-0121-instant.m4a"
+    },
+    {
+      "key": "justice",
+      "text": "justice",
+      "audioSrc": "audio/instant/syn-0122-instant.m4a"
+    },
+    {
+      "key": "legitimacy",
+      "text": "legitimacy",
+      "audioSrc": "audio/instant/syn-0123-instant.m4a"
+    },
+    {
+      "key": "even playing field",
+      "text": "even playing field",
+      "audioSrc": "audio/instant/syn-0124-instant.m4a"
+    },
+    {
+      "key": "regional inequality",
+      "text": "regional inequality",
+      "audioSrc": "audio/instant/syn-0125-instant.m4a"
+    },
+    {
+      "key": "legitimate",
+      "text": "legitimate",
+      "audioSrc": "audio/instant/syn-0126-instant.m4a"
+    },
+    {
+      "key": "come to a halt",
+      "text": "come to a halt",
+      "audioSrc": "audio/instant/syn-0127-instant.m4a"
+    },
+    {
+      "key": "stop",
+      "text": "stop",
+      "audioSrc": "audio/instant/syn-0128-instant.m4a"
+    },
+    {
+      "key": "put on hold",
+      "text": "put on hold",
+      "audioSrc": "audio/instant/syn-0129-instant.m4a"
+    },
+    {
+      "key": "suspend",
+      "text": "suspend",
+      "audioSrc": "audio/instant/syn-0130-instant.m4a"
+    },
+    {
+      "key": "scrap",
+      "text": "scrap",
+      "audioSrc": "audio/instant/syn-0131-instant.m4a"
+    },
+    {
+      "key": "discontinue",
+      "text": "discontinue",
+      "audioSrc": "audio/instant/syn-0132-instant.m4a"
+    },
+    {
+      "key": "out of date",
+      "text": "out of date",
+      "audioSrc": "audio/instant/syn-0133-instant.m4a"
+    },
+    {
+      "key": "cease",
+      "text": "cease",
+      "audioSrc": "audio/instant/syn-0134-instant.m4a"
+    },
+    {
+      "key": "abolish",
+      "text": "abolish",
+      "audioSrc": "audio/instant/syn-0135-instant.m4a"
+    },
+    {
+      "key": "eliminate",
+      "text": "eliminate",
+      "audioSrc": "audio/instant/syn-0136-instant.m4a"
+    },
+    {
+      "key": "expire",
+      "text": "expire",
+      "audioSrc": "audio/instant/syn-0137-instant.m4a"
+    },
+    {
+      "key": "available",
+      "text": "available",
+      "audioSrc": "audio/instant/syn-0138-instant.m4a"
+    },
+    {
+      "key": "accessible",
+      "text": "accessible",
+      "audioSrc": "audio/instant/syn-0139-instant.m4a"
+    },
+    {
+      "key": "get",
+      "text": "get",
+      "audioSrc": "audio/instant/syn-0140-instant.m4a"
+    },
+    {
+      "key": "access",
+      "text": "access",
+      "audioSrc": "audio/instant/syn-0141-instant.m4a"
+    },
+    {
+      "key": "availability",
+      "text": "availability",
+      "audioSrc": "audio/instant/syn-0142-instant.m4a"
+    },
+    {
+      "key": "inaccessible",
+      "text": "inaccessible",
+      "audioSrc": "audio/instant/syn-0143-instant.m4a"
+    },
+    {
+      "key": "plummeting",
+      "text": "plummeting",
+      "audioSrc": "audio/instant/syn-0144-instant.m4a"
+    },
+    {
+      "key": "falling",
+      "text": "falling",
+      "audioSrc": "audio/instant/syn-0145-instant.m4a"
+    },
+    {
+      "key": "stabilizing",
+      "text": "stabilizing",
+      "audioSrc": "audio/instant/syn-0146-instant.m4a"
+    },
+    {
+      "key": "changing",
+      "text": "changing",
+      "audioSrc": "audio/instant/syn-0147-instant.m4a"
+    },
+    {
+      "key": "rising",
+      "text": "rising",
+      "audioSrc": "audio/instant/syn-0148-instant.m4a"
+    },
+    {
+      "key": "its drastically decreased population",
+      "text": "its drastically decreased population",
+      "audioSrc": "audio/instant/syn-0149-instant.m4a"
+    },
+    {
+      "key": "its steadily increasing population",
+      "text": "its steadily increasing population",
+      "audioSrc": "audio/instant/syn-0150-instant.m4a"
+    },
+    {
+      "key": "its newly expanded habitat",
+      "text": "its newly expanded habitat",
+      "audioSrc": "audio/instant/syn-0151-instant.m4a"
+    },
+    {
+      "key": "its regularly migrating population",
+      "text": "its regularly migrating population",
+      "audioSrc": "audio/instant/syn-0152-instant.m4a"
+    },
+    {
+      "key": "became devalued",
+      "text": "became devalued",
+      "audioSrc": "audio/instant/syn-0153-instant.m4a"
+    },
+    {
+      "key": "shrinking value",
+      "text": "shrinking value",
+      "audioSrc": "audio/instant/syn-0154-instant.m4a"
+    },
+    {
+      "key": "rising demand",
+      "text": "rising demand",
+      "audioSrc": "audio/instant/syn-0155-instant.m4a"
+    },
+    {
+      "key": "shifting ownership",
+      "text": "shifting ownership",
+      "audioSrc": "audio/instant/syn-0156-instant.m4a"
+    },
+    {
+      "key": "stable prices",
+      "text": "stable prices",
+      "audioSrc": "audio/instant/syn-0157-instant.m4a"
+    },
+    {
+      "key": "begin to decline",
+      "text": "begin to decline",
+      "audioSrc": "audio/instant/syn-0158-instant.m4a"
+    },
+    {
+      "key": "dominate",
+      "text": "dominate",
+      "audioSrc": "audio/instant/syn-0159-instant.m4a"
+    },
+    {
+      "key": "demonstrate",
+      "text": "demonstrate",
+      "audioSrc": "audio/instant/syn-0160-instant.m4a"
+    },
+    {
+      "key": "discriminate",
+      "text": "discriminate",
+      "audioSrc": "audio/instant/syn-0161-instant.m4a"
+    },
+    {
+      "key": "recessions",
+      "text": "recessions",
+      "audioSrc": "audio/instant/syn-0162-instant.m4a"
+    },
+    {
+      "key": "stagnation or decline",
+      "text": "stagnation or decline",
+      "audioSrc": "audio/instant/syn-0163-instant.m4a"
+    },
+    {
+      "key": "expansion or growth",
+      "text": "expansion or growth",
+      "audioSrc": "audio/instant/syn-0164-instant.m4a"
+    },
+    {
+      "key": "regulation or supervision",
+      "text": "regulation or supervision",
+      "audioSrc": "audio/instant/syn-0165-instant.m4a"
+    },
+    {
+      "key": "investment or borrowing",
+      "text": "investment or borrowing",
+      "audioSrc": "audio/instant/syn-0166-instant.m4a"
+    },
+    {
+      "key": "assuage",
+      "text": "assuage",
+      "audioSrc": "audio/instant/syn-0167-instant.m4a"
+    },
+    {
+      "key": "relieve",
+      "text": "relieve",
+      "audioSrc": "audio/instant/syn-0168-instant.m4a"
+    },
+    {
+      "key": "revive",
+      "text": "revive",
+      "audioSrc": "audio/instant/syn-0169-instant.m4a"
+    },
+    {
+      "key": "reveal",
+      "text": "reveal",
+      "audioSrc": "audio/instant/syn-0170-instant.m4a"
+    },
+    {
+      "key": "review",
+      "text": "review",
+      "audioSrc": "audio/instant/syn-0171-instant.m4a"
+    },
+    {
+      "key": "scale back",
+      "text": "scale back",
+      "audioSrc": "audio/instant/syn-0172-instant.m4a"
+    },
+    {
+      "key": "recycle",
+      "text": "recycle",
+      "audioSrc": "audio/instant/syn-0173-instant.m4a"
+    },
+    {
+      "key": "recount",
+      "text": "recount",
+      "audioSrc": "audio/instant/syn-0174-instant.m4a"
+    },
+    {
+      "key": "recruit",
+      "text": "recruit",
+      "audioSrc": "audio/instant/syn-0175-instant.m4a"
+    },
+    {
+      "key": "reduced",
+      "text": "reduced",
+      "audioSrc": "audio/instant/syn-0176-instant.m4a"
+    },
+    {
+      "key": "lower",
+      "text": "lower",
+      "audioSrc": "audio/instant/syn-0177-instant.m4a"
+    },
+    {
+      "key": "loosen",
+      "text": "loosen",
+      "audioSrc": "audio/instant/syn-0178-instant.m4a"
+    },
+    {
+      "key": "lengthen",
+      "text": "lengthen",
+      "audioSrc": "audio/instant/syn-0179-instant.m4a"
+    },
+    {
+      "key": "locate",
+      "text": "locate",
+      "audioSrc": "audio/instant/syn-0180-instant.m4a"
+    },
+    {
+      "key": "pay staff less",
+      "text": "pay staff less",
+      "audioSrc": "audio/instant/syn-0181-instant.m4a"
+    },
+    {
+      "key": "salary cuts",
+      "text": "salary cuts",
+      "audioSrc": "audio/instant/syn-0182-instant.m4a"
+    },
+    {
+      "key": "salary increases",
+      "text": "salary increases",
+      "audioSrc": "audio/instant/syn-0183-instant.m4a"
+    },
+    {
+      "key": "staff recruitment",
+      "text": "staff recruitment",
+      "audioSrc": "audio/instant/syn-0184-instant.m4a"
+    },
+    {
+      "key": "payment schedules",
+      "text": "payment schedules",
+      "audioSrc": "audio/instant/syn-0185-instant.m4a"
+    },
+    {
+      "key": "lowering",
+      "text": "lowering",
+      "audioSrc": "audio/instant/syn-0186-instant.m4a"
+    },
+    {
+      "key": "failing",
+      "text": "failing",
+      "audioSrc": "audio/instant/syn-0187-instant.m4a"
+    },
+    {
+      "key": "filing",
+      "text": "filing",
+      "audioSrc": "audio/instant/syn-0188-instant.m4a"
+    },
+    {
+      "key": "narrowing of the regulatory scope",
+      "text": "narrowing of the regulatory scope",
+      "audioSrc": "audio/instant/syn-0189-instant.m4a"
+    },
+    {
+      "key": "weakens the epa's regulatory power",
+      "text": "weakens the EPA’s regulatory power",
+      "audioSrc": "audio/instant/syn-0190-instant.m4a"
+    },
+    {
+      "key": "extends the epa's regulatory reach",
+      "text": "extends the EPA's regulatory reach",
+      "audioSrc": "audio/instant/syn-0191-instant.m4a"
+    },
+    {
+      "key": "raises the epa's operating budget",
+      "text": "raises the EPA's operating budget",
+      "audioSrc": "audio/instant/syn-0192-instant.m4a"
+    },
+    {
+      "key": "changes the epa's office location",
+      "text": "changes the EPA's office location",
+      "audioSrc": "audio/instant/syn-0193-instant.m4a"
+    },
+    {
+      "key": "down",
+      "text": "down",
+      "audioSrc": "audio/instant/syn-0194-instant.m4a"
+    },
+    {
+      "key": "deadline",
+      "text": "deadline",
+      "audioSrc": "audio/instant/syn-0195-instant.m4a"
+    },
+    {
+      "key": "design",
+      "text": "design",
+      "audioSrc": "audio/instant/syn-0196-instant.m4a"
+    },
+    {
+      "key": "delivery",
+      "text": "delivery",
+      "audioSrc": "audio/instant/syn-0197-instant.m4a"
+    },
+    {
+      "key": "fewer",
+      "text": "fewer",
+      "audioSrc": "audio/instant/syn-0198-instant.m4a"
+    },
+    {
+      "key": "reduces",
+      "text": "reduces",
+      "audioSrc": "audio/instant/syn-0199-instant.m4a"
+    },
+    {
+      "key": "resumes",
+      "text": "resumes",
+      "audioSrc": "audio/instant/syn-0200-instant.m4a"
+    },
+    {
+      "key": "repeats",
+      "text": "repeats",
+      "audioSrc": "audio/instant/syn-0201-instant.m4a"
+    },
+    {
+      "key": "records",
+      "text": "records",
+      "audioSrc": "audio/instant/syn-0202-instant.m4a"
+    },
+    {
+      "key": "dropped",
+      "text": "dropped",
+      "audioSrc": "audio/instant/syn-0203-instant.m4a"
+    },
+    {
+      "key": "flowing",
+      "text": "flowing",
+      "audioSrc": "audio/instant/syn-0204-instant.m4a"
+    },
+    {
+      "key": "reducing",
+      "text": "reducing",
+      "audioSrc": "audio/instant/syn-0205-instant.m4a"
+    },
+    {
+      "key": "borrow",
+      "text": "borrow",
+      "audioSrc": "audio/instant/syn-0206-instant.m4a"
+    },
+    {
+      "key": "follow",
+      "text": "follow",
+      "audioSrc": "audio/instant/syn-0207-instant.m4a"
+    },
+    {
+      "key": "shower",
+      "text": "shower",
+      "audioSrc": "audio/instant/syn-0208-instant.m4a"
+    },
+    {
+      "key": "reducing their overall expenses",
+      "text": "reducing their overall expenses",
+      "audioSrc": "audio/instant/syn-0209-instant.m4a"
+    },
+    {
+      "key": "spending less",
+      "text": "spending less",
+      "audioSrc": "audio/instant/syn-0210-instant.m4a"
+    },
+    {
+      "key": "earning more",
+      "text": "earning more",
+      "audioSrc": "audio/instant/syn-0211-instant.m4a"
+    },
+    {
+      "key": "borrowing less",
+      "text": "borrowing less",
+      "audioSrc": "audio/instant/syn-0212-instant.m4a"
+    },
+    {
+      "key": "saving time",
+      "text": "saving time",
+      "audioSrc": "audio/instant/syn-0213-instant.m4a"
+    },
+    {
+      "key": "adding to",
+      "text": "adding to",
+      "audioSrc": "audio/instant/syn-0214-instant.m4a"
+    },
+    {
+      "key": "augmented",
+      "text": "augmented",
+      "audioSrc": "audio/instant/syn-0215-instant.m4a"
+    },
+    {
+      "key": "argued",
+      "text": "argued",
+      "audioSrc": "audio/instant/syn-0216-instant.m4a"
+    },
+    {
+      "key": "adjusted",
+      "text": "adjusted",
+      "audioSrc": "audio/instant/syn-0217-instant.m4a"
+    },
+    {
+      "key": "documented",
+      "text": "documented",
+      "audioSrc": "audio/instant/syn-0218-instant.m4a"
+    },
+    {
+      "key": "incidence",
+      "text": "incidence",
+      "audioSrc": "audio/instant/syn-0219-instant.m4a"
+    },
+    {
+      "key": "inquiry",
+      "text": "inquiry",
+      "audioSrc": "audio/instant/syn-0220-instant.m4a"
+    },
+    {
+      "key": "risk",
+      "text": "risk",
+      "audioSrc": "audio/instant/syn-0221-instant.m4a"
+    },
+    {
+      "key": "rice",
+      "text": "rice",
+      "audioSrc": "audio/instant/syn-0222-instant.m4a"
+    },
+    {
+      "key": "yet another increase",
+      "text": "yet another increase",
+      "audioSrc": "audio/instant/syn-0223-instant.m4a"
+    },
+    {
+      "key": "ever-changing",
+      "text": "Ever-changing",
+      "audioSrc": "audio/instant/syn-0224-instant.m4a"
+    },
+    {
+      "key": "ever-lasting",
+      "text": "Ever-lasting",
+      "audioSrc": "audio/instant/syn-0225-instant.m4a"
+    },
+    {
+      "key": "ever-present",
+      "text": "Ever-present",
+      "audioSrc": "audio/instant/syn-0226-instant.m4a"
+    },
+    {
+      "key": "a big jump",
+      "text": "a big jump",
+      "audioSrc": "audio/instant/syn-0227-instant.m4a"
+    },
+    {
+      "key": "interval",
+      "text": "interval",
+      "audioSrc": "audio/instant/syn-0228-instant.m4a"
+    },
+    {
+      "key": "more frequent",
+      "text": "More frequent",
+      "audioSrc": "audio/instant/syn-0229-instant.m4a"
+    },
+    {
+      "key": "growing frequency",
+      "text": "growing frequency",
+      "audioSrc": "audio/instant/syn-0230-instant.m4a"
+    },
+    {
+      "key": "falling frequency",
+      "text": "falling frequency",
+      "audioSrc": "audio/instant/syn-0231-instant.m4a"
+    },
+    {
+      "key": "changing location",
+      "text": "changing location",
+      "audioSrc": "audio/instant/syn-0232-instant.m4a"
+    },
+    {
+      "key": "expanding budget",
+      "text": "expanding budget",
+      "audioSrc": "audio/instant/syn-0233-instant.m4a"
+    },
+    {
+      "key": "growth",
+      "text": "growth",
+      "audioSrc": "audio/instant/syn-0234-instant.m4a"
+    },
+    {
+      "key": "gloom",
+      "text": "gloom",
+      "audioSrc": "audio/instant/syn-0235-instant.m4a"
+    },
+    {
+      "key": "guilt",
+      "text": "guilt",
+      "audioSrc": "audio/instant/syn-0236-instant.m4a"
+    },
+    {
+      "key": "grief",
+      "text": "grief",
+      "audioSrc": "audio/instant/syn-0237-instant.m4a"
+    },
+    {
+      "key": "growing",
+      "text": "growing",
+      "audioSrc": "audio/instant/syn-0238-instant.m4a"
+    },
+    {
+      "key": "increased",
+      "text": "Increased",
+      "audioSrc": "audio/instant/syn-0239-instant.m4a"
+    },
+    {
+      "key": "included",
+      "text": "Included",
+      "audioSrc": "audio/instant/syn-0240-instant.m4a"
+    },
+    {
+      "key": "indicated",
+      "text": "Indicated",
+      "audioSrc": "audio/instant/syn-0241-instant.m4a"
+    },
+    {
+      "key": "inherited",
+      "text": "Inherited",
+      "audioSrc": "audio/instant/syn-0242-instant.m4a"
+    },
+    {
+      "key": "build up",
+      "text": "build up",
+      "audioSrc": "audio/instant/syn-0243-instant.m4a"
+    },
+    {
+      "key": "include",
+      "text": "include",
+      "audioSrc": "audio/instant/syn-0244-instant.m4a"
+    },
+    {
+      "key": "inspect",
+      "text": "inspect",
+      "audioSrc": "audio/instant/syn-0245-instant.m4a"
+    },
+    {
+      "key": "inquire",
+      "text": "inquire",
+      "audioSrc": "audio/instant/syn-0246-instant.m4a"
+    },
+    {
+      "key": "glowing",
+      "text": "glowing",
+      "audioSrc": "audio/instant/syn-0247-instant.m4a"
+    },
+    {
+      "key": "groaning",
+      "text": "groaning",
+      "audioSrc": "audio/instant/syn-0248-instant.m4a"
+    },
+    {
+      "key": "grooming",
+      "text": "grooming",
+      "audioSrc": "audio/instant/syn-0249-instant.m4a"
+    },
+    {
+      "key": "additional",
+      "text": "additional",
+      "audioSrc": "audio/instant/syn-0250-instant.m4a"
+    },
+    {
+      "key": "extra",
+      "text": "extra",
+      "audioSrc": "audio/instant/syn-0251-instant.m4a"
+    },
+    {
+      "key": "exact",
+      "text": "exact",
+      "audioSrc": "audio/instant/syn-0252-instant.m4a"
+    },
+    {
+      "key": "external",
+      "text": "external",
+      "audioSrc": "audio/instant/syn-0253-instant.m4a"
+    },
+    {
+      "key": "extinct",
+      "text": "extinct",
+      "audioSrc": "audio/instant/syn-0254-instant.m4a"
+    },
+    {
+      "key": "has mended its ways",
+      "text": "has mended its ways",
+      "audioSrc": "audio/instant/syn-0255-instant.m4a"
+    },
+    {
+      "key": "adjustments",
+      "text": "adjustments",
+      "audioSrc": "audio/instant/syn-0256-instant.m4a"
+    },
+    {
+      "key": "advertisements",
+      "text": "advertisements",
+      "audioSrc": "audio/instant/syn-0257-instant.m4a"
+    },
+    {
+      "key": "achievements",
+      "text": "achievements",
+      "audioSrc": "audio/instant/syn-0258-instant.m4a"
+    },
+    {
+      "key": "assignments",
+      "text": "assignments",
+      "audioSrc": "audio/instant/syn-0259-instant.m4a"
+    },
+    {
+      "key": "transition to",
+      "text": "transition to",
+      "audioSrc": "audio/instant/syn-0260-instant.m4a"
+    },
+    {
+      "key": "adapt to",
+      "text": "adapt to",
+      "audioSrc": "audio/instant/syn-0261-instant.m4a"
+    },
+    {
+      "key": "adopt as",
+      "text": "adopt as",
+      "audioSrc": "audio/instant/syn-0262-instant.m4a"
+    },
+    {
+      "key": "add up",
+      "text": "add up",
+      "audioSrc": "audio/instant/syn-0263-instant.m4a"
+    },
+    {
+      "key": "attend to",
+      "text": "attend to",
+      "audioSrc": "audio/instant/syn-0264-instant.m4a"
+    },
+    {
+      "key": "need to change",
+      "text": "need to change",
+      "audioSrc": "audio/instant/syn-0265-instant.m4a"
+    },
+    {
+      "key": "adapted",
+      "text": "adapted",
+      "audioSrc": "audio/instant/syn-0266-instant.m4a"
+    },
+    {
+      "key": "adopted",
+      "text": "adopted",
+      "audioSrc": "audio/instant/syn-0267-instant.m4a"
+    },
+    {
+      "key": "admired",
+      "text": "admired",
+      "audioSrc": "audio/instant/syn-0268-instant.m4a"
+    },
+    {
+      "key": "admitted",
+      "text": "admitted",
+      "audioSrc": "audio/instant/syn-0269-instant.m4a"
+    },
+    {
+      "key": "remodel",
+      "text": "remodel",
+      "audioSrc": "audio/instant/syn-0270-instant.m4a"
+    },
+    {
+      "key": "remove",
+      "text": "remove",
+      "audioSrc": "audio/instant/syn-0271-instant.m4a"
+    },
+    {
+      "key": "remark",
+      "text": "remark",
+      "audioSrc": "audio/instant/syn-0272-instant.m4a"
+    },
+    {
+      "key": "remind",
+      "text": "remind",
+      "audioSrc": "audio/instant/syn-0273-instant.m4a"
+    },
+    {
+      "key": "adjusting",
+      "text": "adjusting",
+      "audioSrc": "audio/instant/syn-0274-instant.m4a"
+    },
+    {
+      "key": "adaptation",
+      "text": "adaptation",
+      "audioSrc": "audio/instant/syn-0275-instant.m4a"
+    },
+    {
+      "key": "adoption",
+      "text": "adoption",
+      "audioSrc": "audio/instant/syn-0276-instant.m4a"
+    },
+    {
+      "key": "admiration",
+      "text": "admiration",
+      "audioSrc": "audio/instant/syn-0277-instant.m4a"
+    },
+    {
+      "key": "admission",
+      "text": "admission",
+      "audioSrc": "audio/instant/syn-0278-instant.m4a"
+    },
+    {
+      "key": "acclimation",
+      "text": "acclimation",
+      "audioSrc": "audio/instant/syn-0279-instant.m4a"
+    },
+    {
+      "key": "application",
+      "text": "application",
+      "audioSrc": "audio/instant/syn-0280-instant.m4a"
+    },
+    {
+      "key": "allocation",
+      "text": "allocation",
+      "audioSrc": "audio/instant/syn-0281-instant.m4a"
+    },
+    {
+      "key": "our brains' shift",
+      "text": "our brains' shift",
+      "audioSrc": "audio/instant/syn-0282-instant.m4a"
+    },
+    {
+      "key": "our brains switch",
+      "text": "our brains switch",
+      "audioSrc": "audio/instant/syn-0283-instant.m4a"
+    },
+    {
+      "key": "our brains shrink",
+      "text": "our brains shrink",
+      "audioSrc": "audio/instant/syn-0284-instant.m4a"
+    },
+    {
+      "key": "our brains rest",
+      "text": "our brains rest",
+      "audioSrc": "audio/instant/syn-0285-instant.m4a"
+    },
+    {
+      "key": "our brains slow",
+      "text": "our brains slow",
+      "audioSrc": "audio/instant/syn-0286-instant.m4a"
+    },
+    {
+      "key": "switch",
+      "text": "switch",
+      "audioSrc": "audio/instant/syn-0287-instant.m4a"
+    },
+    {
+      "key": "stitch",
+      "text": "stitch",
+      "audioSrc": "audio/instant/syn-0288-instant.m4a"
+    },
+    {
+      "key": "stretch",
+      "text": "stretch",
+      "audioSrc": "audio/instant/syn-0289-instant.m4a"
+    },
+    {
+      "key": "scratch",
+      "text": "scratch",
+      "audioSrc": "audio/instant/syn-0290-instant.m4a"
+    },
+    {
+      "key": "perform",
+      "text": "perform",
+      "audioSrc": "audio/instant/syn-0291-instant.m4a"
+    },
+    {
+      "key": "inform",
+      "text": "inform",
+      "audioSrc": "audio/instant/syn-0292-instant.m4a"
+    },
+    {
+      "key": "confirm",
+      "text": "confirm",
+      "audioSrc": "audio/instant/syn-0293-instant.m4a"
+    },
+    {
+      "key": "leads to",
+      "text": "leads to",
+      "audioSrc": "audio/instant/syn-0294-instant.m4a"
+    },
+    {
+      "key": "a cause of",
+      "text": "a cause of",
+      "audioSrc": "audio/instant/syn-0295-instant.m4a"
+    },
+    {
+      "key": "a result of",
+      "text": "a result of",
+      "audioSrc": "audio/instant/syn-0296-instant.m4a"
+    },
+    {
+      "key": "a form of",
+      "text": "a form of",
+      "audioSrc": "audio/instant/syn-0297-instant.m4a"
+    },
+    {
+      "key": "a record of",
+      "text": "a record of",
+      "audioSrc": "audio/instant/syn-0298-instant.m4a"
+    },
+    {
+      "key": "prompted",
+      "text": "prompted",
+      "audioSrc": "audio/instant/syn-0299-instant.m4a"
+    },
+    {
+      "key": "motivated",
+      "text": "motivated",
+      "audioSrc": "audio/instant/syn-0300-instant.m4a"
+    },
+    {
+      "key": "modified",
+      "text": "modified",
+      "audioSrc": "audio/instant/syn-0301-instant.m4a"
+    },
+    {
+      "key": "monitored",
+      "text": "monitored",
+      "audioSrc": "audio/instant/syn-0302-instant.m4a"
+    },
+    {
+      "key": "memorized",
+      "text": "memorized",
+      "audioSrc": "audio/instant/syn-0303-instant.m4a"
+    },
+    {
+      "key": "contributes to long waits",
+      "text": "contributes to long waits",
+      "audioSrc": "audio/instant/syn-0304-instant.m4a"
+    },
+    {
+      "key": "have resulted in long waits",
+      "text": "have resulted in long waits",
+      "audioSrc": "audio/instant/syn-0305-instant.m4a"
+    },
+    {
+      "key": "have reduced long waits",
+      "text": "have reduced long waits",
+      "audioSrc": "audio/instant/syn-0306-instant.m4a"
+    },
+    {
+      "key": "have measured long waits",
+      "text": "have measured long waits",
+      "audioSrc": "audio/instant/syn-0307-instant.m4a"
+    },
+    {
+      "key": "have predicted long waits",
+      "text": "have predicted long waits",
+      "audioSrc": "audio/instant/syn-0308-instant.m4a"
+    },
+    {
+      "key": "reason",
+      "text": "reason",
+      "audioSrc": "audio/instant/syn-0309-instant.m4a"
+    },
+    {
+      "key": "season",
+      "text": "season",
+      "audioSrc": "audio/instant/syn-0310-instant.m4a"
+    },
+    {
+      "key": "region",
+      "text": "region",
+      "audioSrc": "audio/instant/syn-0311-instant.m4a"
+    },
+    {
+      "key": "lesson",
+      "text": "lesson",
+      "audioSrc": "audio/instant/syn-0312-instant.m4a"
+    },
+    {
+      "key": "could lead to",
+      "text": "could lead to",
+      "audioSrc": "audio/instant/syn-0313-instant.m4a"
+    },
+    {
+      "key": "may trigger",
+      "text": "may trigger",
+      "audioSrc": "audio/instant/syn-0314-instant.m4a"
+    },
+    {
+      "key": "may trace",
+      "text": "may trace",
+      "audioSrc": "audio/instant/syn-0315-instant.m4a"
+    },
+    {
+      "key": "may transfer",
+      "text": "may transfer",
+      "audioSrc": "audio/instant/syn-0316-instant.m4a"
+    },
+    {
+      "key": "may translate",
+      "text": "may translate",
+      "audioSrc": "audio/instant/syn-0317-instant.m4a"
+    },
+    {
+      "key": "arouse",
+      "text": "arouse",
+      "audioSrc": "audio/instant/syn-0318-instant.m4a"
+    },
+    {
+      "key": "arise",
+      "text": "arise",
+      "audioSrc": "audio/instant/syn-0319-instant.m4a"
+    },
+    {
+      "key": "arrange",
+      "text": "arrange",
+      "audioSrc": "audio/instant/syn-0320-instant.m4a"
+    },
+    {
+      "key": "arrest",
+      "text": "arrest",
+      "audioSrc": "audio/instant/syn-0321-instant.m4a"
+    },
+    {
+      "key": "criticizes",
+      "text": "criticizes",
+      "audioSrc": "audio/instant/syn-0322-instant.m4a"
+    },
+    {
+      "key": "scolds",
+      "text": "scolds",
+      "audioSrc": "audio/instant/syn-0323-instant.m4a"
+    },
+    {
+      "key": "scalds",
+      "text": "scalds",
+      "audioSrc": "audio/instant/syn-0324-instant.m4a"
+    },
+    {
+      "key": "scrolls",
+      "text": "scrolls",
+      "audioSrc": "audio/instant/syn-0325-instant.m4a"
+    },
+    {
+      "key": "scores",
+      "text": "scores",
+      "audioSrc": "audio/instant/syn-0326-instant.m4a"
+    },
+    {
+      "key": "indictment",
+      "text": "indictment",
+      "audioSrc": "audio/instant/syn-0327-instant.m4a"
+    },
+    {
+      "key": "accusation",
+      "text": "accusation",
+      "audioSrc": "audio/instant/syn-0328-instant.m4a"
+    },
+    {
+      "key": "accumulation",
+      "text": "accumulation",
+      "audioSrc": "audio/instant/syn-0329-instant.m4a"
+    },
+    {
+      "key": "accommodation",
+      "text": "accommodation",
+      "audioSrc": "audio/instant/syn-0330-instant.m4a"
+    },
+    {
+      "key": "acceleration",
+      "text": "acceleration",
+      "audioSrc": "audio/instant/syn-0331-instant.m4a"
+    },
+    {
+      "key": "criticism",
+      "text": "Criticism",
+      "audioSrc": "audio/instant/syn-0332-instant.m4a"
+    },
+    {
+      "key": "criterion",
+      "text": "Criterion",
+      "audioSrc": "audio/instant/syn-0333-instant.m4a"
+    },
+    {
+      "key": "creativity",
+      "text": "Creativity",
+      "audioSrc": "audio/instant/syn-0334-instant.m4a"
+    },
+    {
+      "key": "citizenship",
+      "text": "Citizenship",
+      "audioSrc": "audio/instant/syn-0335-instant.m4a"
+    },
+    {
+      "key": "complain",
+      "text": "complain",
+      "audioSrc": "audio/instant/syn-0336-instant.m4a"
+    },
+    {
+      "key": "comparison",
+      "text": "comparison",
+      "audioSrc": "audio/instant/syn-0337-instant.m4a"
+    },
+    {
+      "key": "competition",
+      "text": "competition",
+      "audioSrc": "audio/instant/syn-0338-instant.m4a"
+    },
+    {
+      "key": "composition",
+      "text": "composition",
+      "audioSrc": "audio/instant/syn-0339-instant.m4a"
+    },
+    {
+      "key": "rejected",
+      "text": "rejected",
+      "audioSrc": "audio/instant/syn-0340-instant.m4a"
+    },
+    {
+      "key": "deny access",
+      "text": "deny access",
+      "audioSrc": "audio/instant/syn-0341-instant.m4a"
+    },
+    {
+      "key": "grant access",
+      "text": "grant access",
+      "audioSrc": "audio/instant/syn-0342-instant.m4a"
+    },
+    {
+      "key": "gain access",
+      "text": "gain access",
+      "audioSrc": "audio/instant/syn-0343-instant.m4a"
+    },
+    {
+      "key": "review access",
+      "text": "review access",
+      "audioSrc": "audio/instant/syn-0344-instant.m4a"
+    },
+    {
+      "key": "holding its nose",
+      "text": "holding its nose",
+      "audioSrc": "audio/instant/syn-0345-instant.m4a"
+    },
+    {
+      "key": "contemptuous",
+      "text": "contemptuous",
+      "audioSrc": "audio/instant/syn-0346-instant.m4a"
+    },
+    {
+      "key": "contented",
+      "text": "contented",
+      "audioSrc": "audio/instant/syn-0347-instant.m4a"
+    },
+    {
+      "key": "conscientious",
+      "text": "conscientious",
+      "audioSrc": "audio/instant/syn-0348-instant.m4a"
+    },
+    {
+      "key": "conspicuous",
+      "text": "conspicuous",
+      "audioSrc": "audio/instant/syn-0349-instant.m4a"
+    },
+    {
+      "key": "dismiss",
+      "text": "dismiss",
+      "audioSrc": "audio/instant/syn-0350-instant.m4a"
+    },
+    {
+      "key": "denies",
+      "text": "denies",
+      "audioSrc": "audio/instant/syn-0351-instant.m4a"
+    },
+    {
+      "key": "defines",
+      "text": "defines",
+      "audioSrc": "audio/instant/syn-0352-instant.m4a"
+    },
+    {
+      "key": "designs",
+      "text": "designs",
+      "audioSrc": "audio/instant/syn-0353-instant.m4a"
+    },
+    {
+      "key": "desires",
+      "text": "desires",
+      "audioSrc": "audio/instant/syn-0354-instant.m4a"
+    },
+    {
+      "key": "criticized",
+      "text": "criticized",
+      "audioSrc": "audio/instant/syn-0355-instant.m4a"
+    },
+    {
+      "key": "under control",
+      "text": "under control",
+      "audioSrc": "audio/instant/syn-0356-instant.m4a"
+    },
+    {
+      "key": "under construction",
+      "text": "under construction",
+      "audioSrc": "audio/instant/syn-0357-instant.m4a"
+    },
+    {
+      "key": "under review",
+      "text": "under review",
+      "audioSrc": "audio/instant/syn-0358-instant.m4a"
+    },
+    {
+      "key": "scorned",
+      "text": "scorned",
+      "audioSrc": "audio/instant/syn-0359-instant.m4a"
+    },
+    {
+      "key": "curiosity",
+      "text": "curiosity",
+      "audioSrc": "audio/instant/syn-0360-instant.m4a"
+    },
+    {
+      "key": "cooperation",
+      "text": "cooperation",
+      "audioSrc": "audio/instant/syn-0361-instant.m4a"
+    },
+    {
+      "key": "confirmation",
+      "text": "confirmation",
+      "audioSrc": "audio/instant/syn-0362-instant.m4a"
+    },
+    {
+      "key": "prejudices",
+      "text": "prejudices",
+      "audioSrc": "audio/instant/syn-0363-instant.m4a"
+    },
+    {
+      "key": "biases",
+      "text": "biases",
+      "audioSrc": "audio/instant/syn-0364-instant.m4a"
+    },
+    {
+      "key": "bases",
+      "text": "bases",
+      "audioSrc": "audio/instant/syn-0365-instant.m4a"
+    },
+    {
+      "key": "buses",
+      "text": "buses",
+      "audioSrc": "audio/instant/syn-0366-instant.m4a"
+    },
+    {
+      "key": "bonuses",
+      "text": "bonuses",
+      "audioSrc": "audio/instant/syn-0367-instant.m4a"
+    },
+    {
+      "key": "makes fun of it",
+      "text": "makes fun of it",
+      "audioSrc": "audio/instant/syn-0368-instant.m4a"
+    },
+    {
+      "key": "mock it",
+      "text": "mock it",
+      "audioSrc": "audio/instant/syn-0369-instant.m4a"
+    },
+    {
+      "key": "mark it",
+      "text": "mark it",
+      "audioSrc": "audio/instant/syn-0370-instant.m4a"
+    },
+    {
+      "key": "mend it",
+      "text": "mend it",
+      "audioSrc": "audio/instant/syn-0371-instant.m4a"
+    },
+    {
+      "key": "mask it",
+      "text": "mask it",
+      "audioSrc": "audio/instant/syn-0372-instant.m4a"
+    },
+    {
+      "key": "opposition",
+      "text": "opposition",
+      "audioSrc": "audio/instant/syn-0373-instant.m4a"
+    },
+    {
+      "key": "resistance",
+      "text": "resistance",
+      "audioSrc": "audio/instant/syn-0374-instant.m4a"
+    },
+    {
+      "key": "residence",
+      "text": "residence",
+      "audioSrc": "audio/instant/syn-0375-instant.m4a"
+    },
+    {
+      "key": "resilience",
+      "text": "resilience",
+      "audioSrc": "audio/instant/syn-0376-instant.m4a"
+    },
+    {
+      "key": "resemblance",
+      "text": "resemblance",
+      "audioSrc": "audio/instant/syn-0377-instant.m4a"
+    },
+    {
+      "key": "favorable",
+      "text": "favorable",
+      "audioSrc": "audio/instant/syn-0378-instant.m4a"
+    },
+    {
+      "key": "received acclaim",
+      "text": "received acclaim",
+      "audioSrc": "audio/instant/syn-0379-instant.m4a"
+    },
+    {
+      "key": "incurred criticism",
+      "text": "incurred criticism",
+      "audioSrc": "audio/instant/syn-0380-instant.m4a"
+    },
+    {
+      "key": "raised suspicion",
+      "text": "raised suspicion",
+      "audioSrc": "audio/instant/syn-0381-instant.m4a"
+    },
+    {
+      "key": "aroused curiosity",
+      "text": "aroused curiosity",
+      "audioSrc": "audio/instant/syn-0382-instant.m4a"
+    },
+    {
+      "key": "passionate about",
+      "text": "passionate about",
+      "audioSrc": "audio/instant/syn-0383-instant.m4a"
+    },
+    {
+      "key": "enthusiastic about",
+      "text": "enthusiastic about",
+      "audioSrc": "audio/instant/syn-0384-instant.m4a"
+    },
+    {
+      "key": "anxious about",
+      "text": "anxious about",
+      "audioSrc": "audio/instant/syn-0385-instant.m4a"
+    },
+    {
+      "key": "uncertain about",
+      "text": "uncertain about",
+      "audioSrc": "audio/instant/syn-0386-instant.m4a"
+    },
+    {
+      "key": "indifferent about",
+      "text": "indifferent about",
+      "audioSrc": "audio/instant/syn-0387-instant.m4a"
+    },
+    {
+      "key": "cheerleaders",
+      "text": "cheerleaders",
+      "audioSrc": "audio/instant/syn-0388-instant.m4a"
+    },
+    {
+      "key": "supporters",
+      "text": "supporters",
+      "audioSrc": "audio/instant/syn-0389-instant.m4a"
+    },
+    {
+      "key": "supervisors",
+      "text": "supervisors",
+      "audioSrc": "audio/instant/syn-0390-instant.m4a"
+    },
+    {
+      "key": "suppliers",
+      "text": "suppliers",
+      "audioSrc": "audio/instant/syn-0391-instant.m4a"
+    },
+    {
+      "key": "spectators",
+      "text": "spectators",
+      "audioSrc": "audio/instant/syn-0392-instant.m4a"
+    },
+    {
+      "key": "buy into it",
+      "text": "buy into it",
+      "audioSrc": "audio/instant/syn-0393-instant.m4a"
+    },
+    {
+      "key": "accept it",
+      "text": "accept it",
+      "audioSrc": "audio/instant/syn-0394-instant.m4a"
+    },
+    {
+      "key": "except it",
+      "text": "except it",
+      "audioSrc": "audio/instant/syn-0395-instant.m4a"
+    },
+    {
+      "key": "inspect it",
+      "text": "inspect it",
+      "audioSrc": "audio/instant/syn-0396-instant.m4a"
+    },
+    {
+      "key": "expect it",
+      "text": "expect it",
+      "audioSrc": "audio/instant/syn-0397-instant.m4a"
+    },
+    {
+      "key": "damaging",
+      "text": "damaging",
+      "audioSrc": "audio/instant/syn-0398-instant.m4a"
+    },
+    {
+      "key": "negative effects",
+      "text": "negative effects",
+      "audioSrc": "audio/instant/syn-0399-instant.m4a"
+    },
+    {
+      "key": "positive effects",
+      "text": "positive effects",
+      "audioSrc": "audio/instant/syn-0400-instant.m4a"
+    },
+    {
+      "key": "financial records",
+      "text": "financial records",
+      "audioSrc": "audio/instant/syn-0401-instant.m4a"
+    },
+    {
+      "key": "neutral descriptions",
+      "text": "neutral descriptions",
+      "audioSrc": "audio/instant/syn-0402-instant.m4a"
+    },
+    {
+      "key": "impinging on",
+      "text": "impinging on",
+      "audioSrc": "audio/instant/syn-0403-instant.m4a"
+    },
+    {
+      "key": "doing harm to",
+      "text": "doing harm to",
+      "audioSrc": "audio/instant/syn-0404-instant.m4a"
+    },
+    {
+      "key": "doing justice to",
+      "text": "doing justice to",
+      "audioSrc": "audio/instant/syn-0405-instant.m4a"
+    },
+    {
+      "key": "giving credit to",
+      "text": "giving credit to",
+      "audioSrc": "audio/instant/syn-0406-instant.m4a"
+    },
+    {
+      "key": "drawing attention to",
+      "text": "drawing attention to",
+      "audioSrc": "audio/instant/syn-0407-instant.m4a"
+    },
+    {
+      "key": "create difficulties for businesses",
+      "text": "create difficulties for businesses",
+      "audioSrc": "audio/instant/syn-0408-instant.m4a"
+    },
+    {
+      "key": "hinder business",
+      "text": "hinder business",
+      "audioSrc": "audio/instant/syn-0409-instant.m4a"
+    },
+    {
+      "key": "handle business",
+      "text": "handle business",
+      "audioSrc": "audio/instant/syn-0410-instant.m4a"
+    },
+    {
+      "key": "fund business",
+      "text": "fund business",
+      "audioSrc": "audio/instant/syn-0411-instant.m4a"
+    },
+    {
+      "key": "register business",
+      "text": "register business",
+      "audioSrc": "audio/instant/syn-0412-instant.m4a"
+    },
+    {
+      "key": "stops us",
+      "text": "stops us",
+      "audioSrc": "audio/instant/syn-0413-instant.m4a"
+    },
+    {
+      "key": "prevent us",
+      "text": "prevent us",
+      "audioSrc": "audio/instant/syn-0414-instant.m4a"
+    },
+    {
+      "key": "present us",
+      "text": "present us",
+      "audioSrc": "audio/instant/syn-0415-instant.m4a"
+    },
+    {
+      "key": "permit us",
+      "text": "permit us",
+      "audioSrc": "audio/instant/syn-0416-instant.m4a"
+    },
+    {
+      "key": "persuade us",
+      "text": "persuade us",
+      "audioSrc": "audio/instant/syn-0417-instant.m4a"
+    },
+    {
+      "key": "impair",
+      "text": "impair",
+      "audioSrc": "audio/instant/syn-0418-instant.m4a"
+    },
+    {
+      "key": "undermine",
+      "text": "undermine",
+      "audioSrc": "audio/instant/syn-0419-instant.m4a"
+    },
+    {
+      "key": "underline",
+      "text": "underline",
+      "audioSrc": "audio/instant/syn-0420-instant.m4a"
+    },
+    {
+      "key": "undertake",
+      "text": "undertake",
+      "audioSrc": "audio/instant/syn-0421-instant.m4a"
+    },
+    {
+      "key": "understand",
+      "text": "understand",
+      "audioSrc": "audio/instant/syn-0422-instant.m4a"
+    },
+    {
+      "key": "harmful",
+      "text": "harmful",
+      "audioSrc": "audio/instant/syn-0423-instant.m4a"
+    },
+    {
+      "key": "harmless",
+      "text": "harmless",
+      "audioSrc": "audio/instant/syn-0424-instant.m4a"
+    },
+    {
+      "key": "helpful",
+      "text": "helpful",
+      "audioSrc": "audio/instant/syn-0425-instant.m4a"
+    },
+    {
+      "key": "hopeful",
+      "text": "hopeful",
+      "audioSrc": "audio/instant/syn-0426-instant.m4a"
+    },
+    {
+      "key": "undercut",
+      "text": "undercut",
+      "audioSrc": "audio/instant/syn-0427-instant.m4a"
+    },
+    {
+      "key": "spoil",
+      "text": "spoil",
+      "audioSrc": "audio/instant/syn-0428-instant.m4a"
+    },
+    {
+      "key": "split",
+      "text": "split",
+      "audioSrc": "audio/instant/syn-0429-instant.m4a"
+    },
+    {
+      "key": "spill",
+      "text": "spill",
+      "audioSrc": "audio/instant/syn-0430-instant.m4a"
+    },
+    {
+      "key": "strengthen",
+      "text": "strengthen",
+      "audioSrc": "audio/instant/syn-0431-instant.m4a"
+    },
+    {
+      "key": "made skyscrapers-full of money",
+      "text": "made skyscrapers-full of money",
+      "audioSrc": "audio/instant/syn-0432-instant.m4a"
+    },
+    {
+      "key": "financial rewards",
+      "text": "financial rewards",
+      "audioSrc": "audio/instant/syn-0433-instant.m4a"
+    },
+    {
+      "key": "financial losses",
+      "text": "financial losses",
+      "audioSrc": "audio/instant/syn-0434-instant.m4a"
+    },
+    {
+      "key": "financial regulations",
+      "text": "financial regulations",
+      "audioSrc": "audio/instant/syn-0435-instant.m4a"
+    },
+    {
+      "key": "lucrative",
+      "text": "lucrative",
+      "audioSrc": "audio/instant/syn-0436-instant.m4a"
+    },
+    {
+      "key": "handsome",
+      "text": "handsome",
+      "audioSrc": "audio/instant/syn-0437-instant.m4a"
+    },
+    {
+      "key": "handy",
+      "text": "handy",
+      "audioSrc": "audio/instant/syn-0438-instant.m4a"
+    },
+    {
+      "key": "handmade",
+      "text": "handmade",
+      "audioSrc": "audio/instant/syn-0439-instant.m4a"
+    },
+    {
+      "key": "handwritten",
+      "text": "handwritten",
+      "audioSrc": "audio/instant/syn-0440-instant.m4a"
+    },
+    {
+      "key": "expensive",
+      "text": "expensive",
+      "audioSrc": "audio/instant/syn-0441-instant.m4a"
+    },
+    {
+      "key": "high cost",
+      "text": "high cost",
+      "audioSrc": "audio/instant/syn-0442-instant.m4a"
+    },
+    {
+      "key": "high speed",
+      "text": "high speed",
+      "audioSrc": "audio/instant/syn-0443-instant.m4a"
+    },
+    {
+      "key": "high quality",
+      "text": "high quality",
+      "audioSrc": "audio/instant/syn-0444-instant.m4a"
+    },
+    {
+      "key": "high demand",
+      "text": "high demand",
+      "audioSrc": "audio/instant/syn-0445-instant.m4a"
+    },
+    {
+      "key": "state funds",
+      "text": "state funds",
+      "audioSrc": "audio/instant/syn-0446-instant.m4a"
+    },
+    {
+      "key": "financial support",
+      "text": "financial support",
+      "audioSrc": "audio/instant/syn-0447-instant.m4a"
+    },
+    {
+      "key": "financial reporting",
+      "text": "financial reporting",
+      "audioSrc": "audio/instant/syn-0448-instant.m4a"
+    },
+    {
+      "key": "financial penalties",
+      "text": "financial penalties",
+      "audioSrc": "audio/instant/syn-0449-instant.m4a"
+    },
+    {
+      "key": "peer review also for free",
+      "text": "peer review also for free",
+      "audioSrc": "audio/instant/syn-0450-instant.m4a"
+    },
+    {
+      "key": "costs nothing",
+      "text": "costs nothing",
+      "audioSrc": "audio/instant/syn-0451-instant.m4a"
+    },
+    {
+      "key": "costs more",
+      "text": "costs more",
+      "audioSrc": "audio/instant/syn-0452-instant.m4a"
+    },
+    {
+      "key": "pays interest",
+      "text": "pays interest",
+      "audioSrc": "audio/instant/syn-0453-instant.m4a"
+    },
+    {
+      "key": "earns profits",
+      "text": "earns profits",
+      "audioSrc": "audio/instant/syn-0454-instant.m4a"
+    },
+    {
+      "key": "make a profit",
+      "text": "make a profit",
+      "audioSrc": "audio/instant/syn-0455-instant.m4a"
+    },
+    {
+      "key": "make money",
+      "text": "make money",
+      "audioSrc": "audio/instant/syn-0456-instant.m4a"
+    },
+    {
+      "key": "spend money",
+      "text": "spend money",
+      "audioSrc": "audio/instant/syn-0457-instant.m4a"
+    },
+    {
+      "key": "borrow money",
+      "text": "borrow money",
+      "audioSrc": "audio/instant/syn-0458-instant.m4a"
+    },
+    {
+      "key": "print money",
+      "text": "print money",
+      "audioSrc": "audio/instant/syn-0459-instant.m4a"
+    },
+    {
+      "key": "level",
+      "text": "level",
+      "audioSrc": "audio/instant/syn-0460-instant.m4a"
+    },
+    {
+      "key": "leave",
+      "text": "leave",
+      "audioSrc": "audio/instant/syn-0461-instant.m4a"
+    },
+    {
+      "key": "refund",
+      "text": "refund",
+      "audioSrc": "audio/instant/syn-0462-instant.m4a"
+    },
+    {
+      "key": "purchase",
+      "text": "purchase",
+      "audioSrc": "audio/instant/syn-0463-instant.m4a"
+    },
+    {
+      "key": "lend money",
+      "text": "lend money",
+      "audioSrc": "audio/instant/syn-0464-instant.m4a"
+    },
+    {
+      "key": "save money",
+      "text": "save money",
+      "audioSrc": "audio/instant/syn-0465-instant.m4a"
+    },
+    {
+      "key": "earn money",
+      "text": "earn money",
+      "audioSrc": "audio/instant/syn-0466-instant.m4a"
+    },
+    {
+      "key": "public grants",
+      "text": "public grants",
+      "audioSrc": "audio/instant/syn-0467-instant.m4a"
+    },
+    {
+      "key": "funding",
+      "text": "funding",
+      "audioSrc": "audio/instant/syn-0468-instant.m4a"
+    },
+    {
+      "key": "founding",
+      "text": "founding",
+      "audioSrc": "audio/instant/syn-0469-instant.m4a"
+    },
+    {
+      "key": "finding",
+      "text": "finding",
+      "audioSrc": "audio/instant/syn-0470-instant.m4a"
+    },
+    {
+      "key": "farming",
+      "text": "farming",
+      "audioSrc": "audio/instant/syn-0471-instant.m4a"
+    },
+    {
+      "key": "making money",
+      "text": "making money",
+      "audioSrc": "audio/instant/syn-0472-instant.m4a"
+    },
+    {
+      "key": "warnings",
+      "text": "warnings",
+      "audioSrc": "audio/instant/syn-0473-instant.m4a"
+    },
+    {
+      "key": "yearnings",
+      "text": "yearnings",
+      "audioSrc": "audio/instant/syn-0474-instant.m4a"
+    },
+    {
+      "key": "leanings",
+      "text": "leanings",
+      "audioSrc": "audio/instant/syn-0475-instant.m4a"
+    },
+    {
+      "key": "expenses",
+      "text": "expenses",
+      "audioSrc": "audio/instant/syn-0476-instant.m4a"
+    },
+    {
+      "key": "spent",
+      "text": "spent",
+      "audioSrc": "audio/instant/syn-0477-instant.m4a"
+    },
+    {
+      "key": "consumed",
+      "text": "consumed",
+      "audioSrc": "audio/instant/syn-0478-instant.m4a"
+    },
+    {
+      "key": "conserved",
+      "text": "conserved",
+      "audioSrc": "audio/instant/syn-0479-instant.m4a"
+    },
+    {
+      "key": "consulted",
+      "text": "consulted",
+      "audioSrc": "audio/instant/syn-0480-instant.m4a"
+    },
+    {
+      "key": "constructed",
+      "text": "constructed",
+      "audioSrc": "audio/instant/syn-0481-instant.m4a"
+    },
+    {
+      "key": "overall expenses",
+      "text": "overall expenses",
+      "audioSrc": "audio/instant/syn-0482-instant.m4a"
+    },
+    {
+      "key": "spending",
+      "text": "spending",
+      "audioSrc": "audio/instant/syn-0483-instant.m4a"
+    },
+    {
+      "key": "saving",
+      "text": "saving",
+      "audioSrc": "audio/instant/syn-0484-instant.m4a"
+    },
+    {
+      "key": "lending",
+      "text": "lending",
+      "audioSrc": "audio/instant/syn-0485-instant.m4a"
+    },
+    {
+      "key": "earning",
+      "text": "earning",
+      "audioSrc": "audio/instant/syn-0486-instant.m4a"
+    },
+    {
+      "key": "problem with",
+      "text": "problem with",
+      "audioSrc": "audio/instant/syn-0487-instant.m4a"
+    },
+    {
+      "key": "fatal flaw",
+      "text": "fatal flaw",
+      "audioSrc": "audio/instant/syn-0488-instant.m4a"
+    },
+    {
+      "key": "minor detail",
+      "text": "minor detail",
+      "audioSrc": "audio/instant/syn-0489-instant.m4a"
+    },
+    {
+      "key": "formal rule",
+      "text": "formal rule",
+      "audioSrc": "audio/instant/syn-0490-instant.m4a"
+    },
+    {
+      "key": "final goal",
+      "text": "final goal",
+      "audioSrc": "audio/instant/syn-0491-instant.m4a"
+    },
+    {
+      "key": "questions",
+      "text": "questions",
+      "audioSrc": "audio/instant/syn-0492-instant.m4a"
+    },
+    {
+      "key": "concerns",
+      "text": "concerns",
+      "audioSrc": "audio/instant/syn-0493-instant.m4a"
+    },
+    {
+      "key": "concerts",
+      "text": "concerts",
+      "audioSrc": "audio/instant/syn-0494-instant.m4a"
+    },
+    {
+      "key": "contracts",
+      "text": "contracts",
+      "audioSrc": "audio/instant/syn-0495-instant.m4a"
+    },
+    {
+      "key": "concepts",
+      "text": "concepts",
+      "audioSrc": "audio/instant/syn-0496-instant.m4a"
+    },
+    {
+      "key": "worried",
+      "text": "worried",
+      "audioSrc": "audio/instant/syn-0497-instant.m4a"
+    },
+    {
+      "key": "hurried",
+      "text": "hurried",
+      "audioSrc": "audio/instant/syn-0498-instant.m4a"
+    },
+    {
+      "key": "married",
+      "text": "married",
+      "audioSrc": "audio/instant/syn-0499-instant.m4a"
+    },
+    {
+      "key": "varied",
+      "text": "varied",
+      "audioSrc": "audio/instant/syn-0500-instant.m4a"
+    },
+    {
+      "key": "difficulties",
+      "text": "difficulties",
+      "audioSrc": "audio/instant/syn-0501-instant.m4a"
+    },
+    {
+      "key": "headaches",
+      "text": "headaches",
+      "audioSrc": "audio/instant/syn-0502-instant.m4a"
+    },
+    {
+      "key": "headlines",
+      "text": "headlines",
+      "audioSrc": "audio/instant/syn-0503-instant.m4a"
+    },
+    {
+      "key": "headquarters",
+      "text": "headquarters",
+      "audioSrc": "audio/instant/syn-0504-instant.m4a"
+    },
+    {
+      "key": "headphones",
+      "text": "headphones",
+      "audioSrc": "audio/instant/syn-0505-instant.m4a"
+    },
+    {
+      "key": "harder",
+      "text": "harder",
+      "audioSrc": "audio/instant/syn-0506-instant.m4a"
+    },
+    {
+      "key": "challenging",
+      "text": "challenging",
+      "audioSrc": "audio/instant/syn-0507-instant.m4a"
+    },
+    {
+      "key": "charging",
+      "text": "charging",
+      "audioSrc": "audio/instant/syn-0508-instant.m4a"
+    },
+    {
+      "key": "charming",
+      "text": "charming",
+      "audioSrc": "audio/instant/syn-0509-instant.m4a"
+    },
+    {
+      "key": "their own doom",
+      "text": "their own doom",
+      "audioSrc": "audio/instant/syn-0510-instant.m4a"
+    },
+    {
+      "key": "desperate situation",
+      "text": "desperate situation",
+      "audioSrc": "audio/instant/syn-0511-instant.m4a"
+    },
+    {
+      "key": "comfortable position",
+      "text": "comfortable position",
+      "audioSrc": "audio/instant/syn-0512-instant.m4a"
+    },
+    {
+      "key": "prosperous future",
+      "text": "prosperous future",
+      "audioSrc": "audio/instant/syn-0513-instant.m4a"
+    },
+    {
+      "key": "ordinary routine",
+      "text": "ordinary routine",
+      "audioSrc": "audio/instant/syn-0514-instant.m4a"
+    },
+    {
+      "key": "problems",
+      "text": "problems",
+      "audioSrc": "audio/instant/syn-0515-instant.m4a"
+    },
+    {
+      "key": "programs",
+      "text": "programs",
+      "audioSrc": "audio/instant/syn-0516-instant.m4a"
+    },
+    {
+      "key": "products",
+      "text": "products",
+      "audioSrc": "audio/instant/syn-0517-instant.m4a"
+    },
+    {
+      "key": "proverbs",
+      "text": "proverbs",
+      "audioSrc": "audio/instant/syn-0518-instant.m4a"
+    },
+    {
+      "key": "economic train wreck",
+      "text": "economic train wreck",
+      "audioSrc": "audio/instant/syn-0519-instant.m4a"
+    },
+    {
+      "key": "tough economic situation",
+      "text": "tough economic situation",
+      "audioSrc": "audio/instant/syn-0520-instant.m4a"
+    },
+    {
+      "key": "rapid economic expansion",
+      "text": "rapid economic expansion",
+      "audioSrc": "audio/instant/syn-0521-instant.m4a"
+    },
+    {
+      "key": "fair economic competition",
+      "text": "fair economic competition",
+      "audioSrc": "audio/instant/syn-0522-instant.m4a"
+    },
+    {
+      "key": "routine economic reporting",
+      "text": "routine economic reporting",
+      "audioSrc": "audio/instant/syn-0523-instant.m4a"
+    },
+    {
+      "key": "challenges",
+      "text": "challenges",
+      "audioSrc": "audio/instant/syn-0524-instant.m4a"
+    },
+    {
+      "key": "tough task",
+      "text": "tough task",
+      "audioSrc": "audio/instant/syn-0525-instant.m4a"
+    },
+    {
+      "key": "routine report",
+      "text": "routine report",
+      "audioSrc": "audio/instant/syn-0526-instant.m4a"
+    },
+    {
+      "key": "pleasant surprise",
+      "text": "pleasant surprise",
+      "audioSrc": "audio/instant/syn-0527-instant.m4a"
+    },
+    {
+      "key": "formal invitation",
+      "text": "formal invitation",
+      "audioSrc": "audio/instant/syn-0528-instant.m4a"
+    },
+    {
+      "key": "fails to adequately probe",
+      "text": "fails to adequately probe",
+      "audioSrc": "audio/instant/syn-0529-instant.m4a"
+    },
+    {
+      "key": "not enough exploration",
+      "text": "not enough exploration",
+      "audioSrc": "audio/instant/syn-0530-instant.m4a"
+    },
+    {
+      "key": "enough exploration",
+      "text": "enough exploration",
+      "audioSrc": "audio/instant/syn-0531-instant.m4a"
+    },
+    {
+      "key": "too much exploration",
+      "text": "too much exploration",
+      "audioSrc": "audio/instant/syn-0532-instant.m4a"
+    },
+    {
+      "key": "unrelated exploration",
+      "text": "unrelated exploration",
+      "audioSrc": "audio/instant/syn-0533-instant.m4a"
+    },
+    {
+      "key": "took far too little account of",
+      "text": "took far too little account of",
+      "audioSrc": "audio/instant/syn-0534-instant.m4a"
+    },
+    {
+      "key": "failed to pay due attention to",
+      "text": "failed to pay due attention to",
+      "audioSrc": "audio/instant/syn-0535-instant.m4a"
+    },
+    {
+      "key": "gave too much attention to",
+      "text": "gave too much attention to",
+      "audioSrc": "audio/instant/syn-0536-instant.m4a"
+    },
+    {
+      "key": "refused to make reference to",
+      "text": "refused to make reference to",
+      "audioSrc": "audio/instant/syn-0537-instant.m4a"
+    },
+    {
+      "key": "managed to give support to",
+      "text": "managed to give support to",
+      "audioSrc": "audio/instant/syn-0538-instant.m4a"
+    },
+    {
+      "key": "does little to help",
+      "text": "does little to help",
+      "audioSrc": "audio/instant/syn-0539-instant.m4a"
+    },
+    {
+      "key": "help little",
+      "text": "help little",
+      "audioSrc": "audio/instant/syn-0540-instant.m4a"
+    },
+    {
+      "key": "help greatly",
+      "text": "help greatly",
+      "audioSrc": "audio/instant/syn-0541-instant.m4a"
+    },
+    {
+      "key": "cost little",
+      "text": "cost little",
+      "audioSrc": "audio/instant/syn-0542-instant.m4a"
+    },
+    {
+      "key": "change often",
+      "text": "change often",
+      "audioSrc": "audio/instant/syn-0543-instant.m4a"
+    },
+    {
+      "key": "under-performing",
+      "text": "under-performing",
+      "audioSrc": "audio/instant/syn-0544-instant.m4a"
+    },
+    {
+      "key": "poorly performing",
+      "text": "poorly performing",
+      "audioSrc": "audio/instant/syn-0545-instant.m4a"
+    },
+    {
+      "key": "high-performing",
+      "text": "high-performing",
+      "audioSrc": "audio/instant/syn-0546-instant.m4a"
+    },
+    {
+      "key": "carefully planned",
+      "text": "carefully planned",
+      "audioSrc": "audio/instant/syn-0547-instant.m4a"
+    },
+    {
+      "key": "recently formed",
+      "text": "recently formed",
+      "audioSrc": "audio/instant/syn-0548-instant.m4a"
+    },
+    {
+      "key": "can't make it academically",
+      "text": "can't make it academically",
+      "audioSrc": "audio/instant/syn-0549-instant.m4a"
+    },
+    {
+      "key": "are not academically successful",
+      "text": "are not academically successful",
+      "audioSrc": "audio/instant/syn-0550-instant.m4a"
+    },
+    {
+      "key": "are exceptionally successful",
+      "text": "are exceptionally successful",
+      "audioSrc": "audio/instant/syn-0551-instant.m4a"
+    },
+    {
+      "key": "are financially independent",
+      "text": "are financially independent",
+      "audioSrc": "audio/instant/syn-0552-instant.m4a"
+    },
+    {
+      "key": "are professionally employed",
+      "text": "are professionally employed",
+      "audioSrc": "audio/instant/syn-0553-instant.m4a"
+    },
+    {
+      "key": "very slow compared to",
+      "text": "very slow compared to",
+      "audioSrc": "audio/instant/syn-0554-instant.m4a"
+    },
+    {
+      "key": "cannot keep pace with",
+      "text": "cannot keep pace with",
+      "audioSrc": "audio/instant/syn-0555-instant.m4a"
+    },
+    {
+      "key": "can easily exceed",
+      "text": "can easily exceed",
+      "audioSrc": "audio/instant/syn-0556-instant.m4a"
+    },
+    {
+      "key": "can directly measure",
+      "text": "can directly measure",
+      "audioSrc": "audio/instant/syn-0557-instant.m4a"
+    },
+    {
+      "key": "can freely choose",
+      "text": "can freely choose",
+      "audioSrc": "audio/instant/syn-0558-instant.m4a"
+    },
+    {
+      "key": "shortages",
+      "text": "shortages",
+      "audioSrc": "audio/instant/syn-0559-instant.m4a"
+    },
+    {
+      "key": "lack",
+      "text": "lack",
+      "audioSrc": "audio/instant/syn-0560-instant.m4a"
+    },
+    {
+      "key": "luck",
+      "text": "luck",
+      "audioSrc": "audio/instant/syn-0561-instant.m4a"
+    },
+    {
+      "key": "lock",
+      "text": "lock",
+      "audioSrc": "audio/instant/syn-0562-instant.m4a"
+    },
+    {
+      "key": "surplus",
+      "text": "surplus",
+      "audioSrc": "audio/instant/syn-0563-instant.m4a"
+    },
+    {
+      "key": "unconsciously",
+      "text": "unconsciously",
+      "audioSrc": "audio/instant/syn-0564-instant.m4a"
+    },
+    {
+      "key": "without our realizing it",
+      "text": "without our realizing it",
+      "audioSrc": "audio/instant/syn-0565-instant.m4a"
+    },
+    {
+      "key": "with our full awareness",
+      "text": "with our full awareness",
+      "audioSrc": "audio/instant/syn-0566-instant.m4a"
+    },
+    {
+      "key": "with our prior permission",
+      "text": "with our prior permission",
+      "audioSrc": "audio/instant/syn-0567-instant.m4a"
+    },
+    {
+      "key": "without our physical presence",
+      "text": "without our physical presence",
+      "audioSrc": "audio/instant/syn-0568-instant.m4a"
+    },
+    {
+      "key": "unconditional payments",
+      "text": "unconditional payments",
+      "audioSrc": "audio/instant/syn-0569-instant.m4a"
+    },
+    {
+      "key": "should not be made conditional",
+      "text": "should not be made conditional",
+      "audioSrc": "audio/instant/syn-0570-instant.m4a"
+    },
+    {
+      "key": "should be made conditional",
+      "text": "should be made conditional",
+      "audioSrc": "audio/instant/syn-0571-instant.m4a"
+    },
+    {
+      "key": "should be made public",
+      "text": "should be made public",
+      "audioSrc": "audio/instant/syn-0572-instant.m4a"
+    },
+    {
+      "key": "should not be made regularly",
+      "text": "should not be made regularly",
+      "audioSrc": "audio/instant/syn-0573-instant.m4a"
+    },
+    {
+      "key": "denies management the flexibility",
+      "text": "denies management the flexibility",
+      "audioSrc": "audio/instant/syn-0574-instant.m4a"
+    },
+    {
+      "key": "rigid management",
+      "text": "rigid management",
+      "audioSrc": "audio/instant/syn-0575-instant.m4a"
+    },
+    {
+      "key": "flexible management",
+      "text": "flexible management",
+      "audioSrc": "audio/instant/syn-0576-instant.m4a"
+    },
+    {
+      "key": "financial management",
+      "text": "financial management",
+      "audioSrc": "audio/instant/syn-0577-instant.m4a"
+    },
+    {
+      "key": "temporary management",
+      "text": "temporary management",
+      "audioSrc": "audio/instant/syn-0578-instant.m4a"
+    },
+    {
+      "key": "without permission",
+      "text": "without permission",
+      "audioSrc": "audio/instant/syn-0579-instant.m4a"
+    },
+    {
+      "key": "unauthorized",
+      "text": "unauthorized",
+      "audioSrc": "audio/instant/syn-0580-instant.m4a"
+    },
+    {
+      "key": "unanimous",
+      "text": "unanimous",
+      "audioSrc": "audio/instant/syn-0581-instant.m4a"
+    },
+    {
+      "key": "unaffected",
+      "text": "unaffected",
+      "audioSrc": "audio/instant/syn-0582-instant.m4a"
+    },
+    {
+      "key": "unaccompanied",
+      "text": "unaccompanied",
+      "audioSrc": "audio/instant/syn-0583-instant.m4a"
+    },
+    {
+      "key": "fair play",
+      "text": "fair play",
+      "audioSrc": "audio/instant/syn-0584-instant.m4a"
+    },
+    {
+      "key": "free play",
+      "text": "free play",
+      "audioSrc": "audio/instant/syn-0585-instant.m4a"
+    },
+    {
+      "key": "fair price",
+      "text": "fair price",
+      "audioSrc": "audio/instant/syn-0586-instant.m4a"
+    },
+    {
+      "key": "fair weather",
+      "text": "fair weather",
+      "audioSrc": "audio/instant/syn-0587-instant.m4a"
+    },
+    {
+      "key": "fair market",
+      "text": "fair market",
+      "audioSrc": "audio/instant/syn-0588-instant.m4a"
+    },
+    {
+      "key": "free parking",
+      "text": "free parking",
+      "audioSrc": "audio/instant/syn-0589-instant.m4a"
+    },
+    {
+      "key": "foreign market",
+      "text": "foreign market",
+      "audioSrc": "audio/instant/syn-0590-instant.m4a"
+    },
+    {
+      "key": "fixed budget",
+      "text": "fixed budget",
+      "audioSrc": "audio/instant/syn-0591-instant.m4a"
+    },
+    {
+      "key": "evenly",
+      "text": "evenly",
+      "audioSrc": "audio/instant/syn-0592-instant.m4a"
+    },
+    {
+      "key": "equally",
+      "text": "equally",
+      "audioSrc": "audio/instant/syn-0593-instant.m4a"
+    },
+    {
+      "key": "eagerly",
+      "text": "eagerly",
+      "audioSrc": "audio/instant/syn-0594-instant.m4a"
+    },
+    {
+      "key": "easily",
+      "text": "easily",
+      "audioSrc": "audio/instant/syn-0595-instant.m4a"
+    },
+    {
+      "key": "exactly",
+      "text": "exactly",
+      "audioSrc": "audio/instant/syn-0596-instant.m4a"
+    },
+    {
+      "key": "fair wages",
+      "text": "fair wages",
+      "audioSrc": "audio/instant/syn-0597-instant.m4a"
+    },
+    {
+      "key": "income fairness",
+      "text": "income fairness",
+      "audioSrc": "audio/instant/syn-0598-instant.m4a"
+    },
+    {
+      "key": "income growth",
+      "text": "income growth",
+      "audioSrc": "audio/instant/syn-0599-instant.m4a"
+    },
+    {
+      "key": "income reporting",
+      "text": "income reporting",
+      "audioSrc": "audio/instant/syn-0600-instant.m4a"
+    },
+    {
+      "key": "income taxation",
+      "text": "income taxation",
+      "audioSrc": "audio/instant/syn-0601-instant.m4a"
+    },
+    {
+      "key": "stand down",
+      "text": "stand down",
+      "audioSrc": "audio/instant/syn-0602-instant.m4a"
+    },
+    {
+      "key": "ended his reign",
+      "text": "ended his reign",
+      "audioSrc": "audio/instant/syn-0603-instant.m4a"
+    },
+    {
+      "key": "extended his reign",
+      "text": "extended his reign",
+      "audioSrc": "audio/instant/syn-0604-instant.m4a"
+    },
+    {
+      "key": "defended his reign",
+      "text": "defended his reign",
+      "audioSrc": "audio/instant/syn-0605-instant.m4a"
+    },
+    {
+      "key": "recorded his reign",
+      "text": "recorded his reign",
+      "audioSrc": "audio/instant/syn-0606-instant.m4a"
+    },
+    {
+      "key": "overruled",
+      "text": "overruled",
+      "audioSrc": "audio/instant/syn-0607-instant.m4a"
+    },
+    {
+      "key": "overturned",
+      "text": "overturned",
+      "audioSrc": "audio/instant/syn-0608-instant.m4a"
+    },
+    {
+      "key": "overlooked",
+      "text": "overlooked",
+      "audioSrc": "audio/instant/syn-0609-instant.m4a"
+    },
+    {
+      "key": "overestimated",
+      "text": "overestimated",
+      "audioSrc": "audio/instant/syn-0610-instant.m4a"
+    },
+    {
+      "key": "overcrowded",
+      "text": "overcrowded",
+      "audioSrc": "audio/instant/syn-0611-instant.m4a"
+    },
+    {
+      "key": "putting an end to",
+      "text": "putting an end to",
+      "audioSrc": "audio/instant/syn-0612-instant.m4a"
+    },
+    {
+      "key": "illuminate",
+      "text": "illuminate",
+      "audioSrc": "audio/instant/syn-0613-instant.m4a"
+    },
+    {
+      "key": "estimate",
+      "text": "estimate",
+      "audioSrc": "audio/instant/syn-0614-instant.m4a"
+    },
+    {
+      "key": "imitate",
+      "text": "imitate",
+      "audioSrc": "audio/instant/syn-0615-instant.m4a"
+    },
+    {
+      "key": "available everywhere",
+      "text": "available everywhere",
+      "audioSrc": "audio/instant/syn-0616-instant.m4a"
+    },
+    {
+      "key": "easily accessible",
+      "text": "easily accessible",
+      "audioSrc": "audio/instant/syn-0617-instant.m4a"
+    },
+    {
+      "key": "easily mistaken",
+      "text": "easily mistaken",
+      "audioSrc": "audio/instant/syn-0618-instant.m4a"
+    },
+    {
+      "key": "widely criticized",
+      "text": "widely criticized",
+      "audioSrc": "audio/instant/syn-0619-instant.m4a"
+    },
+    {
+      "key": "carefully recorded",
+      "text": "carefully recorded",
+      "audioSrc": "audio/instant/syn-0620-instant.m4a"
+    },
+    {
+      "key": "obtain",
+      "text": "obtain",
+      "audioSrc": "audio/instant/syn-0621-instant.m4a"
+    },
+    {
+      "key": "abstain",
+      "text": "abstain",
+      "audioSrc": "audio/instant/syn-0622-instant.m4a"
+    },
+    {
+      "key": "detain",
+      "text": "detain",
+      "audioSrc": "audio/instant/syn-0623-instant.m4a"
+    },
+    {
+      "key": "retain",
+      "text": "retain",
+      "audioSrc": "audio/instant/syn-0624-instant.m4a"
+    },
+    {
+      "key": "filling",
+      "text": "filling",
+      "audioSrc": "audio/instant/syn-0625-instant.m4a"
+    },
+    {
+      "key": "rite",
+      "text": "rite",
+      "audioSrc": "audio/instant/syn-0626-instant.m4a"
+    },
+    {
+      "key": "our brains store",
+      "text": "our brains store",
+      "audioSrc": "audio/instant/syn-0627-instant.m4a"
+    },
+    {
+      "key": "spell",
+      "text": "spell",
+      "audioSrc": "audio/instant/syn-0628-instant.m4a"
+    },
+    {
+      "key": "lever",
+      "text": "lever",
+      "audioSrc": "audio/instant/syn-0629-instant.m4a"
+    },
+    {
+      "key": "highly performing",
+      "text": "highly performing",
+      "audioSrc": "audio/instant/syn-0630-instant.m4a"
+    },
+    {
+      "key": "leak",
+      "text": "leak",
+      "audioSrc": "audio/instant/syn-0631-instant.m4a"
+    },
+    {
+      "key": "adopt",
+      "text": "adopt",
+      "audioSrc": "audio/instant/noon-001-instant.m4a"
+    },
+    {
+      "key": "adept",
+      "text": "adept",
+      "audioSrc": "audio/instant/noon-002-instant.m4a"
+    },
+    {
+      "key": "accept",
+      "text": "accept",
+      "audioSrc": "audio/instant/noon-003-instant.m4a"
+    },
+    {
+      "key": "acceptable",
+      "text": "acceptable",
+      "audioSrc": "audio/instant/noon-004-instant.m4a"
+    },
+    {
+      "key": "acceptance",
+      "text": "acceptance",
+      "audioSrc": "audio/instant/noon-005-instant.m4a"
+    },
+    {
+      "key": "acknowledge",
+      "text": "acknowledge",
+      "audioSrc": "audio/instant/noon-006-instant.m4a"
+    },
+    {
+      "key": "supporter",
+      "text": "supporter",
+      "audioSrc": "audio/instant/noon-007-instant.m4a"
+    },
+    {
+      "key": "cheerleader",
+      "text": "cheerleader",
+      "audioSrc": "audio/instant/noon-008-instant.m4a"
+    },
+    {
+      "key": "buy into",
+      "text": "buy into",
+      "audioSrc": "audio/instant/noon-009-instant.m4a"
+    },
+    {
+      "key": "praise",
+      "text": "praise",
+      "audioSrc": "audio/instant/noon-010-instant.m4a"
+    },
+    {
+      "key": "applaud",
+      "text": "applaud",
+      "audioSrc": "audio/instant/noon-011-instant.m4a"
+    },
+    {
+      "key": "commend",
+      "text": "commend",
+      "audioSrc": "audio/instant/noon-012-instant.m4a"
+    },
+    {
+      "key": "biased",
+      "text": "biased",
+      "audioSrc": "audio/instant/noon-013-instant.m4a"
+    },
+    {
+      "key": "reject",
+      "text": "reject",
+      "audioSrc": "audio/instant/noon-014-instant.m4a"
+    },
+    {
+      "key": "resist",
+      "text": "resist",
+      "audioSrc": "audio/instant/noon-015-instant.m4a"
+    },
+    {
+      "key": "blame",
+      "text": "blame",
+      "audioSrc": "audio/instant/noon-016-instant.m4a"
+    },
+    {
+      "key": "mock",
+      "text": "mock",
+      "audioSrc": "audio/instant/mock-instant.m4a"
+    },
+    {
+      "key": "make fun of",
+      "text": "make fun of",
+      "audioSrc": "audio/instant/noon-018-instant.m4a"
+    },
+    {
+      "key": "contempt",
+      "text": "contempt",
+      "audioSrc": "audio/instant/noon-019-instant.m4a"
+    },
+    {
+      "key": "do harm to",
+      "text": "do harm to",
+      "audioSrc": "audio/instant/noon-020-instant.m4a"
+    },
+    {
+      "key": "prevent",
+      "text": "prevent",
+      "audioSrc": "audio/instant/noon-021-instant.m4a"
+    },
+    {
+      "key": "flaw",
+      "text": "flaw",
+      "audioSrc": "audio/instant/noon-022-instant.m4a"
+    },
+    {
+      "key": "unhappy",
+      "text": "unhappy",
+      "audioSrc": "audio/instant/noon-023-instant.m4a"
+    },
+    {
+      "key": "impossible",
+      "text": "impossible",
+      "audioSrc": "audio/instant/noon-024-instant.m4a"
+    },
+    {
+      "key": "abnormal",
+      "text": "abnormal",
+      "audioSrc": "audio/instant/noon-025-instant.m4a"
+    },
+    {
+      "key": "illegal",
+      "text": "illegal",
+      "audioSrc": "audio/instant/noon-026-instant.m4a"
+    },
+    {
+      "key": "even",
+      "text": "even",
+      "audioSrc": "audio/instant/noon-027-instant.m4a"
+    },
+    {
+      "key": "put an end to",
+      "text": "put an end to",
+      "audioSrc": "audio/instant/noon-028-instant.m4a"
+    },
+    {
+      "key": "end",
+      "text": "end",
+      "audioSrc": "audio/instant/noon-029-instant.m4a"
+    }
+  ]
+}

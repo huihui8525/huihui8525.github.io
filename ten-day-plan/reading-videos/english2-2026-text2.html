@@ -1,0 +1,11 @@
+<!doctype html><html lang="zh-CN"><head><!--bf-offline--><script>window.__BG="../../../..";</script><script src="../../../../_offline-data.js"></script><script src="../../../../_offline-api.js"></script><!--/bf-offline--><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>2026年英语2第2篇阅读讲解</title><link rel="stylesheet" href="player.css"></head><body><main>
+<a href="../english2/day-08.html">‹ 返回英语2第8天</a>
+<h1>2026年英语2第2篇阅读讲解</h1><p class="meta">720P · 47:40</p>
+<section class="panel"><video controls playsinline webkit-playsinline preload="metadata" poster="english2-2026-text2.jpg"></video><p class="status" role="status">点击播放</p><button type="button" hidden>重新加载</button></section>
+<nav class="links" aria-label="英语2阅读讲解"><a href="english2-2026-text1.html">第1篇</a><a href="english2-2026-text2.html" aria-current="page">第2篇</a><a href="english2-2026-text3.html">第3篇</a></nav></main>
+<script>const video=document.querySelector('video'),status=document.querySelector('.status'),retry=document.querySelector('button');
+let busy=false;
+async function load(){if(busy)return;busy=true;retry.hidden=true;status.textContent='正在加载视频…';const position=video.currentTime||0;
+try{const response=await fetch('../api/reading/english2-2026-text2/play',{credentials:'same-origin',cache:'no-store'});if(!response.ok)throw new Error(response.status===401?'登录已过期，请返回学习中心重新登录。':'视频暂时无法加载，请稍后重试。');const data=await response.json();const url=new URL(data.url);if(url.protocol!=='https:'||url.hostname!=='1440300713.vod-qcloud.com')throw new Error('视频地址暂时无法使用。');video.src=url.href;if(position)video.addEventListener('loadedmetadata',()=>{video.currentTime=position;},{once:true});video.load();}
+catch(error){status.textContent=error.message;retry.hidden=false;}finally{busy=false;}}
+video.addEventListener('loadedmetadata',()=>{status.textContent='点击播放';retry.hidden=true;});video.addEventListener('playing',()=>status.textContent='正在播放');video.addEventListener('error',()=>{status.textContent='视频暂时无法加载，请重试。';retry.hidden=false;});retry.addEventListener('click',load);load();</script></body></html>

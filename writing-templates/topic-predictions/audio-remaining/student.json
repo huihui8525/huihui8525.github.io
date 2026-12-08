@@ -1,0 +1,5644 @@
+{
+  "version": 1,
+  "pages": {
+    "community-services": {
+      "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/services/",
+      "title": "便民服务",
+      "blocks": [
+        {
+          "id": "community-services-block-001",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .theme-block .en-phrase",
+          "displayText": "community services",
+          "spokenText": "community services",
+          "meaning": "社区便民服务",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 9,
+              "surface": "community",
+              "key": "community",
+              "audioId": "ext-016"
+            },
+            {
+              "start": 10,
+              "end": 18,
+              "surface": "services",
+              "key": "services",
+              "audioId": "ext-091"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/services/",
+          "audioId": "ext-116"
+        },
+        {
+          "id": "community-services-block-002",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .name-block .en-phrase",
+          "displayText": "residents’ needs for and residents’ satisfaction with community services",
+          "spokenText": "residents’ needs for and residents’ satisfaction with community services",
+          "meaning": "某社区居民便民服务需求与满意度调查",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 10,
+              "surface": "residents’",
+              "key": "residents'",
+              "audioId": "ext-087"
+            },
+            {
+              "start": 11,
+              "end": 16,
+              "surface": "needs",
+              "key": "needs",
+              "audioId": "ext-066"
+            },
+            {
+              "start": 17,
+              "end": 20,
+              "surface": "for",
+              "key": "for",
+              "audioId": "ext-041"
+            },
+            {
+              "start": 21,
+              "end": 24,
+              "surface": "and",
+              "key": "and",
+              "audioId": "ext-008"
+            },
+            {
+              "start": 25,
+              "end": 35,
+              "surface": "residents’",
+              "key": "residents'",
+              "audioId": "ext-087"
+            },
+            {
+              "start": 36,
+              "end": 48,
+              "surface": "satisfaction",
+              "key": "satisfaction",
+              "audioId": "ext-089"
+            },
+            {
+              "start": 49,
+              "end": 53,
+              "surface": "with",
+              "key": "with",
+              "audioId": "ext-115"
+            },
+            {
+              "start": 54,
+              "end": 63,
+              "surface": "community",
+              "key": "community",
+              "audioId": "ext-016"
+            },
+            {
+              "start": 64,
+              "end": 72,
+              "surface": "services",
+              "key": "services",
+              "audioId": "ext-091"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/services/",
+          "audioId": "ext-117"
+        },
+        {
+          "id": "community-services-block-003",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .variable-list li:nth-child(1) p",
+          "displayText": "health services",
+          "spokenText": "health services",
+          "meaning": "健康服务",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 6,
+              "surface": "health",
+              "key": "health",
+              "audioId": "ext-046"
+            },
+            {
+              "start": 7,
+              "end": 15,
+              "surface": "services",
+              "key": "services",
+              "audioId": "ext-091"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/services/",
+          "audioId": "ext-118"
+        },
+        {
+          "id": "community-services-block-004",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .variable-list li:nth-child(2) p",
+          "displayText": "cultural activities",
+          "spokenText": "cultural activities",
+          "meaning": "文化活动",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 8,
+              "surface": "cultural",
+              "key": "cultural",
+              "audioId": "ext-020"
+            },
+            {
+              "start": 9,
+              "end": 19,
+              "surface": "activities",
+              "key": "activities",
+              "audioId": "ext-005"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/services/",
+          "audioId": "ext-119"
+        },
+        {
+          "id": "community-services-block-005",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .variable-list li:nth-child(3) p",
+          "displayText": "meal services for older adults",
+          "spokenText": "meal services for older adults",
+          "meaning": "老年助餐",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 4,
+              "surface": "meal",
+              "key": "meal",
+              "audioId": "ext-061"
+            },
+            {
+              "start": 5,
+              "end": 13,
+              "surface": "services",
+              "key": "services",
+              "audioId": "ext-091"
+            },
+            {
+              "start": 14,
+              "end": 17,
+              "surface": "for",
+              "key": "for",
+              "audioId": "ext-041"
+            },
+            {
+              "start": 18,
+              "end": 23,
+              "surface": "older",
+              "key": "older",
+              "audioId": "ext-071"
+            },
+            {
+              "start": 24,
+              "end": 30,
+              "surface": "adults",
+              "key": "adults",
+              "audioId": "ext-006"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/services/",
+          "audioId": "ext-120"
+        },
+        {
+          "id": "community-services-block-006",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .variable-list li:nth-child(4) p",
+          "displayText": "express delivery services",
+          "spokenText": "express delivery services",
+          "meaning": "快递服务",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 7,
+              "surface": "express",
+              "key": "express",
+              "audioId": "ext-035"
+            },
+            {
+              "start": 8,
+              "end": 16,
+              "surface": "delivery",
+              "key": "delivery",
+              "audioId": "ext-024"
+            },
+            {
+              "start": 17,
+              "end": 25,
+              "surface": "services",
+              "key": "services",
+              "audioId": "ext-091"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/services/",
+          "audioId": "ext-121"
+        },
+        {
+          "id": "community-services-block-007",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .word-list li:nth-child(1) strong[lang=\"en\"]",
+          "displayText": "satisfaction",
+          "spokenText": "satisfaction",
+          "meaning": "满意；满意度",
+          "kind": "word",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 12,
+              "surface": "satisfaction",
+              "key": "satisfaction",
+              "audioId": "ext-089"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/services/",
+          "audioId": "ext-089"
+        },
+        {
+          "id": "community-services-block-008",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .word-list li:nth-child(2) strong[lang=\"en\"]",
+          "displayText": "meal",
+          "spokenText": "meal",
+          "meaning": "一餐；饭",
+          "kind": "word",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 4,
+              "surface": "meal",
+              "key": "meal",
+              "audioId": "ext-061"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/services/",
+          "audioId": "ext-061"
+        },
+        {
+          "id": "community-services-block-009",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .word-list li:nth-child(3) strong[lang=\"en\"]",
+          "displayText": "express",
+          "spokenText": "express",
+          "meaning": "特快的；快递",
+          "kind": "word",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 7,
+              "surface": "express",
+              "key": "express",
+              "audioId": "ext-035"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/services/",
+          "audioId": "ext-035"
+        },
+        {
+          "id": "community-services-block-010",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .word-list li:nth-child(4) strong[lang=\"en\"]",
+          "displayText": "delivery",
+          "spokenText": "delivery",
+          "meaning": "递送；配送",
+          "kind": "word",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 8,
+              "surface": "delivery",
+              "key": "delivery",
+              "audioId": "ext-024"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/services/",
+          "audioId": "ext-024"
+        },
+        {
+          "id": "community-services-block-011",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .memory-list li:nth-child(1) p",
+          "displayText": "making daily life more convenient",
+          "spokenText": "making daily life more convenient",
+          "meaning": "使日常生活更便利",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 6,
+              "surface": "making",
+              "key": "making",
+              "audioId": "ext-059"
+            },
+            {
+              "start": 7,
+              "end": 12,
+              "surface": "daily",
+              "key": "daily",
+              "audioId": "ext-023"
+            },
+            {
+              "start": 13,
+              "end": 17,
+              "surface": "life",
+              "key": "life",
+              "audioId": "ext-052"
+            },
+            {
+              "start": 18,
+              "end": 22,
+              "surface": "more",
+              "key": "more",
+              "audioId": "ext-065"
+            },
+            {
+              "start": 23,
+              "end": 33,
+              "surface": "convenient",
+              "key": "convenient",
+              "audioId": "ext-018"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/services/",
+          "audioId": "ext-122"
+        },
+        {
+          "id": "community-services-block-012",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .memory-list li:nth-child(2) p",
+          "displayText": "saving time and effort",
+          "spokenText": "saving time and effort",
+          "meaning": "节省时间与精力",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 6,
+              "surface": "saving",
+              "key": "saving",
+              "audioId": "ext-090"
+            },
+            {
+              "start": 7,
+              "end": 11,
+              "surface": "time",
+              "key": "time",
+              "audioId": "ext-106"
+            },
+            {
+              "start": 12,
+              "end": 15,
+              "surface": "and",
+              "key": "and",
+              "audioId": "ext-008"
+            },
+            {
+              "start": 16,
+              "end": 22,
+              "surface": "effort",
+              "key": "effort",
+              "audioId": "ext-028"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/services/",
+          "audioId": "ext-123"
+        },
+        {
+          "id": "community-services-block-013",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .memory-list li:nth-child(3) p",
+          "displayText": "improving quality of life",
+          "spokenText": "improving quality of life",
+          "meaning": "改善生活质量",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 9,
+              "surface": "improving",
+              "key": "improving",
+              "audioId": "ext-048"
+            },
+            {
+              "start": 10,
+              "end": 17,
+              "surface": "quality",
+              "key": "quality",
+              "audioId": "ext-079"
+            },
+            {
+              "start": 18,
+              "end": 20,
+              "surface": "of",
+              "key": "of",
+              "audioId": "ext-069"
+            },
+            {
+              "start": 21,
+              "end": 25,
+              "surface": "life",
+              "key": "life",
+              "audioId": "ext-052"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/services/",
+          "audioId": "ext-124"
+        },
+        {
+          "id": "community-services-block-014",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .cause-lines p:nth-of-type(1)",
+          "displayText": "总论：Several factors may account for these findings.",
+          "spokenText": "Several factors may account for these findings.",
+          "meaning": "若干因素可能解释这些调查结果。",
+          "kind": "template_sentence",
+          "tokens": [
+            {
+              "start": 3,
+              "end": 10,
+              "surface": "Several",
+              "key": "several",
+              "audioId": "ext-092"
+            },
+            {
+              "start": 11,
+              "end": 18,
+              "surface": "factors",
+              "key": "factors",
+              "audioId": "ext-038"
+            },
+            {
+              "start": 19,
+              "end": 22,
+              "surface": "may",
+              "key": "may",
+              "audioId": "ext-060"
+            },
+            {
+              "start": 23,
+              "end": 30,
+              "surface": "account",
+              "key": "account",
+              "audioId": "ext-003"
+            },
+            {
+              "start": 31,
+              "end": 34,
+              "surface": "for",
+              "key": "for",
+              "audioId": "ext-041"
+            },
+            {
+              "start": 35,
+              "end": 40,
+              "surface": "these",
+              "key": "these",
+              "audioId": "ext-103"
+            },
+            {
+              "start": 41,
+              "end": 49,
+              "surface": "findings",
+              "key": "findings",
+              "audioId": "ext-039"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/services/",
+          "audioId": "ext-125"
+        }
+      ],
+      "audioIds": [
+        "ext-003",
+        "ext-005",
+        "ext-006",
+        "ext-008",
+        "ext-016",
+        "ext-018",
+        "ext-020",
+        "ext-023",
+        "ext-024",
+        "ext-028",
+        "ext-035",
+        "ext-038",
+        "ext-039",
+        "ext-041",
+        "ext-046",
+        "ext-048",
+        "ext-052",
+        "ext-059",
+        "ext-060",
+        "ext-061",
+        "ext-065",
+        "ext-066",
+        "ext-069",
+        "ext-071",
+        "ext-079",
+        "ext-087",
+        "ext-089",
+        "ext-090",
+        "ext-091",
+        "ext-092",
+        "ext-103",
+        "ext-106",
+        "ext-115",
+        "ext-116",
+        "ext-117",
+        "ext-118",
+        "ext-119",
+        "ext-120",
+        "ext-121",
+        "ext-122",
+        "ext-123",
+        "ext-124",
+        "ext-125"
+      ]
+    },
+    "community-fitness": {
+      "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/fitness/",
+      "title": "社区健身",
+      "blocks": [
+        {
+          "id": "community-fitness-block-001",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .theme-block .en-phrase",
+          "displayText": "community fitness facilities",
+          "spokenText": "community fitness facilities",
+          "meaning": "社区公共健身设施",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 9,
+              "surface": "community",
+              "key": "community",
+              "audioId": "ext-016"
+            },
+            {
+              "start": 10,
+              "end": 17,
+              "surface": "fitness",
+              "key": "fitness",
+              "audioId": "ext-040"
+            },
+            {
+              "start": 18,
+              "end": 28,
+              "surface": "facilities",
+              "key": "facilities",
+              "audioId": "ext-036"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/fitness/",
+          "audioId": "ext-126"
+        },
+        {
+          "id": "community-fitness-block-002",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .name-block .en-phrase",
+          "displayText": "changes in the number of community public fitness facilities in a city",
+          "spokenText": "changes in the number of community public fitness facilities in a city",
+          "meaning": "某市社区公共健身设施数量变化",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 7,
+              "surface": "changes",
+              "key": "changes",
+              "audioId": "ext-014"
+            },
+            {
+              "start": 8,
+              "end": 10,
+              "surface": "in",
+              "key": "in",
+              "audioId": "ext-049"
+            },
+            {
+              "start": 11,
+              "end": 14,
+              "surface": "the",
+              "key": "the",
+              "audioId": "ext-102"
+            },
+            {
+              "start": 15,
+              "end": 21,
+              "surface": "number",
+              "key": "number",
+              "audioId": "ext-068"
+            },
+            {
+              "start": 22,
+              "end": 24,
+              "surface": "of",
+              "key": "of",
+              "audioId": "ext-069"
+            },
+            {
+              "start": 25,
+              "end": 34,
+              "surface": "community",
+              "key": "community",
+              "audioId": "ext-016"
+            },
+            {
+              "start": 35,
+              "end": 41,
+              "surface": "public",
+              "key": "public",
+              "audioId": "ext-078"
+            },
+            {
+              "start": 42,
+              "end": 49,
+              "surface": "fitness",
+              "key": "fitness",
+              "audioId": "ext-040"
+            },
+            {
+              "start": 50,
+              "end": 60,
+              "surface": "facilities",
+              "key": "facilities",
+              "audioId": "ext-036"
+            },
+            {
+              "start": 61,
+              "end": 63,
+              "surface": "in",
+              "key": "in",
+              "audioId": "ext-049"
+            },
+            {
+              "start": 64,
+              "end": 65,
+              "surface": "a",
+              "key": "a",
+              "audioId": "ext-001"
+            },
+            {
+              "start": 66,
+              "end": 70,
+              "surface": "city",
+              "key": "city",
+              "audioId": "ext-015"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/fitness/",
+          "audioId": "ext-127"
+        },
+        {
+          "id": "community-fitness-block-003",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .variable-list li:nth-child(1) p",
+          "displayText": "fitness trails",
+          "spokenText": "fitness trails",
+          "meaning": "健身步道",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 7,
+              "surface": "fitness",
+              "key": "fitness",
+              "audioId": "ext-040"
+            },
+            {
+              "start": 8,
+              "end": 14,
+              "surface": "trails",
+              "key": "trails",
+              "audioId": "ext-109"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/fitness/",
+          "audioId": "ext-128"
+        },
+        {
+          "id": "community-fitness-block-004",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .variable-list li:nth-child(2) p",
+          "displayText": "community sports grounds",
+          "spokenText": "community sports grounds",
+          "meaning": "社区运动场地",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 9,
+              "surface": "community",
+              "key": "community",
+              "audioId": "ext-016"
+            },
+            {
+              "start": 10,
+              "end": 16,
+              "surface": "sports",
+              "key": "sports",
+              "audioId": "ext-099"
+            },
+            {
+              "start": 17,
+              "end": 24,
+              "surface": "grounds",
+              "key": "grounds",
+              "audioId": "ext-044"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/fitness/",
+          "audioId": "ext-129"
+        },
+        {
+          "id": "community-fitness-block-005",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .word-list li:nth-child(1) strong[lang=\"en\"]",
+          "displayText": "facility",
+          "spokenText": "facility",
+          "meaning": "设施",
+          "kind": "word",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 8,
+              "surface": "facility",
+              "key": "facility",
+              "audioId": "ext-037"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/fitness/",
+          "audioId": "ext-037"
+        },
+        {
+          "id": "community-fitness-block-006",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .word-list li:nth-child(2) strong[lang=\"en\"]",
+          "displayText": "fitness",
+          "spokenText": "fitness",
+          "meaning": "健身；健康",
+          "kind": "word",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 7,
+              "surface": "fitness",
+              "key": "fitness",
+              "audioId": "ext-040"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/fitness/",
+          "audioId": "ext-040"
+        },
+        {
+          "id": "community-fitness-block-007",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .word-list li:nth-child(3) strong[lang=\"en\"]",
+          "displayText": "trail",
+          "spokenText": "trail",
+          "meaning": "小径；步道",
+          "kind": "word",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 5,
+              "surface": "trail",
+              "key": "trail",
+              "audioId": "ext-108"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/fitness/",
+          "audioId": "ext-108"
+        },
+        {
+          "id": "community-fitness-block-008",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .word-list li:nth-child(4) strong[lang=\"en\"]",
+          "displayText": "ground",
+          "spokenText": "ground",
+          "meaning": "地面；场地",
+          "kind": "word",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 6,
+              "surface": "ground",
+              "key": "ground",
+              "audioId": "ext-043"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/fitness/",
+          "audioId": "ext-043"
+        },
+        {
+          "id": "community-fitness-block-009",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .memory-list li:nth-child(1) p",
+          "displayText": "making exercise more convenient",
+          "spokenText": "making exercise more convenient",
+          "meaning": "使锻炼更加便利",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 6,
+              "surface": "making",
+              "key": "making",
+              "audioId": "ext-059"
+            },
+            {
+              "start": 7,
+              "end": 15,
+              "surface": "exercise",
+              "key": "exercise",
+              "audioId": "ext-032"
+            },
+            {
+              "start": 16,
+              "end": 20,
+              "surface": "more",
+              "key": "more",
+              "audioId": "ext-065"
+            },
+            {
+              "start": 21,
+              "end": 31,
+              "surface": "convenient",
+              "key": "convenient",
+              "audioId": "ext-018"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/fitness/",
+          "audioId": "ext-130"
+        },
+        {
+          "id": "community-fitness-block-010",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .memory-list li:nth-child(2) p",
+          "displayText": "improving physical fitness",
+          "spokenText": "improving physical fitness",
+          "meaning": "提升身体素质",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 9,
+              "surface": "improving",
+              "key": "improving",
+              "audioId": "ext-048"
+            },
+            {
+              "start": 10,
+              "end": 18,
+              "surface": "physical",
+              "key": "physical",
+              "audioId": "ext-075"
+            },
+            {
+              "start": 19,
+              "end": 26,
+              "surface": "fitness",
+              "key": "fitness",
+              "audioId": "ext-040"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/fitness/",
+          "audioId": "ext-131"
+        },
+        {
+          "id": "community-fitness-block-011",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .memory-list li:nth-child(3) p",
+          "displayText": "strengthening social ties",
+          "spokenText": "strengthening social ties",
+          "meaning": "加强社会联系",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 13,
+              "surface": "strengthening",
+              "key": "strengthening",
+              "audioId": "ext-100"
+            },
+            {
+              "start": 14,
+              "end": 20,
+              "surface": "social",
+              "key": "social",
+              "audioId": "ext-095"
+            },
+            {
+              "start": 21,
+              "end": 25,
+              "surface": "ties",
+              "key": "ties",
+              "audioId": "ext-105"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/fitness/",
+          "audioId": "ext-132"
+        },
+        {
+          "id": "community-fitness-block-012",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .cause-lines p:nth-of-type(1)",
+          "displayText": "总论：Several forces have probably driven this trend.",
+          "spokenText": "Several forces have probably driven this trend.",
+          "meaning": "若干因素很可能推动了这一趋势。",
+          "kind": "template_sentence",
+          "tokens": [
+            {
+              "start": 3,
+              "end": 10,
+              "surface": "Several",
+              "key": "several",
+              "audioId": "ext-092"
+            },
+            {
+              "start": 11,
+              "end": 17,
+              "surface": "forces",
+              "key": "forces",
+              "audioId": "ext-042"
+            },
+            {
+              "start": 18,
+              "end": 22,
+              "surface": "have",
+              "key": "have",
+              "audioId": "ext-045"
+            },
+            {
+              "start": 23,
+              "end": 31,
+              "surface": "probably",
+              "key": "probably",
+              "audioId": "ext-076"
+            },
+            {
+              "start": 32,
+              "end": 38,
+              "surface": "driven",
+              "key": "driven",
+              "audioId": "ext-025"
+            },
+            {
+              "start": 39,
+              "end": 43,
+              "surface": "this",
+              "key": "this",
+              "audioId": "ext-104"
+            },
+            {
+              "start": 44,
+              "end": 49,
+              "surface": "trend",
+              "key": "trend",
+              "audioId": "ext-112"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/fitness/",
+          "audioId": "ext-133"
+        },
+        {
+          "id": "community-fitness-block-013",
+          "chartId": "chart-2",
+          "selector": "#chart-2 .theme-block .en-phrase",
+          "displayText": "community fitness and regular exercise",
+          "spokenText": "community fitness and regular exercise",
+          "meaning": "社区健身与居民锻炼",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 9,
+              "surface": "community",
+              "key": "community",
+              "audioId": "ext-016"
+            },
+            {
+              "start": 10,
+              "end": 17,
+              "surface": "fitness",
+              "key": "fitness",
+              "audioId": "ext-040"
+            },
+            {
+              "start": 18,
+              "end": 21,
+              "surface": "and",
+              "key": "and",
+              "audioId": "ext-008"
+            },
+            {
+              "start": 22,
+              "end": 29,
+              "surface": "regular",
+              "key": "regular",
+              "audioId": "ext-082"
+            },
+            {
+              "start": 30,
+              "end": 38,
+              "surface": "exercise",
+              "key": "exercise",
+              "audioId": "ext-032"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/fitness/",
+          "audioId": "ext-134"
+        },
+        {
+          "id": "community-fitness-block-014",
+          "chartId": "chart-2",
+          "selector": "#chart-2 .name-block .en-phrase",
+          "displayText": "changes in the number of community fitness facilities and the proportion of residents who exercise regularly in a city",
+          "spokenText": "changes in the number of community fitness facilities and the proportion of residents who exercise regularly in a city",
+          "meaning": "某市社区健身设施数量与经常锻炼的居民比例的变化",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 7,
+              "surface": "changes",
+              "key": "changes",
+              "audioId": "ext-014"
+            },
+            {
+              "start": 8,
+              "end": 10,
+              "surface": "in",
+              "key": "in",
+              "audioId": "ext-049"
+            },
+            {
+              "start": 11,
+              "end": 14,
+              "surface": "the",
+              "key": "the",
+              "audioId": "ext-102"
+            },
+            {
+              "start": 15,
+              "end": 21,
+              "surface": "number",
+              "key": "number",
+              "audioId": "ext-068"
+            },
+            {
+              "start": 22,
+              "end": 24,
+              "surface": "of",
+              "key": "of",
+              "audioId": "ext-069"
+            },
+            {
+              "start": 25,
+              "end": 34,
+              "surface": "community",
+              "key": "community",
+              "audioId": "ext-016"
+            },
+            {
+              "start": 35,
+              "end": 42,
+              "surface": "fitness",
+              "key": "fitness",
+              "audioId": "ext-040"
+            },
+            {
+              "start": 43,
+              "end": 53,
+              "surface": "facilities",
+              "key": "facilities",
+              "audioId": "ext-036"
+            },
+            {
+              "start": 54,
+              "end": 57,
+              "surface": "and",
+              "key": "and",
+              "audioId": "ext-008"
+            },
+            {
+              "start": 58,
+              "end": 61,
+              "surface": "the",
+              "key": "the",
+              "audioId": "ext-102"
+            },
+            {
+              "start": 62,
+              "end": 72,
+              "surface": "proportion",
+              "key": "proportion",
+              "audioId": "ext-077"
+            },
+            {
+              "start": 73,
+              "end": 75,
+              "surface": "of",
+              "key": "of",
+              "audioId": "ext-069"
+            },
+            {
+              "start": 76,
+              "end": 85,
+              "surface": "residents",
+              "key": "residents",
+              "audioId": "ext-086"
+            },
+            {
+              "start": 86,
+              "end": 89,
+              "surface": "who",
+              "key": "who",
+              "audioId": "ext-114"
+            },
+            {
+              "start": 90,
+              "end": 98,
+              "surface": "exercise",
+              "key": "exercise",
+              "audioId": "ext-032"
+            },
+            {
+              "start": 99,
+              "end": 108,
+              "surface": "regularly",
+              "key": "regularly",
+              "audioId": "ext-083"
+            },
+            {
+              "start": 109,
+              "end": 111,
+              "surface": "in",
+              "key": "in",
+              "audioId": "ext-049"
+            },
+            {
+              "start": 112,
+              "end": 113,
+              "surface": "a",
+              "key": "a",
+              "audioId": "ext-001"
+            },
+            {
+              "start": 114,
+              "end": 118,
+              "surface": "city",
+              "key": "city",
+              "audioId": "ext-015"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/fitness/",
+          "audioId": "ext-135"
+        },
+        {
+          "id": "community-fitness-block-015",
+          "chartId": "chart-2",
+          "selector": "#chart-2 .variable-list li:nth-child(1) p",
+          "displayText": "community fitness facilities",
+          "spokenText": "community fitness facilities",
+          "meaning": "社区健身设施",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 9,
+              "surface": "community",
+              "key": "community",
+              "audioId": "ext-016"
+            },
+            {
+              "start": 10,
+              "end": 17,
+              "surface": "fitness",
+              "key": "fitness",
+              "audioId": "ext-040"
+            },
+            {
+              "start": 18,
+              "end": 28,
+              "surface": "facilities",
+              "key": "facilities",
+              "audioId": "ext-036"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/fitness/",
+          "audioId": "ext-126"
+        },
+        {
+          "id": "community-fitness-block-016",
+          "chartId": "chart-2",
+          "selector": "#chart-2 .variable-list li:nth-child(2) p",
+          "displayText": "residents exercising regularly",
+          "spokenText": "residents exercising regularly",
+          "meaning": "经常锻炼的居民",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 9,
+              "surface": "residents",
+              "key": "residents",
+              "audioId": "ext-086"
+            },
+            {
+              "start": 10,
+              "end": 20,
+              "surface": "exercising",
+              "key": "exercising",
+              "audioId": "ext-033"
+            },
+            {
+              "start": 21,
+              "end": 30,
+              "surface": "regularly",
+              "key": "regularly",
+              "audioId": "ext-083"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/fitness/",
+          "audioId": "ext-136"
+        },
+        {
+          "id": "community-fitness-block-017",
+          "chartId": "chart-2",
+          "selector": "#chart-2 .word-list li:nth-child(1) strong[lang=\"en\"]",
+          "displayText": "community",
+          "spokenText": "community",
+          "meaning": "社区",
+          "kind": "word",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 9,
+              "surface": "community",
+              "key": "community",
+              "audioId": "ext-016"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/fitness/",
+          "audioId": "ext-016"
+        },
+        {
+          "id": "community-fitness-block-018",
+          "chartId": "chart-2",
+          "selector": "#chart-2 .word-list li:nth-child(2) strong[lang=\"en\"]",
+          "displayText": "resident",
+          "spokenText": "resident",
+          "meaning": "居民",
+          "kind": "word",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 8,
+              "surface": "resident",
+              "key": "resident",
+              "audioId": "ext-085"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/fitness/",
+          "audioId": "ext-085"
+        },
+        {
+          "id": "community-fitness-block-019",
+          "chartId": "chart-2",
+          "selector": "#chart-2 .word-list li:nth-child(3) strong[lang=\"en\"]",
+          "displayText": "exercise",
+          "spokenText": "exercise",
+          "meaning": "锻炼；运动",
+          "kind": "word",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 8,
+              "surface": "exercise",
+              "key": "exercise",
+              "audioId": "ext-032"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/fitness/",
+          "audioId": "ext-032"
+        },
+        {
+          "id": "community-fitness-block-020",
+          "chartId": "chart-2",
+          "selector": "#chart-2 .memory-list li:nth-child(1) p",
+          "displayText": "making exercise more convenient",
+          "spokenText": "making exercise more convenient",
+          "meaning": "使锻炼更加便利",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 6,
+              "surface": "making",
+              "key": "making",
+              "audioId": "ext-059"
+            },
+            {
+              "start": 7,
+              "end": 15,
+              "surface": "exercise",
+              "key": "exercise",
+              "audioId": "ext-032"
+            },
+            {
+              "start": 16,
+              "end": 20,
+              "surface": "more",
+              "key": "more",
+              "audioId": "ext-065"
+            },
+            {
+              "start": 21,
+              "end": 31,
+              "surface": "convenient",
+              "key": "convenient",
+              "audioId": "ext-018"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/fitness/",
+          "audioId": "ext-130"
+        },
+        {
+          "id": "community-fitness-block-021",
+          "chartId": "chart-2",
+          "selector": "#chart-2 .memory-list li:nth-child(2) p",
+          "displayText": "improving physical fitness",
+          "spokenText": "improving physical fitness",
+          "meaning": "提升身体素质",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 9,
+              "surface": "improving",
+              "key": "improving",
+              "audioId": "ext-048"
+            },
+            {
+              "start": 10,
+              "end": 18,
+              "surface": "physical",
+              "key": "physical",
+              "audioId": "ext-075"
+            },
+            {
+              "start": 19,
+              "end": 26,
+              "surface": "fitness",
+              "key": "fitness",
+              "audioId": "ext-040"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/fitness/",
+          "audioId": "ext-131"
+        },
+        {
+          "id": "community-fitness-block-022",
+          "chartId": "chart-2",
+          "selector": "#chart-2 .memory-list li:nth-child(3) p",
+          "displayText": "strengthening social ties",
+          "spokenText": "strengthening social ties",
+          "meaning": "加强社会联系",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 13,
+              "surface": "strengthening",
+              "key": "strengthening",
+              "audioId": "ext-100"
+            },
+            {
+              "start": 14,
+              "end": 20,
+              "surface": "social",
+              "key": "social",
+              "audioId": "ext-095"
+            },
+            {
+              "start": 21,
+              "end": 25,
+              "surface": "ties",
+              "key": "ties",
+              "audioId": "ext-105"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/fitness/",
+          "audioId": "ext-132"
+        },
+        {
+          "id": "community-fitness-block-023",
+          "chartId": "chart-2",
+          "selector": "#chart-2 .cause-lines p:nth-of-type(1)",
+          "displayText": "总论：Several forces have probably driven this trend.",
+          "spokenText": "Several forces have probably driven this trend.",
+          "meaning": "若干因素很可能推动了这一趋势。",
+          "kind": "template_sentence",
+          "tokens": [
+            {
+              "start": 3,
+              "end": 10,
+              "surface": "Several",
+              "key": "several",
+              "audioId": "ext-092"
+            },
+            {
+              "start": 11,
+              "end": 17,
+              "surface": "forces",
+              "key": "forces",
+              "audioId": "ext-042"
+            },
+            {
+              "start": 18,
+              "end": 22,
+              "surface": "have",
+              "key": "have",
+              "audioId": "ext-045"
+            },
+            {
+              "start": 23,
+              "end": 31,
+              "surface": "probably",
+              "key": "probably",
+              "audioId": "ext-076"
+            },
+            {
+              "start": 32,
+              "end": 38,
+              "surface": "driven",
+              "key": "driven",
+              "audioId": "ext-025"
+            },
+            {
+              "start": 39,
+              "end": 43,
+              "surface": "this",
+              "key": "this",
+              "audioId": "ext-104"
+            },
+            {
+              "start": 44,
+              "end": 49,
+              "surface": "trend",
+              "key": "trend",
+              "audioId": "ext-112"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/fitness/",
+          "audioId": "ext-133"
+        }
+      ],
+      "audioIds": [
+        "ext-001",
+        "ext-008",
+        "ext-014",
+        "ext-015",
+        "ext-016",
+        "ext-018",
+        "ext-025",
+        "ext-032",
+        "ext-033",
+        "ext-036",
+        "ext-037",
+        "ext-040",
+        "ext-042",
+        "ext-043",
+        "ext-044",
+        "ext-045",
+        "ext-048",
+        "ext-049",
+        "ext-059",
+        "ext-065",
+        "ext-068",
+        "ext-069",
+        "ext-075",
+        "ext-076",
+        "ext-077",
+        "ext-078",
+        "ext-082",
+        "ext-083",
+        "ext-085",
+        "ext-086",
+        "ext-092",
+        "ext-095",
+        "ext-099",
+        "ext-100",
+        "ext-102",
+        "ext-104",
+        "ext-105",
+        "ext-108",
+        "ext-109",
+        "ext-112",
+        "ext-114",
+        "ext-126",
+        "ext-127",
+        "ext-128",
+        "ext-129",
+        "ext-130",
+        "ext-131",
+        "ext-132",
+        "ext-133",
+        "ext-134",
+        "ext-135",
+        "ext-136"
+      ]
+    },
+    "community-reading": {
+      "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/reading/",
+      "title": "社区阅读",
+      "blocks": [
+        {
+          "id": "community-reading-block-001",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .theme-block .en-phrase",
+          "displayText": "community reading services",
+          "spokenText": "community reading services",
+          "meaning": "社区阅读服务",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 9,
+              "surface": "community",
+              "key": "community",
+              "audioId": "ext-016"
+            },
+            {
+              "start": 10,
+              "end": 17,
+              "surface": "reading",
+              "key": "reading",
+              "audioId": "ext-080"
+            },
+            {
+              "start": 18,
+              "end": 26,
+              "surface": "services",
+              "key": "services",
+              "audioId": "ext-091"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/reading/",
+          "audioId": "ext-137"
+        },
+        {
+          "id": "community-reading-block-002",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .name-block .en-phrase",
+          "displayText": "changes in the number of community reading spaces and annual book loans in a city",
+          "spokenText": "changes in the number of community reading spaces and annual book loans in a city",
+          "meaning": "某市社区阅读空间与年借阅量变化",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 7,
+              "surface": "changes",
+              "key": "changes",
+              "audioId": "ext-014"
+            },
+            {
+              "start": 8,
+              "end": 10,
+              "surface": "in",
+              "key": "in",
+              "audioId": "ext-049"
+            },
+            {
+              "start": 11,
+              "end": 14,
+              "surface": "the",
+              "key": "the",
+              "audioId": "ext-102"
+            },
+            {
+              "start": 15,
+              "end": 21,
+              "surface": "number",
+              "key": "number",
+              "audioId": "ext-068"
+            },
+            {
+              "start": 22,
+              "end": 24,
+              "surface": "of",
+              "key": "of",
+              "audioId": "ext-069"
+            },
+            {
+              "start": 25,
+              "end": 34,
+              "surface": "community",
+              "key": "community",
+              "audioId": "ext-016"
+            },
+            {
+              "start": 35,
+              "end": 42,
+              "surface": "reading",
+              "key": "reading",
+              "audioId": "ext-080"
+            },
+            {
+              "start": 43,
+              "end": 49,
+              "surface": "spaces",
+              "key": "spaces",
+              "audioId": "ext-096"
+            },
+            {
+              "start": 50,
+              "end": 53,
+              "surface": "and",
+              "key": "and",
+              "audioId": "ext-008"
+            },
+            {
+              "start": 54,
+              "end": 60,
+              "surface": "annual",
+              "key": "annual",
+              "audioId": "ext-009"
+            },
+            {
+              "start": 61,
+              "end": 65,
+              "surface": "book",
+              "key": "book",
+              "audioId": "ext-010"
+            },
+            {
+              "start": 66,
+              "end": 71,
+              "surface": "loans",
+              "key": "loans",
+              "audioId": "ext-056"
+            },
+            {
+              "start": 72,
+              "end": 74,
+              "surface": "in",
+              "key": "in",
+              "audioId": "ext-049"
+            },
+            {
+              "start": 75,
+              "end": 76,
+              "surface": "a",
+              "key": "a",
+              "audioId": "ext-001"
+            },
+            {
+              "start": 77,
+              "end": 81,
+              "surface": "city",
+              "key": "city",
+              "audioId": "ext-015"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/reading/",
+          "audioId": "ext-138"
+        },
+        {
+          "id": "community-reading-block-003",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .variable-list li:nth-child(1) p",
+          "displayText": "the number of community reading spaces",
+          "spokenText": "the number of community reading spaces",
+          "meaning": "社区阅读空间数量",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 3,
+              "surface": "the",
+              "key": "the",
+              "audioId": "ext-102"
+            },
+            {
+              "start": 4,
+              "end": 10,
+              "surface": "number",
+              "key": "number",
+              "audioId": "ext-068"
+            },
+            {
+              "start": 11,
+              "end": 13,
+              "surface": "of",
+              "key": "of",
+              "audioId": "ext-069"
+            },
+            {
+              "start": 14,
+              "end": 23,
+              "surface": "community",
+              "key": "community",
+              "audioId": "ext-016"
+            },
+            {
+              "start": 24,
+              "end": 31,
+              "surface": "reading",
+              "key": "reading",
+              "audioId": "ext-080"
+            },
+            {
+              "start": 32,
+              "end": 38,
+              "surface": "spaces",
+              "key": "spaces",
+              "audioId": "ext-096"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/reading/",
+          "audioId": "ext-139"
+        },
+        {
+          "id": "community-reading-block-004",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .variable-list li:nth-child(2) p",
+          "displayText": "annual book loans",
+          "spokenText": "annual book loans",
+          "meaning": "年借阅量",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 6,
+              "surface": "annual",
+              "key": "annual",
+              "audioId": "ext-009"
+            },
+            {
+              "start": 7,
+              "end": 11,
+              "surface": "book",
+              "key": "book",
+              "audioId": "ext-010"
+            },
+            {
+              "start": 12,
+              "end": 17,
+              "surface": "loans",
+              "key": "loans",
+              "audioId": "ext-056"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/reading/",
+          "audioId": "ext-140"
+        },
+        {
+          "id": "community-reading-block-005",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .word-list li:nth-child(1) strong[lang=\"en\"]",
+          "displayText": "community",
+          "spokenText": "community",
+          "meaning": "社区",
+          "kind": "word",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 9,
+              "surface": "community",
+              "key": "community",
+              "audioId": "ext-016"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/reading/",
+          "audioId": "ext-016"
+        },
+        {
+          "id": "community-reading-block-006",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .word-list li:nth-child(2) strong[lang=\"en\"]",
+          "displayText": "annual",
+          "spokenText": "annual",
+          "meaning": "每年的；年度的",
+          "kind": "word",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 6,
+              "surface": "annual",
+              "key": "annual",
+              "audioId": "ext-009"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/reading/",
+          "audioId": "ext-009"
+        },
+        {
+          "id": "community-reading-block-007",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .word-list li:nth-child(3) strong[lang=\"en\"]",
+          "displayText": "loan",
+          "spokenText": "loan",
+          "meaning": "借出；借阅；贷款",
+          "kind": "word",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 4,
+              "surface": "loan",
+              "key": "loan",
+              "audioId": "ext-055"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/reading/",
+          "audioId": "ext-055"
+        },
+        {
+          "id": "community-reading-block-008",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .memory-list li:nth-child(1) p",
+          "displayText": "offering easier access to high-quality educational resources",
+          "spokenText": "offering easier access to high-quality educational resources",
+          "meaning": "更容易获取优质教育资源",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 8,
+              "surface": "offering",
+              "key": "offering",
+              "audioId": "ext-070"
+            },
+            {
+              "start": 9,
+              "end": 15,
+              "surface": "easier",
+              "key": "easier",
+              "audioId": "ext-026"
+            },
+            {
+              "start": 16,
+              "end": 22,
+              "surface": "access",
+              "key": "access",
+              "audioId": "ext-002"
+            },
+            {
+              "start": 23,
+              "end": 25,
+              "surface": "to",
+              "key": "to",
+              "audioId": "ext-107"
+            },
+            {
+              "start": 26,
+              "end": 30,
+              "surface": "high",
+              "key": "high",
+              "audioId": "ext-047"
+            },
+            {
+              "start": 31,
+              "end": 38,
+              "surface": "quality",
+              "key": "quality",
+              "audioId": "ext-079"
+            },
+            {
+              "start": 39,
+              "end": 50,
+              "surface": "educational",
+              "key": "educational",
+              "audioId": "ext-027"
+            },
+            {
+              "start": 51,
+              "end": 60,
+              "surface": "resources",
+              "key": "resources",
+              "audioId": "ext-088"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/reading/",
+          "audioId": "ext-141"
+        },
+        {
+          "id": "community-reading-block-009",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .memory-list li:nth-child(2) p",
+          "displayText": "enriching spiritual lives",
+          "spokenText": "enriching spiritual lives",
+          "meaning": "丰富精神生活",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 9,
+              "surface": "enriching",
+              "key": "enriching",
+              "audioId": "ext-030"
+            },
+            {
+              "start": 10,
+              "end": 19,
+              "surface": "spiritual",
+              "key": "spiritual",
+              "audioId": "ext-098"
+            },
+            {
+              "start": 20,
+              "end": 25,
+              "surface": "lives",
+              "key": "lives",
+              "audioId": "ext-054"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/reading/",
+          "audioId": "ext-142"
+        },
+        {
+          "id": "community-reading-block-010",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .memory-list li:nth-child(3) p",
+          "displayText": "acquiring new knowledge and skills",
+          "spokenText": "acquiring new knowledge and skills",
+          "meaning": "获得新知识与技能",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 9,
+              "surface": "acquiring",
+              "key": "acquiring",
+              "audioId": "ext-004"
+            },
+            {
+              "start": 10,
+              "end": 13,
+              "surface": "new",
+              "key": "new",
+              "audioId": "ext-067"
+            },
+            {
+              "start": 14,
+              "end": 23,
+              "surface": "knowledge",
+              "key": "knowledge",
+              "audioId": "ext-050"
+            },
+            {
+              "start": 24,
+              "end": 27,
+              "surface": "and",
+              "key": "and",
+              "audioId": "ext-008"
+            },
+            {
+              "start": 28,
+              "end": 34,
+              "surface": "skills",
+              "key": "skills",
+              "audioId": "ext-094"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/reading/",
+          "audioId": "ext-143"
+        },
+        {
+          "id": "community-reading-block-011",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .cause-lines p:nth-of-type(1)",
+          "displayText": "总论：Several forces have probably driven this trend.",
+          "spokenText": "Several forces have probably driven this trend.",
+          "meaning": "若干因素很可能推动了这一趋势。",
+          "kind": "template_sentence",
+          "tokens": [
+            {
+              "start": 3,
+              "end": 10,
+              "surface": "Several",
+              "key": "several",
+              "audioId": "ext-092"
+            },
+            {
+              "start": 11,
+              "end": 17,
+              "surface": "forces",
+              "key": "forces",
+              "audioId": "ext-042"
+            },
+            {
+              "start": 18,
+              "end": 22,
+              "surface": "have",
+              "key": "have",
+              "audioId": "ext-045"
+            },
+            {
+              "start": 23,
+              "end": 31,
+              "surface": "probably",
+              "key": "probably",
+              "audioId": "ext-076"
+            },
+            {
+              "start": 32,
+              "end": 38,
+              "surface": "driven",
+              "key": "driven",
+              "audioId": "ext-025"
+            },
+            {
+              "start": 39,
+              "end": 43,
+              "surface": "this",
+              "key": "this",
+              "audioId": "ext-104"
+            },
+            {
+              "start": 44,
+              "end": 49,
+              "surface": "trend",
+              "key": "trend",
+              "audioId": "ext-112"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/community/reading/",
+          "audioId": "ext-133"
+        }
+      ],
+      "audioIds": [
+        "ext-001",
+        "ext-002",
+        "ext-004",
+        "ext-008",
+        "ext-009",
+        "ext-010",
+        "ext-014",
+        "ext-015",
+        "ext-016",
+        "ext-025",
+        "ext-026",
+        "ext-027",
+        "ext-030",
+        "ext-042",
+        "ext-045",
+        "ext-047",
+        "ext-049",
+        "ext-050",
+        "ext-054",
+        "ext-055",
+        "ext-056",
+        "ext-067",
+        "ext-068",
+        "ext-069",
+        "ext-070",
+        "ext-076",
+        "ext-079",
+        "ext-080",
+        "ext-088",
+        "ext-091",
+        "ext-092",
+        "ext-094",
+        "ext-096",
+        "ext-098",
+        "ext-102",
+        "ext-104",
+        "ext-107",
+        "ext-112",
+        "ext-133",
+        "ext-137",
+        "ext-138",
+        "ext-139",
+        "ext-140",
+        "ext-141",
+        "ext-142",
+        "ext-143"
+      ]
+    },
+    "life-culture": {
+      "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/life/culture/",
+      "title": "文体消费",
+      "blocks": [
+        {
+          "id": "life-culture-block-001",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .theme-block .en-phrase",
+          "displayText": "spending on culture, sports and leisure",
+          "spokenText": "spending on culture, sports and leisure",
+          "meaning": "文体休闲消费",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 8,
+              "surface": "spending",
+              "key": "spending",
+              "audioId": "ext-097"
+            },
+            {
+              "start": 9,
+              "end": 11,
+              "surface": "on",
+              "key": "on",
+              "audioId": "ext-072"
+            },
+            {
+              "start": 12,
+              "end": 19,
+              "surface": "culture",
+              "key": "culture",
+              "audioId": "ext-021"
+            },
+            {
+              "start": 21,
+              "end": 27,
+              "surface": "sports",
+              "key": "sports",
+              "audioId": "ext-099"
+            },
+            {
+              "start": 28,
+              "end": 31,
+              "surface": "and",
+              "key": "and",
+              "audioId": "ext-008"
+            },
+            {
+              "start": 32,
+              "end": 39,
+              "surface": "leisure",
+              "key": "leisure",
+              "audioId": "ext-051"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/life/culture/",
+          "audioId": "ext-144"
+        },
+        {
+          "id": "life-culture-block-002",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .name-block .name-version:nth-of-type(1) .en-phrase",
+          "displayText": "changes in per capita expenditure on culture, sports and leisure among residents of a city",
+          "spokenText": "changes in per capita expenditure on culture, sports and leisure among residents of a city",
+          "meaning": "某市居民人均文体休闲消费支出变化",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 7,
+              "surface": "changes",
+              "key": "changes",
+              "audioId": "ext-014"
+            },
+            {
+              "start": 8,
+              "end": 10,
+              "surface": "in",
+              "key": "in",
+              "audioId": "ext-049"
+            },
+            {
+              "start": 11,
+              "end": 14,
+              "surface": "per",
+              "key": "per",
+              "audioId": "ext-074"
+            },
+            {
+              "start": 15,
+              "end": 21,
+              "surface": "capita",
+              "key": "capita",
+              "audioId": "ext-011"
+            },
+            {
+              "start": 22,
+              "end": 33,
+              "surface": "expenditure",
+              "key": "expenditure",
+              "audioId": "ext-034"
+            },
+            {
+              "start": 34,
+              "end": 36,
+              "surface": "on",
+              "key": "on",
+              "audioId": "ext-072"
+            },
+            {
+              "start": 37,
+              "end": 44,
+              "surface": "culture",
+              "key": "culture",
+              "audioId": "ext-021"
+            },
+            {
+              "start": 46,
+              "end": 52,
+              "surface": "sports",
+              "key": "sports",
+              "audioId": "ext-099"
+            },
+            {
+              "start": 53,
+              "end": 56,
+              "surface": "and",
+              "key": "and",
+              "audioId": "ext-008"
+            },
+            {
+              "start": 57,
+              "end": 64,
+              "surface": "leisure",
+              "key": "leisure",
+              "audioId": "ext-051"
+            },
+            {
+              "start": 65,
+              "end": 70,
+              "surface": "among",
+              "key": "among",
+              "audioId": "ext-007"
+            },
+            {
+              "start": 71,
+              "end": 80,
+              "surface": "residents",
+              "key": "residents",
+              "audioId": "ext-086"
+            },
+            {
+              "start": 81,
+              "end": 83,
+              "surface": "of",
+              "key": "of",
+              "audioId": "ext-069"
+            },
+            {
+              "start": 84,
+              "end": 85,
+              "surface": "a",
+              "key": "a",
+              "audioId": "ext-001"
+            },
+            {
+              "start": 86,
+              "end": 90,
+              "surface": "city",
+              "key": "city",
+              "audioId": "ext-015"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/life/culture/",
+          "audioId": "ext-145"
+        },
+        {
+          "id": "life-culture-block-003",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .name-block .name-version:nth-of-type(2) .en-phrase",
+          "displayText": "changes in cost on culture and sports in a city",
+          "spokenText": "changes in cost on culture and sports in a city",
+          "meaning": "某市居民人均文体休闲消费支出变化",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 7,
+              "surface": "changes",
+              "key": "changes",
+              "audioId": "ext-014"
+            },
+            {
+              "start": 8,
+              "end": 10,
+              "surface": "in",
+              "key": "in",
+              "audioId": "ext-049"
+            },
+            {
+              "start": 11,
+              "end": 15,
+              "surface": "cost",
+              "key": "cost",
+              "audioId": "ext-019"
+            },
+            {
+              "start": 16,
+              "end": 18,
+              "surface": "on",
+              "key": "on",
+              "audioId": "ext-072"
+            },
+            {
+              "start": 19,
+              "end": 26,
+              "surface": "culture",
+              "key": "culture",
+              "audioId": "ext-021"
+            },
+            {
+              "start": 27,
+              "end": 30,
+              "surface": "and",
+              "key": "and",
+              "audioId": "ext-008"
+            },
+            {
+              "start": 31,
+              "end": 37,
+              "surface": "sports",
+              "key": "sports",
+              "audioId": "ext-099"
+            },
+            {
+              "start": 38,
+              "end": 40,
+              "surface": "in",
+              "key": "in",
+              "audioId": "ext-049"
+            },
+            {
+              "start": 41,
+              "end": 42,
+              "surface": "a",
+              "key": "a",
+              "audioId": "ext-001"
+            },
+            {
+              "start": 43,
+              "end": 47,
+              "surface": "city",
+              "key": "city",
+              "audioId": "ext-015"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/life/culture/",
+          "audioId": "ext-146"
+        },
+        {
+          "id": "life-culture-block-004",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .variable-list li:nth-child(1) p",
+          "displayText": "culture and entertainment",
+          "spokenText": "culture and entertainment",
+          "meaning": "文化娱乐",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 7,
+              "surface": "culture",
+              "key": "culture",
+              "audioId": "ext-021"
+            },
+            {
+              "start": 8,
+              "end": 11,
+              "surface": "and",
+              "key": "and",
+              "audioId": "ext-008"
+            },
+            {
+              "start": 12,
+              "end": 25,
+              "surface": "entertainment",
+              "key": "entertainment",
+              "audioId": "ext-031"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/life/culture/",
+          "audioId": "ext-147"
+        },
+        {
+          "id": "life-culture-block-005",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .variable-list li:nth-child(2) p",
+          "displayText": "sports and fitness",
+          "spokenText": "sports and fitness",
+          "meaning": "体育健身",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 6,
+              "surface": "sports",
+              "key": "sports",
+              "audioId": "ext-099"
+            },
+            {
+              "start": 7,
+              "end": 10,
+              "surface": "and",
+              "key": "and",
+              "audioId": "ext-008"
+            },
+            {
+              "start": 11,
+              "end": 18,
+              "surface": "fitness",
+              "key": "fitness",
+              "audioId": "ext-040"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/life/culture/",
+          "audioId": "ext-148"
+        },
+        {
+          "id": "life-culture-block-006",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .word-list li:nth-child(1) strong[lang=\"en\"]",
+          "displayText": "per capita expenditure",
+          "spokenText": "per capita expenditure",
+          "meaning": "人均支出",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 3,
+              "surface": "per",
+              "key": "per",
+              "audioId": "ext-074"
+            },
+            {
+              "start": 4,
+              "end": 10,
+              "surface": "capita",
+              "key": "capita",
+              "audioId": "ext-011"
+            },
+            {
+              "start": 11,
+              "end": 22,
+              "surface": "expenditure",
+              "key": "expenditure",
+              "audioId": "ext-034"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/life/culture/",
+          "audioId": "ext-149"
+        },
+        {
+          "id": "life-culture-block-007",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .word-list li:nth-child(2) strong[lang=\"en\"]",
+          "displayText": "leisure",
+          "spokenText": "leisure",
+          "meaning": "闲暇；休闲",
+          "kind": "word",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 7,
+              "surface": "leisure",
+              "key": "leisure",
+              "audioId": "ext-051"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/life/culture/",
+          "audioId": "ext-051"
+        },
+        {
+          "id": "life-culture-block-008",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .word-list li:nth-child(3) strong[lang=\"en\"]",
+          "displayText": "entertainment",
+          "spokenText": "entertainment",
+          "meaning": "娱乐",
+          "kind": "word",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 13,
+              "surface": "entertainment",
+              "key": "entertainment",
+              "audioId": "ext-031"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/life/culture/",
+          "audioId": "ext-031"
+        },
+        {
+          "id": "life-culture-block-009",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .memory-list li:nth-child(1) p",
+          "displayText": "enriching spiritual lives",
+          "spokenText": "enriching spiritual lives",
+          "meaning": "丰富精神生活",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 9,
+              "surface": "enriching",
+              "key": "enriching",
+              "audioId": "ext-030"
+            },
+            {
+              "start": 10,
+              "end": 19,
+              "surface": "spiritual",
+              "key": "spiritual",
+              "audioId": "ext-098"
+            },
+            {
+              "start": 20,
+              "end": 25,
+              "surface": "lives",
+              "key": "lives",
+              "audioId": "ext-054"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/life/culture/",
+          "audioId": "ext-142"
+        },
+        {
+          "id": "life-culture-block-010",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .memory-list li:nth-child(2) p",
+          "displayText": "relieving stress",
+          "spokenText": "relieving stress",
+          "meaning": "缓解压力",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 9,
+              "surface": "relieving",
+              "key": "relieving",
+              "audioId": "ext-084"
+            },
+            {
+              "start": 10,
+              "end": 16,
+              "surface": "stress",
+              "key": "stress",
+              "audioId": "ext-101"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/life/culture/",
+          "audioId": "ext-150"
+        },
+        {
+          "id": "life-culture-block-011",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .memory-list li:nth-child(3) p",
+          "displayText": "improving quality of life",
+          "spokenText": "improving quality of life",
+          "meaning": "提高生活质量",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 9,
+              "surface": "improving",
+              "key": "improving",
+              "audioId": "ext-048"
+            },
+            {
+              "start": 10,
+              "end": 17,
+              "surface": "quality",
+              "key": "quality",
+              "audioId": "ext-079"
+            },
+            {
+              "start": 18,
+              "end": 20,
+              "surface": "of",
+              "key": "of",
+              "audioId": "ext-069"
+            },
+            {
+              "start": 21,
+              "end": 25,
+              "surface": "life",
+              "key": "life",
+              "audioId": "ext-052"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/life/culture/",
+          "audioId": "ext-124"
+        },
+        {
+          "id": "life-culture-block-012",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .cause-lines p:nth-of-type(1)",
+          "displayText": "总论：Several forces have probably driven this trend.",
+          "spokenText": "Several forces have probably driven this trend.",
+          "meaning": "若干因素很可能推动了这一趋势。",
+          "kind": "template_sentence",
+          "tokens": [
+            {
+              "start": 3,
+              "end": 10,
+              "surface": "Several",
+              "key": "several",
+              "audioId": "ext-092"
+            },
+            {
+              "start": 11,
+              "end": 17,
+              "surface": "forces",
+              "key": "forces",
+              "audioId": "ext-042"
+            },
+            {
+              "start": 18,
+              "end": 22,
+              "surface": "have",
+              "key": "have",
+              "audioId": "ext-045"
+            },
+            {
+              "start": 23,
+              "end": 31,
+              "surface": "probably",
+              "key": "probably",
+              "audioId": "ext-076"
+            },
+            {
+              "start": 32,
+              "end": 38,
+              "surface": "driven",
+              "key": "driven",
+              "audioId": "ext-025"
+            },
+            {
+              "start": 39,
+              "end": 43,
+              "surface": "this",
+              "key": "this",
+              "audioId": "ext-104"
+            },
+            {
+              "start": 44,
+              "end": 49,
+              "surface": "trend",
+              "key": "trend",
+              "audioId": "ext-112"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/life/culture/",
+          "audioId": "ext-133"
+        }
+      ],
+      "audioIds": [
+        "ext-001",
+        "ext-007",
+        "ext-008",
+        "ext-011",
+        "ext-014",
+        "ext-015",
+        "ext-019",
+        "ext-021",
+        "ext-025",
+        "ext-030",
+        "ext-031",
+        "ext-034",
+        "ext-040",
+        "ext-042",
+        "ext-045",
+        "ext-048",
+        "ext-049",
+        "ext-051",
+        "ext-052",
+        "ext-054",
+        "ext-069",
+        "ext-072",
+        "ext-074",
+        "ext-076",
+        "ext-079",
+        "ext-084",
+        "ext-086",
+        "ext-092",
+        "ext-097",
+        "ext-098",
+        "ext-099",
+        "ext-101",
+        "ext-104",
+        "ext-112",
+        "ext-124",
+        "ext-133",
+        "ext-142",
+        "ext-144",
+        "ext-145",
+        "ext-146",
+        "ext-147",
+        "ext-148",
+        "ext-149",
+        "ext-150"
+      ]
+    },
+    "life-commuting": {
+      "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/life/commuting/",
+      "title": "通勤方式",
+      "blocks": [
+        {
+          "id": "life-commuting-block-001",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .theme-block .en-phrase",
+          "displayText": "commuting modes",
+          "spokenText": "commuting modes",
+          "meaning": "居民通勤方式",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 9,
+              "surface": "commuting",
+              "key": "commuting",
+              "audioId": "ext-017"
+            },
+            {
+              "start": 10,
+              "end": 15,
+              "surface": "modes",
+              "key": "modes",
+              "audioId": "ext-063"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/life/commuting/",
+          "audioId": "ext-151"
+        },
+        {
+          "id": "life-commuting-block-002",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .name-block .en-phrase",
+          "displayText": "changes in the shares of major commuting modes for residents in a city",
+          "spokenText": "changes in the shares of major commuting modes for residents in a city",
+          "meaning": "某市居民主要通勤方式占比变化",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 7,
+              "surface": "changes",
+              "key": "changes",
+              "audioId": "ext-014"
+            },
+            {
+              "start": 8,
+              "end": 10,
+              "surface": "in",
+              "key": "in",
+              "audioId": "ext-049"
+            },
+            {
+              "start": 11,
+              "end": 14,
+              "surface": "the",
+              "key": "the",
+              "audioId": "ext-102"
+            },
+            {
+              "start": 15,
+              "end": 21,
+              "surface": "shares",
+              "key": "shares",
+              "audioId": "ext-093"
+            },
+            {
+              "start": 22,
+              "end": 24,
+              "surface": "of",
+              "key": "of",
+              "audioId": "ext-069"
+            },
+            {
+              "start": 25,
+              "end": 30,
+              "surface": "major",
+              "key": "major",
+              "audioId": "ext-058"
+            },
+            {
+              "start": 31,
+              "end": 40,
+              "surface": "commuting",
+              "key": "commuting",
+              "audioId": "ext-017"
+            },
+            {
+              "start": 41,
+              "end": 46,
+              "surface": "modes",
+              "key": "modes",
+              "audioId": "ext-063"
+            },
+            {
+              "start": 47,
+              "end": 50,
+              "surface": "for",
+              "key": "for",
+              "audioId": "ext-041"
+            },
+            {
+              "start": 51,
+              "end": 60,
+              "surface": "residents",
+              "key": "residents",
+              "audioId": "ext-086"
+            },
+            {
+              "start": 61,
+              "end": 63,
+              "surface": "in",
+              "key": "in",
+              "audioId": "ext-049"
+            },
+            {
+              "start": 64,
+              "end": 65,
+              "surface": "a",
+              "key": "a",
+              "audioId": "ext-001"
+            },
+            {
+              "start": 66,
+              "end": 70,
+              "surface": "city",
+              "key": "city",
+              "audioId": "ext-015"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/life/commuting/",
+          "audioId": "ext-152"
+        },
+        {
+          "id": "life-commuting-block-003",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .variable-list li:nth-child(1) p",
+          "displayText": "public transport",
+          "spokenText": "public transport",
+          "meaning": "公共交通",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 6,
+              "surface": "public",
+              "key": "public",
+              "audioId": "ext-078"
+            },
+            {
+              "start": 7,
+              "end": 16,
+              "surface": "transport",
+              "key": "transport",
+              "audioId": "ext-110"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/life/commuting/",
+          "audioId": "ext-153"
+        },
+        {
+          "id": "life-commuting-block-004",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .variable-list li:nth-child(2) p",
+          "displayText": "walking or cycling",
+          "spokenText": "walking or cycling",
+          "meaning": "步行或骑行",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 7,
+              "surface": "walking",
+              "key": "walking",
+              "audioId": "ext-113"
+            },
+            {
+              "start": 8,
+              "end": 10,
+              "surface": "or",
+              "key": "or",
+              "audioId": "ext-073"
+            },
+            {
+              "start": 11,
+              "end": 18,
+              "surface": "cycling",
+              "key": "cycling",
+              "audioId": "ext-022"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/life/commuting/",
+          "audioId": "ext-154"
+        },
+        {
+          "id": "life-commuting-block-005",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .variable-list li:nth-child(3) p",
+          "displayText": "car travel",
+          "spokenText": "car travel",
+          "meaning": "小汽车出行",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 3,
+              "surface": "car",
+              "key": "car",
+              "audioId": "ext-012"
+            },
+            {
+              "start": 4,
+              "end": 10,
+              "surface": "travel",
+              "key": "travel",
+              "audioId": "ext-111"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/life/commuting/",
+          "audioId": "ext-155"
+        },
+        {
+          "id": "life-commuting-block-006",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .word-list li:nth-child(1) strong[lang=\"en\"]",
+          "displayText": "commuting",
+          "spokenText": "commuting",
+          "meaning": "通勤；上下班往返",
+          "kind": "word",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 9,
+              "surface": "commuting",
+              "key": "commuting",
+              "audioId": "ext-017"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/life/commuting/",
+          "audioId": "ext-017"
+        },
+        {
+          "id": "life-commuting-block-007",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .word-list li:nth-child(2) strong[lang=\"en\"]",
+          "displayText": "mode",
+          "spokenText": "mode",
+          "meaning": "方式；模式",
+          "kind": "word",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 4,
+              "surface": "mode",
+              "key": "mode",
+              "audioId": "ext-062"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/life/commuting/",
+          "audioId": "ext-062"
+        },
+        {
+          "id": "life-commuting-block-008",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .word-list li:nth-child(3) strong[lang=\"en\"]",
+          "displayText": "transport",
+          "spokenText": "transport",
+          "meaning": "交通运输；交通工具",
+          "kind": "word",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 9,
+              "surface": "transport",
+              "key": "transport",
+              "audioId": "ext-110"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/life/commuting/",
+          "audioId": "ext-110"
+        },
+        {
+          "id": "life-commuting-block-009",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .word-list li:nth-child(4) strong[lang=\"en\"]",
+          "displayText": "cycling",
+          "spokenText": "cycling",
+          "meaning": "骑自行车；骑行",
+          "kind": "word",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 7,
+              "surface": "cycling",
+              "key": "cycling",
+              "audioId": "ext-022"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/life/commuting/",
+          "audioId": "ext-022"
+        },
+        {
+          "id": "life-commuting-block-010",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .word-list li:nth-child(5) strong[lang=\"en\"]",
+          "displayText": "travel",
+          "spokenText": "travel",
+          "meaning": "出行；旅行",
+          "kind": "word",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 6,
+              "surface": "travel",
+              "key": "travel",
+              "audioId": "ext-111"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/life/commuting/",
+          "audioId": "ext-111"
+        },
+        {
+          "id": "life-commuting-block-011",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .memory-list li:nth-child(1) p",
+          "displayText": "saving money",
+          "spokenText": "saving money",
+          "meaning": "节省金钱",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 6,
+              "surface": "saving",
+              "key": "saving",
+              "audioId": "ext-090"
+            },
+            {
+              "start": 7,
+              "end": 12,
+              "surface": "money",
+              "key": "money",
+              "audioId": "ext-064"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/life/commuting/",
+          "audioId": "ext-156"
+        },
+        {
+          "id": "life-commuting-block-012",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .memory-list li:nth-child(2) p",
+          "displayText": "reducing carbon emissions",
+          "spokenText": "reducing carbon emissions",
+          "meaning": "减少碳排放",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 8,
+              "surface": "reducing",
+              "key": "reducing",
+              "audioId": "ext-081"
+            },
+            {
+              "start": 9,
+              "end": 15,
+              "surface": "carbon",
+              "key": "carbon",
+              "audioId": "ext-013"
+            },
+            {
+              "start": 16,
+              "end": 25,
+              "surface": "emissions",
+              "key": "emissions",
+              "audioId": "ext-029"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/life/commuting/",
+          "audioId": "ext-157"
+        },
+        {
+          "id": "life-commuting-block-013",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .memory-list li:nth-child(3) p",
+          "displayText": "making travel more convenient",
+          "spokenText": "making travel more convenient",
+          "meaning": "使出行更加便利",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 0,
+              "end": 6,
+              "surface": "making",
+              "key": "making",
+              "audioId": "ext-059"
+            },
+            {
+              "start": 7,
+              "end": 13,
+              "surface": "travel",
+              "key": "travel",
+              "audioId": "ext-111"
+            },
+            {
+              "start": 14,
+              "end": 18,
+              "surface": "more",
+              "key": "more",
+              "audioId": "ext-065"
+            },
+            {
+              "start": 19,
+              "end": 29,
+              "surface": "convenient",
+              "key": "convenient",
+              "audioId": "ext-018"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/life/commuting/",
+          "audioId": "ext-158"
+        },
+        {
+          "id": "life-commuting-block-014",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .cause-lines p:nth-of-type(1)",
+          "displayText": "总论：Several forces have probably driven this trend.",
+          "spokenText": "Several forces have probably driven this trend.",
+          "meaning": "若干因素很可能推动了这一趋势。",
+          "kind": "template_sentence",
+          "tokens": [
+            {
+              "start": 3,
+              "end": 10,
+              "surface": "Several",
+              "key": "several",
+              "audioId": "ext-092"
+            },
+            {
+              "start": 11,
+              "end": 17,
+              "surface": "forces",
+              "key": "forces",
+              "audioId": "ext-042"
+            },
+            {
+              "start": 18,
+              "end": 22,
+              "surface": "have",
+              "key": "have",
+              "audioId": "ext-045"
+            },
+            {
+              "start": 23,
+              "end": 31,
+              "surface": "probably",
+              "key": "probably",
+              "audioId": "ext-076"
+            },
+            {
+              "start": 32,
+              "end": 38,
+              "surface": "driven",
+              "key": "driven",
+              "audioId": "ext-025"
+            },
+            {
+              "start": 39,
+              "end": 43,
+              "surface": "this",
+              "key": "this",
+              "audioId": "ext-104"
+            },
+            {
+              "start": 44,
+              "end": 49,
+              "surface": "trend",
+              "key": "trend",
+              "audioId": "ext-112"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/life/commuting/",
+          "audioId": "ext-133"
+        },
+        {
+          "id": "life-commuting-block-015",
+          "chartId": "chart-1",
+          "selector": "#chart-1 .cause-lines p:nth-of-type(3)",
+          "displayText": "低碳生活方式 low-carbon lifestyles",
+          "spokenText": "low-carbon lifestyles",
+          "meaning": "低碳生活方式",
+          "kind": "phrase",
+          "tokens": [
+            {
+              "start": 7,
+              "end": 10,
+              "surface": "low",
+              "key": "low",
+              "audioId": "ext-057"
+            },
+            {
+              "start": 11,
+              "end": 17,
+              "surface": "carbon",
+              "key": "carbon",
+              "audioId": "ext-013"
+            },
+            {
+              "start": 18,
+              "end": 28,
+              "surface": "lifestyles",
+              "key": "lifestyles",
+              "audioId": "ext-053"
+            }
+          ],
+          "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/life/commuting/",
+          "audioId": "ext-159"
+        }
+      ],
+      "audioIds": [
+        "ext-001",
+        "ext-012",
+        "ext-013",
+        "ext-014",
+        "ext-015",
+        "ext-017",
+        "ext-018",
+        "ext-022",
+        "ext-025",
+        "ext-029",
+        "ext-041",
+        "ext-042",
+        "ext-045",
+        "ext-049",
+        "ext-053",
+        "ext-057",
+        "ext-058",
+        "ext-059",
+        "ext-062",
+        "ext-063",
+        "ext-064",
+        "ext-065",
+        "ext-069",
+        "ext-073",
+        "ext-076",
+        "ext-078",
+        "ext-081",
+        "ext-086",
+        "ext-090",
+        "ext-092",
+        "ext-093",
+        "ext-102",
+        "ext-104",
+        "ext-110",
+        "ext-111",
+        "ext-112",
+        "ext-113",
+        "ext-133",
+        "ext-151",
+        "ext-152",
+        "ext-153",
+        "ext-154",
+        "ext-155",
+        "ext-156",
+        "ext-157",
+        "ext-158",
+        "ext-159"
+      ]
+    }
+  },
+  "glossary": {
+    "a": {
+      "key": "a",
+      "meaning": "一个；一座",
+      "pos": "冠词",
+      "lemma": "a",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-001"
+    },
+    "access": {
+      "key": "access",
+      "meaning": "获取；使用的机会",
+      "pos": "名词",
+      "lemma": "access",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-002"
+    },
+    "account": {
+      "key": "account",
+      "meaning": "解释；说明（account for）",
+      "pos": "动词",
+      "lemma": "account",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-003"
+    },
+    "acquiring": {
+      "key": "acquiring",
+      "meaning": "获得；获取",
+      "pos": "动词-ing形式",
+      "lemma": "acquire",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-004"
+    },
+    "activities": {
+      "key": "activities",
+      "meaning": "活动",
+      "pos": "名词复数",
+      "lemma": "activity",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-005"
+    },
+    "adults": {
+      "key": "adults",
+      "meaning": "成年人",
+      "pos": "名词复数",
+      "lemma": "adult",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-006"
+    },
+    "among": {
+      "key": "among",
+      "meaning": "在……之中",
+      "pos": "介词",
+      "lemma": "among",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-007"
+    },
+    "and": {
+      "key": "and",
+      "meaning": "和；与",
+      "pos": "连词",
+      "lemma": "and",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-008"
+    },
+    "annual": {
+      "key": "annual",
+      "meaning": "每年的；年度的",
+      "pos": "形容词",
+      "lemma": "annual",
+      "memory": [
+        "（an一+n年+ual后缀）"
+      ],
+      "meaningSource": "原讲义",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ext-009"
+    },
+    "book": {
+      "key": "book",
+      "meaning": "书；图书",
+      "pos": "名词",
+      "lemma": "book",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-010"
+    },
+    "capita": {
+      "key": "capita",
+      "meaning": "人（per capita 表示“人均”）",
+      "pos": "短语组成词",
+      "lemma": "capita",
+      "memory": [
+        "（per 是每+ capita拆成 cap“帽子”＋i“我”＋ta“他”——我和他一人一顶帽子，按人头算，就是人均）"
+      ],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "原讲义 per capita expenditure 讲解",
+      "audioId": "ext-011"
+    },
+    "car": {
+      "key": "car",
+      "meaning": "小汽车",
+      "pos": "名词",
+      "lemma": "car",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-012"
+    },
+    "carbon": {
+      "key": "carbon",
+      "meaning": "碳",
+      "pos": "名词",
+      "lemma": "carbon",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-013"
+    },
+    "changes": {
+      "key": "changes",
+      "meaning": "变化",
+      "pos": "名词复数",
+      "lemma": "change",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-014"
+    },
+    "city": {
+      "key": "city",
+      "meaning": "城市",
+      "pos": "名词",
+      "lemma": "city",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-015"
+    },
+    "community": {
+      "key": "community",
+      "meaning": "社区",
+      "pos": "名词",
+      "lemma": "community",
+      "memory": [
+        "（com 一起+m民+unity 是团结 , 组成社区）"
+      ],
+      "meaningSource": "原讲义",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ext-016"
+    },
+    "commuting": {
+      "key": "commuting",
+      "meaning": "通勤；上下班往返",
+      "pos": "名词/动词-ing形式",
+      "lemma": "commute",
+      "memory": [
+        "（com一起+mute木头，上下班路上，像木头）"
+      ],
+      "meaningSource": "原讲义",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ext-017"
+    },
+    "convenient": {
+      "key": "convenient",
+      "meaning": "便利的；方便的",
+      "pos": "形容词",
+      "lemma": "convenient",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-018"
+    },
+    "cost": {
+      "key": "cost",
+      "meaning": "费用；成本",
+      "pos": "名词",
+      "lemma": "cost",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-019"
+    },
+    "cultural": {
+      "key": "cultural",
+      "meaning": "文化的",
+      "pos": "形容词",
+      "lemma": "cultural",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-020"
+    },
+    "culture": {
+      "key": "culture",
+      "meaning": "文化",
+      "pos": "名词",
+      "lemma": "culture",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-021"
+    },
+    "cycling": {
+      "key": "cycling",
+      "meaning": "骑自行车；骑行",
+      "pos": "名词/动词-ing形式",
+      "lemma": "cycle",
+      "memory": [
+        "（bicycle“自行车”去掉 bi，剩下 cycle，就是骑行。）"
+      ],
+      "meaningSource": "原讲义",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ext-022"
+    },
+    "daily": {
+      "key": "daily",
+      "meaning": "日常的；每天的",
+      "pos": "形容词",
+      "lemma": "daily",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-023"
+    },
+    "delivery": {
+      "key": "delivery",
+      "meaning": "递送；配送",
+      "pos": "名词",
+      "lemma": "delivery",
+      "memory": [
+        "（de递+li礼+ve物）"
+      ],
+      "meaningSource": "原讲义",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ext-024"
+    },
+    "driven": {
+      "key": "driven",
+      "meaning": "推动；促成",
+      "pos": "过去分词",
+      "lemma": "drive",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-025"
+    },
+    "easier": {
+      "key": "easier",
+      "meaning": "更容易的",
+      "pos": "形容词比较级",
+      "lemma": "easy",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-026"
+    },
+    "educational": {
+      "key": "educational",
+      "meaning": "教育的",
+      "pos": "形容词",
+      "lemma": "educational",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-027"
+    },
+    "effort": {
+      "key": "effort",
+      "meaning": "精力；努力",
+      "pos": "名词",
+      "lemma": "effort",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-028"
+    },
+    "emissions": {
+      "key": "emissions",
+      "meaning": "排放；排放量",
+      "pos": "名词复数",
+      "lemma": "emission",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-029"
+    },
+    "enriching": {
+      "key": "enriching",
+      "meaning": "丰富",
+      "pos": "动词-ing形式",
+      "lemma": "enrich",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-030"
+    },
+    "entertainment": {
+      "key": "entertainment",
+      "meaning": "娱乐",
+      "pos": "名词",
+      "lemma": "entertainment",
+      "memory": [
+        "（enter“进入”＋tain 近音联想 ten“10”：进入游乐园，十个项目轮着玩 → 娱乐）"
+      ],
+      "meaningSource": "原讲义",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ext-031"
+    },
+    "exercise": {
+      "key": "exercise",
+      "meaning": "锻炼；运动",
+      "pos": "名词/动词",
+      "lemma": "exercise",
+      "memory": [
+        "（ex 向外+er 儿+cise /size“尺寸”；让儿子出去锻炼，把腰围尺寸减下来。）"
+      ],
+      "meaningSource": "原讲义",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ext-032"
+    },
+    "exercising": {
+      "key": "exercising",
+      "meaning": "锻炼；运动",
+      "pos": "动词-ing形式",
+      "lemma": "exercise",
+      "memory": [
+        "（ex 向外+er 儿+cise /size“尺寸”；让儿子出去锻炼，把腰围尺寸减下来。）"
+      ],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ext-033"
+    },
+    "expenditure": {
+      "key": "expenditure",
+      "meaning": "支出",
+      "pos": "名词",
+      "lemma": "expenditure",
+      "memory": [
+        "（expenditure“支出”， 把开头的 s 换成 ex → expend，再加 iture）"
+      ],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "原讲义 per capita expenditure 讲解",
+      "audioId": "ext-034"
+    },
+    "express": {
+      "key": "express",
+      "meaning": "特快的；快递",
+      "pos": "形容词",
+      "lemma": "express",
+      "memory": [
+        "（ex“向外”＋press“按”，包裹快速向外送出）"
+      ],
+      "meaningSource": "原讲义",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ext-035"
+    },
+    "facilities": {
+      "key": "facilities",
+      "meaning": "设施",
+      "pos": "名词复数",
+      "lemma": "facility",
+      "memory": [
+        "（fa发+ci次+li力+ty 体育—复数把 y 换成 ies→facilities。）"
+      ],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ext-036"
+    },
+    "facility": {
+      "key": "facility",
+      "meaning": "设施",
+      "pos": "名词",
+      "lemma": "facility",
+      "memory": [
+        "（fa发+ci次+li力+ty 体育—复数把 y 换成 ies→facilities。）"
+      ],
+      "meaningSource": "原讲义",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ext-037"
+    },
+    "factors": {
+      "key": "factors",
+      "meaning": "因素",
+      "pos": "名词复数",
+      "lemma": "factor",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-038"
+    },
+    "findings": {
+      "key": "findings",
+      "meaning": "调查结果；研究发现",
+      "pos": "名词复数",
+      "lemma": "finding",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-039"
+    },
+    "fitness": {
+      "key": "fitness",
+      "meaning": "健身；健康",
+      "pos": "名词",
+      "lemma": "fitness",
+      "memory": [
+        "（fit健康的+加 ness，表示健康状态）"
+      ],
+      "meaningSource": "原讲义",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ext-040"
+    },
+    "for": {
+      "key": "for",
+      "meaning": "对于；为了；在 account for 中构成“解释”",
+      "pos": "介词",
+      "lemma": "for",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-041"
+    },
+    "forces": {
+      "key": "forces",
+      "meaning": "推动力量；因素",
+      "pos": "名词复数",
+      "lemma": "force",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-042"
+    },
+    "ground": {
+      "key": "ground",
+      "meaning": "地面；场地",
+      "pos": "名词",
+      "lemma": "ground",
+      "memory": [],
+      "meaningSource": "原讲义",
+      "memorySource": "",
+      "audioId": "ext-043"
+    },
+    "grounds": {
+      "key": "grounds",
+      "meaning": "场地",
+      "pos": "名词复数",
+      "lemma": "ground",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-044"
+    },
+    "have": {
+      "key": "have",
+      "meaning": "与 driven 构成现在完成时",
+      "pos": "助动词",
+      "lemma": "have",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-045"
+    },
+    "health": {
+      "key": "health",
+      "meaning": "健康",
+      "pos": "名词",
+      "lemma": "health",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-046"
+    },
+    "high": {
+      "key": "high",
+      "meaning": "高的（high-quality 表示“高质量的”）",
+      "pos": "形容词",
+      "lemma": "high",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-047"
+    },
+    "improving": {
+      "key": "improving",
+      "meaning": "提高；改善",
+      "pos": "动词-ing形式",
+      "lemma": "improve",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-048"
+    },
+    "in": {
+      "key": "in",
+      "meaning": "在……方面；在……中",
+      "pos": "介词",
+      "lemma": "in",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-049"
+    },
+    "knowledge": {
+      "key": "knowledge",
+      "meaning": "知识",
+      "pos": "名词",
+      "lemma": "knowledge",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-050"
+    },
+    "leisure": {
+      "key": "leisure",
+      "meaning": "闲暇；休闲",
+      "pos": "名词",
+      "lemma": "leisure",
+      "memory": [
+        "（lei 拼音“累”＋sure“肯定”：累了，肯定要留点时间休闲 → 闲暇；休闲。）"
+      ],
+      "meaningSource": "原讲义",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ext-051"
+    },
+    "life": {
+      "key": "life",
+      "meaning": "生活",
+      "pos": "名词",
+      "lemma": "life",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-052"
+    },
+    "lifestyles": {
+      "key": "lifestyles",
+      "meaning": "生活方式",
+      "pos": "名词复数",
+      "lemma": "lifestyle",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-053"
+    },
+    "lives": {
+      "key": "lives",
+      "meaning": "生活（life 的复数）",
+      "pos": "名词复数",
+      "lemma": "life",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-054"
+    },
+    "loan": {
+      "key": "loan",
+      "meaning": "借出；借阅；贷款",
+      "pos": "名词/动词",
+      "lemma": "loan",
+      "memory": [
+        "（近音联想“楼呢”：买楼钱不够，就申请贷款）"
+      ],
+      "meaningSource": "原讲义",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ext-055"
+    },
+    "loans": {
+      "key": "loans",
+      "meaning": "借阅量（这里指图书借阅）",
+      "pos": "名词复数",
+      "lemma": "loan",
+      "memory": [
+        "（近音联想“楼呢”：买楼钱不够，就申请贷款）"
+      ],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ext-056"
+    },
+    "low": {
+      "key": "low",
+      "meaning": "低的（low-carbon 表示“低碳的”）",
+      "pos": "形容词",
+      "lemma": "low",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-057"
+    },
+    "major": {
+      "key": "major",
+      "meaning": "主要的",
+      "pos": "形容词",
+      "lemma": "major",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-058"
+    },
+    "making": {
+      "key": "making",
+      "meaning": "使；让",
+      "pos": "动词-ing形式",
+      "lemma": "make",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-059"
+    },
+    "may": {
+      "key": "may",
+      "meaning": "可能",
+      "pos": "情态动词",
+      "lemma": "may",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-060"
+    },
+    "meal": {
+      "key": "meal",
+      "meaning": "一餐；饭",
+      "pos": "名词",
+      "lemma": "meal",
+      "memory": [
+        "（me“我”＋al 联想 all“全部”， 我全部吃光）"
+      ],
+      "meaningSource": "原讲义",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ext-061"
+    },
+    "mode": {
+      "key": "mode",
+      "meaning": "方式；模式",
+      "pos": "名词",
+      "lemma": "mode",
+      "memory": [
+        "（mo摸+de的，汽车上的模式按钮）"
+      ],
+      "meaningSource": "原讲义",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ext-062"
+    },
+    "modes": {
+      "key": "modes",
+      "meaning": "方式；模式",
+      "pos": "名词复数",
+      "lemma": "mode",
+      "memory": [
+        "（mo摸+de的，汽车上的模式按钮）"
+      ],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ext-063"
+    },
+    "money": {
+      "key": "money",
+      "meaning": "金钱",
+      "pos": "名词",
+      "lemma": "money",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-064"
+    },
+    "more": {
+      "key": "more",
+      "meaning": "更；更加",
+      "pos": "副词",
+      "lemma": "more",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-065"
+    },
+    "needs": {
+      "key": "needs",
+      "meaning": "需求",
+      "pos": "名词复数",
+      "lemma": "need",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-066"
+    },
+    "new": {
+      "key": "new",
+      "meaning": "新的",
+      "pos": "形容词",
+      "lemma": "new",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-067"
+    },
+    "number": {
+      "key": "number",
+      "meaning": "数量",
+      "pos": "名词",
+      "lemma": "number",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-068"
+    },
+    "of": {
+      "key": "of",
+      "meaning": "……的",
+      "pos": "介词",
+      "lemma": "of",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-069"
+    },
+    "offering": {
+      "key": "offering",
+      "meaning": "提供；使……获得",
+      "pos": "动词-ing形式",
+      "lemma": "offer",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-070"
+    },
+    "older": {
+      "key": "older",
+      "meaning": "年纪较大的；较年长的",
+      "pos": "形容词比较级",
+      "lemma": "old",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-071"
+    },
+    "on": {
+      "key": "on",
+      "meaning": "在……方面；用于",
+      "pos": "介词",
+      "lemma": "on",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-072"
+    },
+    "or": {
+      "key": "or",
+      "meaning": "或；或者",
+      "pos": "连词",
+      "lemma": "or",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-073"
+    },
+    "per": {
+      "key": "per",
+      "meaning": "每（per capita 表示“人均”）",
+      "pos": "介词",
+      "lemma": "per",
+      "memory": [
+        "（per 是每+ capita拆成 cap“帽子”＋i“我”＋ta“他”——我和他一人一顶帽子，按人头算，就是人均）"
+      ],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "原讲义 per capita expenditure 讲解",
+      "audioId": "ext-074"
+    },
+    "physical": {
+      "key": "physical",
+      "meaning": "身体的",
+      "pos": "形容词",
+      "lemma": "physical",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-075"
+    },
+    "probably": {
+      "key": "probably",
+      "meaning": "很可能；大概",
+      "pos": "副词",
+      "lemma": "probably",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-076"
+    },
+    "proportion": {
+      "key": "proportion",
+      "meaning": "比例",
+      "pos": "名词",
+      "lemma": "proportion",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-077"
+    },
+    "public": {
+      "key": "public",
+      "meaning": "公共的",
+      "pos": "形容词",
+      "lemma": "public",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-078"
+    },
+    "quality": {
+      "key": "quality",
+      "meaning": "质量；品质",
+      "pos": "名词",
+      "lemma": "quality",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-079"
+    },
+    "reading": {
+      "key": "reading",
+      "meaning": "阅读",
+      "pos": "名词/动词-ing形式",
+      "lemma": "read",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-080"
+    },
+    "reducing": {
+      "key": "reducing",
+      "meaning": "减少",
+      "pos": "动词-ing形式",
+      "lemma": "reduce",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-081"
+    },
+    "regular": {
+      "key": "regular",
+      "meaning": "经常的；有规律的",
+      "pos": "形容词",
+      "lemma": "regular",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-082"
+    },
+    "regularly": {
+      "key": "regularly",
+      "meaning": "经常；有规律地",
+      "pos": "副词",
+      "lemma": "regularly",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-083"
+    },
+    "relieving": {
+      "key": "relieving",
+      "meaning": "缓解；减轻",
+      "pos": "动词-ing形式",
+      "lemma": "relieve",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-084"
+    },
+    "resident": {
+      "key": "resident",
+      "meaning": "居民",
+      "pos": "名词",
+      "lemma": "resident",
+      "memory": [
+        "（president“总统”去掉开头 p，就是 resident：总统卸下头衔，也是一名普通居民。）"
+      ],
+      "meaningSource": "原讲义",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ext-085"
+    },
+    "residents": {
+      "key": "residents",
+      "meaning": "居民",
+      "pos": "名词复数",
+      "lemma": "resident",
+      "memory": [
+        "（president“总统”去掉开头 p，就是 resident：总统卸下头衔，也是一名普通居民。）"
+      ],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ext-086"
+    },
+    "residents'": {
+      "key": "residents'",
+      "meaning": "居民们的",
+      "pos": "复数名词所有格",
+      "lemma": "resident",
+      "memory": [
+        "（president“总统”去掉开头 p，就是 resident：总统卸下头衔，也是一名普通居民。）"
+      ],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ext-087"
+    },
+    "resources": {
+      "key": "resources",
+      "meaning": "资源",
+      "pos": "名词复数",
+      "lemma": "resource",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-088"
+    },
+    "satisfaction": {
+      "key": "satisfaction",
+      "meaning": "满意；满意度",
+      "pos": "名词",
+      "lemma": "satisfaction",
+      "memory": [
+        "（sat坐下+is是+fact事实，ion 名词词尾）"
+      ],
+      "meaningSource": "原讲义",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ext-089"
+    },
+    "saving": {
+      "key": "saving",
+      "meaning": "节省",
+      "pos": "动词-ing形式",
+      "lemma": "save",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-090"
+    },
+    "services": {
+      "key": "services",
+      "meaning": "服务",
+      "pos": "名词复数",
+      "lemma": "service",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-091"
+    },
+    "several": {
+      "key": "several",
+      "meaning": "几个；若干",
+      "pos": "限定词",
+      "lemma": "several",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-092"
+    },
+    "shares": {
+      "key": "shares",
+      "meaning": "占比；比例",
+      "pos": "名词复数",
+      "lemma": "share",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-093"
+    },
+    "skills": {
+      "key": "skills",
+      "meaning": "技能",
+      "pos": "名词复数",
+      "lemma": "skill",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-094"
+    },
+    "social": {
+      "key": "social",
+      "meaning": "社会的；社交的",
+      "pos": "形容词",
+      "lemma": "social",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-095"
+    },
+    "spaces": {
+      "key": "spaces",
+      "meaning": "空间；场所",
+      "pos": "名词复数",
+      "lemma": "space",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-096"
+    },
+    "spending": {
+      "key": "spending",
+      "meaning": "支出；消费",
+      "pos": "名词/动词-ing形式",
+      "lemma": "spend",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-097"
+    },
+    "spiritual": {
+      "key": "spiritual",
+      "meaning": "精神方面的",
+      "pos": "形容词",
+      "lemma": "spiritual",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-098"
+    },
+    "sports": {
+      "key": "sports",
+      "meaning": "体育；运动",
+      "pos": "名词",
+      "lemma": "sport",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-099"
+    },
+    "strengthening": {
+      "key": "strengthening",
+      "meaning": "加强；增强",
+      "pos": "动词-ing形式",
+      "lemma": "strengthen",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-100"
+    },
+    "stress": {
+      "key": "stress",
+      "meaning": "压力",
+      "pos": "名词",
+      "lemma": "stress",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-101"
+    },
+    "the": {
+      "key": "the",
+      "meaning": "定冠词，表示特指",
+      "pos": "冠词",
+      "lemma": "the",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-102"
+    },
+    "these": {
+      "key": "these",
+      "meaning": "这些",
+      "pos": "指示限定词",
+      "lemma": "these",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-103"
+    },
+    "this": {
+      "key": "this",
+      "meaning": "这种；这个",
+      "pos": "指示限定词",
+      "lemma": "this",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-104"
+    },
+    "ties": {
+      "key": "ties",
+      "meaning": "联系；纽带",
+      "pos": "名词复数",
+      "lemma": "tie",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-105"
+    },
+    "time": {
+      "key": "time",
+      "meaning": "时间",
+      "pos": "名词",
+      "lemma": "time",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-106"
+    },
+    "to": {
+      "key": "to",
+      "meaning": "向；通向（access to 表示“获取……”）",
+      "pos": "介词",
+      "lemma": "to",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-107"
+    },
+    "trail": {
+      "key": "trail",
+      "meaning": "小径；步道",
+      "pos": "名词",
+      "lemma": "trail",
+      "memory": [
+        "（tr树旁边+ai爱+l了，树旁边步道）"
+      ],
+      "meaningSource": "原讲义",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ext-108"
+    },
+    "trails": {
+      "key": "trails",
+      "meaning": "小径；步道",
+      "pos": "名词复数",
+      "lemma": "trail",
+      "memory": [
+        "（tr树旁边+ai爱+l了，树旁边步道）"
+      ],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ext-109"
+    },
+    "transport": {
+      "key": "transport",
+      "meaning": "交通运输；交通工具",
+      "pos": "名词",
+      "lemma": "transport",
+      "memory": [
+        "（trans“跨越”+ port“搬运”,就是交通运输。）"
+      ],
+      "meaningSource": "原讲义",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ext-110"
+    },
+    "travel": {
+      "key": "travel",
+      "meaning": "出行；旅行",
+      "pos": "名词/动词",
+      "lemma": "travel",
+      "memory": [],
+      "meaningSource": "原讲义",
+      "memorySource": "",
+      "audioId": "ext-111"
+    },
+    "trend": {
+      "key": "trend",
+      "meaning": "趋势",
+      "pos": "名词",
+      "lemma": "trend",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-112"
+    },
+    "walking": {
+      "key": "walking",
+      "meaning": "步行",
+      "pos": "名词/动词-ing形式",
+      "lemma": "walk",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-113"
+    },
+    "who": {
+      "key": "who",
+      "meaning": "……的人；这里引导定语从句",
+      "pos": "关系代词",
+      "lemma": "who",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-114"
+    },
+    "with": {
+      "key": "with",
+      "meaning": "对于；与（satisfaction with 表示“对……的满意度”）",
+      "pos": "介词",
+      "lemma": "with",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ext-115"
+    }
+  },
+  "vocabulary": {
+    "coreWords": [
+      {
+        "itemId": "ext-001",
+        "kind": "word",
+        "spokenText": "a",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-001.m4a",
+        "sha256": "925ac3b67d6e286b57496efa6ef74cbc0dd782fc8530e4716f601fa96ca76c5d"
+      },
+      {
+        "itemId": "ext-002",
+        "kind": "word",
+        "spokenText": "access",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-002.m4a",
+        "sha256": "ff3bc7a1a78eedae8e344a1d6c42c6abb8769d6539c91f08cbb483b16dd23b88"
+      },
+      {
+        "itemId": "ext-003",
+        "kind": "word",
+        "spokenText": "account",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-003.m4a",
+        "sha256": "85b8c2c52f04ba1c6774fc5eab49b36d1206922a9baffd4e252b5612ac8162c6"
+      },
+      {
+        "itemId": "ext-004",
+        "kind": "word",
+        "spokenText": "acquiring",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-004.m4a",
+        "sha256": "fd2c2f3bcd55ed512a705b7ae7ceaacaf63dd0143e506a97e7474af8b8b84b3b"
+      },
+      {
+        "itemId": "ext-005",
+        "kind": "word",
+        "spokenText": "activities",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-005.m4a",
+        "sha256": "3db388b94de5a4b6f64f067d9946008a2ec23d5b3218f658b62d861003c349d4"
+      },
+      {
+        "itemId": "ext-006",
+        "kind": "word",
+        "spokenText": "adults",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-006.m4a",
+        "sha256": "5ee487cefe3cc626f71a54f3eb14700b87580ca5928ee14d1f089a9cd79aa3df"
+      },
+      {
+        "itemId": "ext-007",
+        "kind": "word",
+        "spokenText": "among",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-007.m4a",
+        "sha256": "bd4979004a2198fe6ef227ab568e27c5fd64395f5df90676b8e5d1ec5faa8667"
+      },
+      {
+        "itemId": "ext-008",
+        "kind": "word",
+        "spokenText": "and",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-008.m4a",
+        "sha256": "0fe52a8904f58876825faa304c8894134fd8a8497117ad3fab7dd718cc3f5b6a"
+      },
+      {
+        "itemId": "ext-009",
+        "kind": "word",
+        "spokenText": "annual",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-009.m4a",
+        "sha256": "838f7d1932c6508362072ac119885948297ef4c37059a1c3f6f83b7c4d081511"
+      },
+      {
+        "itemId": "ext-010",
+        "kind": "word",
+        "spokenText": "book",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-010.m4a",
+        "sha256": "4733f278fa1e0d7515472e88bcae961ad398ffa43ae73feb305dbdd032f421a6"
+      },
+      {
+        "itemId": "ext-011",
+        "kind": "word",
+        "spokenText": "capita",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-011.m4a",
+        "sha256": "f7e8c27f3b4b6488fb4c7ea8e2d680af3c66d0a8eeac7e88da97f5302e2fafea"
+      },
+      {
+        "itemId": "ext-012",
+        "kind": "word",
+        "spokenText": "car",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-012.m4a",
+        "sha256": "0e0b219e156ae705751afcddb925a008693d5484d3281611db5e4f7ddc46b56a"
+      },
+      {
+        "itemId": "ext-013",
+        "kind": "word",
+        "spokenText": "carbon",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-013.m4a",
+        "sha256": "e323738640f28622d15768325bf9a3ac53be292fd7f3799d904bce74217eccd9"
+      },
+      {
+        "itemId": "ext-014",
+        "kind": "word",
+        "spokenText": "changes",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-014.m4a",
+        "sha256": "c7573ce3304dcfddea3f9a03e9b9bec9693c45fb5e1e430ef4bb0bc4179bde6a"
+      },
+      {
+        "itemId": "ext-015",
+        "kind": "word",
+        "spokenText": "city",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-015.m4a",
+        "sha256": "4303d006b4b38b0bfb87acba06be9990dd79109e46021f81023deb9343bee03d"
+      },
+      {
+        "itemId": "ext-016",
+        "kind": "word",
+        "spokenText": "community",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-016.m4a",
+        "sha256": "86bce2fa7cbd1f7afac42abb9ecd43eb4c0573bbcac067c6ed0ec00f09977110"
+      },
+      {
+        "itemId": "ext-017",
+        "kind": "word",
+        "spokenText": "commuting",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-017.m4a",
+        "sha256": "ba9dc95580293bcb25102aee41fdb9f7784f58ce29cf3c2301c45a209b49dbef"
+      },
+      {
+        "itemId": "ext-018",
+        "kind": "word",
+        "spokenText": "convenient",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-018.m4a",
+        "sha256": "d5177bd6fcd1bb66a934ab9034941e9454850d125cfa3c08381558c29f97caf2"
+      },
+      {
+        "itemId": "ext-019",
+        "kind": "word",
+        "spokenText": "cost",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-019.m4a",
+        "sha256": "9f0b8f2f901dd475fdeab5d2dc0315560f957c293c1b0fbe01836c20d7dc870b"
+      },
+      {
+        "itemId": "ext-020",
+        "kind": "word",
+        "spokenText": "cultural",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-020.m4a",
+        "sha256": "ba8b874213e647f2abf0e69f9cba1c9de99c7fb48e7aa25b6a117a565ac9e976"
+      },
+      {
+        "itemId": "ext-021",
+        "kind": "word",
+        "spokenText": "culture",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-021.m4a",
+        "sha256": "538fd3ce2e1fb8b632d80b2672ac9dccd97850fcd104c86cc5999f6efb36ce92"
+      },
+      {
+        "itemId": "ext-022",
+        "kind": "word",
+        "spokenText": "cycling",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-022.m4a",
+        "sha256": "5c98b5ed7bb61d3f93a94ef396e0fababe52bd48f70302a9a95920e5ba1e41d2"
+      },
+      {
+        "itemId": "ext-023",
+        "kind": "word",
+        "spokenText": "daily",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-023.m4a",
+        "sha256": "9191f32defc98a7166a9fd04c982671db7164955e86ac4e5a03cd7a9ebe7c57f"
+      },
+      {
+        "itemId": "ext-024",
+        "kind": "word",
+        "spokenText": "delivery",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-024.m4a",
+        "sha256": "01184031c8ab0581dbff70ddd8df8c99afb4b15b03cf8f4be5b49547d10df060"
+      },
+      {
+        "itemId": "ext-025",
+        "kind": "word",
+        "spokenText": "driven",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-025.m4a",
+        "sha256": "1ec44170c69cd42794231f8418ba062e65bb3d03da64ecfd5de574fe2e709948"
+      },
+      {
+        "itemId": "ext-026",
+        "kind": "word",
+        "spokenText": "easier",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-026.m4a",
+        "sha256": "19d91c6513e9c9171ba1bd756f792d0b38cb7d31d5074f47136b693b14928c80"
+      },
+      {
+        "itemId": "ext-027",
+        "kind": "word",
+        "spokenText": "educational",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-027.m4a",
+        "sha256": "801f2e975b7b8fc6e695ad720180fde8cb4b4400b4ed8a17e3e16fa7ecba87e5"
+      },
+      {
+        "itemId": "ext-028",
+        "kind": "word",
+        "spokenText": "effort",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-028.m4a",
+        "sha256": "a8264f01a08d547a7b088ad30c2c735e3cf6572c64da4dacb2ef5b926e4d8715"
+      },
+      {
+        "itemId": "ext-029",
+        "kind": "word",
+        "spokenText": "emissions",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-029.m4a",
+        "sha256": "73304b6e5c1b6cfd67eab0e75e1c62228e43f8fe273b070236221dea803bb78d"
+      },
+      {
+        "itemId": "ext-030",
+        "kind": "word",
+        "spokenText": "enriching",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-030.m4a",
+        "sha256": "b1b018aad0763165880024f940b4f59d5017ba758aba3147506afd4342e95636"
+      },
+      {
+        "itemId": "ext-031",
+        "kind": "word",
+        "spokenText": "entertainment",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-031.m4a",
+        "sha256": "197042df3d94f84886a2ecc43471199221783833cbbdd42c90a634784e0b3001"
+      },
+      {
+        "itemId": "ext-032",
+        "kind": "word",
+        "spokenText": "exercise",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-032.m4a",
+        "sha256": "1424641aae9b31eabae66b5517263e50137a27a24ab52f9c28df8da2947d0419"
+      },
+      {
+        "itemId": "ext-033",
+        "kind": "word",
+        "spokenText": "exercising",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-033.m4a",
+        "sha256": "8be2d2b6de4def7d104e2e3abde2630c8a8554c2aa7f192dbffe906a726d9234"
+      },
+      {
+        "itemId": "ext-034",
+        "kind": "word",
+        "spokenText": "expenditure",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-034.m4a",
+        "sha256": "629d46067b2b3b2daa357bda995063e127de389f2bb831610430999b6076f566"
+      },
+      {
+        "itemId": "ext-035",
+        "kind": "word",
+        "spokenText": "express",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-035.m4a",
+        "sha256": "fcb154c3b4e7040267e3fd9e21b2a52bf623ea74632c82b9f09a81a7f2a70b74"
+      },
+      {
+        "itemId": "ext-036",
+        "kind": "word",
+        "spokenText": "facilities",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-036.m4a",
+        "sha256": "04aab9835c671c40b9cc46b8f5994fd8a6620dd53e8fe7aef9506457089ffad9"
+      },
+      {
+        "itemId": "ext-037",
+        "kind": "word",
+        "spokenText": "facility",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-037.m4a",
+        "sha256": "965b58e7f44a334620f0cb73188e2cf547ce31090fcb11c1123b4bceefc29114"
+      },
+      {
+        "itemId": "ext-038",
+        "kind": "word",
+        "spokenText": "factors",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-038.m4a",
+        "sha256": "d8748535c8d082d3631c4fd9c04b58068f3905406fb01cf5303d204b2ffc16ac"
+      },
+      {
+        "itemId": "ext-039",
+        "kind": "word",
+        "spokenText": "findings",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-039.m4a",
+        "sha256": "b2009311b3c2f2125beb251c64e4070276959daa65933fc40e10541b87e57009"
+      },
+      {
+        "itemId": "ext-040",
+        "kind": "word",
+        "spokenText": "fitness",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-040.m4a",
+        "sha256": "5ee40cb90011b84cba032dc70d27a595908f9e9d7ffb4fb5fb1277369904fa4d"
+      },
+      {
+        "itemId": "ext-041",
+        "kind": "word",
+        "spokenText": "for",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-041.m4a",
+        "sha256": "7103017e26a7f9e2aeca91eaebef4e5633f07e08837b14a04ecbacf0c69fcd96"
+      },
+      {
+        "itemId": "ext-042",
+        "kind": "word",
+        "spokenText": "forces",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-042.m4a",
+        "sha256": "7906ce2a0eec381692a18e95082adcc6311553f7aac3677b74815b658dcd5947"
+      },
+      {
+        "itemId": "ext-043",
+        "kind": "word",
+        "spokenText": "ground",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-043.m4a",
+        "sha256": "b821518d0cfc64e1206d83ccae6512110ec1cd0004ebb7d74061d5ced4f9f660"
+      },
+      {
+        "itemId": "ext-044",
+        "kind": "word",
+        "spokenText": "grounds",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-044.m4a",
+        "sha256": "b4bb4b5f309aef04dbb68bc87e580d84d94db602babf0852ced0375f16089647"
+      },
+      {
+        "itemId": "ext-045",
+        "kind": "word",
+        "spokenText": "have",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-045.m4a",
+        "sha256": "d29d97aae2ea6d903676cbb957148ee655a057bd88db36e3e1b8a324e65a7fb7"
+      },
+      {
+        "itemId": "ext-046",
+        "kind": "word",
+        "spokenText": "health",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-046.m4a",
+        "sha256": "d5672b5c556be1898ab8090246b6941ef99e2b3ca2874e92d81b13259a552fa0"
+      },
+      {
+        "itemId": "ext-047",
+        "kind": "word",
+        "spokenText": "high",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-047.m4a",
+        "sha256": "2a2a2932325e881e75c17993ff926ec069852e2448012ce33265b7e75584fa24"
+      },
+      {
+        "itemId": "ext-048",
+        "kind": "word",
+        "spokenText": "improving",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-048.m4a",
+        "sha256": "aca9fb6a4687de42f21067b8ce27f09b5b3337edafb2ee9f4bf11bb6f62d63fb"
+      },
+      {
+        "itemId": "ext-049",
+        "kind": "word",
+        "spokenText": "in",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-049.m4a",
+        "sha256": "7c3acc446d142b71a4d14fa2ecf49f921e2e597a83c4fc16eb7be6c3f8c7c966"
+      },
+      {
+        "itemId": "ext-050",
+        "kind": "word",
+        "spokenText": "knowledge",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-050.m4a",
+        "sha256": "ae39218f330b0230ae76359a3fa1306b15ea0637041cb7851218dd19b3319dee"
+      },
+      {
+        "itemId": "ext-051",
+        "kind": "word",
+        "spokenText": "leisure",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-051.m4a",
+        "sha256": "c16cd6b59c8658db1c26ae4f8cb2c471ca498c588e73af42f0427297fb475d47"
+      },
+      {
+        "itemId": "ext-052",
+        "kind": "word",
+        "spokenText": "life",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-052.m4a",
+        "sha256": "349d3b360af34de2728c7b64675ebc85079cfcd21c4da9e87d62d4ee4cd2d3a7"
+      },
+      {
+        "itemId": "ext-053",
+        "kind": "word",
+        "spokenText": "lifestyles",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-053.m4a",
+        "sha256": "629b94d87ab64dda667d4c25628e0b04948d3b3e4f171607838a8eb3f23d6e9a"
+      },
+      {
+        "itemId": "ext-054",
+        "kind": "word",
+        "spokenText": "lives",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-054.m4a",
+        "sha256": "7abfe8d7118019230bb79ee2b18a3c3c21a1e9ffe8d1875135f273aeee16f5aa"
+      },
+      {
+        "itemId": "ext-055",
+        "kind": "word",
+        "spokenText": "loan",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-055.m4a",
+        "sha256": "0fa044d4a72ad6e431e858529dff9cd2d4df4d5bcc489e47a30c1f64b471e342"
+      },
+      {
+        "itemId": "ext-056",
+        "kind": "word",
+        "spokenText": "loans",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-056.m4a",
+        "sha256": "320d5371f63d906acb49223f66a9d4d2e02e57588c7d73b6156922900a58303e"
+      },
+      {
+        "itemId": "ext-057",
+        "kind": "word",
+        "spokenText": "low",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-057.m4a",
+        "sha256": "cd105c8eb569bc3d90263ab15e786508972dc8028aeb5813b9d9351ae52289ea"
+      },
+      {
+        "itemId": "ext-058",
+        "kind": "word",
+        "spokenText": "major",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-058.m4a",
+        "sha256": "7120818ddbcf374bdba87c3cd32b302ea38d6f496a988b01385c7b3727286e14"
+      },
+      {
+        "itemId": "ext-059",
+        "kind": "word",
+        "spokenText": "making",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-059.m4a",
+        "sha256": "8f13021aaeab7f2c5f45e4dc88fb7c9af34ff7eef6e0f73c456922e4185862f3"
+      },
+      {
+        "itemId": "ext-060",
+        "kind": "word",
+        "spokenText": "may",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-060.m4a",
+        "sha256": "954727dd25e161b55c0016569fb7173302e2bcfe7d693a68bc9ad39263a45c1f"
+      },
+      {
+        "itemId": "ext-061",
+        "kind": "word",
+        "spokenText": "meal",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-061.m4a",
+        "sha256": "90e5ad216a17749b682d89421dabc35fdffa52f1e2520bcfe437a22e0127ff6d"
+      },
+      {
+        "itemId": "ext-062",
+        "kind": "word",
+        "spokenText": "mode",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-062.m4a",
+        "sha256": "81d5f2453c944589ec8c9ad2768c501eaaade46584a80f09c5eba0f162f6a437"
+      },
+      {
+        "itemId": "ext-063",
+        "kind": "word",
+        "spokenText": "modes",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-063.m4a",
+        "sha256": "8c0f296039bf2e8e3e1c9d7ee144fdf67679d2614be4ae6b62d3cc6eea2548ce"
+      },
+      {
+        "itemId": "ext-064",
+        "kind": "word",
+        "spokenText": "money",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-064.m4a",
+        "sha256": "467c532d83448eb6b24f856e30ff13750dbe2d37f7fe3bdf2c5f477f5d5b43eb"
+      },
+      {
+        "itemId": "ext-065",
+        "kind": "word",
+        "spokenText": "more",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-065.m4a",
+        "sha256": "7d53c63fec7e998d123e3b6c6db5fbf2aeaea24e6ba72c4438cd1193eb0944f6"
+      },
+      {
+        "itemId": "ext-066",
+        "kind": "word",
+        "spokenText": "needs",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-066.m4a",
+        "sha256": "8eb36a6bc42ddf96a642bfc295d573eb2fb12d2e0a86a65e9ee9bbb9ef3c82a5"
+      },
+      {
+        "itemId": "ext-067",
+        "kind": "word",
+        "spokenText": "new",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-067.m4a",
+        "sha256": "1f9755605d5586cb4e524a8bf04b7aa6165e66d42237173fab10a352efd72a6e"
+      },
+      {
+        "itemId": "ext-068",
+        "kind": "word",
+        "spokenText": "number",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-068.m4a",
+        "sha256": "430c0e1def65d0e37e6a351ba875f9591d07f562fffecbb52e3365500f3d372d"
+      },
+      {
+        "itemId": "ext-069",
+        "kind": "word",
+        "spokenText": "of",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-069.m4a",
+        "sha256": "9f346f9c03c028617f25f14116f78f75a5229b3171acf4012fccc700447f3f04"
+      },
+      {
+        "itemId": "ext-070",
+        "kind": "word",
+        "spokenText": "offering",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-070.m4a",
+        "sha256": "0f33df8ac12b55843cef585993e744eefd63fdc3a8e8750d65ee90a454080937"
+      },
+      {
+        "itemId": "ext-071",
+        "kind": "word",
+        "spokenText": "older",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-071.m4a",
+        "sha256": "1dc9c09075b410fa41ca1987dcc8fa3d4310ea60f74fd350df893749805dcfc8"
+      },
+      {
+        "itemId": "ext-072",
+        "kind": "word",
+        "spokenText": "on",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-072.m4a",
+        "sha256": "2ee0abb82a9b94f7593d02b66ea9a1d959d35b0451e78312e76e8824406e018c"
+      },
+      {
+        "itemId": "ext-073",
+        "kind": "word",
+        "spokenText": "or",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-073.m4a",
+        "sha256": "53a0365ebfe08baa5b48a24cbe6d7bdf72425b93e89c51727064bef81b38d79b"
+      },
+      {
+        "itemId": "ext-074",
+        "kind": "word",
+        "spokenText": "per",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-074.m4a",
+        "sha256": "7be22f5459bf26cbe53456a67a4d8c4ab76a42121eedeccc4d436064c463b2f1"
+      },
+      {
+        "itemId": "ext-075",
+        "kind": "word",
+        "spokenText": "physical",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-075.m4a",
+        "sha256": "710fb3f9a5dfb25f91ccf4f670bd1aec1097078c1511df82684020b3064b6009"
+      },
+      {
+        "itemId": "ext-076",
+        "kind": "word",
+        "spokenText": "probably",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-076.m4a",
+        "sha256": "24adc7afeab30dc6a0db8e916bd8d4bf81c3fb64ef8fcd139a15b8ae62a0086c"
+      },
+      {
+        "itemId": "ext-077",
+        "kind": "word",
+        "spokenText": "proportion",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-077.m4a",
+        "sha256": "08ba14bfac937149f002c55d33883ff3c7883cff75b025e310210b378ecf2011"
+      },
+      {
+        "itemId": "ext-078",
+        "kind": "word",
+        "spokenText": "public",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-078.m4a",
+        "sha256": "d23562807f9ec9ff485f18c29455b1071dde7c5d3396ebbbdbe6b3a5d3cfa363"
+      },
+      {
+        "itemId": "ext-079",
+        "kind": "word",
+        "spokenText": "quality",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-079.m4a",
+        "sha256": "2fee1bccf1e6ad2b3aad33a99215d51761fa133d65d81db60cdded3390d339b6"
+      },
+      {
+        "itemId": "ext-080",
+        "kind": "word",
+        "spokenText": "reading",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-080.m4a",
+        "sha256": "68e6578c6f56fee4f3fbd88a534d6d23c29e18f3940de8c576ac4c9c32d22b9b"
+      },
+      {
+        "itemId": "ext-081",
+        "kind": "word",
+        "spokenText": "reducing",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-081.m4a",
+        "sha256": "a201154cb17d14ca265eeb2d927c5dce90c069e8047f1ad5b80e5358871583c0"
+      },
+      {
+        "itemId": "ext-082",
+        "kind": "word",
+        "spokenText": "regular",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-082.m4a",
+        "sha256": "c4b093b11f8963651711d7cfa21761400b05a20510e6846595396bdda9dbc7de"
+      },
+      {
+        "itemId": "ext-083",
+        "kind": "word",
+        "spokenText": "regularly",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-083.m4a",
+        "sha256": "38f688d9902632ae0dc893fea7e65ee9153c8afff050408f9046d17c85dd0603"
+      },
+      {
+        "itemId": "ext-084",
+        "kind": "word",
+        "spokenText": "relieving",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-084.m4a",
+        "sha256": "f1f756b1dde57deece4a5eb38fa5305103d9c0ae7bff42830b370567fcbbeded"
+      },
+      {
+        "itemId": "ext-085",
+        "kind": "word",
+        "spokenText": "resident",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-085.m4a",
+        "sha256": "5e3833030d7150ccb7e77be6f45ace35a7bba4d51992450e097240e9f70292ac"
+      },
+      {
+        "itemId": "ext-086",
+        "kind": "word",
+        "spokenText": "residents",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-086.m4a",
+        "sha256": "79ad15e7a00d580c086bba0197915eb65f739eb3072439081d7a5b31e926580a"
+      },
+      {
+        "itemId": "ext-087",
+        "kind": "word",
+        "spokenText": "residents'",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-087.m4a",
+        "sha256": "bdffe3035ae76fc537bff9cb57b78829e0ef66979cdd7cf12cf7f409cc951db1"
+      },
+      {
+        "itemId": "ext-088",
+        "kind": "word",
+        "spokenText": "resources",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-088.m4a",
+        "sha256": "7f56f94bad56659e7d74475adf19132a2f6f8a31f7ce39db0b8445dcb52a5ff6"
+      },
+      {
+        "itemId": "ext-089",
+        "kind": "word",
+        "spokenText": "satisfaction",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-089.m4a",
+        "sha256": "4f74039a1245fe7fb5baf54a260a9e289ba2f5c867fa46ce00948a04c2f25c69"
+      },
+      {
+        "itemId": "ext-090",
+        "kind": "word",
+        "spokenText": "saving",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-090.m4a",
+        "sha256": "268c2cdc2e3a2755af1a292634fa9415f97dc0ad5f4923f5f386cce110dbc05c"
+      },
+      {
+        "itemId": "ext-091",
+        "kind": "word",
+        "spokenText": "services",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-091.m4a",
+        "sha256": "7aff065aadc9d7f14f297c9b967926098ab8d5622d668605bd1ebd8aa38bd555"
+      },
+      {
+        "itemId": "ext-092",
+        "kind": "word",
+        "spokenText": "several",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-092.m4a",
+        "sha256": "c93f5383577f0c4924ff98d66f4c033a394f0661f3cace9963b3499ca354c848"
+      },
+      {
+        "itemId": "ext-093",
+        "kind": "word",
+        "spokenText": "shares",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-093.m4a",
+        "sha256": "bfa21a27dc331a4728c1ce6142a6d370411e7ad15e6d3c8cf232132da5724cb2"
+      },
+      {
+        "itemId": "ext-094",
+        "kind": "word",
+        "spokenText": "skills",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-094.m4a",
+        "sha256": "617b35d0c820b096ec4d8fba4064fd6e88decc0608f00342d740b5c1f339525a"
+      },
+      {
+        "itemId": "ext-095",
+        "kind": "word",
+        "spokenText": "social",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-095.m4a",
+        "sha256": "09e669454baadbc3d143aa99eaa35f610fbb53b3fced3baa4336a0918ae8a589"
+      },
+      {
+        "itemId": "ext-096",
+        "kind": "word",
+        "spokenText": "spaces",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-096.m4a",
+        "sha256": "ff37f7d6d0c7f452378eee783d56644a8b6c8a48e2ab957199dbaef056c2911d"
+      },
+      {
+        "itemId": "ext-097",
+        "kind": "word",
+        "spokenText": "spending",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-097.m4a",
+        "sha256": "407ca1ce99e51825d7758c7d6fd1676067c79047fe14a246338fd29349fb8558"
+      },
+      {
+        "itemId": "ext-098",
+        "kind": "word",
+        "spokenText": "spiritual",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-098.m4a",
+        "sha256": "e3b03cd28a52c2f4b119828ce47c5830688ccfe9c80b61320455488ab2554331"
+      },
+      {
+        "itemId": "ext-099",
+        "kind": "word",
+        "spokenText": "sports",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-099.m4a",
+        "sha256": "bc7be962de1f085239fc322f5d53018823ac9df37f63f800ec67b6863a601ce6"
+      },
+      {
+        "itemId": "ext-100",
+        "kind": "word",
+        "spokenText": "strengthening",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-100.m4a",
+        "sha256": "f811556eafa800df3b9c619b69ce2b9e71014ee406a0941a5d9582f2f4b72eb5"
+      },
+      {
+        "itemId": "ext-101",
+        "kind": "word",
+        "spokenText": "stress",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-101.m4a",
+        "sha256": "e6ce8bd8f8480314306e00aed84ee28cee5d66251cfa4c5de0f81193f23ad629"
+      },
+      {
+        "itemId": "ext-102",
+        "kind": "word",
+        "spokenText": "the",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-102.m4a",
+        "sha256": "951e0a9cf86c72a99251ab0d32df3b38e34780cca1281c964c49a0ba7711c5bc"
+      },
+      {
+        "itemId": "ext-103",
+        "kind": "word",
+        "spokenText": "these",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-103.m4a",
+        "sha256": "75c9f453accf6e7150faf6385baf1d1a40b0e427ae21031d175115f43cd7c32f"
+      },
+      {
+        "itemId": "ext-104",
+        "kind": "word",
+        "spokenText": "this",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-104.m4a",
+        "sha256": "7b144c35ffcc960e7416806b9d9a2c8bb1ede9d18390ded6f096fe464167002d"
+      },
+      {
+        "itemId": "ext-105",
+        "kind": "word",
+        "spokenText": "ties",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-105.m4a",
+        "sha256": "fcf71827632ee30aa4a7f37300f3466352d18c56def1de7811bef3e2b0e707ec"
+      },
+      {
+        "itemId": "ext-106",
+        "kind": "word",
+        "spokenText": "time",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-106.m4a",
+        "sha256": "76c7c9f873d585b5e8072c7726975d2e09ae5b4b090b27c57d602400fd981631"
+      },
+      {
+        "itemId": "ext-107",
+        "kind": "word",
+        "spokenText": "to",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-107.m4a",
+        "sha256": "56d6ba8a3c4ea68d8419f4aaa70f51a0c5bd67941432f9e8395aad9a8f2dc4b7"
+      },
+      {
+        "itemId": "ext-108",
+        "kind": "word",
+        "spokenText": "trail",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-108.m4a",
+        "sha256": "8aa103184ee36a58efeba1010a88c8042c60f4a6bd96f1ea2efb4b08e9df5874"
+      },
+      {
+        "itemId": "ext-109",
+        "kind": "word",
+        "spokenText": "trails",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-109.m4a",
+        "sha256": "2f10342c5c84bb351c29b1172bc27eb3cc9d6e5d5cb82d2c0d78b0faab11c7e7"
+      },
+      {
+        "itemId": "ext-110",
+        "kind": "word",
+        "spokenText": "transport",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-110.m4a",
+        "sha256": "06ca3bf2517568d8e791efff748ce4e229bdbeeb53aa4304613452b314fdb2fb"
+      },
+      {
+        "itemId": "ext-111",
+        "kind": "word",
+        "spokenText": "travel",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-111.m4a",
+        "sha256": "627ca248203250f91d32df2f0d7e731031dce7b52cfcb2ae8fd8aa8f4fc4b0af"
+      },
+      {
+        "itemId": "ext-112",
+        "kind": "word",
+        "spokenText": "trend",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-112.m4a",
+        "sha256": "2632b8d5fe22be8746b6235613788c0c1e0da802a51427fb589f2012f379add2"
+      },
+      {
+        "itemId": "ext-113",
+        "kind": "word",
+        "spokenText": "walking",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-113.m4a",
+        "sha256": "144a5cce9f96c30759e66645197200f9656fd3136bb3d654cf09e682fe70f6ef"
+      },
+      {
+        "itemId": "ext-114",
+        "kind": "word",
+        "spokenText": "who",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-114.m4a",
+        "sha256": "e6fd4004ff4514044238ab3c4fb9528a69d0cfcca85a712de5e04c149498aa80"
+      },
+      {
+        "itemId": "ext-115",
+        "kind": "word",
+        "spokenText": "with",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-115.m4a",
+        "sha256": "164a7ee7af65575ea4da7a74030a2f9b97a050e3b4ddc3efcc04835eb57d9031"
+      },
+      {
+        "itemId": "ext-116",
+        "kind": "phrase",
+        "spokenText": "community services",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-116.m4a",
+        "sha256": "ec0a15b9335a07f9c18cba58441b1ad3eec9f11b30b4caecc33cc6a4c2ba2b0b"
+      },
+      {
+        "itemId": "ext-117",
+        "kind": "phrase",
+        "spokenText": "residents' needs for and residents' satisfaction with community services",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-117.m4a",
+        "sha256": "cb8ff205776e00c8df138e0115e1939c1668ddaa242c085d2b032c262a61a316"
+      },
+      {
+        "itemId": "ext-118",
+        "kind": "phrase",
+        "spokenText": "health services",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-118.m4a",
+        "sha256": "fd0a1b1ddf99a4702c1d1be8cb200fad4941b5201ed4f1ca1127f2097d27d475"
+      },
+      {
+        "itemId": "ext-119",
+        "kind": "phrase",
+        "spokenText": "cultural activities",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-119.m4a",
+        "sha256": "321f856be25335e994757072847edd71bc99d7746ea3d1cb8399b2d6c72d8aa2"
+      },
+      {
+        "itemId": "ext-120",
+        "kind": "phrase",
+        "spokenText": "meal services for older adults",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-120.m4a",
+        "sha256": "b4978418294941faa0c1e679de15b93cbf9d29797846bcba45e0cae8fbce089e"
+      },
+      {
+        "itemId": "ext-121",
+        "kind": "phrase",
+        "spokenText": "express delivery services",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-121.m4a",
+        "sha256": "0cb899a2337b5529e8f8b66ce4b48e43c04bb6a21794f997d03395612a7cb560"
+      },
+      {
+        "itemId": "ext-122",
+        "kind": "phrase",
+        "spokenText": "making daily life more convenient",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-122.m4a",
+        "sha256": "b6b8655f7e98bc5b91ab5e20d028c0f8b726d19305ce29835cff8b710572c655"
+      },
+      {
+        "itemId": "ext-123",
+        "kind": "phrase",
+        "spokenText": "saving time and effort",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-123.m4a",
+        "sha256": "db1a1f118a514b9f199b084a04ed8fe8acda8615e5701ae85b0ccafbff64ed1f"
+      },
+      {
+        "itemId": "ext-124",
+        "kind": "phrase",
+        "spokenText": "improving quality of life",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-124.m4a",
+        "sha256": "1d0de8ecf7a429007d24054c404b91a58db3dd156620e3603a3217e1eefdb942"
+      },
+      {
+        "itemId": "ext-126",
+        "kind": "phrase",
+        "spokenText": "community fitness facilities",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-126.m4a",
+        "sha256": "94783bf150b2987ab1b3a5e3edd2b2b9f0650e35a96ce8582e532badf389f56e"
+      },
+      {
+        "itemId": "ext-127",
+        "kind": "phrase",
+        "spokenText": "changes in the number of community public fitness facilities in a city",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-127.m4a",
+        "sha256": "ad123bda252a25690d6b0ef10d33cf2d7992f59be1baff01a1c061792117d412"
+      },
+      {
+        "itemId": "ext-128",
+        "kind": "phrase",
+        "spokenText": "fitness trails",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-128.m4a",
+        "sha256": "e88060090a5892e34717f3dd6af213cee882512b1ad0fb864576e0aab5f85cfb"
+      },
+      {
+        "itemId": "ext-129",
+        "kind": "phrase",
+        "spokenText": "community sports grounds",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-129.m4a",
+        "sha256": "c6d4318599a5e8d61acbd9ef2808bdf2b1e4a35daab5b9196ae2296ab43b64dc"
+      },
+      {
+        "itemId": "ext-130",
+        "kind": "phrase",
+        "spokenText": "making exercise more convenient",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-130.m4a",
+        "sha256": "80a1da6a06e79698f519444e52d98012c22271b5dcc182ba341aa69fd5af204e"
+      },
+      {
+        "itemId": "ext-131",
+        "kind": "phrase",
+        "spokenText": "improving physical fitness",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-131.m4a",
+        "sha256": "2ab9d01bd71047e712a01ce193fb6e8213baa66ebf8d2d44f406d915e6c53cb5"
+      },
+      {
+        "itemId": "ext-132",
+        "kind": "phrase",
+        "spokenText": "strengthening social ties",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-132.m4a",
+        "sha256": "cf7a09c24cddf3bba78e7095594e6c9d696f6133dad9dd3e20e2ddb6138fe43e"
+      },
+      {
+        "itemId": "ext-134",
+        "kind": "phrase",
+        "spokenText": "community fitness and regular exercise",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-134.m4a",
+        "sha256": "9998d583238138537c734fd72693c4d09b4bdebb430acff90034237519539aec"
+      },
+      {
+        "itemId": "ext-135",
+        "kind": "phrase",
+        "spokenText": "changes in the number of community fitness facilities and the proportion of residents who exercise regularly in a city",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-135.m4a",
+        "sha256": "5e4130e07406f5d11ff15f777aa9adce3bc86a7fa3d4577ba807f026edd01340"
+      },
+      {
+        "itemId": "ext-136",
+        "kind": "phrase",
+        "spokenText": "residents exercising regularly",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-136.m4a",
+        "sha256": "c98f30aab4a57c910986281a95cf9c5ae3f340756a1fcae92d67fdae8ae9c50a"
+      },
+      {
+        "itemId": "ext-137",
+        "kind": "phrase",
+        "spokenText": "community reading services",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-137.m4a",
+        "sha256": "b9230efb5f44ebda64cd8eb935869a023398527ff9329028d690b05f1d9d6135"
+      },
+      {
+        "itemId": "ext-138",
+        "kind": "phrase",
+        "spokenText": "changes in the number of community reading spaces and annual book loans in a city",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-138.m4a",
+        "sha256": "14a98d1a48b92144fecc7721741b83a5f8e31b6ac3dcda77f8b878cff7d0ec0b"
+      },
+      {
+        "itemId": "ext-139",
+        "kind": "phrase",
+        "spokenText": "the number of community reading spaces",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-139.m4a",
+        "sha256": "bd2431bc948d324074b9c966122d7a9c53fdee43a93da6e151a586efd8134474"
+      },
+      {
+        "itemId": "ext-140",
+        "kind": "phrase",
+        "spokenText": "annual book loans",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-140.m4a",
+        "sha256": "964525046bdfd14f7be2439393d1042c57b274a5a84057dac19199d15a80490b"
+      },
+      {
+        "itemId": "ext-141",
+        "kind": "phrase",
+        "spokenText": "offering easier access to high-quality educational resources",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-141.m4a",
+        "sha256": "97b01336a28718b7fa371e87d49493b93c18f4bf295fdc491285b9e2185ede61"
+      },
+      {
+        "itemId": "ext-142",
+        "kind": "phrase",
+        "spokenText": "enriching spiritual lives",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-142.m4a",
+        "sha256": "a7ba838339f92420d624cba86e1c0fb7416184d9ae49f715c60b3aca49e0371c"
+      },
+      {
+        "itemId": "ext-143",
+        "kind": "phrase",
+        "spokenText": "acquiring new knowledge and skills",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-143.m4a",
+        "sha256": "d14a42dfbf773aa1ef28c390edb8e0eeb095415554d5e6a0a0373434dd5bddec"
+      },
+      {
+        "itemId": "ext-144",
+        "kind": "phrase",
+        "spokenText": "spending on culture, sports and leisure",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-144.m4a",
+        "sha256": "921285f7348b1f14a78947cc4f11084cf4f01f976ceac446ab6c585d52f92aad"
+      },
+      {
+        "itemId": "ext-145",
+        "kind": "phrase",
+        "spokenText": "changes in per capita expenditure on culture, sports and leisure among residents of a city",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-145.m4a",
+        "sha256": "5c2a35f62bed99f85aac83204b70706338e8413e5c1b3867a9af95a78191cb17"
+      },
+      {
+        "itemId": "ext-146",
+        "kind": "phrase",
+        "spokenText": "changes in cost on culture and sports in a city",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-146.m4a",
+        "sha256": "dfbc4e6a354622cb3c6b89380efdae64565d3d24437e21b68542531acd8002fa"
+      },
+      {
+        "itemId": "ext-147",
+        "kind": "phrase",
+        "spokenText": "culture and entertainment",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-147.m4a",
+        "sha256": "4b02a6f7f224e7f13c8f40e9a7703689c99de079aabedd4c6bb09ccaf180b696"
+      },
+      {
+        "itemId": "ext-148",
+        "kind": "phrase",
+        "spokenText": "sports and fitness",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-148.m4a",
+        "sha256": "f25296083009610589aad4995db9e8029c0a823b983e5fd87b7b2e4f4d90882a"
+      },
+      {
+        "itemId": "ext-149",
+        "kind": "phrase",
+        "spokenText": "per capita expenditure",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-149.m4a",
+        "sha256": "d887742fa4a1fda12398d0ce06c423b2798b6318ac15aa0189f0f1e728355819"
+      },
+      {
+        "itemId": "ext-150",
+        "kind": "phrase",
+        "spokenText": "relieving stress",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-150.m4a",
+        "sha256": "c2e1edffca7b746e00fbf8cd44ecac4d92558b6928852f5796bc7e1efed8aed4"
+      },
+      {
+        "itemId": "ext-151",
+        "kind": "phrase",
+        "spokenText": "commuting modes",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-151.m4a",
+        "sha256": "c7596283ab67ada0c9943e7fc077bfbb81ac3c57b58e197ff72849a7d0adad93"
+      },
+      {
+        "itemId": "ext-152",
+        "kind": "phrase",
+        "spokenText": "changes in the shares of major commuting modes for residents in a city",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-152.m4a",
+        "sha256": "9b584c638a1721ab8157b5d5d6cd69aea925f93bd51ef8cfc084d726ddeca083"
+      },
+      {
+        "itemId": "ext-153",
+        "kind": "phrase",
+        "spokenText": "public transport",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-153.m4a",
+        "sha256": "7ba8f9ee6dbc1445756782d4a1ab1e88443d7b5ede702ff73afeea21456c2dab"
+      },
+      {
+        "itemId": "ext-154",
+        "kind": "phrase",
+        "spokenText": "walking or cycling",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-154.m4a",
+        "sha256": "e6c4b65db43649bf091dddfea6f993ac08a3424f2ac6462cc40dc5bd56771a3b"
+      },
+      {
+        "itemId": "ext-155",
+        "kind": "phrase",
+        "spokenText": "car travel",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-155.m4a",
+        "sha256": "af0fe7f22dfe2f2dd650981f431c268d7ac3313df952228c0704991c8982e53e"
+      },
+      {
+        "itemId": "ext-156",
+        "kind": "phrase",
+        "spokenText": "saving money",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-156.m4a",
+        "sha256": "a6f04f38b95042589d489a7b2f4a1da41abe91abb29b93898230ef03e505dd09"
+      },
+      {
+        "itemId": "ext-157",
+        "kind": "phrase",
+        "spokenText": "reducing carbon emissions",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-157.m4a",
+        "sha256": "3c81667b9f227eae26ac0959d5285db0f7955c2a3d4cde940c46057ef3069510"
+      },
+      {
+        "itemId": "ext-158",
+        "kind": "phrase",
+        "spokenText": "making travel more convenient",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-158.m4a",
+        "sha256": "9845bfc3a2f647a3dfa75bb7b4719f5da143f819fa85564a76c04455be56347f"
+      },
+      {
+        "itemId": "ext-159",
+        "kind": "phrase",
+        "spokenText": "low-carbon lifestyles",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/vocab/ext-159.m4a",
+        "sha256": "d9c9417bfbea5d57716d51375c009c53366bb55c0d804a2531d3e51527e21e97"
+      }
+    ]
+  },
+  "sentenceAnalysis": [
+    {
+      "itemId": "ext-125",
+      "kind": "template_sentence",
+      "spokenText": "Several factors may account for these findings.",
+      "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/sentence/ext-125.m4a",
+      "sha256": "8f2b95487342f13483ee6bbed8121989da81f04dfb3063bc3c05fc575ec1dae9"
+    },
+    {
+      "itemId": "ext-133",
+      "kind": "template_sentence",
+      "spokenText": "Several forces have probably driven this trend.",
+      "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-remaining/instant/sentence/ext-133.m4a",
+      "sha256": "c9d3d9c71cb350bae556542ea93132c7b2a82363782072d1837deed877f23806"
+    }
+  ]
+}

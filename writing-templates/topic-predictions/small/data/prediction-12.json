@@ -1,0 +1,650 @@
+{
+  "id": "small-prediction-12",
+  "number": 12,
+  "title": "茶文化体验活动",
+  "category": "recommendations",
+  "prompt": [
+    {
+      "id": "prompt-1",
+      "text": "47. Directions: A Chinese tea culture workshop and a calligraphy exhibition will be held on Sunday. Your friend David, who enjoys cooking and hands-on activities, asks you which one he should attend. Write him an email to\n1) make a suggestion, and\n2) give your reasons.",
+      "translation": "47. 写作要求：星期日将举办一场中国茶文化体验活动和一场书法展览。你的朋友戴维喜欢烹饪和动手实践类活动，他询问你应该参加哪一项。请给他写一封电子邮件，\n1）提出建议；\n2）说明理由。",
+      "tokens": [
+        {
+          "id": "p1-w1",
+          "surface": "Directions",
+          "key": "directions",
+          "start": 4,
+          "end": 14,
+          "meaning": "写作要求；题目说明",
+          "note": ""
+        },
+        {
+          "id": "p1-w2",
+          "surface": "A",
+          "key": "a",
+          "start": 16,
+          "end": 17,
+          "meaning": "一；一个（不定冠词）",
+          "note": ""
+        },
+        {
+          "id": "p1-w3",
+          "surface": "Chinese",
+          "key": "chinese",
+          "start": 18,
+          "end": 25,
+          "meaning": "中国的；中国人的",
+          "note": ""
+        },
+        {
+          "id": "p1-w4",
+          "surface": "tea",
+          "key": "tea",
+          "start": 26,
+          "end": 29,
+          "meaning": "茶",
+          "note": ""
+        },
+        {
+          "id": "p1-w5",
+          "surface": "culture",
+          "key": "culture",
+          "start": 30,
+          "end": 37,
+          "meaning": "文化",
+          "note": ""
+        },
+        {
+          "id": "p1-w6",
+          "surface": "workshop",
+          "key": "workshop",
+          "start": 38,
+          "end": 46,
+          "meaning": "体验活动；实践工作坊",
+          "note": ""
+        },
+        {
+          "id": "p1-w7",
+          "surface": "and",
+          "key": "and",
+          "start": 47,
+          "end": 50,
+          "meaning": "和；并且",
+          "note": ""
+        },
+        {
+          "id": "p1-w8",
+          "surface": "a",
+          "key": "a",
+          "start": 51,
+          "end": 52,
+          "meaning": "一；一个（不定冠词）",
+          "note": ""
+        },
+        {
+          "id": "p1-w9",
+          "surface": "calligraphy",
+          "key": "calligraphy",
+          "start": 53,
+          "end": 64,
+          "meaning": "书法",
+          "note": ""
+        },
+        {
+          "id": "p1-w10",
+          "surface": "exhibition",
+          "key": "exhibition",
+          "start": 65,
+          "end": 75,
+          "meaning": "展览",
+          "note": ""
+        },
+        {
+          "id": "p1-w11",
+          "surface": "will",
+          "key": "will",
+          "start": 76,
+          "end": 80,
+          "meaning": "将；将会",
+          "note": "will be held：将被举办；将举行。"
+        },
+        {
+          "id": "p1-w12",
+          "surface": "be",
+          "key": "be",
+          "start": 81,
+          "end": 83,
+          "meaning": "助动词，与held构成被动语态",
+          "note": "will be held：将被举办；将举行。"
+        },
+        {
+          "id": "p1-w13",
+          "surface": "held",
+          "key": "held",
+          "start": 84,
+          "end": 88,
+          "meaning": "举行；举办（hold的过去分词）",
+          "note": "will be held：将被举办；将举行。"
+        },
+        {
+          "id": "p1-w14",
+          "surface": "on",
+          "key": "on",
+          "start": 89,
+          "end": 91,
+          "meaning": "在（某一天）",
+          "note": "on Sunday：在星期日。"
+        },
+        {
+          "id": "p1-w15",
+          "surface": "Sunday",
+          "key": "sunday",
+          "start": 92,
+          "end": 98,
+          "meaning": "星期日；星期天",
+          "note": ""
+        },
+        {
+          "id": "p1-w16",
+          "surface": "Your",
+          "key": "your",
+          "start": 100,
+          "end": 104,
+          "meaning": "你的",
+          "note": ""
+        },
+        {
+          "id": "p1-w17",
+          "surface": "friend",
+          "key": "friend",
+          "start": 105,
+          "end": 111,
+          "meaning": "朋友",
+          "note": ""
+        },
+        {
+          "id": "p1-w18",
+          "surface": "David",
+          "key": "david",
+          "start": 112,
+          "end": 117,
+          "meaning": "戴维（人名）",
+          "note": ""
+        },
+        {
+          "id": "p1-w19",
+          "surface": "who",
+          "key": "who",
+          "start": 119,
+          "end": 122,
+          "meaning": "谁；此处引导从句，指戴维",
+          "note": ""
+        },
+        {
+          "id": "p1-w20",
+          "surface": "enjoys",
+          "key": "enjoys",
+          "start": 123,
+          "end": 129,
+          "meaning": "喜欢（enjoy的第三人称单数形式）",
+          "note": ""
+        },
+        {
+          "id": "p1-w21",
+          "surface": "cooking",
+          "key": "cooking",
+          "start": 130,
+          "end": 137,
+          "meaning": "烹饪；做饭",
+          "note": ""
+        },
+        {
+          "id": "p1-w22",
+          "surface": "and",
+          "key": "and",
+          "start": 138,
+          "end": 141,
+          "meaning": "和；并且",
+          "note": ""
+        },
+        {
+          "id": "p1-w23",
+          "surface": "hands-on",
+          "key": "hands-on",
+          "start": 142,
+          "end": 150,
+          "meaning": "动手实践的；亲身操作的",
+          "note": ""
+        },
+        {
+          "id": "p1-w24",
+          "surface": "activities",
+          "key": "activities",
+          "start": 151,
+          "end": 161,
+          "meaning": "活动（activity的复数）",
+          "note": ""
+        },
+        {
+          "id": "p1-w25",
+          "surface": "asks",
+          "key": "asks",
+          "start": 163,
+          "end": 167,
+          "meaning": "询问（ask的第三人称单数形式）",
+          "note": ""
+        },
+        {
+          "id": "p1-w26",
+          "surface": "you",
+          "key": "you",
+          "start": 168,
+          "end": 171,
+          "meaning": "你",
+          "note": ""
+        },
+        {
+          "id": "p1-w27",
+          "surface": "which",
+          "key": "which",
+          "start": 172,
+          "end": 177,
+          "meaning": "哪一个；哪一首",
+          "note": ""
+        },
+        {
+          "id": "p1-w28",
+          "surface": "one",
+          "key": "one",
+          "start": 178,
+          "end": 181,
+          "meaning": "一个；一首；此处也可代替前文提到的事物",
+          "note": ""
+        },
+        {
+          "id": "p1-w29",
+          "surface": "he",
+          "key": "he",
+          "start": 182,
+          "end": 184,
+          "meaning": "他（此处指戴维）",
+          "note": ""
+        },
+        {
+          "id": "p1-w30",
+          "surface": "should",
+          "key": "should",
+          "start": 185,
+          "end": 191,
+          "meaning": "应该",
+          "note": ""
+        },
+        {
+          "id": "p1-w31",
+          "surface": "attend",
+          "key": "attend",
+          "start": 192,
+          "end": 198,
+          "meaning": "参加；出席",
+          "note": ""
+        },
+        {
+          "id": "p1-w32",
+          "surface": "Write",
+          "key": "write",
+          "start": 200,
+          "end": 205,
+          "meaning": "写",
+          "note": ""
+        },
+        {
+          "id": "p1-w33",
+          "surface": "him",
+          "key": "him",
+          "start": 206,
+          "end": 209,
+          "meaning": "他；给他（此处指戴维）",
+          "note": ""
+        },
+        {
+          "id": "p1-w34",
+          "surface": "an",
+          "key": "an",
+          "start": 210,
+          "end": 212,
+          "meaning": "一；一个（不定冠词）",
+          "note": ""
+        },
+        {
+          "id": "p1-w35",
+          "surface": "email",
+          "key": "email",
+          "start": 213,
+          "end": 218,
+          "meaning": "电子邮件",
+          "note": ""
+        },
+        {
+          "id": "p1-w36",
+          "surface": "to",
+          "key": "to",
+          "start": 219,
+          "end": 221,
+          "meaning": "为了；用于引出写信要完成的任务",
+          "note": ""
+        },
+        {
+          "id": "p1-w37",
+          "surface": "make",
+          "key": "make",
+          "start": 225,
+          "end": 229,
+          "meaning": "提出；作出",
+          "note": "make a suggestion：提出建议。"
+        },
+        {
+          "id": "p1-w38",
+          "surface": "a",
+          "key": "a",
+          "start": 230,
+          "end": 231,
+          "meaning": "一；一个（不定冠词）",
+          "note": "make a suggestion：提出建议。"
+        },
+        {
+          "id": "p1-w39",
+          "surface": "suggestion",
+          "key": "suggestion",
+          "start": 232,
+          "end": 242,
+          "meaning": "建议",
+          "note": "make a suggestion：提出建议。"
+        },
+        {
+          "id": "p1-w40",
+          "surface": "and",
+          "key": "and",
+          "start": 244,
+          "end": 247,
+          "meaning": "和；并且",
+          "note": ""
+        },
+        {
+          "id": "p1-w41",
+          "surface": "give",
+          "key": "give",
+          "start": 251,
+          "end": 255,
+          "meaning": "给；提供",
+          "note": ""
+        },
+        {
+          "id": "p1-w42",
+          "surface": "your",
+          "key": "your",
+          "start": 256,
+          "end": 260,
+          "meaning": "你的",
+          "note": ""
+        },
+        {
+          "id": "p1-w43",
+          "surface": "reasons",
+          "key": "reasons",
+          "start": 261,
+          "end": 268,
+          "meaning": "理由；原因（reason的复数）",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "prompt-2",
+      "text": "Write your answer in about 100 words on the ANSWER SHEET.",
+      "translation": "请在答题卡上用约100个英语单词作答。",
+      "tokens": [
+        {
+          "id": "p2-w1",
+          "surface": "Write",
+          "key": "write",
+          "start": 0,
+          "end": 5,
+          "meaning": "写",
+          "note": ""
+        },
+        {
+          "id": "p2-w2",
+          "surface": "your",
+          "key": "your",
+          "start": 6,
+          "end": 10,
+          "meaning": "你的",
+          "note": ""
+        },
+        {
+          "id": "p2-w3",
+          "surface": "answer",
+          "key": "answer",
+          "start": 11,
+          "end": 17,
+          "meaning": "答案；作答",
+          "note": ""
+        },
+        {
+          "id": "p2-w4",
+          "surface": "in",
+          "key": "in",
+          "start": 18,
+          "end": 20,
+          "meaning": "用；以",
+          "note": "in about 100 words：用约100个英语单词。"
+        },
+        {
+          "id": "p2-w5",
+          "surface": "about",
+          "key": "about",
+          "start": 21,
+          "end": 26,
+          "meaning": "大约",
+          "note": "in about 100 words：用约100个英语单词。"
+        },
+        {
+          "id": "p2-w6",
+          "surface": "words",
+          "key": "words",
+          "start": 31,
+          "end": 36,
+          "meaning": "单词；词（word的复数）",
+          "note": "in about 100 words：用约100个英语单词。"
+        },
+        {
+          "id": "p2-w7",
+          "surface": "on",
+          "key": "on",
+          "start": 37,
+          "end": 39,
+          "meaning": "在……上；关于",
+          "note": ""
+        },
+        {
+          "id": "p2-w8",
+          "surface": "the",
+          "key": "the",
+          "start": 40,
+          "end": 43,
+          "meaning": "这；这些（定冠词，指特定的人或事物）",
+          "note": ""
+        },
+        {
+          "id": "p2-w9",
+          "surface": "ANSWER",
+          "key": "answer",
+          "start": 44,
+          "end": 50,
+          "meaning": "答题；答案",
+          "note": "ANSWER SHEET：答题卡。"
+        },
+        {
+          "id": "p2-w10",
+          "surface": "SHEET",
+          "key": "sheet",
+          "start": 51,
+          "end": 56,
+          "meaning": "纸；表格；整个短语指“答题卡”",
+          "note": "ANSWER SHEET：答题卡。"
+        }
+      ]
+    },
+    {
+      "id": "prompt-3",
+      "text": "Do not use your own name in your email; use “Li Ming” instead. (10 points)",
+      "translation": "邮件中不要使用你自己的姓名，请用“Li Ming”代替。（10分）",
+      "tokens": [
+        {
+          "id": "p3-w1",
+          "surface": "Do",
+          "key": "do",
+          "start": 0,
+          "end": 2,
+          "meaning": "助动词；用于疑问句或否定句",
+          "note": ""
+        },
+        {
+          "id": "p3-w2",
+          "surface": "not",
+          "key": "not",
+          "start": 3,
+          "end": 6,
+          "meaning": "不；不要",
+          "note": ""
+        },
+        {
+          "id": "p3-w3",
+          "surface": "use",
+          "key": "use",
+          "start": 7,
+          "end": 10,
+          "meaning": "使用",
+          "note": ""
+        },
+        {
+          "id": "p3-w4",
+          "surface": "your",
+          "key": "your",
+          "start": 11,
+          "end": 15,
+          "meaning": "你的",
+          "note": ""
+        },
+        {
+          "id": "p3-w5",
+          "surface": "own",
+          "key": "own",
+          "start": 16,
+          "end": 19,
+          "meaning": "自己的",
+          "note": ""
+        },
+        {
+          "id": "p3-w6",
+          "surface": "name",
+          "key": "name",
+          "start": 20,
+          "end": 24,
+          "meaning": "姓名；名字",
+          "note": ""
+        },
+        {
+          "id": "p3-w7",
+          "surface": "in",
+          "key": "in",
+          "start": 25,
+          "end": 27,
+          "meaning": "在……中",
+          "note": "in your email：在你的邮件中。"
+        },
+        {
+          "id": "p3-w8",
+          "surface": "your",
+          "key": "your",
+          "start": 28,
+          "end": 32,
+          "meaning": "你的",
+          "note": ""
+        },
+        {
+          "id": "p3-w9",
+          "surface": "email",
+          "key": "email",
+          "start": 33,
+          "end": 38,
+          "meaning": "电子邮件",
+          "note": ""
+        },
+        {
+          "id": "p3-w10",
+          "surface": "use",
+          "key": "use",
+          "start": 40,
+          "end": 43,
+          "meaning": "使用",
+          "note": ""
+        },
+        {
+          "id": "p3-w11",
+          "surface": "Li",
+          "key": "li",
+          "start": 45,
+          "end": 47,
+          "meaning": "李（姓氏；Li Ming为“李明”）",
+          "note": ""
+        },
+        {
+          "id": "p3-w12",
+          "surface": "Ming",
+          "key": "ming",
+          "start": 48,
+          "end": 52,
+          "meaning": "明（名字；Li Ming为“李明”）",
+          "note": ""
+        },
+        {
+          "id": "p3-w13",
+          "surface": "instead",
+          "key": "instead",
+          "start": 54,
+          "end": 61,
+          "meaning": "代替；作为替代",
+          "note": ""
+        },
+        {
+          "id": "p3-w14",
+          "surface": "points",
+          "key": "points",
+          "start": 67,
+          "end": 73,
+          "meaning": "分；分数（point的复数）",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "lesson": {
+    "paragraphs": [
+      "推荐对象（两版通用）  the Chinese tea culture workshop  中国茶文化体验活动",
+      "基础版骨架",
+      "益处",
+      "1. broadening your horizons  开阔你的视野",
+      "2. enriching your life  丰富你的生活",
+      "3. arousing your interest in Chinese tea culture  激发你对中国茶文化的兴趣",
+      "感受  interesting  有趣",
+      "高阶版骨架",
+      "益处",
+      "1. learning how to brew Chinese tea  学习如何泡中国茶",
+      "2. exploring the customs of serving it  了解奉茶习俗",
+      "3. exchanging ideas with other participants  与其他参与者交流想法",
+      "感受  interesting  有趣",
+      "原因  because participants can prepare and taste tea themselves  因为参与者可以亲手泡茶并品尝茶汤"
+    ]
+  }
+}

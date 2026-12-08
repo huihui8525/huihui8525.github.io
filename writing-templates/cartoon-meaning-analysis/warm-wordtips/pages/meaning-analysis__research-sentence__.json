@@ -1,0 +1,2797 @@
+{
+  "version": "20260911-cartoon-warm1",
+  "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/research-sentence/",
+  "sources": [],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "A growing body of research [on + R] suggests that individuals who 【定语从句】 tend to achieve better outcomes in terms of self-management, adaptability and long-term personal growth.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 9,
+          "surface": "growing",
+          "lemma": "grow",
+          "id": "w0-2",
+          "detail": {
+            "ipa": "/ɡroʊɪŋ/",
+            "pos": "adj.",
+            "common": "不断增加的；增长中的",
+            "context": "越来越多的；用来修饰研究的数量。本处“a growing body of research”表示“越来越多的研究”。",
+            "form": "grow 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "body",
+          "lemma": "body",
+          "id": "w0-10",
+          "detail": {
+            "ipa": "/ˈbɑːdi/",
+            "pos": "n.",
+            "common": "身体；主体；一批；一系列",
+            "context": "一批、一系列；a body of research 指一系列研究，不是身体。本处“a growing body of research”表示“越来越多的研究”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 18,
+          "end": 26,
+          "surface": "research",
+          "lemma": "research",
+          "id": "w0-18",
+          "detail": {
+            "ipa": "/ˈriːsɜːrtʃ/",
+            "pos": "n.",
+            "common": "研究；调查",
+            "context": "研究；作为依据支持后面的分析结论。本处“a growing body of research”表示“越来越多的研究”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 36,
+          "end": 44,
+          "surface": "suggests",
+          "lemma": "suggest",
+          "id": "w0-36",
+          "detail": {
+            "ipa": "/səˈdʒests/",
+            "pos": "v.",
+            "common": "建议；提议；表明",
+            "context": "表明；研究结果支持后面的判断，并非提出建议。本处“suggests that”表示“表明……”。",
+            "form": "suggest 的第三人称单数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 50,
+          "end": 61,
+          "surface": "individuals",
+          "lemma": "individual",
+          "id": "w0-50",
+          "detail": {
+            "ipa": "/ˌɪndɪˈvɪdʒuəlz/",
+            "pos": "n.",
+            "common": "个人；个体",
+            "context": "个人；指研究所讨论的人。本处“individuals who”表示“……的个人”。",
+            "form": "individual 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 73,
+          "end": 77,
+          "surface": "tend",
+          "lemma": "tend",
+          "id": "w0-73",
+          "detail": {
+            "ipa": "/tend/",
+            "pos": "v.",
+            "common": "往往；倾向于；照料",
+            "context": "往往、倾向于；研究概括的一般趋势，不是绝对保证。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 81,
+          "end": 88,
+          "surface": "achieve",
+          "lemma": "achieve",
+          "id": "w0-81",
+          "detail": {
+            "ipa": "/əˈtʃiːv/",
+            "pos": "v.",
+            "common": "实现；取得；达到",
+            "context": "实现。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 89,
+          "end": 95,
+          "surface": "better",
+          "lemma": "better",
+          "id": "w0-89",
+          "detail": {
+            "ipa": "/ˈbetər/",
+            "pos": "adj./adv.",
+            "common": "更好的；更合适的；更好地",
+            "context": "更好的。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 96,
+          "end": 104,
+          "surface": "outcomes",
+          "lemma": "outcome",
+          "id": "w0-96",
+          "detail": {
+            "ipa": "/ˈaʊtkʌmz/",
+            "pos": "n.",
+            "common": "结果；成果",
+            "context": "结果、成效；这里指研究观察到的发展结果。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。",
+            "form": "outcome 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 108,
+          "end": 113,
+          "surface": "terms",
+          "lemma": "term",
+          "id": "w0-108",
+          "detail": {
+            "ipa": "/tɜːrmz/",
+            "pos": "n.",
+            "common": "术语；期限；学期；条件",
+            "context": "方面；in terms of 用于列出衡量结果的维度。本处“in terms of”表示“在……方面”。",
+            "form": "term 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 117,
+          "end": 132,
+          "surface": "self-management",
+          "lemma": "self-management",
+          "id": "w0-117",
+          "detail": {
+            "ipa": "/ˌself ˈmænɪdʒmənt/",
+            "pos": "n.",
+            "common": "自我管理",
+            "context": "自我管理。本处“self-management”表示“自我管理”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 134,
+          "end": 146,
+          "surface": "adaptability",
+          "lemma": "adaptability",
+          "id": "w0-134",
+          "detail": {
+            "ipa": "/əˌdæptəˈbɪləti/",
+            "pos": "n.",
+            "common": "适应能力；适应性",
+            "context": "适应能力；这里是研究所考察的个人发展结果之一。本处“adaptability”表示“适应能力”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 151,
+          "end": 160,
+          "surface": "long-term",
+          "lemma": "long-term",
+          "id": "w0-151",
+          "detail": {
+            "ipa": "/ˌlɔːŋˈtɜːrm/",
+            "pos": "adj.",
+            "common": "长期的；长远的",
+            "context": "长期的；强调持续发展或长远影响。本处“long-term personal growth”表示“长期个人成长”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 161,
+          "end": 169,
+          "surface": "personal",
+          "lemma": "personal",
+          "id": "w0-161",
+          "detail": {
+            "ipa": "/ˈpɜːrsənəl/",
+            "pos": "adj.",
+            "common": "个人的；私人的；亲自的",
+            "context": "个人的。本处“long-term personal growth”表示“长期个人成长”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 170,
+          "end": 176,
+          "surface": "growth",
+          "lemma": "growth",
+          "id": "w0-170",
+          "detail": {
+            "ipa": "/ɡroʊθ/",
+            "pos": "n.",
+            "common": "增长；成长；发展",
+            "context": "成长；在此主要指个人能力与素质的长期提升。本处“long-term personal growth”表示“长期个人成长”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "who place greater emphasis on perseverance / optimism / self-discipline / taking action / making thoughtful choices.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 9,
+          "surface": "place",
+          "lemma": "place",
+          "id": "w1-4",
+          "detail": {
+            "ipa": "/pleɪs/",
+            "pos": "v.",
+            "common": "放置；给予；地方",
+            "context": "给予；place emphasis on 相当于“重视”，不是地点。本处“place greater emphasis on”表示“更加重视”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 10,
+          "end": 17,
+          "surface": "greater",
+          "lemma": "great",
+          "id": "w1-10",
+          "detail": {
+            "ipa": "/ˈɡreɪtər/",
+            "pos": "adj.",
+            "common": "更大的；大的；程度高的；重要的；出色的",
+            "context": "更大的、更强的；修饰重视程度或动力。本处“place greater emphasis on”表示“更加重视”。",
+            "form": "great 的比较级"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 18,
+          "end": 26,
+          "surface": "emphasis",
+          "lemma": "emphasis",
+          "id": "w1-18",
+          "detail": {
+            "ipa": "/ˈemfəsɪs/",
+            "pos": "n.",
+            "common": "重视；强调；重点",
+            "context": "重视、强调；place emphasis on 表示重视某事。本处“place greater emphasis on”表示“更加重视”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 30,
+          "end": 42,
+          "surface": "perseverance",
+          "lemma": "perseverance",
+          "id": "w1-30",
+          "detail": {
+            "ipa": "/ˌpɜːsɪˈvɪərəns/",
+            "pos": "n.",
+            "common": "坚持不懈；毅力",
+            "context": "坚持不懈；面对困难仍然继续努力的品质。本处“perseverance”表示“坚持不懈／毅力”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 45,
+          "end": 53,
+          "surface": "optimism",
+          "lemma": "optimism",
+          "id": "w1-45",
+          "detail": {
+            "ipa": "/ˈɒptɪmɪzəm/",
+            "pos": "n.",
+            "common": "乐观；乐观主义",
+            "context": "乐观。本处“optimism”表示“乐观”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 56,
+          "end": 71,
+          "surface": "self-discipline",
+          "lemma": "self-discipline",
+          "id": "w1-56",
+          "detail": {
+            "ipa": "/ˌself ˈdɪsəplɪn/",
+            "pos": "n.",
+            "common": "自律；自我约束",
+            "context": "自律。本处“self-discipline”表示“自律”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 74,
+          "end": 80,
+          "surface": "taking",
+          "lemma": "take",
+          "id": "w1-74",
+          "detail": {
+            "ipa": "/teɪkɪŋ/",
+            "pos": "v.",
+            "common": "拿；采取；进行；花费",
+            "context": "采取；take action 表示付诸行动。本处“taking action”表示“付诸行动”。",
+            "form": "take 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 81,
+          "end": 87,
+          "surface": "action",
+          "lemma": "action",
+          "id": "w1-81",
+          "detail": {
+            "ipa": "/ˈækʃən/",
+            "pos": "n.",
+            "common": "行动；行为；措施",
+            "context": "行动；强调把认识或想法真正付诸实践。本处“taking action”表示“付诸行动”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 90,
+          "end": 96,
+          "surface": "making",
+          "lemma": "make",
+          "id": "w1-90",
+          "detail": {
+            "ipa": "/meɪkɪŋ/",
+            "pos": "v.",
+            "common": "制作；使；让；作出",
+            "context": "作出；用于选择、决定等行为。这里用于“action / making thoughtful choices”。",
+            "form": "make 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 97,
+          "end": 107,
+          "surface": "thoughtful",
+          "lemma": "thoughtful",
+          "id": "w1-97",
+          "detail": {
+            "ipa": "/ˈθɔːtfəl/",
+            "pos": "adj.",
+            "common": "深思熟虑的；体贴的",
+            "context": "审慎的、经过思考的；用来形容选择。本处“thoughtful choices”表示“审慎选择”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 108,
+          "end": 115,
+          "surface": "choices",
+          "lemma": "choice",
+          "id": "w1-108",
+          "detail": {
+            "ipa": "/tʃɔɪsɪz/",
+            "pos": "n.",
+            "common": "选择；选择权；可供选择的事物",
+            "context": "选择；这里强调经过思考后作出合适的决定。本处“thoughtful choices”表示“审慎选择”。",
+            "form": "choice 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "who use AI / smartphones / social media in a balanced and responsible way.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 7,
+          "surface": "use",
+          "lemma": "use",
+          "id": "w2-4",
+          "detail": {
+            "ipa": "/juːz/",
+            "pos": "v.",
+            "common": "使用；运用",
+            "context": "使用、运用；这里强调平衡且负责任地使用数字技术。这里用于“who use AI / smartphones”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 13,
+          "end": 24,
+          "surface": "smartphones",
+          "lemma": "smartphone",
+          "id": "w2-13",
+          "detail": {
+            "ipa": "/ˈsmɑːrtfoʊnz/",
+            "pos": "n.",
+            "common": "智能手机",
+            "context": "智能手机。这里用于“AI / smartphones / social media”。",
+            "form": "smartphone 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 27,
+          "end": 33,
+          "surface": "social",
+          "lemma": "social",
+          "id": "w2-27",
+          "detail": {
+            "ipa": "/ˈsoʊʃəl/",
+            "pos": "adj.",
+            "common": "社会的；社交的；群体的",
+            "context": "社会的。这里用于“smartphones / social media in”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "surface": "media",
+          "lemma": "media",
+          "id": "w2-34",
+          "detail": {
+            "ipa": "/ˈmiːdiə/",
+            "pos": "n.",
+            "common": "媒体；媒介",
+            "context": "媒体。这里用于“social media in a”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 45,
+          "end": 53,
+          "surface": "balanced",
+          "lemma": "balanced",
+          "id": "w2-45",
+          "detail": {
+            "ipa": "/ˈbælənst/",
+            "pos": "adj.",
+            "common": "平衡的；均衡的",
+            "context": "平衡的、适度的；强调不过度使用技术，或均衡发展。这里用于“a balanced and responsible”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 58,
+          "end": 69,
+          "surface": "responsible",
+          "lemma": "responsible",
+          "id": "w2-58",
+          "detail": {
+            "ipa": "/rɪˈspɑːnsəbəl/",
+            "pos": "adj.",
+            "common": "负责的；有责任心的",
+            "context": "负责的。这里用于“and responsible way”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 70,
+          "end": 73,
+          "surface": "way",
+          "lemma": "way",
+          "id": "w2-70",
+          "detail": {
+            "ipa": "/weɪ/",
+            "pos": "n.",
+            "common": "方式；方法；道路；方向",
+            "context": "方式；描述采取行动或使用技术的方式。这里用于“responsible way”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "who remain open to different cultures and are willing to learn from them / who are willing to draw wisdom from traditional culture.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 10,
+          "surface": "remain",
+          "lemma": "remain",
+          "id": "w3-4",
+          "detail": {
+            "ipa": "/rɪˈmeɪn/",
+            "pos": "v.",
+            "common": "保持；仍然是；剩余",
+            "context": "保持；用于说明持续保持某种态度或状态。本处“remain open to different cultures”表示“对不同文化保持开放”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 11,
+          "end": 15,
+          "surface": "open",
+          "lemma": "open",
+          "id": "w3-11",
+          "detail": {
+            "ipa": "/ˈoʊpən/",
+            "pos": "adj.",
+            "common": "开放的；敞开的；打开",
+            "context": "开放的。本处“remain open to different cultures”表示“对不同文化保持开放”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 19,
+          "end": 28,
+          "surface": "different",
+          "lemma": "different",
+          "id": "w3-19",
+          "detail": {
+            "ipa": "/ˈdɪfərənt/",
+            "pos": "adj.",
+            "common": "不同的；各不相同的",
+            "context": "不同的。本处“remain open to different cultures”表示“对不同文化保持开放”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 29,
+          "end": 37,
+          "surface": "cultures",
+          "lemma": "culture",
+          "id": "w3-29",
+          "detail": {
+            "ipa": "/ˈkʌltʃərz/",
+            "pos": "n.",
+            "common": "文化；文明；习俗",
+            "context": "文化；这里讨论文化的传承、保护、交流或吸收。本处“remain open to different cultures”表示“对不同文化保持开放”。",
+            "form": "culture 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 46,
+          "end": 53,
+          "surface": "willing",
+          "lemma": "willing",
+          "id": "w3-46",
+          "detail": {
+            "ipa": "/ˈwɪlɪŋ/",
+            "pos": "adj.",
+            "common": "愿意的；乐意的；自愿的",
+            "context": "愿意的；be willing to 表示愿意主动去做。本处“are willing to”表示“愿意”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 57,
+          "end": 62,
+          "surface": "learn",
+          "lemma": "learn",
+          "id": "w3-57",
+          "detail": {
+            "ipa": "/lɜːrn/",
+            "pos": "v.",
+            "common": "学习；学会；得知",
+            "context": "学习、吸收；根据对象指学习知识或借鉴文化智慧。这里用于“to learn from them”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 83,
+          "end": 90,
+          "surface": "willing",
+          "lemma": "willing",
+          "id": "w3-83",
+          "detail": {
+            "ipa": "/ˈwɪlɪŋ/",
+            "pos": "adj.",
+            "common": "愿意的；乐意的；自愿的",
+            "context": "愿意的；be willing to 表示愿意主动去做。本处“are willing to”表示“愿意”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 94,
+          "end": 98,
+          "surface": "draw",
+          "lemma": "draw",
+          "id": "w3-94",
+          "detail": {
+            "ipa": "/drɔː/",
+            "pos": "v.",
+            "common": "画；吸引；引起；汲取",
+            "context": "汲取；draw wisdom from 表示从传统文化中汲取智慧。本处“draw wisdom from traditional culture”表示“从传统文化中汲取智慧”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 99,
+          "end": 105,
+          "surface": "wisdom",
+          "lemma": "wisdom",
+          "id": "w3-99",
+          "detail": {
+            "ipa": "/ˈwɪzdəm/",
+            "pos": "n.",
+            "common": "智慧；学识",
+            "context": "智慧；从传统文化中吸收可供现实生活借鉴的认识。本处“draw wisdom from traditional culture”表示“从传统文化中汲取智慧”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 111,
+          "end": 122,
+          "surface": "traditional",
+          "lemma": "traditional",
+          "id": "w3-111",
+          "detail": {
+            "ipa": "/trəˈdɪʃənəl/",
+            "pos": "adj.",
+            "common": "传统的",
+            "context": "传统的。本处“draw wisdom from traditional culture”表示“从传统文化中汲取智慧”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 123,
+          "end": 130,
+          "surface": "culture",
+          "lemma": "culture",
+          "id": "w3-123",
+          "detail": {
+            "ipa": "/ˈkʌltʃər/",
+            "pos": "n.",
+            "common": "文化；文明；习俗",
+            "context": "文化；这里讨论文化的传承、保护、交流或吸收。本处“draw wisdom from traditional culture”表示“从传统文化中汲取智慧”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "who are willing to learn beyond their own field.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 8,
+          "end": 15,
+          "surface": "willing",
+          "lemma": "willing",
+          "id": "w4-8",
+          "detail": {
+            "ipa": "/ˈwɪlɪŋ/",
+            "pos": "adj.",
+            "common": "愿意的；乐意的；自愿的",
+            "context": "愿意的；be willing to 表示愿意主动去做。本处“are willing to”表示“愿意”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 19,
+          "end": 24,
+          "surface": "learn",
+          "lemma": "learn",
+          "id": "w4-19",
+          "detail": {
+            "ipa": "/lɜːrn/",
+            "pos": "v.",
+            "common": "学习；学会；得知",
+            "context": "学习、吸收；根据对象指学习知识或借鉴文化智慧。这里用于“to learn beyond their”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 25,
+          "end": 31,
+          "surface": "beyond",
+          "lemma": "beyond",
+          "id": "w4-25",
+          "detail": {
+            "ipa": "/bɪˈjɑːnd/",
+            "pos": "prep.",
+            "common": "超出；在……之外；除了……以外",
+            "context": "超出。这里用于“learn beyond their own”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 42,
+          "end": 47,
+          "surface": "field",
+          "lemma": "field",
+          "id": "w4-42",
+          "detail": {
+            "ipa": "/fiːld/",
+            "pos": "n.",
+            "common": "领域；专业；田野",
+            "context": "领域、专业；这里不是田地，而是知识或学习领域。这里用于“own field”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "who receive education tailored to their individual aptitudes.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 11,
+          "surface": "receive",
+          "lemma": "receive",
+          "id": "w5-4",
+          "detail": {
+            "ipa": "/rɪˈsiːv/",
+            "pos": "v.",
+            "common": "收到；接收",
+            "context": "收到。本处“receive education tailored to their individual aptitudes”表示“接受符合个人禀赋的教育”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 12,
+          "end": 21,
+          "surface": "education",
+          "lemma": "education",
+          "id": "w5-12",
+          "detail": {
+            "ipa": "/ˌedʒuˈkeɪʃən/",
+            "pos": "n.",
+            "common": "教育；培养；教育程度",
+            "context": "教育；这里强调适合个体特点的教育或积极家庭教育。本处“receive education tailored to their individual aptitudes”表示“接受符合个人禀赋的教育”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 22,
+          "end": 30,
+          "surface": "tailored",
+          "lemma": "tailor",
+          "id": "w5-22",
+          "detail": {
+            "ipa": "/ˈteɪlərd/",
+            "pos": "v.",
+            "common": "使适合；量身定制；裁缝",
+            "context": "使适合、量身定制；tailored to 表示教育适合个人禀赋。本处“receive education tailored to their individual aptitudes”表示“接受符合个人禀赋的教育”。",
+            "form": "tailor 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 40,
+          "end": 50,
+          "surface": "individual",
+          "lemma": "individual",
+          "id": "w5-40",
+          "detail": {
+            "ipa": "/ˌɪndɪˈvɪdʒuəl/",
+            "pos": "adj.",
+            "common": "个人；个体",
+            "context": "个体的、各自的；强调每个孩子的不同禀赋。本处“receive education tailored to their individual aptitudes”表示“接受符合个人禀赋的教育”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 51,
+          "end": 60,
+          "surface": "aptitudes",
+          "lemma": "aptitude",
+          "id": "w5-51",
+          "detail": {
+            "ipa": "/ˈæptɪtuːdz/",
+            "pos": "n.",
+            "common": "天赋；禀赋；才能",
+            "context": "个体禀赋、天赋；教育应适合孩子各自的特点。本处“receive education tailored to their individual aptitudes”表示“接受符合个人禀赋的教育”。",
+            "form": "aptitude 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "independent judgment独立判断",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 11,
+          "surface": "independent",
+          "lemma": "independent",
+          "id": "w6-0",
+          "detail": {
+            "ipa": "/ˌɪndɪˈpendənt/",
+            "pos": "adj.",
+            "common": "独立的；自主的",
+            "context": "独立的。本处“independent judgment”表示“独立判断”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 12,
+          "end": 20,
+          "surface": "judgment",
+          "lemma": "judgment",
+          "id": "w6-12",
+          "detail": {
+            "ipa": "/ˈdʒʌdʒmənt/",
+            "pos": "n.",
+            "common": "判断；判断力；判决",
+            "context": "判断力；强调独立形成判断的能力。本处“independent judgment”表示“独立判断”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "decision-making决策能力",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 15,
+          "surface": "decision-making",
+          "lemma": "decision-making",
+          "id": "w7-0",
+          "detail": {
+            "ipa": "/dɪˈsɪʒən ˌmeɪkɪŋ/",
+            "pos": "n.",
+            "common": "决策；作出决定",
+            "context": "决策。本处“decision-making”表示“决策能力”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "critical thinking批判性思维",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "critical",
+          "lemma": "critical",
+          "id": "w8-0",
+          "detail": {
+            "ipa": "/ˈkrɪtɪkəl/",
+            "pos": "adj.",
+            "common": "批判性的；关键的；危急的",
+            "context": "批判性的；critical thinking 指独立分析、判断的思维能力。本处“critical thinking”表示“批判性思维”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 9,
+          "end": 17,
+          "surface": "thinking",
+          "lemma": "think",
+          "id": "w8-9",
+          "detail": {
+            "ipa": "/θɪŋkɪŋ/",
+            "pos": "n.",
+            "common": "认为；思考；觉得",
+            "context": "想、心想；描述漫画人物内心的想法。本处“critical thinking”表示“批判性思维”。",
+            "form": "think 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "overall development全面发展",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "overall",
+          "lemma": "overall",
+          "id": "w9-0",
+          "detail": {
+            "ipa": "/ˌoʊvərˈɔːl/",
+            "pos": "adj.",
+            "common": "总体的；全面的；总的来说",
+            "context": "总体的。本处“overall development”表示“全面发展”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 8,
+          "end": 19,
+          "surface": "development",
+          "lemma": "development",
+          "id": "w9-8",
+          "detail": {
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展；根据所在话题指个人、社会、文化或国家发展。本处“overall development”表示“全面发展”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "A growing body of research [on + R] suggests that societies that 【定语从句】 tend to achieve better outcomes in terms of social trust, social cohesion and collective well-being.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 9,
+          "surface": "growing",
+          "lemma": "grow",
+          "id": "w10-2",
+          "detail": {
+            "ipa": "/ɡroʊɪŋ/",
+            "pos": "adj.",
+            "common": "不断增加的；增长中的",
+            "context": "越来越多的；用来修饰研究的数量。本处“a growing body of research”表示“越来越多的研究”。",
+            "form": "grow 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "body",
+          "lemma": "body",
+          "id": "w10-10",
+          "detail": {
+            "ipa": "/ˈbɑːdi/",
+            "pos": "n.",
+            "common": "身体；主体；一批；一系列",
+            "context": "一批、一系列；a body of research 指一系列研究，不是身体。本处“a growing body of research”表示“越来越多的研究”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 18,
+          "end": 26,
+          "surface": "research",
+          "lemma": "research",
+          "id": "w10-18",
+          "detail": {
+            "ipa": "/ˈriːsɜːrtʃ/",
+            "pos": "n.",
+            "common": "研究；调查",
+            "context": "研究；作为依据支持后面的分析结论。本处“a growing body of research”表示“越来越多的研究”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 36,
+          "end": 44,
+          "surface": "suggests",
+          "lemma": "suggest",
+          "id": "w10-36",
+          "detail": {
+            "ipa": "/səˈdʒests/",
+            "pos": "v.",
+            "common": "建议；提议；表明",
+            "context": "表明；研究结果支持后面的判断，并非提出建议。本处“suggests that”表示“表明……”。",
+            "form": "suggest 的第三人称单数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 50,
+          "end": 59,
+          "surface": "societies",
+          "lemma": "society",
+          "id": "w10-50",
+          "detail": {
+            "ipa": "/səˈsaɪətiz/",
+            "pos": "n.",
+            "common": "社会；团体；协会",
+            "context": "社会。本处“societies that”表示“……的社会”。",
+            "form": "society 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 72,
+          "end": 76,
+          "surface": "tend",
+          "lemma": "tend",
+          "id": "w10-72",
+          "detail": {
+            "ipa": "/tend/",
+            "pos": "v.",
+            "common": "往往；倾向于；照料",
+            "context": "往往、倾向于；研究概括的一般趋势，不是绝对保证。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 80,
+          "end": 87,
+          "surface": "achieve",
+          "lemma": "achieve",
+          "id": "w10-80",
+          "detail": {
+            "ipa": "/əˈtʃiːv/",
+            "pos": "v.",
+            "common": "实现；取得；达到",
+            "context": "实现。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 88,
+          "end": 94,
+          "surface": "better",
+          "lemma": "better",
+          "id": "w10-88",
+          "detail": {
+            "ipa": "/ˈbetər/",
+            "pos": "adj./adv.",
+            "common": "更好的；更合适的；更好地",
+            "context": "更好的。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 95,
+          "end": 103,
+          "surface": "outcomes",
+          "lemma": "outcome",
+          "id": "w10-95",
+          "detail": {
+            "ipa": "/ˈaʊtkʌmz/",
+            "pos": "n.",
+            "common": "结果；成果",
+            "context": "结果、成效；这里指研究观察到的发展结果。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。",
+            "form": "outcome 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 107,
+          "end": 112,
+          "surface": "terms",
+          "lemma": "term",
+          "id": "w10-107",
+          "detail": {
+            "ipa": "/tɜːrmz/",
+            "pos": "n.",
+            "common": "术语；期限；学期；条件",
+            "context": "方面；in terms of 用于列出衡量结果的维度。本处“in terms of”表示“在……方面”。",
+            "form": "term 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 116,
+          "end": 122,
+          "surface": "social",
+          "lemma": "social",
+          "id": "w10-116",
+          "detail": {
+            "ipa": "/ˈsoʊʃəl/",
+            "pos": "adj.",
+            "common": "社会的；社交的；群体的",
+            "context": "社会的。本处“social trust”表示“社会信任”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 123,
+          "end": 128,
+          "surface": "trust",
+          "lemma": "trust",
+          "id": "w10-123",
+          "detail": {
+            "ipa": "/trʌst/",
+            "pos": "n.",
+            "common": "信任；信赖",
+            "context": "信任；指社会成员或人际交往中相互信赖。本处“social trust”表示“社会信任”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 130,
+          "end": 136,
+          "surface": "social",
+          "lemma": "social",
+          "id": "w10-130",
+          "detail": {
+            "ipa": "/ˈsoʊʃəl/",
+            "pos": "adj.",
+            "common": "社会的；社交的；群体的",
+            "context": "社会的。本处“social cohesion”表示“社会凝聚力”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 137,
+          "end": 145,
+          "surface": "cohesion",
+          "lemma": "cohesion",
+          "id": "w10-137",
+          "detail": {
+            "ipa": "/koʊˈhiːʒən/",
+            "pos": "n.",
+            "common": "凝聚力；结合",
+            "context": "凝聚力；指社会或民族成员团结一致的程度。本处“social cohesion”表示“社会凝聚力”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 150,
+          "end": 160,
+          "surface": "collective",
+          "lemma": "collective",
+          "id": "w10-150",
+          "detail": {
+            "ipa": "/kəˈlektɪv/",
+            "pos": "adj.",
+            "common": "集体的；共同的",
+            "context": "集体的、共同的；限定 well-being，强调大家共同的福祉。本处“collective well-being”表示“集体福祉”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 161,
+          "end": 171,
+          "surface": "well-being",
+          "lemma": "well-being",
+          "id": "w10-161",
+          "detail": {
+            "ipa": "/ˌwelˈbiːɪŋ/",
+            "pos": "n.",
+            "common": "身心健康；幸福；安康",
+            "context": "福祉、身心健康；结合话题指个人、家庭或社会的良好状态。本处“collective well-being”表示“集体福祉”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "that place greater emphasis on family responsibility and care for older family members.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 5,
+          "end": 10,
+          "surface": "place",
+          "lemma": "place",
+          "id": "w11-5",
+          "detail": {
+            "ipa": "/pleɪs/",
+            "pos": "v.",
+            "common": "放置；给予；地方",
+            "context": "给予；place emphasis on 相当于“重视”，不是地点。本处“place greater emphasis on”表示“更加重视”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 11,
+          "end": 18,
+          "surface": "greater",
+          "lemma": "great",
+          "id": "w11-11",
+          "detail": {
+            "ipa": "/ˈɡreɪtər/",
+            "pos": "adj.",
+            "common": "更大的；大的；程度高的；重要的；出色的",
+            "context": "更大的、更强的；修饰重视程度或动力。本处“place greater emphasis on”表示“更加重视”。",
+            "form": "great 的比较级"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 19,
+          "end": 27,
+          "surface": "emphasis",
+          "lemma": "emphasis",
+          "id": "w11-19",
+          "detail": {
+            "ipa": "/ˈemfəsɪs/",
+            "pos": "n.",
+            "common": "重视；强调；重点",
+            "context": "重视、强调；place emphasis on 表示重视某事。本处“place greater emphasis on”表示“更加重视”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 31,
+          "end": 37,
+          "surface": "family",
+          "lemma": "family",
+          "id": "w11-31",
+          "detail": {
+            "ipa": "/ˈfæməli/",
+            "pos": "n.",
+            "common": "家庭；家人；家族",
+            "context": "家庭。本处“family responsibility and care for older family members”表示“家庭责任以及对年长家庭成员的关爱”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 38,
+          "end": 52,
+          "surface": "responsibility",
+          "lemma": "responsibility",
+          "id": "w11-38",
+          "detail": {
+            "ipa": "/rɪˌspɑːnsəˈbɪləti/",
+            "pos": "n.",
+            "common": "责任；职责；负责",
+            "context": "责任；指对父母、家庭或社会应承担的责任。本处“family responsibility and care for older family members”表示“家庭责任以及对年长家庭成员的关爱”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 57,
+          "end": 61,
+          "surface": "care",
+          "lemma": "care",
+          "id": "w11-57",
+          "detail": {
+            "ipa": "/ker/",
+            "pos": "n.",
+            "common": "照顾；护理；小心；关心",
+            "context": "关爱、照顾；这里指对父母或家庭成员的关心。本处“family responsibility and care for older family members”表示“家庭责任以及对年长家庭成员的关爱”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 66,
+          "end": 71,
+          "surface": "older",
+          "lemma": "old",
+          "id": "w11-66",
+          "detail": {
+            "ipa": "/ˈoʊldər/",
+            "pos": "adj.",
+            "common": "更年老的；年老的；旧的；存在时间长的",
+            "context": "年老的。本处“family responsibility and care for older family members”表示“家庭责任以及对年长家庭成员的关爱”。",
+            "form": "old 的比较级"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 72,
+          "end": 78,
+          "surface": "family",
+          "lemma": "family",
+          "id": "w11-72",
+          "detail": {
+            "ipa": "/ˈfæməli/",
+            "pos": "n.",
+            "common": "家庭；家人；家族",
+            "context": "家庭。本处“family responsibility and care for older family members”表示“家庭责任以及对年长家庭成员的关爱”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 79,
+          "end": 86,
+          "surface": "members",
+          "lemma": "member",
+          "id": "w11-79",
+          "detail": {
+            "ipa": "/ˈmembərz/",
+            "pos": "n.",
+            "common": "成员；会员",
+            "context": "成员。本处“family responsibility and care for older family members”表示“家庭责任以及对年长家庭成员的关爱”。",
+            "form": "member 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "that attach greater importance to positive family education and parental role modeling.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 5,
+          "end": 11,
+          "surface": "attach",
+          "lemma": "attach",
+          "id": "w12-5",
+          "detail": {
+            "ipa": "/əˈtætʃ/",
+            "pos": "v.",
+            "common": "附上；赋予；认为具有",
+            "context": "给予；与 importance to 连用表示重视。本处“attach greater importance to”表示“更加重视”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 12,
+          "end": 19,
+          "surface": "greater",
+          "lemma": "great",
+          "id": "w12-12",
+          "detail": {
+            "ipa": "/ˈɡreɪtər/",
+            "pos": "adj.",
+            "common": "更大的；大的；程度高的；重要的；出色的",
+            "context": "更大的、更强的；修饰重视程度或动力。本处“attach greater importance to”表示“更加重视”。",
+            "form": "great 的比较级"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 20,
+          "end": 30,
+          "surface": "importance",
+          "lemma": "importance",
+          "id": "w12-20",
+          "detail": {
+            "ipa": "/ɪmˈpɔːrtəns/",
+            "pos": "n.",
+            "common": "重要性",
+            "context": "重要性；强调主题值得重视的程度。本处“attach greater importance to”表示“更加重视”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 34,
+          "end": 42,
+          "surface": "positive",
+          "lemma": "positive",
+          "id": "w12-34",
+          "detail": {
+            "ipa": "/ˈpɑːzətɪv/",
+            "pos": "adj.",
+            "common": "积极的；正面的；肯定的",
+            "context": "积极的。本处“positive family education and parental role modeling”表示“积极的家庭教育与父母榜样示范”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 43,
+          "end": 49,
+          "surface": "family",
+          "lemma": "family",
+          "id": "w12-43",
+          "detail": {
+            "ipa": "/ˈfæməli/",
+            "pos": "n.",
+            "common": "家庭；家人；家族",
+            "context": "家庭。本处“positive family education and parental role modeling”表示“积极的家庭教育与父母榜样示范”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 50,
+          "end": 59,
+          "surface": "education",
+          "lemma": "education",
+          "id": "w12-50",
+          "detail": {
+            "ipa": "/ˌedʒuˈkeɪʃən/",
+            "pos": "n.",
+            "common": "教育；培养；教育程度",
+            "context": "教育；这里强调适合个体特点的教育或积极家庭教育。本处“positive family education and parental role modeling”表示“积极的家庭教育与父母榜样示范”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 64,
+          "end": 72,
+          "surface": "parental",
+          "lemma": "parental",
+          "id": "w12-64",
+          "detail": {
+            "ipa": "/pəˈrentəl/",
+            "pos": "adj.",
+            "common": "父母的；家长的",
+            "context": "父母的。本处“positive family education and parental role modeling”表示“积极的家庭教育与父母榜样示范”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 73,
+          "end": 77,
+          "surface": "role",
+          "lemma": "role",
+          "id": "w12-73",
+          "detail": {
+            "ipa": "/roʊl/",
+            "pos": "n.",
+            "common": "作用；角色；职责",
+            "context": "榜样作用；parental role modeling 指父母以身作则。本处“positive family education and parental role modeling”表示“积极的家庭教育与父母榜样示范”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 78,
+          "end": 86,
+          "surface": "modeling",
+          "lemma": "model",
+          "id": "w12-78",
+          "detail": {
+            "ipa": "/ˈmɑːdəlɪŋ/",
+            "pos": "n.",
+            "common": "模型；榜样；示范",
+            "context": "示范；role modeling 指父母通过榜样作用进行引导。本处“positive family education and parental role modeling”表示“积极的家庭教育与父母榜样示范”。",
+            "form": "model 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "that place greater emphasis on honesty / civilized conduct / public morality.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 5,
+          "end": 10,
+          "surface": "place",
+          "lemma": "place",
+          "id": "w13-5",
+          "detail": {
+            "ipa": "/pleɪs/",
+            "pos": "v.",
+            "common": "放置；给予；地方",
+            "context": "给予；place emphasis on 相当于“重视”，不是地点。本处“place greater emphasis on”表示“更加重视”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 11,
+          "end": 18,
+          "surface": "greater",
+          "lemma": "great",
+          "id": "w13-11",
+          "detail": {
+            "ipa": "/ˈɡreɪtər/",
+            "pos": "adj.",
+            "common": "更大的；大的；程度高的；重要的；出色的",
+            "context": "更大的、更强的；修饰重视程度或动力。本处“place greater emphasis on”表示“更加重视”。",
+            "form": "great 的比较级"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 19,
+          "end": 27,
+          "surface": "emphasis",
+          "lemma": "emphasis",
+          "id": "w13-19",
+          "detail": {
+            "ipa": "/ˈemfəsɪs/",
+            "pos": "n.",
+            "common": "重视；强调；重点",
+            "context": "重视、强调；place emphasis on 表示重视某事。本处“place greater emphasis on”表示“更加重视”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 31,
+          "end": 38,
+          "surface": "honesty",
+          "lemma": "honesty",
+          "id": "w13-31",
+          "detail": {
+            "ipa": "/ˈɒnəsti/",
+            "pos": "n.",
+            "common": "诚实；诚信",
+            "context": "诚实。本处“honesty”表示“诚实”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 41,
+          "end": 50,
+          "surface": "civilized",
+          "lemma": "civilized",
+          "id": "w13-41",
+          "detail": {
+            "ipa": "/ˈsɪvəlaɪzd/",
+            "pos": "adj.",
+            "common": "文明的；有礼貌的",
+            "context": "文明的。本处“civilized conduct”表示“文明行为”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 51,
+          "end": 58,
+          "surface": "conduct",
+          "lemma": "conduct",
+          "id": "w13-51",
+          "detail": {
+            "ipa": "/ˈkɑːndʌkt/",
+            "pos": "n.",
+            "common": "行为；举止",
+            "context": "行为、举止；用于讨论文明的公共行为或一贯的个人行为。本处“civilized conduct”表示“文明行为”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 61,
+          "end": 67,
+          "surface": "public",
+          "lemma": "public",
+          "id": "w13-61",
+          "detail": {
+            "ipa": "/ˈpʌblɪk/",
+            "pos": "adj.",
+            "common": "公众的；公共的；公开的",
+            "context": "公众的。本处“public morality”表示“社会公德”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 68,
+          "end": 76,
+          "surface": "morality",
+          "lemma": "morality",
+          "id": "w13-68",
+          "detail": {
+            "ipa": "/məˈræləti/",
+            "pos": "n.",
+            "common": "道德；道德观念",
+            "context": "道德。本处“public morality”表示“社会公德”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "that place greater emphasis on public responsibility / mutual assistance / selfless devotion.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 5,
+          "end": 10,
+          "surface": "place",
+          "lemma": "place",
+          "id": "w14-5",
+          "detail": {
+            "ipa": "/pleɪs/",
+            "pos": "v.",
+            "common": "放置；给予；地方",
+            "context": "给予；place emphasis on 相当于“重视”，不是地点。本处“place greater emphasis on”表示“更加重视”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 11,
+          "end": 18,
+          "surface": "greater",
+          "lemma": "great",
+          "id": "w14-11",
+          "detail": {
+            "ipa": "/ˈɡreɪtər/",
+            "pos": "adj.",
+            "common": "更大的；大的；程度高的；重要的；出色的",
+            "context": "更大的、更强的；修饰重视程度或动力。本处“place greater emphasis on”表示“更加重视”。",
+            "form": "great 的比较级"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 19,
+          "end": 27,
+          "surface": "emphasis",
+          "lemma": "emphasis",
+          "id": "w14-19",
+          "detail": {
+            "ipa": "/ˈemfəsɪs/",
+            "pos": "n.",
+            "common": "重视；强调；重点",
+            "context": "重视、强调；place emphasis on 表示重视某事。本处“place greater emphasis on”表示“更加重视”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 31,
+          "end": 37,
+          "surface": "public",
+          "lemma": "public",
+          "id": "w14-31",
+          "detail": {
+            "ipa": "/ˈpʌblɪk/",
+            "pos": "adj.",
+            "common": "公众的；公共的；公开的",
+            "context": "公众的。本处“public responsibility”表示“公共责任”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 38,
+          "end": 52,
+          "surface": "responsibility",
+          "lemma": "responsibility",
+          "id": "w14-38",
+          "detail": {
+            "ipa": "/rɪˌspɑːnsəˈbɪləti/",
+            "pos": "n.",
+            "common": "责任；职责；负责",
+            "context": "责任；指对父母、家庭或社会应承担的责任。本处“public responsibility”表示“公共责任”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 55,
+          "end": 61,
+          "surface": "mutual",
+          "lemma": "mutual",
+          "id": "w14-55",
+          "detail": {
+            "ipa": "/ˈmjuːtʃuəl/",
+            "pos": "adj.",
+            "common": "相互的；共同的",
+            "context": "相互的。本处“mutual assistance”表示“互助”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 62,
+          "end": 72,
+          "surface": "assistance",
+          "lemma": "assistance",
+          "id": "w14-62",
+          "detail": {
+            "ipa": "/əˈsɪstəns/",
+            "pos": "n.",
+            "common": "帮助；援助",
+            "context": "帮助。本处“mutual assistance”表示“互助”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 75,
+          "end": 83,
+          "surface": "selfless",
+          "lemma": "selfless",
+          "id": "w14-75",
+          "detail": {
+            "ipa": "/ˈselfləs/",
+            "pos": "adj.",
+            "common": "无私的；忘我的",
+            "context": "无私的。本处“selfless devotion”表示“无私奉献”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 84,
+          "end": 92,
+          "surface": "devotion",
+          "lemma": "devotion",
+          "id": "w14-84",
+          "detail": {
+            "ipa": "/dɪˈvoʊʃən/",
+            "pos": "n.",
+            "common": "奉献；忠诚；热爱",
+            "context": "奉献；selfless devotion 指无私奉献。本处“selfless devotion”表示“无私奉献”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "that place greater emphasis on preserving and promoting traditional culture.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 5,
+          "end": 10,
+          "surface": "place",
+          "lemma": "place",
+          "id": "w15-5",
+          "detail": {
+            "ipa": "/pleɪs/",
+            "pos": "v.",
+            "common": "放置；给予；地方",
+            "context": "给予；place emphasis on 相当于“重视”，不是地点。本处“place greater emphasis on”表示“更加重视”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 11,
+          "end": 18,
+          "surface": "greater",
+          "lemma": "great",
+          "id": "w15-11",
+          "detail": {
+            "ipa": "/ˈɡreɪtər/",
+            "pos": "adj.",
+            "common": "更大的；大的；程度高的；重要的；出色的",
+            "context": "更大的、更强的；修饰重视程度或动力。本处“place greater emphasis on”表示“更加重视”。",
+            "form": "great 的比较级"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 19,
+          "end": 27,
+          "surface": "emphasis",
+          "lemma": "emphasis",
+          "id": "w15-19",
+          "detail": {
+            "ipa": "/ˈemfəsɪs/",
+            "pos": "n.",
+            "common": "重视；强调；重点",
+            "context": "重视、强调；place emphasis on 表示重视某事。本处“place greater emphasis on”表示“更加重视”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 31,
+          "end": 41,
+          "surface": "preserving",
+          "lemma": "preserve",
+          "id": "w15-31",
+          "detail": {
+            "ipa": "/prɪˈzɜːvɪŋ/",
+            "pos": "v.",
+            "common": "保护；保存；传承",
+            "context": "保护、保存、传承；使传统文化不致流失。本处“preserving and promoting traditional culture”表示“传承和弘扬传统文化”。",
+            "form": "preserve 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 46,
+          "end": 55,
+          "surface": "promoting",
+          "lemma": "promote",
+          "id": "w15-46",
+          "detail": {
+            "ipa": "/prəˈməʊtɪŋ/",
+            "pos": "v.",
+            "common": "促进；推动；推广",
+            "context": "弘扬、推动；这里指推动传统文化传承或文化交流。本处“preserving and promoting traditional culture”表示“传承和弘扬传统文化”。",
+            "form": "promote 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 56,
+          "end": 67,
+          "surface": "traditional",
+          "lemma": "traditional",
+          "id": "w15-56",
+          "detail": {
+            "ipa": "/trəˈdɪʃənəl/",
+            "pos": "adj.",
+            "common": "传统的",
+            "context": "传统的。本处“preserving and promoting traditional culture”表示“传承和弘扬传统文化”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 68,
+          "end": 75,
+          "surface": "culture",
+          "lemma": "culture",
+          "id": "w15-68",
+          "detail": {
+            "ipa": "/ˈkʌltʃər/",
+            "pos": "n.",
+            "common": "文化；文明；习俗",
+            "context": "文化；这里讨论文化的传承、保护、交流或吸收。本处“preserving and promoting traditional culture”表示“传承和弘扬传统文化”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": "mutual trust相互信任",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "mutual",
+          "lemma": "mutual",
+          "id": "w16-0",
+          "detail": {
+            "ipa": "/ˈmjuːtʃuəl/",
+            "pos": "adj.",
+            "common": "相互的；共同的",
+            "context": "相互的。本处“mutual trust”表示“相互信任”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 7,
+          "end": 12,
+          "surface": "trust",
+          "lemma": "trust",
+          "id": "w16-7",
+          "detail": {
+            "ipa": "/trʌst/",
+            "pos": "n.",
+            "common": "信任；信赖",
+            "context": "信任；指社会成员或人际交往中相互信赖。本处“mutual trust”表示“相互信任”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": "social cooperation社会合作",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "social",
+          "lemma": "social",
+          "id": "w17-0",
+          "detail": {
+            "ipa": "/ˈsoʊʃəl/",
+            "pos": "adj.",
+            "common": "社会的；社交的；群体的",
+            "context": "社会的。本处“social cooperation”表示“社会合作”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 7,
+          "end": 18,
+          "surface": "cooperation",
+          "lemma": "cooperation",
+          "id": "w17-7",
+          "detail": {
+            "ipa": "/koʊˌɑːpəˈreɪʃən/",
+            "pos": "n.",
+            "common": "合作；协作；配合",
+            "context": "合作。本处“social cooperation”表示“社会合作”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": "interpersonal harmony人际和谐",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 13,
+          "surface": "interpersonal",
+          "lemma": "interpersonal",
+          "id": "w18-0",
+          "detail": {
+            "ipa": "/ˌɪntərˈpɜːrsənəl/",
+            "pos": "adj.",
+            "common": "人与人之间的；人际的",
+            "context": "人与人之间的。本处“interpersonal harmony”表示“人际和谐”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 14,
+          "end": 21,
+          "surface": "harmony",
+          "lemma": "harmony",
+          "id": "w18-14",
+          "detail": {
+            "ipa": "/ˈhɑːrməni/",
+            "pos": "n.",
+            "common": "和谐；融洽",
+            "context": "和谐。本处“interpersonal harmony”表示“人际和谐”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "text": "public well-being公共福祉",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "public",
+          "lemma": "public",
+          "id": "w19-0",
+          "detail": {
+            "ipa": "/ˈpʌblɪk/",
+            "pos": "adj.",
+            "common": "公众的；公共的；公开的",
+            "context": "公众的。本处“public well-being”表示“公共福祉”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "surface": "well-being",
+          "lemma": "well-being",
+          "id": "w19-7",
+          "detail": {
+            "ipa": "/ˌwelˈbiːɪŋ/",
+            "pos": "n.",
+            "common": "身心健康；幸福；安康",
+            "context": "福祉、身心健康；结合话题指个人、家庭或社会的良好状态。本处“public well-being”表示“公共福祉”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "text": "A growing body of research [on + R] suggests that countries that 【定语从句】 tend to achieve better outcomes in terms of development quality, public well-being and long-term sustainability.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 9,
+          "surface": "growing",
+          "lemma": "grow",
+          "id": "w20-2",
+          "detail": {
+            "ipa": "/ɡroʊɪŋ/",
+            "pos": "adj.",
+            "common": "不断增加的；增长中的",
+            "context": "越来越多的；用来修饰研究的数量。本处“a growing body of research”表示“越来越多的研究”。",
+            "form": "grow 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "body",
+          "lemma": "body",
+          "id": "w20-10",
+          "detail": {
+            "ipa": "/ˈbɑːdi/",
+            "pos": "n.",
+            "common": "身体；主体；一批；一系列",
+            "context": "一批、一系列；a body of research 指一系列研究，不是身体。本处“a growing body of research”表示“越来越多的研究”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 18,
+          "end": 26,
+          "surface": "research",
+          "lemma": "research",
+          "id": "w20-18",
+          "detail": {
+            "ipa": "/ˈriːsɜːrtʃ/",
+            "pos": "n.",
+            "common": "研究；调查",
+            "context": "研究；作为依据支持后面的分析结论。本处“a growing body of research”表示“越来越多的研究”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 36,
+          "end": 44,
+          "surface": "suggests",
+          "lemma": "suggest",
+          "id": "w20-36",
+          "detail": {
+            "ipa": "/səˈdʒests/",
+            "pos": "v.",
+            "common": "建议；提议；表明",
+            "context": "表明；研究结果支持后面的判断，并非提出建议。本处“suggests that”表示“表明……”。",
+            "form": "suggest 的第三人称单数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 50,
+          "end": 59,
+          "surface": "countries",
+          "lemma": "country",
+          "id": "w20-50",
+          "detail": {
+            "ipa": "/ˈkʌntriz/",
+            "pos": "n.",
+            "common": "国家；乡村",
+            "context": "国家。本处“countries that”表示“……的国家”。",
+            "form": "country 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 72,
+          "end": 76,
+          "surface": "tend",
+          "lemma": "tend",
+          "id": "w20-72",
+          "detail": {
+            "ipa": "/tend/",
+            "pos": "v.",
+            "common": "往往；倾向于；照料",
+            "context": "往往、倾向于；研究概括的一般趋势，不是绝对保证。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 80,
+          "end": 87,
+          "surface": "achieve",
+          "lemma": "achieve",
+          "id": "w20-80",
+          "detail": {
+            "ipa": "/əˈtʃiːv/",
+            "pos": "v.",
+            "common": "实现；取得；达到",
+            "context": "实现。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 88,
+          "end": 94,
+          "surface": "better",
+          "lemma": "better",
+          "id": "w20-88",
+          "detail": {
+            "ipa": "/ˈbetər/",
+            "pos": "adj./adv.",
+            "common": "更好的；更合适的；更好地",
+            "context": "更好的。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 95,
+          "end": 103,
+          "surface": "outcomes",
+          "lemma": "outcome",
+          "id": "w20-95",
+          "detail": {
+            "ipa": "/ˈaʊtkʌmz/",
+            "pos": "n.",
+            "common": "结果；成果",
+            "context": "结果、成效；这里指研究观察到的发展结果。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。",
+            "form": "outcome 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 107,
+          "end": 112,
+          "surface": "terms",
+          "lemma": "term",
+          "id": "w20-107",
+          "detail": {
+            "ipa": "/tɜːrmz/",
+            "pos": "n.",
+            "common": "术语；期限；学期；条件",
+            "context": "方面；in terms of 用于列出衡量结果的维度。本处“in terms of”表示“在……方面”。",
+            "form": "term 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 116,
+          "end": 127,
+          "surface": "development",
+          "lemma": "development",
+          "id": "w20-116",
+          "detail": {
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展；根据所在话题指个人、社会、文化或国家发展。本处“development quality”表示“发展质量”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 128,
+          "end": 135,
+          "surface": "quality",
+          "lemma": "quality",
+          "id": "w20-128",
+          "detail": {
+            "ipa": "/ˈkwɑːləti/",
+            "pos": "n.",
+            "common": "质量；品质；素质；特性",
+            "context": "质量。本处“development quality”表示“发展质量”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 137,
+          "end": 143,
+          "surface": "public",
+          "lemma": "public",
+          "id": "w20-137",
+          "detail": {
+            "ipa": "/ˈpʌblɪk/",
+            "pos": "adj.",
+            "common": "公众的；公共的；公开的",
+            "context": "公众的。本处“public well-being”表示“公共福祉”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 144,
+          "end": 154,
+          "surface": "well-being",
+          "lemma": "well-being",
+          "id": "w20-144",
+          "detail": {
+            "ipa": "/ˌwelˈbiːɪŋ/",
+            "pos": "n.",
+            "common": "身心健康；幸福；安康",
+            "context": "福祉、身心健康；结合话题指个人、家庭或社会的良好状态。本处“public well-being”表示“公共福祉”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 159,
+          "end": 168,
+          "surface": "long-term",
+          "lemma": "long-term",
+          "id": "w20-159",
+          "detail": {
+            "ipa": "/ˌlɔːŋˈtɜːrm/",
+            "pos": "adj.",
+            "common": "长期的；长远的",
+            "context": "长期的；强调持续发展或长远影响。本处“long-term sustainability”表示“长期可持续性”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 169,
+          "end": 183,
+          "surface": "sustainability",
+          "lemma": "sustainability",
+          "id": "w20-169",
+          "detail": {
+            "ipa": "/səˌsteɪnəˈbɪləti/",
+            "pos": "n.",
+            "common": "可持续性",
+            "context": "可持续性。本处“long-term sustainability”表示“长期可持续性”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "text": "that place greater emphasis on rural revitalization / infrastructure development / technological self-reliance / high-quality development.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 5,
+          "end": 10,
+          "surface": "place",
+          "lemma": "place",
+          "id": "w21-5",
+          "detail": {
+            "ipa": "/pleɪs/",
+            "pos": "v.",
+            "common": "放置；给予；地方",
+            "context": "给予；place emphasis on 相当于“重视”，不是地点。本处“place greater emphasis on”表示“更加重视”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 11,
+          "end": 18,
+          "surface": "greater",
+          "lemma": "great",
+          "id": "w21-11",
+          "detail": {
+            "ipa": "/ˈɡreɪtər/",
+            "pos": "adj.",
+            "common": "更大的；大的；程度高的；重要的；出色的",
+            "context": "更大的、更强的；修饰重视程度或动力。本处“place greater emphasis on”表示“更加重视”。",
+            "form": "great 的比较级"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 19,
+          "end": 27,
+          "surface": "emphasis",
+          "lemma": "emphasis",
+          "id": "w21-19",
+          "detail": {
+            "ipa": "/ˈemfəsɪs/",
+            "pos": "n.",
+            "common": "重视；强调；重点",
+            "context": "重视、强调；place emphasis on 表示重视某事。本处“place greater emphasis on”表示“更加重视”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 31,
+          "end": 36,
+          "surface": "rural",
+          "lemma": "rural",
+          "id": "w21-31",
+          "detail": {
+            "ipa": "/ˈrʊərəl/",
+            "pos": "adj.",
+            "common": "农村的；乡村的",
+            "context": "农村的。本处“rural revitalization”表示“乡村振兴”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 37,
+          "end": 51,
+          "surface": "revitalization",
+          "lemma": "revitalization",
+          "id": "w21-37",
+          "detail": {
+            "ipa": "/ˌriːˌvaɪtəlaɪˈzeɪʃən/",
+            "pos": "n.",
+            "common": "振兴；复兴",
+            "context": "振兴。本处“rural revitalization”表示“乡村振兴”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 54,
+          "end": 68,
+          "surface": "infrastructure",
+          "lemma": "infrastructure",
+          "id": "w21-54",
+          "detail": {
+            "ipa": "/ˈɪnfrəstrʌktʃər/",
+            "pos": "n.",
+            "common": "基础设施；基础建设",
+            "context": "基础设施。本处“infrastructure development”表示“基础设施发展”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 69,
+          "end": 80,
+          "surface": "development",
+          "lemma": "development",
+          "id": "w21-69",
+          "detail": {
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展；根据所在话题指个人、社会、文化或国家发展。本处“infrastructure development”表示“基础设施发展”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 83,
+          "end": 96,
+          "surface": "technological",
+          "lemma": "technological",
+          "id": "w21-83",
+          "detail": {
+            "ipa": "/ˌteknəˈlɒdʒɪkəl/",
+            "pos": "adj.",
+            "common": "科技的；技术的",
+            "context": "科技的。本处“technological self-reliance”表示“科技自立自强”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 97,
+          "end": 110,
+          "surface": "self-reliance",
+          "lemma": "self-reliance",
+          "id": "w21-97",
+          "detail": {
+            "ipa": "/ˌself rɪˈlaɪəns/",
+            "pos": "n.",
+            "common": "自立；自力更生",
+            "context": "自立。本处“technological self-reliance”表示“科技自立自强”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 113,
+          "end": 125,
+          "surface": "high-quality",
+          "lemma": "high-quality",
+          "id": "w21-113",
+          "detail": {
+            "ipa": "/ˌhaɪˈkwɑːləti/",
+            "pos": "adj.",
+            "common": "高质量的；优质的",
+            "context": "高质量的。本处“high-quality development”表示“高质量发展”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 126,
+          "end": 137,
+          "surface": "development",
+          "lemma": "development",
+          "id": "w21-126",
+          "detail": {
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展；根据所在话题指个人、社会、文化或国家发展。本处“high-quality development”表示“高质量发展”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "text": "that prioritize environmental protection / low-carbon development / resource conservation / ecological protection.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 5,
+          "end": 15,
+          "surface": "prioritize",
+          "lemma": "prioritize",
+          "id": "w22-5",
+          "detail": {
+            "ipa": "/praɪˈɔːrətaɪz/",
+            "pos": "v.",
+            "common": "优先考虑；优先处理",
+            "context": "优先考虑。这里用于“that prioritize environmental protection”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 16,
+          "end": 29,
+          "surface": "environmental",
+          "lemma": "environmental",
+          "id": "w22-16",
+          "detail": {
+            "ipa": "/ɪnˌvaɪrənˈmentəl/",
+            "pos": "adj.",
+            "common": "环境的；有关环境保护的",
+            "context": "环境的。本处“environmental protection”表示“环境保护”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 30,
+          "end": 40,
+          "surface": "protection",
+          "lemma": "protection",
+          "id": "w22-30",
+          "detail": {
+            "ipa": "/prəˈtekʃən/",
+            "pos": "n.",
+            "common": "保护；防护；保障",
+            "context": "保护。本处“environmental protection”表示“环境保护”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 43,
+          "end": 53,
+          "surface": "low-carbon",
+          "lemma": "low-carbon",
+          "id": "w22-43",
+          "detail": {
+            "ipa": "/ˌloʊˈkɑːrbən/",
+            "pos": "adj.",
+            "common": "低碳的；碳排放较少的",
+            "context": "低碳的。这里用于“protection / low-carbon development / resource”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 54,
+          "end": 65,
+          "surface": "development",
+          "lemma": "development",
+          "id": "w22-54",
+          "detail": {
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展；根据所在话题指个人、社会、文化或国家发展。这里用于“low-carbon development / resource conservation”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 68,
+          "end": 76,
+          "surface": "resource",
+          "lemma": "resource",
+          "id": "w22-68",
+          "detail": {
+            "ipa": "/rɪˈzɔːs/",
+            "pos": "n.",
+            "common": "资源",
+            "context": "资源。本处“resource conservation”表示“资源节约／资源保护”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 77,
+          "end": 89,
+          "surface": "conservation",
+          "lemma": "conservation",
+          "id": "w22-77",
+          "detail": {
+            "ipa": "/ˌkɒnsəˈveɪʃən/",
+            "pos": "n.",
+            "common": "节约；保护",
+            "context": "节约。本处“resource conservation”表示“资源节约／资源保护”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 92,
+          "end": 102,
+          "surface": "ecological",
+          "lemma": "ecological",
+          "id": "w22-92",
+          "detail": {
+            "ipa": "/ˌiːkəˈlɒdʒɪkəl/",
+            "pos": "adj.",
+            "common": "生态的；生态学的",
+            "context": "生态的。本处“ecological protection”表示“生态保护”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 103,
+          "end": 113,
+          "surface": "protection",
+          "lemma": "protection",
+          "id": "w22-103",
+          "detail": {
+            "ipa": "/prəˈtekʃən/",
+            "pos": "n.",
+            "common": "保护；防护；保障",
+            "context": "保护。本处“ecological protection”表示“生态保护”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "text": "overall competitiveness综合竞争力",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "overall",
+          "lemma": "overall",
+          "id": "w23-0",
+          "detail": {
+            "ipa": "/ˌoʊvərˈɔːl/",
+            "pos": "adj.",
+            "common": "总体的；全面的；总的来说",
+            "context": "总体的。本处“overall competitiveness”表示“综合竞争力”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 8,
+          "end": 23,
+          "surface": "competitiveness",
+          "lemma": "competitiveness",
+          "id": "w23-8",
+          "detail": {
+            "ipa": "/kəmˈpetətɪvnəs/",
+            "pos": "n.",
+            "common": "竞争力；竞争能力；好胜心",
+            "context": "竞争力；指个人或国家在发展中的竞争优势。本处“overall competitiveness”表示“综合竞争力”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "text": "resource efficiency资源利用效率",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "resource",
+          "lemma": "resource",
+          "id": "w24-0",
+          "detail": {
+            "ipa": "/rɪˈzɔːs/",
+            "pos": "n.",
+            "common": "资源",
+            "context": "资源。本处“resource efficiency”表示“资源利用效率”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 9,
+          "end": 19,
+          "surface": "efficiency",
+          "lemma": "efficiency",
+          "id": "w24-9",
+          "detail": {
+            "ipa": "/ɪˈfɪʃənsi/",
+            "pos": "n.",
+            "common": "效率；效能",
+            "context": "效率。本处“resource efficiency”表示“资源利用效率”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "text": "quality of public services公共服务质量",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "quality",
+          "lemma": "quality",
+          "id": "w25-0",
+          "detail": {
+            "ipa": "/ˈkwɑːləti/",
+            "pos": "n.",
+            "common": "质量；品质；素质；特性",
+            "context": "质量。本处“quality of public services”表示“公共服务质量”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 11,
+          "end": 17,
+          "surface": "public",
+          "lemma": "public",
+          "id": "w25-11",
+          "detail": {
+            "ipa": "/ˈpʌblɪk/",
+            "pos": "adj.",
+            "common": "公众的；公共的；公开的",
+            "context": "公众的。本处“quality of public services”表示“公共服务质量”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 18,
+          "end": 26,
+          "surface": "services",
+          "lemma": "service",
+          "id": "w25-18",
+          "detail": {
+            "ipa": "/ˈsɜːrvɪsɪz/",
+            "pos": "n.",
+            "common": "服务；服务业；公共事业",
+            "context": "服务。本处“quality of public services”表示“公共服务质量”。",
+            "form": "service 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "text": "sustainable development可持续发展",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 11,
+          "surface": "sustainable",
+          "lemma": "sustainable",
+          "id": "w26-0",
+          "detail": {
+            "ipa": "/səˈsteɪnəbəl/",
+            "pos": "adj.",
+            "common": "可持续的",
+            "context": "可持续的。本处“sustainable development”表示“可持续发展”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 12,
+          "end": 23,
+          "surface": "development",
+          "lemma": "development",
+          "id": "w26-12",
+          "detail": {
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展；根据所在话题指个人、社会、文化或国家发展。本处“sustainable development”表示“可持续发展”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    }
+  ]
+}

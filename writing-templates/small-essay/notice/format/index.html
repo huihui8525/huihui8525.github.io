@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN" data-small-warm="20260911-small-warm1">
+  <head><!--bf-offline--><script>window.__BG="../../../../../..";</script><script src="../../../../../../_offline-data.js"></script><script src="../../../../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>告示的格式</title>
+    <link rel="stylesheet" href="../../../release-assets/portal.css?v=20260912-small-homework-release1">
+    <link rel="stylesheet" href="../../../style.css?v=20260912-small-homework-release1">
+    <link rel="stylesheet" href="../notice.css?v=20260912-small-homework-release1">
+  <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="../../warm-wordtips/warm.css?v=20260912-small-homework-release1">
+  </head>
+  <body class="writing-page notice-page">
+    <main>
+      <a class="back" href="../index.html?v=20260912-small-homework-release1">返回告示</a>
+      <section class="hero">
+        <span class="kicker">告示 · 01</span>
+        <h1>告示的格式</h1>
+      </section>
+      <figure class="notice-paper" aria-label="告示格式示意图：标题居中，日期在标题下一行靠右，正文分三段，落款在右下角">
+        <p class="notice-position notice-title-position">标题：首字母大写、居中</p>
+        <h2 class="notice-paper-title">Notice</h2>
+        <p class="notice-paper-date">May 1st, 2026</p>
+        <p class="notice-position notice-right-position">日期：标题下一行右侧</p>
+        <div class="notice-format-body">
+          <section class="notice-format-paragraph">
+            <h3>第一段：通知目的</h3>
+            <p>说明本通知要完成的题干任务。</p>
+          </section>
+          <section class="notice-format-paragraph">
+            <h3>第二段：正文内容</h3>
+            <p>按题干调用九大插件，告示常用“说明”“招募”。</p>
+          </section>
+          <section class="notice-format-paragraph">
+            <h3>第三段：联系方式／欢迎参加</h3>
+            <p>提供联系方式、欢迎参加，或说明有问题可联系。</p>
+          </section>
+        </div>
+        <p class="notice-paper-signoff">The Student Union</p>
+        <p class="notice-position notice-right-position">落款：右下角</p>
+      </figure>
+      <p class="notice-tip">落款：题干有机构名就直接使用；无机构名时，可以写 <span lang="en">The Student Union</span>。</p>
+    </main>
+  <script src="../../warm-wordtips/select.js?v=20260912-small-homework-release1"></script>
+    <script src="../../warm-wordtips/warm.js?v=20260912-small-homework-release1"></script>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

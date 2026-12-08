@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN"><head><!--bf-offline--><script>window.__BG="../../../../..";</script><script src="../../../../../_offline-data.js"></script><script src="../../../../../_offline-api.js"></script><!--/bf-offline--><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>十一月至考前规划｜选择版本</title><link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../../portal.css"><link rel="stylesheet" href="../../plan.css?v=20261026-3"></head>
+<body class="plan-page"><main>
+<a class="back" href="../index.html">返回老生学习计划</a>
+<section class="hero" id="personalize-title"><span class="kicker">第二阶段 · 老生学习计划</span><h1>十一月至考前规划</h1><p>选择适合自己的学习方式。</p></section>
+<section class="grid phase-grid" aria-label="选择规划版本">
+<a class="entry" href="regular/index.html"><span>按周推进</span><strong>常规版</strong><small>自选阅读与小三门起始年份<br>10月26日—12月18日</small></a>
+<a class="entry" href="mock/index.html"><span>整套模考 · 两周消化</span><strong>模考版</strong><small>2024—2026年真题 · 三次模考<br>10月31日—12月13日</small></a>
+</section></main><script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body></html>

@@ -1,0 +1,24 @@
+.unified-homework-page .homework-reference-question {
+  margin-top: 14px;
+}
+
+.unified-homework-page .homework-reference-question .homework-question-heading {
+  margin: 0 0 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(139, 108, 63, 0.22);
+}
+
+.unified-homework-page .homework-reference-question > .homework-translation {
+  margin-top: 16px;
+}
+
+@media (max-width: 520px) {
+  .unified-homework-page .homework-reference-question {
+    margin-top: 12px;
+  }
+
+  .unified-homework-page .homework-reference-question .homework-question-heading {
+    margin-bottom: 12px;
+    padding-bottom: 9px;
+  }
+}

@@ -1,0 +1,278 @@
+.homework-page .homework-explanation-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 40px;
+  padding: 7px 12px;
+  border: 1px solid #c88449;
+  border-radius: 11px;
+  background: linear-gradient(180deg, #fff8ed 0%, #f8e8d3 100%);
+  color: #8f471d;
+  box-shadow: 0 2px 8px rgba(118, 66, 30, 0.12);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 750;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.homework-page .homework-explanation-button:hover {
+  border-color: #a95c29;
+  background: #f6dfc5;
+}
+
+.homework-page .homework-explanation-button[aria-expanded="true"] {
+  border-color: #9b4e22;
+  background: #a75a2b;
+  color: #fff;
+}
+
+.homework-page .homework-explanation-button:focus-visible,
+.homework-page .homework-explanation-panel button:focus-visible,
+.homework-page .homework-explanation-panel input:focus-visible {
+  outline: 3px solid #dfb555;
+  outline-offset: 3px;
+}
+
+.homework-page .homework-explanation-badge {
+  display: inline-grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 7px;
+  background: #a75a2b;
+  color: #fff;
+  font-size: 13px;
+  line-height: 1;
+}
+
+.homework-page .homework-explanation-button[aria-expanded="true"] .homework-explanation-badge {
+  background: #fff4e6;
+  color: #93491f;
+}
+
+.homework-page .homework-explanation-panel {
+  margin: 4px 0 14px;
+  padding: 14px;
+  border: 1px solid #e0c2a2;
+  border-radius: 14px;
+  background: linear-gradient(145deg, #fffaf2 0%, #f9ecdc 100%);
+  box-shadow: 0 4px 14px rgba(99, 61, 32, 0.08);
+}
+
+.homework-page .homework-explanation-panel[hidden] {
+  display: none;
+}
+
+.homework-page .homework-explanation-panel audio {
+  display: none;
+}
+
+.homework-page .homework-explanation-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 11px;
+  color: #6d3c1f;
+}
+
+.homework-page .homework-explanation-head strong {
+  font-size: 16px;
+}
+
+.homework-page .homework-explanation-head span {
+  color: #92745f;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.homework-page .homework-explanation-timeline {
+  display: grid;
+  grid-template-columns: auto auto minmax(70px, 1fr) auto;
+  align-items: center;
+  gap: 8px;
+}
+
+.homework-page .homework-explanation-play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 70px;
+  min-height: 40px;
+  padding: 7px 11px;
+  border: 0;
+  border-radius: 9px;
+  background: #9f5227;
+  color: #fff;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.homework-page .homework-explanation-play:hover {
+  background: #81401e;
+}
+
+.homework-page .homework-explanation-time {
+  min-width: 38px;
+  color: #6f6157;
+  font: 600 12px/1.2 ui-monospace, SFMono-Regular, Menlo, monospace;
+  text-align: center;
+}
+
+.homework-page .homework-explanation-progress,
+.homework-page .homework-explanation-volume input {
+  width: 100%;
+  accent-color: #a75a2b;
+  cursor: pointer;
+}
+
+.homework-page .homework-explanation-progress {
+  min-height: 32px;
+  touch-action: pan-y;
+}
+
+.homework-page .homework-explanation-progress:disabled {
+  cursor: wait;
+  opacity: 0.58;
+}
+
+.homework-page .homework-explanation-settings {
+  display: grid;
+  grid-template-columns: minmax(190px, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  margin-top: 13px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(155, 95, 50, 0.18);
+}
+
+.homework-page .homework-explanation-volume {
+  display: grid;
+  grid-template-columns: auto minmax(80px, 1fr) 42px;
+  align-items: center;
+  gap: 8px;
+  color: #6d4a33;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.homework-page .homework-explanation-volume output {
+  color: #7d6a5c;
+  font: 600 12px/1.2 ui-monospace, SFMono-Regular, Menlo, monospace;
+  text-align: right;
+}
+
+.homework-page .homework-explanation-speed {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.homework-page .homework-explanation-speed-label {
+  margin-right: 2px;
+  color: #6d4a33;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.homework-page .homework-explanation-rate {
+  min-height: 36px;
+  padding: 6px 10px;
+  border: 1px solid #d7b491;
+  border-radius: 9px;
+  background: #fffdf9;
+  color: #7d4a2b;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.homework-page .homework-explanation-rate[aria-pressed="true"] {
+  border-color: #9f5227;
+  background: #9f5227;
+  color: #fff;
+}
+
+.homework-page .homework-explanation-status {
+  margin: 8px 0 0;
+  color: #8b4b28;
+  font-size: 13px;
+}
+
+.homework-page .homework-explanation-status[hidden] {
+  display: none;
+}
+
+@media (max-width: 520px) {
+  .homework-page .homework-model-header > .notice-heading { order: 1; }
+  .homework-page .homework-model-header > .homework-leadread-button { order: 2; }
+  .homework-page .homework-model-header > .homework-word-count { order: 3; }
+  .homework-page .homework-model-header > .homework-explanation-button {
+    order: 4;
+    flex: 0 0 100%;
+    min-height: 44px;
+  }
+  .homework-page .homework-explanation-settings {
+    grid-template-columns: 1fr;
+  }
+  .homework-page .homework-explanation-speed {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 350px) {
+  .homework-page .homework-explanation-panel { padding: 11px; }
+  .homework-page .homework-explanation-timeline {
+    grid-template-columns: auto 1fr auto;
+  }
+  .homework-page .homework-explanation-current { display: none; }
+  .homework-page .homework-explanation-play { min-width: 64px; padding-inline: 9px; }
+}
+
+
+.homework-page .homework-explanation-shared {
+  display: grid;
+  gap: 8px;
+  margin: 12px 0 18px;
+}
+
+.homework-page .homework-explanation-shared > .homework-explanation-button {
+  justify-self: start;
+  min-height: 44px;
+}
+
+.homework-page .homework-explanation-shared > .homework-explanation-panel {
+  width: 100%;
+  margin: 0;
+}
+
+@media (max-width: 520px) {
+  .homework-page.homework-explanation-inline .homework-model-header > .notice-heading {
+    flex: 0 0 100%;
+  }
+  .homework-page.homework-explanation-inline .homework-model-header > .homework-leadread-button,
+  .homework-page.homework-explanation-inline .homework-model-header > .homework-explanation-button {
+    flex: 0 0 calc(50% - 6px);
+    width: auto;
+    max-width: calc(50% - 6px);
+    min-width: 0;
+    min-height: 44px;
+  }
+  .homework-page.homework-explanation-inline .homework-model-header > .homework-leadread-button { order: 2; }
+  .homework-page.homework-explanation-inline .homework-model-header > .homework-explanation-button { order: 3; }
+  .homework-page.homework-explanation-inline .homework-model-header > .homework-word-count {
+    order: 4;
+    flex: 0 0 100%;
+    margin-left: 0;
+    text-align: right;
+  }
+  .homework-page .homework-explanation-shared > .homework-explanation-button {
+    width: 100%;
+  }
+}

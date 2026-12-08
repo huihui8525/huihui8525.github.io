@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><!--bf-offline--><script>window.__BG="../../../..";</script><script src="../../../../_offline-data.js"></script><script src="../../../../_offline-api.js"></script><!--/bf-offline-->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eef3ff">
+  <title>本次带背文本</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css?v=20261015-writing-translation1">
+</head>
+<body>
+  <main class="shell">
+    <a id="audio-back" class="back" href="index.html">返回录音</a>
+    <header class="hero">
+      <span id="text-kicker" class="eyebrow">先看文本</span>
+      <h1 id="text-title">正在加载…</h1>
+      <p>按顺序看这次对应的模板句。带括号的部分按原模板选择或替换。</p>
+    </header>
+    <div id="text-sections" class="text-sections" aria-live="polite">正在加载文本…</div>
+    <a id="audio-next" class="primary-link bottom-link" href="index.html">看完文本，返回听录音 <span aria-hidden="true">›</span></a>
+  </main>
+  <script src="./translation-data.js?v=20261015-writing-translation1" defer></script>
+  <script src="./app.js?v=20261015-writing-translation1" defer></script>
+  <script src="./background-bridge.js?v=20261010-full2" defer></script>
+<script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,468 @@
+{
+  "route": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/exams/english1-2024/",
+  "blocks": [
+    {
+      "index": 0,
+      "text": "At the institutional level, supportive policies and sustained public investment have created favorable conditions for the expansion of X.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "政府政策",
+      "items": [
+        {
+          "id": "b0-w0",
+          "start": 7,
+          "end": 20,
+          "surface": "institutional",
+          "lemma": "institutional",
+          "context": "制度的；这里说明政策与公共投资发挥作用的制度层面。",
+          "sourceId": "cause2-government-1",
+          "ipa": "/ˌɪnstɪˈtjuːʃənl/",
+          "pos": "adj.",
+          "meaning": "制度的；机构的",
+          "memory": "institution 机构；制度 + al 形容词后缀：和 institution 有关 → 制度的；机构的。",
+          "sourceWord": "institutional"
+        },
+        {
+          "id": "b0-w1",
+          "start": 21,
+          "end": 26,
+          "surface": "level",
+          "lemma": "level",
+          "context": "层面；at the institutional level 表示“在制度层面”。",
+          "detail": {
+            "ipa": "/ˈlevəl/",
+            "pos": "n.",
+            "common": "水平；层次；程度",
+            "context": "层面；at the institutional level 表示“在制度层面”。"
+          }
+        },
+        {
+          "id": "b0-w2",
+          "start": 28,
+          "end": 38,
+          "surface": "supportive",
+          "lemma": "supportive",
+          "context": "支持性的；修饰 policies，指有助于相关领域发展的政策。",
+          "detail": {
+            "ipa": "/səˈpɔːrtɪv/",
+            "pos": "adj.",
+            "common": "给予支持的；支持性的",
+            "context": "支持性的；修饰 policies，指有助于相关领域发展的政策。"
+          }
+        },
+        {
+          "id": "b0-w3",
+          "start": 39,
+          "end": 47,
+          "surface": "policies",
+          "lemma": "policy",
+          "context": "政策；这里指政府为相关领域提供的政策支持。",
+          "sourceId": "cause2-government-2",
+          "ipa": "/ˈpɒləsi/",
+          "pos": "n.",
+          "meaning": "政策",
+          "memory": "police 警察 → policy 政策：police 警察执行各种政策和规定 → 政策。",
+          "sourceWord": "policy"
+        },
+        {
+          "id": "b0-w4",
+          "start": 52,
+          "end": 61,
+          "surface": "sustained",
+          "lemma": "sustained",
+          "context": "持续的；强调投入或公众教育并非短期、一次性的。",
+          "sourceId": "cause2-government-3",
+          "ipa": "/səˈsteɪnd/",
+          "pos": "adj.",
+          "meaning": "持续的；持久的",
+          "memory": "sustain 维持；保持 + ed：一直 sustain、一直维持下去 → 持续的；持久的。",
+          "sourceWord": "sustained"
+        },
+        {
+          "id": "b0-w5",
+          "start": 62,
+          "end": 68,
+          "surface": "public",
+          "lemma": "public",
+          "context": "公共的、面向公众的；用于公共投资、公共服务或公众教育。",
+          "detail": {
+            "ipa": "/ˈpʌblɪk/",
+            "pos": "adj.",
+            "common": "公众的；公共的；公开的",
+            "context": "公共的、面向公众的；用于公共投资、公共服务或公众教育。"
+          }
+        },
+        {
+          "id": "b0-w6",
+          "start": 69,
+          "end": 79,
+          "surface": "investment",
+          "lemma": "investment",
+          "context": "投入；这里主要指用于公共领域的资金和资源投入。",
+          "detail": {
+            "ipa": "/ɪnˈvestmənt/",
+            "pos": "n.",
+            "common": "投资；投入；投资额",
+            "context": "投入；这里主要指用于公共领域的资金和资源投入。"
+          }
+        },
+        {
+          "id": "b0-w7",
+          "start": 85,
+          "end": 92,
+          "surface": "created",
+          "lemma": "create",
+          "context": "创造；政策与投入为相关领域的发展创造条件。",
+          "detail": {
+            "ipa": "/kriˈeɪtɪd/",
+            "pos": "v.",
+            "common": "创造；创立；造成；产生",
+            "form": "create 的过去式／过去分词",
+            "context": "创造；政策与投入为相关领域的发展创造条件。"
+          }
+        },
+        {
+          "id": "b0-w8",
+          "start": 93,
+          "end": 102,
+          "surface": "favorable",
+          "lemma": "favorable",
+          "context": "有利的；修饰 conditions，表示有助于相关领域发展的条件。",
+          "sourceId": "cause2-government-4",
+          "ipa": "/ˈfeɪvərəbl/",
+          "pos": "adj.",
+          "meaning": "有利的；赞成的",
+          "memory": "favor 支持；喜爱 + able：大家都 favor、都支持，说明条件是 favorable → 有利的；赞成的。",
+          "sourceWord": "favorable"
+        },
+        {
+          "id": "b0-w9",
+          "start": 103,
+          "end": 113,
+          "surface": "conditions",
+          "lemma": "condition",
+          "context": "条件；这里指促进相关领域发展的外部条件。",
+          "detail": {
+            "ipa": "/kənˈdɪʃənz/",
+            "pos": "n.",
+            "common": "条件；状况；环境",
+            "form": "condition 的复数形式",
+            "context": "条件；这里指促进相关领域发展的外部条件。"
+          }
+        },
+        {
+          "id": "b0-w10",
+          "start": 122,
+          "end": 131,
+          "surface": "expansion",
+          "lemma": "expansion",
+          "context": "扩大、扩展；指设施、服务或项目覆盖范围和规模的扩大。",
+          "sourceId": "cause2-government-5",
+          "ipa": "/ɪkˈspænʃn/",
+          "pos": "n.",
+          "meaning": "扩张；扩大",
+          "memory": "expand 扩大；扩张：expand 是动作，expansion 就是扩大这一过程 → 扩张；扩大。",
+          "sourceWord": "expansion"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "public parks",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "政府政策",
+      "items": [
+        {
+          "id": "b1-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "public",
+          "lemma": "public",
+          "context": "公共的、面向公众的；用于公共投资、公共服务或公众教育。此处“public parks”表示“公共公园”。",
+          "detail": {
+            "ipa": "/ˈpʌblɪk/",
+            "pos": "adj.",
+            "common": "公众的；公共的；公开的",
+            "context": "公共的、面向公众的；用于公共投资、公共服务或公众教育。此处“public parks”表示“公共公园”。"
+          }
+        },
+        {
+          "id": "b1-w1",
+          "start": 7,
+          "end": 12,
+          "surface": "parks",
+          "lemma": "park",
+          "context": "公园。此处“public parks”表示“公共公园”。",
+          "detail": {
+            "ipa": "/pɑːrks/",
+            "pos": "n.",
+            "common": "公园；园区",
+            "form": "park 的复数形式",
+            "context": "公园。此处“public parks”表示“公共公园”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "At the institutional level, supportive policies and sustained public investment have created favorable conditions for the expansion of public parks.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "政府政策",
+      "items": [
+        {
+          "id": "b2-w0",
+          "start": 7,
+          "end": 20,
+          "surface": "institutional",
+          "lemma": "institutional",
+          "context": "制度的；这里说明政策与公共投资发挥作用的制度层面。",
+          "sourceId": "cause2-government-1",
+          "ipa": "/ˌɪnstɪˈtjuːʃənl/",
+          "pos": "adj.",
+          "meaning": "制度的；机构的",
+          "memory": "institution 机构；制度 + al 形容词后缀：和 institution 有关 → 制度的；机构的。",
+          "sourceWord": "institutional"
+        },
+        {
+          "id": "b2-w1",
+          "start": 21,
+          "end": 26,
+          "surface": "level",
+          "lemma": "level",
+          "context": "层面；at the institutional level 表示“在制度层面”。",
+          "detail": {
+            "ipa": "/ˈlevəl/",
+            "pos": "n.",
+            "common": "水平；层次；程度",
+            "context": "层面；at the institutional level 表示“在制度层面”。"
+          }
+        },
+        {
+          "id": "b2-w2",
+          "start": 28,
+          "end": 38,
+          "surface": "supportive",
+          "lemma": "supportive",
+          "context": "支持性的；修饰 policies，指有助于相关领域发展的政策。",
+          "detail": {
+            "ipa": "/səˈpɔːrtɪv/",
+            "pos": "adj.",
+            "common": "给予支持的；支持性的",
+            "context": "支持性的；修饰 policies，指有助于相关领域发展的政策。"
+          }
+        },
+        {
+          "id": "b2-w3",
+          "start": 39,
+          "end": 47,
+          "surface": "policies",
+          "lemma": "policy",
+          "context": "政策；这里指政府为相关领域提供的政策支持。",
+          "sourceId": "cause2-government-2",
+          "ipa": "/ˈpɒləsi/",
+          "pos": "n.",
+          "meaning": "政策",
+          "memory": "police 警察 → policy 政策：police 警察执行各种政策和规定 → 政策。",
+          "sourceWord": "policy"
+        },
+        {
+          "id": "b2-w4",
+          "start": 52,
+          "end": 61,
+          "surface": "sustained",
+          "lemma": "sustained",
+          "context": "持续的；强调投入或公众教育并非短期、一次性的。",
+          "sourceId": "cause2-government-3",
+          "ipa": "/səˈsteɪnd/",
+          "pos": "adj.",
+          "meaning": "持续的；持久的",
+          "memory": "sustain 维持；保持 + ed：一直 sustain、一直维持下去 → 持续的；持久的。",
+          "sourceWord": "sustained"
+        },
+        {
+          "id": "b2-w5",
+          "start": 62,
+          "end": 68,
+          "surface": "public",
+          "lemma": "public",
+          "context": "公共的、面向公众的；用于公共投资、公共服务或公众教育。",
+          "detail": {
+            "ipa": "/ˈpʌblɪk/",
+            "pos": "adj.",
+            "common": "公众的；公共的；公开的",
+            "context": "公共的、面向公众的；用于公共投资、公共服务或公众教育。"
+          }
+        },
+        {
+          "id": "b2-w6",
+          "start": 69,
+          "end": 79,
+          "surface": "investment",
+          "lemma": "investment",
+          "context": "投入；这里主要指用于公共领域的资金和资源投入。",
+          "detail": {
+            "ipa": "/ɪnˈvestmənt/",
+            "pos": "n.",
+            "common": "投资；投入；投资额",
+            "context": "投入；这里主要指用于公共领域的资金和资源投入。"
+          }
+        },
+        {
+          "id": "b2-w7",
+          "start": 85,
+          "end": 92,
+          "surface": "created",
+          "lemma": "create",
+          "context": "创造；政策与投入为相关领域的发展创造条件。",
+          "detail": {
+            "ipa": "/kriˈeɪtɪd/",
+            "pos": "v.",
+            "common": "创造；创立；造成；产生",
+            "form": "create 的过去式／过去分词",
+            "context": "创造；政策与投入为相关领域的发展创造条件。"
+          }
+        },
+        {
+          "id": "b2-w8",
+          "start": 93,
+          "end": 102,
+          "surface": "favorable",
+          "lemma": "favorable",
+          "context": "有利的；修饰 conditions，表示有助于相关领域发展的条件。",
+          "sourceId": "cause2-government-4",
+          "ipa": "/ˈfeɪvərəbl/",
+          "pos": "adj.",
+          "meaning": "有利的；赞成的",
+          "memory": "favor 支持；喜爱 + able：大家都 favor、都支持，说明条件是 favorable → 有利的；赞成的。",
+          "sourceWord": "favorable"
+        },
+        {
+          "id": "b2-w9",
+          "start": 103,
+          "end": 113,
+          "surface": "conditions",
+          "lemma": "condition",
+          "context": "条件；这里指促进相关领域发展的外部条件。",
+          "detail": {
+            "ipa": "/kənˈdɪʃənz/",
+            "pos": "n.",
+            "common": "条件；状况；环境",
+            "form": "condition 的复数形式",
+            "context": "条件；这里指促进相关领域发展的外部条件。"
+          }
+        },
+        {
+          "id": "b2-w10",
+          "start": 122,
+          "end": 131,
+          "surface": "expansion",
+          "lemma": "expansion",
+          "context": "扩大、扩展；指设施、服务或项目覆盖范围和规模的扩大。",
+          "sourceId": "cause2-government-5",
+          "ipa": "/ɪkˈspænʃn/",
+          "pos": "n.",
+          "meaning": "扩张；扩大",
+          "memory": "expand 扩大；扩张：expand 是动作，expansion 就是扩大这一过程 → 扩张；扩大。",
+          "sourceWord": "expansion"
+        },
+        {
+          "id": "b2-w11",
+          "start": 135,
+          "end": 141,
+          "surface": "public",
+          "lemma": "public",
+          "context": "公共的、面向公众的；用于公共投资、公共服务或公众教育。此处“public parks”表示“公共公园”。",
+          "detail": {
+            "ipa": "/ˈpʌblɪk/",
+            "pos": "adj.",
+            "common": "公众的；公共的；公开的",
+            "context": "公共的、面向公众的；用于公共投资、公共服务或公众教育。此处“public parks”表示“公共公园”。"
+          }
+        },
+        {
+          "id": "b2-w12",
+          "start": 142,
+          "end": 147,
+          "surface": "parks",
+          "lemma": "park",
+          "context": "公园。此处“public parks”表示“公共公园”。",
+          "detail": {
+            "ipa": "/pɑːrks/",
+            "pos": "n.",
+            "common": "公园；园区",
+            "form": "park 的复数形式",
+            "context": "公园。此处“public parks”表示“公共公园”。"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "word": "institutional",
+      "ipa": "/ˌɪnstɪˈtjuːʃənl/",
+      "meaning": "制度的；机构的",
+      "memory": "institution 机构；制度 + al 形容词后缀：和 institution 有关 → 制度的；机构的。",
+      "sourceIndex": 527,
+      "id": "cause2-government-1",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/government/",
+      "category": "government",
+      "cardIndex": 0,
+      "pos": "adj."
+    },
+    {
+      "word": "policy",
+      "ipa": "/ˈpɒləsi/",
+      "meaning": "政策",
+      "memory": "police 警察 → policy 政策：police 警察执行各种政策和规定 → 政策。",
+      "sourceIndex": 529,
+      "id": "cause2-government-2",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/government/",
+      "category": "government",
+      "cardIndex": 1,
+      "pos": "n."
+    },
+    {
+      "word": "sustained",
+      "ipa": "/səˈsteɪnd/",
+      "meaning": "持续的；持久的",
+      "memory": "sustain 维持；保持 + ed：一直 sustain、一直维持下去 → 持续的；持久的。",
+      "sourceIndex": 531,
+      "id": "cause2-government-3",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/government/",
+      "category": "government",
+      "cardIndex": 2,
+      "pos": "adj."
+    },
+    {
+      "word": "favorable",
+      "ipa": "/ˈfeɪvərəbl/",
+      "meaning": "有利的；赞成的",
+      "memory": "favor 支持；喜爱 + able：大家都 favor、都支持，说明条件是 favorable → 有利的；赞成的。",
+      "sourceIndex": 533,
+      "id": "cause2-government-4",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/government/",
+      "category": "government",
+      "cardIndex": 3,
+      "pos": "adj."
+    },
+    {
+      "word": "expansion",
+      "ipa": "/ɪkˈspænʃn/",
+      "meaning": "扩张；扩大",
+      "memory": "expand 扩大；扩张：expand 是动作，expansion 就是扩大这一过程 → 扩张；扩大。",
+      "sourceIndex": 535,
+      "id": "cause2-government-5",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/government/",
+      "category": "government",
+      "cardIndex": 4,
+      "pos": "n."
+    }
+  ],
+  "detailVersion": "20260917-cause2-1"
+}

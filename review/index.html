@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head><!--bf-offline--><script>window.__BG="../../..";</script><script src="../../../_offline-data.js"></script><script src="../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>阅读复盘</title>
+    <link rel="stylesheet" href="../portal.css" />
+    <link rel="stylesheet" href="../four-step-theory/four-step.css?v=20260722-four-step" />
+  </head>
+  <body>
+    <main>
+      <a class="back" href="../index.html">返回考研学习中心</a>
+      <section class="hero">
+        <span class="kicker">阅读复盘</span>
+        <h1>阅读复盘</h1>
+        <p>选择英语一、英语二年份目录，或进入阅读四步法理论、错题本和生词本。</p>
+      </section>
+
+      <section class="grid" aria-label="阅读复盘入口">
+        <a class="entry" href="../english1/index.html">
+          <span>01</span>
+          <strong>英语一阅读</strong>
+          <small>进入英语一阅读年份目录。</small>
+        </a>
+
+        <a class="entry" href="../english2/index.html">
+          <span>02</span>
+          <strong>英语二阅读</strong>
+          <small>进入英语二阅读年份目录。</small>
+        </a>
+
+        <a class="entry wide theory-entry" href="../four-step-theory/index.html">
+          <span>03</span>
+          <strong>阅读四步法理论</strong>
+          <small>审题、定位、读句、比对四步理论。</small>
+        </a>
+
+        <a class="entry" href="../wrongbook/index.html">
+          <span>04</span>
+          <strong>我的错题本</strong>
+          <small>查看已加入的阅读精讲错题。</small>
+        </a>
+
+        <a class="entry" href="../wordbook/index.html">
+          <span>05</span>
+          <strong>我的生词本</strong>
+          <small>查看已加入的核心词和短语。</small>
+        </a>
+      </section>
+    </main>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

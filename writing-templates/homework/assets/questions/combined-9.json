@@ -1,0 +1,356 @@
+{
+  "version": "20260923-homework-combined-latest1",
+  "route": "/baoge/reading-review/writing-templates/homework/combined/exercises/9/",
+  "sources": [],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "Directions:",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "Directions",
+          "lemma": "direction",
+          "id": "w10-0",
+          "detail": {
+            "ipa": "/dəˈrekʃənz/",
+            "pos": "n.",
+            "common": "方向；指示；说明",
+            "context": "写作要求；引出题目规定的任务与限制。此处用于“Directions”这一表达。",
+            "form": "direction 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "The Student Union of your university has assigned you to inform the international students about an upcoming singing contest. Write a notice in about 100 words.Write your answer on the ANSWER SHEET.Do not use your own name in the notice. (10 points)",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 11,
+          "surface": "Student",
+          "lemma": "student",
+          "id": "w11-4",
+          "detail": {
+            "ipa": "/ˈstuːdənt/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生。本处 The Student Union 表示“学生会”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 12,
+          "end": 17,
+          "surface": "Union",
+          "lemma": "union",
+          "id": "w11-12",
+          "detail": {
+            "ipa": "/ˈjuːnjən/",
+            "pos": "n.",
+            "common": "联合；协会；工会",
+            "context": "联合。本处 The Student Union 表示“学生会”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 26,
+          "end": 36,
+          "surface": "university",
+          "lemma": "university",
+          "id": "w11-26",
+          "detail": {
+            "ipa": "/ˌjuːnɪˈvɜːrsəti/",
+            "pos": "n.",
+            "common": "大学",
+            "context": "大学。此处用于“your university has assigned”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 41,
+          "end": 49,
+          "surface": "assigned",
+          "lemma": "assign",
+          "id": "w11-41",
+          "detail": {
+            "ipa": "/əˈsaɪnd/",
+            "pos": "v.",
+            "common": "指派；分配；布置任务",
+            "context": "指派；题干说明学生会交给你一项通知任务。此处用于“has assigned you to”这一表达。",
+            "form": "assign 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 57,
+          "end": 63,
+          "surface": "inform",
+          "lemma": "inform",
+          "id": "w11-57",
+          "detail": {
+            "ipa": "/ɪnˈfɔːrm/",
+            "pos": "v.",
+            "common": "通知；告知",
+            "context": "通知。本处 inform the international students 表示“告知国际学生”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 68,
+          "end": 81,
+          "surface": "international",
+          "lemma": "international",
+          "id": "w11-68",
+          "detail": {
+            "ipa": "/ˌɪntərˈnæʃənəl/",
+            "pos": "adj.",
+            "common": "国际的",
+            "context": "国际的。本处 inform the international students 表示“告知国际学生”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 82,
+          "end": 90,
+          "surface": "students",
+          "lemma": "student",
+          "id": "w11-82",
+          "detail": {
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生。本处 inform the international students 表示“告知国际学生”。",
+            "form": "student 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 100,
+          "end": 108,
+          "surface": "upcoming",
+          "lemma": "upcoming",
+          "id": "w11-100",
+          "detail": {
+            "ipa": "/ˈʌpkʌmɪŋ/",
+            "pos": "adj.",
+            "common": "即将到来的",
+            "context": "即将到来的。本处 upcoming singing contest 表示“即将举行的歌唱比赛”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 109,
+          "end": 116,
+          "surface": "singing",
+          "lemma": "singing",
+          "id": "w11-109",
+          "detail": {
+            "ipa": "/ˈsɪŋɪŋ/",
+            "pos": "n.",
+            "common": "唱歌；歌唱",
+            "context": "唱歌。本处 upcoming singing contest 表示“即将举行的歌唱比赛”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 117,
+          "end": 124,
+          "surface": "contest",
+          "lemma": "contest",
+          "id": "w11-117",
+          "detail": {
+            "ipa": "/ˈkɑːntest/",
+            "pos": "n.",
+            "common": "比赛；竞赛",
+            "context": "比赛。本处 upcoming singing contest 表示“即将举行的歌唱比赛”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 126,
+          "end": 131,
+          "surface": "Write",
+          "lemma": "write",
+          "id": "w11-126",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。本处 Write a notice 表示“写一则告示”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 134,
+          "end": 140,
+          "surface": "notice",
+          "lemma": "notice",
+          "id": "w11-134",
+          "detail": {
+            "ipa": "/ˈnoʊtɪs/",
+            "pos": "n.",
+            "common": "通知；告示；注意",
+            "context": "通知。本处 Write a notice 表示“写一则告示”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 154,
+          "end": 159,
+          "surface": "words",
+          "lemma": "word",
+          "id": "w11-154",
+          "detail": {
+            "ipa": "/wɜːrdz/",
+            "pos": "n.",
+            "common": "单词；词；话语",
+            "context": "单词；这里用于计算题目要求的写作长度。本处 about 100 words 表示“大约一百词，规定写作长度”。",
+            "form": "word 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 160,
+          "end": 165,
+          "surface": "Write",
+          "lemma": "write",
+          "id": "w11-160",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。此处用于“Write your answer”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 171,
+          "end": 177,
+          "surface": "answer",
+          "lemma": "answer",
+          "id": "w11-171",
+          "detail": {
+            "ipa": "/ˈænsər/",
+            "pos": "n.",
+            "common": "答案；答复；回答",
+            "context": "答案。此处用于“your answer on the”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 185,
+          "end": 191,
+          "surface": "ANSWER",
+          "lemma": "answer",
+          "id": "w11-185",
+          "detail": {
+            "ipa": "/ˈænsər/",
+            "pos": "n.",
+            "common": "答案；答复；回答",
+            "context": "答案。本处 the ANSWER SHEET 表示“答题纸，不是普通床单”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 192,
+          "end": 197,
+          "surface": "SHEET",
+          "lemma": "sheet",
+          "id": "w11-192",
+          "detail": {
+            "ipa": "/ʃiːt/",
+            "pos": "n.",
+            "common": "纸张；表单；薄片",
+            "context": "纸张；ANSWER SHEET 指答题纸。本处 the ANSWER SHEET 表示“答题纸，不是普通床单”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 205,
+          "end": 208,
+          "surface": "use",
+          "lemma": "use",
+          "id": "w11-205",
+          "detail": {
+            "ipa": "/juːz/",
+            "pos": "v.",
+            "common": "使用；利用",
+            "context": "使用。此处用于“not use your own”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 218,
+          "end": 222,
+          "surface": "name",
+          "lemma": "name",
+          "id": "w11-218",
+          "detail": {
+            "ipa": "/neɪm/",
+            "pos": "n./v.",
+            "common": "名字；名称；命名",
+            "context": "名字。此处用于“own name in the”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 230,
+          "end": 236,
+          "surface": "notice",
+          "lemma": "notice",
+          "id": "w11-230",
+          "detail": {
+            "ipa": "/ˈnoʊtɪs/",
+            "pos": "n.",
+            "common": "通知；告示；注意",
+            "context": "通知。此处用于“the notice. (10 points”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 242,
+          "end": 248,
+          "surface": "points",
+          "lemma": "point",
+          "id": "w11-242",
+          "detail": {
+            "ipa": "/pɔɪnts/",
+            "pos": "n.",
+            "common": "分数；要点；观点",
+            "context": "分；这里表示这道题的分值。此处用于“points”这一表达。",
+            "form": "point 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    }
+  ]
+}

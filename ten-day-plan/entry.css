@@ -1,0 +1,9 @@
+.sprint-mount { margin: 8px 0 15px; }
+.sprint-entry { display:flex; align-items:center; gap:16px; padding:20px; border:1px solid #bd9780; border-left:5px solid #963d2c; border-radius:12px; background:#fbefe3; color:#322a24; text-decoration:none; }
+.sprint-symbol { display:grid; place-items:center; width:42px; height:42px; flex:none; background:#953e2e; border-radius:9px; color:white; font:700 22px Georgia,serif; }
+.sprint-copy { flex:1; }
+.sprint-copy strong { display:block; font-size:23px; line-height:1.35; }
+.sprint-copy small { display:block; margin-top:5px; color:#705e51; font-size:14px; line-height:1.55; }
+.sprint-arrow { color:#963d2c; font-size:24px; }
+.sprint-entry:focus-visible { outline:3px solid #963d2c; outline-offset:3px; }
+@media(max-width:420px) { .sprint-entry { padding:16px 12px; gap:10px; } .sprint-copy strong { font-size:21px; } }

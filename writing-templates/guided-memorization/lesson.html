@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><!--bf-offline--><script>window.__BG="../../../..";</script><script src="../../../../_offline-data.js"></script><script src="../../../../_offline-api.js"></script><!--/bf-offline-->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eef3ff">
+  <title>写作带背音频</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css?v=20261006-smallessay1">
+</head>
+<body>
+  <main class="shell">
+    <a id="lesson-back" class="back" href="./split.html?v=20261006-smallessay1">返回拆分版目录</a>
+    <header class="hero">
+      <span id="lesson-kicker" class="eyebrow">写作带背音频</span>
+      <h1 id="lesson-title">正在加载…</h1>
+      <p id="lesson-description">按顺序先看句子，再听录音，跟着背。</p>
+    </header>
+    <section class="panel" aria-labelledby="text-step-title">
+      <div class="panel-head">
+        <span class="step-number">1</span>
+        <div><h2 id="text-step-title">先看文本</h2><p>打开这次带背对应的原句</p></div>
+      </div>
+      <a id="text-link" class="primary-link" href="index.html">查看本次带背文本 <span aria-hidden="true">›</span></a>
+    </section>
+    <section class="panel" aria-labelledby="audio-step-title">
+      <div class="panel-head">
+        <span class="step-number">2</span>
+        <div><h2 id="audio-step-title">再听录音</h2><p id="audio-name">正在加载音频…</p></div>
+      </div>
+      <div id="background-playback" hidden style="margin-bottom:18px">
+        <button id="background-button" class="primary-link" type="button" style="border:0;width:100%;cursor:pointer">息屏听音频 <span aria-hidden="true">›</span></button>
+        <p id="background-status" class="hint" role="status" aria-live="polite">在小程序内打开播放页，开始播放后即可锁屏继续听。</p>
+      </div>
+      <audio id="player" preload="metadata"></audio>
+      <div class="player-controls">
+        <button id="play-button" class="play-button" type="button" aria-label="播放录音">播放</button>
+        <div class="progress-area">
+          <input id="seek" aria-label="播放进度" type="range" min="0" max="1000" value="0">
+          <div class="time-row"><span id="current-time">00:00</span><span id="duration">00:00</span></div>
+        </div>
+      </div>
+      <div class="settings">
+        <label for="speed">播放速度</label>
+        <select id="speed">
+          <option value="0.75">0.75×</option>
+          <option value="1" selected>1×</option>
+          <option value="1.25">1.25×</option>
+          <option value="1.5">1.5×</option>
+          <option value="2">2×</option>
+        </select>
+        <div id="volume-control" class="volume-control">
+          <label for="volume">音量</label>
+          <input id="volume" aria-label="音量" type="range" min="0" max="100" value="100">
+        </div>
+      </div>
+      <p id="volume-hint" class="hint" hidden>请用手机侧边音量键调节音量。</p>
+      <p id="play-status" class="hint" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+  <script src="./app.js?v=20261006-smallessay1" defer></script>
+  <script src="jweixin-1.6.0.js" defer></script>
+  <script src="./background-bridge.js?v=20261010-full2" defer></script>
+<script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

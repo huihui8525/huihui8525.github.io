@@ -1,0 +1,402 @@
+{
+  "version": "20260911-cartoon-warm1",
+  "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/family/",
+  "sources": [
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/family/#word-1",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/family/",
+      "lemma": "accompany",
+      "memory": "company 公司；陪伴：有人给你 company，一直在你身边、跟你一起走 → 陪伴；陪同。",
+      "head": "01 accompany /əˈkʌmpəni/ v. 陪伴；陪同"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/family/#word-2",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/family/",
+      "lemma": "communication",
+      "memory": "communicate 沟通；交流 + -ion 名词后缀：把 communicate 这个动作变成名词 → 沟通；交流。",
+      "head": "02 communication /kəˌmjuːnɪˈkeɪʃən/ n. 沟通；交流"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/family/#word-3",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/family/",
+      "lemma": "bond",
+      "memory": "fond 喜欢 → bond 联系；纽带：两个人越来越 fond、越来越喜欢彼此，感情慢慢绑在一起 → 联系；纽带。",
+      "head": "03 bond /bɒnd/ n. 联系；纽带；感情"
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "caring for and accompanying parents关爱并陪伴父母",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "caring",
+          "lemma": "care",
+          "id": "w0-0",
+          "detail": {
+            "ipa": "/ˈkerɪŋ/",
+            "pos": "v.",
+            "common": "照顾；护理；小心；关心",
+            "context": "关爱、照顾；这里指对父母或家庭成员的关心。本处“caring for and accompanying parents”表示“关爱并陪伴父母”。",
+            "form": "care 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 15,
+          "end": 27,
+          "surface": "accompanying",
+          "lemma": "accompany",
+          "id": "w0-15",
+          "detail": {
+            "ipa": "/əˈkʌmpəniɪŋ/",
+            "pos": "v.",
+            "common": "陪伴；陪同",
+            "context": "陪伴。本处“caring for and accompanying parents”表示“关爱并陪伴父母”。",
+            "form": "accompany 的-ing 形式"
+          },
+          "memory": "company 公司；陪伴：有人给你 company，一直在你身边、跟你一起走 → 陪伴；陪同。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/family/#word-1",
+          "memoryHeadword": "accompany"
+        },
+        {
+          "start": 28,
+          "end": 35,
+          "surface": "parents",
+          "lemma": "parent",
+          "id": "w0-28",
+          "detail": {
+            "ipa": "/ˈperənts/",
+            "pos": "n.",
+            "common": "父亲或母亲；家长",
+            "context": "父母；这里指需要子女关爱、尊重或赡养的父亲和母亲。本处“caring for and accompanying parents”表示“关爱并陪伴父母”。",
+            "form": "parent 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "respecting children's choices尊重子女的选择",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "respecting",
+          "lemma": "respect",
+          "id": "w1-0",
+          "detail": {
+            "ipa": "/rɪˈspektɪŋ/",
+            "pos": "v.",
+            "common": "尊重；尊敬",
+            "context": "尊重；根据对象指尊重父母、选择、规则或文化多样性。本处“respecting children's choices”表示“尊重子女的选择”。",
+            "form": "respect 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 11,
+          "end": 21,
+          "surface": "children's",
+          "lemma": "child",
+          "id": "w1-11",
+          "detail": {
+            "ipa": "/ˈtʃɪldrənz/",
+            "pos": "n.",
+            "common": "孩子；儿童；子女",
+            "context": "孩子。本处“respecting children's choices”表示“尊重子女的选择”。",
+            "form": "child 的复数形式；所有格形式，表示所属关系"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 22,
+          "end": 29,
+          "surface": "choices",
+          "lemma": "choice",
+          "id": "w1-22",
+          "detail": {
+            "ipa": "/tʃɔɪsɪz/",
+            "pos": "n.",
+            "common": "选择；选择权；可供选择的事物",
+            "context": "选择；这里强调经过思考后作出合适的决定。本处“respecting children's choices”表示“尊重子女的选择”。",
+            "form": "choice 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "strengthening parent-child communication加强亲子沟通",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 13,
+          "surface": "strengthening",
+          "lemma": "strengthen",
+          "id": "w2-0",
+          "detail": {
+            "ipa": "/ˈstreŋθənɪŋ/",
+            "pos": "v.",
+            "common": "加强；增强",
+            "context": "加强。本处“strengthening parent-child communication”表示“加强亲子沟通”。",
+            "form": "strengthen 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 14,
+          "end": 26,
+          "surface": "parent-child",
+          "lemma": "parent-child",
+          "id": "w2-14",
+          "detail": {
+            "ipa": "/ˌperəntˈtʃaɪld/",
+            "pos": "adj.",
+            "common": "亲子的；父母与子女之间的",
+            "context": "亲子的。本处“strengthening parent-child communication”表示“加强亲子沟通”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 27,
+          "end": 40,
+          "surface": "communication",
+          "lemma": "communication",
+          "id": "w2-27",
+          "detail": {
+            "ipa": "/kəˌmjuːnɪˈkeɪʃən/",
+            "pos": "n.",
+            "common": "沟通；交流",
+            "context": "沟通。本处“strengthening parent-child communication”表示“加强亲子沟通”。"
+          },
+          "memory": "communicate 沟通；交流 + -ion 名词后缀：把 communicate 这个动作变成名词 → 沟通；交流。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/family/#word-2",
+          "memoryHeadword": "communication"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "leading by example in family education家庭教育中以身作则",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "leading",
+          "lemma": "lead",
+          "id": "w3-0",
+          "detail": {
+            "ipa": "/liːdɪŋ/",
+            "pos": "v.",
+            "common": "引领；导致；过（某种生活）",
+            "context": "以身作则；leading by example 指通过自己的行动树立榜样。本处“leading by example in family education”表示“家庭教育中以身作则”。",
+            "form": "lead 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 11,
+          "end": 18,
+          "surface": "example",
+          "lemma": "example",
+          "id": "w3-11",
+          "detail": {
+            "ipa": "/ɪɡˈzæmpəl/",
+            "pos": "n.",
+            "common": "例子；榜样",
+            "context": "例子。本处“leading by example in family education”表示“家庭教育中以身作则”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 22,
+          "end": 28,
+          "surface": "family",
+          "lemma": "family",
+          "id": "w3-22",
+          "detail": {
+            "ipa": "/ˈfæməli/",
+            "pos": "n.",
+            "common": "家庭；家人；家族",
+            "context": "家庭。本处“leading by example in family education”表示“家庭教育中以身作则”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 29,
+          "end": 38,
+          "surface": "education",
+          "lemma": "education",
+          "id": "w3-29",
+          "detail": {
+            "ipa": "/ˌedʒuˈkeɪʃən/",
+            "pos": "n.",
+            "common": "教育；培养；教育程度",
+            "context": "教育；这里强调适合个体特点的教育或积极家庭教育。本处“leading by example in family education”表示“家庭教育中以身作则”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "building closer family bonds建立更紧密的家庭纽带",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "building",
+          "lemma": "build",
+          "id": "w4-0",
+          "detail": {
+            "ipa": "/bɪldɪŋ/",
+            "pos": "v.",
+            "common": "建造；建立；逐步增强",
+            "context": "建立、营造；用于社会氛围或家庭纽带，不是建筑物。本处“building closer family bonds”表示“建立更紧密的家庭纽带”。",
+            "form": "build 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 9,
+          "end": 15,
+          "surface": "closer",
+          "lemma": "close",
+          "id": "w4-9",
+          "detail": {
+            "ipa": "/ˈkloʊsər/",
+            "pos": "adj.",
+            "common": "更接近的；接近的；亲密的；紧密的",
+            "context": "接近的。本处“building closer family bonds”表示“建立更紧密的家庭纽带”。",
+            "form": "close 的比较级"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 16,
+          "end": 22,
+          "surface": "family",
+          "lemma": "family",
+          "id": "w4-16",
+          "detail": {
+            "ipa": "/ˈfæməli/",
+            "pos": "n.",
+            "common": "家庭；家人；家族",
+            "context": "家庭。本处“building closer family bonds”表示“建立更紧密的家庭纽带”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 23,
+          "end": 28,
+          "surface": "bonds",
+          "lemma": "bond",
+          "id": "w4-23",
+          "detail": {
+            "ipa": "/bɒndz/",
+            "pos": "n.",
+            "common": "联系；纽带；感情",
+            "context": "纽带、感情联系；这里指家庭成员或不同代际之间的联系。本处“building closer family bonds”表示“建立更紧密的家庭纽带”。",
+            "form": "bond 的复数形式"
+          },
+          "memory": "fond 喜欢 → bond 联系；纽带：两个人越来越 fond、越来越喜欢彼此，感情慢慢绑在一起 → 联系；纽带。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/family/#word-3",
+          "memoryHeadword": "bond"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "01 accompany  v. 陪伴；陪同",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 12,
+          "surface": "accompany",
+          "lemma": "accompany",
+          "id": "w5-3",
+          "detail": {
+            "ipa": "/əˈkʌmpəni/",
+            "pos": "v.",
+            "common": "陪伴；陪同",
+            "context": "陪伴；这是本页单词讲解中的主词。"
+          },
+          "memory": "company 公司；陪伴：有人给你 company，一直在你身边、跟你一起走 → 陪伴；陪同。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/family/#word-1",
+          "memoryHeadword": "accompany"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "02 communication  n. 沟通；交流",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 16,
+          "surface": "communication",
+          "lemma": "communication",
+          "id": "w6-3",
+          "detail": {
+            "ipa": "/kəˌmjuːnɪˈkeɪʃən/",
+            "pos": "n.",
+            "common": "沟通；交流",
+            "context": "沟通；这是本页单词讲解中的主词。"
+          },
+          "memory": "communicate 沟通；交流 + -ion 名词后缀：把 communicate 这个动作变成名词 → 沟通；交流。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/family/#word-2",
+          "memoryHeadword": "communication"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "03 bond  n. 联系；纽带；感情",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 7,
+          "surface": "bond",
+          "lemma": "bond",
+          "id": "w7-3",
+          "detail": {
+            "ipa": "/bɒnd/",
+            "pos": "n.",
+            "common": "联系；纽带；感情",
+            "context": "纽带、感情联系；这里指家庭成员或不同代际之间的联系；这是本页单词讲解中的主词。"
+          },
+          "memory": "fond 喜欢 → bond 联系；纽带：两个人越来越 fond、越来越喜欢彼此，感情慢慢绑在一起 → 联系；纽带。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/family/#word-3",
+          "memoryHeadword": "bond"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head><!--bf-offline--><script>window.__BG="../../../..";</script><script src="../../../../_offline-data.js"></script><script src="../../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>老生课表｜27考研英语</title>
+    <link rel="stylesheet" href="../../portal.css?v=20260829-schedule-local1" />
+    <link rel="stylesheet" href="../schedule.css?v=20260829-schedule-local2" />
+  </head>
+  <body>
+    <main>
+      <a class="back" href="../../weekly-plan/returning-student/index.html">返回老生学习计划</a>
+      <section class="schedule-summary-card" aria-label="老生9月-10月规划总览">
+        <a
+          class="schedule-summary-link"
+          href="./assets/returning-student-plan-overview.png"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="打开老生9月-10月规划总览原图"
+        >
+          <img
+            src="./assets/returning-student-plan-overview.png"
+            width="1212"
+            height="626"
+            alt="27考研英语9月-10月规划，老生备考开始早的学习安排"
+            loading="eager"
+            decoding="async"
+          />
+        </a>
+      </section>
+
+      <section class="hero">
+        <span class="kicker">老生</span>
+        <h1>老生课表</h1>
+        <p>8月31日-10月25日｜专心备考版</p>
+      </section>
+
+      <section class="schedule-image-card" aria-label="老生9月-10月课表长图">
+        <a
+          class="schedule-image-link"
+          href="./assets/returning-student-sep-oct-schedule.png"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="打开老生9月-10月课表原图"
+        >
+          <img
+            src="./assets/returning-student-sep-oct-schedule.png"
+            width="852"
+            height="3535"
+            alt="老生9月-10月课表，包含8月31日至10月25日的八周学习安排"
+            loading="eager"
+            decoding="async"
+          />
+        </a>
+        <p class="zoom-hint">点击课表可查看原图</p>
+      </section>
+    </main>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,1005 @@
+{
+  "route": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-exams/english1-2025/",
+  "blocks": [
+    {
+      "index": 0,
+      "text": "The chart(s)/table present(s) data concerning 【主题T＝中心词＋修饰词】.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b0-w0",
+          "start": 4,
+          "end": 9,
+          "surface": "chart",
+          "lemma": "chart",
+          "context": "展示数据的图表",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-0",
+          "ipa": "/tʃɑːrt/",
+          "pos": "n.",
+          "meaning": "图表；图示",
+          "memory": "char 查 + t 他：想“查他”的数据，先去看图表 → 图表；图示。",
+          "sourceWord": "chart"
+        },
+        {
+          "id": "b0-w1",
+          "start": 13,
+          "end": 18,
+          "surface": "table",
+          "lemma": "table",
+          "context": "表格",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-1",
+          "ipa": "/ˈteɪbəl/",
+          "pos": "n.",
+          "meaning": "表格",
+          "memory": "table 桌子：表格就像一张桌子，被横线竖线分成一个个小格子 → 表格。",
+          "sourceWord": "table"
+        },
+        {
+          "id": "b0-w2",
+          "start": 19,
+          "end": 26,
+          "surface": "present",
+          "lemma": "present",
+          "context": "展示、呈现",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-2",
+          "ipa": "/prɪˈzent/",
+          "pos": "v.",
+          "meaning": "展示；呈现",
+          "memory": "pre 提前 + sent 送出：提前把数据送到大家眼前，让所有人都能看到 → 展示；呈现。",
+          "sourceWord": "present"
+        },
+        {
+          "id": "b0-w3",
+          "start": 30,
+          "end": 34,
+          "surface": "data",
+          "lemma": "data",
+          "context": "图表展示的数据",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-3",
+          "ipa": "/ˈdeɪtə/",
+          "pos": "n.",
+          "meaning": "数据；资料",
+          "memory": "da 打 + ta 他：“打他”之前先把他的各种资料、数据都查清楚 → 数据；资料。",
+          "sourceWord": "data"
+        },
+        {
+          "id": "b0-w4",
+          "start": 35,
+          "end": 45,
+          "surface": "concerning",
+          "lemma": "concerning",
+          "context": "关于、涉及；引出图表的主题",
+          "detail": {
+            "ipa": "/kənˈsɜːrnɪŋ/",
+            "pos": "prep.",
+            "common": "关于；涉及；就……而言",
+            "context": "关于、涉及；它接在 data 后，引出图表数据所涉及的主题。这里的 data concerning 表示“有关……的数据”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "As can be seen, the number/percentage of A1 rose/fell from X in 【年份】 to Y in 【年份】.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b1-w0",
+          "start": 10,
+          "end": 14,
+          "surface": "seen",
+          "lemma": "see",
+          "context": "看出、看到",
+          "detail": {
+            "ipa": "/siːn/",
+            "pos": "v.",
+            "common": "看见；看出；理解",
+            "form": "see 的过去分词；As can be seen 为“可以看出”",
+            "context": "看出、发现；As can be seen 引导读者观察图表中能够直接看到的信息。这里的 As can be seen 表示“可以看出”。"
+          }
+        },
+        {
+          "id": "b1-w1",
+          "start": 20,
+          "end": 26,
+          "surface": "number",
+          "lemma": "number",
+          "context": "数量",
+          "detail": {
+            "ipa": "/ˈnʌmbər/",
+            "pos": "n.",
+            "common": "数量；数目；数字；号码",
+            "context": "数量、数目；the number of 后接统计对象，表示“……的数量”，不是编号。在“seen, the number/percentage of A1”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b1-w2",
+          "start": 27,
+          "end": 37,
+          "surface": "percentage",
+          "lemma": "percentage",
+          "context": "百分比、比例",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-4",
+          "ipa": "/pərˈsentɪdʒ/",
+          "pos": "n.",
+          "meaning": "百分比；比例",
+          "memory": "per 每 + cent 分（一分钱的“分”）+ age 名词后缀：每一“分”都算清楚，看它在整体中占多少 → 百分比；比例。",
+          "sourceWord": "percentage"
+        },
+        {
+          "id": "b1-w3",
+          "start": 44,
+          "end": 48,
+          "surface": "rose",
+          "lemma": "rise",
+          "context": "上升、增加",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-5",
+          "ipa": "/roʊz/",
+          "pos": "v.",
+          "meaning": "上升；增加",
+          "memory": "rise 上升；增加：rose 是 rise 的过去式，图表里表示某个数据已经“上升了” → 上升；增加。",
+          "sourceWord": "rose"
+        },
+        {
+          "id": "b1-w4",
+          "start": 49,
+          "end": 53,
+          "surface": "fell",
+          "lemma": "fall",
+          "context": "下降、减少",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-6",
+          "ipa": "/fel/",
+          "pos": "v.",
+          "meaning": "下降；减少",
+          "memory": "fall n. 秋天；v. 下降；落下：fall 的过去式是 fell，数据从高处“落下来”了 → 下降；减少。",
+          "sourceWord": "fell"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Meanwhile, the figure(s) for A2 and A3 increased/decreased from X1 and X2 to Y1 and Y2 respectively during the same period.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b2-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "Meanwhile",
+          "lemma": "meanwhile",
+          "context": "与此同时",
+          "detail": {
+            "ipa": "/ˈmiːnwaɪl/",
+            "pos": "adv.",
+            "common": "与此同时；在此期间；另一方面",
+            "context": "与此同时。在“Meanwhile, the figure(s”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b2-w1",
+          "start": 15,
+          "end": 21,
+          "surface": "figure",
+          "lemma": "figure",
+          "context": "图表中的数值、数据",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-7",
+          "ipa": "/ˈfɪɡjər/",
+          "pos": "n.",
+          "meaning": "数字；数据；体型",
+          "memory": "fi 非 + gure 哥：“我看这个 figure、这个身体数据，并非我哥的” → 数字；数据；体型。",
+          "sourceWord": "figure"
+        },
+        {
+          "id": "b2-w2",
+          "start": 39,
+          "end": 48,
+          "surface": "increased",
+          "lemma": "increase",
+          "context": "增加、增长",
+          "detail": {
+            "ipa": "/ɪnˈkriːst/",
+            "pos": "v.",
+            "common": "增加；增长；提高",
+            "form": "increase 的过去式／过去分词",
+            "context": "增加、上升；用过去式描述数据从较低值变为较高值。在“and A3 increased/decreased from X1”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b2-w3",
+          "start": 49,
+          "end": 58,
+          "surface": "decreased",
+          "lemma": "decrease",
+          "context": "减少、下降",
+          "detail": {
+            "ipa": "/dɪˈkriːst/",
+            "pos": "v.",
+            "common": "减少；下降；降低",
+            "form": "decrease 的过去式／过去分词",
+            "context": "下降、减少；用过去式描述数据从较高值变为较低值。在“A3 increased/decreased from X1 and”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b2-w4",
+          "start": 87,
+          "end": 99,
+          "surface": "respectively",
+          "lemma": "respectively",
+          "context": "分别地；与前面的项目按顺序对应",
+          "detail": {
+            "ipa": "/rɪˈspektɪvli/",
+            "pos": "adv.",
+            "common": "分别；各自；按所列顺序一一对应",
+            "context": "分别；按前面列出的项目顺序，与后面的数值一一对应。在“and Y2 respectively during the same”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b2-w5",
+          "start": 100,
+          "end": 106,
+          "surface": "during",
+          "lemma": "during",
+          "context": "在……期间",
+          "detail": {
+            "ipa": "/ˈdʊrɪŋ/",
+            "pos": "prep.",
+            "common": "在……期间；在……过程中的某时",
+            "context": "在……期间。这里的 during the same period 表示“在同一时期”。"
+          }
+        },
+        {
+          "id": "b2-w6",
+          "start": 116,
+          "end": 122,
+          "surface": "period",
+          "lemma": "period",
+          "context": "时期、一段时间",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-8",
+          "ipa": "/ˈpɪriəd/",
+          "pos": "n.",
+          "meaning": "时期；一段时间",
+          "memory": "pe 屁 + rio 鸡尾酒 + d 的：“屁配鸡尾酒的”这一段奇怪经历，发生在我人生中的某一个时期 → 时期；一段时间。",
+          "sourceWord": "period"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "英文：the ownership of main durable consumer goods per 100 households in China from 2014 to 2023",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "exam-fill-en",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b3-w0",
+          "start": 7,
+          "end": 16,
+          "surface": "ownership",
+          "lemma": "ownership",
+          "context": "拥有量、持有情况",
+          "detail": {
+            "ipa": "/ˈoʊnərʃɪp/",
+            "pos": "n.",
+            "common": "所有权；拥有；拥有状况",
+            "context": "拥有量或拥有情况；图表统计家庭拥有消费品的数量，并不是讨论法律上的所有权。在“the ownership of main durable”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b3-w1",
+          "start": 20,
+          "end": 24,
+          "surface": "main",
+          "lemma": "main",
+          "context": "主要的",
+          "detail": {
+            "ipa": "/meɪn/",
+            "pos": "adj.",
+            "common": "主要的；最重要的",
+            "context": "主要的。这里的 main durable consumer goods 表示“主要耐用消费品”。"
+          }
+        },
+        {
+          "id": "b3-w2",
+          "start": 25,
+          "end": 32,
+          "surface": "durable",
+          "lemma": "durable",
+          "context": "耐用的",
+          "detail": {
+            "ipa": "/ˈdʊrəbəl/",
+            "pos": "adj.",
+            "common": "耐用的；持久的",
+            "context": "耐用的。这里的 main durable consumer goods 表示“主要耐用消费品”。"
+          }
+        },
+        {
+          "id": "b3-w3",
+          "start": 33,
+          "end": 41,
+          "surface": "consumer",
+          "lemma": "consumer",
+          "context": "消费者",
+          "detail": {
+            "ipa": "/kənˈsuːmər/",
+            "pos": "n.",
+            "common": "消费者；用户；使用者",
+            "context": "消费者。这里的 main durable consumer goods 表示“主要耐用消费品”。"
+          }
+        },
+        {
+          "id": "b3-w4",
+          "start": 42,
+          "end": 47,
+          "surface": "goods",
+          "lemma": "goods",
+          "context": "商品、消费品",
+          "detail": {
+            "ipa": "/ɡʊdz/",
+            "pos": "n.",
+            "common": "商品；货物；动产",
+            "context": "消费商品；这里通常指家庭使用的耐用消费品。这里的 main durable consumer goods 表示“主要耐用消费品”。"
+          }
+        },
+        {
+          "id": "b3-w5",
+          "start": 56,
+          "end": 66,
+          "surface": "households",
+          "lemma": "household",
+          "context": "家庭、住户",
+          "detail": {
+            "ipa": "/ˈhaʊshoʊldz/",
+            "pos": "n.",
+            "common": "家庭；住户；一家人",
+            "form": "household 的复数形式",
+            "context": "住户、家庭；per 100 households 表示“每百户家庭”。这里的 per 100 households 表示“每百户家庭”。"
+          }
+        },
+        {
+          "id": "b3-w6",
+          "start": 70,
+          "end": 75,
+          "surface": "China",
+          "lemma": "China",
+          "context": "中国",
+          "detail": {
+            "ipa": "/ˈtʃaɪnə/",
+            "pos": "n.",
+            "common": "中国",
+            "context": "中国。这里的 in China 表示“在中国”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "air conditioners",
+      "kind": "expression",
+      "tag": "SPAN",
+      "cls": "exam-fill-en-text",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b4-w0",
+          "start": 0,
+          "end": 3,
+          "surface": "air",
+          "lemma": "air",
+          "context": "空调（air conditioners中的组成词）",
+          "detail": {
+            "ipa": "/er/",
+            "pos": "n.",
+            "common": "空气；空中；气氛",
+            "context": "与 conditioners 合起来指空调；air 本身指空气。这里的 air conditioners 表示“空调”。"
+          }
+        },
+        {
+          "id": "b4-w1",
+          "start": 4,
+          "end": 16,
+          "surface": "conditioners",
+          "lemma": "conditioner",
+          "context": "空调（air conditioners中的组成词）",
+          "detail": {
+            "ipa": "/kənˈdɪʃənərz/",
+            "pos": "n.",
+            "common": "调节装置；调理剂；护发素",
+            "form": "conditioner 的复数形式",
+            "context": "与 air 合起来指空调设备，不是护发素。这里的 air conditioners 表示“空调”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "washing machines",
+      "kind": "expression",
+      "tag": "SPAN",
+      "cls": "exam-fill-en-text",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b5-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "washing",
+          "lemma": "wash",
+          "context": "洗衣机（washing machines中的组成词）",
+          "detail": {
+            "ipa": "/wɑːʃɪŋ/",
+            "pos": "v.",
+            "common": "洗；洗涤；冲洗",
+            "form": "wash 的 -ing 形式；这里说明 machines 的用途是洗衣",
+            "context": "洗衣机（washing machines中的组成词）。这里的 washing machines 表示“洗衣机”。"
+          }
+        },
+        {
+          "id": "b5-w1",
+          "start": 8,
+          "end": 16,
+          "surface": "machines",
+          "lemma": "machine",
+          "context": "洗衣机（washing machines中的组成词）",
+          "detail": {
+            "ipa": "/məˈʃiːnz/",
+            "pos": "n.",
+            "common": "机器；机械装置",
+            "form": "machine 的复数形式",
+            "context": "洗衣机（washing machines中的组成词）。这里的 washing machines 表示“洗衣机”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "refrigerators",
+      "kind": "expression",
+      "tag": "SPAN",
+      "cls": "exam-fill-en-text",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b6-w0",
+          "start": 0,
+          "end": 13,
+          "surface": "refrigerators",
+          "lemma": "refrigerator",
+          "context": "冰箱",
+          "detail": {
+            "ipa": "/rɪˈfrɪdʒəreɪtərz/",
+            "pos": "n.",
+            "common": "冰箱；冷藏设备",
+            "form": "refrigerator 的复数形式",
+            "context": "冰箱。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "The table presents data concerning the ownership of main durable consumer goods per 100 households in China from 2014 to 2023.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "",
+      "section": "范文与翻译",
+      "items": [
+        {
+          "id": "b7-w0",
+          "start": 4,
+          "end": 9,
+          "surface": "table",
+          "lemma": "table",
+          "context": "表格",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-1",
+          "ipa": "/ˈteɪbəl/",
+          "pos": "n.",
+          "meaning": "表格",
+          "memory": "table 桌子：表格就像一张桌子，被横线竖线分成一个个小格子 → 表格。",
+          "sourceWord": "table"
+        },
+        {
+          "id": "b7-w1",
+          "start": 10,
+          "end": 18,
+          "surface": "presents",
+          "lemma": "present",
+          "context": "展示、呈现",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-2",
+          "ipa": "/prɪˈzent/",
+          "pos": "v.",
+          "meaning": "展示；呈现",
+          "memory": "pre 提前 + sent 送出：提前把数据送到大家眼前，让所有人都能看到 → 展示；呈现。",
+          "sourceWord": "present"
+        },
+        {
+          "id": "b7-w2",
+          "start": 19,
+          "end": 23,
+          "surface": "data",
+          "lemma": "data",
+          "context": "图表展示的数据",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-3",
+          "ipa": "/ˈdeɪtə/",
+          "pos": "n.",
+          "meaning": "数据；资料",
+          "memory": "da 打 + ta 他：“打他”之前先把他的各种资料、数据都查清楚 → 数据；资料。",
+          "sourceWord": "data"
+        },
+        {
+          "id": "b7-w3",
+          "start": 24,
+          "end": 34,
+          "surface": "concerning",
+          "lemma": "concerning",
+          "context": "关于、涉及；引出图表的主题",
+          "detail": {
+            "ipa": "/kənˈsɜːrnɪŋ/",
+            "pos": "prep.",
+            "common": "关于；涉及；就……而言",
+            "context": "关于、涉及；它接在 data 后，引出图表数据所涉及的主题。这里的 data concerning 表示“有关……的数据”。"
+          }
+        },
+        {
+          "id": "b7-w4",
+          "start": 39,
+          "end": 48,
+          "surface": "ownership",
+          "lemma": "ownership",
+          "context": "拥有量、持有情况",
+          "detail": {
+            "ipa": "/ˈoʊnərʃɪp/",
+            "pos": "n.",
+            "common": "所有权；拥有；拥有状况",
+            "context": "拥有量或拥有情况；图表统计家庭拥有消费品的数量，并不是讨论法律上的所有权。在“concerning the ownership of main durable”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b7-w5",
+          "start": 52,
+          "end": 56,
+          "surface": "main",
+          "lemma": "main",
+          "context": "主要的",
+          "detail": {
+            "ipa": "/meɪn/",
+            "pos": "adj.",
+            "common": "主要的；最重要的",
+            "context": "主要的。这里的 main durable consumer goods 表示“主要耐用消费品”。"
+          }
+        },
+        {
+          "id": "b7-w6",
+          "start": 57,
+          "end": 64,
+          "surface": "durable",
+          "lemma": "durable",
+          "context": "耐用的",
+          "detail": {
+            "ipa": "/ˈdʊrəbəl/",
+            "pos": "adj.",
+            "common": "耐用的；持久的",
+            "context": "耐用的。这里的 main durable consumer goods 表示“主要耐用消费品”。"
+          }
+        },
+        {
+          "id": "b7-w7",
+          "start": 65,
+          "end": 73,
+          "surface": "consumer",
+          "lemma": "consumer",
+          "context": "消费者",
+          "detail": {
+            "ipa": "/kənˈsuːmər/",
+            "pos": "n.",
+            "common": "消费者；用户；使用者",
+            "context": "消费者。这里的 main durable consumer goods 表示“主要耐用消费品”。"
+          }
+        },
+        {
+          "id": "b7-w8",
+          "start": 74,
+          "end": 79,
+          "surface": "goods",
+          "lemma": "goods",
+          "context": "商品、消费品",
+          "detail": {
+            "ipa": "/ɡʊdz/",
+            "pos": "n.",
+            "common": "商品；货物；动产",
+            "context": "消费商品；这里通常指家庭使用的耐用消费品。这里的 main durable consumer goods 表示“主要耐用消费品”。"
+          }
+        },
+        {
+          "id": "b7-w9",
+          "start": 88,
+          "end": 98,
+          "surface": "households",
+          "lemma": "household",
+          "context": "家庭、住户",
+          "detail": {
+            "ipa": "/ˈhaʊshoʊldz/",
+            "pos": "n.",
+            "common": "家庭；住户；一家人",
+            "form": "household 的复数形式",
+            "context": "住户、家庭；per 100 households 表示“每百户家庭”。这里的 per 100 households 表示“每百户家庭”。"
+          }
+        },
+        {
+          "id": "b7-w10",
+          "start": 102,
+          "end": 107,
+          "surface": "China",
+          "lemma": "China",
+          "context": "中国",
+          "detail": {
+            "ipa": "/ˈtʃaɪnə/",
+            "pos": "n.",
+            "common": "中国",
+            "context": "中国。这里的 in China 表示“在中国”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "As can be seen, the number of air conditioners rose from 75.2 in 2014 to 145.9 in 2023.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "",
+      "section": "范文与翻译",
+      "items": [
+        {
+          "id": "b8-w0",
+          "start": 10,
+          "end": 14,
+          "surface": "seen",
+          "lemma": "see",
+          "context": "看出、看到",
+          "detail": {
+            "ipa": "/siːn/",
+            "pos": "v.",
+            "common": "看见；看出；理解",
+            "form": "see 的过去分词；As can be seen 为“可以看出”",
+            "context": "看出、发现；As can be seen 引导读者观察图表中能够直接看到的信息。这里的 As can be seen 表示“可以看出”。"
+          }
+        },
+        {
+          "id": "b8-w1",
+          "start": 20,
+          "end": 26,
+          "surface": "number",
+          "lemma": "number",
+          "context": "数量",
+          "detail": {
+            "ipa": "/ˈnʌmbər/",
+            "pos": "n.",
+            "common": "数量；数目；数字；号码",
+            "context": "数量、数目；the number of 后接统计对象，表示“……的数量”，不是编号。在“seen, the number of air conditioners”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b8-w2",
+          "start": 30,
+          "end": 33,
+          "surface": "air",
+          "lemma": "air",
+          "context": "空调（air conditioners中的组成词）",
+          "detail": {
+            "ipa": "/er/",
+            "pos": "n.",
+            "common": "空气；空中；气氛",
+            "context": "与 conditioners 合起来指空调；air 本身指空气。这里的 air conditioners 表示“空调”。"
+          }
+        },
+        {
+          "id": "b8-w3",
+          "start": 34,
+          "end": 46,
+          "surface": "conditioners",
+          "lemma": "conditioner",
+          "context": "空调（air conditioners中的组成词）",
+          "detail": {
+            "ipa": "/kənˈdɪʃənərz/",
+            "pos": "n.",
+            "common": "调节装置；调理剂；护发素",
+            "form": "conditioner 的复数形式",
+            "context": "与 air 合起来指空调设备，不是护发素。这里的 air conditioners 表示“空调”。"
+          }
+        },
+        {
+          "id": "b8-w4",
+          "start": 47,
+          "end": 51,
+          "surface": "rose",
+          "lemma": "rise",
+          "context": "上升、增加",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-5",
+          "ipa": "/roʊz/",
+          "pos": "v.",
+          "meaning": "上升；增加",
+          "memory": "rise 上升；增加：rose 是 rise 的过去式，图表里表示某个数据已经“上升了” → 上升；增加。",
+          "sourceWord": "rose"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "Meanwhile, the figures for washing machines and refrigerators increased from 83.7 and 85.5 to 98.2 and 103.4 respectively during the same period.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "",
+      "section": "范文与翻译",
+      "items": [
+        {
+          "id": "b9-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "Meanwhile",
+          "lemma": "meanwhile",
+          "context": "与此同时",
+          "detail": {
+            "ipa": "/ˈmiːnwaɪl/",
+            "pos": "adv.",
+            "common": "与此同时；在此期间；另一方面",
+            "context": "与此同时。在“Meanwhile, the figures for”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b9-w1",
+          "start": 15,
+          "end": 22,
+          "surface": "figures",
+          "lemma": "figure",
+          "context": "图表中的数值、数据",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-7",
+          "ipa": "/ˈfɪɡjər/",
+          "pos": "n.",
+          "meaning": "数字；数据；体型",
+          "memory": "fi 非 + gure 哥：“我看这个 figure、这个身体数据，并非我哥的” → 数字；数据；体型。",
+          "sourceWord": "figure"
+        },
+        {
+          "id": "b9-w2",
+          "start": 27,
+          "end": 34,
+          "surface": "washing",
+          "lemma": "wash",
+          "context": "洗衣机（washing machines中的组成词）",
+          "detail": {
+            "ipa": "/wɑːʃɪŋ/",
+            "pos": "v.",
+            "common": "洗；洗涤；冲洗",
+            "form": "wash 的 -ing 形式；这里说明 machines 的用途是洗衣",
+            "context": "洗衣机（washing machines中的组成词）。这里的 washing machines 表示“洗衣机”。"
+          }
+        },
+        {
+          "id": "b9-w3",
+          "start": 35,
+          "end": 43,
+          "surface": "machines",
+          "lemma": "machine",
+          "context": "洗衣机（washing machines中的组成词）",
+          "detail": {
+            "ipa": "/məˈʃiːnz/",
+            "pos": "n.",
+            "common": "机器；机械装置",
+            "form": "machine 的复数形式",
+            "context": "洗衣机（washing machines中的组成词）。这里的 washing machines 表示“洗衣机”。"
+          }
+        },
+        {
+          "id": "b9-w4",
+          "start": 48,
+          "end": 61,
+          "surface": "refrigerators",
+          "lemma": "refrigerator",
+          "context": "冰箱",
+          "detail": {
+            "ipa": "/rɪˈfrɪdʒəreɪtərz/",
+            "pos": "n.",
+            "common": "冰箱；冷藏设备",
+            "form": "refrigerator 的复数形式",
+            "context": "冰箱。在“machines and refrigerators increased from 83.7”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b9-w5",
+          "start": 62,
+          "end": 71,
+          "surface": "increased",
+          "lemma": "increase",
+          "context": "增加、增长",
+          "detail": {
+            "ipa": "/ɪnˈkriːst/",
+            "pos": "v.",
+            "common": "增加；增长；提高",
+            "form": "increase 的过去式／过去分词",
+            "context": "增加、上升；用过去式描述数据从较低值变为较高值。在“and refrigerators increased from 83.7 and”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b9-w6",
+          "start": 109,
+          "end": 121,
+          "surface": "respectively",
+          "lemma": "respectively",
+          "context": "分别地；与前面的项目按顺序对应",
+          "detail": {
+            "ipa": "/rɪˈspektɪvli/",
+            "pos": "adv.",
+            "common": "分别；各自；按所列顺序一一对应",
+            "context": "分别；按前面列出的项目顺序，与后面的数值一一对应。在“and 103.4 respectively during the same”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b9-w7",
+          "start": 122,
+          "end": 128,
+          "surface": "during",
+          "lemma": "during",
+          "context": "在……期间",
+          "detail": {
+            "ipa": "/ˈdʊrɪŋ/",
+            "pos": "prep.",
+            "common": "在……期间；在……过程中的某时",
+            "context": "在……期间。这里的 during the same period 表示“在同一时期”。"
+          }
+        },
+        {
+          "id": "b9-w8",
+          "start": 138,
+          "end": 144,
+          "surface": "period",
+          "lemma": "period",
+          "context": "时期、一段时间",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-8",
+          "ipa": "/ˈpɪriəd/",
+          "pos": "n.",
+          "meaning": "时期；一段时间",
+          "memory": "pe 屁 + rio 鸡尾酒 + d 的：“屁配鸡尾酒的”这一段奇怪经历，发生在我人生中的某一个时期 → 时期；一段时间。",
+          "sourceWord": "period"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-0",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+      "cardIndex": 0,
+      "heading": "chart  n. 图表；图示",
+      "word": "chart",
+      "lemmas": [
+        "chart"
+      ],
+      "ipa": "/tʃɑːrt/",
+      "pos": "n.",
+      "meaning": "图表；图示",
+      "memory": "char 查 + t 他：想“查他”的数据，先去看图表 → 图表；图示。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-1",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+      "cardIndex": 1,
+      "heading": "table  n. 表格",
+      "word": "table",
+      "lemmas": [
+        "table"
+      ],
+      "ipa": "/ˈteɪbəl/",
+      "pos": "n.",
+      "meaning": "表格",
+      "memory": "table 桌子：表格就像一张桌子，被横线竖线分成一个个小格子 → 表格。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-2",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+      "cardIndex": 2,
+      "heading": "present  v. 展示；呈现",
+      "word": "present",
+      "lemmas": [
+        "present"
+      ],
+      "ipa": "/prɪˈzent/",
+      "pos": "v.",
+      "meaning": "展示；呈现",
+      "memory": "pre 提前 + sent 送出：提前把数据送到大家眼前，让所有人都能看到 → 展示；呈现。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-3",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+      "cardIndex": 3,
+      "heading": "data  n. 数据；资料",
+      "word": "data",
+      "lemmas": [
+        "data"
+      ],
+      "ipa": "/ˈdeɪtə/",
+      "pos": "n.",
+      "meaning": "数据；资料",
+      "memory": "da 打 + ta 他：“打他”之前先把他的各种资料、数据都查清楚 → 数据；资料。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-4",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+      "cardIndex": 4,
+      "heading": "percentage  n. 百分比；比例",
+      "word": "percentage",
+      "lemmas": [
+        "percentage"
+      ],
+      "ipa": "/pərˈsentɪdʒ/",
+      "pos": "n.",
+      "meaning": "百分比；比例",
+      "memory": "per 每 + cent 分（一分钱的“分”）+ age 名词后缀：每一“分”都算清楚，看它在整体中占多少 → 百分比；比例。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-5",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+      "cardIndex": 5,
+      "heading": "rose  v. 上升；增加",
+      "word": "rose",
+      "lemmas": [
+        "rise"
+      ],
+      "ipa": "/roʊz/",
+      "pos": "v.",
+      "meaning": "上升；增加",
+      "memory": "rise 上升；增加：rose 是 rise 的过去式，图表里表示某个数据已经“上升了” → 上升；增加。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-6",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+      "cardIndex": 6,
+      "heading": "fell  v. 下降；减少",
+      "word": "fell",
+      "lemmas": [
+        "fall"
+      ],
+      "ipa": "/fel/",
+      "pos": "v.",
+      "meaning": "下降；减少",
+      "memory": "fall n. 秋天；v. 下降；落下：fall 的过去式是 fell，数据从高处“落下来”了 → 下降；减少。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-7",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+      "cardIndex": 7,
+      "heading": "figure  n. 数字；数据；体型",
+      "word": "figure",
+      "lemmas": [
+        "figure"
+      ],
+      "ipa": "/ˈfɪɡjər/",
+      "pos": "n.",
+      "meaning": "数字；数据；体型",
+      "memory": "fi 非 + gure 哥：“我看这个 figure、这个身体数据，并非我哥的” → 数字；数据；体型。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-8",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+      "cardIndex": 8,
+      "heading": "period  n. 时期；一段时间",
+      "word": "period",
+      "lemmas": [
+        "period"
+      ],
+      "ipa": "/ˈpɪriəd/",
+      "pos": "n.",
+      "meaning": "时期；一段时间",
+      "memory": "pe 屁 + rio 鸡尾酒 + d 的：“屁配鸡尾酒的”这一段奇怪经历，发生在我人生中的某一个时期 → 时期；一段时间。"
+    }
+  ],
+  "detailVersion": "20260911-chart-detail1"
+}

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN"><head><!--bf-offline--><script>window.__BG="../../../../../..";</script><script src="../../../../../../_offline-data.js"></script><script src="../../../../../../_offline-api.js"></script><!--/bf-offline--><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>预测二 · 社区服务 · 主题词预测</title><link rel="icon" href="data:,"><link rel="stylesheet" href="../../../release-assets/portal.css"><link rel="stylesheet" href="../../theme.css"></head>
+<body class="prediction-page"><main><a class="back" href="../chart/index.html">‹ 返回图表预测</a><header class="hero"><span class="kicker">主题词预测 / 大作文</span><h1>预测二 · 社区服务</h1></header><nav class="menu-list" aria-label="社区服务分类"><a href="services/index.html" class="menu-card"><span class="menu-copy"><strong>便民服务</strong><small>便民服务需求与满意度</small></span><span class="menu-tail">1 组图表 ›</span></a><a href="fitness/index.html" class="menu-card"><span class="menu-copy"><strong>社区健身</strong><small>公共健身设施数量 / 健身设施与居民锻炼</small></span><span class="menu-tail">2 组图表 ›</span></a><a href="reading/index.html" class="menu-card"><span class="menu-copy"><strong>社区阅读</strong><small>社区阅读空间与年借阅量</small></span><span class="menu-tail">1 组图表 ›</span></a></nav><footer>八哥smile · 我希望你学好英语，更希望你快乐。</footer></main><script src="../../ui.js" defer></script><script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body></html>

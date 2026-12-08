@@ -1,0 +1,93 @@
+.homework-notice-plugins {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px dashed rgba(139, 108, 63, 0.28);
+}
+
+.homework-notice-plugin-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.homework-notice-plugin-button {
+  display: flex;
+  min-width: 0;
+  min-height: 48px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 12px;
+  border: 1px solid #d9c2aa;
+  border-radius: 10px;
+  background: #fff8ef;
+  color: #744c2b;
+  font: inherit;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.homework-notice-plugin-button--recruitment {
+  border-color: #bfd5c2;
+  background: #f3faf4;
+  color: #35623e;
+}
+
+.homework-notice-plugin-button span {
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.homework-notice-plugin-button small {
+  flex: 0 0 auto;
+  color: currentColor;
+  font-size: 11px;
+  font-weight: 650;
+  line-height: 1.35;
+  opacity: 0.72;
+}
+
+.homework-notice-plugin-button[aria-expanded="true"] {
+  border-color: #b27c48;
+  background: #f2e1cf;
+  box-shadow: 0 0 0 2px rgba(178, 124, 72, 0.1);
+}
+
+.homework-notice-plugin-button--recruitment[aria-expanded="true"] {
+  border-color: #6d9b74;
+  background: #dfece0;
+  box-shadow: 0 0 0 2px rgba(77, 126, 86, 0.1);
+}
+
+.homework-notice-plugin-button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.homework-notice-plugin-panel {
+  margin-top: 10px;
+}
+
+.homework-notice-plugin-panel[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 420px) {
+  .homework-notice-plugin-actions {
+    gap: 8px;
+  }
+
+  .homework-notice-plugin-button {
+    min-height: 50px;
+    padding: 9px 10px;
+  }
+
+  .homework-notice-plugin-button span {
+    font-size: 14px;
+  }
+
+  .homework-notice-plugin-button small {
+    font-size: 10px;
+  }
+}

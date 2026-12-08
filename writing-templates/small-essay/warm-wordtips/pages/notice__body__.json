@@ -1,0 +1,337 @@
+{
+  "version": "20260911-small-warm1",
+  "route": "/baoge/reading-review/writing-templates/small-essay/notice/body/",
+  "sources": [],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "This notice is written to + 题干任务.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 5,
+          "end": 11,
+          "surface": "notice",
+          "lemma": "notice",
+          "id": "w0-5",
+          "detail": {
+            "ipa": "/ˈnoʊtɪs/",
+            "pos": "n.",
+            "common": "通知；告示；注意",
+            "context": "通知。此处用于“This notice is written”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 15,
+          "end": 22,
+          "surface": "written",
+          "lemma": "write",
+          "id": "w0-15",
+          "detail": {
+            "ipa": "/ˈrɪtən/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。此处用于“is written to”这一表达。",
+            "form": "write 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "The purpose of this notice is to + 题干任务.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 11,
+          "surface": "purpose",
+          "lemma": "purpose",
+          "id": "w1-4",
+          "detail": {
+            "ipa": "/ˈpɜːrpəs/",
+            "pos": "n.",
+            "common": "目的；用途",
+            "context": "目的。本处 The purpose of this notice 表示“本告示的目的”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 20,
+          "end": 26,
+          "surface": "notice",
+          "lemma": "notice",
+          "id": "w1-20",
+          "detail": {
+            "ipa": "/ˈnoʊtɪs/",
+            "pos": "n.",
+            "common": "通知；告示；注意",
+            "context": "通知。本处 The purpose of this notice 表示“本告示的目的”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Those who are interested may call 12345678 for further information. We look forward to your participation.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 14,
+          "end": 24,
+          "surface": "interested",
+          "lemma": "interested",
+          "id": "w2-14",
+          "detail": {
+            "ipa": "/ˈɪntrəstɪd/",
+            "pos": "adj.",
+            "common": "感兴趣的；关心的",
+            "context": "感兴趣的。本处 Those who are interested 表示“感兴趣的人”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 29,
+          "end": 33,
+          "surface": "call",
+          "lemma": "call",
+          "id": "w2-29",
+          "detail": {
+            "ipa": "/kɔːl/",
+            "pos": "v.",
+            "common": "打电话；呼叫",
+            "context": "打电话。此处用于“may call 12345678 for further”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 47,
+          "end": 54,
+          "surface": "further",
+          "lemma": "further",
+          "id": "w2-47",
+          "detail": {
+            "ipa": "/ˈfɜːrðər/",
+            "pos": "adj.",
+            "common": "进一步的；更多的",
+            "context": "进一步的。本处 further information 表示“进一步的信息”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 55,
+          "end": 66,
+          "surface": "information",
+          "lemma": "information",
+          "id": "w2-55",
+          "detail": {
+            "ipa": "/ˌɪnfərˈmeɪʃən/",
+            "pos": "n.",
+            "common": "信息；资料",
+            "context": "信息。本处 further information 表示“进一步的信息”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 71,
+          "end": 75,
+          "surface": "look",
+          "lemma": "look",
+          "id": "w2-71",
+          "detail": {
+            "ipa": "/lʊk/",
+            "pos": "v.",
+            "common": "看；看起来；期待",
+            "context": "看。本处 look forward to your participation 表示“期待你的参与”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 76,
+          "end": 83,
+          "surface": "forward",
+          "lemma": "forward",
+          "id": "w2-76",
+          "detail": {
+            "ipa": "/ˈfɔːrwərd/",
+            "pos": "adv.",
+            "common": "向前；往前",
+            "context": "在 look forward to 中表达期待；不是让对方往前走。本处 look forward to your participation 表示“期待你的参与”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 92,
+          "end": 105,
+          "surface": "participation",
+          "lemma": "participation",
+          "id": "w2-92",
+          "detail": {
+            "ipa": "/pɑːrˌtɪsɪˈpeɪʃən/",
+            "pos": "n.",
+            "common": "参与；参加",
+            "context": "参与。本处 look forward to your participation 表示“期待你的参与”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "I hope the information above will be helpful to you. If you have any further questions, please feel free to contact us.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 6,
+          "surface": "hope",
+          "lemma": "hope",
+          "id": "w3-2",
+          "detail": {
+            "ipa": "/hoʊp/",
+            "pos": "v.",
+            "common": "希望；期望",
+            "context": "希望。此处用于“I hope the information”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 11,
+          "end": 22,
+          "surface": "information",
+          "lemma": "information",
+          "id": "w3-11",
+          "detail": {
+            "ipa": "/ˌɪnfərˈmeɪʃən/",
+            "pos": "n.",
+            "common": "信息；资料",
+            "context": "信息。本处 the information above 表示“以上信息”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 23,
+          "end": 28,
+          "surface": "above",
+          "lemma": "above",
+          "id": "w3-23",
+          "detail": {
+            "ipa": "/əˈbʌv/",
+            "pos": "adv.",
+            "common": "在上面；前文提到的",
+            "context": "在上面。本处 the information above 表示“以上信息”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 37,
+          "end": 44,
+          "surface": "helpful",
+          "lemma": "helpful",
+          "id": "w3-37",
+          "detail": {
+            "ipa": "/ˈhelpfəl/",
+            "pos": "adj.",
+            "common": "有帮助的；有用的",
+            "context": "有帮助的。本处 helpful to you 表示“对你有帮助”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 69,
+          "end": 76,
+          "surface": "further",
+          "lemma": "further",
+          "id": "w3-69",
+          "detail": {
+            "ipa": "/ˈfɜːrðər/",
+            "pos": "adj.",
+            "common": "进一步的；更多的",
+            "context": "进一步的。本处 further questions 表示“其他问题；进一步的问题”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 77,
+          "end": 86,
+          "surface": "questions",
+          "lemma": "question",
+          "id": "w3-77",
+          "detail": {
+            "ipa": "/ˈkwestʃənz/",
+            "pos": "n.",
+            "common": "问题；疑问",
+            "context": "问题。本处 further questions 表示“其他问题；进一步的问题”。",
+            "form": "question 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 95,
+          "end": 99,
+          "surface": "feel",
+          "lemma": "feel",
+          "id": "w3-95",
+          "detail": {
+            "ipa": "/fiːl/",
+            "pos": "v.",
+            "common": "感到；觉得；触摸",
+            "context": "感到；题目要求表达观看视频后的感受。本处 feel free to contact us 表示“如有需要，请随时联系我们”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 100,
+          "end": 104,
+          "surface": "free",
+          "lemma": "free",
+          "id": "w3-100",
+          "detail": {
+            "ipa": "/friː/",
+            "pos": "adj.",
+            "common": "自由的；不受约束的；免费的",
+            "context": "不必拘束；feel free to contact us 是“请随时联系我们”，不是强调免收费。本处 feel free to contact us 表示“如有需要，请随时联系我们”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 108,
+          "end": 115,
+          "surface": "contact",
+          "lemma": "contact",
+          "id": "w3-108",
+          "detail": {
+            "ipa": "/ˈkɑːntækt/",
+            "pos": "v.",
+            "common": "联系；联络；接触",
+            "context": "联系。本处 feel free to contact us 表示“如有需要，请随时联系我们”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    }
+  ]
+}

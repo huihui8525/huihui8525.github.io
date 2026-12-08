@@ -1,0 +1,356 @@
+{
+  "version": "20260911-cartoon-warm1",
+  "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/green-living/",
+  "sources": [
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/green-living/#word-1",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/green-living/",
+      "lemma": "resource",
+      "memory": "source 来源；源：能够不断给人提供东西的 source、来源，就是可以利用的 → 资源。",
+      "head": "01 resource /rɪˈzɔːs/ n. 资源"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/green-living/#word-2",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/green-living/",
+      "lemma": "conservation",
+      "memory": "conserve 节约；保护 + -ation 名词后缀：把 conserve 变成名词 → 节约；保护。",
+      "head": "02 conservation /ˌkɒnsəˈveɪʃən/ n. 节约；保护"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/green-living/#word-3",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/green-living/",
+      "lemma": "sustainable",
+      "memory": "sustain 维持；支撑 + able 能够……的：能够长期 sustain、长期维持下去的 → 可持续的。",
+      "head": "03 sustainable /səˈsteɪnəbəl/ adj. 可持续的"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/green-living/#word-4",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/green-living/",
+      "lemma": "ecological",
+      "memory": "ecology 生态；生态学：与 ecology 有关的 → 生态的；生态学的。",
+      "head": "04 ecological /ˌiːkəˈlɒdʒɪkəl/ adj. 生态的；生态学的"
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "environmental protection环境保护",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 13,
+          "surface": "environmental",
+          "lemma": "environmental",
+          "id": "w0-0",
+          "detail": {
+            "ipa": "/ɪnˌvaɪrənˈmentəl/",
+            "pos": "adj.",
+            "common": "环境的；有关环境保护的",
+            "context": "环境的。本处“environmental protection”表示“环境保护”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 14,
+          "end": 24,
+          "surface": "protection",
+          "lemma": "protection",
+          "id": "w0-14",
+          "detail": {
+            "ipa": "/prəˈtekʃən/",
+            "pos": "n.",
+            "common": "保护；防护；保障",
+            "context": "保护。本处“environmental protection”表示“环境保护”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "green lifestyles绿色生活方式",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "green",
+          "lemma": "green",
+          "id": "w1-0",
+          "detail": {
+            "ipa": "/ɡriːn/",
+            "pos": "adj.",
+            "common": "绿色的；环保的；不成熟的",
+            "context": "绿色的。本处“green lifestyles”表示“绿色生活方式”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 6,
+          "end": 16,
+          "surface": "lifestyles",
+          "lemma": "lifestyle",
+          "id": "w1-6",
+          "detail": {
+            "ipa": "/ˈlaɪfstaɪlz/",
+            "pos": "n.",
+            "common": "生活方式",
+            "context": "生活方式。本处“green lifestyles”表示“绿色生活方式”。",
+            "form": "lifestyle 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "resource conservation资源节约／资源保护",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "resource",
+          "lemma": "resource",
+          "id": "w2-0",
+          "detail": {
+            "ipa": "/rɪˈzɔːs/",
+            "pos": "n.",
+            "common": "资源",
+            "context": "资源。本处“resource conservation”表示“资源节约／资源保护”。"
+          },
+          "memory": "source 来源；源：能够不断给人提供东西的 source、来源，就是可以利用的 → 资源。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/green-living/#word-1",
+          "memoryHeadword": "resource"
+        },
+        {
+          "start": 9,
+          "end": 21,
+          "surface": "conservation",
+          "lemma": "conservation",
+          "id": "w2-9",
+          "detail": {
+            "ipa": "/ˌkɒnsəˈveɪʃən/",
+            "pos": "n.",
+            "common": "节约；保护",
+            "context": "节约。本处“resource conservation”表示“资源节约／资源保护”。"
+          },
+          "memory": "conserve 节约；保护 + -ation 名词后缀：把 conserve 变成名词 → 节约；保护。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/green-living/#word-2",
+          "memoryHeadword": "conservation"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "low-carbon living低碳生活",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "low-carbon",
+          "lemma": "low-carbon",
+          "id": "w3-0",
+          "detail": {
+            "ipa": "/ˌloʊˈkɑːrbən/",
+            "pos": "adj.",
+            "common": "低碳的；碳排放较少的",
+            "context": "低碳的。本处“low-carbon living”表示“低碳生活”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 11,
+          "end": 17,
+          "surface": "living",
+          "lemma": "live",
+          "id": "w3-11",
+          "detail": {
+            "ipa": "/lɪvɪŋ/",
+            "pos": "n.",
+            "common": "生活；居住；活着",
+            "context": "生活；与 standards、low-carbon 搭配时表示生活水平或低碳生活。本处“low-carbon living”表示“低碳生活”。",
+            "form": "live 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "sustainable consumption可持续消费",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 11,
+          "surface": "sustainable",
+          "lemma": "sustainable",
+          "id": "w4-0",
+          "detail": {
+            "ipa": "/səˈsteɪnəbəl/",
+            "pos": "adj.",
+            "common": "可持续的",
+            "context": "可持续的。本处“sustainable consumption”表示“可持续消费”。"
+          },
+          "memory": "sustain 维持；支撑 + able 能够……的：能够长期 sustain、长期维持下去的 → 可持续的。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/green-living/#word-3",
+          "memoryHeadword": "sustainable"
+        },
+        {
+          "start": 12,
+          "end": 23,
+          "surface": "consumption",
+          "lemma": "consumption",
+          "id": "w4-12",
+          "detail": {
+            "ipa": "/kənˈsʌmpʃən/",
+            "pos": "n.",
+            "common": "消费；消费量；消耗",
+            "context": "消耗、消费；根据对象指能源资源消耗或生活消费。本处“sustainable consumption”表示“可持续消费”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "ecological protection生态保护",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "ecological",
+          "lemma": "ecological",
+          "id": "w5-0",
+          "detail": {
+            "ipa": "/ˌiːkəˈlɒdʒɪkəl/",
+            "pos": "adj.",
+            "common": "生态的；生态学的",
+            "context": "生态的。本处“ecological protection”表示“生态保护”。"
+          },
+          "memory": "ecology 生态；生态学：与 ecology 有关的 → 生态的；生态学的。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/green-living/#word-4",
+          "memoryHeadword": "ecological"
+        },
+        {
+          "start": 11,
+          "end": 21,
+          "surface": "protection",
+          "lemma": "protection",
+          "id": "w5-11",
+          "detail": {
+            "ipa": "/prəˈtekʃən/",
+            "pos": "n.",
+            "common": "保护；防护；保障",
+            "context": "保护。本处“ecological protection”表示“生态保护”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "01 resource  n. 资源",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 11,
+          "surface": "resource",
+          "lemma": "resource",
+          "id": "w6-3",
+          "detail": {
+            "ipa": "/rɪˈzɔːs/",
+            "pos": "n.",
+            "common": "资源",
+            "context": "资源；这是本页单词讲解中的主词。"
+          },
+          "memory": "source 来源；源：能够不断给人提供东西的 source、来源，就是可以利用的 → 资源。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/green-living/#word-1",
+          "memoryHeadword": "resource"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "02 conservation  n. 节约；保护",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 15,
+          "surface": "conservation",
+          "lemma": "conservation",
+          "id": "w7-3",
+          "detail": {
+            "ipa": "/ˌkɒnsəˈveɪʃən/",
+            "pos": "n.",
+            "common": "节约；保护",
+            "context": "节约；这是本页单词讲解中的主词。"
+          },
+          "memory": "conserve 节约；保护 + -ation 名词后缀：把 conserve 变成名词 → 节约；保护。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/green-living/#word-2",
+          "memoryHeadword": "conservation"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "03 sustainable  adj. 可持续的",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 14,
+          "surface": "sustainable",
+          "lemma": "sustainable",
+          "id": "w8-3",
+          "detail": {
+            "ipa": "/səˈsteɪnəbəl/",
+            "pos": "adj.",
+            "common": "可持续的",
+            "context": "可持续的；这是本页单词讲解中的主词。"
+          },
+          "memory": "sustain 维持；支撑 + able 能够……的：能够长期 sustain、长期维持下去的 → 可持续的。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/green-living/#word-3",
+          "memoryHeadword": "sustainable"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "04 ecological  adj. 生态的；生态学的",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 13,
+          "surface": "ecological",
+          "lemma": "ecological",
+          "id": "w9-3",
+          "detail": {
+            "ipa": "/ˌiːkəˈlɒdʒɪkəl/",
+            "pos": "adj.",
+            "common": "生态的；生态学的",
+            "context": "生态的；这是本页单词讲解中的主词。"
+          },
+          "memory": "ecology 生态；生态学：与 ecology 有关的 → 生态的；生态学的。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/green-living/#word-4",
+          "memoryHeadword": "ecological"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1065 @@
+{
+  "route": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/development/",
+  "blocks": [
+    {
+      "index": 0,
+      "text": "More broadly, this pattern reflects a shift from a model of development measured mainly by economic output to one evaluated increasingly in terms of X.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "发展模式转变",
+      "items": [
+        {
+          "id": "b0-w0",
+          "start": 5,
+          "end": 12,
+          "surface": "broadly",
+          "lemma": "broadly",
+          "context": "从更广泛的角度；把某一现象上升到发展模式层面来分析。",
+          "sourceId": "cause3-development-1",
+          "sourceWord": "broadly",
+          "ipa": "/ˈbrɔːdli/",
+          "pos": "adv.",
+          "meaning": "广泛地；总体上",
+          "memory": "b 八条 + road 路：八条 road 一起铺开，范围特别广 → 广泛地；总体上。"
+        },
+        {
+          "id": "b0-w1",
+          "start": 19,
+          "end": 26,
+          "surface": "pattern",
+          "lemma": "pattern",
+          "context": "数据格局；在通用模板中概括图表呈现的整体情况。",
+          "detail": {
+            "ipa": "/ˈpætərn/",
+            "pos": "n.",
+            "common": "模式；规律；图案；分布格局",
+            "context": "数据格局；在通用模板中概括图表呈现的整体情况。"
+          }
+        },
+        {
+          "id": "b0-w2",
+          "start": 27,
+          "end": 35,
+          "surface": "reflects",
+          "lemma": "reflect",
+          "context": "反映、体现；说明图表变化体现出发展评价标准的转变。",
+          "sourceId": "cause3-development-2",
+          "sourceWord": "reflect",
+          "ipa": "/rɪˈflekt/",
+          "pos": "v.",
+          "meaning": "反映；体现；反射",
+          "memory": "re 回 + flect 弯（词根）：光线弯回来是“反射”，信息映回来就是“反映” → 反映；体现；反射。"
+        },
+        {
+          "id": "b0-w3",
+          "start": 38,
+          "end": 43,
+          "surface": "shift",
+          "lemma": "shift",
+          "context": "转变；a shift from ... to ... 表示从一种模式转向另一种模式。",
+          "sourceId": "cause3-development-3",
+          "sourceWord": "shift",
+          "ipa": "/ʃɪft/",
+          "pos": "n./v.",
+          "meaning": "转变；转换；转移",
+          "memory": "Shift 切换键：键盘按一下 Shift，输入状态马上发生变化 → 转变；转换；转移。"
+        },
+        {
+          "id": "b0-w4",
+          "start": 51,
+          "end": 56,
+          "surface": "model",
+          "lemma": "model",
+          "context": "模式；这里指发展模式，而不是模特。",
+          "sourceId": "cause3-development-4",
+          "sourceWord": "model",
+          "ipa": "/ˈmɒdl/",
+          "pos": "n.",
+          "meaning": "模式；模型",
+          "memory": "model 模特；样板：模特就是一个展示“样板”，样板进一步就是一种 model → 模式；模型。"
+        },
+        {
+          "id": "b0-w5",
+          "start": 60,
+          "end": 71,
+          "surface": "development",
+          "lemma": "development",
+          "context": "发展；这里讨论社会或经济发展及其评价标准。",
+          "detail": {
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展；这里讨论社会或经济发展及其评价标准。"
+          }
+        },
+        {
+          "id": "b0-w6",
+          "start": 72,
+          "end": 80,
+          "surface": "measured",
+          "lemma": "measure",
+          "context": "衡量；这里指以经济产出来衡量发展。",
+          "detail": {
+            "ipa": "/ˈmeʒərd/",
+            "pos": "v.",
+            "common": "测量；衡量；评估",
+            "form": "measure 的过去式／过去分词",
+            "context": "衡量；这里指以经济产出来衡量发展。"
+          }
+        },
+        {
+          "id": "b0-w7",
+          "start": 81,
+          "end": 87,
+          "surface": "mainly",
+          "lemma": "mainly",
+          "context": "主要地；说明旧的发展评价更重视经济产出。",
+          "detail": {
+            "ipa": "/ˈmeɪnli/",
+            "pos": "adv.",
+            "common": "主要地；大部分地",
+            "context": "主要地；说明旧的发展评价更重视经济产出。"
+          }
+        },
+        {
+          "id": "b0-w8",
+          "start": 91,
+          "end": 99,
+          "surface": "economic",
+          "lemma": "economic",
+          "context": "经济的；economic output 表示经济产出。",
+          "detail": {
+            "ipa": "/ˌiːkəˈnɑːmɪk/",
+            "pos": "adj.",
+            "common": "经济的；经济上的；有利可图的",
+            "context": "经济的；economic output 表示经济产出。"
+          }
+        },
+        {
+          "id": "b0-w9",
+          "start": 100,
+          "end": 106,
+          "surface": "output",
+          "lemma": "output",
+          "context": "产出；这里指经济活动所产生的成果。",
+          "sourceId": "cause3-development-5",
+          "sourceWord": "output",
+          "ipa": "/ˈaʊtpʊt/",
+          "pos": "n.",
+          "meaning": "产出；输出",
+          "memory": "out 出去 + put 放：把东西 put out、放出去，出来的成果就是 output → 产出；输出。"
+        },
+        {
+          "id": "b0-w10",
+          "start": 114,
+          "end": 123,
+          "surface": "evaluated",
+          "lemma": "evaluate",
+          "context": "评价、评估；这里指评价发展成效。",
+          "sourceId": "cause3-development-6",
+          "sourceWord": "evaluate",
+          "ipa": "/ɪˈvæljueɪt/",
+          "pos": "v.",
+          "meaning": "评估；评价",
+          "memory": "e “出” + valu 价值 + ate：把一个东西的 value 价值“评出来” → 评估；评价。"
+        },
+        {
+          "id": "b0-w11",
+          "start": 124,
+          "end": 136,
+          "surface": "increasingly",
+          "lemma": "increasingly",
+          "context": "越来越；说明评价发展时越来越重视 X。",
+          "detail": {
+            "ipa": "/ɪnˈkriːsɪŋli/",
+            "pos": "adv.",
+            "common": "越来越……；日益",
+            "context": "越来越；说明评价发展时越来越重视 X。"
+          }
+        },
+        {
+          "id": "b0-w12",
+          "start": 137,
+          "end": 148,
+          "surface": "in terms of",
+          "lemma": "in terms of",
+          "context": "在……方面；这里引出评价发展成效所重视的标准 X。",
+          "detail": {
+            "ipa": "/ɪn ˈtɜːmz əv/",
+            "pos": "phr.",
+            "common": "就……而言；在……方面",
+            "context": "在……方面；这里引出评价发展成效所重视的标准 X。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "the benefits it delivers to ordinary people",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "发展模式转变",
+      "items": [
+        {
+          "id": "b1-w0",
+          "start": 4,
+          "end": 12,
+          "surface": "benefits",
+          "lemma": "benefit",
+          "context": "益处、好处；指前文所说的从活动、产品或服务中获得的收获。此处“the benefits it delivers to ordinary people”表示“发展给普通人带来的实际益处”。",
+          "detail": {
+            "ipa": "/ˈbenɪfɪts/",
+            "pos": "n.",
+            "common": "好处；益处；利益",
+            "form": "benefit 的复数形式",
+            "context": "益处、好处；指前文所说的从活动、产品或服务中获得的收获。此处“the benefits it delivers to ordinary people”表示“发展给普通人带来的实际益处”。"
+          }
+        },
+        {
+          "id": "b1-w1",
+          "start": 16,
+          "end": 24,
+          "surface": "delivers",
+          "lemma": "deliver",
+          "context": "带来、提供；这里指发展给普通人带来益处，不是递送货物。此处“the benefits it delivers to ordinary people”表示“发展给普通人带来的实际益处”。",
+          "detail": {
+            "ipa": "/dɪˈlɪvərz/",
+            "pos": "v.",
+            "common": "递送；带来；提供；兑现",
+            "form": "deliver 的第三人称单数形式",
+            "context": "带来、提供；这里指发展给普通人带来益处，不是递送货物。此处“the benefits it delivers to ordinary people”表示“发展给普通人带来的实际益处”。"
+          }
+        },
+        {
+          "id": "b1-w2",
+          "start": 28,
+          "end": 36,
+          "surface": "ordinary",
+          "lemma": "ordinary",
+          "context": "普通的；ordinary people 指普通大众。此处“the benefits it delivers to ordinary people”表示“发展给普通人带来的实际益处”。",
+          "detail": {
+            "ipa": "/ˈɔːrdəneri/",
+            "pos": "adj.",
+            "common": "普通的；平常的；一般的",
+            "context": "普通的；ordinary people 指普通大众。此处“the benefits it delivers to ordinary people”表示“发展给普通人带来的实际益处”。"
+          }
+        },
+        {
+          "id": "b1-w3",
+          "start": 37,
+          "end": 43,
+          "surface": "people",
+          "lemma": "people",
+          "context": "人们；指作出相关选择或获得收入增长益处的人。此处“the benefits it delivers to ordinary people”表示“发展给普通人带来的实际益处”。",
+          "detail": {
+            "ipa": "/ˈpiːpəl/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "context": "人们；指作出相关选择或获得收入增长益处的人。此处“the benefits it delivers to ordinary people”表示“发展给普通人带来的实际益处”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "cultural vitality and public participation",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "发展模式转变",
+      "items": [
+        {
+          "id": "b2-w0",
+          "start": 0,
+          "end": 8,
+          "surface": "cultural",
+          "lemma": "cultural",
+          "context": "文化的。此处“cultural vitality and public participation”表示“文化活力与公众参与”。",
+          "detail": {
+            "ipa": "/ˈkʌltʃərəl/",
+            "pos": "adj.",
+            "common": "文化的；与文化或艺术有关的",
+            "context": "文化的。此处“cultural vitality and public participation”表示“文化活力与公众参与”。"
+          }
+        },
+        {
+          "id": "b2-w1",
+          "start": 9,
+          "end": 17,
+          "surface": "vitality",
+          "lemma": "vitality",
+          "context": "活力；cultural vitality 指文化蓬勃发展的状态。此处“cultural vitality and public participation”表示“文化活力与公众参与”。",
+          "detail": {
+            "ipa": "/vaɪˈtæləti/",
+            "pos": "n.",
+            "common": "活力；生命力；生机",
+            "context": "活力；cultural vitality 指文化蓬勃发展的状态。此处“cultural vitality and public participation”表示“文化活力与公众参与”。"
+          }
+        },
+        {
+          "id": "b2-w2",
+          "start": 22,
+          "end": 28,
+          "surface": "public",
+          "lemma": "public",
+          "context": "公众的。此处“cultural vitality and public participation”表示“文化活力与公众参与”。",
+          "detail": {
+            "ipa": "/ˈpʌblɪk/",
+            "pos": "adj.",
+            "common": "公众的；公共的；公开的",
+            "context": "公众的。此处“cultural vitality and public participation”表示“文化活力与公众参与”。"
+          }
+        },
+        {
+          "id": "b2-w3",
+          "start": 29,
+          "end": 42,
+          "surface": "participation",
+          "lemma": "participation",
+          "context": "参与。此处“cultural vitality and public participation”表示“文化活力与公众参与”。",
+          "detail": {
+            "ipa": "/pɑːrˌtɪsɪˈpeɪʃən/",
+            "pos": "n.",
+            "common": "参与；参加",
+            "context": "参与。此处“cultural vitality and public participation”表示“文化活力与公众参与”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "the benefits of technology for ordinary people",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "发展模式转变",
+      "items": [
+        {
+          "id": "b3-w0",
+          "start": 4,
+          "end": 12,
+          "surface": "benefits",
+          "lemma": "benefit",
+          "context": "益处、好处；指前文所说的从活动、产品或服务中获得的收获。此处“the benefits of technology for ordinary people”表示“科技给普通人带来的益处”。",
+          "detail": {
+            "ipa": "/ˈbenɪfɪts/",
+            "pos": "n.",
+            "common": "好处；益处；利益",
+            "form": "benefit 的复数形式",
+            "context": "益处、好处；指前文所说的从活动、产品或服务中获得的收获。此处“the benefits of technology for ordinary people”表示“科技给普通人带来的益处”。"
+          }
+        },
+        {
+          "id": "b3-w1",
+          "start": 16,
+          "end": 26,
+          "surface": "technology",
+          "lemma": "technology",
+          "context": "技术。此处“the benefits of technology for ordinary people”表示“科技给普通人带来的益处”。",
+          "detail": {
+            "ipa": "/tekˈnɑːlədʒi/",
+            "pos": "n.",
+            "common": "技术；科技；工艺",
+            "context": "技术。此处“the benefits of technology for ordinary people”表示“科技给普通人带来的益处”。"
+          }
+        },
+        {
+          "id": "b3-w2",
+          "start": 31,
+          "end": 39,
+          "surface": "ordinary",
+          "lemma": "ordinary",
+          "context": "普通的；ordinary people 指普通大众。此处“the benefits of technology for ordinary people”表示“科技给普通人带来的益处”。",
+          "detail": {
+            "ipa": "/ˈɔːrdəneri/",
+            "pos": "adj.",
+            "common": "普通的；平常的；一般的",
+            "context": "普通的；ordinary people 指普通大众。此处“the benefits of technology for ordinary people”表示“科技给普通人带来的益处”。"
+          }
+        },
+        {
+          "id": "b3-w3",
+          "start": 40,
+          "end": 46,
+          "surface": "people",
+          "lemma": "people",
+          "context": "人们；指作出相关选择或获得收入增长益处的人。此处“the benefits of technology for ordinary people”表示“科技给普通人带来的益处”。",
+          "detail": {
+            "ipa": "/ˈpiːpəl/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "context": "人们；指作出相关选择或获得收入增长益处的人。此处“the benefits of technology for ordinary people”表示“科技给普通人带来的益处”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "quality of life",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "发展模式转变",
+      "items": [
+        {
+          "id": "b4-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "quality",
+          "lemma": "quality",
+          "context": "质量、品质；用于生活质量或消费品质。此处“quality of life”表示“生活质量”。",
+          "detail": {
+            "ipa": "/ˈkwɑːləti/",
+            "pos": "n.",
+            "common": "质量；品质；素质；特性",
+            "context": "质量、品质；用于生活质量或消费品质。此处“quality of life”表示“生活质量”。"
+          }
+        },
+        {
+          "id": "b4-w1",
+          "start": 11,
+          "end": 15,
+          "surface": "life",
+          "lemma": "life",
+          "context": "生活；也可在 life stage 中指人生阶段。此处“quality of life”表示“生活质量”。",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生命；生活；人生",
+            "context": "生活；也可在 life stage 中指人生阶段。此处“quality of life”表示“生活质量”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "balanced development and equal access to opportunities",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "发展模式转变",
+      "items": [
+        {
+          "id": "b5-w0",
+          "start": 0,
+          "end": 8,
+          "surface": "balanced",
+          "lemma": "balanced",
+          "context": "均衡的。此处“balanced development and equal access to opportunities”表示“均衡发展与平等获得机会”。",
+          "detail": {
+            "ipa": "/ˈbælənst/",
+            "pos": "adj.",
+            "common": "均衡的；平衡的；兼顾各方面的",
+            "context": "均衡的。此处“balanced development and equal access to opportunities”表示“均衡发展与平等获得机会”。"
+          }
+        },
+        {
+          "id": "b5-w1",
+          "start": 9,
+          "end": 20,
+          "surface": "development",
+          "lemma": "development",
+          "context": "发展；这里讨论社会或经济发展及其评价标准。此处“balanced development and equal access to opportunities”表示“均衡发展与平等获得机会”。",
+          "detail": {
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展；这里讨论社会或经济发展及其评价标准。此处“balanced development and equal access to opportunities”表示“均衡发展与平等获得机会”。"
+          }
+        },
+        {
+          "id": "b5-w2",
+          "start": 25,
+          "end": 30,
+          "surface": "equal",
+          "lemma": "equal",
+          "context": "平等的；equal access to opportunities 指平等获得机会。此处“balanced development and equal access to opportunities”表示“均衡发展与平等获得机会”。",
+          "detail": {
+            "ipa": "/ˈiːkwəl/",
+            "pos": "adj.",
+            "common": "相等的；平等的；同等的",
+            "context": "平等的；equal access to opportunities 指平等获得机会。此处“balanced development and equal access to opportunities”表示“均衡发展与平等获得机会”。"
+          }
+        },
+        {
+          "id": "b5-w3",
+          "start": 31,
+          "end": 37,
+          "surface": "access",
+          "lemma": "access",
+          "context": "获取或使用的机会；gain access to X 指有机会获得 X。此处“balanced development and equal access to opportunities”表示“均衡发展与平等获得机会”。",
+          "detail": {
+            "ipa": "/ˈækses/",
+            "pos": "n.",
+            "common": "使用权；获取机会；接触或进入的途径",
+            "context": "获取或使用的机会；gain access to X 指有机会获得 X。此处“balanced development and equal access to opportunities”表示“均衡发展与平等获得机会”。"
+          }
+        },
+        {
+          "id": "b5-w4",
+          "start": 41,
+          "end": 54,
+          "surface": "opportunities",
+          "lemma": "opportunity",
+          "context": "机会。此处“balanced development and equal access to opportunities”表示“均衡发展与平等获得机会”。",
+          "detail": {
+            "ipa": "/ˌɑːpərˈtuːnətiz/",
+            "pos": "n.",
+            "common": "机会；时机",
+            "form": "opportunity 的复数形式",
+            "context": "机会。此处“balanced development and equal access to opportunities”表示“均衡发展与平等获得机会”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "access to essential services and opportunities",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "发展模式转变",
+      "items": [
+        {
+          "id": "b6-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "access",
+          "lemma": "access",
+          "context": "获取或使用的机会；gain access to X 指有机会获得 X。此处“access to essential services and opportunities”表示“获得基本服务和机会”。",
+          "detail": {
+            "ipa": "/ˈækses/",
+            "pos": "n.",
+            "common": "使用权；获取机会；接触或进入的途径",
+            "context": "获取或使用的机会；gain access to X 指有机会获得 X。此处“access to essential services and opportunities”表示“获得基本服务和机会”。"
+          }
+        },
+        {
+          "id": "b6-w1",
+          "start": 10,
+          "end": 19,
+          "surface": "essential",
+          "lemma": "essential",
+          "context": "基本且必要的；修饰服务，指人们生活必需的基本服务。此处“access to essential services and opportunities”表示“获得基本服务和机会”。",
+          "detail": {
+            "ipa": "/ɪˈsenʃəl/",
+            "pos": "adj.",
+            "common": "必要的；必不可少的；基本的",
+            "context": "基本且必要的；修饰服务，指人们生活必需的基本服务。此处“access to essential services and opportunities”表示“获得基本服务和机会”。"
+          }
+        },
+        {
+          "id": "b6-w2",
+          "start": 20,
+          "end": 28,
+          "surface": "services",
+          "lemma": "service",
+          "context": "服务。此处“access to essential services and opportunities”表示“获得基本服务和机会”。",
+          "detail": {
+            "ipa": "/ˈsɜːrvɪsɪz/",
+            "pos": "n.",
+            "common": "服务；服务业；公共事业",
+            "form": "service 的复数形式",
+            "context": "服务。此处“access to essential services and opportunities”表示“获得基本服务和机会”。"
+          }
+        },
+        {
+          "id": "b6-w3",
+          "start": 33,
+          "end": 46,
+          "surface": "opportunities",
+          "lemma": "opportunity",
+          "context": "机会。此处“access to essential services and opportunities”表示“获得基本服务和机会”。",
+          "detail": {
+            "ipa": "/ˌɑːpərˈtuːnətiz/",
+            "pos": "n.",
+            "common": "机会；时机",
+            "form": "opportunity 的复数形式",
+            "context": "机会。此处“access to essential services and opportunities”表示“获得基本服务和机会”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "health and well-being",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "发展模式转变",
+      "items": [
+        {
+          "id": "b7-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "health",
+          "lemma": "health",
+          "context": "健康。此处“health and well-being”表示“健康和福祉”。",
+          "detail": {
+            "ipa": "/helθ/",
+            "pos": "n.",
+            "common": "健康；健康状况；健全状态",
+            "context": "健康。此处“health and well-being”表示“健康和福祉”。"
+          }
+        },
+        {
+          "id": "b7-w1",
+          "start": 11,
+          "end": 21,
+          "surface": "well-being",
+          "lemma": "well-being",
+          "context": "身心健康。此处“health and well-being”表示“健康和福祉”。",
+          "detail": {
+            "ipa": "/ˌwelˈbiːɪŋ/",
+            "pos": "n.",
+            "common": "身心健康；幸福；安康",
+            "context": "身心健康。此处“health and well-being”表示“健康和福祉”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "quality of consumption and consumer experience",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "发展模式转变",
+      "items": [
+        {
+          "id": "b8-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "quality",
+          "lemma": "quality",
+          "context": "质量、品质；用于生活质量或消费品质。此处“quality of consumption and consumer experience”表示“消费品质与消费体验”。",
+          "detail": {
+            "ipa": "/ˈkwɑːləti/",
+            "pos": "n.",
+            "common": "质量；品质；素质；特性",
+            "context": "质量、品质；用于生活质量或消费品质。此处“quality of consumption and consumer experience”表示“消费品质与消费体验”。"
+          }
+        },
+        {
+          "id": "b8-w1",
+          "start": 11,
+          "end": 22,
+          "surface": "consumption",
+          "lemma": "consumption",
+          "context": "消费。此处“quality of consumption and consumer experience”表示“消费品质与消费体验”。",
+          "detail": {
+            "ipa": "/kənˈsʌmpʃən/",
+            "pos": "n.",
+            "common": "消费；消费量；消耗",
+            "context": "消费。此处“quality of consumption and consumer experience”表示“消费品质与消费体验”。"
+          }
+        },
+        {
+          "id": "b8-w2",
+          "start": 27,
+          "end": 35,
+          "surface": "consumer",
+          "lemma": "consumer",
+          "context": "消费者。此处“quality of consumption and consumer experience”表示“消费品质与消费体验”。",
+          "detail": {
+            "ipa": "/kənˈsuːmər/",
+            "pos": "n.",
+            "common": "消费者；用户；使用者",
+            "context": "消费者。此处“quality of consumption and consumer experience”表示“消费品质与消费体验”。"
+          }
+        },
+        {
+          "id": "b8-w3",
+          "start": 36,
+          "end": 46,
+          "surface": "experience",
+          "lemma": "experience",
+          "context": "经验。此处“quality of consumption and consumer experience”表示“消费品质与消费体验”。",
+          "detail": {
+            "ipa": "/ɪkˈspɪriəns/",
+            "pos": "n.",
+            "common": "经验；经历；体验",
+            "context": "经验。此处“quality of consumption and consumer experience”表示“消费品质与消费体验”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": " broadly  adv. 广泛地；总体上",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b9-w0",
+          "start": 1,
+          "end": 8,
+          "surface": "broadly",
+          "lemma": "broadly",
+          "context": "广泛地；总体上。",
+          "sourceId": "cause3-development-1",
+          "sourceWord": "broadly",
+          "ipa": "/ˈbrɔːdli/",
+          "pos": "adv.",
+          "meaning": "广泛地；总体上",
+          "memory": "b 八条 + road 路：八条 road 一起铺开，范围特别广 → 广泛地；总体上。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": " reflect  v. 反映；体现；反射",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b10-w0",
+          "start": 1,
+          "end": 8,
+          "surface": "reflect",
+          "lemma": "reflect",
+          "context": "反映；体现；反射。",
+          "sourceId": "cause3-development-2",
+          "sourceWord": "reflect",
+          "ipa": "/rɪˈflekt/",
+          "pos": "v.",
+          "meaning": "反映；体现；反射",
+          "memory": "re 回 + flect 弯（词根）：光线弯回来是“反射”，信息映回来就是“反映” → 反映；体现；反射。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": " shift  n./v. 转变；转换；转移",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b11-w0",
+          "start": 1,
+          "end": 6,
+          "surface": "shift",
+          "lemma": "shift",
+          "context": "转变；转换；转移。",
+          "sourceId": "cause3-development-3",
+          "sourceWord": "shift",
+          "ipa": "/ʃɪft/",
+          "pos": "n./v.",
+          "meaning": "转变；转换；转移",
+          "memory": "Shift 切换键：键盘按一下 Shift，输入状态马上发生变化 → 转变；转换；转移。"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": " model  n. 模式；模型",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b12-w0",
+          "start": 1,
+          "end": 6,
+          "surface": "model",
+          "lemma": "model",
+          "context": "模式；模型。",
+          "sourceId": "cause3-development-4",
+          "sourceWord": "model",
+          "ipa": "/ˈmɒdl/",
+          "pos": "n.",
+          "meaning": "模式；模型",
+          "memory": "model 模特；样板：模特就是一个展示“样板”，样板进一步就是一种 model → 模式；模型。"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": " output  n. 产出；输出",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b13-w0",
+          "start": 1,
+          "end": 7,
+          "surface": "output",
+          "lemma": "output",
+          "context": "产出；输出。",
+          "sourceId": "cause3-development-5",
+          "sourceWord": "output",
+          "ipa": "/ˈaʊtpʊt/",
+          "pos": "n.",
+          "meaning": "产出；输出",
+          "memory": "out 出去 + put 放：把东西 put out、放出去，出来的成果就是 output → 产出；输出。"
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": " evaluate  v. 评估；评价",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b14-w0",
+          "start": 1,
+          "end": 9,
+          "surface": "evaluate",
+          "lemma": "evaluate",
+          "context": "评估；评价。",
+          "sourceId": "cause3-development-6",
+          "sourceWord": "evaluate",
+          "ipa": "/ɪˈvæljueɪt/",
+          "pos": "v.",
+          "meaning": "评估；评价",
+          "memory": "e “出” + valu 价值 + ate：把一个东西的 value 价值“评出来” → 评估；评价。"
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": " in terms of  phr. 就……而言；在……方面",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b15-w0",
+          "start": 1,
+          "end": 12,
+          "surface": "in terms of",
+          "lemma": "in terms of",
+          "context": "就……而言；在……方面。",
+          "detail": {
+            "ipa": "/ɪn ˈtɜːmz əv/",
+            "pos": "phr.",
+            "common": "就……而言；在……方面",
+            "context": "就……而言；在……方面。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": " immediate  adj. 立即的；眼前的；直接的",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b16-w0",
+          "start": 1,
+          "end": 10,
+          "surface": "immediate",
+          "lemma": "immediate",
+          "context": "立即的；眼前的；直接的。",
+          "sourceId": "cause3-development-8",
+          "sourceWord": "immediate",
+          "ipa": "/ɪˈmiːdiət/",
+          "pos": "adj.",
+          "meaning": "立即的；眼前的；直接的",
+          "memory": "medi 中间：中间没有任何间隔，直接就到 → 立即的；眼前的；直接的。"
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": " material  adj. 物质的；实质的 n.材料",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b17-w0",
+          "start": 1,
+          "end": 9,
+          "surface": "material",
+          "lemma": "material",
+          "context": "物质的；实质的 n.材料。",
+          "detail": {
+            "ipa": "/məˈtɪəriəl/",
+            "pos": "adj.",
+            "common": "物质的；实质的 n.材料",
+            "context": "物质的；实质的 n.材料。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": " outcome  n. 结果；成果",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b18-w0",
+          "start": 1,
+          "end": 8,
+          "surface": "outcome",
+          "lemma": "outcome",
+          "context": "结果；成果。",
+          "sourceId": "cause3-development-10",
+          "sourceWord": "outcome",
+          "ipa": "/ˈaʊtkʌm/",
+          "pos": "n.",
+          "meaning": "结果；成果",
+          "memory": "out 出来 + come 来 → outcome 结果：一件事情最后“出来”的东西，就是结果 → 结果；成果。"
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "text": " emphasis  n. 强调；重视；重点",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b19-w0",
+          "start": 1,
+          "end": 9,
+          "surface": "emphasis",
+          "lemma": "emphasis",
+          "context": "强调；重视；重点。",
+          "sourceId": "cause3-development-11",
+          "sourceWord": "emphasis",
+          "ipa": "/ˈemfəsɪs/",
+          "pos": "n.",
+          "meaning": "强调；重视；重点",
+          "memory": "em + pha + sis ≈“俺发誓”：“俺发誓，这一点最重要！”自然就是在强调它 → 强调；重视；重点。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "word": "broadly",
+      "ipa": "/ˈbrɔːdli/",
+      "pos": "adv.",
+      "meaning": "广泛地；总体上",
+      "memory": "b 八条 + road 路：八条 road 一起铺开，范围特别广 → 广泛地；总体上。",
+      "sourceIndex": 655,
+      "id": "cause3-development-1",
+      "category": "development",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/development/",
+      "cardIndex": 0
+    },
+    {
+      "word": "reflect",
+      "ipa": "/rɪˈflekt/",
+      "pos": "v.",
+      "meaning": "反映；体现；反射",
+      "memory": "re 回 + flect 弯（词根）：光线弯回来是“反射”，信息映回来就是“反映” → 反映；体现；反射。",
+      "sourceIndex": 657,
+      "id": "cause3-development-2",
+      "category": "development",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/development/",
+      "cardIndex": 1
+    },
+    {
+      "word": "shift",
+      "ipa": "/ʃɪft/",
+      "pos": "n./v.",
+      "meaning": "转变；转换；转移",
+      "memory": "Shift 切换键：键盘按一下 Shift，输入状态马上发生变化 → 转变；转换；转移。",
+      "sourceIndex": 659,
+      "id": "cause3-development-3",
+      "category": "development",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/development/",
+      "cardIndex": 2
+    },
+    {
+      "word": "model",
+      "ipa": "/ˈmɒdl/",
+      "pos": "n.",
+      "meaning": "模式；模型",
+      "memory": "model 模特；样板：模特就是一个展示“样板”，样板进一步就是一种 model → 模式；模型。",
+      "sourceIndex": 661,
+      "id": "cause3-development-4",
+      "category": "development",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/development/",
+      "cardIndex": 3
+    },
+    {
+      "word": "output",
+      "ipa": "/ˈaʊtpʊt/",
+      "pos": "n.",
+      "meaning": "产出；输出",
+      "memory": "out 出去 + put 放：把东西 put out、放出去，出来的成果就是 output → 产出；输出。",
+      "sourceIndex": 663,
+      "id": "cause3-development-5",
+      "category": "development",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/development/",
+      "cardIndex": 4
+    },
+    {
+      "word": "evaluate",
+      "ipa": "/ɪˈvæljueɪt/",
+      "pos": "v.",
+      "meaning": "评估；评价",
+      "memory": "e “出” + valu 价值 + ate：把一个东西的 value 价值“评出来” → 评估；评价。",
+      "sourceIndex": 665,
+      "id": "cause3-development-6",
+      "category": "development",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/development/",
+      "cardIndex": 5
+    },
+    {
+      "word": "immediate",
+      "ipa": "/ɪˈmiːdiət/",
+      "pos": "adj.",
+      "meaning": "立即的；眼前的；直接的",
+      "memory": "medi 中间：中间没有任何间隔，直接就到 → 立即的；眼前的；直接的。",
+      "sourceIndex": 668,
+      "id": "cause3-development-8",
+      "category": "development",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/development/",
+      "cardIndex": 7
+    },
+    {
+      "word": "outcome",
+      "ipa": "/ˈaʊtkʌm/",
+      "pos": "n.",
+      "meaning": "结果；成果",
+      "memory": "out 出来 + come 来 → outcome 结果：一件事情最后“出来”的东西，就是结果 → 结果；成果。",
+      "sourceIndex": 671,
+      "id": "cause3-development-10",
+      "category": "development",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/development/",
+      "cardIndex": 9
+    },
+    {
+      "word": "emphasis",
+      "ipa": "/ˈemfəsɪs/",
+      "pos": "n.",
+      "meaning": "强调；重视；重点",
+      "memory": "em + pha + sis ≈“俺发誓”：“俺发誓，这一点最重要！”自然就是在强调它 → 强调；重视；重点。",
+      "sourceIndex": 673,
+      "id": "cause3-development-11",
+      "category": "development",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/development/",
+      "cardIndex": 10
+    }
+  ],
+  "detailVersion": "20260917-cause3-1"
+}

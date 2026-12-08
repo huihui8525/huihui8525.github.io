@@ -1,0 +1,1380 @@
+{
+  "version": "20260911-small-warm1",
+  "route": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/inquiry/",
+  "sources": [],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "First and foremost, I would like to know…问意见：what you think about X问事物：more about X, especially A and B",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 10,
+          "end": 18,
+          "surface": "foremost",
+          "lemma": "foremost",
+          "id": "w0-10",
+          "detail": {
+            "ipa": "/ˈfɔːrmoʊst/",
+            "pos": "adv.",
+            "common": "首先；最重要地",
+            "context": "最重要地；first and foremost 用于引出第一个重点。本处 First and foremost 表示“首先，最重要的是”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 28,
+          "end": 32,
+          "surface": "like",
+          "lemma": "like",
+          "id": "w0-28",
+          "detail": {
+            "ipa": "/laɪk/",
+            "pos": "v.",
+            "common": "喜欢",
+            "context": "喜欢。本处 would like to know 表示“想要了解”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 36,
+          "end": 40,
+          "surface": "know",
+          "lemma": "know",
+          "id": "w0-36",
+          "detail": {
+            "ipa": "/noʊ/",
+            "pos": "v.",
+            "common": "知道；了解",
+            "context": "知道。本处 would like to know 表示“想要了解”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 54,
+          "end": 59,
+          "surface": "think",
+          "lemma": "think",
+          "id": "w0-54",
+          "detail": {
+            "ipa": "/θɪŋk/",
+            "pos": "v.",
+            "common": "认为；思考；觉得",
+            "context": "认为。此处用于“you think about X”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 85,
+          "end": 95,
+          "surface": "especially",
+          "lemma": "especially",
+          "id": "w0-85",
+          "detail": {
+            "ipa": "/ɪˈspeʃəli/",
+            "pos": "adv.",
+            "common": "尤其；特别是",
+            "context": "尤其。此处用于“X, especially A and”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "In addition, could you tell me…what X is / when X will begin / where X will be held / why X is important / how I can take part in it?",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 11,
+          "surface": "addition",
+          "lemma": "addition",
+          "id": "w1-3",
+          "detail": {
+            "ipa": "/əˈdɪʃən/",
+            "pos": "n.",
+            "common": "增加；添加物",
+            "context": "在 in addition 中表示“此外”，衔接补充信息。本处 In addition 表示“此外，用于补充另一点”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 23,
+          "end": 27,
+          "surface": "tell",
+          "lemma": "tell",
+          "id": "w1-23",
+          "detail": {
+            "ipa": "/tel/",
+            "pos": "v.",
+            "common": "告诉；讲述；辨别",
+            "context": "告诉。此处用于“you tell me…what”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 55,
+          "end": 60,
+          "surface": "begin",
+          "lemma": "begin",
+          "id": "w1-55",
+          "detail": {
+            "ipa": "/bɪˈɡɪn/",
+            "pos": "v.",
+            "common": "开始；着手",
+            "context": "开始。此处用于“will begin / where X”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 79,
+          "end": 83,
+          "surface": "held",
+          "lemma": "hold",
+          "id": "w1-79",
+          "detail": {
+            "ipa": "/held/",
+            "pos": "v.",
+            "common": "举行；举办；拿着",
+            "context": "举行。此处用于“be held / why X”这一表达。",
+            "form": "hold 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 95,
+          "end": 104,
+          "surface": "important",
+          "lemma": "important",
+          "id": "w1-95",
+          "detail": {
+            "ipa": "/ɪmˈpɔːrtənt/",
+            "pos": "adj.",
+            "common": "重要的；有重大影响的",
+            "context": "重要的。此处用于“is important / how I”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 117,
+          "end": 121,
+          "surface": "take",
+          "lemma": "take",
+          "id": "w1-117",
+          "detail": {
+            "ipa": "/teɪk/",
+            "pos": "v.",
+            "common": "拿；采取；进行；花费",
+            "context": "拿。本处 take part in it 表示“参与其中”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 122,
+          "end": 126,
+          "surface": "part",
+          "lemma": "part",
+          "id": "w1-122",
+          "detail": {
+            "ipa": "/pɑːrt/",
+            "pos": "n.",
+            "common": "部分；角色；参与",
+            "context": "部分。本处 take part in it 表示“参与其中”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Another aspect I am concerned about is X.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 8,
+          "end": 14,
+          "surface": "aspect",
+          "lemma": "aspect",
+          "id": "w2-8",
+          "detail": {
+            "ipa": "/ˈæspekt/",
+            "pos": "n.",
+            "common": "方面；层面",
+            "context": "方面。本处 Another aspect I am concerned about 表示“我关心的另一个方面”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 20,
+          "end": 29,
+          "surface": "concerned",
+          "lemma": "concerned",
+          "id": "w2-20",
+          "detail": {
+            "ipa": "/kənˈsɜːrnd/",
+            "pos": "adj.",
+            "common": "关心的；关注的；担忧的",
+            "context": "关心的；be concerned about 用来提出还想了解的方面。本处 Another aspect I am concerned about 表示“我关心的另一个方面”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "语序：what / when / where / why / how 后必须使用陈述语序。",
+      "kind": "sentence",
+      "items": []
+    },
+    {
+      "index": 4,
+      "text": "Suppose your friend Jack has shared with you a video of his family’s travel in China. Write an email to tell him",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "Suppose",
+          "lemma": "suppose",
+          "id": "w4-0",
+          "detail": {
+            "ipa": "/səˈpoʊz/",
+            "pos": "v.",
+            "common": "假设；认为；推想",
+            "context": "假设；引出需要根据其写作的情境。此处用于“Suppose your friend”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 13,
+          "end": 19,
+          "surface": "friend",
+          "lemma": "friend",
+          "id": "w4-13",
+          "detail": {
+            "ipa": "/frend/",
+            "pos": "n.",
+            "common": "朋友；友人",
+            "context": "朋友。此处用于“your friend Jack has”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "surface": "shared",
+          "lemma": "share",
+          "id": "w4-29",
+          "detail": {
+            "ipa": "/ʃerd/",
+            "pos": "v.",
+            "common": "分享；共同使用",
+            "context": "分享。此处用于“has shared with you”这一表达。",
+            "form": "share 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 47,
+          "end": 52,
+          "surface": "video",
+          "lemma": "video",
+          "id": "w4-47",
+          "detail": {
+            "ipa": "/ˈvɪdioʊ/",
+            "pos": "n.",
+            "common": "视频；录像",
+            "context": "视频。此处用于“a video of his”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 60,
+          "end": 68,
+          "surface": "family’s",
+          "lemma": "family",
+          "id": "w4-60",
+          "detail": {
+            "ipa": "/ˈfæməliz/",
+            "pos": "n.",
+            "common": "家庭；家人；家族",
+            "context": "家庭。此处用于“his family’s travel in”这一表达。",
+            "form": "所有格形式，表示所属关系"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 69,
+          "end": 75,
+          "surface": "travel",
+          "lemma": "travel",
+          "id": "w4-69",
+          "detail": {
+            "ipa": "/ˈtrævəl/",
+            "pos": "n.",
+            "common": "旅行；出行；旅游",
+            "context": "旅行；此处指对方一家在中国旅行的经历。此处用于“family’s travel in China”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 79,
+          "end": 84,
+          "surface": "China",
+          "lemma": "china",
+          "id": "w4-79",
+          "detail": {
+            "ipa": "/ˈtʃaɪnə/",
+            "pos": "n.",
+            "common": "中国；瓷器",
+            "context": "中国。此处用于“in China. Write an”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 86,
+          "end": 91,
+          "surface": "Write",
+          "lemma": "write",
+          "id": "w4-86",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。本处 Write an email 表示“写一封电子邮件”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 95,
+          "end": 100,
+          "surface": "email",
+          "lemma": "email",
+          "id": "w4-95",
+          "detail": {
+            "ipa": "/ˈiːmeɪl/",
+            "pos": "n.",
+            "common": "电子邮件",
+            "context": "电子邮件。本处 Write an email 表示“写一封电子邮件”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 104,
+          "end": 108,
+          "surface": "tell",
+          "lemma": "tell",
+          "id": "w4-104",
+          "detail": {
+            "ipa": "/tel/",
+            "pos": "v.",
+            "common": "告诉；讲述；辨别",
+            "context": "告诉。此处用于“to tell him”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "1) how you feel about the video, and",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 11,
+          "end": 15,
+          "surface": "feel",
+          "lemma": "feel",
+          "id": "w5-11",
+          "detail": {
+            "ipa": "/fiːl/",
+            "pos": "v.",
+            "common": "感到；觉得；触摸",
+            "context": "感到；题目要求表达观看视频后的感受。此处用于“you feel about the”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 26,
+          "end": 31,
+          "surface": "video",
+          "lemma": "video",
+          "id": "w5-26",
+          "detail": {
+            "ipa": "/ˈvɪdioʊ/",
+            "pos": "n.",
+            "common": "视频；录像",
+            "context": "视频。此处用于“the video, and”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "2) your wish to learn more about their travel.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 8,
+          "end": 12,
+          "surface": "wish",
+          "lemma": "wish",
+          "id": "w6-8",
+          "detail": {
+            "ipa": "/wɪʃ/",
+            "pos": "n.",
+            "common": "愿望；希望；祝愿",
+            "context": "愿望。此处用于“your wish to learn”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 16,
+          "end": 21,
+          "surface": "learn",
+          "lemma": "learn",
+          "id": "w6-16",
+          "detail": {
+            "ipa": "/lɜːrn/",
+            "pos": "v.",
+            "common": "学习；学会",
+            "context": "学习。此处用于“to learn more about”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 39,
+          "end": 45,
+          "surface": "travel",
+          "lemma": "travel",
+          "id": "w6-39",
+          "detail": {
+            "ipa": "/ˈtrævəl/",
+            "pos": "n.",
+            "common": "旅行；出行；旅游",
+            "context": "旅行；此处指对方一家在中国旅行的经历。此处用于“their travel”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "First and foremost, I would like to know more about your travel, especially the places and activities.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 10,
+          "end": 18,
+          "surface": "foremost",
+          "lemma": "foremost",
+          "id": "w7-10",
+          "detail": {
+            "ipa": "/ˈfɔːrmoʊst/",
+            "pos": "adv.",
+            "common": "首先；最重要地",
+            "context": "最重要地；first and foremost 用于引出第一个重点。本处 First and foremost 表示“首先，最重要的是”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 28,
+          "end": 32,
+          "surface": "like",
+          "lemma": "like",
+          "id": "w7-28",
+          "detail": {
+            "ipa": "/laɪk/",
+            "pos": "v.",
+            "common": "喜欢",
+            "context": "喜欢。本处 would like to know 表示“想要了解”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 36,
+          "end": 40,
+          "surface": "know",
+          "lemma": "know",
+          "id": "w7-36",
+          "detail": {
+            "ipa": "/noʊ/",
+            "pos": "v.",
+            "common": "知道；了解",
+            "context": "知道。本处 would like to know 表示“想要了解”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 57,
+          "end": 63,
+          "surface": "travel",
+          "lemma": "travel",
+          "id": "w7-57",
+          "detail": {
+            "ipa": "/ˈtrævəl/",
+            "pos": "n.",
+            "common": "旅行；出行；旅游",
+            "context": "旅行；此处指对方一家在中国旅行的经历。本处 more about your travel 表示“更多关于你旅行的情况”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 65,
+          "end": 75,
+          "surface": "especially",
+          "lemma": "especially",
+          "id": "w7-65",
+          "detail": {
+            "ipa": "/ɪˈspeʃəli/",
+            "pos": "adv.",
+            "common": "尤其；特别是",
+            "context": "尤其。此处用于“travel, especially the places”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 80,
+          "end": 86,
+          "surface": "places",
+          "lemma": "place",
+          "id": "w7-80",
+          "detail": {
+            "ipa": "/pleɪsɪz/",
+            "pos": "n.",
+            "common": "地点；场所；地方",
+            "context": "地点。本处 the places and activities 表示“去过的地点及参与的活动”。",
+            "form": "place 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 91,
+          "end": 101,
+          "surface": "activities",
+          "lemma": "activity",
+          "id": "w7-91",
+          "detail": {
+            "ipa": "/ækˈtɪvətiz/",
+            "pos": "n.",
+            "common": "活动；行动；活跃状态",
+            "context": "活动。本处 the places and activities 表示“去过的地点及参与的活动”。",
+            "form": "activity 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "In addition, could you tell me where you went and what you enjoyed most?",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 11,
+          "surface": "addition",
+          "lemma": "addition",
+          "id": "w8-3",
+          "detail": {
+            "ipa": "/əˈdɪʃən/",
+            "pos": "n.",
+            "common": "增加；添加物",
+            "context": "在 in addition 中表示“此外”，衔接补充信息。本处 In addition 表示“此外，用于补充另一点”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 23,
+          "end": 27,
+          "surface": "tell",
+          "lemma": "tell",
+          "id": "w8-23",
+          "detail": {
+            "ipa": "/tel/",
+            "pos": "v.",
+            "common": "告诉；讲述；辨别",
+            "context": "告诉。此处用于“you tell me where”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 41,
+          "end": 45,
+          "surface": "went",
+          "lemma": "go",
+          "id": "w8-41",
+          "detail": {
+            "ipa": "/went/",
+            "pos": "v.",
+            "common": "去；前往；进行；进展",
+            "context": "去。本处 where you went and what you enjoyed most 表示“你去了哪里，以及你最喜欢什么”。",
+            "form": "go 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 59,
+          "end": 66,
+          "surface": "enjoyed",
+          "lemma": "enjoy",
+          "id": "w8-59",
+          "detail": {
+            "ipa": "/ɪnˈdʒɔɪd/",
+            "pos": "v.",
+            "common": "享受；喜欢；享有",
+            "context": "享受。本处 where you went and what you enjoyed most 表示“你去了哪里，以及你最喜欢什么”。",
+            "form": "enjoy 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "Another aspect I am concerned about is your interesting experience.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 8,
+          "end": 14,
+          "surface": "aspect",
+          "lemma": "aspect",
+          "id": "w9-8",
+          "detail": {
+            "ipa": "/ˈæspekt/",
+            "pos": "n.",
+            "common": "方面；层面",
+            "context": "方面。本处 Another aspect I am concerned about 表示“我关心的另一个方面”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 20,
+          "end": 29,
+          "surface": "concerned",
+          "lemma": "concerned",
+          "id": "w9-20",
+          "detail": {
+            "ipa": "/kənˈsɜːrnd/",
+            "pos": "adj.",
+            "common": "关心的；关注的；担忧的",
+            "context": "关心的；be concerned about 用来提出还想了解的方面。本处 Another aspect I am concerned about 表示“我关心的另一个方面”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 44,
+          "end": 55,
+          "surface": "interesting",
+          "lemma": "interesting",
+          "id": "w9-44",
+          "detail": {
+            "ipa": "/ˈɪntrəstɪŋ/",
+            "pos": "adj.",
+            "common": "有趣的；引人入胜的",
+            "context": "有趣的。本处 your interesting experience 表示“你有趣的经历”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 56,
+          "end": 66,
+          "surface": "experience",
+          "lemma": "experience",
+          "id": "w9-56",
+          "detail": {
+            "ipa": "/ɪkˈspɪriəns/",
+            "pos": "n.",
+            "common": "经历；经验；体验",
+            "context": "经历。本处 your interesting experience 表示“你有趣的经历”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "Dear Jack,",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "Dear",
+          "lemma": "dear",
+          "id": "w10-0",
+          "detail": {
+            "ipa": "/dɪr/",
+            "pos": "adj.",
+            "common": "亲爱的；珍贵的",
+            "context": "亲爱的、尊敬的；用于信件开头的礼貌称呼。此处用于“Dear Jack”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "I am very glad to receive your video, and I am writing this email to tell you about my feelings.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 5,
+          "end": 9,
+          "surface": "very",
+          "lemma": "very",
+          "id": "w11-5",
+          "detail": {
+            "ipa": "/ˈveri/",
+            "pos": "adv.",
+            "common": "非常；很",
+            "context": "非常。此处用于“am very glad to”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "glad",
+          "lemma": "glad",
+          "id": "w11-10",
+          "detail": {
+            "ipa": "/ɡlæd/",
+            "pos": "adj.",
+            "common": "高兴的；乐意的",
+            "context": "高兴的。此处用于“very glad to receive”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "surface": "receive",
+          "lemma": "receive",
+          "id": "w11-18",
+          "detail": {
+            "ipa": "/rɪˈsiːv/",
+            "pos": "v.",
+            "common": "收到；接收",
+            "context": "收到；指收到对方来信、邮件、视频或其他材料。本处 receive your video 表示“收到你的视频”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 31,
+          "end": 36,
+          "surface": "video",
+          "lemma": "video",
+          "id": "w11-31",
+          "detail": {
+            "ipa": "/ˈvɪdioʊ/",
+            "pos": "n.",
+            "common": "视频；录像",
+            "context": "视频。本处 receive your video 表示“收到你的视频”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 47,
+          "end": 54,
+          "surface": "writing",
+          "lemma": "write",
+          "id": "w11-47",
+          "detail": {
+            "ipa": "/ˈraɪtɪŋ/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。本处 am writing this email 表示“写这封电子邮件，接下来说明写信目的”。",
+            "form": "write 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 60,
+          "end": 65,
+          "surface": "email",
+          "lemma": "email",
+          "id": "w11-60",
+          "detail": {
+            "ipa": "/ˈiːmeɪl/",
+            "pos": "n.",
+            "common": "电子邮件",
+            "context": "电子邮件。本处 am writing this email 表示“写这封电子邮件，接下来说明写信目的”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 69,
+          "end": 73,
+          "surface": "tell",
+          "lemma": "tell",
+          "id": "w11-69",
+          "detail": {
+            "ipa": "/tel/",
+            "pos": "v.",
+            "common": "告诉；讲述；辨别",
+            "context": "告诉。此处用于“to tell you about”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 87,
+          "end": 95,
+          "surface": "feelings",
+          "lemma": "feeling",
+          "id": "w11-87",
+          "detail": {
+            "ipa": "/ˈfiːlɪŋz/",
+            "pos": "n.",
+            "common": "感受；感情；感觉",
+            "context": "感受。本处 my feelings 表示“我的感受”。",
+            "form": "feeling 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "I found the video both vivid and impressive, and it has left a lasting impression on me. As for your travel, I would like to know more about it, especially the places and activities. In addition, could you tell me where you went and what you enjoyed most? Another aspect I am concerned about is your interesting experience.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 7,
+          "surface": "found",
+          "lemma": "find",
+          "id": "w12-2",
+          "detail": {
+            "ipa": "/faʊnd/",
+            "pos": "v.",
+            "common": "找到；发现",
+            "context": "发现、觉得；find + 对象 + 形容词用于表达评价。此处用于“I found the video”这一表达。",
+            "form": "find 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 12,
+          "end": 17,
+          "surface": "video",
+          "lemma": "video",
+          "id": "w12-12",
+          "detail": {
+            "ipa": "/ˈvɪdioʊ/",
+            "pos": "n.",
+            "common": "视频；录像",
+            "context": "视频。此处用于“the video both vivid”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 23,
+          "end": 28,
+          "surface": "vivid",
+          "lemma": "vivid",
+          "id": "w12-23",
+          "detail": {
+            "ipa": "/ˈvɪvɪd/",
+            "pos": "adj.",
+            "common": "生动的；鲜明的",
+            "context": "生动的。本处 vivid and impressive 表示“生动且令人印象深刻”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 33,
+          "end": 43,
+          "surface": "impressive",
+          "lemma": "impressive",
+          "id": "w12-33",
+          "detail": {
+            "ipa": "/ɪmˈpresɪv/",
+            "pos": "adj.",
+            "common": "令人印象深刻的；令人赞叹的",
+            "context": "令人印象深刻的；用来评价视频、活动或角色。本处 vivid and impressive 表示“生动且令人印象深刻”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 56,
+          "end": 60,
+          "surface": "left",
+          "lemma": "leave",
+          "id": "w12-56",
+          "detail": {
+            "ipa": "/left/",
+            "pos": "v.",
+            "common": "离开；留下",
+            "context": "留下；与 impression 搭配表示留下印象。此处用于“has left a lasting”这一表达。",
+            "form": "leave 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 63,
+          "end": 70,
+          "surface": "lasting",
+          "lemma": "lasting",
+          "id": "w12-63",
+          "detail": {
+            "ipa": "/ˈlæstɪŋ/",
+            "pos": "adj.",
+            "common": "持久的；持续的",
+            "context": "持久的；修饰 impression，表示印象久久保留。本处 a lasting impression 表示“持久而深刻的印象”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 71,
+          "end": 81,
+          "surface": "impression",
+          "lemma": "impression",
+          "id": "w12-71",
+          "detail": {
+            "ipa": "/ɪmˈpreʃən/",
+            "pos": "n.",
+            "common": "印象；感想",
+            "context": "印象。本处 a lasting impression 表示“持久而深刻的印象”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 101,
+          "end": 107,
+          "surface": "travel",
+          "lemma": "travel",
+          "id": "w12-101",
+          "detail": {
+            "ipa": "/ˈtrævəl/",
+            "pos": "n.",
+            "common": "旅行；出行；旅游",
+            "context": "旅行；此处指对方一家在中国旅行的经历。此处用于“your travel, I would”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 117,
+          "end": 121,
+          "surface": "like",
+          "lemma": "like",
+          "id": "w12-117",
+          "detail": {
+            "ipa": "/laɪk/",
+            "pos": "v.",
+            "common": "喜欢",
+            "context": "喜欢。本处 would like to know 表示“想要了解”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 125,
+          "end": 129,
+          "surface": "know",
+          "lemma": "know",
+          "id": "w12-125",
+          "detail": {
+            "ipa": "/noʊ/",
+            "pos": "v.",
+            "common": "知道；了解",
+            "context": "知道。本处 would like to know 表示“想要了解”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 145,
+          "end": 155,
+          "surface": "especially",
+          "lemma": "especially",
+          "id": "w12-145",
+          "detail": {
+            "ipa": "/ɪˈspeʃəli/",
+            "pos": "adv.",
+            "common": "尤其；特别是",
+            "context": "尤其。此处用于“it, especially the places”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 160,
+          "end": 166,
+          "surface": "places",
+          "lemma": "place",
+          "id": "w12-160",
+          "detail": {
+            "ipa": "/pleɪsɪz/",
+            "pos": "n.",
+            "common": "地点；场所；地方",
+            "context": "地点。本处 the places and activities 表示“去过的地点及参与的活动”。",
+            "form": "place 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 171,
+          "end": 181,
+          "surface": "activities",
+          "lemma": "activity",
+          "id": "w12-171",
+          "detail": {
+            "ipa": "/ækˈtɪvətiz/",
+            "pos": "n.",
+            "common": "活动；行动；活跃状态",
+            "context": "活动。本处 the places and activities 表示“去过的地点及参与的活动”。",
+            "form": "activity 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 186,
+          "end": 194,
+          "surface": "addition",
+          "lemma": "addition",
+          "id": "w12-186",
+          "detail": {
+            "ipa": "/əˈdɪʃən/",
+            "pos": "n.",
+            "common": "增加；添加物",
+            "context": "在 in addition 中表示“此外”，衔接补充信息。本处 In addition 表示“此外，用于补充另一点”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 206,
+          "end": 210,
+          "surface": "tell",
+          "lemma": "tell",
+          "id": "w12-206",
+          "detail": {
+            "ipa": "/tel/",
+            "pos": "v.",
+            "common": "告诉；讲述；辨别",
+            "context": "告诉。此处用于“you tell me where”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 224,
+          "end": 228,
+          "surface": "went",
+          "lemma": "go",
+          "id": "w12-224",
+          "detail": {
+            "ipa": "/went/",
+            "pos": "v.",
+            "common": "去；前往；进行；进展",
+            "context": "去。本处 where you went and what you enjoyed most 表示“你去了哪里，以及你最喜欢什么”。",
+            "form": "go 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 242,
+          "end": 249,
+          "surface": "enjoyed",
+          "lemma": "enjoy",
+          "id": "w12-242",
+          "detail": {
+            "ipa": "/ɪnˈdʒɔɪd/",
+            "pos": "v.",
+            "common": "享受；喜欢；享有",
+            "context": "享受。本处 where you went and what you enjoyed most 表示“你去了哪里，以及你最喜欢什么”。",
+            "form": "enjoy 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 264,
+          "end": 270,
+          "surface": "aspect",
+          "lemma": "aspect",
+          "id": "w12-264",
+          "detail": {
+            "ipa": "/ˈæspekt/",
+            "pos": "n.",
+            "common": "方面；层面",
+            "context": "方面。本处 Another aspect I am concerned about 表示“我关心的另一个方面”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 276,
+          "end": 285,
+          "surface": "concerned",
+          "lemma": "concerned",
+          "id": "w12-276",
+          "detail": {
+            "ipa": "/kənˈsɜːrnd/",
+            "pos": "adj.",
+            "common": "关心的；关注的；担忧的",
+            "context": "关心的；be concerned about 用来提出还想了解的方面。本处 Another aspect I am concerned about 表示“我关心的另一个方面”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 300,
+          "end": 311,
+          "surface": "interesting",
+          "lemma": "interesting",
+          "id": "w12-300",
+          "detail": {
+            "ipa": "/ˈɪntrəstɪŋ/",
+            "pos": "adj.",
+            "common": "有趣的；引人入胜的",
+            "context": "有趣的。本处 your interesting experience 表示“你有趣的经历”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 312,
+          "end": 322,
+          "surface": "experience",
+          "lemma": "experience",
+          "id": "w12-312",
+          "detail": {
+            "ipa": "/ɪkˈspɪriəns/",
+            "pos": "n.",
+            "common": "经历；经验；体验",
+            "context": "经历。本处 your interesting experience 表示“你有趣的经历”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "I would appreciate any comments or further information you could provide. I'm looking forward to hearing from you.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 8,
+          "end": 18,
+          "surface": "appreciate",
+          "lemma": "appreciate",
+          "id": "w13-8",
+          "detail": {
+            "ipa": "/əˈpriːʃieɪt/",
+            "pos": "v.",
+            "common": "感激；欣赏；理解",
+            "context": "感激。本处 appreciate any comments 表示“欢迎并感谢对方提供意见”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 23,
+          "end": 31,
+          "surface": "comments",
+          "lemma": "comment",
+          "id": "w13-23",
+          "detail": {
+            "ipa": "/ˈkɑːments/",
+            "pos": "n.",
+            "common": "意见；评论；建议",
+            "context": "意见。本处 appreciate any comments 表示“欢迎并感谢对方提供意见”。",
+            "form": "comment 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 35,
+          "end": 42,
+          "surface": "further",
+          "lemma": "further",
+          "id": "w13-35",
+          "detail": {
+            "ipa": "/ˈfɜːrðər/",
+            "pos": "adj.",
+            "common": "进一步的；更多的",
+            "context": "进一步的。本处 further information 表示“进一步的信息”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 43,
+          "end": 54,
+          "surface": "information",
+          "lemma": "information",
+          "id": "w13-43",
+          "detail": {
+            "ipa": "/ˌɪnfərˈmeɪʃən/",
+            "pos": "n.",
+            "common": "信息；资料",
+            "context": "信息。本处 further information 表示“进一步的信息”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 65,
+          "end": 72,
+          "surface": "provide",
+          "lemma": "provide",
+          "id": "w13-65",
+          "detail": {
+            "ipa": "/prəˈvaɪd/",
+            "pos": "v.",
+            "common": "提供；供应",
+            "context": "提供。此处用于“could provide. I'm looking”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 78,
+          "end": 85,
+          "surface": "looking",
+          "lemma": "look",
+          "id": "w13-78",
+          "detail": {
+            "ipa": "/ˈlʊkɪŋ/",
+            "pos": "v.",
+            "common": "看；看起来；期待",
+            "context": "看。本处 looking forward to hearing from you 表示“期待收到你的回复”。",
+            "form": "look 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 86,
+          "end": 93,
+          "surface": "forward",
+          "lemma": "forward",
+          "id": "w13-86",
+          "detail": {
+            "ipa": "/ˈfɔːrwərd/",
+            "pos": "adv.",
+            "common": "向前；往前",
+            "context": "在 look forward to 中表达期待；不是让对方往前走。本处 looking forward to hearing from you 表示“期待收到你的回复”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 97,
+          "end": 104,
+          "surface": "hearing",
+          "lemma": "hear",
+          "id": "w13-97",
+          "detail": {
+            "ipa": "/ˈhɪrɪŋ/",
+            "pos": "v.",
+            "common": "听见；听说；得知",
+            "context": "听见。本处 looking forward to hearing from you 表示“期待收到你的回复”。",
+            "form": "hear 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "Yours sincerely,",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 6,
+          "end": 15,
+          "surface": "sincerely",
+          "lemma": "sincerely",
+          "id": "w14-6",
+          "detail": {
+            "ipa": "/sɪnˈsɪrli/",
+            "pos": "adv.",
+            "common": "真诚地；诚挚地",
+            "context": "真诚地；正文中表示诚恳态度，落款 Yours sincerely 则是礼貌结尾。本处 Yours sincerely 表示“书信结尾的礼貌用语，相当于“此致／谨上””。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "Li Ming",
+      "kind": "sentence",
+      "items": []
+    }
+  ]
+}

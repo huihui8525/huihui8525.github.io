@@ -1,0 +1,1012 @@
+{
+  "version": "20260911-small-warm1",
+  "route": "/baoge/reading-review/writing-templates/small-essay/notice/exams/",
+  "sources": [],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "51. Directions:",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 14,
+          "surface": "Directions",
+          "lemma": "direction",
+          "id": "w0-4",
+          "detail": {
+            "ipa": "/dəˈrekʃənz/",
+            "pos": "n.",
+            "common": "方向；指示；说明",
+            "context": "写作要求；引出题目规定的任务与限制。此处用于“Directions”这一表达。",
+            "form": "direction 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "The Student Union of your university has assigned you to inform the international students about an upcoming singing contest. Write a notice in about 100 words.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 11,
+          "surface": "Student",
+          "lemma": "student",
+          "id": "w1-4",
+          "detail": {
+            "ipa": "/ˈstuːdənt/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生。本处 The Student Union 表示“学生会”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 12,
+          "end": 17,
+          "surface": "Union",
+          "lemma": "union",
+          "id": "w1-12",
+          "detail": {
+            "ipa": "/ˈjuːnjən/",
+            "pos": "n.",
+            "common": "联合；协会；工会",
+            "context": "联合。本处 The Student Union 表示“学生会”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 26,
+          "end": 36,
+          "surface": "university",
+          "lemma": "university",
+          "id": "w1-26",
+          "detail": {
+            "ipa": "/ˌjuːnɪˈvɜːrsəti/",
+            "pos": "n.",
+            "common": "大学",
+            "context": "大学。此处用于“your university has assigned”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 41,
+          "end": 49,
+          "surface": "assigned",
+          "lemma": "assign",
+          "id": "w1-41",
+          "detail": {
+            "ipa": "/əˈsaɪnd/",
+            "pos": "v.",
+            "common": "指派；分配；布置任务",
+            "context": "指派；题干说明学生会交给你一项通知任务。此处用于“has assigned you to”这一表达。",
+            "form": "assign 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 57,
+          "end": 63,
+          "surface": "inform",
+          "lemma": "inform",
+          "id": "w1-57",
+          "detail": {
+            "ipa": "/ɪnˈfɔːrm/",
+            "pos": "v.",
+            "common": "通知；告知",
+            "context": "通知。本处 inform the international students 表示“告知国际学生”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 68,
+          "end": 81,
+          "surface": "international",
+          "lemma": "international",
+          "id": "w1-68",
+          "detail": {
+            "ipa": "/ˌɪntərˈnæʃənəl/",
+            "pos": "adj.",
+            "common": "国际的",
+            "context": "国际的。本处 inform the international students 表示“告知国际学生”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 82,
+          "end": 90,
+          "surface": "students",
+          "lemma": "student",
+          "id": "w1-82",
+          "detail": {
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生。本处 inform the international students 表示“告知国际学生”。",
+            "form": "student 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 100,
+          "end": 108,
+          "surface": "upcoming",
+          "lemma": "upcoming",
+          "id": "w1-100",
+          "detail": {
+            "ipa": "/ˈʌpkʌmɪŋ/",
+            "pos": "adj.",
+            "common": "即将到来的",
+            "context": "即将到来的。本处 upcoming singing contest 表示“即将举行的歌唱比赛”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 109,
+          "end": 116,
+          "surface": "singing",
+          "lemma": "singing",
+          "id": "w1-109",
+          "detail": {
+            "ipa": "/ˈsɪŋɪŋ/",
+            "pos": "n.",
+            "common": "唱歌；歌唱",
+            "context": "唱歌。本处 upcoming singing contest 表示“即将举行的歌唱比赛”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 117,
+          "end": 124,
+          "surface": "contest",
+          "lemma": "contest",
+          "id": "w1-117",
+          "detail": {
+            "ipa": "/ˈkɑːntest/",
+            "pos": "n.",
+            "common": "比赛；竞赛",
+            "context": "比赛。本处 upcoming singing contest 表示“即将举行的歌唱比赛”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 126,
+          "end": 131,
+          "surface": "Write",
+          "lemma": "write",
+          "id": "w1-126",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。本处 Write a notice 表示“写一则告示”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 134,
+          "end": 140,
+          "surface": "notice",
+          "lemma": "notice",
+          "id": "w1-134",
+          "detail": {
+            "ipa": "/ˈnoʊtɪs/",
+            "pos": "n.",
+            "common": "通知；告示；注意",
+            "context": "通知。本处 Write a notice 表示“写一则告示”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 154,
+          "end": 159,
+          "surface": "words",
+          "lemma": "word",
+          "id": "w1-154",
+          "detail": {
+            "ipa": "/wɜːrdz/",
+            "pos": "n.",
+            "common": "单词；词；话语",
+            "context": "单词；这里用于计算题目要求的写作长度。本处 about 100 words 表示“大约一百词，规定写作长度”。",
+            "form": "word 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Write your answer on the ANSWER SHEET.Do not use your own name in the notice. (10 points)",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "Write",
+          "lemma": "write",
+          "id": "w2-0",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。此处用于“Write your answer”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 11,
+          "end": 17,
+          "surface": "answer",
+          "lemma": "answer",
+          "id": "w2-11",
+          "detail": {
+            "ipa": "/ˈænsər/",
+            "pos": "n.",
+            "common": "答案；答复；回答",
+            "context": "答案。此处用于“your answer on the”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 25,
+          "end": 31,
+          "surface": "ANSWER",
+          "lemma": "answer",
+          "id": "w2-25",
+          "detail": {
+            "ipa": "/ˈænsər/",
+            "pos": "n.",
+            "common": "答案；答复；回答",
+            "context": "答案。本处 the ANSWER SHEET 表示“答题纸，不是普通床单”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 32,
+          "end": 37,
+          "surface": "SHEET",
+          "lemma": "sheet",
+          "id": "w2-32",
+          "detail": {
+            "ipa": "/ʃiːt/",
+            "pos": "n.",
+            "common": "纸张；表单；薄片",
+            "context": "纸张；ANSWER SHEET 指答题纸。本处 the ANSWER SHEET 表示“答题纸，不是普通床单”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 45,
+          "end": 48,
+          "surface": "use",
+          "lemma": "use",
+          "id": "w2-45",
+          "detail": {
+            "ipa": "/juːz/",
+            "pos": "v.",
+            "common": "使用；利用",
+            "context": "使用。此处用于“not use your own”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 58,
+          "end": 62,
+          "surface": "name",
+          "lemma": "name",
+          "id": "w2-58",
+          "detail": {
+            "ipa": "/neɪm/",
+            "pos": "n./v.",
+            "common": "名字；名称；命名",
+            "context": "名字。此处用于“own name in the”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 70,
+          "end": 76,
+          "surface": "notice",
+          "lemma": "notice",
+          "id": "w2-70",
+          "detail": {
+            "ipa": "/ˈnoʊtɪs/",
+            "pos": "n.",
+            "common": "通知；告示；注意",
+            "context": "通知。此处用于“the notice. (10 points”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 82,
+          "end": 88,
+          "surface": "points",
+          "lemma": "point",
+          "id": "w2-82",
+          "detail": {
+            "ipa": "/pɔɪnts/",
+            "pos": "n.",
+            "common": "分数；要点；观点",
+            "context": "分；这里表示这道题的分值。此处用于“points”这一表达。",
+            "form": "point 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Notice",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "Notice",
+          "lemma": "notice",
+          "id": "w3-0",
+          "detail": {
+            "ipa": "/ˈnoʊtɪs/",
+            "pos": "n.",
+            "common": "通知；告示；注意",
+            "context": "通知。此处用于“Notice”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "May 1st, 2020",
+      "kind": "sentence",
+      "items": []
+    },
+    {
+      "index": 5,
+      "text": "This notice is written to inform the international students about the upcoming singing contest.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 5,
+          "end": 11,
+          "surface": "notice",
+          "lemma": "notice",
+          "id": "w5-5",
+          "detail": {
+            "ipa": "/ˈnoʊtɪs/",
+            "pos": "n.",
+            "common": "通知；告示；注意",
+            "context": "通知。此处用于“This notice is written”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 15,
+          "end": 22,
+          "surface": "written",
+          "lemma": "write",
+          "id": "w5-15",
+          "detail": {
+            "ipa": "/ˈrɪtən/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。此处用于“is written to inform”这一表达。",
+            "form": "write 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 26,
+          "end": 32,
+          "surface": "inform",
+          "lemma": "inform",
+          "id": "w5-26",
+          "detail": {
+            "ipa": "/ɪnˈfɔːrm/",
+            "pos": "v.",
+            "common": "通知；告知",
+            "context": "通知。本处 inform the international students 表示“告知国际学生”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 37,
+          "end": 50,
+          "surface": "international",
+          "lemma": "international",
+          "id": "w5-37",
+          "detail": {
+            "ipa": "/ˌɪntərˈnæʃənəl/",
+            "pos": "adj.",
+            "common": "国际的",
+            "context": "国际的。本处 inform the international students 表示“告知国际学生”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 51,
+          "end": 59,
+          "surface": "students",
+          "lemma": "student",
+          "id": "w5-51",
+          "detail": {
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生。本处 inform the international students 表示“告知国际学生”。",
+            "form": "student 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 70,
+          "end": 78,
+          "surface": "upcoming",
+          "lemma": "upcoming",
+          "id": "w5-70",
+          "detail": {
+            "ipa": "/ˈʌpkʌmɪŋ/",
+            "pos": "adj.",
+            "common": "即将到来的",
+            "context": "即将到来的。本处 upcoming singing contest 表示“即将举行的歌唱比赛”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 79,
+          "end": 86,
+          "surface": "singing",
+          "lemma": "singing",
+          "id": "w5-79",
+          "detail": {
+            "ipa": "/ˈsɪŋɪŋ/",
+            "pos": "n.",
+            "common": "唱歌；歌唱",
+            "context": "唱歌。本处 upcoming singing contest 表示“即将举行的歌唱比赛”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 87,
+          "end": 94,
+          "surface": "contest",
+          "lemma": "contest",
+          "id": "w5-87",
+          "detail": {
+            "ipa": "/ˈkɑːntest/",
+            "pos": "n.",
+            "common": "比赛；竞赛",
+            "context": "比赛。本处 upcoming singing contest 表示“即将举行的歌唱比赛”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "As for the contest, it mainly includes a preliminary round, a final performance and a prize-giving session. The contest is to be held in the auditorium at 7 p.m. on May 10th. It aims to arouse students’ interest in music, enrich their campus life and strengthen connections among students.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 11,
+          "end": 18,
+          "surface": "contest",
+          "lemma": "contest",
+          "id": "w6-11",
+          "detail": {
+            "ipa": "/ˈkɑːntest/",
+            "pos": "n.",
+            "common": "比赛；竞赛",
+            "context": "比赛。此处用于“the contest, it mainly”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 23,
+          "end": 29,
+          "surface": "mainly",
+          "lemma": "mainly",
+          "id": "w6-23",
+          "detail": {
+            "ipa": "/ˈmeɪnli/",
+            "pos": "adv.",
+            "common": "主要地；大部分地",
+            "context": "主要地。此处用于“it mainly includes a”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 30,
+          "end": 38,
+          "surface": "includes",
+          "lemma": "include",
+          "id": "w6-30",
+          "detail": {
+            "ipa": "/ɪnˈkluːdz/",
+            "pos": "v.",
+            "common": "包括；包含",
+            "context": "包括；列举活动安排、故事内容或主要职责。此处用于“mainly includes a preliminary”这一表达。",
+            "form": "include 的 第三人称单数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 41,
+          "end": 52,
+          "surface": "preliminary",
+          "lemma": "preliminary",
+          "id": "w6-41",
+          "detail": {
+            "ipa": "/prɪˈlɪməneri/",
+            "pos": "adj.",
+            "common": "初步的；预备的",
+            "context": "初步的、初赛的；指正式决赛之前的环节。本处 a preliminary round 表示“初赛轮次”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 53,
+          "end": 58,
+          "surface": "round",
+          "lemma": "round",
+          "id": "w6-53",
+          "detail": {
+            "ipa": "/raʊnd/",
+            "pos": "n.",
+            "common": "一轮；一个回合",
+            "context": "轮次；比赛中的一轮，不是“圆形”。本处 a preliminary round 表示“初赛轮次”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 62,
+          "end": 67,
+          "surface": "final",
+          "lemma": "final",
+          "id": "w6-62",
+          "detail": {
+            "ipa": "/ˈfaɪnəl/",
+            "pos": "adj.",
+            "common": "最后的；最终的",
+            "context": "最后的。本处 a final performance 表示“决赛表演”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 68,
+          "end": 79,
+          "surface": "performance",
+          "lemma": "performance",
+          "id": "w6-68",
+          "detail": {
+            "ipa": "/pərˈfɔːrməns/",
+            "pos": "n.",
+            "common": "表演；表现",
+            "context": "表演。本处 a final performance 表示“决赛表演”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 86,
+          "end": 98,
+          "surface": "prize-giving",
+          "lemma": "prize-giving",
+          "id": "w6-86",
+          "detail": {
+            "ipa": "/ˈpraɪzˌɡɪvɪŋ/",
+            "pos": "n.",
+            "common": "颁奖；颁奖仪式",
+            "context": "颁奖。本处 prize-giving session 表示“颁奖环节”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 99,
+          "end": 106,
+          "surface": "session",
+          "lemma": "session",
+          "id": "w6-99",
+          "detail": {
+            "ipa": "/ˈseʃən/",
+            "pos": "n.",
+            "common": "一场；一段活动时间",
+            "context": "环节；活动中具有特定用途的一段时间。本处 prize-giving session 表示“颁奖环节”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 112,
+          "end": 119,
+          "surface": "contest",
+          "lemma": "contest",
+          "id": "w6-112",
+          "detail": {
+            "ipa": "/ˈkɑːntest/",
+            "pos": "n.",
+            "common": "比赛；竞赛",
+            "context": "比赛。此处用于“The contest is to”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 129,
+          "end": 133,
+          "surface": "held",
+          "lemma": "hold",
+          "id": "w6-129",
+          "detail": {
+            "ipa": "/held/",
+            "pos": "v.",
+            "common": "举行；举办；拿着",
+            "context": "举行。本处 is to be held 表示“将要举行”。",
+            "form": "hold 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 141,
+          "end": 151,
+          "surface": "auditorium",
+          "lemma": "auditorium",
+          "id": "w6-141",
+          "detail": {
+            "ipa": "/ˌɑːdəˈtɔːriəm/",
+            "pos": "n.",
+            "common": "礼堂；观众席",
+            "context": "礼堂。本处 in the auditorium 表示“在礼堂里”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 178,
+          "end": 182,
+          "surface": "aims",
+          "lemma": "aim",
+          "id": "w6-178",
+          "detail": {
+            "ipa": "/eɪmz/",
+            "pos": "v.",
+            "common": "旨在；力求",
+            "context": "旨在；aim to 引出活动希望达到的目的。此处用于“It aims to arouse”这一表达。",
+            "form": "aim 的 第三人称单数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 186,
+          "end": 192,
+          "surface": "arouse",
+          "lemma": "arouse",
+          "id": "w6-186",
+          "detail": {
+            "ipa": "/əˈraʊz/",
+            "pos": "v.",
+            "common": "激起；唤起",
+            "context": "激发；此处通常与 interest 搭配，表示激发兴趣。本处 arouse students’ interest in music 表示“激发同学们对音乐的兴趣”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 193,
+          "end": 201,
+          "surface": "students",
+          "lemma": "student",
+          "id": "w6-193",
+          "detail": {
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生。本处 arouse students’ interest in music 表示“激发同学们对音乐的兴趣”。",
+            "form": "student 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 203,
+          "end": 211,
+          "surface": "interest",
+          "lemma": "interest",
+          "id": "w6-203",
+          "detail": {
+            "ipa": "/ˈɪntrəst/",
+            "pos": "n.",
+            "common": "兴趣；利益；利息",
+            "context": "兴趣；指对语言、音乐、阅读或文化产生的兴趣，不是金融利息。本处 arouse students’ interest in music 表示“激发同学们对音乐的兴趣”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 215,
+          "end": 220,
+          "surface": "music",
+          "lemma": "music",
+          "id": "w6-215",
+          "detail": {
+            "ipa": "/ˈmjuːzɪk/",
+            "pos": "n.",
+            "common": "音乐",
+            "context": "音乐。本处 arouse students’ interest in music 表示“激发同学们对音乐的兴趣”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 222,
+          "end": 228,
+          "surface": "enrich",
+          "lemma": "enrich",
+          "id": "w6-222",
+          "detail": {
+            "ipa": "/ɪnˈrɪtʃ/",
+            "pos": "v.",
+            "common": "丰富；充实",
+            "context": "丰富；使校园生活、个人生活或经历更加充实。本处 enrich their campus life 表示“丰富他们的校园生活”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 235,
+          "end": 241,
+          "surface": "campus",
+          "lemma": "campus",
+          "id": "w6-235",
+          "detail": {
+            "ipa": "/ˈkæmpəs/",
+            "pos": "n.",
+            "common": "校园",
+            "context": "校园。本处 enrich their campus life 表示“丰富他们的校园生活”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 242,
+          "end": 246,
+          "surface": "life",
+          "lemma": "life",
+          "id": "w6-242",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生活；生命",
+            "context": "生活。本处 enrich their campus life 表示“丰富他们的校园生活”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 251,
+          "end": 261,
+          "surface": "strengthen",
+          "lemma": "strengthen",
+          "id": "w6-251",
+          "detail": {
+            "ipa": "/ˈstreŋθən/",
+            "pos": "v.",
+            "common": "加强；增强",
+            "context": "加强。本处 strengthen connections among students 表示“加强同学们之间的联系”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 262,
+          "end": 273,
+          "surface": "connections",
+          "lemma": "connection",
+          "id": "w6-262",
+          "detail": {
+            "ipa": "/kəˈnekʃənz/",
+            "pos": "n.",
+            "common": "联系；连接；关系",
+            "context": "联系。本处 strengthen connections among students 表示“加强同学们之间的联系”。",
+            "form": "connection 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 280,
+          "end": 288,
+          "surface": "students",
+          "lemma": "student",
+          "id": "w6-280",
+          "detail": {
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生。本处 strengthen connections among students 表示“加强同学们之间的联系”。",
+            "form": "student 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Those who are interested can call 12345678 for further information. Come on and join us now!",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 14,
+          "end": 24,
+          "surface": "interested",
+          "lemma": "interested",
+          "id": "w7-14",
+          "detail": {
+            "ipa": "/ˈɪntrəstɪd/",
+            "pos": "adj.",
+            "common": "感兴趣的；关心的",
+            "context": "感兴趣的。本处 Those who are interested 表示“感兴趣的人”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 29,
+          "end": 33,
+          "surface": "call",
+          "lemma": "call",
+          "id": "w7-29",
+          "detail": {
+            "ipa": "/kɔːl/",
+            "pos": "v.",
+            "common": "打电话；呼叫",
+            "context": "打电话。此处用于“can call 12345678 for further”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 47,
+          "end": 54,
+          "surface": "further",
+          "lemma": "further",
+          "id": "w7-47",
+          "detail": {
+            "ipa": "/ˈfɜːrðər/",
+            "pos": "adj.",
+            "common": "进一步的；更多的",
+            "context": "进一步的。本处 further information 表示“进一步的信息”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 55,
+          "end": 66,
+          "surface": "information",
+          "lemma": "information",
+          "id": "w7-55",
+          "detail": {
+            "ipa": "/ˌɪnfərˈmeɪʃən/",
+            "pos": "n.",
+            "common": "信息；资料",
+            "context": "信息。本处 further information 表示“进一步的信息”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 68,
+          "end": 72,
+          "surface": "Come",
+          "lemma": "come",
+          "id": "w7-68",
+          "detail": {
+            "ipa": "/kʌm/",
+            "pos": "v.",
+            "common": "来；来到",
+            "context": "来。本处 Come on and join us now 表示“快来参加吧”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 80,
+          "end": 84,
+          "surface": "join",
+          "lemma": "join",
+          "id": "w7-80",
+          "detail": {
+            "ipa": "/dʒɔɪn/",
+            "pos": "v.",
+            "common": "加入；参加",
+            "context": "加入。本处 Come on and join us now 表示“快来参加吧”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "The Student Union",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 11,
+          "surface": "Student",
+          "lemma": "student",
+          "id": "w8-4",
+          "detail": {
+            "ipa": "/ˈstuːdənt/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生。本处 The Student Union 表示“学生会”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 12,
+          "end": 17,
+          "surface": "Union",
+          "lemma": "union",
+          "id": "w8-12",
+          "detail": {
+            "ipa": "/ˈjuːnjən/",
+            "pos": "n.",
+            "common": "联合；协会；工会",
+            "context": "联合。本处 The Student Union 表示“学生会”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,608 @@
+{
+  "version": "20260911-cartoon-warm1",
+  "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/",
+  "sources": [
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-1",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/",
+      "lemma": "preserve",
+      "memory": "pre 提前 + serve 服务；照料：珍贵的传统文化要提前好好“照料”，才能把它完整保存下来 → 保护；保存；传承。",
+      "head": "01 preserve /prɪˈzɜːv/ v. 保护；保存；传承"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-2",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/",
+      "lemma": "traditional",
+      "memory": "tradition 传统 + -al ……的：和 tradition 有关的 → 传统的。",
+      "head": "02 traditional /trəˈdɪʃənəl/ adj. 传统的"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-3",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/",
+      "lemma": "promote",
+      "memory": "pro 向前 + mote/move≈动：往前推、推到大家面前，让更多人看到 → 推动；推广；促进。",
+      "head": "03 promote /prəˈməʊt/ v. 促进；推动；推广"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-4",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/",
+      "lemma": "strengthen",
+      "memory": "strength 力量；强度 + -en 使……：使某物更有 strength、更有力量 → 加强；增强。",
+      "head": "04 strengthen /ˈstreŋθən/ v. 加强；增强"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-5",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/",
+      "lemma": "inherit",
+      "memory": "in 在里面 + her 她的 + it 它：家里面 her 她的 it 那件东西留给了下一代 → 继承；传承。",
+      "head": "05 inherit /ɪnˈherɪt/ v. 继承；传承"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-6",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/",
+      "lemma": "virtue",
+      "memory": "vir≈very 非常 + tue≈true 真实的；正直的：做人“very true”，真诚、正直 → 是一种美德；品德。",
+      "head": "06 virtue /ˈvɜːtʃuː/ n. 美德；品德"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-7",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/",
+      "lemma": "respect",
+      "memory": "spect 看：真正认真地“看待”别人、重视别人的选择和感受 → 尊重；尊敬。",
+      "head": "07 respect /rɪˈspekt/ v. 尊重；尊敬"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-8",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/",
+      "lemma": "diversity",
+      "memory": "diverse 多种多样的 + -ity 名词后缀：各种不同的人和文化汇聚在一起 → 多样性；多元化。",
+      "head": "08 diversity /daɪˈvɜːsəti/ n. 多样性；多元化"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-9",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/",
+      "lemma": "innovation",
+      "memory": "nov 新：核心抓住 nov＝new 新，不断创造“新”的东西 → 创新；革新。",
+      "head": "09 innovation /ˌɪnəˈveɪʃən/ n. 创新；革新"
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "preserving traditional culture保护／传承传统文化",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "preserving",
+          "lemma": "preserve",
+          "id": "w0-0",
+          "detail": {
+            "ipa": "/prɪˈzɜːvɪŋ/",
+            "pos": "v.",
+            "common": "保护；保存；传承",
+            "context": "保护、保存、传承；使传统文化不致流失。本处“preserving traditional culture”表示“保护传统文化”。",
+            "form": "preserve 的-ing 形式"
+          },
+          "memory": "pre 提前 + serve 服务；照料：珍贵的传统文化要提前好好“照料”，才能把它完整保存下来 → 保护；保存；传承。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-1",
+          "memoryHeadword": "preserve"
+        },
+        {
+          "start": 11,
+          "end": 22,
+          "surface": "traditional",
+          "lemma": "traditional",
+          "id": "w0-11",
+          "detail": {
+            "ipa": "/trəˈdɪʃənəl/",
+            "pos": "adj.",
+            "common": "传统的",
+            "context": "传统的。本处“preserving traditional culture”表示“保护传统文化”。"
+          },
+          "memory": "tradition 传统 + -al ……的：和 tradition 有关的 → 传统的。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-2",
+          "memoryHeadword": "traditional"
+        },
+        {
+          "start": 23,
+          "end": 30,
+          "surface": "culture",
+          "lemma": "culture",
+          "id": "w0-23",
+          "detail": {
+            "ipa": "/ˈkʌltʃər/",
+            "pos": "n.",
+            "common": "文化；文明；习俗",
+            "context": "文化；这里讨论文化的传承、保护、交流或吸收。本处“preserving traditional culture”表示“保护传统文化”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "promoting cultural exchange促进文化交流",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "promoting",
+          "lemma": "promote",
+          "id": "w1-0",
+          "detail": {
+            "ipa": "/prəˈməʊtɪŋ/",
+            "pos": "v.",
+            "common": "促进；推动；推广",
+            "context": "弘扬、推动；这里指推动传统文化传承或文化交流。本处“promoting cultural exchange”表示“促进文化交流”。",
+            "form": "promote 的-ing 形式"
+          },
+          "memory": "pro 向前 + mote/move≈动：往前推、推到大家面前，让更多人看到 → 推动；推广；促进。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-3",
+          "memoryHeadword": "promote"
+        },
+        {
+          "start": 10,
+          "end": 18,
+          "surface": "cultural",
+          "lemma": "cultural",
+          "id": "w1-10",
+          "detail": {
+            "ipa": "/ˈkʌltʃərəl/",
+            "pos": "adj.",
+            "common": "文化的；与文化或艺术有关的",
+            "context": "文化的。本处“promoting cultural exchange”表示“促进文化交流”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 19,
+          "end": 27,
+          "surface": "exchange",
+          "lemma": "exchange",
+          "id": "w1-19",
+          "detail": {
+            "ipa": "/ɪksˈtʃeɪndʒ/",
+            "pos": "n.",
+            "common": "交流；交换",
+            "context": "交流。本处“promoting cultural exchange”表示“促进文化交流”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "strengthening cultural confidence增强文化自信",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 13,
+          "surface": "strengthening",
+          "lemma": "strengthen",
+          "id": "w2-0",
+          "detail": {
+            "ipa": "/ˈstreŋθənɪŋ/",
+            "pos": "v.",
+            "common": "加强；增强",
+            "context": "加强。本处“strengthening cultural confidence”表示“增强文化自信”。",
+            "form": "strengthen 的-ing 形式"
+          },
+          "memory": "strength 力量；强度 + -en 使……：使某物更有 strength、更有力量 → 加强；增强。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-4",
+          "memoryHeadword": "strengthen"
+        },
+        {
+          "start": 14,
+          "end": 22,
+          "surface": "cultural",
+          "lemma": "cultural",
+          "id": "w2-14",
+          "detail": {
+            "ipa": "/ˈkʌltʃərəl/",
+            "pos": "adj.",
+            "common": "文化的；与文化或艺术有关的",
+            "context": "文化的。本处“strengthening cultural confidence”表示“增强文化自信”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 23,
+          "end": 33,
+          "surface": "confidence",
+          "lemma": "confidence",
+          "id": "w2-23",
+          "detail": {
+            "ipa": "/ˈkɑːnfɪdəns/",
+            "pos": "n.",
+            "common": "信心；自信；信任",
+            "context": "自信；这里尤其指对自身文化价值的信心。本处“strengthening cultural confidence”表示“增强文化自信”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "inheriting traditional virtues传承传统美德",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "inheriting",
+          "lemma": "inherit",
+          "id": "w3-0",
+          "detail": {
+            "ipa": "/ɪnˈherɪtɪŋ/",
+            "pos": "v.",
+            "common": "继承；传承",
+            "context": "传承；使文化与美德得以代代延续。本处“inheriting traditional virtues”表示“传承传统美德”。",
+            "form": "inherit 的-ing 形式"
+          },
+          "memory": "in 在里面 + her 她的 + it 它：家里面 her 她的 it 那件东西留给了下一代 → 继承；传承。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-5",
+          "memoryHeadword": "inherit"
+        },
+        {
+          "start": 11,
+          "end": 22,
+          "surface": "traditional",
+          "lemma": "traditional",
+          "id": "w3-11",
+          "detail": {
+            "ipa": "/trəˈdɪʃənəl/",
+            "pos": "adj.",
+            "common": "传统的",
+            "context": "传统的。本处“inheriting traditional virtues”表示“传承传统美德”。"
+          },
+          "memory": "tradition 传统 + -al ……的：和 tradition 有关的 → 传统的。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-2",
+          "memoryHeadword": "traditional"
+        },
+        {
+          "start": 23,
+          "end": 30,
+          "surface": "virtues",
+          "lemma": "virtue",
+          "id": "w3-23",
+          "detail": {
+            "ipa": "/ˈvɜːtʃuːz/",
+            "pos": "n.",
+            "common": "美德；品德",
+            "context": "美德；值得传承的道德品质。本处“inheriting traditional virtues”表示“传承传统美德”。",
+            "form": "virtue 的复数形式"
+          },
+          "memory": "vir≈very 非常 + tue≈true 真实的；正直的：做人“very true”，真诚、正直 → 是一种美德；品德。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-6",
+          "memoryHeadword": "virtue"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "respecting cultural diversity尊重文化多样性",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "respecting",
+          "lemma": "respect",
+          "id": "w4-0",
+          "detail": {
+            "ipa": "/rɪˈspektɪŋ/",
+            "pos": "v.",
+            "common": "尊重；尊敬",
+            "context": "尊重；根据对象指尊重父母、选择、规则或文化多样性。本处“respecting cultural diversity”表示“尊重文化多样性”。",
+            "form": "respect 的-ing 形式"
+          },
+          "memory": "spect 看：真正认真地“看待”别人、重视别人的选择和感受 → 尊重；尊敬。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-7",
+          "memoryHeadword": "respect"
+        },
+        {
+          "start": 11,
+          "end": 19,
+          "surface": "cultural",
+          "lemma": "cultural",
+          "id": "w4-11",
+          "detail": {
+            "ipa": "/ˈkʌltʃərəl/",
+            "pos": "adj.",
+            "common": "文化的；与文化或艺术有关的",
+            "context": "文化的。本处“respecting cultural diversity”表示“尊重文化多样性”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 20,
+          "end": 29,
+          "surface": "diversity",
+          "lemma": "diversity",
+          "id": "w4-20",
+          "detail": {
+            "ipa": "/daɪˈvɜːsəti/",
+            "pos": "n.",
+            "common": "多样性；多元化",
+            "context": "多样性；强调不同文化形式的丰富共存。本处“respecting cultural diversity”表示“尊重文化多样性”。"
+          },
+          "memory": "diverse 多种多样的 + -ity 名词后缀：各种不同的人和文化汇聚在一起 → 多样性；多元化。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-8",
+          "memoryHeadword": "diversity"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "promoting cultural innovation推动文化创新",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "promoting",
+          "lemma": "promote",
+          "id": "w5-0",
+          "detail": {
+            "ipa": "/prəˈməʊtɪŋ/",
+            "pos": "v.",
+            "common": "促进；推动；推广",
+            "context": "弘扬、推动；这里指推动传统文化传承或文化交流。本处“promoting cultural innovation”表示“推动文化创新”。",
+            "form": "promote 的-ing 形式"
+          },
+          "memory": "pro 向前 + mote/move≈动：往前推、推到大家面前，让更多人看到 → 推动；推广；促进。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-3",
+          "memoryHeadword": "promote"
+        },
+        {
+          "start": 10,
+          "end": 18,
+          "surface": "cultural",
+          "lemma": "cultural",
+          "id": "w5-10",
+          "detail": {
+            "ipa": "/ˈkʌltʃərəl/",
+            "pos": "adj.",
+            "common": "文化的；与文化或艺术有关的",
+            "context": "文化的。本处“promoting cultural innovation”表示“推动文化创新”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 19,
+          "end": 29,
+          "surface": "innovation",
+          "lemma": "innovation",
+          "id": "w5-19",
+          "detail": {
+            "ipa": "/ˌɪnəˈveɪʃən/",
+            "pos": "n.",
+            "common": "创新；革新",
+            "context": "创新。本处“promoting cultural innovation”表示“推动文化创新”。"
+          },
+          "memory": "nov 新：核心抓住 nov＝new 新，不断创造“新”的东西 → 创新；革新。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-9",
+          "memoryHeadword": "innovation"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "01 preserve  v. 保护；保存；传承",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 11,
+          "surface": "preserve",
+          "lemma": "preserve",
+          "id": "w6-3",
+          "detail": {
+            "ipa": "/prɪˈzɜːv/",
+            "pos": "v.",
+            "common": "保护；保存；传承",
+            "context": "保护、保存、传承；使传统文化不致流失；这是本页单词讲解中的主词。"
+          },
+          "memory": "pre 提前 + serve 服务；照料：珍贵的传统文化要提前好好“照料”，才能把它完整保存下来 → 保护；保存；传承。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-1",
+          "memoryHeadword": "preserve"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "02 traditional  adj. 传统的",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 14,
+          "surface": "traditional",
+          "lemma": "traditional",
+          "id": "w7-3",
+          "detail": {
+            "ipa": "/trəˈdɪʃənəl/",
+            "pos": "adj.",
+            "common": "传统的",
+            "context": "传统的；这是本页单词讲解中的主词。"
+          },
+          "memory": "tradition 传统 + -al ……的：和 tradition 有关的 → 传统的。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-2",
+          "memoryHeadword": "traditional"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "03 promote  v. 促进；推动；推广",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 10,
+          "surface": "promote",
+          "lemma": "promote",
+          "id": "w8-3",
+          "detail": {
+            "ipa": "/prəˈməʊt/",
+            "pos": "v.",
+            "common": "促进；推动；推广",
+            "context": "弘扬、推动；这里指推动传统文化传承或文化交流；这是本页单词讲解中的主词。"
+          },
+          "memory": "pro 向前 + mote/move≈动：往前推、推到大家面前，让更多人看到 → 推动；推广；促进。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-3",
+          "memoryHeadword": "promote"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "04 strengthen  v. 加强；增强",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 13,
+          "surface": "strengthen",
+          "lemma": "strengthen",
+          "id": "w9-3",
+          "detail": {
+            "ipa": "/ˈstreŋθən/",
+            "pos": "v.",
+            "common": "加强；增强",
+            "context": "加强；这是本页单词讲解中的主词。"
+          },
+          "memory": "strength 力量；强度 + -en 使……：使某物更有 strength、更有力量 → 加强；增强。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-4",
+          "memoryHeadword": "strengthen"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "05 inherit  v. 继承；传承",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 10,
+          "surface": "inherit",
+          "lemma": "inherit",
+          "id": "w10-3",
+          "detail": {
+            "ipa": "/ɪnˈherɪt/",
+            "pos": "v.",
+            "common": "继承；传承",
+            "context": "传承；使文化与美德得以代代延续；这是本页单词讲解中的主词。"
+          },
+          "memory": "in 在里面 + her 她的 + it 它：家里面 her 她的 it 那件东西留给了下一代 → 继承；传承。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-5",
+          "memoryHeadword": "inherit"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "06 virtue  n. 美德；品德",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 9,
+          "surface": "virtue",
+          "lemma": "virtue",
+          "id": "w11-3",
+          "detail": {
+            "ipa": "/ˈvɜːtʃuː/",
+            "pos": "n.",
+            "common": "美德；品德",
+            "context": "美德；值得传承的道德品质；这是本页单词讲解中的主词。"
+          },
+          "memory": "vir≈very 非常 + tue≈true 真实的；正直的：做人“very true”，真诚、正直 → 是一种美德；品德。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-6",
+          "memoryHeadword": "virtue"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "07 respect  v. 尊重；尊敬",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 10,
+          "surface": "respect",
+          "lemma": "respect",
+          "id": "w12-3",
+          "detail": {
+            "ipa": "/rɪˈspekt/",
+            "pos": "v.",
+            "common": "尊重；尊敬",
+            "context": "尊重；根据对象指尊重父母、选择、规则或文化多样性；这是本页单词讲解中的主词。"
+          },
+          "memory": "spect 看：真正认真地“看待”别人、重视别人的选择和感受 → 尊重；尊敬。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-7",
+          "memoryHeadword": "respect"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "08 diversity  n. 多样性；多元化",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 12,
+          "surface": "diversity",
+          "lemma": "diversity",
+          "id": "w13-3",
+          "detail": {
+            "ipa": "/daɪˈvɜːsəti/",
+            "pos": "n.",
+            "common": "多样性；多元化",
+            "context": "多样性；强调不同文化形式的丰富共存；这是本页单词讲解中的主词。"
+          },
+          "memory": "diverse 多种多样的 + -ity 名词后缀：各种不同的人和文化汇聚在一起 → 多样性；多元化。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-8",
+          "memoryHeadword": "diversity"
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "09 innovation  n. 创新；革新",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 13,
+          "surface": "innovation",
+          "lemma": "innovation",
+          "id": "w14-3",
+          "detail": {
+            "ipa": "/ˌɪnəˈveɪʃən/",
+            "pos": "n.",
+            "common": "创新；革新",
+            "context": "创新；这是本页单词讲解中的主词。"
+          },
+          "memory": "nov 新：核心抓住 nov＝new 新，不断创造“新”的东西 → 创新；革新。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-9",
+          "memoryHeadword": "innovation"
+        }
+      ]
+    }
+  ]
+}

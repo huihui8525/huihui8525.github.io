@@ -1,0 +1,916 @@
+{
+  "route": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+  "blocks": [
+    {
+      "index": 0,
+      "text": "First and foremost, 【数据特征】 can be partly explained by the tangible benefits, including A, B and C.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "原因1 · 从中获益",
+      "items": [
+        {
+          "id": "b0-w0",
+          "start": 10,
+          "end": 18,
+          "surface": "foremost",
+          "lemma": "foremost",
+          "context": "与 first and 构成“首先／首要的是”，用来引出第一个原因。",
+          "detail": {
+            "ipa": "/ˈfɔːrmoʊst/",
+            "pos": "adv.",
+            "common": "首先；首要地",
+            "context": "与 first and 构成“首先／首要的是”，用来引出第一个原因。"
+          }
+        },
+        {
+          "id": "b0-w1",
+          "start": 34,
+          "end": 40,
+          "surface": "partly",
+          "lemma": "partly",
+          "context": "在一定程度上；说明益处可以解释这一现象的一部分原因，并不是唯一原因。",
+          "detail": {
+            "ipa": "/ˈpɑːrtli/",
+            "pos": "adv.",
+            "common": "部分地；在一定程度上",
+            "context": "在一定程度上；说明益处可以解释这一现象的一部分原因，并不是唯一原因。"
+          }
+        },
+        {
+          "id": "b0-w2",
+          "start": 41,
+          "end": 50,
+          "surface": "explained",
+          "lemma": "explain",
+          "context": "解释；此处为被动表达 explained by，表示数据特征可以用后面的益处来解释。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-0",
+          "ipa": "/ɪkˈspleɪn/",
+          "pos": "v.",
+          "meaning": "解释；说明",
+          "memory": "plain 清楚的；明白的：把一件事情说得 plain、说清楚，就是 explain → 解释；说明。",
+          "sourceWord": "explain"
+        },
+        {
+          "id": "b0-w3",
+          "start": 58,
+          "end": 66,
+          "surface": "tangible",
+          "lemma": "tangible",
+          "context": "切实的、实际可感受到的；修饰 benefits，强调实际好处。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-1",
+          "ipa": "/ˈtændʒəbl/",
+          "pos": "adj.",
+          "meaning": "切实的；有形的",
+          "memory": "tang “烫” + ible 能……的：能“烫”到手、能真切感受到，说明不是虚的 → 切实的；有形的。",
+          "sourceWord": "tangible"
+        },
+        {
+          "id": "b0-w4",
+          "start": 67,
+          "end": 75,
+          "surface": "benefits",
+          "lemma": "benefit",
+          "context": "益处、好处；这里指人们从产品、服务或活动中获得的实际好处。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-2",
+          "ipa": "/ˈbenɪfɪt/",
+          "pos": "n.",
+          "meaning": "益处；好处",
+          "memory": "Be 变 + ne 能 + fit，重点抓 fit 健康的；合适的：能让你变得更 fit，就是一种 benefit → 益处；好处。",
+          "sourceWord": "benefit"
+        },
+        {
+          "id": "b0-w5",
+          "start": 77,
+          "end": 86,
+          "surface": "including",
+          "lemma": "including",
+          "context": "包括；引出三项具体益处 A、B 和 C。",
+          "detail": {
+            "ipa": "/ɪnˈkluːdɪŋ/",
+            "pos": "prep.",
+            "common": "包括；包含在内",
+            "context": "包括；引出三项具体益处 A、B 和 C。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "this pattern",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "数据特征表达",
+      "items": [
+        {
+          "id": "b1-w0",
+          "start": 5,
+          "end": 12,
+          "surface": "pattern",
+          "lemma": "pattern",
+          "context": "上述图表呈现的数据格局；用来概括前文描述的数据特征。此处“this pattern”表示“上述数据格局”。",
+          "detail": {
+            "ipa": "/ˈpætərn/",
+            "pos": "n.",
+            "common": "模式；规律；图案；分布格局",
+            "context": "上述图表呈现的数据格局；用来概括前文描述的数据特征。此处“this pattern”表示“上述数据格局”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "the increase",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "数据特征表达",
+      "items": [
+        {
+          "id": "b2-w0",
+          "start": 4,
+          "end": 12,
+          "surface": "increase",
+          "lemma": "increase",
+          "context": "增长、增加；这里是名词，概括图表中数量上升的情况。此处“the increase”表示“上述增长”。",
+          "detail": {
+            "ipa": "/ˈɪnkriːs/",
+            "pos": "n.",
+            "common": "增加；增长；增长量",
+            "context": "增长、增加；这里是名词，概括图表中数量上升的情况。此处“the increase”表示“上述增长”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "the increase in X",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "数据特征表达",
+      "items": [
+        {
+          "id": "b3-w0",
+          "start": 4,
+          "end": 12,
+          "surface": "increase",
+          "lemma": "increase",
+          "context": "增长、增加；这里是名词，概括图表中数量上升的情况。此处“the increase in X”表示“X 的增长”。",
+          "detail": {
+            "ipa": "/ˈɪnkriːs/",
+            "pos": "n.",
+            "common": "增加；增长；增长量",
+            "context": "增长、增加；这里是名词，概括图表中数量上升的情况。此处“the increase in X”表示“X 的增长”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "this pattern",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "数据特征表达",
+      "items": [
+        {
+          "id": "b4-w0",
+          "start": 5,
+          "end": 12,
+          "surface": "pattern",
+          "lemma": "pattern",
+          "context": "上述图表呈现的数据格局；用来概括前文描述的数据特征。此处“this pattern”表示“上述数据格局”。",
+          "detail": {
+            "ipa": "/ˈpætərn/",
+            "pos": "n.",
+            "common": "模式；规律；图案；分布格局",
+            "context": "上述图表呈现的数据格局；用来概括前文描述的数据特征。此处“this pattern”表示“上述数据格局”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "the high proportion",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "数据特征表达",
+      "items": [
+        {
+          "id": "b5-w0",
+          "start": 4,
+          "end": 8,
+          "surface": "high",
+          "lemma": "high",
+          "context": "高的。此处“the high proportion”表示“上述较高比例”。",
+          "detail": {
+            "ipa": "/haɪ/",
+            "pos": "adj.",
+            "common": "高的；程度高的；数量大的",
+            "context": "高的。此处“the high proportion”表示“上述较高比例”。"
+          }
+        },
+        {
+          "id": "b5-w1",
+          "start": 9,
+          "end": 19,
+          "surface": "proportion",
+          "lemma": "proportion",
+          "context": "比例、占比；表示某一类人在受访者或总体中所占的份额。此处“the high proportion”表示“上述较高比例”。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-8",
+          "ipa": "/prəˈpɔːʃn/",
+          "pos": "n.",
+          "meaning": "比例；占比",
+          "memory": "portion 部分；份额：看每一个 portion 部分到底占多少，就是看 proportion → 比例；占比。",
+          "sourceWord": "proportion"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "the high proportion of people who choose to do X",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "数据特征表达",
+      "items": [
+        {
+          "id": "b6-w0",
+          "start": 4,
+          "end": 8,
+          "surface": "high",
+          "lemma": "high",
+          "context": "高的。此处“the high proportion of people who choose to do X”表示“选择做 X 的人所占的较高比例”。",
+          "detail": {
+            "ipa": "/haɪ/",
+            "pos": "adj.",
+            "common": "高的；程度高的；数量大的",
+            "context": "高的。此处“the high proportion of people who choose to do X”表示“选择做 X 的人所占的较高比例”。"
+          }
+        },
+        {
+          "id": "b6-w1",
+          "start": 9,
+          "end": 19,
+          "surface": "proportion",
+          "lemma": "proportion",
+          "context": "比例、占比；表示某一类人在受访者或总体中所占的份额。此处“the high proportion of people who choose to do X”表示“选择做 X 的人所占的较高比例”。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-8",
+          "ipa": "/prəˈpɔːʃn/",
+          "pos": "n.",
+          "meaning": "比例；占比",
+          "memory": "portion 部分；份额：看每一个 portion 部分到底占多少，就是看 proportion → 比例；占比。",
+          "sourceWord": "proportion"
+        },
+        {
+          "id": "b6-w2",
+          "start": 23,
+          "end": 29,
+          "surface": "people",
+          "lemma": "people",
+          "context": "人。此处“the high proportion of people who choose to do X”表示“选择做 X 的人所占的较高比例”。",
+          "detail": {
+            "ipa": "/ˈpiːpəl/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "context": "人。此处“the high proportion of people who choose to do X”表示“选择做 X 的人所占的较高比例”。"
+          }
+        },
+        {
+          "id": "b6-w3",
+          "start": 34,
+          "end": 40,
+          "surface": "choose",
+          "lemma": "choose",
+          "context": "选择。此处“the high proportion of people who choose to do X”表示“选择做 X 的人所占的较高比例”。",
+          "detail": {
+            "ipa": "/tʃuːz/",
+            "pos": "v.",
+            "common": "选择；挑选；决定",
+            "context": "选择。此处“the high proportion of people who choose to do X”表示“选择做 X 的人所占的较高比例”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "this pattern",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "数据特征表达",
+      "items": [
+        {
+          "id": "b7-w0",
+          "start": 5,
+          "end": 12,
+          "surface": "pattern",
+          "lemma": "pattern",
+          "context": "上述图表呈现的数据格局；用来概括前文描述的数据特征。此处“this pattern”表示“上述数据格局”。",
+          "detail": {
+            "ipa": "/ˈpætərn/",
+            "pos": "n.",
+            "common": "模式；规律；图案；分布格局",
+            "context": "上述图表呈现的数据格局；用来概括前文描述的数据特征。此处“this pattern”表示“上述数据格局”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "respondents' generally positive views",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "数据特征表达",
+      "items": [
+        {
+          "id": "b8-w0",
+          "start": 0,
+          "end": 11,
+          "surface": "respondents",
+          "lemma": "respondent",
+          "context": "受访者；指参加调查并作出回答的人。此处“respondents' generally positive views”表示“受访者总体积极的看法”。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-9",
+          "ipa": "/rɪˈspɒndənt/",
+          "pos": "n.",
+          "meaning": "受访者；回答者",
+          "memory": "respond 回答；回应 + ent 人：负责 respond、作出回答的那个人，就是 respondent → 受访者；回答者。",
+          "sourceWord": "respondent"
+        },
+        {
+          "id": "b8-w1",
+          "start": 13,
+          "end": 22,
+          "surface": "generally",
+          "lemma": "generally",
+          "context": "总体上、普遍地；修饰 positive，概括受访者整体的评价倾向。此处“respondents' generally positive views”表示“受访者总体积极的看法”。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-10",
+          "ipa": "/ˈdʒenrəli/",
+          "pos": "adv.",
+          "meaning": "总体上；通常",
+          "memory": "gene 基因 + rally 集会：把各种 gene 都 rally 聚到一起，从整体来看 → 总体上；通常。",
+          "sourceWord": "generally"
+        },
+        {
+          "id": "b8-w2",
+          "start": 23,
+          "end": 31,
+          "surface": "positive",
+          "lemma": "positive",
+          "context": "积极的、正面的；这里形容受访者对主题的评价。此处“respondents' generally positive views”表示“受访者总体积极的看法”。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-11",
+          "ipa": "/ˈpɒzətɪv/",
+          "pos": "adj.",
+          "meaning": "积极的；正面的",
+          "memory": "po + sit 坐 + ive：sit 坐得端正，心态也摆正，给出正面的评价 → 积极的；正面的。",
+          "sourceWord": "positive"
+        },
+        {
+          "id": "b8-w3",
+          "start": 32,
+          "end": 37,
+          "surface": "views",
+          "lemma": "view",
+          "context": "看法、评价；这里指受访者对图表主题的意见，不是景色。此处“respondents' generally positive views”表示“受访者总体积极的看法”。",
+          "detail": {
+            "ipa": "/vjuːz/",
+            "pos": "n.",
+            "common": "看法；观点；视野；景色",
+            "form": "view 的复数形式",
+            "context": "看法、评价；这里指受访者对图表主题的意见，不是景色。此处“respondents' generally positive views”表示“受访者总体积极的看法”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "respondents' generally positive views of X",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "数据特征表达",
+      "items": [
+        {
+          "id": "b9-w0",
+          "start": 0,
+          "end": 11,
+          "surface": "respondents",
+          "lemma": "respondent",
+          "context": "受访者；指参加调查并作出回答的人。此处“respondents' generally positive views of X”表示“受访者对 X 总体积极的看法”。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-9",
+          "ipa": "/rɪˈspɒndənt/",
+          "pos": "n.",
+          "meaning": "受访者；回答者",
+          "memory": "respond 回答；回应 + ent 人：负责 respond、作出回答的那个人，就是 respondent → 受访者；回答者。",
+          "sourceWord": "respondent"
+        },
+        {
+          "id": "b9-w1",
+          "start": 13,
+          "end": 22,
+          "surface": "generally",
+          "lemma": "generally",
+          "context": "总体上、普遍地；修饰 positive，概括受访者整体的评价倾向。此处“respondents' generally positive views of X”表示“受访者对 X 总体积极的看法”。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-10",
+          "ipa": "/ˈdʒenrəli/",
+          "pos": "adv.",
+          "meaning": "总体上；通常",
+          "memory": "gene 基因 + rally 集会：把各种 gene 都 rally 聚到一起，从整体来看 → 总体上；通常。",
+          "sourceWord": "generally"
+        },
+        {
+          "id": "b9-w2",
+          "start": 23,
+          "end": 31,
+          "surface": "positive",
+          "lemma": "positive",
+          "context": "积极的、正面的；这里形容受访者对主题的评价。此处“respondents' generally positive views of X”表示“受访者对 X 总体积极的看法”。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-11",
+          "ipa": "/ˈpɒzətɪv/",
+          "pos": "adj.",
+          "meaning": "积极的；正面的",
+          "memory": "po + sit 坐 + ive：sit 坐得端正，心态也摆正，给出正面的评价 → 积极的；正面的。",
+          "sourceWord": "positive"
+        },
+        {
+          "id": "b9-w3",
+          "start": 32,
+          "end": 37,
+          "surface": "views",
+          "lemma": "view",
+          "context": "看法、评价；这里指受访者对图表主题的意见，不是景色。此处“respondents' generally positive views of X”表示“受访者对 X 总体积极的看法”。",
+          "detail": {
+            "ipa": "/vjuːz/",
+            "pos": "n.",
+            "common": "看法；观点；视野；景色",
+            "form": "view 的复数形式",
+            "context": "看法、评价；这里指受访者对图表主题的意见，不是景色。此处“respondents' generally positive views of X”表示“受访者对 X 总体积极的看法”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": " explain  v. 解释；说明",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b10-w0",
+          "start": 1,
+          "end": 8,
+          "surface": "explain",
+          "lemma": "explain",
+          "context": "解释；此处为被动表达 explained by，表示数据特征可以用后面的益处来解释。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-0",
+          "ipa": "/ɪkˈspleɪn/",
+          "pos": "v.",
+          "meaning": "解释；说明",
+          "memory": "plain 清楚的；明白的：把一件事情说得 plain、说清楚，就是 explain → 解释；说明。",
+          "sourceWord": "explain"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": " tangible  adj. 切实的；有形的",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b11-w0",
+          "start": 1,
+          "end": 9,
+          "surface": "tangible",
+          "lemma": "tangible",
+          "context": "切实的、实际可感受到的；修饰 benefits，强调实际好处。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-1",
+          "ipa": "/ˈtændʒəbl/",
+          "pos": "adj.",
+          "meaning": "切实的；有形的",
+          "memory": "tang “烫” + ible 能……的：能“烫”到手、能真切感受到，说明不是虚的 → 切实的；有形的。",
+          "sourceWord": "tangible"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": " benefit  n. 益处；好处",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b12-w0",
+          "start": 1,
+          "end": 8,
+          "surface": "benefit",
+          "lemma": "benefit",
+          "context": "益处、好处；这里指人们从产品、服务或活动中获得的实际好处。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-2",
+          "ipa": "/ˈbenɪfɪt/",
+          "pos": "n.",
+          "meaning": "益处；好处",
+          "memory": "Be 变 + ne 能 + fit，重点抓 fit 健康的；合适的：能让你变得更 fit，就是一种 benefit → 益处；好处。",
+          "sourceWord": "benefit"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": " deliver  v. 带来；提供；递送",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b13-w0",
+          "start": 1,
+          "end": 8,
+          "surface": "deliver",
+          "lemma": "deliver",
+          "context": "带来、提供实际益处",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-3",
+          "ipa": "/dɪˈlɪvə/",
+          "pos": "v.",
+          "meaning": "带来；提供；递送",
+          "memory": "De 递送 + live 生活：把产品和服务“送进”你的 live 生活里，给你带来实际价值 → 带来；提供；递送。",
+          "sourceWord": "deliver"
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": " rapid  adj. 快速的；迅速的",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b14-w0",
+          "start": 1,
+          "end": 6,
+          "surface": "rapid",
+          "lemma": "rapid",
+          "context": "快速的",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-4",
+          "ipa": "/ˈræpɪd/",
+          "pos": "adj.",
+          "meaning": "快速的；迅速的",
+          "memory": "rap 说唱：rap 的节奏通常特别快 → 快速的；迅速的。",
+          "sourceWord": "rapid"
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": " steady  adj. 稳定的；持续的",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b15-w0",
+          "start": 1,
+          "end": 7,
+          "surface": "steady",
+          "lemma": "steady",
+          "context": "稳定的、持续的",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-5",
+          "ipa": "/ˈstedi/",
+          "pos": "adj.",
+          "meaning": "稳定的；持续的",
+          "memory": "ready 准备好的：准备得越充分，状态越稳 → 稳定的；持续的。",
+          "sourceWord": "steady"
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": " popularity  n. 流行；受欢迎程度",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b16-w0",
+          "start": 1,
+          "end": 11,
+          "surface": "popularity",
+          "lemma": "popularity",
+          "context": "受欢迎程度、流行程度",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-6",
+          "ipa": "/ˌpɒpjuˈlærəti/",
+          "pos": "n.",
+          "meaning": "流行；受欢迎程度",
+          "memory": "popular 受欢迎的 + ity 名词后缀：一个东西有多 popular，就是它的 popularity → 流行；受欢迎程度。",
+          "sourceWord": "popularity"
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": " preference  n. 偏好；偏爱",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b17-w0",
+          "start": 1,
+          "end": 11,
+          "surface": "preference",
+          "lemma": "preference",
+          "context": "偏好、倾向",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-7",
+          "ipa": "/ˈprefrəns/",
+          "pos": "n.",
+          "meaning": "偏好；偏爱",
+          "memory": "prefer 更喜欢 + ence 名词尾巴：你更喜欢什么，你对什么就有 preference → 偏好；偏爱。",
+          "sourceWord": "preference"
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": " proportion  n. 比例；占比",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b18-w0",
+          "start": 1,
+          "end": 11,
+          "surface": "proportion",
+          "lemma": "proportion",
+          "context": "比例、占比；表示某一类人在受访者或总体中所占的份额。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-8",
+          "ipa": "/prəˈpɔːʃn/",
+          "pos": "n.",
+          "meaning": "比例；占比",
+          "memory": "portion 部分；份额：看每一个 portion 部分到底占多少，就是看 proportion → 比例；占比。",
+          "sourceWord": "proportion"
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "text": " respondent  n. 受访者；回答者",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b19-w0",
+          "start": 1,
+          "end": 11,
+          "surface": "respondent",
+          "lemma": "respondent",
+          "context": "受访者；指参加调查并作出回答的人。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-9",
+          "ipa": "/rɪˈspɒndənt/",
+          "pos": "n.",
+          "meaning": "受访者；回答者",
+          "memory": "respond 回答；回应 + ent 人：负责 respond、作出回答的那个人，就是 respondent → 受访者；回答者。",
+          "sourceWord": "respondent"
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "text": " generally  adv. 总体上；通常",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b20-w0",
+          "start": 1,
+          "end": 10,
+          "surface": "generally",
+          "lemma": "generally",
+          "context": "总体上、普遍地；修饰 positive，概括受访者整体的评价倾向。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-10",
+          "ipa": "/ˈdʒenrəli/",
+          "pos": "adv.",
+          "meaning": "总体上；通常",
+          "memory": "gene 基因 + rally 集会：把各种 gene 都 rally 聚到一起，从整体来看 → 总体上；通常。",
+          "sourceWord": "generally"
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "text": " positive  adj. 积极的；正面的",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b21-w0",
+          "start": 1,
+          "end": 9,
+          "surface": "positive",
+          "lemma": "positive",
+          "context": "正面的、积极的；用于形容受访者的看法或希望营造的社会氛围。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-11",
+          "ipa": "/ˈpɒzətɪv/",
+          "pos": "adj.",
+          "meaning": "积极的；正面的",
+          "memory": "po + sit 坐 + ive：sit 坐得端正，心态也摆正，给出正面的评价 → 积极的；正面的。",
+          "sourceWord": "positive"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-0",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 0,
+      "heading": "explain  v. 解释；说明",
+      "word": "explain",
+      "lemmas": [
+        "explain"
+      ],
+      "ipa": "/ɪkˈspleɪn/",
+      "pos": "v.",
+      "meaning": "解释；说明",
+      "memory": "plain 清楚的；明白的：把一件事情说得 plain、说清楚，就是 explain → 解释；说明。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-1",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 1,
+      "heading": "tangible  adj. 切实的；有形的",
+      "word": "tangible",
+      "lemmas": [
+        "tangible"
+      ],
+      "ipa": "/ˈtændʒəbl/",
+      "pos": "adj.",
+      "meaning": "切实的；有形的",
+      "memory": "tang “烫” + ible 能……的：能“烫”到手、能真切感受到，说明不是虚的 → 切实的；有形的。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-2",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 2,
+      "heading": "benefit  n. 益处；好处",
+      "word": "benefit",
+      "lemmas": [
+        "benefit"
+      ],
+      "ipa": "/ˈbenɪfɪt/",
+      "pos": "n.",
+      "meaning": "益处；好处",
+      "memory": "Be 变 + ne 能 + fit，重点抓 fit 健康的；合适的：能让你变得更 fit，就是一种 benefit → 益处；好处。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-8",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 8,
+      "heading": "proportion  n. 比例；占比",
+      "word": "proportion",
+      "lemmas": [
+        "proportion"
+      ],
+      "ipa": "/prəˈpɔːʃn/",
+      "pos": "n.",
+      "meaning": "比例；占比",
+      "memory": "portion 部分；份额：看每一个 portion 部分到底占多少，就是看 proportion → 比例；占比。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-9",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 9,
+      "heading": "respondent  n. 受访者；回答者",
+      "word": "respondent",
+      "lemmas": [
+        "respondent"
+      ],
+      "ipa": "/rɪˈspɒndənt/",
+      "pos": "n.",
+      "meaning": "受访者；回答者",
+      "memory": "respond 回答；回应 + ent 人：负责 respond、作出回答的那个人，就是 respondent → 受访者；回答者。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-10",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 10,
+      "heading": "generally  adv. 总体上；通常",
+      "word": "generally",
+      "lemmas": [
+        "generally"
+      ],
+      "ipa": "/ˈdʒenrəli/",
+      "pos": "adv.",
+      "meaning": "总体上；通常",
+      "memory": "gene 基因 + rally 集会：把各种 gene 都 rally 聚到一起，从整体来看 → 总体上；通常。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-11",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 11,
+      "heading": "positive  adj. 积极的；正面的",
+      "word": "positive",
+      "lemmas": [
+        "positive"
+      ],
+      "ipa": "/ˈpɒzətɪv/",
+      "pos": "adj.",
+      "meaning": "积极的；正面的",
+      "memory": "po + sit 坐 + ive：sit 坐得端正，心态也摆正，给出正面的评价 → 积极的；正面的。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-3",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 3,
+      "heading": "deliver  v. 带来；提供；递送",
+      "word": "deliver",
+      "lemmas": [
+        "deliver"
+      ],
+      "ipa": "/dɪˈlɪvə/",
+      "pos": "v.",
+      "meaning": "带来；提供；递送",
+      "memory": "De 递送 + live 生活：把产品和服务“送进”你的 live 生活里，给你带来实际价值 → 带来；提供；递送。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-4",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 4,
+      "heading": "rapid  adj. 快速的；迅速的",
+      "word": "rapid",
+      "lemmas": [
+        "rapid"
+      ],
+      "ipa": "/ˈræpɪd/",
+      "pos": "adj.",
+      "meaning": "快速的；迅速的",
+      "memory": "rap 说唱：rap 的节奏通常特别快 → 快速的；迅速的。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-5",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 5,
+      "heading": "steady  adj. 稳定的；持续的",
+      "word": "steady",
+      "lemmas": [
+        "steady"
+      ],
+      "ipa": "/ˈstedi/",
+      "pos": "adj.",
+      "meaning": "稳定的；持续的",
+      "memory": "ready 准备好的：准备得越充分，状态越稳 → 稳定的；持续的。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-6",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 6,
+      "heading": "popularity  n. 流行；受欢迎程度",
+      "word": "popularity",
+      "lemmas": [
+        "popularity"
+      ],
+      "ipa": "/ˌpɒpjuˈlærəti/",
+      "pos": "n.",
+      "meaning": "流行；受欢迎程度",
+      "memory": "popular 受欢迎的 + ity 名词后缀：一个东西有多 popular，就是它的 popularity → 流行；受欢迎程度。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-7",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 7,
+      "heading": "preference  n. 偏好；偏爱",
+      "word": "preference",
+      "lemmas": [
+        "preference"
+      ],
+      "ipa": "/ˈprefrəns/",
+      "pos": "n.",
+      "meaning": "偏好；偏爱",
+      "memory": "prefer 更喜欢 + ence 名词尾巴：你更喜欢什么，你对什么就有 preference → 偏好；偏爱。"
+    }
+  ],
+  "detailVersion": "20260917-benefit1"
+}

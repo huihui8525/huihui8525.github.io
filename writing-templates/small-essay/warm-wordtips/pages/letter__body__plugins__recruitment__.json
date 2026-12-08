@@ -1,0 +1,1369 @@
+{
+  "version": "20260911-small-warm1",
+  "route": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/recruitment/",
+  "sources": [],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "判断：看到“招人＋duties / requirements / qualifications / applicants / volunteers”，使用【招募】。",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 9,
+          "end": 15,
+          "surface": "duties",
+          "lemma": "duty",
+          "id": "w0-9",
+          "detail": {
+            "ipa": "/ˈduːtiz/",
+            "pos": "n.",
+            "common": "职责；义务；任务",
+            "context": "职责；用于招募时说明参与者需要完成的任务。此处用于“duties / requirements / qualifications”这一表达。",
+            "form": "duty 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 18,
+          "end": 30,
+          "surface": "requirements",
+          "lemma": "requirement",
+          "id": "w0-18",
+          "detail": {
+            "ipa": "/rɪˈkwaɪərmənts/",
+            "pos": "n.",
+            "common": "要求；条件；必需之物",
+            "context": "要求、条件；此处是任务或岗位对参与者的要求。此处用于“duties / requirements / qualifications / applicants”这一表达。",
+            "form": "requirement 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 33,
+          "end": 47,
+          "surface": "qualifications",
+          "lemma": "qualification",
+          "id": "w0-33",
+          "detail": {
+            "ipa": "/ˌkwɑːlɪfɪˈkeɪʃənz/",
+            "pos": "n.",
+            "common": "资格；资历；合格条件",
+            "context": "资格条件；说明申请者需要具备的能力或资历。此处用于“requirements / qualifications / applicants / volunteers”这一表达。",
+            "form": "qualification 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 50,
+          "end": 60,
+          "surface": "applicants",
+          "lemma": "applicant",
+          "id": "w0-50",
+          "detail": {
+            "ipa": "/ˈæplɪkənts/",
+            "pos": "n.",
+            "common": "申请人；应聘者",
+            "context": "申请者；申请参加活动或担任志愿者的人。此处用于“qualifications / applicants / volunteers”这一表达。",
+            "form": "applicant 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 63,
+          "end": 73,
+          "surface": "volunteers",
+          "lemma": "volunteer",
+          "id": "w0-63",
+          "detail": {
+            "ipa": "/ˌvɑːlənˈtɪrz/",
+            "pos": "n.",
+            "common": "志愿者；自愿参加者",
+            "context": "志愿者。此处用于“applicants / volunteers”这一表达。",
+            "form": "volunteer 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "The main duties include A and B.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 8,
+          "surface": "main",
+          "lemma": "main",
+          "id": "w1-4",
+          "detail": {
+            "ipa": "/meɪn/",
+            "pos": "adj.",
+            "common": "主要的；最重要的",
+            "context": "主要的。本处 The main duties include 表示“主要职责包括”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 9,
+          "end": 15,
+          "surface": "duties",
+          "lemma": "duty",
+          "id": "w1-9",
+          "detail": {
+            "ipa": "/ˈduːtiz/",
+            "pos": "n.",
+            "common": "职责；义务；任务",
+            "context": "职责；用于招募时说明参与者需要完成的任务。本处 The main duties include 表示“主要职责包括”。",
+            "form": "duty 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 16,
+          "end": 23,
+          "surface": "include",
+          "lemma": "include",
+          "id": "w1-16",
+          "detail": {
+            "ipa": "/ɪnˈkluːd/",
+            "pos": "v.",
+            "common": "包括；包含",
+            "context": "包括；列举活动安排、故事内容或主要职责。本处 The main duties include 表示“主要职责包括”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Applicants should be C and D.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "Applicants",
+          "lemma": "applicant",
+          "id": "w2-0",
+          "detail": {
+            "ipa": "/ˈæplɪkənts/",
+            "pos": "n.",
+            "common": "申请人；应聘者",
+            "context": "申请者；申请参加活动或担任志愿者的人。本处 Applicants should be 表示“申请者应当具备以下条件”。",
+            "form": "applicant 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "调查／项目collect and organize information / conduct interviews",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 5,
+          "end": 12,
+          "surface": "collect",
+          "lemma": "collect",
+          "id": "w3-5",
+          "detail": {
+            "ipa": "/kəˈlekt/",
+            "pos": "v.",
+            "common": "收集；汇集；领取",
+            "context": "收集。此处用于“collect and organize”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 17,
+          "end": 25,
+          "surface": "organize",
+          "lemma": "organize",
+          "id": "w3-17",
+          "detail": {
+            "ipa": "/ˈɔːrɡənaɪz/",
+            "pos": "v.",
+            "common": "组织；安排；整理",
+            "context": "组织。本处 organize information 表示“整理信息”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 26,
+          "end": 37,
+          "surface": "information",
+          "lemma": "information",
+          "id": "w3-26",
+          "detail": {
+            "ipa": "/ˌɪnfərˈmeɪʃən/",
+            "pos": "n.",
+            "common": "信息；资料",
+            "context": "信息。本处 organize information 表示“整理信息”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 40,
+          "end": 47,
+          "surface": "conduct",
+          "lemma": "conduct",
+          "id": "w3-40",
+          "detail": {
+            "ipa": "/kənˈdʌkt/",
+            "pos": "v.",
+            "common": "进行；实施；组织",
+            "context": "进行、开展；conduct interviews 指进行访谈。本处 conduct interviews 表示“进行访谈”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 48,
+          "end": 58,
+          "surface": "interviews",
+          "lemma": "interview",
+          "id": "w3-48",
+          "detail": {
+            "ipa": "/ˈɪntərvjuːz/",
+            "pos": "n.",
+            "common": "采访；访谈；面试",
+            "context": "采访。本处 conduct interviews 表示“进行访谈”。",
+            "form": "interview 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "接待welcome the guests / guide the participants",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 2,
+          "end": 9,
+          "surface": "welcome",
+          "lemma": "welcome",
+          "id": "w4-2",
+          "detail": {
+            "ipa": "/ˈwelkəm/",
+            "pos": "v.",
+            "common": "欢迎；迎接",
+            "context": "欢迎。本处 welcome the guests 表示“迎接来宾”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 14,
+          "end": 20,
+          "surface": "guests",
+          "lemma": "guest",
+          "id": "w4-14",
+          "detail": {
+            "ipa": "/ɡests/",
+            "pos": "n.",
+            "common": "客人；来宾",
+            "context": "客人。本处 welcome the guests 表示“迎接来宾”。",
+            "form": "guest 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 23,
+          "end": 28,
+          "surface": "guide",
+          "lemma": "guide",
+          "id": "w4-23",
+          "detail": {
+            "ipa": "/ɡaɪd/",
+            "pos": "v.",
+            "common": "引导；带领；导游",
+            "context": "引导。本处 guide the participants 表示“引导参与者”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 33,
+          "end": 45,
+          "surface": "participants",
+          "lemma": "participant",
+          "id": "w4-33",
+          "detail": {
+            "ipa": "/pɑːrˈtɪsɪpənts/",
+            "pos": "n.",
+            "common": "参与者；参加者",
+            "context": "参与者。本处 guide the participants 表示“引导参与者”。",
+            "form": "participant 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "活动prepare the materials / help with the activities",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 2,
+          "end": 9,
+          "surface": "prepare",
+          "lemma": "prepare",
+          "id": "w5-2",
+          "detail": {
+            "ipa": "/prɪˈper/",
+            "pos": "v.",
+            "common": "准备；筹备",
+            "context": "准备。此处用于“prepare the materials”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 14,
+          "end": 23,
+          "surface": "materials",
+          "lemma": "material",
+          "id": "w5-14",
+          "detail": {
+            "ipa": "/məˈtɪriəlz/",
+            "pos": "n.",
+            "common": "材料；资料；物料",
+            "context": "资料、材料；这里指活动准备所需的文件、用品或展示材料。此处用于“the materials / help with”这一表达。",
+            "form": "material 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 26,
+          "end": 30,
+          "surface": "help",
+          "lemma": "help",
+          "id": "w5-26",
+          "detail": {
+            "ipa": "/help/",
+            "pos": "v.",
+            "common": "帮助",
+            "context": "帮助。此处用于“materials / help with the”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 40,
+          "end": 50,
+          "surface": "activities",
+          "lemma": "activity",
+          "id": "w5-40",
+          "detail": {
+            "ipa": "/ækˈtɪvətiz/",
+            "pos": "n.",
+            "common": "活动；行动；活跃状态",
+            "context": "活动。此处用于“the activities”这一表达。",
+            "form": "activity 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "会议help with registration / check the equipment",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 2,
+          "end": 6,
+          "surface": "help",
+          "lemma": "help",
+          "id": "w6-2",
+          "detail": {
+            "ipa": "/help/",
+            "pos": "v.",
+            "common": "帮助",
+            "context": "帮助。本处 help with registration 表示“协助登记”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 12,
+          "end": 24,
+          "surface": "registration",
+          "lemma": "registration",
+          "id": "w6-12",
+          "detail": {
+            "ipa": "/ˌredʒɪˈstreɪʃən/",
+            "pos": "n.",
+            "common": "登记；注册；报名",
+            "context": "登记。本处 help with registration 表示“协助登记”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 27,
+          "end": 32,
+          "surface": "check",
+          "lemma": "check",
+          "id": "w6-27",
+          "detail": {
+            "ipa": "/tʃek/",
+            "pos": "v.",
+            "common": "检查；核实；检查步骤",
+            "context": "检查。本处 check the equipment 表示“检查设备”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 37,
+          "end": 46,
+          "surface": "equipment",
+          "lemma": "equipment",
+          "id": "w6-37",
+          "detail": {
+            "ipa": "/ɪˈkwɪpmənt/",
+            "pos": "n.",
+            "common": "设备；器材",
+            "context": "设备；活动需要检查的器材，不可数名词。本处 check the equipment 表示“检查设备”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "宣传make some posters / share the event information",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 2,
+          "end": 6,
+          "surface": "make",
+          "lemma": "make",
+          "id": "w7-2",
+          "detail": {
+            "ipa": "/meɪk/",
+            "pos": "v.",
+            "common": "制作；使得；作出",
+            "context": "作出、提出；在此搭配中表示作出某种安排或行动。本处 make some posters 表示“制作一些海报”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 12,
+          "end": 19,
+          "surface": "posters",
+          "lemma": "poster",
+          "id": "w7-12",
+          "detail": {
+            "ipa": "/ˈpoʊstərz/",
+            "pos": "n.",
+            "common": "海报；招贴画",
+            "context": "海报。本处 make some posters 表示“制作一些海报”。",
+            "form": "poster 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 22,
+          "end": 27,
+          "surface": "share",
+          "lemma": "share",
+          "id": "w7-22",
+          "detail": {
+            "ipa": "/ʃer/",
+            "pos": "v.",
+            "common": "分享；共同使用",
+            "context": "分享。本处 share the event information 表示“分享活动信息”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 32,
+          "end": 37,
+          "surface": "event",
+          "lemma": "event",
+          "id": "w7-32",
+          "detail": {
+            "ipa": "/ɪˈvent/",
+            "pos": "n.",
+            "common": "活动；事件；赛事",
+            "context": "活动。本处 share the event information 表示“分享活动信息”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 38,
+          "end": 49,
+          "surface": "information",
+          "lemma": "information",
+          "id": "w7-38",
+          "detail": {
+            "ipa": "/ˌɪnfərˈmeɪʃən/",
+            "pos": "n.",
+            "common": "信息；资料",
+            "context": "信息。本处 share the event information 表示“分享活动信息”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "第一保命组responsible / patient",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 5,
+          "end": 16,
+          "surface": "responsible",
+          "lemma": "responsible",
+          "id": "w8-5",
+          "detail": {
+            "ipa": "/rɪˈspɑːnsəbəl/",
+            "pos": "adj.",
+            "common": "负责的；有责任心的",
+            "context": "有责任心的；招募参与者时要求的品质。此处用于“responsible / patient”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 19,
+          "end": 26,
+          "surface": "patient",
+          "lemma": "patient",
+          "id": "w8-19",
+          "detail": {
+            "ipa": "/ˈpeɪʃənt/",
+            "pos": "adj.",
+            "common": "有耐心的；能忍耐的",
+            "context": "有耐心的；这里是品质形容词，不是名词“病人”。此处用于“responsible / patient”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "交流型responsible / good at communication",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 3,
+          "end": 14,
+          "surface": "responsible",
+          "lemma": "responsible",
+          "id": "w9-3",
+          "detail": {
+            "ipa": "/rɪˈspɑːnsəbəl/",
+            "pos": "adj.",
+            "common": "负责的；有责任心的",
+            "context": "有责任心的；招募参与者时要求的品质。此处用于“responsible / good at”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 17,
+          "end": 21,
+          "surface": "good",
+          "lemma": "good",
+          "id": "w9-17",
+          "detail": {
+            "ipa": "/ɡʊd/",
+            "pos": "adj.",
+            "common": "好的；优秀的",
+            "context": "好的。本处 good at communication 表示“善于沟通”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 25,
+          "end": 38,
+          "surface": "communication",
+          "lemma": "communication",
+          "id": "w9-25",
+          "detail": {
+            "ipa": "/kəˌmjuːnɪˈkeɪʃən/",
+            "pos": "n.",
+            "common": "沟通；交流；通信",
+            "context": "沟通能力；指与他人交流、协作的能力。本处 good at communication 表示“善于沟通”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "团队型patient / good at teamwork",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 3,
+          "end": 10,
+          "surface": "patient",
+          "lemma": "patient",
+          "id": "w10-3",
+          "detail": {
+            "ipa": "/ˈpeɪʃənt/",
+            "pos": "adj.",
+            "common": "有耐心的；能忍耐的",
+            "context": "有耐心的；这里是品质形容词，不是名词“病人”。此处用于“patient / good at”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 13,
+          "end": 17,
+          "surface": "good",
+          "lemma": "good",
+          "id": "w10-13",
+          "detail": {
+            "ipa": "/ɡʊd/",
+            "pos": "adj.",
+            "common": "好的；优秀的",
+            "context": "好的。本处 good at teamwork 表示“善于团队合作”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 21,
+          "end": 29,
+          "surface": "teamwork",
+          "lemma": "teamwork",
+          "id": "w10-21",
+          "detail": {
+            "ipa": "/ˈtiːmwɜːrk/",
+            "pos": "n.",
+            "common": "团队合作；协作",
+            "context": "团队合作。本处 good at teamwork 表示“善于团队合作”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "国际活动responsible / fluent in English",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 4,
+          "end": 15,
+          "surface": "responsible",
+          "lemma": "responsible",
+          "id": "w11-4",
+          "detail": {
+            "ipa": "/rɪˈspɑːnsəbəl/",
+            "pos": "adj.",
+            "common": "负责的；有责任心的",
+            "context": "有责任心的；招募参与者时要求的品质。此处用于“responsible / fluent in”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 18,
+          "end": 24,
+          "surface": "fluent",
+          "lemma": "fluent",
+          "id": "w11-18",
+          "detail": {
+            "ipa": "/ˈfluːənt/",
+            "pos": "adj.",
+            "common": "流利的；熟练的",
+            "context": "流利的。本处 fluent in English 表示“英语流利”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 28,
+          "end": 35,
+          "surface": "English",
+          "lemma": "english",
+          "id": "w11-28",
+          "detail": {
+            "ipa": "/ˈɪŋɡlɪʃ/",
+            "pos": "n.",
+            "common": "英语",
+            "context": "英语；这里指英语这门语言。本处 fluent in English 表示“英语流利”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "51. Directions:",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 14,
+          "surface": "Directions",
+          "lemma": "direction",
+          "id": "w12-4",
+          "detail": {
+            "ipa": "/dəˈrekʃənz/",
+            "pos": "n.",
+            "common": "方向；指示；说明",
+            "context": "写作要求；引出题目规定的任务与限制。此处用于“Directions”这一表达。",
+            "form": "direction 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "Write a notice to recruit a student for Prof. Smith’s research project on campus sports activities. Specify the duties and requirements of the job.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "Write",
+          "lemma": "write",
+          "id": "w13-0",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。本处 Write a notice 表示“写一则告示”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 8,
+          "end": 14,
+          "surface": "notice",
+          "lemma": "notice",
+          "id": "w13-8",
+          "detail": {
+            "ipa": "/ˈnoʊtɪs/",
+            "pos": "n.",
+            "common": "通知；告示；注意",
+            "context": "通知。本处 Write a notice 表示“写一则告示”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "surface": "recruit",
+          "lemma": "recruit",
+          "id": "w13-18",
+          "detail": {
+            "ipa": "/rɪˈkruːt/",
+            "pos": "v.",
+            "common": "招募；招聘",
+            "context": "招募。此处用于“to recruit a student”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 28,
+          "end": 35,
+          "surface": "student",
+          "lemma": "student",
+          "id": "w13-28",
+          "detail": {
+            "ipa": "/ˈstuːdənt/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生。此处用于“a student for Prof”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 54,
+          "end": 62,
+          "surface": "research",
+          "lemma": "research",
+          "id": "w13-54",
+          "detail": {
+            "ipa": "/ˈriːsɜːrtʃ/",
+            "pos": "n.",
+            "common": "研究；调查",
+            "context": "研究。本处 research project on campus sports activities 表示“关于校园体育活动的研究项目”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 63,
+          "end": 70,
+          "surface": "project",
+          "lemma": "project",
+          "id": "w13-63",
+          "detail": {
+            "ipa": "/ˈprɑːdʒekt/",
+            "pos": "n.",
+            "common": "项目；研究计划",
+            "context": "项目。本处 research project on campus sports activities 表示“关于校园体育活动的研究项目”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 74,
+          "end": 80,
+          "surface": "campus",
+          "lemma": "campus",
+          "id": "w13-74",
+          "detail": {
+            "ipa": "/ˈkæmpəs/",
+            "pos": "n.",
+            "common": "校园",
+            "context": "校园。本处 research project on campus sports activities 表示“关于校园体育活动的研究项目”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 81,
+          "end": 87,
+          "surface": "sports",
+          "lemma": "sport",
+          "id": "w13-81",
+          "detail": {
+            "ipa": "/spɔːrts/",
+            "pos": "n.",
+            "common": "体育；运动",
+            "context": "体育。本处 research project on campus sports activities 表示“关于校园体育活动的研究项目”。",
+            "form": "sport 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 88,
+          "end": 98,
+          "surface": "activities",
+          "lemma": "activity",
+          "id": "w13-88",
+          "detail": {
+            "ipa": "/ækˈtɪvətiz/",
+            "pos": "n.",
+            "common": "活动；行动；活跃状态",
+            "context": "活动。本处 research project on campus sports activities 表示“关于校园体育活动的研究项目”。",
+            "form": "activity 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 100,
+          "end": 107,
+          "surface": "Specify",
+          "lemma": "specify",
+          "id": "w13-100",
+          "detail": {
+            "ipa": "/ˈspesɪfaɪ/",
+            "pos": "v.",
+            "common": "明确说明；具体列出",
+            "context": "明确说明。此处用于“Specify the duties”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 112,
+          "end": 118,
+          "surface": "duties",
+          "lemma": "duty",
+          "id": "w13-112",
+          "detail": {
+            "ipa": "/ˈduːtiz/",
+            "pos": "n.",
+            "common": "职责；义务；任务",
+            "context": "职责；用于招募时说明参与者需要完成的任务。本处 duties and requirements of the job 表示“这项工作的职责和要求”。",
+            "form": "duty 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 123,
+          "end": 135,
+          "surface": "requirements",
+          "lemma": "requirement",
+          "id": "w13-123",
+          "detail": {
+            "ipa": "/rɪˈkwaɪərmənts/",
+            "pos": "n.",
+            "common": "要求；条件；必需之物",
+            "context": "要求、条件；此处是任务或岗位对参与者的要求。本处 duties and requirements of the job 表示“这项工作的职责和要求”。",
+            "form": "requirement 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 143,
+          "end": 146,
+          "surface": "job",
+          "lemma": "job",
+          "id": "w13-143",
+          "detail": {
+            "ipa": "/dʒɑːb/",
+            "pos": "n.",
+            "common": "工作；职位；任务",
+            "context": "工作。本处 duties and requirements of the job 表示“这项工作的职责和要求”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "You should write about 100 words on the ANSWER SHEET.Do not use your own name in the notice. Use “Li Ming” instead. (10 points)",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 11,
+          "end": 16,
+          "surface": "write",
+          "lemma": "write",
+          "id": "w14-11",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。此处用于“should write about 100 words”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 27,
+          "end": 32,
+          "surface": "words",
+          "lemma": "word",
+          "id": "w14-27",
+          "detail": {
+            "ipa": "/wɜːrdz/",
+            "pos": "n.",
+            "common": "单词；词；话语",
+            "context": "单词；这里用于计算题目要求的写作长度。本处 about 100 words 表示“大约一百词，规定写作长度”。",
+            "form": "word 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 40,
+          "end": 46,
+          "surface": "ANSWER",
+          "lemma": "answer",
+          "id": "w14-40",
+          "detail": {
+            "ipa": "/ˈænsər/",
+            "pos": "n.",
+            "common": "答案；答复；回答",
+            "context": "答案。本处 the ANSWER SHEET 表示“答题纸，不是普通床单”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 47,
+          "end": 52,
+          "surface": "SHEET",
+          "lemma": "sheet",
+          "id": "w14-47",
+          "detail": {
+            "ipa": "/ʃiːt/",
+            "pos": "n.",
+            "common": "纸张；表单；薄片",
+            "context": "纸张；ANSWER SHEET 指答题纸。本处 the ANSWER SHEET 表示“答题纸，不是普通床单”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 60,
+          "end": 63,
+          "surface": "use",
+          "lemma": "use",
+          "id": "w14-60",
+          "detail": {
+            "ipa": "/juːz/",
+            "pos": "v.",
+            "common": "使用；利用",
+            "context": "使用。此处用于“not use your own”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 73,
+          "end": 77,
+          "surface": "name",
+          "lemma": "name",
+          "id": "w14-73",
+          "detail": {
+            "ipa": "/neɪm/",
+            "pos": "n./v.",
+            "common": "名字；名称；命名",
+            "context": "名字。此处用于“own name in the”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 85,
+          "end": 91,
+          "surface": "notice",
+          "lemma": "notice",
+          "id": "w14-85",
+          "detail": {
+            "ipa": "/ˈnoʊtɪs/",
+            "pos": "n.",
+            "common": "通知；告示；注意",
+            "context": "通知。此处用于“the notice. Use “Li”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 93,
+          "end": 96,
+          "surface": "Use",
+          "lemma": "use",
+          "id": "w14-93",
+          "detail": {
+            "ipa": "/juːz/",
+            "pos": "v.",
+            "common": "使用；利用",
+            "context": "使用。本处 Use “Li Ming” instead 表示“用“李明”代替真实姓名”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 107,
+          "end": 114,
+          "surface": "instead",
+          "lemma": "instead",
+          "id": "w14-107",
+          "detail": {
+            "ipa": "/ɪnˈsted/",
+            "pos": "adv.",
+            "common": "代替；反而",
+            "context": "代替。本处 Use “Li Ming” instead 表示“用“李明”代替真实姓名”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 120,
+          "end": 126,
+          "surface": "points",
+          "lemma": "point",
+          "id": "w14-120",
+          "detail": {
+            "ipa": "/pɔɪnts/",
+            "pos": "n.",
+            "common": "分数；要点；观点",
+            "context": "分；这里表示这道题的分值。此处用于“points”这一表达。",
+            "form": "point 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "The main duties include collecting and organizing information about campus sports activities, and preparing the materials.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 8,
+          "surface": "main",
+          "lemma": "main",
+          "id": "w15-4",
+          "detail": {
+            "ipa": "/meɪn/",
+            "pos": "adj.",
+            "common": "主要的；最重要的",
+            "context": "主要的。本处 The main duties include 表示“主要职责包括”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 9,
+          "end": 15,
+          "surface": "duties",
+          "lemma": "duty",
+          "id": "w15-9",
+          "detail": {
+            "ipa": "/ˈduːtiz/",
+            "pos": "n.",
+            "common": "职责；义务；任务",
+            "context": "职责；用于招募时说明参与者需要完成的任务。本处 The main duties include 表示“主要职责包括”。",
+            "form": "duty 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 16,
+          "end": 23,
+          "surface": "include",
+          "lemma": "include",
+          "id": "w15-16",
+          "detail": {
+            "ipa": "/ɪnˈkluːd/",
+            "pos": "v.",
+            "common": "包括；包含",
+            "context": "包括；列举活动安排、故事内容或主要职责。本处 The main duties include 表示“主要职责包括”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 24,
+          "end": 34,
+          "surface": "collecting",
+          "lemma": "collect",
+          "id": "w15-24",
+          "detail": {
+            "ipa": "/kəˈlektɪŋ/",
+            "pos": "v.",
+            "common": "收集；汇集；领取",
+            "context": "收集。本处 collecting and organizing information 表示“收集并整理信息”。",
+            "form": "collect 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 39,
+          "end": 49,
+          "surface": "organizing",
+          "lemma": "organize",
+          "id": "w15-39",
+          "detail": {
+            "ipa": "/ˈɔːrɡənaɪzɪŋ/",
+            "pos": "v.",
+            "common": "组织；安排；整理",
+            "context": "组织。本处 collecting and organizing information 表示“收集并整理信息”。",
+            "form": "organize 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 50,
+          "end": 61,
+          "surface": "information",
+          "lemma": "information",
+          "id": "w15-50",
+          "detail": {
+            "ipa": "/ˌɪnfərˈmeɪʃən/",
+            "pos": "n.",
+            "common": "信息；资料",
+            "context": "信息。本处 collecting and organizing information 表示“收集并整理信息”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 68,
+          "end": 74,
+          "surface": "campus",
+          "lemma": "campus",
+          "id": "w15-68",
+          "detail": {
+            "ipa": "/ˈkæmpəs/",
+            "pos": "n.",
+            "common": "校园",
+            "context": "校园。此处用于“about campus sports activities”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 75,
+          "end": 81,
+          "surface": "sports",
+          "lemma": "sport",
+          "id": "w15-75",
+          "detail": {
+            "ipa": "/spɔːrts/",
+            "pos": "n.",
+            "common": "体育；运动",
+            "context": "体育。此处用于“campus sports activities, and”这一表达。",
+            "form": "sport 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 82,
+          "end": 92,
+          "surface": "activities",
+          "lemma": "activity",
+          "id": "w15-82",
+          "detail": {
+            "ipa": "/ækˈtɪvətiz/",
+            "pos": "n.",
+            "common": "活动；行动；活跃状态",
+            "context": "活动。此处用于“sports activities, and preparing”这一表达。",
+            "form": "activity 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 98,
+          "end": 107,
+          "surface": "preparing",
+          "lemma": "prepare",
+          "id": "w15-98",
+          "detail": {
+            "ipa": "/prɪˈperɪŋ/",
+            "pos": "v.",
+            "common": "准备；筹备",
+            "context": "准备。本处 preparing the materials 表示“准备材料”。",
+            "form": "prepare 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 112,
+          "end": 121,
+          "surface": "materials",
+          "lemma": "material",
+          "id": "w15-112",
+          "detail": {
+            "ipa": "/məˈtɪriəlz/",
+            "pos": "n.",
+            "common": "材料；资料；物料",
+            "context": "资料、材料；这里指活动准备所需的文件、用品或展示材料。本处 preparing the materials 表示“准备材料”。",
+            "form": "material 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": "Applicants should be responsible and good at communication.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "Applicants",
+          "lemma": "applicant",
+          "id": "w16-0",
+          "detail": {
+            "ipa": "/ˈæplɪkənts/",
+            "pos": "n.",
+            "common": "申请人；应聘者",
+            "context": "申请者；申请参加活动或担任志愿者的人。本处 Applicants should be 表示“申请者应当具备以下条件”。",
+            "form": "applicant 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 21,
+          "end": 32,
+          "surface": "responsible",
+          "lemma": "responsible",
+          "id": "w16-21",
+          "detail": {
+            "ipa": "/rɪˈspɑːnsəbəl/",
+            "pos": "adj.",
+            "common": "负责的；有责任心的",
+            "context": "有责任心的；招募参与者时要求的品质。此处用于“be responsible and good”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 37,
+          "end": 41,
+          "surface": "good",
+          "lemma": "good",
+          "id": "w16-37",
+          "detail": {
+            "ipa": "/ɡʊd/",
+            "pos": "adj.",
+            "common": "好的；优秀的",
+            "context": "好的。本处 good at communication 表示“善于沟通”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 45,
+          "end": 58,
+          "surface": "communication",
+          "lemma": "communication",
+          "id": "w16-45",
+          "detail": {
+            "ipa": "/kəˌmjuːnɪˈkeɪʃən/",
+            "pos": "n.",
+            "common": "沟通；交流；通信",
+            "context": "沟通能力；指与他人交流、协作的能力。本处 good at communication 表示“善于沟通”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,932 @@
+{
+  "id": "material",
+  "title": "文字材料类万能模板",
+  "intro": "各段英文均可点词查看意思和记忆提示。",
+  "blocks": [
+    {
+      "id": "material-first",
+      "title": "第一段 · 表明观点和同意程度",
+      "displayText": "The author argues that 【Q】. I largely agree with this view.",
+      "translation": "作者认为，Q。我在很大程度上同意这一观点。",
+      "wordTips": true,
+      "number": "1",
+      "subtitle": "可点击英文查义",
+      "audioSrc": "/baoge/reading-review/writing-templates/universal-templates/instant/material-first-instant.m4a"
+    },
+    {
+      "id": "material-second",
+      "title": "第二段 · 分析理由与举例",
+      "displayText": "First and foremost, the value of 【T】 lies in the wide-ranging benefits it can bring, including better communication and stronger relationships. A growing body of research suggests that people who place greater emphasis on 【T】 often perform better than others in terms of personal growth, career development and quality of life. For example, in an online group discussion, this can help a student share ideas, get useful advice and build trust with classmates while working together on a difficult task.",
+      "translation": "首先，T的价值在于它能够带来的广泛益处，包括更顺畅的沟通和更牢固的人际关系。越来越多的研究表明，更加重视T的人，往往比其他人在个人成长、职业发展和生活质量方面表现更好。例如，在一次线上小组讨论中，这可以帮助学生在共同完成一项有难度的任务时分享想法、获得有用建议，并与同学建立信任。",
+      "wordTips": true,
+      "number": "2",
+      "subtitle": "可点击英文查义 · 按段领读",
+      "audioSrc": "/baoge/reading-review/writing-templates/universal-templates/instant/material-second-instant.m4a",
+      "wordEntries": [
+        {
+          "surface": "First",
+          "start": 0,
+          "end": 5,
+          "meaning": "首先",
+          "memory": "first＝第一，foremost＝最重要的；First and foremost＝首先，最重要的是。"
+        },
+        {
+          "surface": "and",
+          "start": 6,
+          "end": 9,
+          "meaning": "和；并且",
+          "memory": "把 and 看成一座小桥，连接同类内容：growth and innovation＝增长和创新。"
+        },
+        {
+          "surface": "foremost",
+          "start": 10,
+          "end": 18,
+          "meaning": "最重要的；首要的",
+          "memory": "fore 联想“前面”，most＝最；把最重要的理由放在前面 → First and foremost“首先，最重要的是”。"
+        },
+        {
+          "surface": "the",
+          "start": 20,
+          "end": 23,
+          "meaning": "这；该；表示特指",
+          "memory": "the 指读者能确定的对象：the chart＝该图表，the topic＝前面提到的那个话题。"
+        },
+        {
+          "surface": "value",
+          "start": 24,
+          "end": 29,
+          "meaning": "价值",
+          "memory": "记 the value of…“……的价值”；the value lies in…＝价值在于……。"
+        },
+        {
+          "surface": "of",
+          "start": 30,
+          "end": 32,
+          "meaning": "……的；连接名词关系",
+          "memory": "the value of…＝……的价值；把 of 前后的名词连起来理解。"
+        },
+        {
+          "surface": "lies",
+          "start": 37,
+          "end": 41,
+          "meaning": "在于",
+          "memory": "把 lie in 整体记成“在于”：价值在于它能带来的好处。"
+        },
+        {
+          "surface": "in",
+          "start": 42,
+          "end": 44,
+          "meaning": "与 lies 组成“在于”",
+          "memory": "lies in＝在于；这里不是单独表示某个地点。"
+        },
+        {
+          "surface": "the",
+          "start": 45,
+          "end": 48,
+          "meaning": "这；该；表示特指",
+          "memory": "the 指读者能确定的对象：the chart＝该图表，the topic＝前面提到的那个话题。"
+        },
+        {
+          "surface": "wide-ranging",
+          "start": 49,
+          "end": 61,
+          "meaning": "涉及面广的；广泛的",
+          "memory": "wide＝宽广的，range＝范围；覆盖的范围很宽 → wide-ranging“广泛的”。连字符连接成一个词。"
+        },
+        {
+          "surface": "benefits",
+          "start": 62,
+          "end": 70,
+          "meaning": "益处；好处",
+          "memory": "记 benefit from“从……中获益”：能从一件事中得到的好处，就是它的 benefits。"
+        },
+        {
+          "surface": "it",
+          "start": 71,
+          "end": 73,
+          "meaning": "它；指前面的主题或品质",
+          "memory": "这里的 it 回指前面填入的主题；it can bring benefits＝它能带来好处。"
+        },
+        {
+          "surface": "can",
+          "start": 74,
+          "end": 77,
+          "meaning": "能够；可以",
+          "memory": "can 后面接动词原形：can bring＝能带来，can help＝能帮助。"
+        },
+        {
+          "surface": "bring",
+          "start": 78,
+          "end": 83,
+          "meaning": "带来",
+          "memory": "记 bring benefits“带来好处”；bring 把东西带过来，也能把好处带过来。"
+        },
+        {
+          "surface": "including",
+          "start": 85,
+          "end": 94,
+          "meaning": "包括",
+          "memory": "include＝包括；including 后列出具体项目，比如 including A, B and C＝包括 A、B 和 C。"
+        },
+        {
+          "surface": "better",
+          "start": 95,
+          "end": 101,
+          "meaning": "更好的",
+          "memory": "better 是 good 的比较级；better communication＝更好的沟通。"
+        },
+        {
+          "surface": "communication",
+          "start": 102,
+          "end": 115,
+          "meaning": "沟通；交流",
+          "memory": "communicate＝沟通，communication 是相应的名词；better communication＝更好的沟通。"
+        },
+        {
+          "surface": "and",
+          "start": 116,
+          "end": 119,
+          "meaning": "和；并且",
+          "memory": "把 and 看成一座小桥，连接同类内容：growth and innovation＝增长和创新。"
+        },
+        {
+          "surface": "stronger",
+          "start": 120,
+          "end": 128,
+          "meaning": "更牢固的；更强的",
+          "memory": "strong＝强的，-er 表示“更”；关系更强、更牢固 → stronger relationships。"
+        },
+        {
+          "surface": "relationships",
+          "start": 129,
+          "end": 142,
+          "meaning": "关系",
+          "memory": "relation＝关系，relationship 也指人与人之间的关系；stronger relationships＝更牢固的关系。"
+        },
+        {
+          "surface": "A",
+          "start": 144,
+          "end": 145,
+          "meaning": "一批（研究）",
+          "memory": "a body of research＝一批研究；加 growing 表示研究越来越多。"
+        },
+        {
+          "surface": "growing",
+          "start": 146,
+          "end": 153,
+          "meaning": "不断增加的",
+          "memory": "grow＝生长、增加；a growing body of research＝越来越多的研究。"
+        },
+        {
+          "surface": "body",
+          "start": 154,
+          "end": 158,
+          "meaning": "一批；大量（a body of research）",
+          "memory": "body 本来是“身体、整体”。把许多研究看成一个整体，a body of research 就是一批研究。"
+        },
+        {
+          "surface": "of",
+          "start": 159,
+          "end": 161,
+          "meaning": "连接“一批”与“研究”",
+          "memory": "a growing body of research＝越来越多的研究；body of 表示一批、一系列。"
+        },
+        {
+          "surface": "research",
+          "start": 162,
+          "end": 170,
+          "meaning": "研究",
+          "memory": "search＝搜索、寻找；联想反复寻找证据 → research“研究”。a body of research＝一批研究。"
+        },
+        {
+          "surface": "suggests",
+          "start": 171,
+          "end": 179,
+          "meaning": "表明；显示",
+          "memory": "research suggests that…＝研究表明……。suggest 在这里引出研究发现，不是提出建议。"
+        },
+        {
+          "surface": "that",
+          "start": 180,
+          "end": 184,
+          "meaning": "引出“研究表明”的具体内容",
+          "memory": "research suggests that…＝研究表明……；that 是连接词，通常不单独翻译。"
+        },
+        {
+          "surface": "people",
+          "start": 185,
+          "end": 191,
+          "meaning": "人们",
+          "memory": "记 people and society“人们与社会”；people 本身就表示复数的人。"
+        },
+        {
+          "surface": "who",
+          "start": 192,
+          "end": 195,
+          "meaning": "……的人；引导修饰人的从句",
+          "memory": "people who…＝那些……的人；who 后面的内容说明是哪一类人。"
+        },
+        {
+          "surface": "place",
+          "start": 196,
+          "end": 201,
+          "meaning": "给予重视；把重点放在……上",
+          "memory": "place＝放置；把更大的 emphasis“强调”放到某事上 → place greater emphasis on“更加重视”。"
+        },
+        {
+          "surface": "greater",
+          "start": 202,
+          "end": 209,
+          "meaning": "更大的；更多的（重视）",
+          "memory": "great＝大的，-er 表示“更”；greater emphasis＝更大程度的重视。"
+        },
+        {
+          "surface": "emphasis",
+          "start": 210,
+          "end": 218,
+          "meaning": "重视；强调",
+          "memory": "place emphasis on＝把重点放在……上；加 greater 就是“更加重视”。"
+        },
+        {
+          "surface": "on",
+          "start": 219,
+          "end": 221,
+          "meaning": "对……；把重点放在……上",
+          "memory": "place greater emphasis on…＝更加重视……；on 后面接被重视的内容。"
+        },
+        {
+          "surface": "often",
+          "start": 226,
+          "end": 231,
+          "meaning": "常常；往往",
+          "memory": "记 often perform better“往往表现得更好”，表示这种情况经常发生。"
+        },
+        {
+          "surface": "perform",
+          "start": 232,
+          "end": 239,
+          "meaning": "表现",
+          "memory": "记 perform well“表现好”；perform better＝表现得更好。"
+        },
+        {
+          "surface": "better",
+          "start": 240,
+          "end": 246,
+          "meaning": "表现得更好",
+          "memory": "better 是 well 的比较级；perform better than others＝比其他人或对象表现得更好。"
+        },
+        {
+          "surface": "than",
+          "start": 247,
+          "end": 251,
+          "meaning": "比",
+          "memory": "than 跟在比较级后：better than others＝比其他人或对象更好。"
+        },
+        {
+          "surface": "others",
+          "start": 252,
+          "end": 258,
+          "meaning": "其他人；其他对象",
+          "memory": "other＝其他的，加 -s 后可独立指其他人或对象。than others＝比其他人或对象。"
+        },
+        {
+          "surface": "in",
+          "start": 259,
+          "end": 261,
+          "meaning": "与 terms of 组成“在……方面”",
+          "memory": "in terms of 是一个整体：在……方面。"
+        },
+        {
+          "surface": "terms",
+          "start": 262,
+          "end": 267,
+          "meaning": "方面（in terms of）",
+          "memory": "把 in terms of 整体记成“在……方面”，这里不是“学期”或“术语”。"
+        },
+        {
+          "surface": "of",
+          "start": 268,
+          "end": 270,
+          "meaning": "与 in terms 组成“在……方面”",
+          "memory": "in terms of personal growth＝在个人成长方面；把三个词一起记。"
+        },
+        {
+          "surface": "personal",
+          "start": 271,
+          "end": 279,
+          "meaning": "个人的",
+          "memory": "person＝人，-al 表示“……的”；personal growth＝个人成长。"
+        },
+        {
+          "surface": "growth",
+          "start": 280,
+          "end": 286,
+          "meaning": "增长；成长",
+          "memory": "grow＝生长，growth 是相应的名词；personal growth＝个人成长。"
+        },
+        {
+          "surface": "career",
+          "start": 288,
+          "end": 294,
+          "meaning": "职业生涯；事业",
+          "memory": "career 前面能看到 care“关心”：你长期 care、用心经营的事业，就是 career；这是拼写联想。"
+        },
+        {
+          "surface": "development",
+          "start": 295,
+          "end": 306,
+          "meaning": "发展",
+          "memory": "develop＝发展，-ment 把动作变成名词；career development＝职业发展。"
+        },
+        {
+          "surface": "and",
+          "start": 307,
+          "end": 310,
+          "meaning": "和；并且",
+          "memory": "把 and 看成一座小桥，连接同类内容：growth and innovation＝增长和创新。"
+        },
+        {
+          "surface": "quality",
+          "start": 311,
+          "end": 318,
+          "meaning": "质量",
+          "memory": "记 high quality“高质量”；quality of life＝生活质量。"
+        },
+        {
+          "surface": "of",
+          "start": 319,
+          "end": 321,
+          "meaning": "……的",
+          "memory": "quality of life＝生活质量；of 连接“质量”与“生活”。"
+        },
+        {
+          "surface": "life",
+          "start": 322,
+          "end": 326,
+          "meaning": "生活",
+          "memory": "记 quality of life“生活质量”；life 在这里指生活的状况。"
+        },
+        {
+          "surface": "For",
+          "start": 328,
+          "end": 331,
+          "meaning": "与 example 组成“例如”",
+          "memory": "for example＝例如；下面会接一个具体事例。"
+        },
+        {
+          "surface": "example",
+          "start": 332,
+          "end": 339,
+          "meaning": "例子",
+          "memory": "把 for example 整体记成“例如”，它后面就要给出一个具体例子。"
+        },
+        {
+          "surface": "in",
+          "start": 341,
+          "end": 343,
+          "meaning": "在……讨论中",
+          "memory": "in a discussion＝在讨论中；这里指线上小组讨论。"
+        },
+        {
+          "surface": "an",
+          "start": 344,
+          "end": 346,
+          "meaning": "一个（用于元音音素开头的词前）",
+          "memory": "an online group＝一个线上小组；online 开头是元音音素，所以用 an。"
+        },
+        {
+          "surface": "online",
+          "start": 347,
+          "end": 353,
+          "meaning": "在线的；线上的",
+          "memory": "on＝在……上，line＝线；联想连在线上、连着网络 → online“在线的”。"
+        },
+        {
+          "surface": "group",
+          "start": 354,
+          "end": 359,
+          "meaning": "小组；群体",
+          "memory": "记 study group“学习小组”；online group discussion＝线上小组讨论。"
+        },
+        {
+          "surface": "discussion",
+          "start": 360,
+          "end": 370,
+          "meaning": "讨论",
+          "memory": "discuss＝讨论，discussion 是相应的名词；group discussion＝小组讨论。"
+        },
+        {
+          "surface": "this",
+          "start": 372,
+          "end": 376,
+          "meaning": "这；指前文主题所起的作用",
+          "memory": "this 接着前文的论述，引出这个主题如何在小组讨论中帮助学生。"
+        },
+        {
+          "surface": "can",
+          "start": 377,
+          "end": 380,
+          "meaning": "能够；可以",
+          "memory": "can 后面接动词原形：can bring＝能带来，can help＝能帮助。"
+        },
+        {
+          "surface": "help",
+          "start": 381,
+          "end": 385,
+          "meaning": "帮助",
+          "memory": "help someone do something＝帮助某人做某事；can help a student share ideas＝能帮助学生分享想法。"
+        },
+        {
+          "surface": "a",
+          "start": 386,
+          "end": 387,
+          "meaning": "一个；一批（用于单数名词前）",
+          "memory": "a student＝一名学生；a body of research＝一批研究。把 a 和后面的名词一起记。"
+        },
+        {
+          "surface": "student",
+          "start": 388,
+          "end": 395,
+          "meaning": "学生",
+          "memory": "把 student 和 study“学习”联系记：从事学习的人，就是 student“学生”。"
+        },
+        {
+          "surface": "share",
+          "start": 396,
+          "end": 401,
+          "meaning": "分享；交流",
+          "memory": "记 share ideas“分享想法”；把自己的想法拿出来和别人交流，就是 share。"
+        },
+        {
+          "surface": "ideas",
+          "start": 402,
+          "end": 407,
+          "meaning": "想法；观点",
+          "memory": "idea＝想法，加 -s 表示多个想法；share ideas＝分享想法。"
+        },
+        {
+          "surface": "get",
+          "start": 409,
+          "end": 412,
+          "meaning": "获得；得到",
+          "memory": "记 get advice“获得建议”；get 在这里表示拿到、获得有用的信息。"
+        },
+        {
+          "surface": "useful",
+          "start": 413,
+          "end": 419,
+          "meaning": "有用的；有益的",
+          "memory": "use＝用途，-ful 联想“充满”：充满用途、能派上用场 → useful“有用的”。"
+        },
+        {
+          "surface": "advice",
+          "start": 420,
+          "end": 426,
+          "meaning": "建议",
+          "memory": "记常用词块 useful advice“有用的建议”。advice 是不可数名词，一条建议说 a piece of advice。"
+        },
+        {
+          "surface": "and",
+          "start": 427,
+          "end": 430,
+          "meaning": "和；并且",
+          "memory": "把 and 看成一座小桥，连接同类内容：growth and innovation＝增长和创新。"
+        },
+        {
+          "surface": "build",
+          "start": 431,
+          "end": 436,
+          "meaning": "建立；形成",
+          "memory": "build 原本是“建造”：信任也像房子一样慢慢建起来，build trust＝建立信任。"
+        },
+        {
+          "surface": "trust",
+          "start": 437,
+          "end": 442,
+          "meaning": "信任",
+          "memory": "记 trust someone“信任某人”；build trust＝逐步建立信任。"
+        },
+        {
+          "surface": "with",
+          "start": 443,
+          "end": 447,
+          "meaning": "和；与",
+          "memory": "with classmates＝和同学一起；说明分享想法、建立信任的对象。"
+        },
+        {
+          "surface": "classmates",
+          "start": 448,
+          "end": 458,
+          "meaning": "同学",
+          "memory": "class＝班级，mate＝伙伴：同一个班里的伙伴 → classmate；加 -s 表示多位同学。"
+        },
+        {
+          "surface": "while",
+          "start": 459,
+          "end": 464,
+          "meaning": "在……的时候",
+          "memory": "while working together＝在一起合作的时候；它说明主句动作发生的时间背景。"
+        },
+        {
+          "surface": "working",
+          "start": 465,
+          "end": 472,
+          "meaning": "工作；合作做事",
+          "memory": "work＝工作，working together＝一起做事、合作；while working together＝在合作的过程中。"
+        },
+        {
+          "surface": "together",
+          "start": 473,
+          "end": 481,
+          "meaning": "一起；综合起来",
+          "memory": "work together＝一起合作；taken together＝把前文放在一起看、综合来看。"
+        },
+        {
+          "surface": "on",
+          "start": 482,
+          "end": 484,
+          "meaning": "在……上；关于……",
+          "memory": "place emphasis on＝把重点放在……上；on 后面接被重视的事情。"
+        },
+        {
+          "surface": "a",
+          "start": 485,
+          "end": 486,
+          "meaning": "一个；一批（用于单数名词前）",
+          "memory": "a student＝一名学生；a body of research＝一批研究。把 a 和后面的名词一起记。"
+        },
+        {
+          "surface": "difficult",
+          "start": 487,
+          "end": 496,
+          "meaning": "困难的；有难度的",
+          "memory": "记 difficult task“困难的任务”；再和 difficulty“困难”放在一起记。"
+        },
+        {
+          "surface": "task",
+          "start": 497,
+          "end": 501,
+          "meaning": "任务",
+          "memory": "记 finish a task“完成一项任务”；a difficult task＝一项困难的任务。"
+        }
+      ]
+    },
+    {
+      "id": "material-third",
+      "title": "第三段 · 总结与评论",
+      "displayText": "Taken together, the discussion above highlights both the importance of the topic mentioned above and the need for sustained practical commitment. The key is to translate this recognition into practice. In this way, the benefits can be more fully realized over time.",
+      "translation": "综合来看，上述讨论既突出了前述主题的重要性，也强调了持续付诸实际行动的必要性。关键在于把这种认识转化为实际行动。通过这种方式，相关益处能够随着时间的推移得到更充分的实现。",
+      "wordTips": true,
+      "number": "3",
+      "subtitle": "可点击英文查义 · 按段领读",
+      "audioSrc": "/baoge/reading-review/writing-templates/universal-templates/instant/cartoon-third-instant.m4a",
+      "wordEntries": [
+        {
+          "surface": "Taken",
+          "start": 0,
+          "end": 5,
+          "meaning": "综合考虑（taken together）",
+          "memory": "take 的过去分词是 taken；把内容“拿到一起”考虑 → taken together“综合来看”。"
+        },
+        {
+          "surface": "together",
+          "start": 6,
+          "end": 14,
+          "meaning": "综合起来；放在一起考虑",
+          "memory": "taken together＝综合来看；把上文各点放在一起，得出结论。"
+        },
+        {
+          "surface": "the",
+          "start": 16,
+          "end": 19,
+          "meaning": "这；该；表示特指",
+          "memory": "the 指读者能确定的对象：the chart＝该图表，the topic＝前面提到的那个话题。"
+        },
+        {
+          "surface": "discussion",
+          "start": 20,
+          "end": 30,
+          "meaning": "讨论",
+          "memory": "discuss＝讨论，discussion 是相应的名词；group discussion＝小组讨论。"
+        },
+        {
+          "surface": "above",
+          "start": 31,
+          "end": 36,
+          "meaning": "上文；上述的",
+          "memory": "above 本来表示“在上面”：文章上面已经说过的，就是 mentioned above“上文提到的”。"
+        },
+        {
+          "surface": "highlights",
+          "start": 37,
+          "end": 47,
+          "meaning": "突出；强调",
+          "memory": "high＝高，light＝光；联想把灯打亮、让重点显眼 → highlight“突出、强调”。这是词形联想。"
+        },
+        {
+          "surface": "both",
+          "start": 48,
+          "end": 52,
+          "meaning": "两者都；既……又……",
+          "memory": "both A and B＝A 和 B 两者都；这里并列“主题的重要性”和“持续投入的必要性”。"
+        },
+        {
+          "surface": "the",
+          "start": 53,
+          "end": 56,
+          "meaning": "这；该；表示特指",
+          "memory": "the 指读者能确定的对象：the chart＝该图表，the topic＝前面提到的那个话题。"
+        },
+        {
+          "surface": "importance",
+          "start": 57,
+          "end": 67,
+          "meaning": "重要性",
+          "memory": "important＝重要的，importance＝重要性；the importance of…＝……的重要性。"
+        },
+        {
+          "surface": "of",
+          "start": 68,
+          "end": 70,
+          "meaning": "……的；连接名词关系",
+          "memory": "the value of…＝……的价值；把 of 前后的名词连起来理解。"
+        },
+        {
+          "surface": "the",
+          "start": 71,
+          "end": 74,
+          "meaning": "这；该；表示特指",
+          "memory": "the 指读者能确定的对象：the chart＝该图表，the topic＝前面提到的那个话题。"
+        },
+        {
+          "surface": "topic",
+          "start": 75,
+          "end": 80,
+          "meaning": "话题；主题",
+          "memory": "记 discuss a topic“讨论一个话题”；the topic mentioned above＝上文提到的话题。"
+        },
+        {
+          "surface": "mentioned",
+          "start": 81,
+          "end": 90,
+          "meaning": "提到的",
+          "memory": "mention＝提到，mentioned above＝上文提到的；想起文章前面已经说过的那个话题。"
+        },
+        {
+          "surface": "above",
+          "start": 91,
+          "end": 96,
+          "meaning": "上文；上述的",
+          "memory": "above 本来表示“在上面”：文章上面已经说过的，就是 mentioned above“上文提到的”。"
+        },
+        {
+          "surface": "and",
+          "start": 97,
+          "end": 100,
+          "meaning": "和；并且",
+          "memory": "把 and 看成一座小桥，连接同类内容：growth and innovation＝增长和创新。"
+        },
+        {
+          "surface": "the",
+          "start": 101,
+          "end": 104,
+          "meaning": "这；该；表示特指",
+          "memory": "the 指读者能确定的对象：the chart＝该图表，the topic＝前面提到的那个话题。"
+        },
+        {
+          "surface": "need",
+          "start": 105,
+          "end": 109,
+          "meaning": "需要；必要性",
+          "memory": "need 作名词可表示“必要性”；the need for…＝对……的需要。"
+        },
+        {
+          "surface": "for",
+          "start": 110,
+          "end": 113,
+          "meaning": "对……的需要",
+          "memory": "the need for sustained practical commitment＝持续作出实际投入的必要性。"
+        },
+        {
+          "surface": "sustained",
+          "start": 114,
+          "end": 123,
+          "meaning": "持续的；持久的",
+          "memory": "sustain＝维持；一直维持下去 → sustained“持续的”。sustained investment＝持续投入。"
+        },
+        {
+          "surface": "practical",
+          "start": 124,
+          "end": 133,
+          "meaning": "实际的；务实的",
+          "memory": "联系 practice“实践”：能落实到实践中的 → practical。practical commitment＝实际投入。"
+        },
+        {
+          "surface": "commitment",
+          "start": 134,
+          "end": 144,
+          "meaning": "投入；坚持履行的承诺",
+          "memory": "commit to＝承诺、投入；commitment 就是把这份承诺落实并坚持下去。这里指持续的实际投入。"
+        },
+        {
+          "surface": "The",
+          "start": 146,
+          "end": 149,
+          "meaning": "这；该；表示特指",
+          "memory": "the 指读者能确定的对象：the chart＝该图表，the topic＝前面提到的那个话题。"
+        },
+        {
+          "surface": "key",
+          "start": 150,
+          "end": 153,
+          "meaning": "关键",
+          "memory": "key 原本是“钥匙”：能打开问题的那把钥匙，就是解决问题的“关键”。"
+        },
+        {
+          "surface": "is",
+          "start": 154,
+          "end": 156,
+          "meaning": "是",
+          "memory": "主语是单数 the key，用 is；The key is to…＝关键是要……。"
+        },
+        {
+          "surface": "to",
+          "start": 157,
+          "end": 159,
+          "meaning": "引出“关键是要做”的动作",
+          "memory": "The key is to…＝关键是要……；这里是把认识转化为实践。"
+        },
+        {
+          "surface": "translate",
+          "start": 160,
+          "end": 169,
+          "meaning": "转化；使变为",
+          "memory": "把认识“译成”实际行动：translate…into practice＝把……转化为实践。这里不是翻译文字。"
+        },
+        {
+          "surface": "this",
+          "start": 170,
+          "end": 174,
+          "meaning": "这个；这种",
+          "memory": "this 指刚说过的内容；this pattern＝这种格局，this way＝这种方式。"
+        },
+        {
+          "surface": "recognition",
+          "start": 175,
+          "end": 186,
+          "meaning": "认识；认可",
+          "memory": "联系 recognize“认识到、认可”：recognition 是相应的名词。this recognition 指对这个主题重要性的认识。"
+        },
+        {
+          "surface": "into",
+          "start": 187,
+          "end": 191,
+          "meaning": "转化为",
+          "memory": "translate A into B＝把 A 转化为 B；into 指向最终落实的实践。"
+        },
+        {
+          "surface": "practice",
+          "start": 192,
+          "end": 200,
+          "meaning": "实践；实际行动",
+          "memory": "把 practice 和 practical“实际的”一起记；into practice＝落实到实践中。"
+        },
+        {
+          "surface": "In",
+          "start": 202,
+          "end": 204,
+          "meaning": "用；以",
+          "memory": "in this way＝用这种方式；引出采取行动后能实现的结果。"
+        },
+        {
+          "surface": "this",
+          "start": 205,
+          "end": 209,
+          "meaning": "这个；这种",
+          "memory": "this 指刚说过的内容；this pattern＝这种格局，this way＝这种方式。"
+        },
+        {
+          "surface": "way",
+          "start": 210,
+          "end": 213,
+          "meaning": "方式；方法",
+          "memory": "way 不仅是“道路”，也表示做事的方式；in this way＝用这种方式。"
+        },
+        {
+          "surface": "the",
+          "start": 215,
+          "end": 218,
+          "meaning": "这；该；表示特指",
+          "memory": "the 指读者能确定的对象：the chart＝该图表，the topic＝前面提到的那个话题。"
+        },
+        {
+          "surface": "benefits",
+          "start": 219,
+          "end": 227,
+          "meaning": "益处；好处",
+          "memory": "记 benefit from“从……中获益”：能从一件事中得到的好处，就是它的 benefits。"
+        },
+        {
+          "surface": "can",
+          "start": 228,
+          "end": 231,
+          "meaning": "能够；可以",
+          "memory": "can 后面接动词原形：can bring＝能带来，can help＝能帮助。"
+        },
+        {
+          "surface": "be",
+          "start": 232,
+          "end": 234,
+          "meaning": "被；得以",
+          "memory": "realize benefits＝实现好处；benefits can be realized＝好处能够得以实现。"
+        },
+        {
+          "surface": "more",
+          "start": 235,
+          "end": 239,
+          "meaning": "更",
+          "memory": "more fully＝更充分地；more 修饰 fully。"
+        },
+        {
+          "surface": "fully",
+          "start": 240,
+          "end": 245,
+          "meaning": "充分地；完全地",
+          "memory": "full＝满的，加 -ly：达到充分、完整的程度 → fully。fully realized＝充分实现。"
+        },
+        {
+          "surface": "realized",
+          "start": 246,
+          "end": 254,
+          "meaning": "实现；得到落实",
+          "memory": "real＝真实的，realize＝使成为现实；benefits are realized＝好处真正实现。"
+        },
+        {
+          "surface": "over",
+          "start": 255,
+          "end": 259,
+          "meaning": "随着（时间推移）",
+          "memory": "over time 整体表示“随着时间的推移”，强调慢慢积累。"
+        },
+        {
+          "surface": "time",
+          "start": 260,
+          "end": 264,
+          "meaning": "时间",
+          "memory": "over time＝随着时间的推移；强调效果是慢慢积累出来的。"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Q 填作者的观点，使用完整从句；T 填正面主题，使用名词短语或 doing 短语。"
+  ],
+  "words": {
+    "agree": {
+      "meaning": "同意；赞同",
+      "memory": "整块记 agree with this view＝“同意这一观点”。with 后面接赞同的人或观点。"
+    },
+    "argues": {
+      "meaning": "主张；认为",
+      "memory": "这里作者是在提出观点。记住 The author argues that…＝“作者认为……”。argues 是 argue 的第三人称单数。"
+    },
+    "author": {
+      "meaning": "作者",
+      "memory": "把 author 和书封面上的作者姓名放在一起记：the author＝“这位作者”。"
+    },
+    "i": {
+      "meaning": "我",
+      "memory": "I 始终大写。I agree＝“我同意”。"
+    },
+    "largely": {
+      "meaning": "在很大程度上；基本上",
+      "memory": "large 是“大”，largely 表示“在很大程度上”。I largely agree＝“我在很大程度上同意”。"
+    },
+    "that": {
+      "meaning": "引出作者的观点，通常不单独翻译",
+      "memory": "The author argues that…：that 后面接一个完整的观点从句。"
+    },
+    "the": {
+      "meaning": "该；这个",
+      "memory": "放在名词前，指明这里说的是哪一个：the cartoon＝“该漫画”；the author＝“这位作者”。"
+    },
+    "this": {
+      "meaning": "这个；这一",
+      "memory": "this view＝“这一观点”，指前一句作者提出的观点。"
+    },
+    "view": {
+      "meaning": "观点；看法",
+      "memory": "view 有“看”的意思：你“怎么看”一件事，就代表你对它有什么看法 → 观点。"
+    },
+    "with": {
+      "meaning": "与……；这里用于引出赞同的对象",
+      "memory": "agree with 连着记成“同意；赞同”，后面接人或观点。"
+    }
+  },
+  "instructions": [
+    "1、记忆密码，区分英语一和英语二，在讲义的后面，英语一的同学就背英语一的，英语二的同学就背英语二的。",
+    "2、此大作文合并模板，模板内容和我们原讲义一模一样，只是把它做了合并，做了简化。英语目标在40分左右的，在职的，零基础的可以背诵这个合并版的，看着更简单，但是目标稍高的还是建议按我们原模板去准备，原模板的原因分析的更丰富，此合并版原因用的相对偏简单，但更万能，好背诵。",
+    "3、英语二的同学可以暂时背诵图表的万能模板以及漫画的万能模板，这个文字材料的可以放到最后看一看。另外，文字材料的模板其实和漫画是一样的，只是多了第一段的一句话，后面我们会专门有一周带着大家练习文字材料的。",
+    "4、英语一的同学，图表、漫画和文字材料都要进行背诵，不要担心多，因为漫画和文字材料模板使用的句型基本一致，文字材料只是在第一段多加了两句话。"
+  ]
+}

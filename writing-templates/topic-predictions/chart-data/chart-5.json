@@ -1,0 +1,830 @@
+{
+  "number": 5,
+  "title": "跨专业选课与学习目的",
+  "name": "某高校学生跨专业选课情况与主要目的",
+  "theme": {
+    "text": "course choices outside students’ majors and their main purposes at a university",
+    "cn": "",
+    "value": "",
+    "label": "",
+    "id": "chart-5-01"
+  },
+  "kind": "动态＋静态双图表",
+  "leftTitle": "跨专业课程选修比例变化",
+  "rightTitle": "选修跨专业课程的主要目的",
+  "leftType": "bar",
+  "leftLabels": [
+    "2022年",
+    "2024年",
+    "2026年"
+  ],
+  "leftValues": [
+    [
+      18,
+      26,
+      39
+    ]
+  ],
+  "series": [
+    "学生比例"
+  ],
+  "rightType": "pie",
+  "rightLabels": [
+    "拓宽知识",
+    "发展兴趣",
+    "职业准备",
+    "满足学分要求"
+  ],
+  "rightValues": [
+    38,
+    29,
+    23,
+    10
+  ],
+  "note": "图一统计各年度过去一年选修过跨专业课程的学生比例；图二调查2026年选修者，单选。",
+  "leftRows": [
+    {
+      "text": "students taking interdisciplinary courses",
+      "cn": "选修跨专业课程的学生",
+      "value": "18% → 39%",
+      "label": "",
+      "id": "chart-5-02"
+    }
+  ],
+  "leftDetail": "2022年 18% → 2024年 26% → 2026年 39%",
+  "alternatives": [
+    {
+      "text": "students taking courses outside their majors",
+      "cn": "选修专业之外课程的学生",
+      "value": "",
+      "label": "",
+      "id": "chart-5-03"
+    },
+    {
+      "text": "students taking other courses",
+      "cn": "参加其他课程学生",
+      "value": "",
+      "label": "",
+      "id": "chart-5-04"
+    }
+  ],
+  "rightRows": [
+    {
+      "text": "broadening knowledge",
+      "cn": "拓宽知识",
+      "value": "38%",
+      "label": "",
+      "id": "chart-5-05"
+    },
+    {
+      "text": "pursuing interests",
+      "cn": "发展兴趣",
+      "value": "29%",
+      "label": "",
+      "id": "chart-5-06"
+    },
+    {
+      "text": "career preparation /career readiness",
+      "cn": "职业准备",
+      "value": "23%",
+      "label": "",
+      "id": "chart-5-07"
+    },
+    {
+      "text": "meeting credit requirements",
+      "cn": "满足学分要求",
+      "value": "10%",
+      "label": "",
+      "id": "chart-5-08"
+    }
+  ],
+  "benefitTitle": "跨专业学习获益",
+  "benefits": [
+    {
+      "text": "acquiring new knowledge and perspectives",
+      "cn": "获得新知识和新视角",
+      "value": "",
+      "label": "",
+      "id": "chart-5-10"
+    },
+    {
+      "text": "broadening horizons",
+      "cn": "开阔视野",
+      "value": "",
+      "label": "",
+      "id": "chart-5-11"
+    },
+    {
+      "text": "enriching campus life",
+      "cn": "丰富校园生活",
+      "value": "",
+      "label": "",
+      "id": "chart-5-12"
+    }
+  ],
+  "reason2Title": "教育观念",
+  "reason2": {
+    "text": "Equally important, changing attitudes and priorities regarding education have led students to place greater emphasis on all-round development.",
+    "cn": "同样重要的是，围绕教育的态度和关注重点发生变化，使学生越来越重视全面发展。",
+    "value": "",
+    "label": "",
+    "id": "chart-5-13"
+  },
+  "reason3Title": "就业压力与多方面学习需求",
+  "reason3": {
+    "text": "At a deeper level, employment pressure has generated a growing need for broad-based learning and the development of diverse skills.",
+    "cn": "在更深层次上，就业压力催生了对广泛学习和多项技能培养日益增长的需求。",
+    "value": "",
+    "label": "",
+    "id": "chart-5-14"
+  },
+  "directions": "Directions: Write an essay based on the following charts. In your essay, you should\n1) describe the charts briefly,\n2) interpret the charts, and\n3) give your comments.\nWrite your answer in 160–200 words on the ANSWER SHEET. (20 points)",
+  "lead": {
+    "text": "Several factors may account for this pattern.",
+    "cn": "",
+    "value": "",
+    "label": "",
+    "id": "chart-5-09"
+  },
+  "path": "/baoge/reading-review/writing-templates/topic-predictions/large/chart/5/",
+  "blocks": [
+    {
+      "text": "course choices outside students’ majors and their main purposes at a university",
+      "cn": "",
+      "value": "",
+      "label": "",
+      "id": "chart-5-01",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "course",
+          "key": "course"
+        },
+        {
+          "start": 7,
+          "end": 14,
+          "surface": "choices",
+          "key": "choices"
+        },
+        {
+          "start": 15,
+          "end": 22,
+          "surface": "outside",
+          "key": "outside"
+        },
+        {
+          "start": 23,
+          "end": 31,
+          "surface": "students",
+          "key": "students"
+        },
+        {
+          "start": 33,
+          "end": 39,
+          "surface": "majors",
+          "key": "majors"
+        },
+        {
+          "start": 40,
+          "end": 43,
+          "surface": "and",
+          "key": "and"
+        },
+        {
+          "start": 44,
+          "end": 49,
+          "surface": "their",
+          "key": "their"
+        },
+        {
+          "start": 50,
+          "end": 54,
+          "surface": "main",
+          "key": "main"
+        },
+        {
+          "start": 55,
+          "end": 63,
+          "surface": "purposes",
+          "key": "purposes"
+        },
+        {
+          "start": 64,
+          "end": 66,
+          "surface": "at",
+          "key": "at"
+        },
+        {
+          "start": 67,
+          "end": 68,
+          "surface": "a",
+          "key": "a"
+        },
+        {
+          "start": 69,
+          "end": 79,
+          "surface": "university",
+          "key": "university"
+        }
+      ]
+    },
+    {
+      "text": "students taking interdisciplinary courses",
+      "cn": "选修跨专业课程的学生",
+      "value": "18% → 39%",
+      "label": "",
+      "id": "chart-5-02",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "students",
+          "key": "students"
+        },
+        {
+          "start": 9,
+          "end": 15,
+          "surface": "taking",
+          "key": "taking"
+        },
+        {
+          "start": 16,
+          "end": 33,
+          "surface": "interdisciplinary",
+          "key": "interdisciplinary"
+        },
+        {
+          "start": 34,
+          "end": 41,
+          "surface": "courses",
+          "key": "courses"
+        }
+      ]
+    },
+    {
+      "text": "students taking courses outside their majors",
+      "cn": "选修专业之外课程的学生",
+      "value": "",
+      "label": "",
+      "id": "chart-5-03",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "students",
+          "key": "students"
+        },
+        {
+          "start": 9,
+          "end": 15,
+          "surface": "taking",
+          "key": "taking"
+        },
+        {
+          "start": 16,
+          "end": 23,
+          "surface": "courses",
+          "key": "courses"
+        },
+        {
+          "start": 24,
+          "end": 31,
+          "surface": "outside",
+          "key": "outside"
+        },
+        {
+          "start": 32,
+          "end": 37,
+          "surface": "their",
+          "key": "their"
+        },
+        {
+          "start": 38,
+          "end": 44,
+          "surface": "majors",
+          "key": "majors"
+        }
+      ]
+    },
+    {
+      "text": "students taking other courses",
+      "cn": "参加其他课程学生",
+      "value": "",
+      "label": "",
+      "id": "chart-5-04",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "students",
+          "key": "students"
+        },
+        {
+          "start": 9,
+          "end": 15,
+          "surface": "taking",
+          "key": "taking"
+        },
+        {
+          "start": 16,
+          "end": 21,
+          "surface": "other",
+          "key": "other"
+        },
+        {
+          "start": 22,
+          "end": 29,
+          "surface": "courses",
+          "key": "courses"
+        }
+      ]
+    },
+    {
+      "text": "broadening knowledge",
+      "cn": "拓宽知识",
+      "value": "38%",
+      "label": "",
+      "id": "chart-5-05",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "broadening",
+          "key": "broadening"
+        },
+        {
+          "start": 11,
+          "end": 20,
+          "surface": "knowledge",
+          "key": "knowledge"
+        }
+      ]
+    },
+    {
+      "text": "pursuing interests",
+      "cn": "发展兴趣",
+      "value": "29%",
+      "label": "",
+      "id": "chart-5-06",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "pursuing",
+          "key": "pursuing"
+        },
+        {
+          "start": 9,
+          "end": 18,
+          "surface": "interests",
+          "key": "interests"
+        }
+      ]
+    },
+    {
+      "text": "career preparation /career readiness",
+      "cn": "职业准备",
+      "value": "23%",
+      "label": "",
+      "id": "chart-5-07",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "career",
+          "key": "career"
+        },
+        {
+          "start": 7,
+          "end": 18,
+          "surface": "preparation",
+          "key": "preparation"
+        },
+        {
+          "start": 20,
+          "end": 26,
+          "surface": "career",
+          "key": "career"
+        },
+        {
+          "start": 27,
+          "end": 36,
+          "surface": "readiness",
+          "key": "readiness"
+        }
+      ]
+    },
+    {
+      "text": "meeting credit requirements",
+      "cn": "满足学分要求",
+      "value": "10%",
+      "label": "",
+      "id": "chart-5-08",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "meeting",
+          "key": "meeting"
+        },
+        {
+          "start": 8,
+          "end": 14,
+          "surface": "credit",
+          "key": "credit"
+        },
+        {
+          "start": 15,
+          "end": 27,
+          "surface": "requirements",
+          "key": "requirements"
+        }
+      ]
+    },
+    {
+      "text": "Several factors may account for this pattern.",
+      "cn": "",
+      "value": "",
+      "label": "",
+      "id": "chart-5-09",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "Several",
+          "key": "several"
+        },
+        {
+          "start": 8,
+          "end": 15,
+          "surface": "factors",
+          "key": "factors"
+        },
+        {
+          "start": 16,
+          "end": 19,
+          "surface": "may",
+          "key": "may"
+        },
+        {
+          "start": 20,
+          "end": 27,
+          "surface": "account",
+          "key": "account"
+        },
+        {
+          "start": 28,
+          "end": 31,
+          "surface": "for",
+          "key": "for"
+        },
+        {
+          "start": 32,
+          "end": 36,
+          "surface": "this",
+          "key": "this"
+        },
+        {
+          "start": 37,
+          "end": 44,
+          "surface": "pattern",
+          "key": "pattern"
+        }
+      ]
+    },
+    {
+      "text": "acquiring new knowledge and perspectives",
+      "cn": "获得新知识和新视角",
+      "value": "",
+      "label": "",
+      "id": "chart-5-10",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "acquiring",
+          "key": "acquiring"
+        },
+        {
+          "start": 10,
+          "end": 13,
+          "surface": "new",
+          "key": "new"
+        },
+        {
+          "start": 14,
+          "end": 23,
+          "surface": "knowledge",
+          "key": "knowledge"
+        },
+        {
+          "start": 24,
+          "end": 27,
+          "surface": "and",
+          "key": "and"
+        },
+        {
+          "start": 28,
+          "end": 40,
+          "surface": "perspectives",
+          "key": "perspectives"
+        }
+      ]
+    },
+    {
+      "text": "broadening horizons",
+      "cn": "开阔视野",
+      "value": "",
+      "label": "",
+      "id": "chart-5-11",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "broadening",
+          "key": "broadening"
+        },
+        {
+          "start": 11,
+          "end": 19,
+          "surface": "horizons",
+          "key": "horizons"
+        }
+      ]
+    },
+    {
+      "text": "enriching campus life",
+      "cn": "丰富校园生活",
+      "value": "",
+      "label": "",
+      "id": "chart-5-12",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "enriching",
+          "key": "enriching"
+        },
+        {
+          "start": 10,
+          "end": 16,
+          "surface": "campus",
+          "key": "campus"
+        },
+        {
+          "start": 17,
+          "end": 21,
+          "surface": "life",
+          "key": "life"
+        }
+      ]
+    },
+    {
+      "text": "Equally important, changing attitudes and priorities regarding education have led students to place greater emphasis on all-round development.",
+      "cn": "同样重要的是，围绕教育的态度和关注重点发生变化，使学生越来越重视全面发展。",
+      "value": "",
+      "label": "",
+      "id": "chart-5-13",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "Equally",
+          "key": "equally"
+        },
+        {
+          "start": 8,
+          "end": 17,
+          "surface": "important",
+          "key": "important"
+        },
+        {
+          "start": 19,
+          "end": 27,
+          "surface": "changing",
+          "key": "changing"
+        },
+        {
+          "start": 28,
+          "end": 37,
+          "surface": "attitudes",
+          "key": "attitudes"
+        },
+        {
+          "start": 38,
+          "end": 41,
+          "surface": "and",
+          "key": "and"
+        },
+        {
+          "start": 42,
+          "end": 52,
+          "surface": "priorities",
+          "key": "priorities"
+        },
+        {
+          "start": 53,
+          "end": 62,
+          "surface": "regarding",
+          "key": "regarding"
+        },
+        {
+          "start": 63,
+          "end": 72,
+          "surface": "education",
+          "key": "education"
+        },
+        {
+          "start": 73,
+          "end": 77,
+          "surface": "have",
+          "key": "have"
+        },
+        {
+          "start": 78,
+          "end": 81,
+          "surface": "led",
+          "key": "led"
+        },
+        {
+          "start": 82,
+          "end": 90,
+          "surface": "students",
+          "key": "students"
+        },
+        {
+          "start": 91,
+          "end": 93,
+          "surface": "to",
+          "key": "to"
+        },
+        {
+          "start": 94,
+          "end": 99,
+          "surface": "place",
+          "key": "place"
+        },
+        {
+          "start": 100,
+          "end": 107,
+          "surface": "greater",
+          "key": "greater"
+        },
+        {
+          "start": 108,
+          "end": 116,
+          "surface": "emphasis",
+          "key": "emphasis"
+        },
+        {
+          "start": 117,
+          "end": 119,
+          "surface": "on",
+          "key": "on"
+        },
+        {
+          "start": 120,
+          "end": 129,
+          "surface": "all-round",
+          "key": "all-round"
+        },
+        {
+          "start": 130,
+          "end": 141,
+          "surface": "development",
+          "key": "development"
+        }
+      ]
+    },
+    {
+      "text": "At a deeper level, employment pressure has generated a growing need for broad-based learning and the development of diverse skills.",
+      "cn": "在更深层次上，就业压力催生了对广泛学习和多项技能培养日益增长的需求。",
+      "value": "",
+      "label": "",
+      "id": "chart-5-14",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 2,
+          "surface": "At",
+          "key": "at"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "surface": "a",
+          "key": "a"
+        },
+        {
+          "start": 5,
+          "end": 11,
+          "surface": "deeper",
+          "key": "deeper"
+        },
+        {
+          "start": 12,
+          "end": 17,
+          "surface": "level",
+          "key": "level"
+        },
+        {
+          "start": 19,
+          "end": 29,
+          "surface": "employment",
+          "key": "employment"
+        },
+        {
+          "start": 30,
+          "end": 38,
+          "surface": "pressure",
+          "key": "pressure"
+        },
+        {
+          "start": 39,
+          "end": 42,
+          "surface": "has",
+          "key": "has"
+        },
+        {
+          "start": 43,
+          "end": 52,
+          "surface": "generated",
+          "key": "generated"
+        },
+        {
+          "start": 53,
+          "end": 54,
+          "surface": "a",
+          "key": "a"
+        },
+        {
+          "start": 55,
+          "end": 62,
+          "surface": "growing",
+          "key": "growing"
+        },
+        {
+          "start": 63,
+          "end": 67,
+          "surface": "need",
+          "key": "need"
+        },
+        {
+          "start": 68,
+          "end": 71,
+          "surface": "for",
+          "key": "for"
+        },
+        {
+          "start": 72,
+          "end": 83,
+          "surface": "broad-based",
+          "key": "broad-based"
+        },
+        {
+          "start": 84,
+          "end": 92,
+          "surface": "learning",
+          "key": "learning"
+        },
+        {
+          "start": 93,
+          "end": 96,
+          "surface": "and",
+          "key": "and"
+        },
+        {
+          "start": 97,
+          "end": 100,
+          "surface": "the",
+          "key": "the"
+        },
+        {
+          "start": 101,
+          "end": 112,
+          "surface": "development",
+          "key": "development"
+        },
+        {
+          "start": 113,
+          "end": 115,
+          "surface": "of",
+          "key": "of"
+        },
+        {
+          "start": 116,
+          "end": 123,
+          "surface": "diverse",
+          "key": "diverse"
+        },
+        {
+          "start": 124,
+          "end": 130,
+          "surface": "skills",
+          "key": "skills"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "version": "20260911-cartoon-warm1",
+  "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/well-being/",
+  "sources": [
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/well-being/#word-1",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/well-being/",
+      "lemma": "resilience",
+      "memory": "re 再 + si 丝 + li 力 + ence：一根“丝 si”受了“力 li”之后还能 re 再恢复回来 → 韧性；恢复力；抗挫力。",
+      "head": "01 resilience /rɪˈzɪliəns/ n. 韧性；恢复力；抗挫力"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/well-being/#word-2",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/well-being/",
+      "lemma": "psychological",
+      "memory": "psychology 心理学；心理：与 psychology 有关的 → 心理的；心理学的。",
+      "head": "03 psychological /ˌsaɪkəˈlɒdʒɪkəl/ adj. 心理的；心理学的"
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "resilience心理韧性／抗挫力",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "resilience",
+          "lemma": "resilience",
+          "id": "w0-0",
+          "detail": {
+            "ipa": "/rɪˈzɪliəns/",
+            "pos": "n.",
+            "common": "韧性；恢复力；抗挫力",
+            "context": "心理韧性、抗挫力；面对压力或困难后恢复并继续前行的能力。本处“resilience”表示“心理韧性／抗挫力”。"
+          },
+          "memory": "re 再 + si 丝 + li 力 + ence：一根“丝 si”受了“力 li”之后还能 re 再恢复回来 → 韧性；恢复力；抗挫力。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/well-being/#word-1",
+          "memoryHeadword": "resilience"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "stress management压力管理",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "stress",
+          "lemma": "stress",
+          "id": "w1-0",
+          "detail": {
+            "ipa": "/stres/",
+            "pos": "n.",
+            "common": "压力；紧张；重音；强调",
+            "context": "压力；这里讨论心理压力以及健康的应对方式。本处“stress management”表示“压力管理”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "surface": "management",
+          "lemma": "management",
+          "id": "w1-7",
+          "detail": {
+            "ipa": "/ˈmænɪdʒmənt/",
+            "pos": "n.",
+            "common": "管理；经营；应对",
+            "context": "管理、调节；与 stress 搭配表示管理压力。本处“stress management”表示“压力管理”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "maintaining work-life balance保持工作与生活平衡",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 11,
+          "surface": "maintaining",
+          "lemma": "maintain",
+          "id": "w2-0",
+          "detail": {
+            "ipa": "/meɪnˈteɪnɪŋ/",
+            "pos": "v.",
+            "common": "保持；维持；维护",
+            "context": "保持。本处“maintaining work-life balance”表示“保持工作与生活平衡”。",
+            "form": "maintain 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 12,
+          "end": 21,
+          "surface": "work-life",
+          "lemma": "work-life",
+          "id": "w2-12",
+          "detail": {
+            "ipa": "/ˈwɜːrk laɪf/",
+            "pos": "adj.",
+            "common": "工作与生活的",
+            "context": "工作与生活的。本处“maintaining work-life balance”表示“保持工作与生活平衡”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 22,
+          "end": 29,
+          "surface": "balance",
+          "lemma": "balance",
+          "id": "w2-22",
+          "detail": {
+            "ipa": "/ˈbæləns/",
+            "pos": "n.",
+            "common": "平衡；均衡；权衡",
+            "context": "平衡；这里强调工作与生活或生态系统保持协调。本处“maintaining work-life balance”表示“保持工作与生活平衡”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "healthy lifestyles健康生活方式",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "healthy",
+          "lemma": "healthy",
+          "id": "w3-0",
+          "detail": {
+            "ipa": "/ˈhelθi/",
+            "pos": "adj.",
+            "common": "健康的；有益健康的；良好的",
+            "context": "健康的。本处“healthy lifestyles”表示“健康生活方式”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 8,
+          "end": 18,
+          "surface": "lifestyles",
+          "lemma": "lifestyle",
+          "id": "w3-8",
+          "detail": {
+            "ipa": "/ˈlaɪfstaɪlz/",
+            "pos": "n.",
+            "common": "生活方式",
+            "context": "生活方式。本处“healthy lifestyles”表示“健康生活方式”。",
+            "form": "lifestyle 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "regular exercise规律锻炼",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "regular",
+          "lemma": "regular",
+          "id": "w4-0",
+          "detail": {
+            "ipa": "/ˈreɡjələr/",
+            "pos": "adj.",
+            "common": "规律的；定期的",
+            "context": "规律的。本处“regular exercise”表示“规律锻炼”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 8,
+          "end": 16,
+          "surface": "exercise",
+          "lemma": "exercise",
+          "id": "w4-8",
+          "detail": {
+            "ipa": "/ˈeksərsaɪz/",
+            "pos": "n.",
+            "common": "锻炼；运动；练习",
+            "context": "锻炼。本处“regular exercise”表示“规律锻炼”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "psychological well-being心理健康／心理福祉",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 13,
+          "surface": "psychological",
+          "lemma": "psychological",
+          "id": "w5-0",
+          "detail": {
+            "ipa": "/ˌsaɪkəˈlɒdʒɪkəl/",
+            "pos": "adj.",
+            "common": "心理的；心理学的",
+            "context": "心理的。本处“psychological well-being”表示“心理健康／心理福祉”。"
+          },
+          "memory": "psychology 心理学；心理：与 psychology 有关的 → 心理的；心理学的。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/well-being/#word-2",
+          "memoryHeadword": "psychological"
+        },
+        {
+          "start": 14,
+          "end": 24,
+          "surface": "well-being",
+          "lemma": "well-being",
+          "id": "w5-14",
+          "detail": {
+            "ipa": "/ˌwelˈbiːɪŋ/",
+            "pos": "n.",
+            "common": "身心健康；幸福；安康",
+            "context": "福祉、身心健康；结合话题指个人、家庭或社会的良好状态。本处“psychological well-being”表示“心理健康／心理福祉”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "01 resilience  n. 韧性；恢复力；抗挫力",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 13,
+          "surface": "resilience",
+          "lemma": "resilience",
+          "id": "w6-3",
+          "detail": {
+            "ipa": "/rɪˈzɪliəns/",
+            "pos": "n.",
+            "common": "韧性；恢复力；抗挫力",
+            "context": "心理韧性、抗挫力；面对压力或困难后恢复并继续前行的能力。本处“resilience”表示“心理韧性／抗挫力”。"
+          },
+          "memory": "re 再 + si 丝 + li 力 + ence：一根“丝 si”受了“力 li”之后还能 re 再恢复回来 → 韧性；恢复力；抗挫力。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/well-being/#word-1",
+          "memoryHeadword": "resilience"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "02 regular  adj. 规律的；定期的",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 10,
+          "surface": "regular",
+          "lemma": "regular",
+          "id": "w7-3",
+          "detail": {
+            "ipa": "/ˈreɡjələr/",
+            "pos": "adj.",
+            "common": "规律的；定期的",
+            "context": "规律的；这是本页单词讲解中的主词。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "03 psychological  adj. 心理的；心理学的",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 16,
+          "surface": "psychological",
+          "lemma": "psychological",
+          "id": "w8-3",
+          "detail": {
+            "ipa": "/ˌsaɪkəˈlɒdʒɪkəl/",
+            "pos": "adj.",
+            "common": "心理的；心理学的",
+            "context": "心理的；这是本页单词讲解中的主词。"
+          },
+          "memory": "psychology 心理学；心理：与 psychology 有关的 → 心理的；心理学的。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/well-being/#word-2",
+          "memoryHeadword": "psychological"
+        }
+      ]
+    }
+  ]
+}

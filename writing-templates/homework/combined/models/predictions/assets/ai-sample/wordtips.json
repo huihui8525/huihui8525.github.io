@@ -1,0 +1,6954 @@
+{
+  "version": "prediction-ai-sample-20261022",
+  "route": "/baoge/reading-review/writing-templates/homework/combined/models/predictions/1/",
+  "blocks": [
+    {
+      "id": "prediction-ai-wordblock-01",
+      "text": "AI-assisted learning",
+      "textSha256": "d96ad0f8ceada79a520910b1c61b72b83e432c11070197151a3851e8aae4cceb",
+      "items": [
+        {
+          "id": "prediction-ai-wordblock-01-w001",
+          "surface": "AI-assisted",
+          "start": 0,
+          "end": 11,
+          "detail": {
+            "lemma": "AI-assisted",
+            "ipa": "/ˌeɪ ˈaɪ əˈsɪstɪd/",
+            "pos": "adj.",
+            "common": "人工智能辅助的",
+            "context": "由人工智能辅助的",
+            "phrase": {
+              "text": "AI-assisted learning",
+              "meaning": "人工智能辅助学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-01-w002",
+          "surface": "learning",
+          "start": 12,
+          "end": 20,
+          "detail": {
+            "lemma": "learn",
+            "ipa": "/lɜːrnɪŋ/",
+            "pos": "n.",
+            "common": "学习；学会；得知",
+            "context": "学习，作名词或修饰语",
+            "phrase": {
+              "text": "AI-assisted learning",
+              "meaning": "人工智能辅助学习"
+            },
+            "form": "原形：learn"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-ai-wordblock-02",
+      "text": "students' use of AI learning tools and main concerns at a university",
+      "textSha256": "f45ef0fcf2bbb4204a7b2bd76dd8fa5f9055eb6ff1c017f5a476a40a1cd3f724",
+      "items": [
+        {
+          "id": "prediction-ai-wordblock-02-w001",
+          "surface": "students'",
+          "start": 0,
+          "end": 9,
+          "detail": {
+            "lemma": "student",
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n. 所有格",
+            "common": "学生的",
+            "context": "学生的，是复数名词students的所有格",
+            "form": "原形：student"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-02-w002",
+          "surface": "use",
+          "start": 10,
+          "end": 13,
+          "detail": {
+            "lemma": "use",
+            "ipa": "/juːs/",
+            "pos": "n.",
+            "common": "使用；运用；用途",
+            "context": "使用，在本篇中主要作名词"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-02-w003",
+          "surface": "of",
+          "start": 14,
+          "end": 16,
+          "detail": {
+            "lemma": "of",
+            "ipa": "/əv; ʌv/",
+            "pos": "prep.",
+            "common": "的；属于；关于",
+            "context": "的；关于，连接名词与其说明内容"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-02-w004",
+          "surface": "AI",
+          "start": 17,
+          "end": 19,
+          "detail": {
+            "lemma": "AI",
+            "ipa": "/ˌeɪˈaɪ/",
+            "pos": "n.",
+            "common": "人工智能（artificial intelligence 的缩写）",
+            "context": "人工智能，artificial intelligence的缩写",
+            "phrase": {
+              "text": "AI learning tools",
+              "meaning": "人工智能学习工具"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-02-w005",
+          "surface": "learning",
+          "start": 20,
+          "end": 28,
+          "detail": {
+            "lemma": "learn",
+            "ipa": "/lɜːrnɪŋ/",
+            "pos": "n.",
+            "common": "学习；学会；得知",
+            "context": "学习，作名词或修饰语",
+            "phrase": {
+              "text": "AI learning tools",
+              "meaning": "人工智能学习工具"
+            },
+            "form": "原形：learn"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-02-w006",
+          "surface": "tools",
+          "start": 29,
+          "end": 34,
+          "detail": {
+            "lemma": "tool",
+            "ipa": "/tuːlz/",
+            "pos": "n.",
+            "common": "工具；手段",
+            "context": "工具，指AI学习工具",
+            "phrase": {
+              "text": "AI learning tools",
+              "meaning": "人工智能学习工具"
+            },
+            "form": "原形：tool"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-02-w007",
+          "surface": "and",
+          "start": 35,
+          "end": 38,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-02-w008",
+          "surface": "main",
+          "start": 39,
+          "end": 43,
+          "detail": {
+            "lemma": "main",
+            "ipa": "/meɪn/",
+            "pos": "adj.",
+            "common": "主要的；最重要的",
+            "context": "主要的，指最受关注的方面",
+            "phrase": {
+              "text": "main concerns",
+              "meaning": "主要关注点"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-02-w009",
+          "surface": "concerns",
+          "start": 44,
+          "end": 52,
+          "detail": {
+            "lemma": "concern",
+            "ipa": "/kənˈsɜːrnz/",
+            "pos": "n.",
+            "common": "担忧；关切；关注的事",
+            "context": "主要关注点，指学生使用AI工具时最在意的方面",
+            "phrase": {
+              "text": "main concerns",
+              "meaning": "主要关注点"
+            },
+            "form": "原形：concern"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-02-w010",
+          "surface": "at",
+          "start": 53,
+          "end": 55,
+          "detail": {
+            "lemma": "at",
+            "ipa": "/ət; æt/",
+            "pos": "prep.",
+            "common": "在；以；处于",
+            "context": "在，说明调查所在的高校"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-02-w011",
+          "surface": "a",
+          "start": 56,
+          "end": 57,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个（不定冠词）",
+            "context": "一所；一个，表示非特指"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-02-w012",
+          "surface": "university",
+          "start": 58,
+          "end": 68,
+          "detail": {
+            "lemma": "university",
+            "ipa": "/ˌjuːnɪˈvɜːrsəti/",
+            "pos": "n.",
+            "common": "大学；综合性大学",
+            "context": "大学，指调查所涉及的某所高校"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-ai-wordblock-03",
+      "text": "regular use",
+      "textSha256": "a0e4f84028bdcc5beed715c6da9cf5eb4c9a78aae3d6c10431e353282cd4d222",
+      "items": [
+        {
+          "id": "prediction-ai-wordblock-03-w001",
+          "surface": "regular",
+          "start": 0,
+          "end": 7,
+          "detail": {
+            "lemma": "regular",
+            "ipa": "/ˈreɡjələr/",
+            "pos": "adj.",
+            "common": "经常的；定期的；有规律的",
+            "context": "经常的，指经常使用AI工具",
+            "phrase": {
+              "text": "regular use",
+              "meaning": "经常使用"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-03-w002",
+          "surface": "use",
+          "start": 8,
+          "end": 11,
+          "detail": {
+            "lemma": "use",
+            "ipa": "/juːs/",
+            "pos": "n.",
+            "common": "使用；运用；用途",
+            "context": "使用，在本篇中主要作名词",
+            "phrase": {
+              "text": "regular use",
+              "meaning": "经常使用"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-ai-wordblock-04",
+      "text": "occasional use",
+      "textSha256": "8d7e74229e126b8ce2f5b2e6877d48aa8e213ea874f14aba7a8e2a9b3154c130",
+      "items": [
+        {
+          "id": "prediction-ai-wordblock-04-w001",
+          "surface": "occasional",
+          "start": 0,
+          "end": 10,
+          "detail": {
+            "lemma": "occasional",
+            "ipa": "/əˈkeɪʒənəl/",
+            "pos": "adj.",
+            "common": "偶尔的；不经常的",
+            "context": "偶尔的，形容并不经常使用",
+            "phrase": {
+              "text": "occasional use",
+              "meaning": "偶尔使用"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-04-w002",
+          "surface": "use",
+          "start": 11,
+          "end": 14,
+          "detail": {
+            "lemma": "use",
+            "ipa": "/juːs/",
+            "pos": "n.",
+            "common": "使用；运用；用途",
+            "context": "使用，在本篇中主要作名词",
+            "phrase": {
+              "text": "occasional use",
+              "meaning": "偶尔使用"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-ai-wordblock-05",
+      "text": "non-use",
+      "textSha256": "9f2340b33573de26f9c772df67b36c7a5317c537e62c5256749df0163619200f",
+      "items": [
+        {
+          "id": "prediction-ai-wordblock-05-w001",
+          "surface": "non-use",
+          "start": 0,
+          "end": 7,
+          "detail": {
+            "lemma": "non-use",
+            "ipa": "/ˌnɑːn ˈjuːs/",
+            "pos": "n.",
+            "common": "不使用；未使用",
+            "context": "不使用，指从不使用AI学习工具"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-ai-wordblock-06",
+      "text": "answer accuracy",
+      "textSha256": "e34a2a5567e9dc911e6c7d199b37ab4d97a42de5d1a2ea4ed918e077ea2477a4",
+      "items": [
+        {
+          "id": "prediction-ai-wordblock-06-w001",
+          "surface": "answer",
+          "start": 0,
+          "end": 6,
+          "detail": {
+            "lemma": "answer",
+            "ipa": "/ˈænsər/",
+            "pos": "n.",
+            "common": "答案；答复；回答",
+            "context": "答案，指AI学习工具给出的回答",
+            "phrase": {
+              "text": "answer accuracy",
+              "meaning": "答案准确性"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-06-w002",
+          "surface": "accuracy",
+          "start": 7,
+          "end": 15,
+          "detail": {
+            "lemma": "accuracy",
+            "ipa": "/ˈækjərəsi/",
+            "pos": "n.",
+            "common": "准确性；精确度",
+            "context": "准确性，指答案是否正确",
+            "phrase": {
+              "text": "answer accuracy",
+              "meaning": "答案准确性"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-ai-wordblock-07",
+      "text": "independent thinking",
+      "textSha256": "1b0b7f174b1bd81c2be266324b7d107214f1971264ac329ff49917f8fd888ac6",
+      "items": [
+        {
+          "id": "prediction-ai-wordblock-07-w001",
+          "surface": "independent",
+          "start": 0,
+          "end": 11,
+          "detail": {
+            "lemma": "independent",
+            "ipa": "/ˌɪndɪˈpendənt/",
+            "pos": "adj.",
+            "common": "独立的；自主的",
+            "context": "独立的，指不依赖他人的思考",
+            "phrase": {
+              "text": "independent thinking",
+              "meaning": "独立思考"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-07-w002",
+          "surface": "thinking",
+          "start": 12,
+          "end": 20,
+          "detail": {
+            "lemma": "think",
+            "ipa": "/θɪŋkɪŋ/",
+            "pos": "n.",
+            "common": "思考；思维",
+            "context": "思考，在此作名词使用",
+            "phrase": {
+              "text": "independent thinking",
+              "meaning": "独立思考"
+            },
+            "form": "原形：think"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-ai-wordblock-08",
+      "text": "privacy protection",
+      "textSha256": "ae9e35f3cce33881cbdde8688b4cd3f80aeb6cd0c199d0f4887e08676a0cbd89",
+      "items": [
+        {
+          "id": "prediction-ai-wordblock-08-w001",
+          "surface": "privacy",
+          "start": 0,
+          "end": 7,
+          "detail": {
+            "lemma": "privacy",
+            "ipa": "/ˈpraɪvəsi/",
+            "pos": "n.",
+            "common": "隐私；私密；不受打扰的状态",
+            "context": "隐私，指需要保护的个人信息",
+            "phrase": {
+              "text": "privacy protection",
+              "meaning": "隐私保护"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-08-w002",
+          "surface": "protection",
+          "start": 8,
+          "end": 18,
+          "detail": {
+            "lemma": "protection",
+            "ipa": "/prəˈtekʃən/",
+            "pos": "n.",
+            "common": "保护；防护；保障",
+            "context": "保护，指隐私保护",
+            "phrase": {
+              "text": "privacy protection",
+              "meaning": "隐私保护"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-ai-wordblock-09",
+      "text": "cost",
+      "textSha256": "9f82f7b375f4aa1bd7d50abe0f760c4ca5a8f0208aa68555489c39dd7c7aeeaa",
+      "items": [
+        {
+          "id": "prediction-ai-wordblock-09-w001",
+          "surface": "cost",
+          "start": 0,
+          "end": 4,
+          "detail": {
+            "lemma": "cost",
+            "ipa": "/kɔːst/",
+            "pos": "n.",
+            "common": "费用；成本；代价",
+            "context": "使用费用，指使用AI工具的花费"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-ai-wordblock-10",
+      "text": "Several factors may account for this pattern.",
+      "textSha256": "4e04f5e7f81e90806842b6c915138ccda84530721483f325017f343ca1b9ae1f",
+      "items": [
+        {
+          "id": "prediction-ai-wordblock-10-w001",
+          "surface": "Several",
+          "start": 0,
+          "end": 7,
+          "detail": {
+            "lemma": "several",
+            "ipa": "/ˈsevrəl/",
+            "pos": "det.; pron.",
+            "common": "几个；若干",
+            "context": "若干；几个，修饰原因或因素"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-10-w002",
+          "surface": "factors",
+          "start": 8,
+          "end": 15,
+          "detail": {
+            "lemma": "factor",
+            "ipa": "/ˈfæktərz/",
+            "pos": "n.",
+            "common": "因素；要素；因子",
+            "context": "因素，指造成图表中现象的原因",
+            "form": "原形：factor"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-10-w003",
+          "surface": "may",
+          "start": 16,
+          "end": 19,
+          "detail": {
+            "lemma": "may",
+            "ipa": "/meɪ/",
+            "pos": "modal v.",
+            "common": "可能；可以",
+            "context": "可能，表示对原因的合理推测"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-10-w004",
+          "surface": "account",
+          "start": 20,
+          "end": 27,
+          "detail": {
+            "lemma": "account",
+            "ipa": "/əˈkaʊnt/",
+            "pos": "v.",
+            "common": "解释；说明；把……视为",
+            "context": "与for连用，表示解释某种现象",
+            "phrase": {
+              "text": "account for",
+              "meaning": "解释……的原因"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-10-w005",
+          "surface": "for",
+          "start": 28,
+          "end": 31,
+          "detail": {
+            "lemma": "for",
+            "ipa": "/fər; fɔːr/",
+            "pos": "prep.",
+            "common": "对于；为了；对应于",
+            "context": "对于；对应于；用于，具体意思取决于搭配",
+            "phrase": {
+              "text": "account for",
+              "meaning": "解释……的原因"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-10-w006",
+          "surface": "this",
+          "start": 32,
+          "end": 36,
+          "detail": {
+            "lemma": "this",
+            "ipa": "/ðɪs/",
+            "pos": "det.; pron.",
+            "common": "这个；这种",
+            "context": "这种；这个，指前文的数据格局"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-10-w007",
+          "surface": "pattern",
+          "start": 37,
+          "end": 44,
+          "detail": {
+            "lemma": "pattern",
+            "ipa": "/ˈpætərn/",
+            "pos": "n.",
+            "common": "模式；规律；图案；分布格局",
+            "context": "数据格局，指图表中呈现的使用与关注分布"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-ai-wordblock-11",
+      "text": "Several factors may account for these findings.",
+      "textSha256": "fe3c05b39ddbb543e9f7ea10975790c9854e508b06dd5c775aafb0f7059e9d09",
+      "items": [
+        {
+          "id": "prediction-ai-wordblock-11-w001",
+          "surface": "Several",
+          "start": 0,
+          "end": 7,
+          "detail": {
+            "lemma": "several",
+            "ipa": "/ˈsevrəl/",
+            "pos": "det.; pron.",
+            "common": "几个；若干",
+            "context": "若干；几个，修饰原因或因素"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-11-w002",
+          "surface": "factors",
+          "start": 8,
+          "end": 15,
+          "detail": {
+            "lemma": "factor",
+            "ipa": "/ˈfæktərz/",
+            "pos": "n.",
+            "common": "因素；要素；因子",
+            "context": "因素，指造成图表中现象的原因",
+            "form": "原形：factor"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-11-w003",
+          "surface": "may",
+          "start": 16,
+          "end": 19,
+          "detail": {
+            "lemma": "may",
+            "ipa": "/meɪ/",
+            "pos": "modal v.",
+            "common": "可能；可以",
+            "context": "可能，表示对原因的合理推测"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-11-w004",
+          "surface": "account",
+          "start": 20,
+          "end": 27,
+          "detail": {
+            "lemma": "account",
+            "ipa": "/əˈkaʊnt/",
+            "pos": "v.",
+            "common": "解释；说明；把……视为",
+            "context": "与for连用，表示解释某种现象",
+            "phrase": {
+              "text": "account for",
+              "meaning": "解释……的原因"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-11-w005",
+          "surface": "for",
+          "start": 28,
+          "end": 31,
+          "detail": {
+            "lemma": "for",
+            "ipa": "/fər; fɔːr/",
+            "pos": "prep.",
+            "common": "对于；为了；对应于",
+            "context": "对于；对应于；用于，具体意思取决于搭配",
+            "phrase": {
+              "text": "account for",
+              "meaning": "解释……的原因"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-11-w006",
+          "surface": "these",
+          "start": 32,
+          "end": 37,
+          "detail": {
+            "lemma": "these",
+            "ipa": "/ðiːz/",
+            "pos": "det.; pron.",
+            "common": "这些",
+            "context": "这些，指图表呈现的调查结果"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-11-w007",
+          "surface": "findings",
+          "start": 38,
+          "end": 46,
+          "detail": {
+            "lemma": "finding",
+            "ipa": "/ˈfaɪndɪŋz/",
+            "pos": "n.",
+            "common": "调查发现；研究结果；裁定",
+            "context": "调查结果，指图表呈现的发现",
+            "form": "原形：finding"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-ai-wordblock-12",
+      "text": "offering easier access to knowledge",
+      "textSha256": "a6a57366072e19085f13320ae95ac651a2a1d16bb2d1c8e0fac11e9d83ff1799",
+      "items": [
+        {
+          "id": "prediction-ai-wordblock-12-w001",
+          "surface": "offering",
+          "start": 0,
+          "end": 8,
+          "detail": {
+            "lemma": "offer",
+            "ipa": "/ˈɔːfərɪŋ/",
+            "pos": "v.",
+            "common": "提供；给予；主动提出",
+            "context": "提供，指使知识或教育资源更容易获取",
+            "form": "原形：offer"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-12-w002",
+          "surface": "easier",
+          "start": 9,
+          "end": 15,
+          "detail": {
+            "lemma": "easy",
+            "ipa": "/ˈiːziər/",
+            "pos": "adj.",
+            "common": "更容易的；更轻松的；更不费力的",
+            "context": "更容易的，形容知识或资源更容易获取",
+            "phrase": {
+              "text": "easier access to knowledge",
+              "meaning": "更容易获取知识"
+            },
+            "form": "原形：easy"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-12-w003",
+          "surface": "access",
+          "start": 16,
+          "end": 22,
+          "detail": {
+            "lemma": "access",
+            "ipa": "/ˈækses/",
+            "pos": "n.",
+            "common": "使用权；获取机会；接触或进入的途径",
+            "context": "获取知识或教育资源的机会与途径",
+            "phrase": {
+              "text": "easier access to knowledge",
+              "meaning": "更容易获取知识"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-12-w004",
+          "surface": "to",
+          "start": 23,
+          "end": 25,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "介词，连接获取或重视的对象",
+            "phrase": {
+              "text": "easier access to knowledge",
+              "meaning": "更容易获取知识"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-12-w005",
+          "surface": "knowledge",
+          "start": 26,
+          "end": 35,
+          "detail": {
+            "lemma": "knowledge",
+            "ipa": "/ˈnɑːlɪdʒ/",
+            "pos": "n.",
+            "common": "知识；学问；了解",
+            "context": "知识，指学生学习和获取的知识",
+            "phrase": {
+              "text": "easier access to knowledge",
+              "meaning": "更容易获取知识"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-ai-wordblock-13",
+      "text": "improving study efficiency",
+      "textSha256": "399319429d51695084954ce68f77b5a0cd6e36ed32ee6bc8a7463bd49113ad17",
+      "items": [
+        {
+          "id": "prediction-ai-wordblock-13-w001",
+          "surface": "improving",
+          "start": 0,
+          "end": 9,
+          "detail": {
+            "lemma": "improve",
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "context": "提高，指提升学习效率",
+            "form": "原形：improve"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-13-w002",
+          "surface": "study",
+          "start": 10,
+          "end": 15,
+          "detail": {
+            "lemma": "study",
+            "ipa": "/ˈstʌdi/",
+            "pos": "n.",
+            "common": "学习；研究；学业",
+            "context": "学习，修饰efficiency，组成“学习效率”",
+            "phrase": {
+              "text": "study efficiency",
+              "meaning": "学习效率"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-13-w003",
+          "surface": "efficiency",
+          "start": 16,
+          "end": 26,
+          "detail": {
+            "lemma": "efficiency",
+            "ipa": "/ɪˈfɪʃənsi/",
+            "pos": "n.",
+            "common": "效率；效能",
+            "context": "效率，指学习效率",
+            "phrase": {
+              "text": "study efficiency",
+              "meaning": "学习效率"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-ai-wordblock-14",
+      "text": "allowing greater flexibility in learning",
+      "textSha256": "a980f729c7008b9fbe67160c7014bf7e100fec31e2f112dd861bc5b6d80e9380",
+      "items": [
+        {
+          "id": "prediction-ai-wordblock-14-w001",
+          "surface": "allowing",
+          "start": 0,
+          "end": 8,
+          "detail": {
+            "lemma": "allow",
+            "ipa": "/əˈlaʊɪŋ/",
+            "pos": "v.",
+            "common": "允许；使能够；给予",
+            "context": "使……能够，为灵活学习创造条件",
+            "form": "原形：allow"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-14-w002",
+          "surface": "greater",
+          "start": 9,
+          "end": 16,
+          "detail": {
+            "lemma": "great",
+            "ipa": "/ˈɡreɪtər/",
+            "pos": "adj.",
+            "common": "更大的；大的；程度高的；重要的；出色的",
+            "context": "更大的；更多的，形容灵活性、重视程度或努力",
+            "phrase": {
+              "text": "greater flexibility in learning",
+              "meaning": "更灵活地安排学习"
+            },
+            "form": "原形：great"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-14-w003",
+          "surface": "flexibility",
+          "start": 17,
+          "end": 28,
+          "detail": {
+            "lemma": "flexibility",
+            "ipa": "/ˌfleksəˈbɪləti/",
+            "pos": "n.",
+            "common": "灵活性；适应性；柔韧性",
+            "context": "灵活性，指学习安排更加灵活",
+            "phrase": {
+              "text": "greater flexibility in learning",
+              "meaning": "更灵活地安排学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-14-w004",
+          "surface": "in",
+          "start": 29,
+          "end": 31,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……内；在……方面",
+            "context": "在……中；在……方面",
+            "phrase": {
+              "text": "greater flexibility in learning",
+              "meaning": "更灵活地安排学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-14-w005",
+          "surface": "learning",
+          "start": 32,
+          "end": 40,
+          "detail": {
+            "lemma": "learn",
+            "ipa": "/lɜːrnɪŋ/",
+            "pos": "n.",
+            "common": "学习；学会；得知",
+            "context": "学习，作名词或修饰语",
+            "phrase": {
+              "text": "greater flexibility in learning",
+              "meaning": "更灵活地安排学习"
+            },
+            "form": "原形：learn"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-ai-wordblock-15",
+      "text": "improving study efficiency",
+      "textSha256": "399319429d51695084954ce68f77b5a0cd6e36ed32ee6bc8a7463bd49113ad17",
+      "items": [
+        {
+          "id": "prediction-ai-wordblock-15-w001",
+          "surface": "improving",
+          "start": 0,
+          "end": 9,
+          "detail": {
+            "lemma": "improve",
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "context": "提高，指提升学习效率",
+            "form": "原形：improve"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-15-w002",
+          "surface": "study",
+          "start": 10,
+          "end": 15,
+          "detail": {
+            "lemma": "study",
+            "ipa": "/ˈstʌdi/",
+            "pos": "n.",
+            "common": "学习；研究；学业",
+            "context": "学习，修饰efficiency，组成“学习效率”",
+            "phrase": {
+              "text": "study efficiency",
+              "meaning": "学习效率"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-15-w003",
+          "surface": "efficiency",
+          "start": 16,
+          "end": 26,
+          "detail": {
+            "lemma": "efficiency",
+            "ipa": "/ɪˈfɪʃənsi/",
+            "pos": "n.",
+            "common": "效率；效能",
+            "context": "效率，指学习效率",
+            "phrase": {
+              "text": "study efficiency",
+              "meaning": "学习效率"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-ai-wordblock-16",
+      "text": "offering easier access to high-quality educational resources",
+      "textSha256": "53c587173a142be4b46e6511dfcff4d62610e246fa190cc011ca3fdb29b1ecda",
+      "items": [
+        {
+          "id": "prediction-ai-wordblock-16-w001",
+          "surface": "offering",
+          "start": 0,
+          "end": 8,
+          "detail": {
+            "lemma": "offer",
+            "ipa": "/ˈɔːfərɪŋ/",
+            "pos": "v.",
+            "common": "提供；给予；主动提出",
+            "context": "提供，指使知识或教育资源更容易获取",
+            "form": "原形：offer"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-16-w002",
+          "surface": "easier",
+          "start": 9,
+          "end": 15,
+          "detail": {
+            "lemma": "easy",
+            "ipa": "/ˈiːziər/",
+            "pos": "adj.",
+            "common": "更容易的；更轻松的；更不费力的",
+            "context": "更容易的，形容知识或资源更容易获取",
+            "form": "原形：easy"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-16-w003",
+          "surface": "access",
+          "start": 16,
+          "end": 22,
+          "detail": {
+            "lemma": "access",
+            "ipa": "/ˈækses/",
+            "pos": "n.",
+            "common": "使用权；获取机会；接触或进入的途径",
+            "context": "获取知识或教育资源的机会与途径"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-16-w004",
+          "surface": "to",
+          "start": 23,
+          "end": 25,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "介词，连接获取或重视的对象"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-16-w005",
+          "surface": "high-quality",
+          "start": 26,
+          "end": 38,
+          "detail": {
+            "lemma": "high-quality",
+            "ipa": "/ˌhaɪˈkwɑːləti/",
+            "pos": "adj.",
+            "common": "高质量的；优质的",
+            "context": "优质的，形容教育资源质量高",
+            "phrase": {
+              "text": "high-quality educational resources",
+              "meaning": "优质教育资源"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-16-w006",
+          "surface": "educational",
+          "start": 39,
+          "end": 50,
+          "detail": {
+            "lemma": "educational",
+            "ipa": "/ˌedʒuˈkeɪʃənəl/",
+            "pos": "adj.",
+            "common": "教育的；有教育意义的",
+            "context": "教育的，修饰教育资源",
+            "phrase": {
+              "text": "high-quality educational resources",
+              "meaning": "优质教育资源"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-16-w007",
+          "surface": "resources",
+          "start": 51,
+          "end": 60,
+          "detail": {
+            "lemma": "resource",
+            "ipa": "/rɪˈzɔːsɪz/",
+            "pos": "n.",
+            "common": "资源",
+            "context": "资源，指优质教育资源",
+            "phrase": {
+              "text": "high-quality educational resources",
+              "meaning": "优质教育资源"
+            },
+            "form": "原形：resource"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-ai-wordblock-17",
+      "text": "allowing greater flexibility in learning",
+      "textSha256": "a980f729c7008b9fbe67160c7014bf7e100fec31e2f112dd861bc5b6d80e9380",
+      "items": [
+        {
+          "id": "prediction-ai-wordblock-17-w001",
+          "surface": "allowing",
+          "start": 0,
+          "end": 8,
+          "detail": {
+            "lemma": "allow",
+            "ipa": "/əˈlaʊɪŋ/",
+            "pos": "v.",
+            "common": "允许；使能够；给予",
+            "context": "使……能够，为灵活学习创造条件",
+            "form": "原形：allow"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-17-w002",
+          "surface": "greater",
+          "start": 9,
+          "end": 16,
+          "detail": {
+            "lemma": "great",
+            "ipa": "/ˈɡreɪtər/",
+            "pos": "adj.",
+            "common": "更大的；大的；程度高的；重要的；出色的",
+            "context": "更大的；更多的，形容灵活性、重视程度或努力",
+            "phrase": {
+              "text": "greater flexibility in learning",
+              "meaning": "更灵活地安排学习"
+            },
+            "form": "原形：great"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-17-w003",
+          "surface": "flexibility",
+          "start": 17,
+          "end": 28,
+          "detail": {
+            "lemma": "flexibility",
+            "ipa": "/ˌfleksəˈbɪləti/",
+            "pos": "n.",
+            "common": "灵活性；适应性；柔韧性",
+            "context": "灵活性，指学习安排更加灵活",
+            "phrase": {
+              "text": "greater flexibility in learning",
+              "meaning": "更灵活地安排学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-17-w004",
+          "surface": "in",
+          "start": 29,
+          "end": 31,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……内；在……方面",
+            "context": "在……中；在……方面",
+            "phrase": {
+              "text": "greater flexibility in learning",
+              "meaning": "更灵活地安排学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-17-w005",
+          "surface": "learning",
+          "start": 32,
+          "end": 40,
+          "detail": {
+            "lemma": "learn",
+            "ipa": "/lɜːrnɪŋ/",
+            "pos": "n.",
+            "common": "学习；学会；得知",
+            "context": "学习，作名词或修饰语",
+            "phrase": {
+              "text": "greater flexibility in learning",
+              "meaning": "更灵活地安排学习"
+            },
+            "form": "原形：learn"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-ai-wordblock-18",
+      "text": "The charts present data concerning students' use of AI learning tools and main concerns at a university. As can be seen, regular use ranks first at 42%, followed by occasional use at 38% and non-use at 20%. Meanwhile, the figure for answer accuracy is the highest at 46%, with independent thinking and privacy protection following at 28% and 18% respectively.",
+      "textSha256": "006bf0fd6698be0926e620a4ed0cf01be03fcfe599eb4b260d6e372d0ab786fd",
+      "items": [
+        {
+          "id": "prediction-ai-wordblock-18-w001",
+          "surface": "The",
+          "start": 0,
+          "end": 3,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w002",
+          "surface": "charts",
+          "start": 4,
+          "end": 10,
+          "detail": {
+            "lemma": "chart",
+            "ipa": "/tʃɑːrts/",
+            "pos": "n.",
+            "common": "图表；图示；示意图",
+            "context": "图表，指题目中的两张图",
+            "form": "原形：chart"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w003",
+          "surface": "present",
+          "start": 11,
+          "end": 18,
+          "detail": {
+            "lemma": "present",
+            "ipa": "/prɪˈzent/",
+            "pos": "v.",
+            "common": "展示；呈现；提出",
+            "context": "展示、呈现，指图表展示数据"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w004",
+          "surface": "data",
+          "start": 19,
+          "end": 23,
+          "detail": {
+            "lemma": "data",
+            "ipa": "/ˈdeɪtə/",
+            "pos": "n.",
+            "common": "数据；资料；信息",
+            "context": "数据，指图表中的统计信息"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w005",
+          "surface": "concerning",
+          "start": 24,
+          "end": 34,
+          "detail": {
+            "lemma": "concerning",
+            "ipa": "/kənˈsɜːrnɪŋ/",
+            "pos": "prep.",
+            "common": "关于；涉及；就……而言",
+            "context": "关于，引出图表涉及的内容"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w006",
+          "surface": "students'",
+          "start": 35,
+          "end": 44,
+          "detail": {
+            "lemma": "student",
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n. 所有格",
+            "common": "学生的",
+            "context": "学生的，是复数名词students的所有格",
+            "form": "原形：student"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w007",
+          "surface": "use",
+          "start": 45,
+          "end": 48,
+          "detail": {
+            "lemma": "use",
+            "ipa": "/juːs/",
+            "pos": "n.",
+            "common": "使用；运用；用途",
+            "context": "使用，在本篇中主要作名词"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w008",
+          "surface": "of",
+          "start": 49,
+          "end": 51,
+          "detail": {
+            "lemma": "of",
+            "ipa": "/əv; ʌv/",
+            "pos": "prep.",
+            "common": "的；属于；关于",
+            "context": "的；关于，连接名词与其说明内容"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w009",
+          "surface": "AI",
+          "start": 52,
+          "end": 54,
+          "detail": {
+            "lemma": "AI",
+            "ipa": "/ˌeɪˈaɪ/",
+            "pos": "n.",
+            "common": "人工智能（artificial intelligence 的缩写）",
+            "context": "人工智能，artificial intelligence的缩写",
+            "phrase": {
+              "text": "AI learning tools",
+              "meaning": "人工智能学习工具"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w010",
+          "surface": "learning",
+          "start": 55,
+          "end": 63,
+          "detail": {
+            "lemma": "learn",
+            "ipa": "/lɜːrnɪŋ/",
+            "pos": "n.",
+            "common": "学习；学会；得知",
+            "context": "学习，作名词或修饰语",
+            "phrase": {
+              "text": "AI learning tools",
+              "meaning": "人工智能学习工具"
+            },
+            "form": "原形：learn"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w011",
+          "surface": "tools",
+          "start": 64,
+          "end": 69,
+          "detail": {
+            "lemma": "tool",
+            "ipa": "/tuːlz/",
+            "pos": "n.",
+            "common": "工具；手段",
+            "context": "工具，指AI学习工具",
+            "phrase": {
+              "text": "AI learning tools",
+              "meaning": "人工智能学习工具"
+            },
+            "form": "原形：tool"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w012",
+          "surface": "and",
+          "start": 70,
+          "end": 73,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w013",
+          "surface": "main",
+          "start": 74,
+          "end": 78,
+          "detail": {
+            "lemma": "main",
+            "ipa": "/meɪn/",
+            "pos": "adj.",
+            "common": "主要的；最重要的",
+            "context": "主要的，指最受关注的方面",
+            "phrase": {
+              "text": "main concerns",
+              "meaning": "主要关注点"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w014",
+          "surface": "concerns",
+          "start": 79,
+          "end": 87,
+          "detail": {
+            "lemma": "concern",
+            "ipa": "/kənˈsɜːrnz/",
+            "pos": "n.",
+            "common": "担忧；关切；关注的事",
+            "context": "主要关注点，指学生使用AI工具时最在意的方面",
+            "phrase": {
+              "text": "main concerns",
+              "meaning": "主要关注点"
+            },
+            "form": "原形：concern"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w015",
+          "surface": "at",
+          "start": 88,
+          "end": 90,
+          "detail": {
+            "lemma": "at",
+            "ipa": "/ət; æt/",
+            "pos": "prep.",
+            "common": "在；以；处于",
+            "context": "在，说明调查所在的高校"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w016",
+          "surface": "a",
+          "start": 91,
+          "end": 92,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个（不定冠词）",
+            "context": "一所；一个，表示非特指"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w017",
+          "surface": "university",
+          "start": 93,
+          "end": 103,
+          "detail": {
+            "lemma": "university",
+            "ipa": "/ˌjuːnɪˈvɜːrsəti/",
+            "pos": "n.",
+            "common": "大学；综合性大学",
+            "context": "大学，指调查所涉及的某所高校"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w018",
+          "surface": "As",
+          "start": 105,
+          "end": 107,
+          "detail": {
+            "lemma": "as",
+            "ipa": "/əz; æz/",
+            "pos": "conj.; prep.",
+            "common": "如同；作为；当……时",
+            "context": "如，在as can be seen中表示“可以看出”",
+            "phrase": {
+              "text": "As can be seen",
+              "meaning": "可以看出"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w019",
+          "surface": "can",
+          "start": 108,
+          "end": 111,
+          "detail": {
+            "lemma": "can",
+            "ipa": "/kən; kæn/",
+            "pos": "modal v.",
+            "common": "能；可以；可能",
+            "context": "能够，表示可能性或能力",
+            "phrase": {
+              "text": "As can be seen",
+              "meaning": "可以看出"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w020",
+          "surface": "be",
+          "start": 112,
+          "end": 114,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动或进行时",
+            "context": "构成被动语态，不单独译为“是”",
+            "phrase": {
+              "text": "As can be seen",
+              "meaning": "可以看出"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w021",
+          "surface": "seen",
+          "start": 115,
+          "end": 119,
+          "detail": {
+            "lemma": "see",
+            "ipa": "/siːn/",
+            "pos": "v.",
+            "common": "看见；看出；理解",
+            "context": "看出，是see的过去分词",
+            "phrase": {
+              "text": "As can be seen",
+              "meaning": "可以看出"
+            },
+            "form": "原形：see"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w022",
+          "surface": "regular",
+          "start": 121,
+          "end": 128,
+          "detail": {
+            "lemma": "regular",
+            "ipa": "/ˈreɡjələr/",
+            "pos": "adj.",
+            "common": "经常的；定期的；有规律的",
+            "context": "经常的，指经常使用AI工具",
+            "phrase": {
+              "text": "regular use",
+              "meaning": "经常使用"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w023",
+          "surface": "use",
+          "start": 129,
+          "end": 132,
+          "detail": {
+            "lemma": "use",
+            "ipa": "/juːs/",
+            "pos": "n.",
+            "common": "使用；运用；用途",
+            "context": "使用，在本篇中主要作名词",
+            "phrase": {
+              "text": "regular use",
+              "meaning": "经常使用"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w024",
+          "surface": "ranks",
+          "start": 133,
+          "end": 138,
+          "detail": {
+            "lemma": "rank",
+            "ipa": "/ræŋks/",
+            "pos": "v.",
+            "common": "排名；位列；把……分级",
+            "context": "位列、排名，说明比例所处的次序",
+            "phrase": {
+              "text": "ranks first",
+              "meaning": "位居第一"
+            },
+            "form": "原形：rank"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w025",
+          "surface": "first",
+          "start": 139,
+          "end": 144,
+          "detail": {
+            "lemma": "first",
+            "ipa": "/fɜːrst/",
+            "pos": "adv.; adj.",
+            "common": "首先；第一（的）",
+            "context": "第一，说明排名",
+            "phrase": {
+              "text": "ranks first",
+              "meaning": "位居第一"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w026",
+          "surface": "at",
+          "start": 145,
+          "end": 147,
+          "detail": {
+            "lemma": "at",
+            "ipa": "/ət; æt/",
+            "pos": "prep.",
+            "common": "在；以；处于",
+            "context": "占；为，用于引出具体比例"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w027",
+          "surface": "followed",
+          "start": 153,
+          "end": 161,
+          "detail": {
+            "lemma": "follow",
+            "ipa": "/ˈfɑːloʊd/",
+            "pos": "v.",
+            "common": "跟随；随后发生；遵循",
+            "context": "随后是，说明比例由高到低的顺序",
+            "phrase": {
+              "text": "followed by",
+              "meaning": "其后是；接下来是"
+            },
+            "form": "原形：follow"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w028",
+          "surface": "by",
+          "start": 162,
+          "end": 164,
+          "detail": {
+            "lemma": "by",
+            "ipa": "/baɪ/",
+            "pos": "prep.",
+            "common": "被；由；通过；在……旁",
+            "context": "被；由，具体意思取决于所在结构",
+            "phrase": {
+              "text": "followed by",
+              "meaning": "其后是；接下来是"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w029",
+          "surface": "occasional",
+          "start": 165,
+          "end": 175,
+          "detail": {
+            "lemma": "occasional",
+            "ipa": "/əˈkeɪʒənəl/",
+            "pos": "adj.",
+            "common": "偶尔的；不经常的",
+            "context": "偶尔的，形容并不经常使用",
+            "phrase": {
+              "text": "occasional use",
+              "meaning": "偶尔使用"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w030",
+          "surface": "use",
+          "start": 176,
+          "end": 179,
+          "detail": {
+            "lemma": "use",
+            "ipa": "/juːs/",
+            "pos": "n.",
+            "common": "使用；运用；用途",
+            "context": "使用，在本篇中主要作名词",
+            "phrase": {
+              "text": "occasional use",
+              "meaning": "偶尔使用"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w031",
+          "surface": "at",
+          "start": 180,
+          "end": 182,
+          "detail": {
+            "lemma": "at",
+            "ipa": "/ət; æt/",
+            "pos": "prep.",
+            "common": "在；以；处于",
+            "context": "占；为，用于引出具体比例"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w032",
+          "surface": "and",
+          "start": 187,
+          "end": 190,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w033",
+          "surface": "non-use",
+          "start": 191,
+          "end": 198,
+          "detail": {
+            "lemma": "non-use",
+            "ipa": "/ˌnɑːn ˈjuːs/",
+            "pos": "n.",
+            "common": "不使用；未使用",
+            "context": "不使用，指从不使用AI学习工具"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w034",
+          "surface": "at",
+          "start": 199,
+          "end": 201,
+          "detail": {
+            "lemma": "at",
+            "ipa": "/ət; æt/",
+            "pos": "prep.",
+            "common": "在；以；处于",
+            "context": "占；为，用于引出具体比例"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w035",
+          "surface": "Meanwhile",
+          "start": 207,
+          "end": 216,
+          "detail": {
+            "lemma": "meanwhile",
+            "ipa": "/ˈmiːnwaɪl/",
+            "pos": "adv.",
+            "common": "与此同时；同时",
+            "context": "与此同时，转向图表中的另一项数据"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w036",
+          "surface": "the",
+          "start": 218,
+          "end": 221,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w037",
+          "surface": "figure",
+          "start": 222,
+          "end": 228,
+          "detail": {
+            "lemma": "figure",
+            "ipa": "/ˈfɪɡjər/",
+            "pos": "n.",
+            "common": "数字；数值；人物；体形",
+            "context": "数值，指某一项所占的比例"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w038",
+          "surface": "for",
+          "start": 229,
+          "end": 232,
+          "detail": {
+            "lemma": "for",
+            "ipa": "/fər; fɔːr/",
+            "pos": "prep.",
+            "common": "对于；为了；对应于",
+            "context": "对于；对应于；用于，具体意思取决于搭配"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w039",
+          "surface": "answer",
+          "start": 233,
+          "end": 239,
+          "detail": {
+            "lemma": "answer",
+            "ipa": "/ˈænsər/",
+            "pos": "n.",
+            "common": "答案；答复；回答",
+            "context": "答案，指AI学习工具给出的回答",
+            "phrase": {
+              "text": "answer accuracy",
+              "meaning": "答案准确性"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w040",
+          "surface": "accuracy",
+          "start": 240,
+          "end": 248,
+          "detail": {
+            "lemma": "accuracy",
+            "ipa": "/ˈækjərəsi/",
+            "pos": "n.",
+            "common": "准确性；精确度",
+            "context": "准确性，指答案是否正确",
+            "phrase": {
+              "text": "answer accuracy",
+              "meaning": "答案准确性"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w041",
+          "surface": "is",
+          "start": 249,
+          "end": 251,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/ɪz/",
+            "pos": "v.",
+            "common": "是；be的第三人称单数形式",
+            "context": "be的现在时第三人称单数，表示“是”",
+            "form": "原形：be"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w042",
+          "surface": "the",
+          "start": 252,
+          "end": 255,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w043",
+          "surface": "highest",
+          "start": 256,
+          "end": 263,
+          "detail": {
+            "lemma": "high",
+            "ipa": "/ˈhaɪɪst/",
+            "pos": "adj.",
+            "common": "最高的；程度最高的；数值最大的",
+            "context": "最高的，指所占比例最大",
+            "form": "原形：high"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w044",
+          "surface": "at",
+          "start": 264,
+          "end": 266,
+          "detail": {
+            "lemma": "at",
+            "ipa": "/ət; æt/",
+            "pos": "prep.",
+            "common": "在；以；处于",
+            "context": "占；为，用于引出具体比例"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w045",
+          "surface": "with",
+          "start": 272,
+          "end": 276,
+          "detail": {
+            "lemma": "with",
+            "ipa": "/wɪð; wɪθ/",
+            "pos": "prep.",
+            "common": "和；与；带有；伴随",
+            "context": "伴随；以及，在图表描述中补充后续项目"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w046",
+          "surface": "independent",
+          "start": 277,
+          "end": 288,
+          "detail": {
+            "lemma": "independent",
+            "ipa": "/ˌɪndɪˈpendənt/",
+            "pos": "adj.",
+            "common": "独立的；自主的",
+            "context": "独立的，指不依赖他人的思考",
+            "phrase": {
+              "text": "independent thinking and privacy protection",
+              "meaning": "独立思考与隐私保护"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w047",
+          "surface": "thinking",
+          "start": 289,
+          "end": 297,
+          "detail": {
+            "lemma": "think",
+            "ipa": "/θɪŋkɪŋ/",
+            "pos": "n.",
+            "common": "思考；思维",
+            "context": "思考，在此作名词使用",
+            "phrase": {
+              "text": "independent thinking and privacy protection",
+              "meaning": "独立思考与隐私保护"
+            },
+            "form": "原形：think"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w048",
+          "surface": "and",
+          "start": 298,
+          "end": 301,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分",
+            "phrase": {
+              "text": "independent thinking and privacy protection",
+              "meaning": "独立思考与隐私保护"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w049",
+          "surface": "privacy",
+          "start": 302,
+          "end": 309,
+          "detail": {
+            "lemma": "privacy",
+            "ipa": "/ˈpraɪvəsi/",
+            "pos": "n.",
+            "common": "隐私；私密；不受打扰的状态",
+            "context": "隐私，指需要保护的个人信息",
+            "phrase": {
+              "text": "independent thinking and privacy protection",
+              "meaning": "独立思考与隐私保护"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w050",
+          "surface": "protection",
+          "start": 310,
+          "end": 320,
+          "detail": {
+            "lemma": "protection",
+            "ipa": "/prəˈtekʃən/",
+            "pos": "n.",
+            "common": "保护；防护；保障",
+            "context": "保护，指隐私保护",
+            "phrase": {
+              "text": "independent thinking and privacy protection",
+              "meaning": "独立思考与隐私保护"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w051",
+          "surface": "following",
+          "start": 321,
+          "end": 330,
+          "detail": {
+            "lemma": "follow",
+            "ipa": "/ˈfɑːloʊɪŋ/",
+            "pos": "v.",
+            "common": "跟随；随后发生；遵循",
+            "context": "紧随其后，说明后续项目的比例",
+            "form": "原形：follow"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w052",
+          "surface": "at",
+          "start": 331,
+          "end": 333,
+          "detail": {
+            "lemma": "at",
+            "ipa": "/ət; æt/",
+            "pos": "prep.",
+            "common": "在；以；处于",
+            "context": "占；为，用于引出具体比例"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w053",
+          "surface": "and",
+          "start": 338,
+          "end": 341,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-18-w054",
+          "surface": "respectively",
+          "start": 346,
+          "end": 358,
+          "detail": {
+            "lemma": "respectively",
+            "ipa": "/rɪˈspektɪvli/",
+            "pos": "adv.",
+            "common": "分别；各自；按所列顺序一一对应",
+            "context": "分别，按前面的顺序对应各个比例"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-ai-wordblock-19",
+      "text": "Several factors may account for this pattern. First and foremost, the widespread use of AI learning tools can partly be explained by the tangible benefits, including offering easier access to knowledge, improving study efficiency and allowing greater flexibility in learning. On the supply side, technological advances have fueled growth and innovation in the AI sector, making its products and services more efficient, reliable and affordable. Equally important, changing attitudes and priorities regarding learning methods have led students to place greater emphasis on AI-assisted learning.",
+      "textSha256": "ee9bd2c414b7adf53f1f55cb16adaea6cedb7701fd33e5a4fd616c21ae0b1e4e",
+      "items": [
+        {
+          "id": "prediction-ai-wordblock-19-w001",
+          "surface": "Several",
+          "start": 0,
+          "end": 7,
+          "detail": {
+            "lemma": "several",
+            "ipa": "/ˈsevrəl/",
+            "pos": "det.; pron.",
+            "common": "几个；若干",
+            "context": "若干；几个，修饰原因或因素"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w002",
+          "surface": "factors",
+          "start": 8,
+          "end": 15,
+          "detail": {
+            "lemma": "factor",
+            "ipa": "/ˈfæktərz/",
+            "pos": "n.",
+            "common": "因素；要素；因子",
+            "context": "因素，指造成图表中现象的原因",
+            "form": "原形：factor"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w003",
+          "surface": "may",
+          "start": 16,
+          "end": 19,
+          "detail": {
+            "lemma": "may",
+            "ipa": "/meɪ/",
+            "pos": "modal v.",
+            "common": "可能；可以",
+            "context": "可能，表示对原因的合理推测"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w004",
+          "surface": "account",
+          "start": 20,
+          "end": 27,
+          "detail": {
+            "lemma": "account",
+            "ipa": "/əˈkaʊnt/",
+            "pos": "v.",
+            "common": "解释；说明；把……视为",
+            "context": "与for连用，表示解释某种现象",
+            "phrase": {
+              "text": "account for",
+              "meaning": "解释……的原因"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w005",
+          "surface": "for",
+          "start": 28,
+          "end": 31,
+          "detail": {
+            "lemma": "for",
+            "ipa": "/fər; fɔːr/",
+            "pos": "prep.",
+            "common": "对于；为了；对应于",
+            "context": "对于；对应于；用于，具体意思取决于搭配",
+            "phrase": {
+              "text": "account for",
+              "meaning": "解释……的原因"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w006",
+          "surface": "this",
+          "start": 32,
+          "end": 36,
+          "detail": {
+            "lemma": "this",
+            "ipa": "/ðɪs/",
+            "pos": "det.; pron.",
+            "common": "这个；这种",
+            "context": "这种；这个，指前文的数据格局"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w007",
+          "surface": "pattern",
+          "start": 37,
+          "end": 44,
+          "detail": {
+            "lemma": "pattern",
+            "ipa": "/ˈpætərn/",
+            "pos": "n.",
+            "common": "模式；规律；图案；分布格局",
+            "context": "数据格局，指图表中呈现的使用与关注分布"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w008",
+          "surface": "First",
+          "start": 46,
+          "end": 51,
+          "detail": {
+            "lemma": "first",
+            "ipa": "/fɜːrst/",
+            "pos": "adv.; adj.",
+            "common": "首先；第一（的）",
+            "context": "首先，强调首要原因",
+            "phrase": {
+              "text": "First and foremost",
+              "meaning": "首先；首要的是"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w009",
+          "surface": "and",
+          "start": 52,
+          "end": 55,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分",
+            "phrase": {
+              "text": "First and foremost",
+              "meaning": "首先；首要的是"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w010",
+          "surface": "foremost",
+          "start": 56,
+          "end": 64,
+          "detail": {
+            "lemma": "foremost",
+            "ipa": "/ˈfɔːrmoʊst/",
+            "pos": "adv.",
+            "common": "首先；首要地",
+            "context": "首要地，在first and foremost中表示“首先”",
+            "phrase": {
+              "text": "First and foremost",
+              "meaning": "首先；首要的是"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w011",
+          "surface": "the",
+          "start": 66,
+          "end": 69,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w012",
+          "surface": "widespread",
+          "start": 70,
+          "end": 80,
+          "detail": {
+            "lemma": "widespread",
+            "ipa": "/ˈwaɪdspred/",
+            "pos": "adj.",
+            "common": "广泛的；普遍的",
+            "context": "广泛的、普遍的，形容AI工具被广泛使用"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w013",
+          "surface": "use",
+          "start": 81,
+          "end": 84,
+          "detail": {
+            "lemma": "use",
+            "ipa": "/juːs/",
+            "pos": "n.",
+            "common": "使用；运用；用途",
+            "context": "使用，在本篇中主要作名词"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w014",
+          "surface": "of",
+          "start": 85,
+          "end": 87,
+          "detail": {
+            "lemma": "of",
+            "ipa": "/əv; ʌv/",
+            "pos": "prep.",
+            "common": "的；属于；关于",
+            "context": "的；关于，连接名词与其说明内容"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w015",
+          "surface": "AI",
+          "start": 88,
+          "end": 90,
+          "detail": {
+            "lemma": "AI",
+            "ipa": "/ˌeɪˈaɪ/",
+            "pos": "n.",
+            "common": "人工智能（artificial intelligence 的缩写）",
+            "context": "人工智能，artificial intelligence的缩写",
+            "phrase": {
+              "text": "AI learning tools",
+              "meaning": "人工智能学习工具"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w016",
+          "surface": "learning",
+          "start": 91,
+          "end": 99,
+          "detail": {
+            "lemma": "learn",
+            "ipa": "/lɜːrnɪŋ/",
+            "pos": "n.",
+            "common": "学习；学会；得知",
+            "context": "学习，作名词或修饰语",
+            "phrase": {
+              "text": "AI learning tools",
+              "meaning": "人工智能学习工具"
+            },
+            "form": "原形：learn"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w017",
+          "surface": "tools",
+          "start": 100,
+          "end": 105,
+          "detail": {
+            "lemma": "tool",
+            "ipa": "/tuːlz/",
+            "pos": "n.",
+            "common": "工具；手段",
+            "context": "工具，指AI学习工具",
+            "phrase": {
+              "text": "AI learning tools",
+              "meaning": "人工智能学习工具"
+            },
+            "form": "原形：tool"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w018",
+          "surface": "can",
+          "start": 106,
+          "end": 109,
+          "detail": {
+            "lemma": "can",
+            "ipa": "/kən; kæn/",
+            "pos": "modal v.",
+            "common": "能；可以；可能",
+            "context": "能够，表示可能性或能力",
+            "phrase": {
+              "text": "can partly be explained by",
+              "meaning": "可以部分归因于"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w019",
+          "surface": "partly",
+          "start": 110,
+          "end": 116,
+          "detail": {
+            "lemma": "partly",
+            "ipa": "/ˈpɑːrtli/",
+            "pos": "adv.",
+            "common": "部分地；在一定程度上",
+            "context": "部分地，表示这只是原因的一部分",
+            "phrase": {
+              "text": "can partly be explained by",
+              "meaning": "可以部分归因于"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w020",
+          "surface": "be",
+          "start": 117,
+          "end": 119,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动或进行时",
+            "context": "构成被动语态，不单独译为“是”",
+            "phrase": {
+              "text": "can partly be explained by",
+              "meaning": "可以部分归因于"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w021",
+          "surface": "explained",
+          "start": 120,
+          "end": 129,
+          "detail": {
+            "lemma": "explain",
+            "ipa": "/ɪkˈspleɪnd/",
+            "pos": "v.",
+            "common": "解释；说明；阐明",
+            "context": "得到解释，说明现象产生的原因",
+            "phrase": {
+              "text": "can partly be explained by",
+              "meaning": "可以部分归因于"
+            },
+            "form": "原形：explain"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w022",
+          "surface": "by",
+          "start": 130,
+          "end": 132,
+          "detail": {
+            "lemma": "by",
+            "ipa": "/baɪ/",
+            "pos": "prep.",
+            "common": "被；由；通过；在……旁",
+            "context": "被；由，具体意思取决于所在结构",
+            "phrase": {
+              "text": "can partly be explained by",
+              "meaning": "可以部分归因于"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w023",
+          "surface": "the",
+          "start": 133,
+          "end": 136,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w024",
+          "surface": "tangible",
+          "start": 137,
+          "end": 145,
+          "detail": {
+            "lemma": "tangible",
+            "ipa": "/ˈtændʒəbəl/",
+            "pos": "adj.",
+            "common": "切实的；可感知的；有形的",
+            "context": "切实的、实实在在的，形容具体益处",
+            "phrase": {
+              "text": "tangible benefits",
+              "meaning": "切实的益处"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w025",
+          "surface": "benefits",
+          "start": 146,
+          "end": 154,
+          "detail": {
+            "lemma": "benefit",
+            "ipa": "/ˈbenɪfɪts/",
+            "pos": "n.",
+            "common": "好处；益处；利益",
+            "context": "益处，指AI辅助学习带来的好处",
+            "phrase": {
+              "text": "tangible benefits",
+              "meaning": "切实的益处"
+            },
+            "form": "原形：benefit"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w026",
+          "surface": "including",
+          "start": 156,
+          "end": 165,
+          "detail": {
+            "lemma": "including",
+            "ipa": "/ɪnˈkluːdɪŋ/",
+            "pos": "prep.",
+            "common": "包括；包含在内",
+            "context": "包括，引出具体的益处"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w027",
+          "surface": "offering",
+          "start": 166,
+          "end": 174,
+          "detail": {
+            "lemma": "offer",
+            "ipa": "/ˈɔːfərɪŋ/",
+            "pos": "v.",
+            "common": "提供；给予；主动提出",
+            "context": "提供，指使知识或教育资源更容易获取",
+            "form": "原形：offer"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w028",
+          "surface": "easier",
+          "start": 175,
+          "end": 181,
+          "detail": {
+            "lemma": "easy",
+            "ipa": "/ˈiːziər/",
+            "pos": "adj.",
+            "common": "更容易的；更轻松的；更不费力的",
+            "context": "更容易的，形容知识或资源更容易获取",
+            "phrase": {
+              "text": "easier access to knowledge",
+              "meaning": "更容易获取知识"
+            },
+            "form": "原形：easy"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w029",
+          "surface": "access",
+          "start": 182,
+          "end": 188,
+          "detail": {
+            "lemma": "access",
+            "ipa": "/ˈækses/",
+            "pos": "n.",
+            "common": "使用权；获取机会；接触或进入的途径",
+            "context": "获取知识或教育资源的机会与途径",
+            "phrase": {
+              "text": "easier access to knowledge",
+              "meaning": "更容易获取知识"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w030",
+          "surface": "to",
+          "start": 189,
+          "end": 191,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "介词，连接获取或重视的对象",
+            "phrase": {
+              "text": "easier access to knowledge",
+              "meaning": "更容易获取知识"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w031",
+          "surface": "knowledge",
+          "start": 192,
+          "end": 201,
+          "detail": {
+            "lemma": "knowledge",
+            "ipa": "/ˈnɑːlɪdʒ/",
+            "pos": "n.",
+            "common": "知识；学问；了解",
+            "context": "知识，指学生学习和获取的知识",
+            "phrase": {
+              "text": "easier access to knowledge",
+              "meaning": "更容易获取知识"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w032",
+          "surface": "improving",
+          "start": 203,
+          "end": 212,
+          "detail": {
+            "lemma": "improve",
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "context": "提高，指提升学习效率",
+            "form": "原形：improve"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w033",
+          "surface": "study",
+          "start": 213,
+          "end": 218,
+          "detail": {
+            "lemma": "study",
+            "ipa": "/ˈstʌdi/",
+            "pos": "n.",
+            "common": "学习；研究；学业",
+            "context": "学习，修饰efficiency，组成“学习效率”",
+            "phrase": {
+              "text": "study efficiency",
+              "meaning": "学习效率"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w034",
+          "surface": "efficiency",
+          "start": 219,
+          "end": 229,
+          "detail": {
+            "lemma": "efficiency",
+            "ipa": "/ɪˈfɪʃənsi/",
+            "pos": "n.",
+            "common": "效率；效能",
+            "context": "效率，指学习效率",
+            "phrase": {
+              "text": "study efficiency",
+              "meaning": "学习效率"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w035",
+          "surface": "and",
+          "start": 230,
+          "end": 233,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w036",
+          "surface": "allowing",
+          "start": 234,
+          "end": 242,
+          "detail": {
+            "lemma": "allow",
+            "ipa": "/əˈlaʊɪŋ/",
+            "pos": "v.",
+            "common": "允许；使能够；给予",
+            "context": "使……能够，为灵活学习创造条件",
+            "form": "原形：allow"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w037",
+          "surface": "greater",
+          "start": 243,
+          "end": 250,
+          "detail": {
+            "lemma": "great",
+            "ipa": "/ˈɡreɪtər/",
+            "pos": "adj.",
+            "common": "更大的；大的；程度高的；重要的；出色的",
+            "context": "更大的；更多的，形容灵活性、重视程度或努力",
+            "phrase": {
+              "text": "greater flexibility in learning",
+              "meaning": "更灵活地安排学习"
+            },
+            "form": "原形：great"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w038",
+          "surface": "flexibility",
+          "start": 251,
+          "end": 262,
+          "detail": {
+            "lemma": "flexibility",
+            "ipa": "/ˌfleksəˈbɪləti/",
+            "pos": "n.",
+            "common": "灵活性；适应性；柔韧性",
+            "context": "灵活性，指学习安排更加灵活",
+            "phrase": {
+              "text": "greater flexibility in learning",
+              "meaning": "更灵活地安排学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w039",
+          "surface": "in",
+          "start": 263,
+          "end": 265,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……内；在……方面",
+            "context": "在……中；在……方面",
+            "phrase": {
+              "text": "greater flexibility in learning",
+              "meaning": "更灵活地安排学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w040",
+          "surface": "learning",
+          "start": 266,
+          "end": 274,
+          "detail": {
+            "lemma": "learn",
+            "ipa": "/lɜːrnɪŋ/",
+            "pos": "n.",
+            "common": "学习；学会；得知",
+            "context": "学习，作名词或修饰语",
+            "phrase": {
+              "text": "greater flexibility in learning",
+              "meaning": "更灵活地安排学习"
+            },
+            "form": "原形：learn"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w041",
+          "surface": "On",
+          "start": 276,
+          "end": 278,
+          "detail": {
+            "lemma": "on",
+            "ipa": "/ɑːn/",
+            "pos": "prep.",
+            "common": "在……上；关于；处于",
+            "context": "在……方面；关于；对……，取决于搭配",
+            "phrase": {
+              "text": "On the supply side",
+              "meaning": "在供给端"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w042",
+          "surface": "the",
+          "start": 279,
+          "end": 282,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译",
+            "phrase": {
+              "text": "On the supply side",
+              "meaning": "在供给端"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w043",
+          "surface": "supply",
+          "start": 283,
+          "end": 289,
+          "detail": {
+            "lemma": "supply",
+            "ipa": "/səˈplaɪ/",
+            "pos": "n.",
+            "common": "供应；供给；供应量",
+            "context": "供给，指产品和服务的提供方",
+            "phrase": {
+              "text": "On the supply side",
+              "meaning": "在供给端"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w044",
+          "surface": "side",
+          "start": 290,
+          "end": 294,
+          "detail": {
+            "lemma": "side",
+            "ipa": "/saɪd/",
+            "pos": "n.",
+            "common": "一边；一面；方面",
+            "context": "方面、端，指供给端",
+            "phrase": {
+              "text": "On the supply side",
+              "meaning": "在供给端"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w045",
+          "surface": "technological",
+          "start": 296,
+          "end": 309,
+          "detail": {
+            "lemma": "technological",
+            "ipa": "/ˌteknəˈlɑːdʒɪkəl/",
+            "pos": "adj.",
+            "common": "技术的；科技的",
+            "context": "技术的，形容技术进步",
+            "phrase": {
+              "text": "technological advances",
+              "meaning": "技术进步"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w046",
+          "surface": "advances",
+          "start": 310,
+          "end": 318,
+          "detail": {
+            "lemma": "advance",
+            "ipa": "/ədˈvænsɪz/",
+            "pos": "n.",
+            "common": "进步；进展；前进",
+            "context": "进步，指技术上的进展",
+            "phrase": {
+              "text": "technological advances",
+              "meaning": "技术进步"
+            },
+            "form": "原形：advance"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w047",
+          "surface": "have",
+          "start": 319,
+          "end": 323,
+          "detail": {
+            "lemma": "have",
+            "ipa": "/həv; hæv/",
+            "pos": "v.; aux.",
+            "common": "有；构成完成时",
+            "context": "助动词，与过去分词构成现在完成时"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w048",
+          "surface": "fueled",
+          "start": 324,
+          "end": 330,
+          "detail": {
+            "lemma": "fuel",
+            "ipa": "/ˈfjuːəld/",
+            "pos": "v.",
+            "common": "推动；促进；给……提供燃料",
+            "context": "推动、促进，指技术进步带动行业发展",
+            "form": "原形：fuel"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w049",
+          "surface": "growth",
+          "start": 331,
+          "end": 337,
+          "detail": {
+            "lemma": "growth",
+            "ipa": "/ɡroʊθ/",
+            "pos": "n.",
+            "common": "增长；成长；发展",
+            "context": "发展、增长，指AI行业的发展",
+            "phrase": {
+              "text": "growth and innovation",
+              "meaning": "发展与创新"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w050",
+          "surface": "and",
+          "start": 338,
+          "end": 341,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分",
+            "phrase": {
+              "text": "growth and innovation",
+              "meaning": "发展与创新"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w051",
+          "surface": "innovation",
+          "start": 342,
+          "end": 352,
+          "detail": {
+            "lemma": "innovation",
+            "ipa": "/ˌɪnəˈveɪʃən/",
+            "pos": "n.",
+            "common": "创新；革新；新方法",
+            "context": "创新，指行业中的技术和服务创新",
+            "phrase": {
+              "text": "growth and innovation",
+              "meaning": "发展与创新"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w052",
+          "surface": "in",
+          "start": 353,
+          "end": 355,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……内；在……方面",
+            "context": "在……中；在……方面"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w053",
+          "surface": "the",
+          "start": 356,
+          "end": 359,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w054",
+          "surface": "AI",
+          "start": 360,
+          "end": 362,
+          "detail": {
+            "lemma": "AI",
+            "ipa": "/ˌeɪˈaɪ/",
+            "pos": "n.",
+            "common": "人工智能（artificial intelligence 的缩写）",
+            "context": "人工智能，artificial intelligence的缩写"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w055",
+          "surface": "sector",
+          "start": 363,
+          "end": 369,
+          "detail": {
+            "lemma": "sector",
+            "ipa": "/ˈsektər/",
+            "pos": "n.",
+            "common": "行业；领域；部门",
+            "context": "行业、领域，指AI或教育科技领域"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w056",
+          "surface": "making",
+          "start": 371,
+          "end": 377,
+          "detail": {
+            "lemma": "make",
+            "ipa": "/meɪkɪŋ/",
+            "pos": "v.",
+            "common": "制作；使；让；作出",
+            "context": "使得，引出技术进步带来的结果",
+            "form": "原形：make"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w057",
+          "surface": "its",
+          "start": 378,
+          "end": 381,
+          "detail": {
+            "lemma": "its",
+            "ipa": "/ɪts/",
+            "pos": "det.",
+            "common": "它的",
+            "context": "它的，指该行业的"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w058",
+          "surface": "products",
+          "start": 382,
+          "end": 390,
+          "detail": {
+            "lemma": "product",
+            "ipa": "/ˈprɑːdʌkts/",
+            "pos": "n.",
+            "common": "产品；产物；结果",
+            "context": "产品，指AI行业提供的产品",
+            "phrase": {
+              "text": "products and services",
+              "meaning": "产品和服务"
+            },
+            "form": "原形：product"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w059",
+          "surface": "and",
+          "start": 391,
+          "end": 394,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分",
+            "phrase": {
+              "text": "products and services",
+              "meaning": "产品和服务"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w060",
+          "surface": "services",
+          "start": 395,
+          "end": 403,
+          "detail": {
+            "lemma": "service",
+            "ipa": "/ˈsɜːrvɪsɪz/",
+            "pos": "n.",
+            "common": "服务；服务业；公共事业",
+            "context": "服务，指行业所提供的服务",
+            "phrase": {
+              "text": "products and services",
+              "meaning": "产品和服务"
+            },
+            "form": "原形：service"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w061",
+          "surface": "more",
+          "start": 404,
+          "end": 408,
+          "detail": {
+            "lemma": "more",
+            "ipa": "/mɔːr/",
+            "pos": "adv.; det.",
+            "common": "更；更多",
+            "context": "更；更多地，具体意思取决于后面的词"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w062",
+          "surface": "efficient",
+          "start": 409,
+          "end": 418,
+          "detail": {
+            "lemma": "efficient",
+            "ipa": "/ɪˈfɪʃənt/",
+            "pos": "adj.",
+            "common": "高效的；有效率的；节约资源的",
+            "context": "高效的，形容产品和服务效率更高"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w063",
+          "surface": "reliable",
+          "start": 420,
+          "end": 428,
+          "detail": {
+            "lemma": "reliable",
+            "ipa": "/rɪˈlaɪəbəl/",
+            "pos": "adj.",
+            "common": "可靠的；可信赖的",
+            "context": "可靠的，形容产品或服务可信赖"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w064",
+          "surface": "and",
+          "start": 429,
+          "end": 432,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w065",
+          "surface": "affordable",
+          "start": 433,
+          "end": 443,
+          "detail": {
+            "lemma": "affordable",
+            "ipa": "/əˈfɔːrdəbəl/",
+            "pos": "adj.",
+            "common": "负担得起的；价格合理的",
+            "context": "负担得起的，指价格更易接受"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w066",
+          "surface": "Equally",
+          "start": 445,
+          "end": 452,
+          "detail": {
+            "lemma": "equally",
+            "ipa": "/ˈiːkwəli/",
+            "pos": "adv.",
+            "common": "同样地；同等地",
+            "context": "同样地，强调另一个原因也很重要",
+            "phrase": {
+              "text": "Equally important",
+              "meaning": "同样重要的是"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w067",
+          "surface": "important",
+          "start": 453,
+          "end": 462,
+          "detail": {
+            "lemma": "important",
+            "ipa": "/ɪmˈpɔːrtənt/",
+            "pos": "adj.",
+            "common": "重要的；有重大影响的",
+            "context": "重要的，强调原因的重要性",
+            "phrase": {
+              "text": "Equally important",
+              "meaning": "同样重要的是"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w068",
+          "surface": "changing",
+          "start": 464,
+          "end": 472,
+          "detail": {
+            "lemma": "change",
+            "ipa": "/ˈtʃeɪndʒɪŋ/",
+            "pos": "adj.",
+            "common": "变化中的；不断改变的",
+            "context": "变化中的，修饰态度和关注重点",
+            "phrase": {
+              "text": "changing attitudes and priorities",
+              "meaning": "变化中的态度与关注重点"
+            },
+            "form": "原形：change"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w069",
+          "surface": "attitudes",
+          "start": 473,
+          "end": 482,
+          "detail": {
+            "lemma": "attitude",
+            "ipa": "/ˈætɪtuːdz/",
+            "pos": "n.",
+            "common": "态度；看法；姿态",
+            "context": "态度，指学生对学习方式或AI的看法",
+            "phrase": {
+              "text": "changing attitudes and priorities",
+              "meaning": "变化中的态度与关注重点"
+            },
+            "form": "原形：attitude"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w070",
+          "surface": "and",
+          "start": 483,
+          "end": 486,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分",
+            "phrase": {
+              "text": "changing attitudes and priorities",
+              "meaning": "变化中的态度与关注重点"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w071",
+          "surface": "priorities",
+          "start": 487,
+          "end": 497,
+          "detail": {
+            "lemma": "priority",
+            "ipa": "/praɪˈɔːrətiz/",
+            "pos": "n.",
+            "common": "优先事项；优先权；重点",
+            "context": "关注重点，指学生优先考虑的事项",
+            "phrase": {
+              "text": "changing attitudes and priorities",
+              "meaning": "变化中的态度与关注重点"
+            },
+            "form": "原形：priority"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w072",
+          "surface": "regarding",
+          "start": 498,
+          "end": 507,
+          "detail": {
+            "lemma": "regarding",
+            "ipa": "/rɪˈɡɑːrdɪŋ/",
+            "pos": "prep.",
+            "common": "关于；就……而言；涉及",
+            "context": "关于，说明态度或关注重点涉及的方面"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w073",
+          "surface": "learning",
+          "start": 508,
+          "end": 516,
+          "detail": {
+            "lemma": "learn",
+            "ipa": "/lɜːrnɪŋ/",
+            "pos": "n.",
+            "common": "学习；学会；得知",
+            "context": "学习，作名词或修饰语",
+            "phrase": {
+              "text": "learning methods",
+              "meaning": "学习方式"
+            },
+            "form": "原形：learn"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w074",
+          "surface": "methods",
+          "start": 517,
+          "end": 524,
+          "detail": {
+            "lemma": "method",
+            "ipa": "/ˈmeθədz/",
+            "pos": "n.",
+            "common": "方法；方式",
+            "context": "方法，指学习方式",
+            "phrase": {
+              "text": "learning methods",
+              "meaning": "学习方式"
+            },
+            "form": "原形：method"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w075",
+          "surface": "have",
+          "start": 525,
+          "end": 529,
+          "detail": {
+            "lemma": "have",
+            "ipa": "/həv; hæv/",
+            "pos": "v.; aux.",
+            "common": "有；构成完成时",
+            "context": "助动词，与过去分词构成现在完成时"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w076",
+          "surface": "led",
+          "start": 530,
+          "end": 533,
+          "detail": {
+            "lemma": "lead",
+            "ipa": "/led/",
+            "pos": "v.",
+            "common": "导致了；引领了",
+            "context": "促使、导致，是lead的过去分词",
+            "form": "原形：lead"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w077",
+          "surface": "students",
+          "start": 534,
+          "end": 542,
+          "detail": {
+            "lemma": "student",
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生；学习者",
+            "context": "学生，指该高校的学生",
+            "form": "原形：student"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w078",
+          "surface": "to",
+          "start": 543,
+          "end": 545,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "用于动词不定式，后接动词原形"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w079",
+          "surface": "place",
+          "start": 546,
+          "end": 551,
+          "detail": {
+            "lemma": "place",
+            "ipa": "/pleɪs/",
+            "pos": "v.",
+            "common": "放置；安置；给予",
+            "context": "在place emphasis on中表示“重视”",
+            "phrase": {
+              "text": "place greater emphasis on",
+              "meaning": "更加重视"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w080",
+          "surface": "greater",
+          "start": 552,
+          "end": 559,
+          "detail": {
+            "lemma": "great",
+            "ipa": "/ˈɡreɪtər/",
+            "pos": "adj.",
+            "common": "更大的；大的；程度高的；重要的；出色的",
+            "context": "更大的；更多的，形容灵活性、重视程度或努力",
+            "phrase": {
+              "text": "place greater emphasis on",
+              "meaning": "更加重视"
+            },
+            "form": "原形：great"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w081",
+          "surface": "emphasis",
+          "start": 560,
+          "end": 568,
+          "detail": {
+            "lemma": "emphasis",
+            "ipa": "/ˈemfəsɪs/",
+            "pos": "n.",
+            "common": "重视；强调；重点",
+            "context": "重视、关注，说明学习上的侧重点",
+            "phrase": {
+              "text": "place greater emphasis on",
+              "meaning": "更加重视"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w082",
+          "surface": "on",
+          "start": 569,
+          "end": 571,
+          "detail": {
+            "lemma": "on",
+            "ipa": "/ɑːn/",
+            "pos": "prep.",
+            "common": "在……上；关于；处于",
+            "context": "在……方面；关于；对……，取决于搭配",
+            "phrase": {
+              "text": "place greater emphasis on",
+              "meaning": "更加重视"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w083",
+          "surface": "AI-assisted",
+          "start": 572,
+          "end": 583,
+          "detail": {
+            "lemma": "AI-assisted",
+            "ipa": "/ˌeɪ ˈaɪ əˈsɪstɪd/",
+            "pos": "adj.",
+            "common": "人工智能辅助的",
+            "context": "由人工智能辅助的",
+            "phrase": {
+              "text": "AI-assisted learning",
+              "meaning": "人工智能辅助学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-19-w084",
+          "surface": "learning",
+          "start": 584,
+          "end": 592,
+          "detail": {
+            "lemma": "learn",
+            "ipa": "/lɜːrnɪŋ/",
+            "pos": "n.",
+            "common": "学习；学会；得知",
+            "context": "学习，作名词或修饰语",
+            "phrase": {
+              "text": "AI-assisted learning",
+              "meaning": "人工智能辅助学习"
+            },
+            "form": "原形：learn"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-ai-wordblock-20",
+      "text": "Overall, the pattern shown in the charts offers useful insight into students' priorities when using AI tools. Going forward, greater efforts should be made to strengthen guidance on effective AI use, so that their all-round development can be better supported.",
+      "textSha256": "ef49057bd8a768f4f7210d3d7bbb948beba040ca163224df2d1fd280695ec5ba",
+      "items": [
+        {
+          "id": "prediction-ai-wordblock-20-w001",
+          "surface": "Overall",
+          "start": 0,
+          "end": 7,
+          "detail": {
+            "lemma": "overall",
+            "ipa": "/ˌoʊvərˈɔːl/",
+            "pos": "adv.",
+            "common": "总的来说；总体上；大体上",
+            "context": "总体而言，引出总结"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w002",
+          "surface": "the",
+          "start": 9,
+          "end": 12,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w003",
+          "surface": "pattern",
+          "start": 13,
+          "end": 20,
+          "detail": {
+            "lemma": "pattern",
+            "ipa": "/ˈpætərn/",
+            "pos": "n.",
+            "common": "模式；规律；图案；分布格局",
+            "context": "数据格局，指图表中呈现的使用与关注分布"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w004",
+          "surface": "shown",
+          "start": 21,
+          "end": 26,
+          "detail": {
+            "lemma": "show",
+            "ipa": "/ʃoʊn/",
+            "pos": "v.",
+            "common": "展示；表明；显示",
+            "context": "呈现、展示，是show的过去分词",
+            "form": "原形：show"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w005",
+          "surface": "in",
+          "start": 27,
+          "end": 29,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……内；在……方面",
+            "context": "在……中；在……方面"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w006",
+          "surface": "the",
+          "start": 30,
+          "end": 33,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w007",
+          "surface": "charts",
+          "start": 34,
+          "end": 40,
+          "detail": {
+            "lemma": "chart",
+            "ipa": "/tʃɑːrts/",
+            "pos": "n.",
+            "common": "图表；图示；示意图",
+            "context": "图表，指题目中的两张图",
+            "form": "原形：chart"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w008",
+          "surface": "offers",
+          "start": 41,
+          "end": 47,
+          "detail": {
+            "lemma": "offer",
+            "ipa": "/ˈɔːfərz/",
+            "pos": "v.",
+            "common": "提供；给予；提出",
+            "context": "提供、带来，第三人称单数形式",
+            "phrase": {
+              "text": "offers useful insight into",
+              "meaning": "有助于深入理解"
+            },
+            "form": "原形：offer"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w009",
+          "surface": "useful",
+          "start": 48,
+          "end": 54,
+          "detail": {
+            "lemma": "useful",
+            "ipa": "/ˈjuːsfəl/",
+            "pos": "adj.",
+            "common": "有用的；有益的；实用的",
+            "context": "有帮助的，形容图表提供的认识",
+            "phrase": {
+              "text": "offers useful insight into",
+              "meaning": "有助于深入理解"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w010",
+          "surface": "insight",
+          "start": 55,
+          "end": 62,
+          "detail": {
+            "lemma": "insight",
+            "ipa": "/ˈɪnsaɪt/",
+            "pos": "n.",
+            "common": "洞察力；深刻见解；深入理解",
+            "context": "深入理解，指图表带来的认识",
+            "phrase": {
+              "text": "offers useful insight into",
+              "meaning": "有助于深入理解"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w011",
+          "surface": "into",
+          "start": 63,
+          "end": 67,
+          "detail": {
+            "lemma": "into",
+            "ipa": "/ˈɪntuː/",
+            "pos": "prep.",
+            "common": "进入；对……；到……里面",
+            "context": "关于、对……，与insight连用表示对某事的理解",
+            "phrase": {
+              "text": "offers useful insight into",
+              "meaning": "有助于深入理解"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w012",
+          "surface": "students'",
+          "start": 68,
+          "end": 77,
+          "detail": {
+            "lemma": "student",
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n. 所有格",
+            "common": "学生的",
+            "context": "学生的，是复数名词students的所有格",
+            "form": "原形：student"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w013",
+          "surface": "priorities",
+          "start": 78,
+          "end": 88,
+          "detail": {
+            "lemma": "priority",
+            "ipa": "/praɪˈɔːrətiz/",
+            "pos": "n.",
+            "common": "优先事项；优先权；重点",
+            "context": "关注重点，指学生优先考虑的事项",
+            "form": "原形：priority"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w014",
+          "surface": "when",
+          "start": 89,
+          "end": 93,
+          "detail": {
+            "lemma": "when",
+            "ipa": "/wen/",
+            "pos": "conj.; adv.",
+            "common": "当……时；什么时候",
+            "context": "当……时，说明使用AI的情境"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w015",
+          "surface": "using",
+          "start": 94,
+          "end": 99,
+          "detail": {
+            "lemma": "use",
+            "ipa": "/ˈjuːzɪŋ/",
+            "pos": "v.",
+            "common": "使用；利用",
+            "context": "使用，指学生使用AI工具",
+            "form": "原形：use"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w016",
+          "surface": "AI",
+          "start": 100,
+          "end": 102,
+          "detail": {
+            "lemma": "AI",
+            "ipa": "/ˌeɪˈaɪ/",
+            "pos": "n.",
+            "common": "人工智能（artificial intelligence 的缩写）",
+            "context": "人工智能，artificial intelligence的缩写"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w017",
+          "surface": "tools",
+          "start": 103,
+          "end": 108,
+          "detail": {
+            "lemma": "tool",
+            "ipa": "/tuːlz/",
+            "pos": "n.",
+            "common": "工具；手段",
+            "context": "工具，指AI学习工具",
+            "form": "原形：tool"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w018",
+          "surface": "Going",
+          "start": 110,
+          "end": 115,
+          "detail": {
+            "lemma": "go",
+            "ipa": "/ɡoʊɪŋ/",
+            "pos": "v.",
+            "common": "去；前往；进行；进展",
+            "context": "在going forward中表示“今后”",
+            "phrase": {
+              "text": "Going forward",
+              "meaning": "今后；展望未来"
+            },
+            "form": "原形：go"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w019",
+          "surface": "forward",
+          "start": 116,
+          "end": 123,
+          "detail": {
+            "lemma": "forward",
+            "ipa": "/ˈfɔːrwərd/",
+            "pos": "adv.",
+            "common": "向前；向未来；往前",
+            "context": "向前、今后，在going forward中指未来",
+            "phrase": {
+              "text": "Going forward",
+              "meaning": "今后；展望未来"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w020",
+          "surface": "greater",
+          "start": 125,
+          "end": 132,
+          "detail": {
+            "lemma": "great",
+            "ipa": "/ˈɡreɪtər/",
+            "pos": "adj.",
+            "common": "更大的；大的；程度高的；重要的；出色的",
+            "context": "更大的；更多的，形容灵活性、重视程度或努力",
+            "phrase": {
+              "text": "greater efforts should be made",
+              "meaning": "应作出更大的努力"
+            },
+            "form": "原形：great"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w021",
+          "surface": "efforts",
+          "start": 133,
+          "end": 140,
+          "detail": {
+            "lemma": "effort",
+            "ipa": "/ˈefərts/",
+            "pos": "n.",
+            "common": "努力；尝试；力气",
+            "context": "努力，指为改进AI使用指导采取的行动",
+            "phrase": {
+              "text": "greater efforts should be made",
+              "meaning": "应作出更大的努力"
+            },
+            "form": "原形：effort"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w022",
+          "surface": "should",
+          "start": 141,
+          "end": 147,
+          "detail": {
+            "lemma": "should",
+            "ipa": "/ʃəd; ʃʊd/",
+            "pos": "modal v.",
+            "common": "应该；应当",
+            "context": "应当，表示建议",
+            "phrase": {
+              "text": "greater efforts should be made",
+              "meaning": "应作出更大的努力"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w023",
+          "surface": "be",
+          "start": 148,
+          "end": 150,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动或进行时",
+            "context": "构成被动语态，不单独译为“是”",
+            "phrase": {
+              "text": "greater efforts should be made",
+              "meaning": "应作出更大的努力"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w024",
+          "surface": "made",
+          "start": 151,
+          "end": 155,
+          "detail": {
+            "lemma": "make",
+            "ipa": "/meɪd/",
+            "pos": "v.",
+            "common": "制作；使；让；作出",
+            "context": "与efforts搭配，表示作出努力",
+            "phrase": {
+              "text": "greater efforts should be made",
+              "meaning": "应作出更大的努力"
+            },
+            "form": "原形：make"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w025",
+          "surface": "to",
+          "start": 156,
+          "end": 158,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "用于动词不定式，后接动词原形"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w026",
+          "surface": "strengthen",
+          "start": 159,
+          "end": 169,
+          "detail": {
+            "lemma": "strengthen",
+            "ipa": "/ˈstreŋθən/",
+            "pos": "v.",
+            "common": "加强；增强",
+            "context": "加强，指加强对AI使用的指导",
+            "phrase": {
+              "text": "strengthen guidance on",
+              "meaning": "加强对……的指导"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w027",
+          "surface": "guidance",
+          "start": 170,
+          "end": 178,
+          "detail": {
+            "lemma": "guidance",
+            "ipa": "/ˈɡaɪdəns/",
+            "pos": "n.",
+            "common": "指导；引导；建议",
+            "context": "指导，指对有效、合理使用AI的指导",
+            "phrase": {
+              "text": "strengthen guidance on",
+              "meaning": "加强对……的指导"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w028",
+          "surface": "on",
+          "start": 179,
+          "end": 181,
+          "detail": {
+            "lemma": "on",
+            "ipa": "/ɑːn/",
+            "pos": "prep.",
+            "common": "在……上；关于；处于",
+            "context": "在……方面；关于；对……，取决于搭配",
+            "phrase": {
+              "text": "strengthen guidance on",
+              "meaning": "加强对……的指导"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w029",
+          "surface": "effective",
+          "start": 182,
+          "end": 191,
+          "detail": {
+            "lemma": "effective",
+            "ipa": "/ɪˈfektɪv/",
+            "pos": "adj.",
+            "common": "有效的；起作用的",
+            "context": "有效的，指有效利用AI工具",
+            "phrase": {
+              "text": "effective AI use",
+              "meaning": "有效使用人工智能"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w030",
+          "surface": "AI",
+          "start": 192,
+          "end": 194,
+          "detail": {
+            "lemma": "AI",
+            "ipa": "/ˌeɪˈaɪ/",
+            "pos": "n.",
+            "common": "人工智能（artificial intelligence 的缩写）",
+            "context": "人工智能，artificial intelligence的缩写",
+            "phrase": {
+              "text": "effective AI use",
+              "meaning": "有效使用人工智能"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w031",
+          "surface": "use",
+          "start": 195,
+          "end": 198,
+          "detail": {
+            "lemma": "use",
+            "ipa": "/juːs/",
+            "pos": "n.",
+            "common": "使用；运用；用途",
+            "context": "使用，在本篇中主要作名词",
+            "phrase": {
+              "text": "effective AI use",
+              "meaning": "有效使用人工智能"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w032",
+          "surface": "so",
+          "start": 200,
+          "end": 202,
+          "detail": {
+            "lemma": "so",
+            "ipa": "/soʊ/",
+            "pos": "adv.; conj.",
+            "common": "如此；因此；以便",
+            "context": "与that连用，表示“从而；以便”",
+            "phrase": {
+              "text": "so that",
+              "meaning": "从而；以便"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w033",
+          "surface": "that",
+          "start": 203,
+          "end": 207,
+          "detail": {
+            "lemma": "that",
+            "ipa": "/ðət; ðæt/",
+            "pos": "conj.; det.; pron.",
+            "common": "引导从句；那个",
+            "context": "与so组成so that，引出目的或结果",
+            "phrase": {
+              "text": "so that",
+              "meaning": "从而；以便"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w034",
+          "surface": "their",
+          "start": 208,
+          "end": 213,
+          "detail": {
+            "lemma": "their",
+            "ipa": "/ðer/",
+            "pos": "det.",
+            "common": "他们的；她们的；它们的",
+            "context": "他们的，指学生的"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w035",
+          "surface": "all-round",
+          "start": 214,
+          "end": 223,
+          "detail": {
+            "lemma": "all-round",
+            "ipa": "/ˌɔːlˈraʊnd/",
+            "pos": "adj.",
+            "common": "全面的；多方面的；多才多艺的",
+            "context": "全面的，指学生多方面的发展",
+            "phrase": {
+              "text": "all-round development",
+              "meaning": "全面发展"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w036",
+          "surface": "development",
+          "start": 224,
+          "end": 235,
+          "detail": {
+            "lemma": "development",
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展，指学生的成长与发展",
+            "phrase": {
+              "text": "all-round development",
+              "meaning": "全面发展"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w037",
+          "surface": "can",
+          "start": 236,
+          "end": 239,
+          "detail": {
+            "lemma": "can",
+            "ipa": "/kən; kæn/",
+            "pos": "modal v.",
+            "common": "能；可以；可能",
+            "context": "能够，表示可能性或能力"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w038",
+          "surface": "be",
+          "start": 240,
+          "end": 242,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动或进行时",
+            "context": "构成被动语态，不单独译为“是”"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w039",
+          "surface": "better",
+          "start": 243,
+          "end": 249,
+          "detail": {
+            "lemma": "better",
+            "ipa": "/ˈbetər/",
+            "pos": "adv.",
+            "common": "更好地；更充分地",
+            "context": "更好地，修饰支持或处理等动作"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-20-w040",
+          "surface": "supported",
+          "start": 250,
+          "end": 259,
+          "detail": {
+            "lemma": "support",
+            "ipa": "/səˈpɔːrtɪd/",
+            "pos": "v.",
+            "common": "支持；扶持；支撑",
+            "context": "得到支持，指支持学生的全面发展",
+            "form": "原形：support"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-ai-wordblock-21",
+      "text": "The charts present data concerning students' use of AI learning tools and main concerns at a university. As can be seen, regular use ranks first at 42%, followed by occasional use at 38% and non-use at 20%. Meanwhile, the figure for answer accuracy is the highest at 46%, with independent thinking and privacy protection following at 28% and 18% respectively.",
+      "textSha256": "006bf0fd6698be0926e620a4ed0cf01be03fcfe599eb4b260d6e372d0ab786fd",
+      "items": [
+        {
+          "id": "prediction-ai-wordblock-21-w001",
+          "surface": "The",
+          "start": 0,
+          "end": 3,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w002",
+          "surface": "charts",
+          "start": 4,
+          "end": 10,
+          "detail": {
+            "lemma": "chart",
+            "ipa": "/tʃɑːrts/",
+            "pos": "n.",
+            "common": "图表；图示；示意图",
+            "context": "图表，指题目中的两张图",
+            "form": "原形：chart"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w003",
+          "surface": "present",
+          "start": 11,
+          "end": 18,
+          "detail": {
+            "lemma": "present",
+            "ipa": "/prɪˈzent/",
+            "pos": "v.",
+            "common": "展示；呈现；提出",
+            "context": "展示、呈现，指图表展示数据"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w004",
+          "surface": "data",
+          "start": 19,
+          "end": 23,
+          "detail": {
+            "lemma": "data",
+            "ipa": "/ˈdeɪtə/",
+            "pos": "n.",
+            "common": "数据；资料；信息",
+            "context": "数据，指图表中的统计信息"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w005",
+          "surface": "concerning",
+          "start": 24,
+          "end": 34,
+          "detail": {
+            "lemma": "concerning",
+            "ipa": "/kənˈsɜːrnɪŋ/",
+            "pos": "prep.",
+            "common": "关于；涉及；就……而言",
+            "context": "关于，引出图表涉及的内容"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w006",
+          "surface": "students'",
+          "start": 35,
+          "end": 44,
+          "detail": {
+            "lemma": "student",
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n. 所有格",
+            "common": "学生的",
+            "context": "学生的，是复数名词students的所有格",
+            "form": "原形：student"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w007",
+          "surface": "use",
+          "start": 45,
+          "end": 48,
+          "detail": {
+            "lemma": "use",
+            "ipa": "/juːs/",
+            "pos": "n.",
+            "common": "使用；运用；用途",
+            "context": "使用，在本篇中主要作名词"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w008",
+          "surface": "of",
+          "start": 49,
+          "end": 51,
+          "detail": {
+            "lemma": "of",
+            "ipa": "/əv; ʌv/",
+            "pos": "prep.",
+            "common": "的；属于；关于",
+            "context": "的；关于，连接名词与其说明内容"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w009",
+          "surface": "AI",
+          "start": 52,
+          "end": 54,
+          "detail": {
+            "lemma": "AI",
+            "ipa": "/ˌeɪˈaɪ/",
+            "pos": "n.",
+            "common": "人工智能（artificial intelligence 的缩写）",
+            "context": "人工智能，artificial intelligence的缩写",
+            "phrase": {
+              "text": "AI learning tools",
+              "meaning": "人工智能学习工具"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w010",
+          "surface": "learning",
+          "start": 55,
+          "end": 63,
+          "detail": {
+            "lemma": "learn",
+            "ipa": "/lɜːrnɪŋ/",
+            "pos": "n.",
+            "common": "学习；学会；得知",
+            "context": "学习，作名词或修饰语",
+            "phrase": {
+              "text": "AI learning tools",
+              "meaning": "人工智能学习工具"
+            },
+            "form": "原形：learn"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w011",
+          "surface": "tools",
+          "start": 64,
+          "end": 69,
+          "detail": {
+            "lemma": "tool",
+            "ipa": "/tuːlz/",
+            "pos": "n.",
+            "common": "工具；手段",
+            "context": "工具，指AI学习工具",
+            "phrase": {
+              "text": "AI learning tools",
+              "meaning": "人工智能学习工具"
+            },
+            "form": "原形：tool"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w012",
+          "surface": "and",
+          "start": 70,
+          "end": 73,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w013",
+          "surface": "main",
+          "start": 74,
+          "end": 78,
+          "detail": {
+            "lemma": "main",
+            "ipa": "/meɪn/",
+            "pos": "adj.",
+            "common": "主要的；最重要的",
+            "context": "主要的，指最受关注的方面",
+            "phrase": {
+              "text": "main concerns",
+              "meaning": "主要关注点"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w014",
+          "surface": "concerns",
+          "start": 79,
+          "end": 87,
+          "detail": {
+            "lemma": "concern",
+            "ipa": "/kənˈsɜːrnz/",
+            "pos": "n.",
+            "common": "担忧；关切；关注的事",
+            "context": "主要关注点，指学生使用AI工具时最在意的方面",
+            "phrase": {
+              "text": "main concerns",
+              "meaning": "主要关注点"
+            },
+            "form": "原形：concern"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w015",
+          "surface": "at",
+          "start": 88,
+          "end": 90,
+          "detail": {
+            "lemma": "at",
+            "ipa": "/ət; æt/",
+            "pos": "prep.",
+            "common": "在；以；处于",
+            "context": "在，说明调查所在的高校"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w016",
+          "surface": "a",
+          "start": 91,
+          "end": 92,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个（不定冠词）",
+            "context": "一所；一个，表示非特指"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w017",
+          "surface": "university",
+          "start": 93,
+          "end": 103,
+          "detail": {
+            "lemma": "university",
+            "ipa": "/ˌjuːnɪˈvɜːrsəti/",
+            "pos": "n.",
+            "common": "大学；综合性大学",
+            "context": "大学，指调查所涉及的某所高校"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w018",
+          "surface": "As",
+          "start": 105,
+          "end": 107,
+          "detail": {
+            "lemma": "as",
+            "ipa": "/əz; æz/",
+            "pos": "conj.; prep.",
+            "common": "如同；作为；当……时",
+            "context": "如，在as can be seen中表示“可以看出”",
+            "phrase": {
+              "text": "As can be seen",
+              "meaning": "可以看出"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w019",
+          "surface": "can",
+          "start": 108,
+          "end": 111,
+          "detail": {
+            "lemma": "can",
+            "ipa": "/kən; kæn/",
+            "pos": "modal v.",
+            "common": "能；可以；可能",
+            "context": "能够，表示可能性或能力",
+            "phrase": {
+              "text": "As can be seen",
+              "meaning": "可以看出"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w020",
+          "surface": "be",
+          "start": 112,
+          "end": 114,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动或进行时",
+            "context": "构成被动语态，不单独译为“是”",
+            "phrase": {
+              "text": "As can be seen",
+              "meaning": "可以看出"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w021",
+          "surface": "seen",
+          "start": 115,
+          "end": 119,
+          "detail": {
+            "lemma": "see",
+            "ipa": "/siːn/",
+            "pos": "v.",
+            "common": "看见；看出；理解",
+            "context": "看出，是see的过去分词",
+            "phrase": {
+              "text": "As can be seen",
+              "meaning": "可以看出"
+            },
+            "form": "原形：see"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w022",
+          "surface": "regular",
+          "start": 121,
+          "end": 128,
+          "detail": {
+            "lemma": "regular",
+            "ipa": "/ˈreɡjələr/",
+            "pos": "adj.",
+            "common": "经常的；定期的；有规律的",
+            "context": "经常的，指经常使用AI工具",
+            "phrase": {
+              "text": "regular use",
+              "meaning": "经常使用"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w023",
+          "surface": "use",
+          "start": 129,
+          "end": 132,
+          "detail": {
+            "lemma": "use",
+            "ipa": "/juːs/",
+            "pos": "n.",
+            "common": "使用；运用；用途",
+            "context": "使用，在本篇中主要作名词",
+            "phrase": {
+              "text": "regular use",
+              "meaning": "经常使用"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w024",
+          "surface": "ranks",
+          "start": 133,
+          "end": 138,
+          "detail": {
+            "lemma": "rank",
+            "ipa": "/ræŋks/",
+            "pos": "v.",
+            "common": "排名；位列；把……分级",
+            "context": "位列、排名，说明比例所处的次序",
+            "phrase": {
+              "text": "ranks first",
+              "meaning": "位居第一"
+            },
+            "form": "原形：rank"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w025",
+          "surface": "first",
+          "start": 139,
+          "end": 144,
+          "detail": {
+            "lemma": "first",
+            "ipa": "/fɜːrst/",
+            "pos": "adv.; adj.",
+            "common": "首先；第一（的）",
+            "context": "第一，说明排名",
+            "phrase": {
+              "text": "ranks first",
+              "meaning": "位居第一"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w026",
+          "surface": "at",
+          "start": 145,
+          "end": 147,
+          "detail": {
+            "lemma": "at",
+            "ipa": "/ət; æt/",
+            "pos": "prep.",
+            "common": "在；以；处于",
+            "context": "占；为，用于引出具体比例"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w027",
+          "surface": "followed",
+          "start": 153,
+          "end": 161,
+          "detail": {
+            "lemma": "follow",
+            "ipa": "/ˈfɑːloʊd/",
+            "pos": "v.",
+            "common": "跟随；随后发生；遵循",
+            "context": "随后是，说明比例由高到低的顺序",
+            "phrase": {
+              "text": "followed by",
+              "meaning": "其后是；接下来是"
+            },
+            "form": "原形：follow"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w028",
+          "surface": "by",
+          "start": 162,
+          "end": 164,
+          "detail": {
+            "lemma": "by",
+            "ipa": "/baɪ/",
+            "pos": "prep.",
+            "common": "被；由；通过；在……旁",
+            "context": "被；由，具体意思取决于所在结构",
+            "phrase": {
+              "text": "followed by",
+              "meaning": "其后是；接下来是"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w029",
+          "surface": "occasional",
+          "start": 165,
+          "end": 175,
+          "detail": {
+            "lemma": "occasional",
+            "ipa": "/əˈkeɪʒənəl/",
+            "pos": "adj.",
+            "common": "偶尔的；不经常的",
+            "context": "偶尔的，形容并不经常使用",
+            "phrase": {
+              "text": "occasional use",
+              "meaning": "偶尔使用"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w030",
+          "surface": "use",
+          "start": 176,
+          "end": 179,
+          "detail": {
+            "lemma": "use",
+            "ipa": "/juːs/",
+            "pos": "n.",
+            "common": "使用；运用；用途",
+            "context": "使用，在本篇中主要作名词",
+            "phrase": {
+              "text": "occasional use",
+              "meaning": "偶尔使用"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w031",
+          "surface": "at",
+          "start": 180,
+          "end": 182,
+          "detail": {
+            "lemma": "at",
+            "ipa": "/ət; æt/",
+            "pos": "prep.",
+            "common": "在；以；处于",
+            "context": "占；为，用于引出具体比例"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w032",
+          "surface": "and",
+          "start": 187,
+          "end": 190,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w033",
+          "surface": "non-use",
+          "start": 191,
+          "end": 198,
+          "detail": {
+            "lemma": "non-use",
+            "ipa": "/ˌnɑːn ˈjuːs/",
+            "pos": "n.",
+            "common": "不使用；未使用",
+            "context": "不使用，指从不使用AI学习工具"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w034",
+          "surface": "at",
+          "start": 199,
+          "end": 201,
+          "detail": {
+            "lemma": "at",
+            "ipa": "/ət; æt/",
+            "pos": "prep.",
+            "common": "在；以；处于",
+            "context": "占；为，用于引出具体比例"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w035",
+          "surface": "Meanwhile",
+          "start": 207,
+          "end": 216,
+          "detail": {
+            "lemma": "meanwhile",
+            "ipa": "/ˈmiːnwaɪl/",
+            "pos": "adv.",
+            "common": "与此同时；同时",
+            "context": "与此同时，转向图表中的另一项数据"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w036",
+          "surface": "the",
+          "start": 218,
+          "end": 221,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w037",
+          "surface": "figure",
+          "start": 222,
+          "end": 228,
+          "detail": {
+            "lemma": "figure",
+            "ipa": "/ˈfɪɡjər/",
+            "pos": "n.",
+            "common": "数字；数值；人物；体形",
+            "context": "数值，指某一项所占的比例"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w038",
+          "surface": "for",
+          "start": 229,
+          "end": 232,
+          "detail": {
+            "lemma": "for",
+            "ipa": "/fər; fɔːr/",
+            "pos": "prep.",
+            "common": "对于；为了；对应于",
+            "context": "对于；对应于；用于，具体意思取决于搭配"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w039",
+          "surface": "answer",
+          "start": 233,
+          "end": 239,
+          "detail": {
+            "lemma": "answer",
+            "ipa": "/ˈænsər/",
+            "pos": "n.",
+            "common": "答案；答复；回答",
+            "context": "答案，指AI学习工具给出的回答",
+            "phrase": {
+              "text": "answer accuracy",
+              "meaning": "答案准确性"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w040",
+          "surface": "accuracy",
+          "start": 240,
+          "end": 248,
+          "detail": {
+            "lemma": "accuracy",
+            "ipa": "/ˈækjərəsi/",
+            "pos": "n.",
+            "common": "准确性；精确度",
+            "context": "准确性，指答案是否正确",
+            "phrase": {
+              "text": "answer accuracy",
+              "meaning": "答案准确性"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w041",
+          "surface": "is",
+          "start": 249,
+          "end": 251,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/ɪz/",
+            "pos": "v.",
+            "common": "是；be的第三人称单数形式",
+            "context": "be的现在时第三人称单数，表示“是”",
+            "form": "原形：be"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w042",
+          "surface": "the",
+          "start": 252,
+          "end": 255,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w043",
+          "surface": "highest",
+          "start": 256,
+          "end": 263,
+          "detail": {
+            "lemma": "high",
+            "ipa": "/ˈhaɪɪst/",
+            "pos": "adj.",
+            "common": "最高的；程度最高的；数值最大的",
+            "context": "最高的，指所占比例最大",
+            "form": "原形：high"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w044",
+          "surface": "at",
+          "start": 264,
+          "end": 266,
+          "detail": {
+            "lemma": "at",
+            "ipa": "/ət; æt/",
+            "pos": "prep.",
+            "common": "在；以；处于",
+            "context": "占；为，用于引出具体比例"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w045",
+          "surface": "with",
+          "start": 272,
+          "end": 276,
+          "detail": {
+            "lemma": "with",
+            "ipa": "/wɪð; wɪθ/",
+            "pos": "prep.",
+            "common": "和；与；带有；伴随",
+            "context": "伴随；以及，在图表描述中补充后续项目"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w046",
+          "surface": "independent",
+          "start": 277,
+          "end": 288,
+          "detail": {
+            "lemma": "independent",
+            "ipa": "/ˌɪndɪˈpendənt/",
+            "pos": "adj.",
+            "common": "独立的；自主的",
+            "context": "独立的，指不依赖他人的思考",
+            "phrase": {
+              "text": "independent thinking and privacy protection",
+              "meaning": "独立思考与隐私保护"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w047",
+          "surface": "thinking",
+          "start": 289,
+          "end": 297,
+          "detail": {
+            "lemma": "think",
+            "ipa": "/θɪŋkɪŋ/",
+            "pos": "n.",
+            "common": "思考；思维",
+            "context": "思考，在此作名词使用",
+            "phrase": {
+              "text": "independent thinking and privacy protection",
+              "meaning": "独立思考与隐私保护"
+            },
+            "form": "原形：think"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w048",
+          "surface": "and",
+          "start": 298,
+          "end": 301,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分",
+            "phrase": {
+              "text": "independent thinking and privacy protection",
+              "meaning": "独立思考与隐私保护"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w049",
+          "surface": "privacy",
+          "start": 302,
+          "end": 309,
+          "detail": {
+            "lemma": "privacy",
+            "ipa": "/ˈpraɪvəsi/",
+            "pos": "n.",
+            "common": "隐私；私密；不受打扰的状态",
+            "context": "隐私，指需要保护的个人信息",
+            "phrase": {
+              "text": "independent thinking and privacy protection",
+              "meaning": "独立思考与隐私保护"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w050",
+          "surface": "protection",
+          "start": 310,
+          "end": 320,
+          "detail": {
+            "lemma": "protection",
+            "ipa": "/prəˈtekʃən/",
+            "pos": "n.",
+            "common": "保护；防护；保障",
+            "context": "保护，指隐私保护",
+            "phrase": {
+              "text": "independent thinking and privacy protection",
+              "meaning": "独立思考与隐私保护"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w051",
+          "surface": "following",
+          "start": 321,
+          "end": 330,
+          "detail": {
+            "lemma": "follow",
+            "ipa": "/ˈfɑːloʊɪŋ/",
+            "pos": "v.",
+            "common": "跟随；随后发生；遵循",
+            "context": "紧随其后，说明后续项目的比例",
+            "form": "原形：follow"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w052",
+          "surface": "at",
+          "start": 331,
+          "end": 333,
+          "detail": {
+            "lemma": "at",
+            "ipa": "/ət; æt/",
+            "pos": "prep.",
+            "common": "在；以；处于",
+            "context": "占；为，用于引出具体比例"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w053",
+          "surface": "and",
+          "start": 338,
+          "end": 341,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-21-w054",
+          "surface": "respectively",
+          "start": 346,
+          "end": 358,
+          "detail": {
+            "lemma": "respectively",
+            "ipa": "/rɪˈspektɪvli/",
+            "pos": "adv.",
+            "common": "分别；各自；按所列顺序一一对应",
+            "context": "分别，按前面的顺序对应各个比例"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-ai-wordblock-22",
+      "text": "Several factors may account for these findings. First and foremost, the popularity of AI tools as learning aids can partly be explained by the tangible benefits, including improving study efficiency, offering easier access to high-quality educational resources and allowing greater flexibility in learning. On the supply side, technological advances have fueled growth and innovation in the education-technology sector, making its products and services more efficient, reliable and affordable. Nevertheless, unresolved concerns about accuracy, dependence and privacy may discourage people from embracing AI learning tools, limiting AI tools' wider adoption.",
+      "textSha256": "c0ce0c51d9f8cbb37bd197c3dfbcc81182afa551a7cd1376184a4c8a727a40ba",
+      "items": [
+        {
+          "id": "prediction-ai-wordblock-22-w001",
+          "surface": "Several",
+          "start": 0,
+          "end": 7,
+          "detail": {
+            "lemma": "several",
+            "ipa": "/ˈsevrəl/",
+            "pos": "det.; pron.",
+            "common": "几个；若干",
+            "context": "若干；几个，修饰原因或因素"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w002",
+          "surface": "factors",
+          "start": 8,
+          "end": 15,
+          "detail": {
+            "lemma": "factor",
+            "ipa": "/ˈfæktərz/",
+            "pos": "n.",
+            "common": "因素；要素；因子",
+            "context": "因素，指造成图表中现象的原因",
+            "form": "原形：factor"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w003",
+          "surface": "may",
+          "start": 16,
+          "end": 19,
+          "detail": {
+            "lemma": "may",
+            "ipa": "/meɪ/",
+            "pos": "modal v.",
+            "common": "可能；可以",
+            "context": "可能，表示对原因的合理推测"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w004",
+          "surface": "account",
+          "start": 20,
+          "end": 27,
+          "detail": {
+            "lemma": "account",
+            "ipa": "/əˈkaʊnt/",
+            "pos": "v.",
+            "common": "解释；说明；把……视为",
+            "context": "与for连用，表示解释某种现象",
+            "phrase": {
+              "text": "account for",
+              "meaning": "解释……的原因"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w005",
+          "surface": "for",
+          "start": 28,
+          "end": 31,
+          "detail": {
+            "lemma": "for",
+            "ipa": "/fər; fɔːr/",
+            "pos": "prep.",
+            "common": "对于；为了；对应于",
+            "context": "对于；对应于；用于，具体意思取决于搭配",
+            "phrase": {
+              "text": "account for",
+              "meaning": "解释……的原因"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w006",
+          "surface": "these",
+          "start": 32,
+          "end": 37,
+          "detail": {
+            "lemma": "these",
+            "ipa": "/ðiːz/",
+            "pos": "det.; pron.",
+            "common": "这些",
+            "context": "这些，指图表呈现的调查结果"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w007",
+          "surface": "findings",
+          "start": 38,
+          "end": 46,
+          "detail": {
+            "lemma": "finding",
+            "ipa": "/ˈfaɪndɪŋz/",
+            "pos": "n.",
+            "common": "调查发现；研究结果；裁定",
+            "context": "调查结果，指图表呈现的发现",
+            "form": "原形：finding"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w008",
+          "surface": "First",
+          "start": 48,
+          "end": 53,
+          "detail": {
+            "lemma": "first",
+            "ipa": "/fɜːrst/",
+            "pos": "adv.; adj.",
+            "common": "首先；第一（的）",
+            "context": "首先，强调首要原因",
+            "phrase": {
+              "text": "First and foremost",
+              "meaning": "首先；首要的是"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w009",
+          "surface": "and",
+          "start": 54,
+          "end": 57,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分",
+            "phrase": {
+              "text": "First and foremost",
+              "meaning": "首先；首要的是"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w010",
+          "surface": "foremost",
+          "start": 58,
+          "end": 66,
+          "detail": {
+            "lemma": "foremost",
+            "ipa": "/ˈfɔːrmoʊst/",
+            "pos": "adv.",
+            "common": "首先；首要地",
+            "context": "首要地，在first and foremost中表示“首先”",
+            "phrase": {
+              "text": "First and foremost",
+              "meaning": "首先；首要的是"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w011",
+          "surface": "the",
+          "start": 68,
+          "end": 71,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w012",
+          "surface": "popularity",
+          "start": 72,
+          "end": 82,
+          "detail": {
+            "lemma": "popularity",
+            "ipa": "/ˌpɑːpjəˈlærəti/",
+            "pos": "n.",
+            "common": "受欢迎；流行；普及",
+            "context": "受欢迎程度，指AI工具被广泛接受"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w013",
+          "surface": "of",
+          "start": 83,
+          "end": 85,
+          "detail": {
+            "lemma": "of",
+            "ipa": "/əv; ʌv/",
+            "pos": "prep.",
+            "common": "的；属于；关于",
+            "context": "的；关于，连接名词与其说明内容"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w014",
+          "surface": "AI",
+          "start": 86,
+          "end": 88,
+          "detail": {
+            "lemma": "AI",
+            "ipa": "/ˌeɪˈaɪ/",
+            "pos": "n.",
+            "common": "人工智能（artificial intelligence 的缩写）",
+            "context": "人工智能，artificial intelligence的缩写"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w015",
+          "surface": "tools",
+          "start": 89,
+          "end": 94,
+          "detail": {
+            "lemma": "tool",
+            "ipa": "/tuːlz/",
+            "pos": "n.",
+            "common": "工具；手段",
+            "context": "工具，指AI学习工具",
+            "form": "原形：tool"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w016",
+          "surface": "as",
+          "start": 95,
+          "end": 97,
+          "detail": {
+            "lemma": "as",
+            "ipa": "/əz; æz/",
+            "pos": "conj.; prep.",
+            "common": "如同；作为；当……时",
+            "context": "作为，在此说明AI工具的辅助作用"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w017",
+          "surface": "learning",
+          "start": 98,
+          "end": 106,
+          "detail": {
+            "lemma": "learn",
+            "ipa": "/lɜːrnɪŋ/",
+            "pos": "n.",
+            "common": "学习；学会；得知",
+            "context": "学习，作名词或修饰语",
+            "phrase": {
+              "text": "learning aids",
+              "meaning": "学习辅助工具"
+            },
+            "form": "原形：learn"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w018",
+          "surface": "aids",
+          "start": 107,
+          "end": 111,
+          "detail": {
+            "lemma": "aid",
+            "ipa": "/eɪdz/",
+            "pos": "n.",
+            "common": "辅助工具；帮助",
+            "context": "辅助工具，指帮助学生学习的工具",
+            "phrase": {
+              "text": "learning aids",
+              "meaning": "学习辅助工具"
+            },
+            "form": "原形：aid"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w019",
+          "surface": "can",
+          "start": 112,
+          "end": 115,
+          "detail": {
+            "lemma": "can",
+            "ipa": "/kən; kæn/",
+            "pos": "modal v.",
+            "common": "能；可以；可能",
+            "context": "能够，表示可能性或能力",
+            "phrase": {
+              "text": "can partly be explained by",
+              "meaning": "可以部分归因于"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w020",
+          "surface": "partly",
+          "start": 116,
+          "end": 122,
+          "detail": {
+            "lemma": "partly",
+            "ipa": "/ˈpɑːrtli/",
+            "pos": "adv.",
+            "common": "部分地；在一定程度上",
+            "context": "部分地，表示这只是原因的一部分",
+            "phrase": {
+              "text": "can partly be explained by",
+              "meaning": "可以部分归因于"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w021",
+          "surface": "be",
+          "start": 123,
+          "end": 125,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动或进行时",
+            "context": "构成被动语态，不单独译为“是”",
+            "phrase": {
+              "text": "can partly be explained by",
+              "meaning": "可以部分归因于"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w022",
+          "surface": "explained",
+          "start": 126,
+          "end": 135,
+          "detail": {
+            "lemma": "explain",
+            "ipa": "/ɪkˈspleɪnd/",
+            "pos": "v.",
+            "common": "解释；说明；阐明",
+            "context": "得到解释，说明现象产生的原因",
+            "phrase": {
+              "text": "can partly be explained by",
+              "meaning": "可以部分归因于"
+            },
+            "form": "原形：explain"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w023",
+          "surface": "by",
+          "start": 136,
+          "end": 138,
+          "detail": {
+            "lemma": "by",
+            "ipa": "/baɪ/",
+            "pos": "prep.",
+            "common": "被；由；通过；在……旁",
+            "context": "被；由，具体意思取决于所在结构",
+            "phrase": {
+              "text": "can partly be explained by",
+              "meaning": "可以部分归因于"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w024",
+          "surface": "the",
+          "start": 139,
+          "end": 142,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w025",
+          "surface": "tangible",
+          "start": 143,
+          "end": 151,
+          "detail": {
+            "lemma": "tangible",
+            "ipa": "/ˈtændʒəbəl/",
+            "pos": "adj.",
+            "common": "切实的；可感知的；有形的",
+            "context": "切实的、实实在在的，形容具体益处",
+            "phrase": {
+              "text": "tangible benefits",
+              "meaning": "切实的益处"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w026",
+          "surface": "benefits",
+          "start": 152,
+          "end": 160,
+          "detail": {
+            "lemma": "benefit",
+            "ipa": "/ˈbenɪfɪts/",
+            "pos": "n.",
+            "common": "好处；益处；利益",
+            "context": "益处，指AI辅助学习带来的好处",
+            "phrase": {
+              "text": "tangible benefits",
+              "meaning": "切实的益处"
+            },
+            "form": "原形：benefit"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w027",
+          "surface": "including",
+          "start": 162,
+          "end": 171,
+          "detail": {
+            "lemma": "including",
+            "ipa": "/ɪnˈkluːdɪŋ/",
+            "pos": "prep.",
+            "common": "包括；包含在内",
+            "context": "包括，引出具体的益处"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w028",
+          "surface": "improving",
+          "start": 172,
+          "end": 181,
+          "detail": {
+            "lemma": "improve",
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "context": "提高，指提升学习效率",
+            "form": "原形：improve"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w029",
+          "surface": "study",
+          "start": 182,
+          "end": 187,
+          "detail": {
+            "lemma": "study",
+            "ipa": "/ˈstʌdi/",
+            "pos": "n.",
+            "common": "学习；研究；学业",
+            "context": "学习，修饰efficiency，组成“学习效率”",
+            "phrase": {
+              "text": "study efficiency",
+              "meaning": "学习效率"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w030",
+          "surface": "efficiency",
+          "start": 188,
+          "end": 198,
+          "detail": {
+            "lemma": "efficiency",
+            "ipa": "/ɪˈfɪʃənsi/",
+            "pos": "n.",
+            "common": "效率；效能",
+            "context": "效率，指学习效率",
+            "phrase": {
+              "text": "study efficiency",
+              "meaning": "学习效率"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w031",
+          "surface": "offering",
+          "start": 200,
+          "end": 208,
+          "detail": {
+            "lemma": "offer",
+            "ipa": "/ˈɔːfərɪŋ/",
+            "pos": "v.",
+            "common": "提供；给予；主动提出",
+            "context": "提供，指使知识或教育资源更容易获取",
+            "form": "原形：offer"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w032",
+          "surface": "easier",
+          "start": 209,
+          "end": 215,
+          "detail": {
+            "lemma": "easy",
+            "ipa": "/ˈiːziər/",
+            "pos": "adj.",
+            "common": "更容易的；更轻松的；更不费力的",
+            "context": "更容易的，形容知识或资源更容易获取",
+            "form": "原形：easy"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w033",
+          "surface": "access",
+          "start": 216,
+          "end": 222,
+          "detail": {
+            "lemma": "access",
+            "ipa": "/ˈækses/",
+            "pos": "n.",
+            "common": "使用权；获取机会；接触或进入的途径",
+            "context": "获取知识或教育资源的机会与途径"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w034",
+          "surface": "to",
+          "start": 223,
+          "end": 225,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "介词，连接获取或重视的对象"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w035",
+          "surface": "high-quality",
+          "start": 226,
+          "end": 238,
+          "detail": {
+            "lemma": "high-quality",
+            "ipa": "/ˌhaɪˈkwɑːləti/",
+            "pos": "adj.",
+            "common": "高质量的；优质的",
+            "context": "优质的，形容教育资源质量高",
+            "phrase": {
+              "text": "high-quality educational resources",
+              "meaning": "优质教育资源"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w036",
+          "surface": "educational",
+          "start": 239,
+          "end": 250,
+          "detail": {
+            "lemma": "educational",
+            "ipa": "/ˌedʒuˈkeɪʃənəl/",
+            "pos": "adj.",
+            "common": "教育的；有教育意义的",
+            "context": "教育的，修饰教育资源",
+            "phrase": {
+              "text": "high-quality educational resources",
+              "meaning": "优质教育资源"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w037",
+          "surface": "resources",
+          "start": 251,
+          "end": 260,
+          "detail": {
+            "lemma": "resource",
+            "ipa": "/rɪˈzɔːsɪz/",
+            "pos": "n.",
+            "common": "资源",
+            "context": "资源，指优质教育资源",
+            "phrase": {
+              "text": "high-quality educational resources",
+              "meaning": "优质教育资源"
+            },
+            "form": "原形：resource"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w038",
+          "surface": "and",
+          "start": 261,
+          "end": 264,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w039",
+          "surface": "allowing",
+          "start": 265,
+          "end": 273,
+          "detail": {
+            "lemma": "allow",
+            "ipa": "/əˈlaʊɪŋ/",
+            "pos": "v.",
+            "common": "允许；使能够；给予",
+            "context": "使……能够，为灵活学习创造条件",
+            "form": "原形：allow"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w040",
+          "surface": "greater",
+          "start": 274,
+          "end": 281,
+          "detail": {
+            "lemma": "great",
+            "ipa": "/ˈɡreɪtər/",
+            "pos": "adj.",
+            "common": "更大的；大的；程度高的；重要的；出色的",
+            "context": "更大的；更多的，形容灵活性、重视程度或努力",
+            "phrase": {
+              "text": "greater flexibility in learning",
+              "meaning": "更灵活地安排学习"
+            },
+            "form": "原形：great"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w041",
+          "surface": "flexibility",
+          "start": 282,
+          "end": 293,
+          "detail": {
+            "lemma": "flexibility",
+            "ipa": "/ˌfleksəˈbɪləti/",
+            "pos": "n.",
+            "common": "灵活性；适应性；柔韧性",
+            "context": "灵活性，指学习安排更加灵活",
+            "phrase": {
+              "text": "greater flexibility in learning",
+              "meaning": "更灵活地安排学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w042",
+          "surface": "in",
+          "start": 294,
+          "end": 296,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……内；在……方面",
+            "context": "在……中；在……方面",
+            "phrase": {
+              "text": "greater flexibility in learning",
+              "meaning": "更灵活地安排学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w043",
+          "surface": "learning",
+          "start": 297,
+          "end": 305,
+          "detail": {
+            "lemma": "learn",
+            "ipa": "/lɜːrnɪŋ/",
+            "pos": "n.",
+            "common": "学习；学会；得知",
+            "context": "学习，作名词或修饰语",
+            "phrase": {
+              "text": "greater flexibility in learning",
+              "meaning": "更灵活地安排学习"
+            },
+            "form": "原形：learn"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w044",
+          "surface": "On",
+          "start": 307,
+          "end": 309,
+          "detail": {
+            "lemma": "on",
+            "ipa": "/ɑːn/",
+            "pos": "prep.",
+            "common": "在……上；关于；处于",
+            "context": "在……方面；关于；对……，取决于搭配",
+            "phrase": {
+              "text": "On the supply side",
+              "meaning": "在供给端"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w045",
+          "surface": "the",
+          "start": 310,
+          "end": 313,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译",
+            "phrase": {
+              "text": "On the supply side",
+              "meaning": "在供给端"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w046",
+          "surface": "supply",
+          "start": 314,
+          "end": 320,
+          "detail": {
+            "lemma": "supply",
+            "ipa": "/səˈplaɪ/",
+            "pos": "n.",
+            "common": "供应；供给；供应量",
+            "context": "供给，指产品和服务的提供方",
+            "phrase": {
+              "text": "On the supply side",
+              "meaning": "在供给端"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w047",
+          "surface": "side",
+          "start": 321,
+          "end": 325,
+          "detail": {
+            "lemma": "side",
+            "ipa": "/saɪd/",
+            "pos": "n.",
+            "common": "一边；一面；方面",
+            "context": "方面、端，指供给端",
+            "phrase": {
+              "text": "On the supply side",
+              "meaning": "在供给端"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w048",
+          "surface": "technological",
+          "start": 327,
+          "end": 340,
+          "detail": {
+            "lemma": "technological",
+            "ipa": "/ˌteknəˈlɑːdʒɪkəl/",
+            "pos": "adj.",
+            "common": "技术的；科技的",
+            "context": "技术的，形容技术进步",
+            "phrase": {
+              "text": "technological advances",
+              "meaning": "技术进步"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w049",
+          "surface": "advances",
+          "start": 341,
+          "end": 349,
+          "detail": {
+            "lemma": "advance",
+            "ipa": "/ədˈvænsɪz/",
+            "pos": "n.",
+            "common": "进步；进展；前进",
+            "context": "进步，指技术上的进展",
+            "phrase": {
+              "text": "technological advances",
+              "meaning": "技术进步"
+            },
+            "form": "原形：advance"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w050",
+          "surface": "have",
+          "start": 350,
+          "end": 354,
+          "detail": {
+            "lemma": "have",
+            "ipa": "/həv; hæv/",
+            "pos": "v.; aux.",
+            "common": "有；构成完成时",
+            "context": "助动词，与过去分词构成现在完成时"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w051",
+          "surface": "fueled",
+          "start": 355,
+          "end": 361,
+          "detail": {
+            "lemma": "fuel",
+            "ipa": "/ˈfjuːəld/",
+            "pos": "v.",
+            "common": "推动；促进；给……提供燃料",
+            "context": "推动、促进，指技术进步带动行业发展",
+            "form": "原形：fuel"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w052",
+          "surface": "growth",
+          "start": 362,
+          "end": 368,
+          "detail": {
+            "lemma": "growth",
+            "ipa": "/ɡroʊθ/",
+            "pos": "n.",
+            "common": "增长；成长；发展",
+            "context": "发展、增长，指AI行业的发展",
+            "phrase": {
+              "text": "growth and innovation",
+              "meaning": "发展与创新"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w053",
+          "surface": "and",
+          "start": 369,
+          "end": 372,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分",
+            "phrase": {
+              "text": "growth and innovation",
+              "meaning": "发展与创新"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w054",
+          "surface": "innovation",
+          "start": 373,
+          "end": 383,
+          "detail": {
+            "lemma": "innovation",
+            "ipa": "/ˌɪnəˈveɪʃən/",
+            "pos": "n.",
+            "common": "创新；革新；新方法",
+            "context": "创新，指行业中的技术和服务创新",
+            "phrase": {
+              "text": "growth and innovation",
+              "meaning": "发展与创新"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w055",
+          "surface": "in",
+          "start": 384,
+          "end": 386,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……内；在……方面",
+            "context": "在……中；在……方面"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w056",
+          "surface": "the",
+          "start": 387,
+          "end": 390,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w057",
+          "surface": "education-technology",
+          "start": 391,
+          "end": 411,
+          "detail": {
+            "lemma": "education-technology",
+            "ipa": "/ˌedʒuˈkeɪʃən tekˈnɑːlədʒi/",
+            "pos": "adj.",
+            "common": "教育技术的（复合修饰语）",
+            "context": "教育科技的，修饰行业或领域",
+            "phrase": {
+              "text": "education-technology sector",
+              "meaning": "教育科技领域"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w058",
+          "surface": "sector",
+          "start": 412,
+          "end": 418,
+          "detail": {
+            "lemma": "sector",
+            "ipa": "/ˈsektər/",
+            "pos": "n.",
+            "common": "行业；领域；部门",
+            "context": "行业、领域，指AI或教育科技领域",
+            "phrase": {
+              "text": "education-technology sector",
+              "meaning": "教育科技领域"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w059",
+          "surface": "making",
+          "start": 420,
+          "end": 426,
+          "detail": {
+            "lemma": "make",
+            "ipa": "/meɪkɪŋ/",
+            "pos": "v.",
+            "common": "制作；使；让；作出",
+            "context": "使得，引出技术进步带来的结果",
+            "form": "原形：make"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w060",
+          "surface": "its",
+          "start": 427,
+          "end": 430,
+          "detail": {
+            "lemma": "its",
+            "ipa": "/ɪts/",
+            "pos": "det.",
+            "common": "它的",
+            "context": "它的，指该行业的"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w061",
+          "surface": "products",
+          "start": 431,
+          "end": 439,
+          "detail": {
+            "lemma": "product",
+            "ipa": "/ˈprɑːdʌkts/",
+            "pos": "n.",
+            "common": "产品；产物；结果",
+            "context": "产品，指AI行业提供的产品",
+            "phrase": {
+              "text": "products and services",
+              "meaning": "产品和服务"
+            },
+            "form": "原形：product"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w062",
+          "surface": "and",
+          "start": 440,
+          "end": 443,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分",
+            "phrase": {
+              "text": "products and services",
+              "meaning": "产品和服务"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w063",
+          "surface": "services",
+          "start": 444,
+          "end": 452,
+          "detail": {
+            "lemma": "service",
+            "ipa": "/ˈsɜːrvɪsɪz/",
+            "pos": "n.",
+            "common": "服务；服务业；公共事业",
+            "context": "服务，指行业所提供的服务",
+            "phrase": {
+              "text": "products and services",
+              "meaning": "产品和服务"
+            },
+            "form": "原形：service"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w064",
+          "surface": "more",
+          "start": 453,
+          "end": 457,
+          "detail": {
+            "lemma": "more",
+            "ipa": "/mɔːr/",
+            "pos": "adv.; det.",
+            "common": "更；更多",
+            "context": "更；更多地，具体意思取决于后面的词"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w065",
+          "surface": "efficient",
+          "start": 458,
+          "end": 467,
+          "detail": {
+            "lemma": "efficient",
+            "ipa": "/ɪˈfɪʃənt/",
+            "pos": "adj.",
+            "common": "高效的；有效率的；节约资源的",
+            "context": "高效的，形容产品和服务效率更高"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w066",
+          "surface": "reliable",
+          "start": 469,
+          "end": 477,
+          "detail": {
+            "lemma": "reliable",
+            "ipa": "/rɪˈlaɪəbəl/",
+            "pos": "adj.",
+            "common": "可靠的；可信赖的",
+            "context": "可靠的，形容产品或服务可信赖"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w067",
+          "surface": "and",
+          "start": 478,
+          "end": 481,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w068",
+          "surface": "affordable",
+          "start": 482,
+          "end": 492,
+          "detail": {
+            "lemma": "affordable",
+            "ipa": "/əˈfɔːrdəbəl/",
+            "pos": "adj.",
+            "common": "负担得起的；价格合理的",
+            "context": "负担得起的，指价格更易接受"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w069",
+          "surface": "Nevertheless",
+          "start": 494,
+          "end": 506,
+          "detail": {
+            "lemma": "nevertheless",
+            "ipa": "/ˌnevərðəˈles/",
+            "pos": "adv.",
+            "common": "然而；不过；尽管如此",
+            "context": "不过、然而，引出尚存的顾虑"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w070",
+          "surface": "unresolved",
+          "start": 508,
+          "end": 518,
+          "detail": {
+            "lemma": "unresolved",
+            "ipa": "/ˌʌnrɪˈzɑːlvd/",
+            "pos": "adj.",
+            "common": "尚未解决的；未定的",
+            "context": "尚未解决的，形容仍然存在的顾虑",
+            "phrase": {
+              "text": "unresolved concerns",
+              "meaning": "尚未解决的顾虑"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w071",
+          "surface": "concerns",
+          "start": 519,
+          "end": 527,
+          "detail": {
+            "lemma": "concern",
+            "ipa": "/kənˈsɜːrnz/",
+            "pos": "n.",
+            "common": "担忧；关切；关注的事",
+            "context": "担忧、顾虑，指对准确性、依赖和隐私的担忧",
+            "phrase": {
+              "text": "unresolved concerns",
+              "meaning": "尚未解决的顾虑"
+            },
+            "form": "原形：concern"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w072",
+          "surface": "about",
+          "start": 528,
+          "end": 533,
+          "detail": {
+            "lemma": "about",
+            "ipa": "/əˈbaʊt/",
+            "pos": "prep.",
+            "common": "关于；涉及；围绕",
+            "context": "关于，说明担忧涉及的方面"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w073",
+          "surface": "accuracy",
+          "start": 534,
+          "end": 542,
+          "detail": {
+            "lemma": "accuracy",
+            "ipa": "/ˈækjərəsi/",
+            "pos": "n.",
+            "common": "准确性；精确度",
+            "context": "准确性，指答案是否正确"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w074",
+          "surface": "dependence",
+          "start": 544,
+          "end": 554,
+          "detail": {
+            "lemma": "dependence",
+            "ipa": "/dɪˈpendəns/",
+            "pos": "n.",
+            "common": "依赖；依靠",
+            "context": "依赖，指过度依赖AI工具的可能性"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w075",
+          "surface": "and",
+          "start": 555,
+          "end": 558,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w076",
+          "surface": "privacy",
+          "start": 559,
+          "end": 566,
+          "detail": {
+            "lemma": "privacy",
+            "ipa": "/ˈpraɪvəsi/",
+            "pos": "n.",
+            "common": "隐私；私密；不受打扰的状态",
+            "context": "隐私，指需要保护的个人信息"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w077",
+          "surface": "may",
+          "start": 567,
+          "end": 570,
+          "detail": {
+            "lemma": "may",
+            "ipa": "/meɪ/",
+            "pos": "modal v.",
+            "common": "可能；可以",
+            "context": "可能，表示对原因的合理推测"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w078",
+          "surface": "discourage",
+          "start": 571,
+          "end": 581,
+          "detail": {
+            "lemma": "discourage",
+            "ipa": "/dɪsˈkɜːrɪdʒ/",
+            "pos": "v.",
+            "common": "使泄气；阻碍；劝阻",
+            "context": "使不愿意，指顾虑降低人们采用AI的意愿"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w079",
+          "surface": "people",
+          "start": 582,
+          "end": 588,
+          "detail": {
+            "lemma": "people",
+            "ipa": "/ˈpiːpəl/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "context": "人们，这里指AI学习工具的潜在使用者"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w080",
+          "surface": "from",
+          "start": 589,
+          "end": 593,
+          "detail": {
+            "lemma": "from",
+            "ipa": "/frəm; frʌm/",
+            "pos": "prep.",
+            "common": "从；来自；与某些动词搭配引出对象",
+            "context": "与discourage搭配，引出不愿做的事情"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w081",
+          "surface": "embracing",
+          "start": 594,
+          "end": 603,
+          "detail": {
+            "lemma": "embrace",
+            "ipa": "/ɪmˈbreɪsɪŋ/",
+            "pos": "v.",
+            "common": "接受；采纳；拥抱",
+            "context": "接受、采用，指愿意使用AI学习工具",
+            "form": "原形：embrace"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w082",
+          "surface": "AI",
+          "start": 604,
+          "end": 606,
+          "detail": {
+            "lemma": "AI",
+            "ipa": "/ˌeɪˈaɪ/",
+            "pos": "n.",
+            "common": "人工智能（artificial intelligence 的缩写）",
+            "context": "人工智能，artificial intelligence的缩写",
+            "phrase": {
+              "text": "AI learning tools",
+              "meaning": "人工智能学习工具"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w083",
+          "surface": "learning",
+          "start": 607,
+          "end": 615,
+          "detail": {
+            "lemma": "learn",
+            "ipa": "/lɜːrnɪŋ/",
+            "pos": "n.",
+            "common": "学习；学会；得知",
+            "context": "学习，作名词或修饰语",
+            "phrase": {
+              "text": "AI learning tools",
+              "meaning": "人工智能学习工具"
+            },
+            "form": "原形：learn"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w084",
+          "surface": "tools",
+          "start": 616,
+          "end": 621,
+          "detail": {
+            "lemma": "tool",
+            "ipa": "/tuːlz/",
+            "pos": "n.",
+            "common": "工具；手段",
+            "context": "工具，指AI学习工具",
+            "phrase": {
+              "text": "AI learning tools",
+              "meaning": "人工智能学习工具"
+            },
+            "form": "原形：tool"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w085",
+          "surface": "limiting",
+          "start": 623,
+          "end": 631,
+          "detail": {
+            "lemma": "limit",
+            "ipa": "/ˈlɪmɪtɪŋ/",
+            "pos": "v.",
+            "common": "限制；约束",
+            "context": "限制，指妨碍AI工具进一步普及",
+            "form": "原形：limit"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w086",
+          "surface": "AI",
+          "start": 632,
+          "end": 634,
+          "detail": {
+            "lemma": "AI",
+            "ipa": "/ˌeɪˈaɪ/",
+            "pos": "n.",
+            "common": "人工智能（artificial intelligence 的缩写）",
+            "context": "人工智能，artificial intelligence的缩写"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w087",
+          "surface": "tools'",
+          "start": 635,
+          "end": 641,
+          "detail": {
+            "lemma": "tool",
+            "ipa": "/tuːlz/",
+            "pos": "n. 所有格",
+            "common": "工具的",
+            "context": "工具的，是复数名词tools的所有格",
+            "form": "原形：tool"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w088",
+          "surface": "wider",
+          "start": 642,
+          "end": 647,
+          "detail": {
+            "lemma": "wide",
+            "ipa": "/ˈwaɪdər/",
+            "pos": "adj.",
+            "common": "更宽的；更广泛的；范围更大的",
+            "context": "更广泛的，形容AI工具的普及范围",
+            "phrase": {
+              "text": "wider adoption",
+              "meaning": "更广泛的采用和普及"
+            },
+            "form": "原形：wide"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-22-w089",
+          "surface": "adoption",
+          "start": 648,
+          "end": 656,
+          "detail": {
+            "lemma": "adoption",
+            "ipa": "/əˈdɑːpʃən/",
+            "pos": "n.",
+            "common": "采用；采纳；收养",
+            "context": "采用、接受，指AI工具的普及使用",
+            "phrase": {
+              "text": "wider adoption",
+              "meaning": "更广泛的采用和普及"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-ai-wordblock-23",
+      "text": "Overall, the findings shown in the charts offer useful insight into students' attitudes and priorities regarding AI learning tools. Going forward, greater efforts should be made to strengthen guidance on appropriate use and information checking, so that the relevant benefits can be more fully realized while possible risks are better addressed.",
+      "textSha256": "519550a0f03eddbdca8c235e8049d1ec0fe550de8240547a70909877597e184b",
+      "items": [
+        {
+          "id": "prediction-ai-wordblock-23-w001",
+          "surface": "Overall",
+          "start": 0,
+          "end": 7,
+          "detail": {
+            "lemma": "overall",
+            "ipa": "/ˌoʊvərˈɔːl/",
+            "pos": "adv.",
+            "common": "总的来说；总体上；大体上",
+            "context": "总体而言，引出总结"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w002",
+          "surface": "the",
+          "start": 9,
+          "end": 12,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w003",
+          "surface": "findings",
+          "start": 13,
+          "end": 21,
+          "detail": {
+            "lemma": "finding",
+            "ipa": "/ˈfaɪndɪŋz/",
+            "pos": "n.",
+            "common": "调查发现；研究结果；裁定",
+            "context": "调查结果，指图表呈现的发现",
+            "form": "原形：finding"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w004",
+          "surface": "shown",
+          "start": 22,
+          "end": 27,
+          "detail": {
+            "lemma": "show",
+            "ipa": "/ʃoʊn/",
+            "pos": "v.",
+            "common": "展示；表明；显示",
+            "context": "呈现、展示，是show的过去分词",
+            "form": "原形：show"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w005",
+          "surface": "in",
+          "start": 28,
+          "end": 30,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……内；在……方面",
+            "context": "在……中；在……方面"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w006",
+          "surface": "the",
+          "start": 31,
+          "end": 34,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w007",
+          "surface": "charts",
+          "start": 35,
+          "end": 41,
+          "detail": {
+            "lemma": "chart",
+            "ipa": "/tʃɑːrts/",
+            "pos": "n.",
+            "common": "图表；图示；示意图",
+            "context": "图表，指题目中的两张图",
+            "form": "原形：chart"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w008",
+          "surface": "offer",
+          "start": 42,
+          "end": 47,
+          "detail": {
+            "lemma": "offer",
+            "ipa": "/ˈɔːfər/",
+            "pos": "v.",
+            "common": "提供；给予；提出",
+            "context": "提供、带来，指图表帮助我们形成认识",
+            "phrase": {
+              "text": "offer useful insight into",
+              "meaning": "有助于深入理解"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w009",
+          "surface": "useful",
+          "start": 48,
+          "end": 54,
+          "detail": {
+            "lemma": "useful",
+            "ipa": "/ˈjuːsfəl/",
+            "pos": "adj.",
+            "common": "有用的；有益的；实用的",
+            "context": "有帮助的，形容图表提供的认识",
+            "phrase": {
+              "text": "offer useful insight into",
+              "meaning": "有助于深入理解"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w010",
+          "surface": "insight",
+          "start": 55,
+          "end": 62,
+          "detail": {
+            "lemma": "insight",
+            "ipa": "/ˈɪnsaɪt/",
+            "pos": "n.",
+            "common": "洞察力；深刻见解；深入理解",
+            "context": "深入理解，指图表带来的认识",
+            "phrase": {
+              "text": "offer useful insight into",
+              "meaning": "有助于深入理解"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w011",
+          "surface": "into",
+          "start": 63,
+          "end": 67,
+          "detail": {
+            "lemma": "into",
+            "ipa": "/ˈɪntuː/",
+            "pos": "prep.",
+            "common": "进入；对……；到……里面",
+            "context": "关于、对……，与insight连用表示对某事的理解",
+            "phrase": {
+              "text": "offer useful insight into",
+              "meaning": "有助于深入理解"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w012",
+          "surface": "students'",
+          "start": 68,
+          "end": 77,
+          "detail": {
+            "lemma": "student",
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n. 所有格",
+            "common": "学生的",
+            "context": "学生的，是复数名词students的所有格",
+            "form": "原形：student"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w013",
+          "surface": "attitudes",
+          "start": 78,
+          "end": 87,
+          "detail": {
+            "lemma": "attitude",
+            "ipa": "/ˈætɪtuːdz/",
+            "pos": "n.",
+            "common": "态度；看法；姿态",
+            "context": "态度，指学生对学习方式或AI的看法",
+            "form": "原形：attitude"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w014",
+          "surface": "and",
+          "start": 88,
+          "end": 91,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w015",
+          "surface": "priorities",
+          "start": 92,
+          "end": 102,
+          "detail": {
+            "lemma": "priority",
+            "ipa": "/praɪˈɔːrətiz/",
+            "pos": "n.",
+            "common": "优先事项；优先权；重点",
+            "context": "关注重点，指学生优先考虑的事项",
+            "form": "原形：priority"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w016",
+          "surface": "regarding",
+          "start": 103,
+          "end": 112,
+          "detail": {
+            "lemma": "regarding",
+            "ipa": "/rɪˈɡɑːrdɪŋ/",
+            "pos": "prep.",
+            "common": "关于；就……而言；涉及",
+            "context": "关于，说明态度或关注重点涉及的方面"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w017",
+          "surface": "AI",
+          "start": 113,
+          "end": 115,
+          "detail": {
+            "lemma": "AI",
+            "ipa": "/ˌeɪˈaɪ/",
+            "pos": "n.",
+            "common": "人工智能（artificial intelligence 的缩写）",
+            "context": "人工智能，artificial intelligence的缩写",
+            "phrase": {
+              "text": "AI learning tools",
+              "meaning": "人工智能学习工具"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w018",
+          "surface": "learning",
+          "start": 116,
+          "end": 124,
+          "detail": {
+            "lemma": "learn",
+            "ipa": "/lɜːrnɪŋ/",
+            "pos": "n.",
+            "common": "学习；学会；得知",
+            "context": "学习，作名词或修饰语",
+            "phrase": {
+              "text": "AI learning tools",
+              "meaning": "人工智能学习工具"
+            },
+            "form": "原形：learn"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w019",
+          "surface": "tools",
+          "start": 125,
+          "end": 130,
+          "detail": {
+            "lemma": "tool",
+            "ipa": "/tuːlz/",
+            "pos": "n.",
+            "common": "工具；手段",
+            "context": "工具，指AI学习工具",
+            "phrase": {
+              "text": "AI learning tools",
+              "meaning": "人工智能学习工具"
+            },
+            "form": "原形：tool"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w020",
+          "surface": "Going",
+          "start": 132,
+          "end": 137,
+          "detail": {
+            "lemma": "go",
+            "ipa": "/ɡoʊɪŋ/",
+            "pos": "v.",
+            "common": "去；前往；进行；进展",
+            "context": "在going forward中表示“今后”",
+            "phrase": {
+              "text": "Going forward",
+              "meaning": "今后；展望未来"
+            },
+            "form": "原形：go"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w021",
+          "surface": "forward",
+          "start": 138,
+          "end": 145,
+          "detail": {
+            "lemma": "forward",
+            "ipa": "/ˈfɔːrwərd/",
+            "pos": "adv.",
+            "common": "向前；向未来；往前",
+            "context": "向前、今后，在going forward中指未来",
+            "phrase": {
+              "text": "Going forward",
+              "meaning": "今后；展望未来"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w022",
+          "surface": "greater",
+          "start": 147,
+          "end": 154,
+          "detail": {
+            "lemma": "great",
+            "ipa": "/ˈɡreɪtər/",
+            "pos": "adj.",
+            "common": "更大的；大的；程度高的；重要的；出色的",
+            "context": "更大的；更多的，形容灵活性、重视程度或努力",
+            "phrase": {
+              "text": "greater efforts should be made",
+              "meaning": "应作出更大的努力"
+            },
+            "form": "原形：great"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w023",
+          "surface": "efforts",
+          "start": 155,
+          "end": 162,
+          "detail": {
+            "lemma": "effort",
+            "ipa": "/ˈefərts/",
+            "pos": "n.",
+            "common": "努力；尝试；力气",
+            "context": "努力，指为改进AI使用指导采取的行动",
+            "phrase": {
+              "text": "greater efforts should be made",
+              "meaning": "应作出更大的努力"
+            },
+            "form": "原形：effort"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w024",
+          "surface": "should",
+          "start": 163,
+          "end": 169,
+          "detail": {
+            "lemma": "should",
+            "ipa": "/ʃəd; ʃʊd/",
+            "pos": "modal v.",
+            "common": "应该；应当",
+            "context": "应当，表示建议",
+            "phrase": {
+              "text": "greater efforts should be made",
+              "meaning": "应作出更大的努力"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w025",
+          "surface": "be",
+          "start": 170,
+          "end": 172,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动或进行时",
+            "context": "构成被动语态，不单独译为“是”",
+            "phrase": {
+              "text": "greater efforts should be made",
+              "meaning": "应作出更大的努力"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w026",
+          "surface": "made",
+          "start": 173,
+          "end": 177,
+          "detail": {
+            "lemma": "make",
+            "ipa": "/meɪd/",
+            "pos": "v.",
+            "common": "制作；使；让；作出",
+            "context": "与efforts搭配，表示作出努力",
+            "phrase": {
+              "text": "greater efforts should be made",
+              "meaning": "应作出更大的努力"
+            },
+            "form": "原形：make"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w027",
+          "surface": "to",
+          "start": 178,
+          "end": 180,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "用于动词不定式，后接动词原形"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w028",
+          "surface": "strengthen",
+          "start": 181,
+          "end": 191,
+          "detail": {
+            "lemma": "strengthen",
+            "ipa": "/ˈstreŋθən/",
+            "pos": "v.",
+            "common": "加强；增强",
+            "context": "加强，指加强对AI使用的指导",
+            "phrase": {
+              "text": "strengthen guidance on",
+              "meaning": "加强对……的指导"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w029",
+          "surface": "guidance",
+          "start": 192,
+          "end": 200,
+          "detail": {
+            "lemma": "guidance",
+            "ipa": "/ˈɡaɪdəns/",
+            "pos": "n.",
+            "common": "指导；引导；建议",
+            "context": "指导，指对有效、合理使用AI的指导",
+            "phrase": {
+              "text": "strengthen guidance on",
+              "meaning": "加强对……的指导"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w030",
+          "surface": "on",
+          "start": 201,
+          "end": 203,
+          "detail": {
+            "lemma": "on",
+            "ipa": "/ɑːn/",
+            "pos": "prep.",
+            "common": "在……上；关于；处于",
+            "context": "在……方面；关于；对……，取决于搭配",
+            "phrase": {
+              "text": "strengthen guidance on",
+              "meaning": "加强对……的指导"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w031",
+          "surface": "appropriate",
+          "start": 204,
+          "end": 215,
+          "detail": {
+            "lemma": "appropriate",
+            "ipa": "/əˈproʊpriət/",
+            "pos": "adj.",
+            "common": "适当的；合适的；恰当的",
+            "context": "适当的、合理的，指恰当地使用AI",
+            "phrase": {
+              "text": "appropriate use",
+              "meaning": "合理使用"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w032",
+          "surface": "use",
+          "start": 216,
+          "end": 219,
+          "detail": {
+            "lemma": "use",
+            "ipa": "/juːs/",
+            "pos": "n.",
+            "common": "使用；运用；用途",
+            "context": "使用，在本篇中主要作名词",
+            "phrase": {
+              "text": "appropriate use",
+              "meaning": "合理使用"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w033",
+          "surface": "and",
+          "start": 220,
+          "end": 223,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w034",
+          "surface": "information",
+          "start": 224,
+          "end": 235,
+          "detail": {
+            "lemma": "information",
+            "ipa": "/ˌɪnfərˈmeɪʃən/",
+            "pos": "n.",
+            "common": "信息；资料；消息",
+            "context": "信息，指需要核查的内容",
+            "phrase": {
+              "text": "information checking",
+              "meaning": "信息核查"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w035",
+          "surface": "checking",
+          "start": 236,
+          "end": 244,
+          "detail": {
+            "lemma": "check",
+            "ipa": "/ˈtʃekɪŋ/",
+            "pos": "n.; v.",
+            "common": "检查；核查",
+            "context": "核查，指检查信息是否可靠",
+            "phrase": {
+              "text": "information checking",
+              "meaning": "信息核查"
+            },
+            "form": "原形：check"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w036",
+          "surface": "so",
+          "start": 246,
+          "end": 248,
+          "detail": {
+            "lemma": "so",
+            "ipa": "/soʊ/",
+            "pos": "adv.; conj.",
+            "common": "如此；因此；以便",
+            "context": "与that连用，表示“从而；以便”",
+            "phrase": {
+              "text": "so that",
+              "meaning": "从而；以便"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w037",
+          "surface": "that",
+          "start": 249,
+          "end": 253,
+          "detail": {
+            "lemma": "that",
+            "ipa": "/ðət; ðæt/",
+            "pos": "conj.; det.; pron.",
+            "common": "引导从句；那个",
+            "context": "与so组成so that，引出目的或结果",
+            "phrase": {
+              "text": "so that",
+              "meaning": "从而；以便"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w038",
+          "surface": "the",
+          "start": 254,
+          "end": 257,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w039",
+          "surface": "relevant",
+          "start": 258,
+          "end": 266,
+          "detail": {
+            "lemma": "relevant",
+            "ipa": "/ˈreləvənt/",
+            "pos": "adj.",
+            "common": "相关的；切题的；有意义的",
+            "context": "相关的，指前文提到的AI学习益处",
+            "phrase": {
+              "text": "relevant benefits",
+              "meaning": "相关益处"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w040",
+          "surface": "benefits",
+          "start": 267,
+          "end": 275,
+          "detail": {
+            "lemma": "benefit",
+            "ipa": "/ˈbenɪfɪts/",
+            "pos": "n.",
+            "common": "好处；益处；利益",
+            "context": "益处，指AI辅助学习带来的好处",
+            "phrase": {
+              "text": "relevant benefits",
+              "meaning": "相关益处"
+            },
+            "form": "原形：benefit"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w041",
+          "surface": "can",
+          "start": 276,
+          "end": 279,
+          "detail": {
+            "lemma": "can",
+            "ipa": "/kən; kæn/",
+            "pos": "modal v.",
+            "common": "能；可以；可能",
+            "context": "能够，表示可能性或能力"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w042",
+          "surface": "be",
+          "start": 280,
+          "end": 282,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动或进行时",
+            "context": "构成被动语态，不单独译为“是”"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w043",
+          "surface": "more",
+          "start": 283,
+          "end": 287,
+          "detail": {
+            "lemma": "more",
+            "ipa": "/mɔːr/",
+            "pos": "adv.; det.",
+            "common": "更；更多",
+            "context": "更；更多地，具体意思取决于后面的词"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w044",
+          "surface": "fully",
+          "start": 288,
+          "end": 293,
+          "detail": {
+            "lemma": "fully",
+            "ipa": "/ˈfʊli/",
+            "pos": "adv.",
+            "common": "充分地；完全地",
+            "context": "充分地，指益处得到充分实现",
+            "phrase": {
+              "text": "fully realized",
+              "meaning": "充分实现"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w045",
+          "surface": "realized",
+          "start": 294,
+          "end": 302,
+          "detail": {
+            "lemma": "realize",
+            "ipa": "/ˈriːəlaɪzd/",
+            "pos": "v.",
+            "common": "实现；意识到",
+            "context": "实现，指相关益处得到落实",
+            "phrase": {
+              "text": "fully realized",
+              "meaning": "充分实现"
+            },
+            "form": "原形：realize"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w046",
+          "surface": "while",
+          "start": 303,
+          "end": 308,
+          "detail": {
+            "lemma": "while",
+            "ipa": "/waɪl/",
+            "pos": "conj.",
+            "common": "同时；当……时；然而",
+            "context": "同时，引出另一个需要兼顾的方面"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w047",
+          "surface": "possible",
+          "start": 309,
+          "end": 317,
+          "detail": {
+            "lemma": "possible",
+            "ipa": "/ˈpɑːsəbəl/",
+            "pos": "adj.",
+            "common": "可能的；潜在的；可行的",
+            "context": "潜在的、可能的，修饰风险",
+            "phrase": {
+              "text": "possible risks",
+              "meaning": "潜在风险"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w048",
+          "surface": "risks",
+          "start": 318,
+          "end": 323,
+          "detail": {
+            "lemma": "risk",
+            "ipa": "/rɪsks/",
+            "pos": "n.",
+            "common": "风险；危险；隐患",
+            "context": "风险，指使用AI可能带来的问题",
+            "phrase": {
+              "text": "possible risks",
+              "meaning": "潜在风险"
+            },
+            "form": "原形：risk"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w049",
+          "surface": "are",
+          "start": 324,
+          "end": 327,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/ɑːr; ər/",
+            "pos": "v.",
+            "common": "是；be的复数形式",
+            "context": "be的现在时复数形式，构成被动语态",
+            "form": "原形：be"
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w050",
+          "surface": "better",
+          "start": 328,
+          "end": 334,
+          "detail": {
+            "lemma": "better",
+            "ipa": "/ˈbetər/",
+            "pos": "adv.",
+            "common": "更好地；更充分地",
+            "context": "更好地，修饰支持或处理等动作",
+            "phrase": {
+              "text": "better addressed",
+              "meaning": "得到更好的处理与应对"
+            }
+          }
+        },
+        {
+          "id": "prediction-ai-wordblock-23-w051",
+          "surface": "addressed",
+          "start": 335,
+          "end": 344,
+          "detail": {
+            "lemma": "address",
+            "ipa": "/əˈdrest/",
+            "pos": "v.",
+            "common": "处理；设法解决；向……讲话",
+            "context": "得到处理或应对，指应对潜在风险",
+            "phrase": {
+              "text": "better addressed",
+              "meaning": "得到更好的处理与应对"
+            },
+            "form": "原形：address"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN"><head><!--bf-offline--><script>window.__BG="../../../../../..";</script><script src="../../../../../../_offline-data.js"></script><script src="../../../../../../_offline-api.js"></script><!--/bf-offline--><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>预测三 · 居民生活 · 主题词预测</title><link rel="icon" href="data:,"><link rel="stylesheet" href="../../../release-assets/portal.css"><link rel="stylesheet" href="../../theme.css"></head>
+<body class="prediction-page"><main><a class="back" href="../chart/index.html">‹ 返回图表预测</a><header class="hero"><span class="kicker">主题词预测 / 大作文</span><h1>预测三 · 居民生活</h1></header><nav class="menu-list" aria-label="居民生活分类"><a href="culture/index.html" class="menu-card"><span class="menu-copy"><strong>文体消费</strong><small>人均文体休闲消费支出</small></span><span class="menu-tail">1 组图表 ›</span></a><a href="commuting/index.html" class="menu-card"><span class="menu-copy"><strong>通勤方式</strong><small>居民主要通勤方式</small></span><span class="menu-tail">1 组图表 ›</span></a><a href="../chart/8/index.html" class="menu-card"><span class="menu-copy"><strong>旅游方式与选择因素</strong><small>动态＋静态双图表</small></span><span class="menu-tail">进入学习 ›</span></a></nav><footer>八哥smile · 我希望你学好英语，更希望你快乐。</footer></main><script src="../../ui.js" defer></script><script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body></html>

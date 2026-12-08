@@ -1,0 +1,297 @@
+{
+  "route": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/groups/",
+  "blocks": [
+    {
+      "index": 0,
+      "text": "At the individual level, personal characteristics and life stage often shape people's needs, priorities and choices.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "群体特征和人生阶段",
+      "items": [
+        {
+          "id": "b0-w0",
+          "start": 7,
+          "end": 17,
+          "surface": "individual",
+          "lemma": "individual",
+          "context": "个人的；at the individual level 表示从个人层面分析。",
+          "detail": {
+            "ipa": "/ˌɪndɪˈvɪdʒuəl/",
+            "pos": "adj.",
+            "common": "个人的；个体的；个别的",
+            "context": "个人的；at the individual level 表示从个人层面分析。"
+          }
+        },
+        {
+          "id": "b0-w1",
+          "start": 18,
+          "end": 23,
+          "surface": "level",
+          "lemma": "level",
+          "context": "层次、层面；at a deeper level 表示从更深层次分析。",
+          "detail": {
+            "ipa": "/ˈlevəl/",
+            "pos": "n.",
+            "common": "水平；层次；程度",
+            "context": "层次、层面；at a deeper level 表示从更深层次分析。"
+          }
+        },
+        {
+          "id": "b0-w2",
+          "start": 25,
+          "end": 33,
+          "surface": "personal",
+          "lemma": "personal",
+          "context": "个人的；指与个人有关的特征。",
+          "detail": {
+            "ipa": "/ˈpɜːrsənəl/",
+            "pos": "adj.",
+            "common": "个人的；私人的；亲自的",
+            "context": "个人的；指与个人有关的特征。"
+          }
+        },
+        {
+          "id": "b0-w3",
+          "start": 34,
+          "end": 49,
+          "surface": "characteristics",
+          "lemma": "characteristics",
+          "context": "特征；这里指年龄、性格等影响个人需求和选择的特点。",
+          "sourceId": "cause3-groups-1",
+          "sourceWord": "characteristics",
+          "ipa": "/ˌkærəktəˈrɪstɪks/",
+          "pos": "n.",
+          "meaning": "特征；特点",
+          "memory": "character 人物；性格 + i + stick 棍子：不同 character 拿着不同 stick，一眼就能看出各自特点 → 特征；特点。"
+        },
+        {
+          "id": "b0-w4",
+          "start": 54,
+          "end": 58,
+          "surface": "life",
+          "lemma": "life",
+          "context": "生活；也可在 life stage 中指人生阶段。",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生命；生活；人生",
+            "context": "生活；也可在 life stage 中指人生阶段。"
+          }
+        },
+        {
+          "id": "b0-w5",
+          "start": 59,
+          "end": 64,
+          "surface": "stage",
+          "lemma": "stage",
+          "context": "阶段；life stage 指一个人所处的人生阶段。",
+          "detail": {
+            "ipa": "/steɪdʒ/",
+            "pos": "n.",
+            "common": "阶段；时期；舞台",
+            "context": "阶段；life stage 指一个人所处的人生阶段。"
+          }
+        },
+        {
+          "id": "b0-w6",
+          "start": 65,
+          "end": 70,
+          "surface": "often",
+          "lemma": "often",
+          "context": "往往、经常；说明影响选择的一般规律，而非绝对情况。",
+          "detail": {
+            "ipa": "/ˈɔːfən/",
+            "pos": "adv.",
+            "common": "经常；常常",
+            "context": "往往、经常；说明影响选择的一般规律，而非绝对情况。"
+          }
+        },
+        {
+          "id": "b0-w7",
+          "start": 71,
+          "end": 76,
+          "surface": "shape",
+          "lemma": "shape",
+          "context": "影响、塑造；指个人特征和人生阶段塑造需求与选择。",
+          "sourceId": "cause3-groups-2",
+          "sourceWord": "shape",
+          "ipa": "/ʃeɪp/",
+          "pos": "v.",
+          "meaning": "塑造；影响",
+          "memory": "shape 形状：把一团东西做成某种 shape，就是在塑造它；因素也可以塑造人的选择 → 塑造；影响。"
+        },
+        {
+          "id": "b0-w8",
+          "start": 77,
+          "end": 85,
+          "surface": "people's",
+          "lemma": "people",
+          "context": "人们；指作出相关选择或获得收入增长益处的人。",
+          "detail": {
+            "ipa": "/ˈpiːpəlz/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "form": "people 的所有格，表示“人们的”",
+            "context": "人们；指作出相关选择或获得收入增长益处的人。"
+          }
+        },
+        {
+          "id": "b0-w9",
+          "start": 86,
+          "end": 91,
+          "surface": "needs",
+          "lemma": "need",
+          "context": "需求；这里指不同群体在生活与个人发展方面的需要。",
+          "detail": {
+            "ipa": "/niːdz/",
+            "pos": "n.",
+            "common": "需要；需求；必要",
+            "form": "need 的复数形式",
+            "context": "需求；这里指不同群体在生活与个人发展方面的需要。"
+          }
+        },
+        {
+          "id": "b0-w10",
+          "start": 93,
+          "end": 103,
+          "surface": "priorities",
+          "lemma": "priority",
+          "context": "优先事项、最看重的事；这里指个人选择时优先考虑的因素。",
+          "sourceId": "cause3-groups-3",
+          "sourceWord": "priority",
+          "ipa": "/praɪˈɒrəti/",
+          "pos": "n.",
+          "meaning": "优先事项；优先级",
+          "memory": "prior 在先的；优先的 + ity 名词后缀：必须 prior、优先处理的，就是 priority → 优先事项；优先级。"
+        },
+        {
+          "id": "b0-w11",
+          "start": 108,
+          "end": 115,
+          "surface": "choices",
+          "lemma": "choice",
+          "context": "选择；指人们最终采取哪种活动、服务或行为。",
+          "detail": {
+            "ipa": "/tʃɔɪsɪz/",
+            "pos": "n.",
+            "common": "选择；选择权；可供选择的事物",
+            "form": "choice 的复数形式",
+            "context": "选择；指人们最终采取哪种活动、服务或行为。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": " characteristics  n. 特征；特点",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b1-w0",
+          "start": 1,
+          "end": 16,
+          "surface": "characteristics",
+          "lemma": "characteristics",
+          "context": "特征；特点。",
+          "sourceId": "cause3-groups-1",
+          "sourceWord": "characteristics",
+          "ipa": "/ˌkærəktəˈrɪstɪks/",
+          "pos": "n.",
+          "meaning": "特征；特点",
+          "memory": "character 人物；性格 + i + stick 棍子：不同 character 拿着不同 stick，一眼就能看出各自特点 → 特征；特点。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": " shape  v. 塑造；影响",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b2-w0",
+          "start": 1,
+          "end": 6,
+          "surface": "shape",
+          "lemma": "shape",
+          "context": "塑造；影响。",
+          "sourceId": "cause3-groups-2",
+          "sourceWord": "shape",
+          "ipa": "/ʃeɪp/",
+          "pos": "v.",
+          "meaning": "塑造；影响",
+          "memory": "shape 形状：把一团东西做成某种 shape，就是在塑造它；因素也可以塑造人的选择 → 塑造；影响。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": " priority  n. 优先事项；优先级",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b3-w0",
+          "start": 1,
+          "end": 9,
+          "surface": "priority",
+          "lemma": "priority",
+          "context": "优先事项；优先级。",
+          "sourceId": "cause3-groups-3",
+          "sourceWord": "priority",
+          "ipa": "/praɪˈɒrəti/",
+          "pos": "n.",
+          "meaning": "优先事项；优先级",
+          "memory": "prior 在先的；优先的 + ity 名词后缀：必须 prior、优先处理的，就是 priority → 优先事项；优先级。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "word": "characteristics",
+      "ipa": "/ˌkærəktəˈrɪstɪks/",
+      "pos": "n.",
+      "meaning": "特征；特点",
+      "memory": "character 人物；性格 + i + stick 棍子：不同 character 拿着不同 stick，一眼就能看出各自特点 → 特征；特点。",
+      "sourceIndex": 742,
+      "id": "cause3-groups-1",
+      "category": "groups",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/groups/",
+      "cardIndex": 0
+    },
+    {
+      "word": "shape",
+      "ipa": "/ʃeɪp/",
+      "pos": "v.",
+      "meaning": "塑造；影响",
+      "memory": "shape 形状：把一团东西做成某种 shape，就是在塑造它；因素也可以塑造人的选择 → 塑造；影响。",
+      "sourceIndex": 744,
+      "id": "cause3-groups-2",
+      "category": "groups",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/groups/",
+      "cardIndex": 1
+    },
+    {
+      "word": "priority",
+      "ipa": "/praɪˈɒrəti/",
+      "pos": "n.",
+      "meaning": "优先事项；优先级",
+      "memory": "prior 在先的；优先的 + ity 名词后缀：必须 prior、优先处理的，就是 priority → 优先事项；优先级。",
+      "sourceIndex": 746,
+      "id": "cause3-groups-3",
+      "category": "groups",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/groups/",
+      "cardIndex": 2
+    }
+  ],
+  "detailVersion": "20260917-cause3-1"
+}

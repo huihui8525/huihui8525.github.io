@@ -1,0 +1,629 @@
+{
+  "version": "20260911-small-warm1",
+  "route": "/baoge/reading-review/writing-templates/small-essay/homework/models/advice-2016/",
+  "sources": [],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "Dear Jack,",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "Dear",
+          "lemma": "dear",
+          "id": "w0-0",
+          "detail": {
+            "ipa": "/dɪr/",
+            "pos": "adj.",
+            "common": "亲爱的；珍贵的",
+            "context": "用于书信称呼，表示礼貌和亲切。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Thanks for your email. I would be happy to share some suggestions with you.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "Thanks",
+          "lemma": "thanks",
+          "id": "w1-0",
+          "detail": {
+            "ipa": "/θæŋks/",
+            "pos": "n.",
+            "common": "感谢；谢意",
+            "context": "Thanks for your email. 表示“谢谢你的邮件”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 16,
+          "end": 21,
+          "surface": "email",
+          "lemma": "email",
+          "id": "w1-16",
+          "detail": {
+            "ipa": "/ˈiːmeɪl/",
+            "pos": "n.",
+            "common": "电子邮件",
+            "context": "对方发来的邮件，写信人首先对此表示感谢。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "surface": "happy",
+          "lemma": "happy",
+          "id": "w1-34",
+          "detail": {
+            "ipa": "/ˈhæpi/",
+            "pos": "adj.",
+            "common": "高兴的；乐意的",
+            "context": "would be happy to share 表示很乐意分享。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 43,
+          "end": 48,
+          "surface": "share",
+          "lemma": "share",
+          "id": "w1-43",
+          "detail": {
+            "ipa": "/ʃer/",
+            "pos": "v.",
+            "common": "分享；共同使用",
+            "context": "与对方分享翻译学习方面的建议。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 54,
+          "end": 65,
+          "surface": "suggestions",
+          "lemma": "suggestion",
+          "id": "w1-54",
+          "detail": {
+            "ipa": "/səˈdʒestʃənz/",
+            "pos": "n.",
+            "common": "建议；提议",
+            "context": "给 Jack 提出的提高翻译水平的建议。",
+            "form": "suggestion 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Here are some useful suggestions about improving your translation. First and foremost, it is necessary for you to study grammar, which would be beneficial to you. In addition, you are supposed to read more English books so that you can broaden your horizons and understand the differences between Chinese and English. Last but not least, more practice should be done because practice makes perfect.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 14,
+          "end": 20,
+          "surface": "useful",
+          "lemma": "useful",
+          "id": "w2-14",
+          "detail": {
+            "ipa": "/ˈjuːsfəl/",
+            "pos": "adj.",
+            "common": "有用的；实用的",
+            "context": "这些建议有实际帮助、能够派上用场。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 21,
+          "end": 32,
+          "surface": "suggestions",
+          "lemma": "suggestion",
+          "id": "w2-21",
+          "detail": {
+            "ipa": "/səˈdʒestʃənz/",
+            "pos": "n.",
+            "common": "建议；提议",
+            "context": "给 Jack 提出的提高翻译水平的建议。",
+            "form": "suggestion 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 39,
+          "end": 48,
+          "surface": "improving",
+          "lemma": "improve",
+          "id": "w2-39",
+          "detail": {
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "提高；改善",
+            "context": "提高对方的翻译水平。",
+            "form": "improve 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 54,
+          "end": 65,
+          "surface": "translation",
+          "lemma": "translation",
+          "id": "w2-54",
+          "detail": {
+            "ipa": "/trænzˈleɪʃən/",
+            "pos": "n.",
+            "common": "翻译；译文",
+            "context": "对方的翻译水平和翻译能力。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 77,
+          "end": 85,
+          "surface": "foremost",
+          "lemma": "foremost",
+          "id": "w2-77",
+          "detail": {
+            "ipa": "/ˈfɔːrmoʊst/",
+            "pos": "adv.",
+            "common": "首先；最重要地",
+            "context": "first and foremost 表示“首先，最重要的是”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 93,
+          "end": 102,
+          "surface": "necessary",
+          "lemma": "necessary",
+          "id": "w2-93",
+          "detail": {
+            "ipa": "/ˈnesəseri/",
+            "pos": "adj.",
+            "common": "必要的；必需的",
+            "context": "it is necessary for ... to ... 表示某人有必要做某事。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 114,
+          "end": 119,
+          "surface": "study",
+          "lemma": "study",
+          "id": "w2-114",
+          "detail": {
+            "ipa": "/ˈstʌdi/",
+            "pos": "v.",
+            "common": "学习；研究",
+            "context": "学习英语语法。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 120,
+          "end": 127,
+          "surface": "grammar",
+          "lemma": "grammar",
+          "id": "w2-120",
+          "detail": {
+            "ipa": "/ˈɡræmər/",
+            "pos": "n.",
+            "common": "语法",
+            "context": "有助于提高翻译能力的语言规则。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 144,
+          "end": 154,
+          "surface": "beneficial",
+          "lemma": "beneficial",
+          "id": "w2-144",
+          "detail": {
+            "ipa": "/ˌbenɪˈfɪʃəl/",
+            "pos": "adj.",
+            "common": "有益的；有利的",
+            "context": "学习语法对你提高翻译能力有帮助。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 166,
+          "end": 174,
+          "surface": "addition",
+          "lemma": "addition",
+          "id": "w2-166",
+          "detail": {
+            "ipa": "/əˈdɪʃən/",
+            "pos": "n.",
+            "common": "增加；添加物",
+            "context": "in addition 是固定搭配，整体表示“此外”，引出另一点。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 184,
+          "end": 192,
+          "surface": "supposed",
+          "lemma": "suppose",
+          "id": "w2-184",
+          "detail": {
+            "ipa": "/səˈpoʊzd/",
+            "pos": "adj.",
+            "common": "被要求的；应该的",
+            "context": "be supposed to do 在本句中表示“应该做”，用来提出建议。",
+            "form": "be supposed to + 动词原形，表示“应该／应当”"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 196,
+          "end": 200,
+          "surface": "read",
+          "lemma": "read",
+          "id": "w2-196",
+          "detail": {
+            "ipa": "/riːd/",
+            "pos": "v.",
+            "common": "阅读；读",
+            "context": "多阅读英文书籍；这里是原形，读 /riːd/。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 206,
+          "end": 213,
+          "surface": "English",
+          "lemma": "english",
+          "id": "w2-206",
+          "detail": {
+            "ipa": "/ˈɪŋɡlɪʃ/",
+            "pos": "adj.",
+            "common": "英语的；英国的",
+            "context": "English books 指用英语写的书籍。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 214,
+          "end": 219,
+          "surface": "books",
+          "lemma": "book",
+          "id": "w2-214",
+          "detail": {
+            "ipa": "/bʊks/",
+            "pos": "n.",
+            "common": "书；书籍；本子",
+            "context": "用于增加阅读量、帮助学习翻译的英文书籍。",
+            "form": "book 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 236,
+          "end": 243,
+          "surface": "broaden",
+          "lemma": "broaden",
+          "id": "w2-236",
+          "detail": {
+            "ipa": "/ˈbrɔːdən/",
+            "pos": "v.",
+            "common": "拓宽；扩大",
+            "context": "broaden your horizons 表示开阔你的眼界。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 249,
+          "end": 257,
+          "surface": "horizons",
+          "lemma": "horizon",
+          "id": "w2-249",
+          "detail": {
+            "ipa": "/həˈraɪzənz/",
+            "pos": "n.",
+            "common": "地平线；视野；眼界",
+            "context": "broaden your horizons 中表示眼界、见识，不是实际的地平线。",
+            "form": "horizon 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 262,
+          "end": 272,
+          "surface": "understand",
+          "lemma": "understand",
+          "id": "w2-262",
+          "detail": {
+            "ipa": "/ˌʌndərˈstænd/",
+            "pos": "v.",
+            "common": "理解；明白",
+            "context": "理解汉语和英语之间的差异。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 277,
+          "end": 288,
+          "surface": "differences",
+          "lemma": "difference",
+          "id": "w2-277",
+          "detail": {
+            "ipa": "/ˈdɪfərənsɪz/",
+            "pos": "n.",
+            "common": "差异；不同之处",
+            "context": "汉语与英语在表达等方面的不同之处。",
+            "form": "difference 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 297,
+          "end": 304,
+          "surface": "Chinese",
+          "lemma": "chinese",
+          "id": "w2-297",
+          "detail": {
+            "ipa": "/tʃaɪˈniːz/",
+            "pos": "n.",
+            "common": "汉语；中文",
+            "context": "这里指汉语这门语言。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 309,
+          "end": 316,
+          "surface": "English",
+          "lemma": "english",
+          "id": "w2-309",
+          "detail": {
+            "ipa": "/ˈɪŋɡlɪʃ/",
+            "pos": "n.",
+            "common": "英语",
+            "context": "与 Chinese 并列，指英语这门语言。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 343,
+          "end": 351,
+          "surface": "practice",
+          "lemma": "practice",
+          "id": "w2-343",
+          "detail": {
+            "ipa": "/ˈpræktɪs/",
+            "pos": "n.",
+            "common": "练习；实践；惯例",
+            "context": "应该多做的翻译练习。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 375,
+          "end": 383,
+          "surface": "practice",
+          "lemma": "practice",
+          "id": "w2-375",
+          "detail": {
+            "ipa": "/ˈpræktɪs/",
+            "pos": "n.",
+            "common": "练习；实践；惯例",
+            "context": "practice makes perfect 中表示反复练习，整句意思是“熟能生巧”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 384,
+          "end": 389,
+          "surface": "makes",
+          "lemma": "make",
+          "id": "w2-384",
+          "detail": {
+            "ipa": "/meɪks/",
+            "pos": "v.",
+            "common": "制作；使得；作出",
+            "context": "practice makes perfect 是谚语，意为“熟能生巧”。",
+            "form": "make 的 第三人称单数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 390,
+          "end": 397,
+          "surface": "perfect",
+          "lemma": "perfect",
+          "id": "w2-390",
+          "detail": {
+            "ipa": "/ˈpɜːrfekt/",
+            "pos": "adj.",
+            "common": "完美的；熟练的",
+            "context": "practice makes perfect 表示练习使人熟练，即“熟能生巧”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "I sincerely hope that you can accept my suggestions. I'm looking forward to hearing from you.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 11,
+          "surface": "sincerely",
+          "lemma": "sincerely",
+          "id": "w3-2",
+          "detail": {
+            "ipa": "/sɪnˈsɪrli/",
+            "pos": "adv.",
+            "common": "真诚地；诚挚地",
+            "context": "真诚地希望 Jack 接受这些建议。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 12,
+          "end": 16,
+          "surface": "hope",
+          "lemma": "hope",
+          "id": "w3-12",
+          "detail": {
+            "ipa": "/hoʊp/",
+            "pos": "v.",
+            "common": "希望；期望",
+            "context": "希望 Jack 接受这些翻译学习建议。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 30,
+          "end": 36,
+          "surface": "accept",
+          "lemma": "accept",
+          "id": "w3-30",
+          "detail": {
+            "ipa": "/əkˈsept/",
+            "pos": "v.",
+            "common": "接受；同意",
+            "context": "接受、采纳这封信里的翻译学习建议。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 40,
+          "end": 51,
+          "surface": "suggestions",
+          "lemma": "suggestion",
+          "id": "w3-40",
+          "detail": {
+            "ipa": "/səˈdʒestʃənz/",
+            "pos": "n.",
+            "common": "建议；提议",
+            "context": "给 Jack 提出的提高翻译水平的建议。",
+            "form": "suggestion 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 57,
+          "end": 64,
+          "surface": "looking",
+          "lemma": "look",
+          "id": "w3-57",
+          "detail": {
+            "ipa": "/ˈlʊkɪŋ/",
+            "pos": "v.",
+            "common": "看；看起来；期待",
+            "context": "这里属于 look forward to，整体意思是“期待”，不是单独的“看”。",
+            "form": "look 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 65,
+          "end": 72,
+          "surface": "forward",
+          "lemma": "forward",
+          "id": "w3-65",
+          "detail": {
+            "ipa": "/ˈfɔːrwərd/",
+            "pos": "adv.",
+            "common": "向前；往前",
+            "context": "look forward to 是固定搭配，表示“期待”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 76,
+          "end": 83,
+          "surface": "hearing",
+          "lemma": "hear",
+          "id": "w3-76",
+          "detail": {
+            "ipa": "/ˈhɪrɪŋ/",
+            "pos": "v.",
+            "common": "听见；听说；得知",
+            "context": "hear from you 表示收到您的来信或回复；这里接在 look forward to 后。",
+            "form": "hear 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Yours sincerely,",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 6,
+          "end": 15,
+          "surface": "sincerely",
+          "lemma": "sincerely",
+          "id": "w4-6",
+          "detail": {
+            "ipa": "/sɪnˈsɪrli/",
+            "pos": "adv.",
+            "common": "真诚地；诚挚地",
+            "context": "Yours sincerely 是正式书信的结束语，表达诚挚之意。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Li Ming",
+      "kind": "sentence",
+      "items": []
+    }
+  ]
+}

@@ -1,0 +1,907 @@
+{
+  "version": "20260911-cartoon-warm1",
+  "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-exams/english1-2023/",
+  "sources": [
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-1",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/",
+      "lemma": "vividly",
+      "memory": "viv 联想“生命” + id 身份证 + ly 副词后缀：画面像有生命一样，连人物的 ID 都看得清清楚楚 → 生动地；逼真地。",
+      "head": "vividly /ˈvɪvɪdli/ adv. 生动地；逼真地"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-2",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/",
+      "lemma": "depict",
+      "memory": "de 画下 + pict 联想 picture 图片：把 picture 图片里的内容一笔一笔“画出来、说出来” → 描绘；描述。",
+      "head": "depict /dɪˈpɪkt/ v. 描绘；描述"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-3",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/",
+      "lemma": "meanwhile",
+      "memory": "mean 意思；意味着 + while 一段时间；当……时候：一件事正在进行的 while，另一件事也同时发生 → 与此同时；同时。",
+      "head": "meanwhile /ˈmiːnwaɪl/ adv. 与此同时；同时"
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "1. As is vividly depicted, by the river, an elderly couple are watching a dragon boat race and saying, “How wonderful! The dragon boat race in our village is becoming livelier and livelier.”",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 9,
+          "end": 16,
+          "surface": "vividly",
+          "lemma": "vividly",
+          "id": "w0-9",
+          "detail": {
+            "ipa": "/ˈvɪvɪdli/",
+            "pos": "adv.",
+            "common": "生动地；逼真地",
+            "context": "生动地；形容漫画把人物和动作描绘得鲜明。本处“as is vividly depicted”表示“如图生动地描绘的那样”。"
+          },
+          "memory": "viv 联想“生命” + id 身份证 + ly 副词后缀：画面像有生命一样，连人物的 ID 都看得清清楚楚 → 生动地；逼真地。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-1",
+          "memoryHeadword": "vividly"
+        },
+        {
+          "start": 17,
+          "end": 25,
+          "surface": "depicted",
+          "lemma": "depict",
+          "id": "w0-17",
+          "detail": {
+            "ipa": "/dɪˈpɪktɪd/",
+            "pos": "v.",
+            "common": "描绘；描述",
+            "context": "描绘；用于引出漫画中呈现的画面。本处“as is vividly depicted”表示“如图生动地描绘的那样”。",
+            "form": "depict 的过去式／过去分词"
+          },
+          "memory": "de 画下 + pict 联想 picture 图片：把 picture 图片里的内容一笔一笔“画出来、说出来” → 描绘；描述。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-2",
+          "memoryHeadword": "depict"
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "surface": "river",
+          "lemma": "river",
+          "id": "w0-34",
+          "detail": {
+            "ipa": "/ˈrɪvər/",
+            "pos": "n.",
+            "common": "河；河流",
+            "context": "河。本处“river”表示“河流”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 44,
+          "end": 51,
+          "surface": "elderly",
+          "lemma": "elderly",
+          "id": "w0-44",
+          "detail": {
+            "ipa": "/ˈeldərli/",
+            "pos": "adj.",
+            "common": "年长的；上了年纪的",
+            "context": "年长的。本处“an elderly couple”表示“一对老年夫妇”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 52,
+          "end": 58,
+          "surface": "couple",
+          "lemma": "couple",
+          "id": "w0-52",
+          "detail": {
+            "ipa": "/ˈkʌpəl/",
+            "pos": "n.",
+            "common": "一对；夫妻；两三个",
+            "context": "一对。本处“an elderly couple”表示“一对老年夫妇”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 63,
+          "end": 71,
+          "surface": "watching",
+          "lemma": "watch",
+          "id": "w0-63",
+          "detail": {
+            "ipa": "/wɑːtʃɪŋ/",
+            "pos": "v.",
+            "common": "观看；注视；留意",
+            "context": "观看。这里用于“are watching a dragon”。",
+            "form": "watch 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 74,
+          "end": 80,
+          "surface": "dragon",
+          "lemma": "dragon",
+          "id": "w0-74",
+          "detail": {
+            "ipa": "/ˈdræɡən/",
+            "pos": "n.",
+            "common": "龙",
+            "context": "龙。本处“dragon boat race”表示“龙舟比赛”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 81,
+          "end": 85,
+          "surface": "boat",
+          "lemma": "boat",
+          "id": "w0-81",
+          "detail": {
+            "ipa": "/boʊt/",
+            "pos": "n.",
+            "common": "船；小船",
+            "context": "船。本处“dragon boat race”表示“龙舟比赛”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 86,
+          "end": 90,
+          "surface": "race",
+          "lemma": "race",
+          "id": "w0-86",
+          "detail": {
+            "ipa": "/reɪs/",
+            "pos": "n.",
+            "common": "比赛；竞赛；疾跑",
+            "context": "比赛；这里指龙舟比赛。本处“dragon boat race”表示“龙舟比赛”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 95,
+          "end": 101,
+          "surface": "saying",
+          "lemma": "say",
+          "id": "w0-95",
+          "detail": {
+            "ipa": "/seɪɪŋ/",
+            "pos": "v.",
+            "common": "说；表达；写着",
+            "context": "说。这里用于“and saying, “How wonderful”。",
+            "form": "say 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 108,
+          "end": 117,
+          "surface": "wonderful",
+          "lemma": "wonderful",
+          "id": "w0-108",
+          "detail": {
+            "ipa": "/ˈwʌndərfəl/",
+            "pos": "adj.",
+            "common": "精彩的；美好的",
+            "context": "精彩的。这里用于“How wonderful”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 123,
+          "end": 129,
+          "surface": "dragon",
+          "lemma": "dragon",
+          "id": "w0-123",
+          "detail": {
+            "ipa": "/ˈdræɡən/",
+            "pos": "n.",
+            "common": "龙",
+            "context": "龙。本处“dragon boat race”表示“龙舟比赛”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 130,
+          "end": 134,
+          "surface": "boat",
+          "lemma": "boat",
+          "id": "w0-130",
+          "detail": {
+            "ipa": "/boʊt/",
+            "pos": "n.",
+            "common": "船；小船",
+            "context": "船。本处“dragon boat race”表示“龙舟比赛”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 135,
+          "end": 139,
+          "surface": "race",
+          "lemma": "race",
+          "id": "w0-135",
+          "detail": {
+            "ipa": "/reɪs/",
+            "pos": "n.",
+            "common": "比赛；竞赛；疾跑",
+            "context": "比赛；这里指龙舟比赛。本处“dragon boat race”表示“龙舟比赛”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 147,
+          "end": 154,
+          "surface": "village",
+          "lemma": "village",
+          "id": "w0-147",
+          "detail": {
+            "ipa": "/ˈvɪlɪdʒ/",
+            "pos": "n.",
+            "common": "村庄；乡村",
+            "context": "村庄。这里用于“our village is becoming”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 158,
+          "end": 166,
+          "surface": "becoming",
+          "lemma": "become",
+          "id": "w0-158",
+          "detail": {
+            "ipa": "/bɪˈkʌmɪŋ/",
+            "pos": "v.",
+            "common": "变得；成为",
+            "context": "变得。这里用于“is becoming livelier and”。",
+            "form": "become 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 167,
+          "end": 175,
+          "surface": "livelier",
+          "lemma": "lively",
+          "id": "w0-167",
+          "detail": {
+            "ipa": "/ˈlaɪvliər/",
+            "pos": "adj.",
+            "common": "更活跃的；活跃的；热闹的；生动的",
+            "context": "活跃的。本处“livelier and livelier”表示“越来越热闹”。",
+            "form": "lively 的比较级"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 180,
+          "end": 188,
+          "surface": "livelier",
+          "lemma": "lively",
+          "id": "w0-180",
+          "detail": {
+            "ipa": "/ˈlaɪvliər/",
+            "pos": "adj.",
+            "common": "更活跃的；活跃的；热闹的；生动的",
+            "context": "活跃的。本处“livelier and livelier”表示“越来越热闹”。",
+            "form": "lively 的比较级"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "2. Meanwhile, two dragon boats are racing fiercely on the river as spectators cheer for them.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 12,
+          "surface": "Meanwhile",
+          "lemma": "meanwhile",
+          "id": "w1-3",
+          "detail": {
+            "ipa": "/ˈmiːnwaɪl/",
+            "pos": "adv.",
+            "common": "与此同时；同时",
+            "context": "与此同时；用来衔接画面中同时发生的另一件事。这里用于“Meanwhile, two dragon”。"
+          },
+          "memory": "mean 意思；意味着 + while 一段时间；当……时候：一件事正在进行的 while，另一件事也同时发生 → 与此同时；同时。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-3",
+          "memoryHeadword": "meanwhile"
+        },
+        {
+          "start": 18,
+          "end": 24,
+          "surface": "dragon",
+          "lemma": "dragon",
+          "id": "w1-18",
+          "detail": {
+            "ipa": "/ˈdræɡən/",
+            "pos": "n.",
+            "common": "龙",
+            "context": "龙。本处“dragon boats”表示“龙舟”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 25,
+          "end": 30,
+          "surface": "boats",
+          "lemma": "boat",
+          "id": "w1-25",
+          "detail": {
+            "ipa": "/boʊts/",
+            "pos": "n.",
+            "common": "船；小船",
+            "context": "船。本处“dragon boats”表示“龙舟”。",
+            "form": "boat 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 35,
+          "end": 41,
+          "surface": "racing",
+          "lemma": "race",
+          "id": "w1-35",
+          "detail": {
+            "ipa": "/reɪsɪŋ/",
+            "pos": "v.",
+            "common": "比赛；竞赛；疾跑",
+            "context": "竞赛；龙舟在河上激烈角逐。本处“racing fiercely”表示“激烈竞赛”。",
+            "form": "race 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 42,
+          "end": 50,
+          "surface": "fiercely",
+          "lemma": "fiercely",
+          "id": "w1-42",
+          "detail": {
+            "ipa": "/ˈfɪrsli/",
+            "pos": "adv.",
+            "common": "激烈地；猛烈地",
+            "context": "激烈地。本处“racing fiercely”表示“激烈竞赛”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 58,
+          "end": 63,
+          "surface": "river",
+          "lemma": "river",
+          "id": "w1-58",
+          "detail": {
+            "ipa": "/ˈrɪvər/",
+            "pos": "n.",
+            "common": "河；河流",
+            "context": "河。本处“river”表示“河流”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 67,
+          "end": 77,
+          "surface": "spectators",
+          "lemma": "spectator",
+          "id": "w1-67",
+          "detail": {
+            "ipa": "/ˈspekteɪtərz/",
+            "pos": "n.",
+            "common": "观众；旁观者",
+            "context": "观众。这里用于“as spectators cheer for”。",
+            "form": "spectator 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 78,
+          "end": 83,
+          "surface": "cheer",
+          "lemma": "cheer",
+          "id": "w1-78",
+          "detail": {
+            "ipa": "/tʃɪr/",
+            "pos": "v.",
+            "common": "欢呼；喝彩；鼓舞",
+            "context": "欢呼。本处“cheer for them”表示“为他们加油喝彩”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "1. As is vividly depicted, by the river, an elderly couple are watching a boat race/game and saying, “Great! The dragon boat race in our village is getting more and more exciting.”",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 9,
+          "end": 16,
+          "surface": "vividly",
+          "lemma": "vividly",
+          "id": "w2-9",
+          "detail": {
+            "ipa": "/ˈvɪvɪdli/",
+            "pos": "adv.",
+            "common": "生动地；逼真地",
+            "context": "生动地；形容漫画把人物和动作描绘得鲜明。本处“as is vividly depicted”表示“如图生动地描绘的那样”。"
+          },
+          "memory": "viv 联想“生命” + id 身份证 + ly 副词后缀：画面像有生命一样，连人物的 ID 都看得清清楚楚 → 生动地；逼真地。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-1",
+          "memoryHeadword": "vividly"
+        },
+        {
+          "start": 17,
+          "end": 25,
+          "surface": "depicted",
+          "lemma": "depict",
+          "id": "w2-17",
+          "detail": {
+            "ipa": "/dɪˈpɪktɪd/",
+            "pos": "v.",
+            "common": "描绘；描述",
+            "context": "描绘；用于引出漫画中呈现的画面。本处“as is vividly depicted”表示“如图生动地描绘的那样”。",
+            "form": "depict 的过去式／过去分词"
+          },
+          "memory": "de 画下 + pict 联想 picture 图片：把 picture 图片里的内容一笔一笔“画出来、说出来” → 描绘；描述。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-2",
+          "memoryHeadword": "depict"
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "surface": "river",
+          "lemma": "river",
+          "id": "w2-34",
+          "detail": {
+            "ipa": "/ˈrɪvər/",
+            "pos": "n.",
+            "common": "河；河流",
+            "context": "河。本处“river”表示“河流”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 44,
+          "end": 51,
+          "surface": "elderly",
+          "lemma": "elderly",
+          "id": "w2-44",
+          "detail": {
+            "ipa": "/ˈeldərli/",
+            "pos": "adj.",
+            "common": "年长的；上了年纪的",
+            "context": "年长的。本处“an elderly couple”表示“一对老年夫妇”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 52,
+          "end": 58,
+          "surface": "couple",
+          "lemma": "couple",
+          "id": "w2-52",
+          "detail": {
+            "ipa": "/ˈkʌpəl/",
+            "pos": "n.",
+            "common": "一对；夫妻；两三个",
+            "context": "一对。本处“an elderly couple”表示“一对老年夫妇”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 63,
+          "end": 71,
+          "surface": "watching",
+          "lemma": "watch",
+          "id": "w2-63",
+          "detail": {
+            "ipa": "/wɑːtʃɪŋ/",
+            "pos": "v.",
+            "common": "观看；注视；留意",
+            "context": "观看。这里用于“are watching a boat”。",
+            "form": "watch 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 74,
+          "end": 78,
+          "surface": "boat",
+          "lemma": "boat",
+          "id": "w2-74",
+          "detail": {
+            "ipa": "/boʊt/",
+            "pos": "n.",
+            "common": "船；小船",
+            "context": "船。本处“boat”表示“船”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 79,
+          "end": 83,
+          "surface": "race",
+          "lemma": "race",
+          "id": "w2-79",
+          "detail": {
+            "ipa": "/reɪs/",
+            "pos": "n.",
+            "common": "比赛；竞赛；疾跑",
+            "context": "比赛；这里指龙舟比赛。这里用于“boat race/game and”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 84,
+          "end": 88,
+          "surface": "game",
+          "lemma": "game",
+          "id": "w2-84",
+          "detail": {
+            "ipa": "/ɡeɪm/",
+            "pos": "n.",
+            "common": "比赛；游戏",
+            "context": "比赛。这里用于“race/game and saying”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 93,
+          "end": 99,
+          "surface": "saying",
+          "lemma": "say",
+          "id": "w2-93",
+          "detail": {
+            "ipa": "/seɪɪŋ/",
+            "pos": "v.",
+            "common": "说；表达；写着",
+            "context": "说。这里用于“and saying, “Great”。",
+            "form": "say 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 102,
+          "end": 107,
+          "surface": "Great",
+          "lemma": "great",
+          "id": "w2-102",
+          "detail": {
+            "ipa": "/ɡreɪt/",
+            "pos": "adj.",
+            "common": "大的；程度高的；重要的；出色的",
+            "context": "太棒了、真精彩；用于表达观看比赛时的赞叹。这里用于“saying, “Great”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 113,
+          "end": 119,
+          "surface": "dragon",
+          "lemma": "dragon",
+          "id": "w2-113",
+          "detail": {
+            "ipa": "/ˈdræɡən/",
+            "pos": "n.",
+            "common": "龙",
+            "context": "龙。本处“dragon boat race”表示“龙舟比赛”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 120,
+          "end": 124,
+          "surface": "boat",
+          "lemma": "boat",
+          "id": "w2-120",
+          "detail": {
+            "ipa": "/boʊt/",
+            "pos": "n.",
+            "common": "船；小船",
+            "context": "船。本处“dragon boat race”表示“龙舟比赛”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 125,
+          "end": 129,
+          "surface": "race",
+          "lemma": "race",
+          "id": "w2-125",
+          "detail": {
+            "ipa": "/reɪs/",
+            "pos": "n.",
+            "common": "比赛；竞赛；疾跑",
+            "context": "比赛；这里指龙舟比赛。本处“dragon boat race”表示“龙舟比赛”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 137,
+          "end": 144,
+          "surface": "village",
+          "lemma": "village",
+          "id": "w2-137",
+          "detail": {
+            "ipa": "/ˈvɪlɪdʒ/",
+            "pos": "n.",
+            "common": "村庄；乡村",
+            "context": "村庄。这里用于“our village is getting”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 148,
+          "end": 155,
+          "surface": "getting",
+          "lemma": "get",
+          "id": "w2-148",
+          "detail": {
+            "ipa": "/ɡetɪŋ/",
+            "pos": "v.",
+            "common": "获得；变得；到达",
+            "context": "变得；getting more and more exciting 表示变得越来越精彩。这里用于“is getting more and”。",
+            "form": "get 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 170,
+          "end": 178,
+          "surface": "exciting",
+          "lemma": "exciting",
+          "id": "w2-170",
+          "detail": {
+            "ipa": "/ɪkˈsaɪtɪŋ/",
+            "pos": "adj.",
+            "common": "令人兴奋的；激动人心的",
+            "context": "令人兴奋的。本处“more and more exciting”表示“越来越精彩；越来越令人兴奋”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "1. As is vividly depicted, by the river, two old men are watching a race/game and saying, “Great! It is getting more and more exciting.”",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 9,
+          "end": 16,
+          "surface": "vividly",
+          "lemma": "vividly",
+          "id": "w3-9",
+          "detail": {
+            "ipa": "/ˈvɪvɪdli/",
+            "pos": "adv.",
+            "common": "生动地；逼真地",
+            "context": "生动地；形容漫画把人物和动作描绘得鲜明。本处“as is vividly depicted”表示“如图生动地描绘的那样”。"
+          },
+          "memory": "viv 联想“生命” + id 身份证 + ly 副词后缀：画面像有生命一样，连人物的 ID 都看得清清楚楚 → 生动地；逼真地。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-1",
+          "memoryHeadword": "vividly"
+        },
+        {
+          "start": 17,
+          "end": 25,
+          "surface": "depicted",
+          "lemma": "depict",
+          "id": "w3-17",
+          "detail": {
+            "ipa": "/dɪˈpɪktɪd/",
+            "pos": "v.",
+            "common": "描绘；描述",
+            "context": "描绘；用于引出漫画中呈现的画面。本处“as is vividly depicted”表示“如图生动地描绘的那样”。",
+            "form": "depict 的过去式／过去分词"
+          },
+          "memory": "de 画下 + pict 联想 picture 图片：把 picture 图片里的内容一笔一笔“画出来、说出来” → 描绘；描述。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-2",
+          "memoryHeadword": "depict"
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "surface": "river",
+          "lemma": "river",
+          "id": "w3-34",
+          "detail": {
+            "ipa": "/ˈrɪvər/",
+            "pos": "n.",
+            "common": "河；河流",
+            "context": "河。本处“river”表示“河流”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 45,
+          "end": 48,
+          "surface": "old",
+          "lemma": "old",
+          "id": "w3-45",
+          "detail": {
+            "ipa": "/oʊld/",
+            "pos": "adj.",
+            "common": "年老的；旧的；存在时间长的",
+            "context": "年老的。这里用于“two old men are”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 49,
+          "end": 52,
+          "surface": "men",
+          "lemma": "man",
+          "id": "w3-49",
+          "detail": {
+            "ipa": "/men/",
+            "pos": "n.",
+            "common": "男人；人",
+            "context": "男人。这里用于“old men are watching”。",
+            "form": "man 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 57,
+          "end": 65,
+          "surface": "watching",
+          "lemma": "watch",
+          "id": "w3-57",
+          "detail": {
+            "ipa": "/wɑːtʃɪŋ/",
+            "pos": "v.",
+            "common": "观看；注视；留意",
+            "context": "观看。这里用于“are watching a race”。",
+            "form": "watch 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 68,
+          "end": 72,
+          "surface": "race",
+          "lemma": "race",
+          "id": "w3-68",
+          "detail": {
+            "ipa": "/reɪs/",
+            "pos": "n.",
+            "common": "比赛；竞赛；疾跑",
+            "context": "比赛；这里指龙舟比赛。这里用于“a race/game and”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 73,
+          "end": 77,
+          "surface": "game",
+          "lemma": "game",
+          "id": "w3-73",
+          "detail": {
+            "ipa": "/ɡeɪm/",
+            "pos": "n.",
+            "common": "比赛；游戏",
+            "context": "比赛。这里用于“race/game and saying”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 82,
+          "end": 88,
+          "surface": "saying",
+          "lemma": "say",
+          "id": "w3-82",
+          "detail": {
+            "ipa": "/seɪɪŋ/",
+            "pos": "v.",
+            "common": "说；表达；写着",
+            "context": "说。这里用于“and saying, “Great”。",
+            "form": "say 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 91,
+          "end": 96,
+          "surface": "Great",
+          "lemma": "great",
+          "id": "w3-91",
+          "detail": {
+            "ipa": "/ɡreɪt/",
+            "pos": "adj.",
+            "common": "大的；程度高的；重要的；出色的",
+            "context": "太棒了、真精彩；用于表达观看比赛时的赞叹。这里用于“saying, “Great”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 104,
+          "end": 111,
+          "surface": "getting",
+          "lemma": "get",
+          "id": "w3-104",
+          "detail": {
+            "ipa": "/ɡetɪŋ/",
+            "pos": "v.",
+            "common": "获得；变得；到达",
+            "context": "变得；getting more and more exciting 表示变得越来越精彩。这里用于“is getting more and”。",
+            "form": "get 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 126,
+          "end": 134,
+          "surface": "exciting",
+          "lemma": "exciting",
+          "id": "w3-126",
+          "detail": {
+            "ipa": "/ɪkˈsaɪtɪŋ/",
+            "pos": "adj.",
+            "common": "令人兴奋的；激动人心的",
+            "context": "令人兴奋的。本处“more and more exciting”表示“越来越精彩；越来越令人兴奋”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    }
+  ]
+}

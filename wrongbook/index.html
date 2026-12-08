@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head><!--bf-offline--><script>window.__BG="../../..";</script><script src="../../../_offline-data.js"></script><script src="../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>我的错题本</title>
+    <link rel="stylesheet" href="../portal.css?v=20260702-wrongbook-mask1" />
+  </head>
+  <body>
+    <main>
+      <a class="back" href="../index.html">返回阅读类型</a>
+      <section class="hero">
+        <span class="kicker">我的错题本</span>
+        <h1>按年份复盘错题</h1>
+        <p>这里显示当前手机号加入的阅读错题，按年份归类。</p>
+      </section>
+      <section id="wrongbookRoot">
+        <div class="empty">正在读取错题本...</div>
+      </section>
+    </main>
+    <script src="./wrongbook.js?v=20260727-wrongbook-open-years1"></script>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

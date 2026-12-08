@@ -1,0 +1,1143 @@
+{
+  "number": 7,
+  "title": "锻炼频率与限制因素",
+  "name": "某高校学生锻炼频率与锻炼限制因素",
+  "theme": {
+    "text": "students' exercise frequency and barriers to exercising",
+    "cn": "",
+    "value": "",
+    "label": "",
+    "id": "chart-7-01"
+  },
+  "kind": "双静态图表",
+  "leftTitle": "每周体育锻炼频率",
+  "rightTitle": "每周锻炼不足3次的主要限制因素",
+  "leftType": "pie",
+  "leftLabels": [
+    "3次及以上",
+    "1至2次",
+    "不足1次"
+  ],
+  "leftValues": [
+    [
+      31,
+      44,
+      25
+    ]
+  ],
+  "series": [],
+  "rightType": "horizontal",
+  "rightLabels": [
+    "时间不足",
+    "缺少运动同伴",
+    "场地不便",
+    "兴趣不足"
+  ],
+  "rightValues": [
+    46,
+    23,
+    18,
+    13
+  ],
+  "note": "图一调查2026年受访学生；图二仅调查每周锻炼不足3次者，均为单选。",
+  "leftRows": [
+    {
+      "text": "exercising once or twice weekly",
+      "cn": "每周锻炼一至两次",
+      "value": "44%",
+      "label": "",
+      "id": "chart-7-02"
+    },
+    {
+      "text": "three or more times",
+      "cn": "每周三次及以上",
+      "value": "31%",
+      "label": "",
+      "id": "chart-7-03"
+    },
+    {
+      "text": "less than once",
+      "cn": "每周不足一次",
+      "value": "25%",
+      "label": "",
+      "id": "chart-7-04"
+    }
+  ],
+  "rightRows": [
+    {
+      "text": "time constraints",
+      "cn": "时间不足",
+      "value": "46%",
+      "label": "",
+      "id": "chart-7-05"
+    },
+    {
+      "text": "partner shortages",
+      "cn": "缺少运动同伴",
+      "value": "23%",
+      "label": "",
+      "id": "chart-7-06"
+    },
+    {
+      "text": "limited facility",
+      "cn": "场地不便",
+      "value": "18%",
+      "label": "",
+      "id": "chart-7-07"
+    },
+    {
+      "text": "lack of interest",
+      "cn": "兴趣不足",
+      "value": "13%",
+      "label": "",
+      "id": "chart-7-08"
+    }
+  ],
+  "benefitTitle": "体育锻炼获益",
+  "benefits": [
+    {
+      "text": "improving physical health",
+      "cn": "改善身体健康",
+      "value": "",
+      "label": "",
+      "id": "chart-7-10"
+    },
+    {
+      "text": "relieving stress",
+      "cn": "缓解压力",
+      "value": "",
+      "label": "",
+      "id": "chart-7-11"
+    },
+    {
+      "text": "improving quality of life",
+      "cn": "改善生活质量",
+      "value": "",
+      "label": "",
+      "id": "chart-7-12"
+    }
+  ],
+  "reason2Title": "健康观念",
+  "reason2": {
+    "text": "Equally important, changing attitudes and priorities regarding health have led people to place greater emphasis on health and well-being.",
+    "cn": "同样重要的是，围绕健康的态度和关注重点发生变化，使人们越来越重视健康和福祉。",
+    "value": "",
+    "label": "",
+    "id": "chart-7-13"
+  },
+  "reason3Title": "现实门槛",
+  "reason3": {
+    "text": "From a practical perspective, cost, accessibility, available time and convenience often influence people's final choices.",
+    "cn": "从现实角度来看，成本、可获得性、可支配时间和便利性往往会影响人们最终的选择。",
+    "value": "",
+    "label": "",
+    "id": "chart-7-14"
+  },
+  "combinations": [
+    "版A  锻炼获益＋现实门槛＋健康观念。",
+    "版B  锻炼获益＋健康观念＋负面原因。"
+  ],
+  "negativeTemplate": {
+    "text": "Nevertheless, unresolved concerns about 【A】, 【B】 and 【C】 may discourage people from embracing 【X】 and thereby limit its wider adoption.",
+    "cn": "",
+    "value": "",
+    "label": "",
+    "id": "chart-7-15"
+  },
+  "negativeSlots": [
+    {
+      "text": "available time",
+      "cn": "可支配时间",
+      "value": "",
+      "label": "A",
+      "id": "chart-7-16"
+    },
+    {
+      "text": "exercise partners",
+      "cn": "运动同伴",
+      "value": "",
+      "label": "B",
+      "id": "chart-7-17"
+    },
+    {
+      "text": "accessibility",
+      "cn": "场地可获得性",
+      "value": "",
+      "label": "C",
+      "id": "chart-7-18"
+    },
+    {
+      "text": "regular exercise",
+      "cn": "规律锻炼",
+      "value": "",
+      "label": "X",
+      "id": "chart-7-19"
+    }
+  ],
+  "negativeSentence": {
+    "text": "Nevertheless, unresolved concerns about available time, exercise partners and accessibility may discourage people from embracing regular exercise and thereby limit its wider adoption.",
+    "cn": "不过，围绕可支配时间、运动同伴和场地可获得性尚未解决的担忧，可能会降低人们接受规律锻炼的意愿，从而限制其进一步普及。",
+    "value": "",
+    "label": "",
+    "id": "chart-7-20"
+  },
+  "negativeNote": "负面原因对应右图的时间不足、缺少运动同伴和场地不便，解释规律锻炼为何受到限制。版B用这一句替换现实门槛句，避免两次重复解释相同条件。",
+  "lead": {
+    "text": "Several factors may account for this pattern.",
+    "cn": "",
+    "value": "",
+    "label": "",
+    "id": "chart-7-09"
+  },
+  "path": "/baoge/reading-review/writing-templates/topic-predictions/large/chart/7/",
+  "blocks": [
+    {
+      "text": "students' exercise frequency and barriers to exercising",
+      "cn": "",
+      "value": "",
+      "label": "",
+      "id": "chart-7-01",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "students",
+          "key": "students"
+        },
+        {
+          "start": 10,
+          "end": 18,
+          "surface": "exercise",
+          "key": "exercise"
+        },
+        {
+          "start": 19,
+          "end": 28,
+          "surface": "frequency",
+          "key": "frequency"
+        },
+        {
+          "start": 29,
+          "end": 32,
+          "surface": "and",
+          "key": "and"
+        },
+        {
+          "start": 33,
+          "end": 41,
+          "surface": "barriers",
+          "key": "barriers"
+        },
+        {
+          "start": 42,
+          "end": 44,
+          "surface": "to",
+          "key": "to"
+        },
+        {
+          "start": 45,
+          "end": 55,
+          "surface": "exercising",
+          "key": "exercising"
+        }
+      ]
+    },
+    {
+      "text": "exercising once or twice weekly",
+      "cn": "每周锻炼一至两次",
+      "value": "44%",
+      "label": "",
+      "id": "chart-7-02",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "exercising",
+          "key": "exercising"
+        },
+        {
+          "start": 11,
+          "end": 15,
+          "surface": "once",
+          "key": "once"
+        },
+        {
+          "start": 16,
+          "end": 18,
+          "surface": "or",
+          "key": "or"
+        },
+        {
+          "start": 19,
+          "end": 24,
+          "surface": "twice",
+          "key": "twice"
+        },
+        {
+          "start": 25,
+          "end": 31,
+          "surface": "weekly",
+          "key": "weekly"
+        }
+      ]
+    },
+    {
+      "text": "three or more times",
+      "cn": "每周三次及以上",
+      "value": "31%",
+      "label": "",
+      "id": "chart-7-03",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "three",
+          "key": "three"
+        },
+        {
+          "start": 6,
+          "end": 8,
+          "surface": "or",
+          "key": "or"
+        },
+        {
+          "start": 9,
+          "end": 13,
+          "surface": "more",
+          "key": "more"
+        },
+        {
+          "start": 14,
+          "end": 19,
+          "surface": "times",
+          "key": "times"
+        }
+      ]
+    },
+    {
+      "text": "less than once",
+      "cn": "每周不足一次",
+      "value": "25%",
+      "label": "",
+      "id": "chart-7-04",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "less",
+          "key": "less"
+        },
+        {
+          "start": 5,
+          "end": 9,
+          "surface": "than",
+          "key": "than"
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "once",
+          "key": "once"
+        }
+      ]
+    },
+    {
+      "text": "time constraints",
+      "cn": "时间不足",
+      "value": "46%",
+      "label": "",
+      "id": "chart-7-05",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "time",
+          "key": "time"
+        },
+        {
+          "start": 5,
+          "end": 16,
+          "surface": "constraints",
+          "key": "constraints"
+        }
+      ]
+    },
+    {
+      "text": "partner shortages",
+      "cn": "缺少运动同伴",
+      "value": "23%",
+      "label": "",
+      "id": "chart-7-06",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "partner",
+          "key": "partner"
+        },
+        {
+          "start": 8,
+          "end": 17,
+          "surface": "shortages",
+          "key": "shortages"
+        }
+      ]
+    },
+    {
+      "text": "limited facility",
+      "cn": "场地不便",
+      "value": "18%",
+      "label": "",
+      "id": "chart-7-07",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "limited",
+          "key": "limited"
+        },
+        {
+          "start": 8,
+          "end": 16,
+          "surface": "facility",
+          "key": "facility"
+        }
+      ]
+    },
+    {
+      "text": "lack of interest",
+      "cn": "兴趣不足",
+      "value": "13%",
+      "label": "",
+      "id": "chart-7-08",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "lack",
+          "key": "lack"
+        },
+        {
+          "start": 5,
+          "end": 7,
+          "surface": "of",
+          "key": "of"
+        },
+        {
+          "start": 8,
+          "end": 16,
+          "surface": "interest",
+          "key": "interest"
+        }
+      ]
+    },
+    {
+      "text": "Several factors may account for this pattern.",
+      "cn": "",
+      "value": "",
+      "label": "",
+      "id": "chart-7-09",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "Several",
+          "key": "several"
+        },
+        {
+          "start": 8,
+          "end": 15,
+          "surface": "factors",
+          "key": "factors"
+        },
+        {
+          "start": 16,
+          "end": 19,
+          "surface": "may",
+          "key": "may"
+        },
+        {
+          "start": 20,
+          "end": 27,
+          "surface": "account",
+          "key": "account"
+        },
+        {
+          "start": 28,
+          "end": 31,
+          "surface": "for",
+          "key": "for"
+        },
+        {
+          "start": 32,
+          "end": 36,
+          "surface": "this",
+          "key": "this"
+        },
+        {
+          "start": 37,
+          "end": 44,
+          "surface": "pattern",
+          "key": "pattern"
+        }
+      ]
+    },
+    {
+      "text": "improving physical health",
+      "cn": "改善身体健康",
+      "value": "",
+      "label": "",
+      "id": "chart-7-10",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "improving",
+          "key": "improving"
+        },
+        {
+          "start": 10,
+          "end": 18,
+          "surface": "physical",
+          "key": "physical"
+        },
+        {
+          "start": 19,
+          "end": 25,
+          "surface": "health",
+          "key": "health"
+        }
+      ]
+    },
+    {
+      "text": "relieving stress",
+      "cn": "缓解压力",
+      "value": "",
+      "label": "",
+      "id": "chart-7-11",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "relieving",
+          "key": "relieving"
+        },
+        {
+          "start": 10,
+          "end": 16,
+          "surface": "stress",
+          "key": "stress"
+        }
+      ]
+    },
+    {
+      "text": "improving quality of life",
+      "cn": "改善生活质量",
+      "value": "",
+      "label": "",
+      "id": "chart-7-12",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "improving",
+          "key": "improving"
+        },
+        {
+          "start": 10,
+          "end": 17,
+          "surface": "quality",
+          "key": "quality"
+        },
+        {
+          "start": 18,
+          "end": 20,
+          "surface": "of",
+          "key": "of"
+        },
+        {
+          "start": 21,
+          "end": 25,
+          "surface": "life",
+          "key": "life"
+        }
+      ]
+    },
+    {
+      "text": "Equally important, changing attitudes and priorities regarding health have led people to place greater emphasis on health and well-being.",
+      "cn": "同样重要的是，围绕健康的态度和关注重点发生变化，使人们越来越重视健康和福祉。",
+      "value": "",
+      "label": "",
+      "id": "chart-7-13",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "Equally",
+          "key": "equally"
+        },
+        {
+          "start": 8,
+          "end": 17,
+          "surface": "important",
+          "key": "important"
+        },
+        {
+          "start": 19,
+          "end": 27,
+          "surface": "changing",
+          "key": "changing"
+        },
+        {
+          "start": 28,
+          "end": 37,
+          "surface": "attitudes",
+          "key": "attitudes"
+        },
+        {
+          "start": 38,
+          "end": 41,
+          "surface": "and",
+          "key": "and"
+        },
+        {
+          "start": 42,
+          "end": 52,
+          "surface": "priorities",
+          "key": "priorities"
+        },
+        {
+          "start": 53,
+          "end": 62,
+          "surface": "regarding",
+          "key": "regarding"
+        },
+        {
+          "start": 63,
+          "end": 69,
+          "surface": "health",
+          "key": "health"
+        },
+        {
+          "start": 70,
+          "end": 74,
+          "surface": "have",
+          "key": "have"
+        },
+        {
+          "start": 75,
+          "end": 78,
+          "surface": "led",
+          "key": "led"
+        },
+        {
+          "start": 79,
+          "end": 85,
+          "surface": "people",
+          "key": "people"
+        },
+        {
+          "start": 86,
+          "end": 88,
+          "surface": "to",
+          "key": "to"
+        },
+        {
+          "start": 89,
+          "end": 94,
+          "surface": "place",
+          "key": "place"
+        },
+        {
+          "start": 95,
+          "end": 102,
+          "surface": "greater",
+          "key": "greater"
+        },
+        {
+          "start": 103,
+          "end": 111,
+          "surface": "emphasis",
+          "key": "emphasis"
+        },
+        {
+          "start": 112,
+          "end": 114,
+          "surface": "on",
+          "key": "on"
+        },
+        {
+          "start": 115,
+          "end": 121,
+          "surface": "health",
+          "key": "health"
+        },
+        {
+          "start": 122,
+          "end": 125,
+          "surface": "and",
+          "key": "and"
+        },
+        {
+          "start": 126,
+          "end": 136,
+          "surface": "well-being",
+          "key": "well-being"
+        }
+      ]
+    },
+    {
+      "text": "From a practical perspective, cost, accessibility, available time and convenience often influence people's final choices.",
+      "cn": "从现实角度来看，成本、可获得性、可支配时间和便利性往往会影响人们最终的选择。",
+      "value": "",
+      "label": "",
+      "id": "chart-7-14",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "From",
+          "key": "from"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "surface": "a",
+          "key": "a"
+        },
+        {
+          "start": 7,
+          "end": 16,
+          "surface": "practical",
+          "key": "practical"
+        },
+        {
+          "start": 17,
+          "end": 28,
+          "surface": "perspective",
+          "key": "perspective"
+        },
+        {
+          "start": 30,
+          "end": 34,
+          "surface": "cost",
+          "key": "cost"
+        },
+        {
+          "start": 36,
+          "end": 49,
+          "surface": "accessibility",
+          "key": "accessibility"
+        },
+        {
+          "start": 51,
+          "end": 60,
+          "surface": "available",
+          "key": "available"
+        },
+        {
+          "start": 61,
+          "end": 65,
+          "surface": "time",
+          "key": "time"
+        },
+        {
+          "start": 66,
+          "end": 69,
+          "surface": "and",
+          "key": "and"
+        },
+        {
+          "start": 70,
+          "end": 81,
+          "surface": "convenience",
+          "key": "convenience"
+        },
+        {
+          "start": 82,
+          "end": 87,
+          "surface": "often",
+          "key": "often"
+        },
+        {
+          "start": 88,
+          "end": 97,
+          "surface": "influence",
+          "key": "influence"
+        },
+        {
+          "start": 98,
+          "end": 106,
+          "surface": "people's",
+          "key": "people's"
+        },
+        {
+          "start": 107,
+          "end": 112,
+          "surface": "final",
+          "key": "final"
+        },
+        {
+          "start": 113,
+          "end": 120,
+          "surface": "choices",
+          "key": "choices"
+        }
+      ]
+    },
+    {
+      "text": "Nevertheless, unresolved concerns about 【A】, 【B】 and 【C】 may discourage people from embracing 【X】 and thereby limit its wider adoption.",
+      "cn": "",
+      "value": "",
+      "label": "",
+      "id": "chart-7-15",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 12,
+          "surface": "Nevertheless",
+          "key": "nevertheless"
+        },
+        {
+          "start": 14,
+          "end": 24,
+          "surface": "unresolved",
+          "key": "unresolved"
+        },
+        {
+          "start": 25,
+          "end": 33,
+          "surface": "concerns",
+          "key": "concerns"
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "surface": "about",
+          "key": "about"
+        },
+        {
+          "start": 41,
+          "end": 42,
+          "surface": "A",
+          "key": "a"
+        },
+        {
+          "start": 46,
+          "end": 47,
+          "surface": "B",
+          "key": "b"
+        },
+        {
+          "start": 49,
+          "end": 52,
+          "surface": "and",
+          "key": "and"
+        },
+        {
+          "start": 54,
+          "end": 55,
+          "surface": "C",
+          "key": "c"
+        },
+        {
+          "start": 57,
+          "end": 60,
+          "surface": "may",
+          "key": "may"
+        },
+        {
+          "start": 61,
+          "end": 71,
+          "surface": "discourage",
+          "key": "discourage"
+        },
+        {
+          "start": 72,
+          "end": 78,
+          "surface": "people",
+          "key": "people"
+        },
+        {
+          "start": 79,
+          "end": 83,
+          "surface": "from",
+          "key": "from"
+        },
+        {
+          "start": 84,
+          "end": 93,
+          "surface": "embracing",
+          "key": "embracing"
+        },
+        {
+          "start": 95,
+          "end": 96,
+          "surface": "X",
+          "key": "x"
+        },
+        {
+          "start": 98,
+          "end": 101,
+          "surface": "and",
+          "key": "and"
+        },
+        {
+          "start": 102,
+          "end": 109,
+          "surface": "thereby",
+          "key": "thereby"
+        },
+        {
+          "start": 110,
+          "end": 115,
+          "surface": "limit",
+          "key": "limit"
+        },
+        {
+          "start": 116,
+          "end": 119,
+          "surface": "its",
+          "key": "its"
+        },
+        {
+          "start": 120,
+          "end": 125,
+          "surface": "wider",
+          "key": "wider"
+        },
+        {
+          "start": 126,
+          "end": 134,
+          "surface": "adoption",
+          "key": "adoption"
+        }
+      ]
+    },
+    {
+      "text": "available time",
+      "cn": "可支配时间",
+      "value": "",
+      "label": "A",
+      "id": "chart-7-16",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "available",
+          "key": "available"
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "time",
+          "key": "time"
+        }
+      ]
+    },
+    {
+      "text": "exercise partners",
+      "cn": "运动同伴",
+      "value": "",
+      "label": "B",
+      "id": "chart-7-17",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "exercise",
+          "key": "exercise"
+        },
+        {
+          "start": 9,
+          "end": 17,
+          "surface": "partners",
+          "key": "partners"
+        }
+      ]
+    },
+    {
+      "text": "accessibility",
+      "cn": "场地可获得性",
+      "value": "",
+      "label": "C",
+      "id": "chart-7-18",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 13,
+          "surface": "accessibility",
+          "key": "accessibility"
+        }
+      ]
+    },
+    {
+      "text": "regular exercise",
+      "cn": "规律锻炼",
+      "value": "",
+      "label": "X",
+      "id": "chart-7-19",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "regular",
+          "key": "regular"
+        },
+        {
+          "start": 8,
+          "end": 16,
+          "surface": "exercise",
+          "key": "exercise"
+        }
+      ]
+    },
+    {
+      "text": "Nevertheless, unresolved concerns about available time, exercise partners and accessibility may discourage people from embracing regular exercise and thereby limit its wider adoption.",
+      "cn": "不过，围绕可支配时间、运动同伴和场地可获得性尚未解决的担忧，可能会降低人们接受规律锻炼的意愿，从而限制其进一步普及。",
+      "value": "",
+      "label": "",
+      "id": "chart-7-20",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 12,
+          "surface": "Nevertheless",
+          "key": "nevertheless"
+        },
+        {
+          "start": 14,
+          "end": 24,
+          "surface": "unresolved",
+          "key": "unresolved"
+        },
+        {
+          "start": 25,
+          "end": 33,
+          "surface": "concerns",
+          "key": "concerns"
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "surface": "about",
+          "key": "about"
+        },
+        {
+          "start": 40,
+          "end": 49,
+          "surface": "available",
+          "key": "available"
+        },
+        {
+          "start": 50,
+          "end": 54,
+          "surface": "time",
+          "key": "time"
+        },
+        {
+          "start": 56,
+          "end": 64,
+          "surface": "exercise",
+          "key": "exercise"
+        },
+        {
+          "start": 65,
+          "end": 73,
+          "surface": "partners",
+          "key": "partners"
+        },
+        {
+          "start": 74,
+          "end": 77,
+          "surface": "and",
+          "key": "and"
+        },
+        {
+          "start": 78,
+          "end": 91,
+          "surface": "accessibility",
+          "key": "accessibility"
+        },
+        {
+          "start": 92,
+          "end": 95,
+          "surface": "may",
+          "key": "may"
+        },
+        {
+          "start": 96,
+          "end": 106,
+          "surface": "discourage",
+          "key": "discourage"
+        },
+        {
+          "start": 107,
+          "end": 113,
+          "surface": "people",
+          "key": "people"
+        },
+        {
+          "start": 114,
+          "end": 118,
+          "surface": "from",
+          "key": "from"
+        },
+        {
+          "start": 119,
+          "end": 128,
+          "surface": "embracing",
+          "key": "embracing"
+        },
+        {
+          "start": 129,
+          "end": 136,
+          "surface": "regular",
+          "key": "regular"
+        },
+        {
+          "start": 137,
+          "end": 145,
+          "surface": "exercise",
+          "key": "exercise"
+        },
+        {
+          "start": 146,
+          "end": 149,
+          "surface": "and",
+          "key": "and"
+        },
+        {
+          "start": 150,
+          "end": 157,
+          "surface": "thereby",
+          "key": "thereby"
+        },
+        {
+          "start": 158,
+          "end": 163,
+          "surface": "limit",
+          "key": "limit"
+        },
+        {
+          "start": 164,
+          "end": 167,
+          "surface": "its",
+          "key": "its"
+        },
+        {
+          "start": 168,
+          "end": 173,
+          "surface": "wider",
+          "key": "wider"
+        },
+        {
+          "start": 174,
+          "end": 182,
+          "surface": "adoption",
+          "key": "adoption"
+        }
+      ]
+    }
+  ]
+}

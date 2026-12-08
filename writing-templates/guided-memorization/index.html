@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><!--bf-offline--><script>window.__BG="../../../..";</script><script src="../../../../_offline-data.js"></script><script src="../../../../_offline-api.js"></script><!--/bf-offline-->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eef3ff">
+  <title>写作带背音频</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css?v=20261006-smallessay1">
+</head>
+<body>
+  <main class="shell">
+    <a class="back" href="../index.html">返回作文模版</a>
+    <header class="hero">
+      <span class="eyebrow">05 作文模版</span>
+      <h1>写作带背音频</h1>
+      <p>选择适合自己听课时间的版本。</p>
+    </header>
+    <section class="panel" aria-labelledby="combined-title">
+      <div class="panel-head">
+        <span class="step-number">合</span>
+        <div><h2 id="combined-title">合并版带背</h2><p>按模板连续听，适合整块时间</p></div>
+      </div>
+      <a class="primary-link" href="./combined.html?v=20261006-smallessay1">进入合并版 <span aria-hidden="true">›</span></a>
+    </section>
+    <section class="panel" aria-labelledby="split-title">
+      <div class="panel-head">
+        <span class="step-number">拆</span>
+        <div><h2 id="split-title">拆分版带背</h2><p>共 15 次，现已全部开放</p></div>
+      </div>
+      <a class="primary-link" href="./split.html?v=20261006-smallessay1">进入拆分版 <span aria-hidden="true">›</span></a>
+    </section>
+    <p class="version-note"><strong>注意：</strong>合并版只有3集：模板1 图表、模板2漫画、小作文模板，适合整块时间听；拆分版分得更细，每一次也就几分钟，适合零碎时间去听。</p>
+  </main>
+  <script src="./background-bridge.js?v=20261010-full2" defer></script>
+<script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

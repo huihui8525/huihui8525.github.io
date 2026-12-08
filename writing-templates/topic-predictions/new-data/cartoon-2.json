@@ -1,0 +1,1855 @@
+{
+  "id": "cartoon-2",
+  "kind": "cartoon",
+  "number": 2,
+  "title": "善用AI并保持思考",
+  "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/cartoon/2/",
+  "sections": [
+    {
+      "id": "section-1",
+      "title": "题干与漫画",
+      "style": "",
+      "blocks": [
+        "cartoon-2-b001"
+      ]
+    },
+    {
+      "id": "section-2",
+      "title": "主题词",
+      "style": "theme-block",
+      "blocks": [
+        "cartoon-2-b002"
+      ]
+    },
+    {
+      "id": "section-3",
+      "title": "漫画描述要素",
+      "style": "",
+      "blocks": [
+        "cartoon-2-b003",
+        "cartoon-2-b004",
+        "cartoon-2-b005",
+        "cartoon-2-b006",
+        "cartoon-2-b007",
+        "cartoon-2-b008",
+        "cartoon-2-b009",
+        "cartoon-2-b010"
+      ]
+    },
+    {
+      "id": "section-4",
+      "title": "第一段调用",
+      "style": "",
+      "blocks": [
+        "cartoon-2-b011"
+      ]
+    },
+    {
+      "id": "section-5",
+      "title": "SmileBar记忆密码",
+      "style": "cause-block",
+      "blocks": [
+        "cartoon-2-b012",
+        "cartoon-2-b013",
+        "cartoon-2-b014"
+      ]
+    },
+    {
+      "id": "section-6",
+      "title": "主题词的不同表达",
+      "style": "theme-block",
+      "blocks": [
+        "cartoon-2-b015",
+        "cartoon-2-b016",
+        "cartoon-2-b017",
+        "cartoon-2-b018"
+      ]
+    },
+    {
+      "id": "section-7",
+      "title": "研究句",
+      "style": "",
+      "blocks": [
+        "cartoon-2-b019",
+        "cartoon-2-b020"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "id": "cartoon-2-b001",
+      "text": "Write an essay of 160–200 words based on the following cartoon. In your essay, you should\n1) describe the cartoon briefly,\n2) interpret its intended meaning, and\n3) give your comments.\nWrite your answer on the ANSWER SHEET. (20 points)",
+      "cn": "",
+      "label": "写作要求",
+      "mode": "prompt",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "Write",
+          "key": "write",
+          "audioId": "n0001"
+        },
+        {
+          "start": 6,
+          "end": 8,
+          "surface": "an",
+          "key": "an",
+          "audioId": "n0002"
+        },
+        {
+          "start": 9,
+          "end": 14,
+          "surface": "essay",
+          "key": "essay",
+          "audioId": "n0003"
+        },
+        {
+          "start": 15,
+          "end": 17,
+          "surface": "of",
+          "key": "of",
+          "audioId": "n0004"
+        },
+        {
+          "start": 26,
+          "end": 31,
+          "surface": "words",
+          "key": "words",
+          "audioId": "n0005"
+        },
+        {
+          "start": 32,
+          "end": 37,
+          "surface": "based",
+          "key": "based",
+          "audioId": "n0006"
+        },
+        {
+          "start": 38,
+          "end": 40,
+          "surface": "on",
+          "key": "on",
+          "audioId": "n0007"
+        },
+        {
+          "start": 41,
+          "end": 44,
+          "surface": "the",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 45,
+          "end": 54,
+          "surface": "following",
+          "key": "following",
+          "audioId": "n0009"
+        },
+        {
+          "start": 55,
+          "end": 62,
+          "surface": "cartoon",
+          "key": "cartoon",
+          "audioId": "n0010"
+        },
+        {
+          "start": 64,
+          "end": 66,
+          "surface": "In",
+          "key": "in",
+          "audioId": "n0011"
+        },
+        {
+          "start": 67,
+          "end": 71,
+          "surface": "your",
+          "key": "your",
+          "audioId": "n0012"
+        },
+        {
+          "start": 72,
+          "end": 77,
+          "surface": "essay",
+          "key": "essay",
+          "audioId": "n0003"
+        },
+        {
+          "start": 79,
+          "end": 82,
+          "surface": "you",
+          "key": "you",
+          "audioId": "n0013"
+        },
+        {
+          "start": 83,
+          "end": 89,
+          "surface": "should",
+          "key": "should",
+          "audioId": "n0014"
+        },
+        {
+          "start": 93,
+          "end": 101,
+          "surface": "describe",
+          "key": "describe",
+          "audioId": "n0015"
+        },
+        {
+          "start": 102,
+          "end": 105,
+          "surface": "the",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 106,
+          "end": 113,
+          "surface": "cartoon",
+          "key": "cartoon",
+          "audioId": "n0010"
+        },
+        {
+          "start": 114,
+          "end": 121,
+          "surface": "briefly",
+          "key": "briefly",
+          "audioId": "n0016"
+        },
+        {
+          "start": 126,
+          "end": 135,
+          "surface": "interpret",
+          "key": "interpret",
+          "audioId": "n0017"
+        },
+        {
+          "start": 136,
+          "end": 139,
+          "surface": "its",
+          "key": "its",
+          "audioId": "n0018"
+        },
+        {
+          "start": 140,
+          "end": 148,
+          "surface": "intended",
+          "key": "intended",
+          "audioId": "n0019"
+        },
+        {
+          "start": 149,
+          "end": 156,
+          "surface": "meaning",
+          "key": "meaning",
+          "audioId": "n0020"
+        },
+        {
+          "start": 158,
+          "end": 161,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 165,
+          "end": 169,
+          "surface": "give",
+          "key": "give",
+          "audioId": "n0022"
+        },
+        {
+          "start": 170,
+          "end": 174,
+          "surface": "your",
+          "key": "your",
+          "audioId": "n0012"
+        },
+        {
+          "start": 175,
+          "end": 183,
+          "surface": "comments",
+          "key": "comments",
+          "audioId": "n0023"
+        },
+        {
+          "start": 185,
+          "end": 190,
+          "surface": "Write",
+          "key": "write",
+          "audioId": "n0001"
+        },
+        {
+          "start": 191,
+          "end": 195,
+          "surface": "your",
+          "key": "your",
+          "audioId": "n0012"
+        },
+        {
+          "start": 196,
+          "end": 202,
+          "surface": "answer",
+          "key": "answer",
+          "audioId": "n0024"
+        },
+        {
+          "start": 203,
+          "end": 205,
+          "surface": "on",
+          "key": "on",
+          "audioId": "n0007"
+        },
+        {
+          "start": 206,
+          "end": 209,
+          "surface": "the",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 210,
+          "end": 216,
+          "surface": "ANSWER",
+          "key": "answer",
+          "audioId": "n0024"
+        },
+        {
+          "start": 217,
+          "end": 222,
+          "surface": "SHEET",
+          "key": "sheet",
+          "audioId": "n0025"
+        },
+        {
+          "start": 228,
+          "end": 234,
+          "surface": "points",
+          "key": "points",
+          "audioId": "n0026"
+        }
+      ]
+    },
+    {
+      "id": "cartoon-2-b002",
+      "text": "responsible AI use",
+      "cn": "负责任地使用人工智能",
+      "label": "",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 11,
+          "surface": "responsible",
+          "key": "responsible",
+          "audioId": "n0119"
+        },
+        {
+          "start": 12,
+          "end": 14,
+          "surface": "AI",
+          "key": "ai",
+          "audioId": "n0120"
+        },
+        {
+          "start": 15,
+          "end": 18,
+          "surface": "use",
+          "key": "use",
+          "audioId": "n0121"
+        }
+      ],
+      "audioId": "n0122"
+    },
+    {
+      "id": "cartoon-2-b003",
+      "text": "on the left",
+      "cn": "在左图中",
+      "label": "位置",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 2,
+          "surface": "on",
+          "key": "on",
+          "audioId": "n0007"
+        },
+        {
+          "start": 3,
+          "end": 6,
+          "surface": "the",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 7,
+          "end": 11,
+          "surface": "left",
+          "key": "left",
+          "audioId": "n0123"
+        }
+      ],
+      "audioId": "n0124"
+    },
+    {
+      "id": "cartoon-2-b004",
+      "text": "a student",
+      "cn": "一个学生",
+      "label": "对象1",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "surface": "a",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 2,
+          "end": 9,
+          "surface": "student",
+          "key": "student",
+          "audioId": "n0035"
+        }
+      ],
+      "audioId": "n0036"
+    },
+    {
+      "id": "cartoon-2-b005",
+      "text": "copying an AI answer",
+      "cn": "抄写AI答案",
+      "label": "动作1",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "copying",
+          "key": "copying",
+          "audioId": "n0125"
+        },
+        {
+          "start": 8,
+          "end": 10,
+          "surface": "an",
+          "key": "an",
+          "audioId": "n0002"
+        },
+        {
+          "start": 11,
+          "end": 13,
+          "surface": "AI",
+          "key": "ai",
+          "audioId": "n0120"
+        },
+        {
+          "start": 14,
+          "end": 20,
+          "surface": "answer",
+          "key": "answer",
+          "audioId": "n0024"
+        }
+      ],
+      "audioId": "n0126"
+    },
+    {
+      "id": "cartoon-2-b006",
+      "text": "I've got an answer. I'll just use it.",
+      "cn": "有答案就直接用。",
+      "label": "文字1",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "I've",
+          "key": "i've",
+          "audioId": "n0127"
+        },
+        {
+          "start": 5,
+          "end": 8,
+          "surface": "got",
+          "key": "got",
+          "audioId": "n0128"
+        },
+        {
+          "start": 9,
+          "end": 11,
+          "surface": "an",
+          "key": "an",
+          "audioId": "n0002"
+        },
+        {
+          "start": 12,
+          "end": 18,
+          "surface": "answer",
+          "key": "answer",
+          "audioId": "n0024"
+        },
+        {
+          "start": 20,
+          "end": 24,
+          "surface": "I'll",
+          "key": "i'll",
+          "audioId": "n0129"
+        },
+        {
+          "start": 25,
+          "end": 29,
+          "surface": "just",
+          "key": "just",
+          "audioId": "n0130"
+        },
+        {
+          "start": 30,
+          "end": 33,
+          "surface": "use",
+          "key": "use",
+          "audioId": "n0121"
+        },
+        {
+          "start": 34,
+          "end": 36,
+          "surface": "it",
+          "key": "it",
+          "audioId": "n0131"
+        }
+      ],
+      "audioId": "n0132"
+    },
+    {
+      "id": "cartoon-2-b007",
+      "text": "another student on the right",
+      "cn": "右图中的另一个学生",
+      "label": "对象2",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "another",
+          "key": "another",
+          "audioId": "n0045"
+        },
+        {
+          "start": 8,
+          "end": 15,
+          "surface": "student",
+          "key": "student",
+          "audioId": "n0035"
+        },
+        {
+          "start": 16,
+          "end": 18,
+          "surface": "on",
+          "key": "on",
+          "audioId": "n0007"
+        },
+        {
+          "start": 19,
+          "end": 22,
+          "surface": "the",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 23,
+          "end": 28,
+          "surface": "right",
+          "key": "right",
+          "audioId": "n0133"
+        }
+      ],
+      "audioId": "n0134"
+    },
+    {
+      "id": "cartoon-2-b008",
+      "text": "checking a book",
+      "cn": "查阅书籍",
+      "label": "动作2",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "checking",
+          "key": "checking",
+          "audioId": "n0135"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "surface": "a",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 11,
+          "end": 15,
+          "surface": "book",
+          "key": "book",
+          "audioId": "n0043"
+        }
+      ],
+      "audioId": "n0136"
+    },
+    {
+      "id": "cartoon-2-b009",
+      "text": "Check it first, then think it through.",
+      "cn": "先核实，再思考。",
+      "label": "文字2",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "Check",
+          "key": "check",
+          "audioId": "n0137"
+        },
+        {
+          "start": 6,
+          "end": 8,
+          "surface": "it",
+          "key": "it",
+          "audioId": "n0131"
+        },
+        {
+          "start": 9,
+          "end": 14,
+          "surface": "first",
+          "key": "first",
+          "audioId": "n0138"
+        },
+        {
+          "start": 16,
+          "end": 20,
+          "surface": "then",
+          "key": "then",
+          "audioId": "n0139"
+        },
+        {
+          "start": 21,
+          "end": 26,
+          "surface": "think",
+          "key": "think",
+          "audioId": "n0140"
+        },
+        {
+          "start": 27,
+          "end": 29,
+          "surface": "it",
+          "key": "it",
+          "audioId": "n0131"
+        },
+        {
+          "start": 30,
+          "end": 37,
+          "surface": "through",
+          "key": "through",
+          "audioId": "n0141"
+        }
+      ],
+      "audioId": "n0142"
+    },
+    {
+      "id": "cartoon-2-b010",
+      "text": "Tools cannot replace thinking",
+      "cn": "工具不能代替思考",
+      "label": "图注",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "Tools",
+          "key": "tools",
+          "audioId": "n0143"
+        },
+        {
+          "start": 6,
+          "end": 12,
+          "surface": "cannot",
+          "key": "cannot",
+          "audioId": "n0144"
+        },
+        {
+          "start": 13,
+          "end": 20,
+          "surface": "replace",
+          "key": "replace",
+          "audioId": "n0145"
+        },
+        {
+          "start": 21,
+          "end": 29,
+          "surface": "thinking",
+          "key": "thinking",
+          "audioId": "n0146"
+        }
+      ],
+      "audioId": "n0147"
+    },
+    {
+      "id": "cartoon-2-b011",
+      "text": "As is vividly depicted, on the left, a student is copying an AI answer and saying, “I've got an answer. I'll just use it.” Meanwhile, another student on the right is checking a book and replying, “Check it first, then think it through.” The caption reads, “Tools cannot replace thinking”.",
+      "cn": "",
+      "label": "",
+      "mode": "sentence",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 2,
+          "surface": "As",
+          "key": "as",
+          "audioId": "n0058"
+        },
+        {
+          "start": 3,
+          "end": 5,
+          "surface": "is",
+          "key": "is",
+          "audioId": "n0059"
+        },
+        {
+          "start": 6,
+          "end": 13,
+          "surface": "vividly",
+          "key": "vividly",
+          "audioId": "n0060"
+        },
+        {
+          "start": 14,
+          "end": 22,
+          "surface": "depicted",
+          "key": "depicted",
+          "audioId": "n0061"
+        },
+        {
+          "start": 24,
+          "end": 26,
+          "surface": "on",
+          "key": "on",
+          "audioId": "n0007"
+        },
+        {
+          "start": 27,
+          "end": 30,
+          "surface": "the",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 31,
+          "end": 35,
+          "surface": "left",
+          "key": "left",
+          "audioId": "n0123"
+        },
+        {
+          "start": 37,
+          "end": 38,
+          "surface": "a",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 39,
+          "end": 46,
+          "surface": "student",
+          "key": "student",
+          "audioId": "n0035"
+        },
+        {
+          "start": 47,
+          "end": 49,
+          "surface": "is",
+          "key": "is",
+          "audioId": "n0059"
+        },
+        {
+          "start": 50,
+          "end": 57,
+          "surface": "copying",
+          "key": "copying",
+          "audioId": "n0125"
+        },
+        {
+          "start": 58,
+          "end": 60,
+          "surface": "an",
+          "key": "an",
+          "audioId": "n0002"
+        },
+        {
+          "start": 61,
+          "end": 63,
+          "surface": "AI",
+          "key": "ai",
+          "audioId": "n0120"
+        },
+        {
+          "start": 64,
+          "end": 70,
+          "surface": "answer",
+          "key": "answer",
+          "audioId": "n0024"
+        },
+        {
+          "start": 71,
+          "end": 74,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 75,
+          "end": 81,
+          "surface": "saying",
+          "key": "saying",
+          "audioId": "n0062"
+        },
+        {
+          "start": 84,
+          "end": 88,
+          "surface": "I've",
+          "key": "i've",
+          "audioId": "n0127"
+        },
+        {
+          "start": 89,
+          "end": 92,
+          "surface": "got",
+          "key": "got",
+          "audioId": "n0128"
+        },
+        {
+          "start": 93,
+          "end": 95,
+          "surface": "an",
+          "key": "an",
+          "audioId": "n0002"
+        },
+        {
+          "start": 96,
+          "end": 102,
+          "surface": "answer",
+          "key": "answer",
+          "audioId": "n0024"
+        },
+        {
+          "start": 104,
+          "end": 108,
+          "surface": "I'll",
+          "key": "i'll",
+          "audioId": "n0129"
+        },
+        {
+          "start": 109,
+          "end": 113,
+          "surface": "just",
+          "key": "just",
+          "audioId": "n0130"
+        },
+        {
+          "start": 114,
+          "end": 117,
+          "surface": "use",
+          "key": "use",
+          "audioId": "n0121"
+        },
+        {
+          "start": 118,
+          "end": 120,
+          "surface": "it",
+          "key": "it",
+          "audioId": "n0131"
+        },
+        {
+          "start": 123,
+          "end": 132,
+          "surface": "Meanwhile",
+          "key": "meanwhile",
+          "audioId": "n0063"
+        },
+        {
+          "start": 134,
+          "end": 141,
+          "surface": "another",
+          "key": "another",
+          "audioId": "n0045"
+        },
+        {
+          "start": 142,
+          "end": 149,
+          "surface": "student",
+          "key": "student",
+          "audioId": "n0035"
+        },
+        {
+          "start": 150,
+          "end": 152,
+          "surface": "on",
+          "key": "on",
+          "audioId": "n0007"
+        },
+        {
+          "start": 153,
+          "end": 156,
+          "surface": "the",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 157,
+          "end": 162,
+          "surface": "right",
+          "key": "right",
+          "audioId": "n0133"
+        },
+        {
+          "start": 163,
+          "end": 165,
+          "surface": "is",
+          "key": "is",
+          "audioId": "n0059"
+        },
+        {
+          "start": 166,
+          "end": 174,
+          "surface": "checking",
+          "key": "checking",
+          "audioId": "n0135"
+        },
+        {
+          "start": 175,
+          "end": 176,
+          "surface": "a",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 177,
+          "end": 181,
+          "surface": "book",
+          "key": "book",
+          "audioId": "n0043"
+        },
+        {
+          "start": 182,
+          "end": 185,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 186,
+          "end": 194,
+          "surface": "replying",
+          "key": "replying",
+          "audioId": "n0064"
+        },
+        {
+          "start": 197,
+          "end": 202,
+          "surface": "Check",
+          "key": "check",
+          "audioId": "n0137"
+        },
+        {
+          "start": 203,
+          "end": 205,
+          "surface": "it",
+          "key": "it",
+          "audioId": "n0131"
+        },
+        {
+          "start": 206,
+          "end": 211,
+          "surface": "first",
+          "key": "first",
+          "audioId": "n0138"
+        },
+        {
+          "start": 213,
+          "end": 217,
+          "surface": "then",
+          "key": "then",
+          "audioId": "n0139"
+        },
+        {
+          "start": 218,
+          "end": 223,
+          "surface": "think",
+          "key": "think",
+          "audioId": "n0140"
+        },
+        {
+          "start": 224,
+          "end": 226,
+          "surface": "it",
+          "key": "it",
+          "audioId": "n0131"
+        },
+        {
+          "start": 227,
+          "end": 234,
+          "surface": "through",
+          "key": "through",
+          "audioId": "n0141"
+        },
+        {
+          "start": 237,
+          "end": 240,
+          "surface": "The",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 241,
+          "end": 248,
+          "surface": "caption",
+          "key": "caption",
+          "audioId": "n0065"
+        },
+        {
+          "start": 249,
+          "end": 254,
+          "surface": "reads",
+          "key": "reads",
+          "audioId": "n0066"
+        },
+        {
+          "start": 257,
+          "end": 262,
+          "surface": "Tools",
+          "key": "tools",
+          "audioId": "n0143"
+        },
+        {
+          "start": 263,
+          "end": 269,
+          "surface": "cannot",
+          "key": "cannot",
+          "audioId": "n0144"
+        },
+        {
+          "start": 270,
+          "end": 277,
+          "surface": "replace",
+          "key": "replace",
+          "audioId": "n0145"
+        },
+        {
+          "start": 278,
+          "end": 286,
+          "surface": "thinking",
+          "key": "thinking",
+          "audioId": "n0146"
+        }
+      ],
+      "audioId": "n0148"
+    },
+    {
+      "id": "cartoon-2-b012",
+      "text": "acquiring new knowledge and skills",
+      "cn": "获得新知识与技能",
+      "label": "A",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "acquiring",
+          "key": "acquiring",
+          "audioId": "n0068"
+        },
+        {
+          "start": 10,
+          "end": 13,
+          "surface": "new",
+          "key": "new",
+          "audioId": "n0149"
+        },
+        {
+          "start": 14,
+          "end": 23,
+          "surface": "knowledge",
+          "key": "knowledge",
+          "audioId": "n0028"
+        },
+        {
+          "start": 24,
+          "end": 27,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 28,
+          "end": 34,
+          "surface": "skills",
+          "key": "skills",
+          "audioId": "n0073"
+        }
+      ],
+      "audioId": "n0150"
+    },
+    {
+      "id": "cartoon-2-b013",
+      "text": "improving critical thinking skills",
+      "cn": "提升批判性思维能力",
+      "label": "B",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "improving",
+          "key": "improving",
+          "audioId": "n0072"
+        },
+        {
+          "start": 10,
+          "end": 18,
+          "surface": "critical",
+          "key": "critical",
+          "audioId": "n0151"
+        },
+        {
+          "start": 19,
+          "end": 27,
+          "surface": "thinking",
+          "key": "thinking",
+          "audioId": "n0146"
+        },
+        {
+          "start": 28,
+          "end": 34,
+          "surface": "skills",
+          "key": "skills",
+          "audioId": "n0073"
+        }
+      ],
+      "audioId": "n0152"
+    },
+    {
+      "id": "cartoon-2-b014",
+      "text": "improving study efficiency",
+      "cn": "提高学习效率",
+      "label": "C",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "improving",
+          "key": "improving",
+          "audioId": "n0072"
+        },
+        {
+          "start": 10,
+          "end": 15,
+          "surface": "study",
+          "key": "study",
+          "audioId": "n0153"
+        },
+        {
+          "start": 16,
+          "end": 26,
+          "surface": "efficiency",
+          "key": "efficiency",
+          "audioId": "n0154"
+        }
+      ],
+      "audioId": "n0155"
+    },
+    {
+      "id": "cartoon-2-b015",
+      "text": "responsible AI use",
+      "cn": "负责任地使用人工智能",
+      "label": "1",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 11,
+          "surface": "responsible",
+          "key": "responsible",
+          "audioId": "n0119"
+        },
+        {
+          "start": 12,
+          "end": 14,
+          "surface": "AI",
+          "key": "ai",
+          "audioId": "n0120"
+        },
+        {
+          "start": 15,
+          "end": 18,
+          "surface": "use",
+          "key": "use",
+          "audioId": "n0121"
+        }
+      ],
+      "audioId": "n0122"
+    },
+    {
+      "id": "cartoon-2-b016",
+      "text": "using AI with independent judgment",
+      "cn": "带着独立判断使用人工智能",
+      "label": "2",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "using",
+          "key": "using",
+          "audioId": "n0083"
+        },
+        {
+          "start": 6,
+          "end": 8,
+          "surface": "AI",
+          "key": "ai",
+          "audioId": "n0120"
+        },
+        {
+          "start": 9,
+          "end": 13,
+          "surface": "with",
+          "key": "with",
+          "audioId": "n0089"
+        },
+        {
+          "start": 14,
+          "end": 25,
+          "surface": "independent",
+          "key": "independent",
+          "audioId": "n0156"
+        },
+        {
+          "start": 26,
+          "end": 34,
+          "surface": "judgment",
+          "key": "judgment",
+          "audioId": "n0157"
+        }
+      ],
+      "audioId": "n0158"
+    },
+    {
+      "id": "cartoon-2-b017",
+      "text": "checking AI answers and thinking independently",
+      "cn": "核查人工智能的答案并独立思考",
+      "label": "3",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "checking",
+          "key": "checking",
+          "audioId": "n0135"
+        },
+        {
+          "start": 9,
+          "end": 11,
+          "surface": "AI",
+          "key": "ai",
+          "audioId": "n0120"
+        },
+        {
+          "start": 12,
+          "end": 19,
+          "surface": "answers",
+          "key": "answers",
+          "audioId": "n0159"
+        },
+        {
+          "start": 20,
+          "end": 23,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 24,
+          "end": 32,
+          "surface": "thinking",
+          "key": "thinking",
+          "audioId": "n0146"
+        },
+        {
+          "start": 33,
+          "end": 46,
+          "surface": "independently",
+          "key": "independently",
+          "audioId": "n0160"
+        }
+      ],
+      "audioId": "n0161"
+    },
+    {
+      "id": "cartoon-2-b018",
+      "text": "using AI to assist learning without replacing independent thought",
+      "cn": "让人工智能辅助学习而不代替独立思考",
+      "label": "4",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "using",
+          "key": "using",
+          "audioId": "n0083"
+        },
+        {
+          "start": 6,
+          "end": 8,
+          "surface": "AI",
+          "key": "ai",
+          "audioId": "n0120"
+        },
+        {
+          "start": 9,
+          "end": 11,
+          "surface": "to",
+          "key": "to",
+          "audioId": "n0084"
+        },
+        {
+          "start": 12,
+          "end": 18,
+          "surface": "assist",
+          "key": "assist",
+          "audioId": "n0162"
+        },
+        {
+          "start": 19,
+          "end": 27,
+          "surface": "learning",
+          "key": "learning",
+          "audioId": "n0056"
+        },
+        {
+          "start": 28,
+          "end": 35,
+          "surface": "without",
+          "key": "without",
+          "audioId": "n0163"
+        },
+        {
+          "start": 36,
+          "end": 45,
+          "surface": "replacing",
+          "key": "replacing",
+          "audioId": "n0164"
+        },
+        {
+          "start": 46,
+          "end": 57,
+          "surface": "independent",
+          "key": "independent",
+          "audioId": "n0156"
+        },
+        {
+          "start": 58,
+          "end": 65,
+          "surface": "thought",
+          "key": "thought",
+          "audioId": "n0165"
+        }
+      ],
+      "audioId": "n0166"
+    },
+    {
+      "id": "cartoon-2-b019",
+      "text": "A growing body of research suggests that people who place greater emphasis on responsible AI use often perform better than others in terms of personal growth, career development and quality of life.",
+      "cn": "",
+      "label": "基础版",
+      "mode": "sentence",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "surface": "A",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 2,
+          "end": 9,
+          "surface": "growing",
+          "key": "growing",
+          "audioId": "n0092"
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "body",
+          "key": "body",
+          "audioId": "n0093"
+        },
+        {
+          "start": 15,
+          "end": 17,
+          "surface": "of",
+          "key": "of",
+          "audioId": "n0004"
+        },
+        {
+          "start": 18,
+          "end": 26,
+          "surface": "research",
+          "key": "research",
+          "audioId": "n0094"
+        },
+        {
+          "start": 27,
+          "end": 35,
+          "surface": "suggests",
+          "key": "suggests",
+          "audioId": "n0095"
+        },
+        {
+          "start": 36,
+          "end": 40,
+          "surface": "that",
+          "key": "that",
+          "audioId": "n0096"
+        },
+        {
+          "start": 41,
+          "end": 47,
+          "surface": "people",
+          "key": "people",
+          "audioId": "n0097"
+        },
+        {
+          "start": 48,
+          "end": 51,
+          "surface": "who",
+          "key": "who",
+          "audioId": "n0098"
+        },
+        {
+          "start": 52,
+          "end": 57,
+          "surface": "place",
+          "key": "place",
+          "audioId": "n0099"
+        },
+        {
+          "start": 58,
+          "end": 65,
+          "surface": "greater",
+          "key": "greater",
+          "audioId": "n0100"
+        },
+        {
+          "start": 66,
+          "end": 74,
+          "surface": "emphasis",
+          "key": "emphasis",
+          "audioId": "n0101"
+        },
+        {
+          "start": 75,
+          "end": 77,
+          "surface": "on",
+          "key": "on",
+          "audioId": "n0007"
+        },
+        {
+          "start": 78,
+          "end": 89,
+          "surface": "responsible",
+          "key": "responsible",
+          "audioId": "n0119"
+        },
+        {
+          "start": 90,
+          "end": 92,
+          "surface": "AI",
+          "key": "ai",
+          "audioId": "n0120"
+        },
+        {
+          "start": 93,
+          "end": 96,
+          "surface": "use",
+          "key": "use",
+          "audioId": "n0121"
+        },
+        {
+          "start": 97,
+          "end": 102,
+          "surface": "often",
+          "key": "often",
+          "audioId": "n0102"
+        },
+        {
+          "start": 103,
+          "end": 110,
+          "surface": "perform",
+          "key": "perform",
+          "audioId": "n0103"
+        },
+        {
+          "start": 111,
+          "end": 117,
+          "surface": "better",
+          "key": "better",
+          "audioId": "n0104"
+        },
+        {
+          "start": 118,
+          "end": 122,
+          "surface": "than",
+          "key": "than",
+          "audioId": "n0105"
+        },
+        {
+          "start": 123,
+          "end": 129,
+          "surface": "others",
+          "key": "others",
+          "audioId": "n0106"
+        },
+        {
+          "start": 130,
+          "end": 132,
+          "surface": "in",
+          "key": "in",
+          "audioId": "n0011"
+        },
+        {
+          "start": 133,
+          "end": 138,
+          "surface": "terms",
+          "key": "terms",
+          "audioId": "n0107"
+        },
+        {
+          "start": 139,
+          "end": 141,
+          "surface": "of",
+          "key": "of",
+          "audioId": "n0004"
+        },
+        {
+          "start": 142,
+          "end": 150,
+          "surface": "personal",
+          "key": "personal",
+          "audioId": "n0108"
+        },
+        {
+          "start": 151,
+          "end": 157,
+          "surface": "growth",
+          "key": "growth",
+          "audioId": "n0109"
+        },
+        {
+          "start": 159,
+          "end": 165,
+          "surface": "career",
+          "key": "career",
+          "audioId": "n0075"
+        },
+        {
+          "start": 166,
+          "end": 177,
+          "surface": "development",
+          "key": "development",
+          "audioId": "n0110"
+        },
+        {
+          "start": 178,
+          "end": 181,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 182,
+          "end": 189,
+          "surface": "quality",
+          "key": "quality",
+          "audioId": "n0111"
+        },
+        {
+          "start": 190,
+          "end": 192,
+          "surface": "of",
+          "key": "of",
+          "audioId": "n0004"
+        },
+        {
+          "start": 193,
+          "end": 197,
+          "surface": "life",
+          "key": "life",
+          "audioId": "n0112"
+        }
+      ],
+      "audioId": "n0167"
+    },
+    {
+      "id": "cartoon-2-b020",
+      "text": "A growing body of research suggests that people who place greater emphasis on checking AI answers and thinking independently often perform better than others in terms of information evaluation, independent thinking and learning efficiency.",
+      "cn": "",
+      "label": "高阶版",
+      "mode": "sentence",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "surface": "A",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 2,
+          "end": 9,
+          "surface": "growing",
+          "key": "growing",
+          "audioId": "n0092"
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "body",
+          "key": "body",
+          "audioId": "n0093"
+        },
+        {
+          "start": 15,
+          "end": 17,
+          "surface": "of",
+          "key": "of",
+          "audioId": "n0004"
+        },
+        {
+          "start": 18,
+          "end": 26,
+          "surface": "research",
+          "key": "research",
+          "audioId": "n0094"
+        },
+        {
+          "start": 27,
+          "end": 35,
+          "surface": "suggests",
+          "key": "suggests",
+          "audioId": "n0095"
+        },
+        {
+          "start": 36,
+          "end": 40,
+          "surface": "that",
+          "key": "that",
+          "audioId": "n0096"
+        },
+        {
+          "start": 41,
+          "end": 47,
+          "surface": "people",
+          "key": "people",
+          "audioId": "n0097"
+        },
+        {
+          "start": 48,
+          "end": 51,
+          "surface": "who",
+          "key": "who",
+          "audioId": "n0098"
+        },
+        {
+          "start": 52,
+          "end": 57,
+          "surface": "place",
+          "key": "place",
+          "audioId": "n0099"
+        },
+        {
+          "start": 58,
+          "end": 65,
+          "surface": "greater",
+          "key": "greater",
+          "audioId": "n0100"
+        },
+        {
+          "start": 66,
+          "end": 74,
+          "surface": "emphasis",
+          "key": "emphasis",
+          "audioId": "n0101"
+        },
+        {
+          "start": 75,
+          "end": 77,
+          "surface": "on",
+          "key": "on",
+          "audioId": "n0007"
+        },
+        {
+          "start": 78,
+          "end": 86,
+          "surface": "checking",
+          "key": "checking",
+          "audioId": "n0135"
+        },
+        {
+          "start": 87,
+          "end": 89,
+          "surface": "AI",
+          "key": "ai",
+          "audioId": "n0120"
+        },
+        {
+          "start": 90,
+          "end": 97,
+          "surface": "answers",
+          "key": "answers",
+          "audioId": "n0159"
+        },
+        {
+          "start": 98,
+          "end": 101,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 102,
+          "end": 110,
+          "surface": "thinking",
+          "key": "thinking",
+          "audioId": "n0146"
+        },
+        {
+          "start": 111,
+          "end": 124,
+          "surface": "independently",
+          "key": "independently",
+          "audioId": "n0160"
+        },
+        {
+          "start": 125,
+          "end": 130,
+          "surface": "often",
+          "key": "often",
+          "audioId": "n0102"
+        },
+        {
+          "start": 131,
+          "end": 138,
+          "surface": "perform",
+          "key": "perform",
+          "audioId": "n0103"
+        },
+        {
+          "start": 139,
+          "end": 145,
+          "surface": "better",
+          "key": "better",
+          "audioId": "n0104"
+        },
+        {
+          "start": 146,
+          "end": 150,
+          "surface": "than",
+          "key": "than",
+          "audioId": "n0105"
+        },
+        {
+          "start": 151,
+          "end": 157,
+          "surface": "others",
+          "key": "others",
+          "audioId": "n0106"
+        },
+        {
+          "start": 158,
+          "end": 160,
+          "surface": "in",
+          "key": "in",
+          "audioId": "n0011"
+        },
+        {
+          "start": 161,
+          "end": 166,
+          "surface": "terms",
+          "key": "terms",
+          "audioId": "n0107"
+        },
+        {
+          "start": 167,
+          "end": 169,
+          "surface": "of",
+          "key": "of",
+          "audioId": "n0004"
+        },
+        {
+          "start": 170,
+          "end": 181,
+          "surface": "information",
+          "key": "information",
+          "audioId": "n0168"
+        },
+        {
+          "start": 182,
+          "end": 192,
+          "surface": "evaluation",
+          "key": "evaluation",
+          "audioId": "n0169"
+        },
+        {
+          "start": 194,
+          "end": 205,
+          "surface": "independent",
+          "key": "independent",
+          "audioId": "n0156"
+        },
+        {
+          "start": 206,
+          "end": 214,
+          "surface": "thinking",
+          "key": "thinking",
+          "audioId": "n0146"
+        },
+        {
+          "start": 215,
+          "end": 218,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 219,
+          "end": 227,
+          "surface": "learning",
+          "key": "learning",
+          "audioId": "n0056"
+        },
+        {
+          "start": 228,
+          "end": 238,
+          "surface": "efficiency",
+          "key": "efficiency",
+          "audioId": "n0154"
+        }
+      ],
+      "audioId": "n0170"
+    }
+  ],
+  "image": "/baoge/reading-review/writing-templates/topic-predictions/new-assets/cartoon-2.png"
+}

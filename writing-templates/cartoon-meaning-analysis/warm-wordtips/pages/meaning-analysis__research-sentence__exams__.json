@@ -1,0 +1,3574 @@
+{
+  "version": "20260911-cartoon-warm1",
+  "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/research-sentence/exams/",
+  "sources": [],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "A growing body of research suggests that individuals who are willing to draw wisdom from traditional culture tend to achieve better outcomes in terms of self-management, adaptability and long-term personal growth.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 9,
+          "surface": "growing",
+          "lemma": "grow",
+          "id": "w0-2",
+          "detail": {
+            "ipa": "/ɡroʊɪŋ/",
+            "pos": "adj.",
+            "common": "不断增加的；增长中的",
+            "context": "越来越多的；用来修饰研究的数量。本处“a growing body of research”表示“越来越多的研究”。",
+            "form": "grow 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "body",
+          "lemma": "body",
+          "id": "w0-10",
+          "detail": {
+            "ipa": "/ˈbɑːdi/",
+            "pos": "n.",
+            "common": "身体；主体；一批；一系列",
+            "context": "一批、一系列；a body of research 指一系列研究，不是身体。本处“a growing body of research”表示“越来越多的研究”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 18,
+          "end": 26,
+          "surface": "research",
+          "lemma": "research",
+          "id": "w0-18",
+          "detail": {
+            "ipa": "/ˈriːsɜːrtʃ/",
+            "pos": "n.",
+            "common": "研究；调查",
+            "context": "研究；作为依据支持后面的分析结论。本处“a growing body of research”表示“越来越多的研究”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 27,
+          "end": 35,
+          "surface": "suggests",
+          "lemma": "suggest",
+          "id": "w0-27",
+          "detail": {
+            "ipa": "/səˈdʒests/",
+            "pos": "v.",
+            "common": "建议；提议；表明",
+            "context": "表明；研究结果支持后面的判断，并非提出建议。本处“suggests that”表示“表明……”。",
+            "form": "suggest 的第三人称单数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 41,
+          "end": 52,
+          "surface": "individuals",
+          "lemma": "individual",
+          "id": "w0-41",
+          "detail": {
+            "ipa": "/ˌɪndɪˈvɪdʒuəlz/",
+            "pos": "n.",
+            "common": "个人；个体",
+            "context": "个人；指研究所讨论的人。本处“individuals who”表示“……的个人”。",
+            "form": "individual 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 61,
+          "end": 68,
+          "surface": "willing",
+          "lemma": "willing",
+          "id": "w0-61",
+          "detail": {
+            "ipa": "/ˈwɪlɪŋ/",
+            "pos": "adj.",
+            "common": "愿意的；乐意的；自愿的",
+            "context": "愿意的；be willing to 表示愿意主动去做。本处“are willing to”表示“愿意”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 72,
+          "end": 76,
+          "surface": "draw",
+          "lemma": "draw",
+          "id": "w0-72",
+          "detail": {
+            "ipa": "/drɔː/",
+            "pos": "v.",
+            "common": "画；吸引；引起；汲取",
+            "context": "汲取；draw wisdom from 表示从传统文化中汲取智慧。本处“draw wisdom from traditional culture”表示“从传统文化中汲取智慧”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 77,
+          "end": 83,
+          "surface": "wisdom",
+          "lemma": "wisdom",
+          "id": "w0-77",
+          "detail": {
+            "ipa": "/ˈwɪzdəm/",
+            "pos": "n.",
+            "common": "智慧；学识",
+            "context": "智慧；从传统文化中吸收可供现实生活借鉴的认识。本处“draw wisdom from traditional culture”表示“从传统文化中汲取智慧”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 89,
+          "end": 100,
+          "surface": "traditional",
+          "lemma": "traditional",
+          "id": "w0-89",
+          "detail": {
+            "ipa": "/trəˈdɪʃənəl/",
+            "pos": "adj.",
+            "common": "传统的",
+            "context": "传统的。本处“draw wisdom from traditional culture”表示“从传统文化中汲取智慧”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 101,
+          "end": 108,
+          "surface": "culture",
+          "lemma": "culture",
+          "id": "w0-101",
+          "detail": {
+            "ipa": "/ˈkʌltʃər/",
+            "pos": "n.",
+            "common": "文化；文明；习俗",
+            "context": "文化；这里讨论文化的传承、保护、交流或吸收。本处“draw wisdom from traditional culture”表示“从传统文化中汲取智慧”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 109,
+          "end": 113,
+          "surface": "tend",
+          "lemma": "tend",
+          "id": "w0-109",
+          "detail": {
+            "ipa": "/tend/",
+            "pos": "v.",
+            "common": "往往；倾向于；照料",
+            "context": "往往、倾向于；研究概括的一般趋势，不是绝对保证。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 117,
+          "end": 124,
+          "surface": "achieve",
+          "lemma": "achieve",
+          "id": "w0-117",
+          "detail": {
+            "ipa": "/əˈtʃiːv/",
+            "pos": "v.",
+            "common": "实现；取得；达到",
+            "context": "实现。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 125,
+          "end": 131,
+          "surface": "better",
+          "lemma": "better",
+          "id": "w0-125",
+          "detail": {
+            "ipa": "/ˈbetər/",
+            "pos": "adj./adv.",
+            "common": "更好的；更合适的；更好地",
+            "context": "更好的。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 132,
+          "end": 140,
+          "surface": "outcomes",
+          "lemma": "outcome",
+          "id": "w0-132",
+          "detail": {
+            "ipa": "/ˈaʊtkʌmz/",
+            "pos": "n.",
+            "common": "结果；成果",
+            "context": "结果、成效；这里指研究观察到的发展结果。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。",
+            "form": "outcome 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 144,
+          "end": 149,
+          "surface": "terms",
+          "lemma": "term",
+          "id": "w0-144",
+          "detail": {
+            "ipa": "/tɜːrmz/",
+            "pos": "n.",
+            "common": "术语；期限；学期；条件",
+            "context": "方面；in terms of 用于列出衡量结果的维度。本处“in terms of”表示“在……方面”。",
+            "form": "term 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 153,
+          "end": 168,
+          "surface": "self-management",
+          "lemma": "self-management",
+          "id": "w0-153",
+          "detail": {
+            "ipa": "/ˌself ˈmænɪdʒmənt/",
+            "pos": "n.",
+            "common": "自我管理",
+            "context": "自我管理。本处“self-management”表示“自我管理”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 170,
+          "end": 182,
+          "surface": "adaptability",
+          "lemma": "adaptability",
+          "id": "w0-170",
+          "detail": {
+            "ipa": "/əˌdæptəˈbɪləti/",
+            "pos": "n.",
+            "common": "适应能力；适应性",
+            "context": "适应能力；这里是研究所考察的个人发展结果之一。本处“adaptability”表示“适应能力”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 187,
+          "end": 196,
+          "surface": "long-term",
+          "lemma": "long-term",
+          "id": "w0-187",
+          "detail": {
+            "ipa": "/ˌlɔːŋˈtɜːrm/",
+            "pos": "adj.",
+            "common": "长期的；长远的",
+            "context": "长期的；强调持续发展或长远影响。本处“long-term personal growth”表示“长期个人成长”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 197,
+          "end": 205,
+          "surface": "personal",
+          "lemma": "personal",
+          "id": "w0-197",
+          "detail": {
+            "ipa": "/ˈpɜːrsənəl/",
+            "pos": "adj.",
+            "common": "个人的；私人的；亲自的",
+            "context": "个人的。本处“long-term personal growth”表示“长期个人成长”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 206,
+          "end": 212,
+          "surface": "growth",
+          "lemma": "growth",
+          "id": "w0-206",
+          "detail": {
+            "ipa": "/ɡroʊθ/",
+            "pos": "n.",
+            "common": "增长；成长；发展",
+            "context": "成长；在此主要指个人能力与素质的长期提升。本处“long-term personal growth”表示“长期个人成长”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "A growing body of research suggests that societies that place greater emphasis on preserving and promoting traditional culture tend to achieve better outcomes in terms of social trust, social cohesion and collective well-being.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 9,
+          "surface": "growing",
+          "lemma": "grow",
+          "id": "w1-2",
+          "detail": {
+            "ipa": "/ɡroʊɪŋ/",
+            "pos": "adj.",
+            "common": "不断增加的；增长中的",
+            "context": "越来越多的；用来修饰研究的数量。本处“a growing body of research”表示“越来越多的研究”。",
+            "form": "grow 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "body",
+          "lemma": "body",
+          "id": "w1-10",
+          "detail": {
+            "ipa": "/ˈbɑːdi/",
+            "pos": "n.",
+            "common": "身体；主体；一批；一系列",
+            "context": "一批、一系列；a body of research 指一系列研究，不是身体。本处“a growing body of research”表示“越来越多的研究”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 18,
+          "end": 26,
+          "surface": "research",
+          "lemma": "research",
+          "id": "w1-18",
+          "detail": {
+            "ipa": "/ˈriːsɜːrtʃ/",
+            "pos": "n.",
+            "common": "研究；调查",
+            "context": "研究；作为依据支持后面的分析结论。本处“a growing body of research”表示“越来越多的研究”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 27,
+          "end": 35,
+          "surface": "suggests",
+          "lemma": "suggest",
+          "id": "w1-27",
+          "detail": {
+            "ipa": "/səˈdʒests/",
+            "pos": "v.",
+            "common": "建议；提议；表明",
+            "context": "表明；研究结果支持后面的判断，并非提出建议。本处“suggests that”表示“表明……”。",
+            "form": "suggest 的第三人称单数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 41,
+          "end": 50,
+          "surface": "societies",
+          "lemma": "society",
+          "id": "w1-41",
+          "detail": {
+            "ipa": "/səˈsaɪətiz/",
+            "pos": "n.",
+            "common": "社会；团体；协会",
+            "context": "社会。本处“societies that”表示“……的社会”。",
+            "form": "society 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 56,
+          "end": 61,
+          "surface": "place",
+          "lemma": "place",
+          "id": "w1-56",
+          "detail": {
+            "ipa": "/pleɪs/",
+            "pos": "v.",
+            "common": "放置；给予；地方",
+            "context": "给予；place emphasis on 相当于“重视”，不是地点。本处“place greater emphasis on”表示“更加重视”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 62,
+          "end": 69,
+          "surface": "greater",
+          "lemma": "great",
+          "id": "w1-62",
+          "detail": {
+            "ipa": "/ˈɡreɪtər/",
+            "pos": "adj.",
+            "common": "更大的；大的；程度高的；重要的；出色的",
+            "context": "更大的、更强的；修饰重视程度或动力。本处“place greater emphasis on”表示“更加重视”。",
+            "form": "great 的比较级"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 70,
+          "end": 78,
+          "surface": "emphasis",
+          "lemma": "emphasis",
+          "id": "w1-70",
+          "detail": {
+            "ipa": "/ˈemfəsɪs/",
+            "pos": "n.",
+            "common": "重视；强调；重点",
+            "context": "重视、强调；place emphasis on 表示重视某事。本处“place greater emphasis on”表示“更加重视”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 82,
+          "end": 92,
+          "surface": "preserving",
+          "lemma": "preserve",
+          "id": "w1-82",
+          "detail": {
+            "ipa": "/prɪˈzɜːvɪŋ/",
+            "pos": "v.",
+            "common": "保护；保存；传承",
+            "context": "保护、保存、传承；使传统文化不致流失。本处“preserving and promoting traditional culture”表示“传承和弘扬传统文化”。",
+            "form": "preserve 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 97,
+          "end": 106,
+          "surface": "promoting",
+          "lemma": "promote",
+          "id": "w1-97",
+          "detail": {
+            "ipa": "/prəˈməʊtɪŋ/",
+            "pos": "v.",
+            "common": "促进；推动；推广",
+            "context": "弘扬、推动；这里指推动传统文化传承或文化交流。本处“preserving and promoting traditional culture”表示“传承和弘扬传统文化”。",
+            "form": "promote 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 107,
+          "end": 118,
+          "surface": "traditional",
+          "lemma": "traditional",
+          "id": "w1-107",
+          "detail": {
+            "ipa": "/trəˈdɪʃənəl/",
+            "pos": "adj.",
+            "common": "传统的",
+            "context": "传统的。本处“preserving and promoting traditional culture”表示“传承和弘扬传统文化”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 119,
+          "end": 126,
+          "surface": "culture",
+          "lemma": "culture",
+          "id": "w1-119",
+          "detail": {
+            "ipa": "/ˈkʌltʃər/",
+            "pos": "n.",
+            "common": "文化；文明；习俗",
+            "context": "文化；这里讨论文化的传承、保护、交流或吸收。本处“preserving and promoting traditional culture”表示“传承和弘扬传统文化”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 127,
+          "end": 131,
+          "surface": "tend",
+          "lemma": "tend",
+          "id": "w1-127",
+          "detail": {
+            "ipa": "/tend/",
+            "pos": "v.",
+            "common": "往往；倾向于；照料",
+            "context": "往往、倾向于；研究概括的一般趋势，不是绝对保证。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 135,
+          "end": 142,
+          "surface": "achieve",
+          "lemma": "achieve",
+          "id": "w1-135",
+          "detail": {
+            "ipa": "/əˈtʃiːv/",
+            "pos": "v.",
+            "common": "实现；取得；达到",
+            "context": "实现。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 143,
+          "end": 149,
+          "surface": "better",
+          "lemma": "better",
+          "id": "w1-143",
+          "detail": {
+            "ipa": "/ˈbetər/",
+            "pos": "adj./adv.",
+            "common": "更好的；更合适的；更好地",
+            "context": "更好的。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 150,
+          "end": 158,
+          "surface": "outcomes",
+          "lemma": "outcome",
+          "id": "w1-150",
+          "detail": {
+            "ipa": "/ˈaʊtkʌmz/",
+            "pos": "n.",
+            "common": "结果；成果",
+            "context": "结果、成效；这里指研究观察到的发展结果。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。",
+            "form": "outcome 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 162,
+          "end": 167,
+          "surface": "terms",
+          "lemma": "term",
+          "id": "w1-162",
+          "detail": {
+            "ipa": "/tɜːrmz/",
+            "pos": "n.",
+            "common": "术语；期限；学期；条件",
+            "context": "方面；in terms of 用于列出衡量结果的维度。本处“in terms of”表示“在……方面”。",
+            "form": "term 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 171,
+          "end": 177,
+          "surface": "social",
+          "lemma": "social",
+          "id": "w1-171",
+          "detail": {
+            "ipa": "/ˈsoʊʃəl/",
+            "pos": "adj.",
+            "common": "社会的；社交的；群体的",
+            "context": "社会的。本处“social trust”表示“社会信任”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 178,
+          "end": 183,
+          "surface": "trust",
+          "lemma": "trust",
+          "id": "w1-178",
+          "detail": {
+            "ipa": "/trʌst/",
+            "pos": "n.",
+            "common": "信任；信赖",
+            "context": "信任；指社会成员或人际交往中相互信赖。本处“social trust”表示“社会信任”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 185,
+          "end": 191,
+          "surface": "social",
+          "lemma": "social",
+          "id": "w1-185",
+          "detail": {
+            "ipa": "/ˈsoʊʃəl/",
+            "pos": "adj.",
+            "common": "社会的；社交的；群体的",
+            "context": "社会的。本处“social cohesion”表示“社会凝聚力”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 192,
+          "end": 200,
+          "surface": "cohesion",
+          "lemma": "cohesion",
+          "id": "w1-192",
+          "detail": {
+            "ipa": "/koʊˈhiːʒən/",
+            "pos": "n.",
+            "common": "凝聚力；结合",
+            "context": "凝聚力；指社会或民族成员团结一致的程度。本处“social cohesion”表示“社会凝聚力”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 205,
+          "end": 215,
+          "surface": "collective",
+          "lemma": "collective",
+          "id": "w1-205",
+          "detail": {
+            "ipa": "/kəˈlektɪv/",
+            "pos": "adj.",
+            "common": "集体的；共同的",
+            "context": "集体的、共同的；限定 well-being，强调大家共同的福祉。本处“collective well-being”表示“集体福祉”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 216,
+          "end": 226,
+          "surface": "well-being",
+          "lemma": "well-being",
+          "id": "w1-216",
+          "detail": {
+            "ipa": "/ˌwelˈbiːɪŋ/",
+            "pos": "n.",
+            "common": "身心健康；幸福；安康",
+            "context": "福祉、身心健康；结合话题指个人、家庭或社会的良好状态。本处“collective well-being”表示“集体福祉”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "A growing body of research suggests that individuals who are willing to learn beyond their own field tend to achieve better outcomes in terms of self-management, adaptability and long-term personal growth.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 9,
+          "surface": "growing",
+          "lemma": "grow",
+          "id": "w2-2",
+          "detail": {
+            "ipa": "/ɡroʊɪŋ/",
+            "pos": "adj.",
+            "common": "不断增加的；增长中的",
+            "context": "越来越多的；用来修饰研究的数量。本处“a growing body of research”表示“越来越多的研究”。",
+            "form": "grow 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "body",
+          "lemma": "body",
+          "id": "w2-10",
+          "detail": {
+            "ipa": "/ˈbɑːdi/",
+            "pos": "n.",
+            "common": "身体；主体；一批；一系列",
+            "context": "一批、一系列；a body of research 指一系列研究，不是身体。本处“a growing body of research”表示“越来越多的研究”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 18,
+          "end": 26,
+          "surface": "research",
+          "lemma": "research",
+          "id": "w2-18",
+          "detail": {
+            "ipa": "/ˈriːsɜːrtʃ/",
+            "pos": "n.",
+            "common": "研究；调查",
+            "context": "研究；作为依据支持后面的分析结论。本处“a growing body of research”表示“越来越多的研究”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 27,
+          "end": 35,
+          "surface": "suggests",
+          "lemma": "suggest",
+          "id": "w2-27",
+          "detail": {
+            "ipa": "/səˈdʒests/",
+            "pos": "v.",
+            "common": "建议；提议；表明",
+            "context": "表明；研究结果支持后面的判断，并非提出建议。本处“suggests that”表示“表明……”。",
+            "form": "suggest 的第三人称单数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 41,
+          "end": 52,
+          "surface": "individuals",
+          "lemma": "individual",
+          "id": "w2-41",
+          "detail": {
+            "ipa": "/ˌɪndɪˈvɪdʒuəlz/",
+            "pos": "n.",
+            "common": "个人；个体",
+            "context": "个人；指研究所讨论的人。本处“individuals who”表示“……的个人”。",
+            "form": "individual 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 61,
+          "end": 68,
+          "surface": "willing",
+          "lemma": "willing",
+          "id": "w2-61",
+          "detail": {
+            "ipa": "/ˈwɪlɪŋ/",
+            "pos": "adj.",
+            "common": "愿意的；乐意的；自愿的",
+            "context": "愿意的；be willing to 表示愿意主动去做。本处“are willing to”表示“愿意”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 72,
+          "end": 77,
+          "surface": "learn",
+          "lemma": "learn",
+          "id": "w2-72",
+          "detail": {
+            "ipa": "/lɜːrn/",
+            "pos": "v.",
+            "common": "学习；学会；得知",
+            "context": "学习、吸收；根据对象指学习知识或借鉴文化智慧。这里用于“to learn beyond their”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 78,
+          "end": 84,
+          "surface": "beyond",
+          "lemma": "beyond",
+          "id": "w2-78",
+          "detail": {
+            "ipa": "/bɪˈjɑːnd/",
+            "pos": "prep.",
+            "common": "超出；在……之外；除了……以外",
+            "context": "超出。这里用于“learn beyond their own”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 95,
+          "end": 100,
+          "surface": "field",
+          "lemma": "field",
+          "id": "w2-95",
+          "detail": {
+            "ipa": "/fiːld/",
+            "pos": "n.",
+            "common": "领域；专业；田野",
+            "context": "领域、专业；这里不是田地，而是知识或学习领域。这里用于“own field tend to”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 101,
+          "end": 105,
+          "surface": "tend",
+          "lemma": "tend",
+          "id": "w2-101",
+          "detail": {
+            "ipa": "/tend/",
+            "pos": "v.",
+            "common": "往往；倾向于；照料",
+            "context": "往往、倾向于；研究概括的一般趋势，不是绝对保证。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 109,
+          "end": 116,
+          "surface": "achieve",
+          "lemma": "achieve",
+          "id": "w2-109",
+          "detail": {
+            "ipa": "/əˈtʃiːv/",
+            "pos": "v.",
+            "common": "实现；取得；达到",
+            "context": "实现。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 117,
+          "end": 123,
+          "surface": "better",
+          "lemma": "better",
+          "id": "w2-117",
+          "detail": {
+            "ipa": "/ˈbetər/",
+            "pos": "adj./adv.",
+            "common": "更好的；更合适的；更好地",
+            "context": "更好的。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 124,
+          "end": 132,
+          "surface": "outcomes",
+          "lemma": "outcome",
+          "id": "w2-124",
+          "detail": {
+            "ipa": "/ˈaʊtkʌmz/",
+            "pos": "n.",
+            "common": "结果；成果",
+            "context": "结果、成效；这里指研究观察到的发展结果。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。",
+            "form": "outcome 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 136,
+          "end": 141,
+          "surface": "terms",
+          "lemma": "term",
+          "id": "w2-136",
+          "detail": {
+            "ipa": "/tɜːrmz/",
+            "pos": "n.",
+            "common": "术语；期限；学期；条件",
+            "context": "方面；in terms of 用于列出衡量结果的维度。本处“in terms of”表示“在……方面”。",
+            "form": "term 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 145,
+          "end": 160,
+          "surface": "self-management",
+          "lemma": "self-management",
+          "id": "w2-145",
+          "detail": {
+            "ipa": "/ˌself ˈmænɪdʒmənt/",
+            "pos": "n.",
+            "common": "自我管理",
+            "context": "自我管理。本处“self-management”表示“自我管理”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 162,
+          "end": 174,
+          "surface": "adaptability",
+          "lemma": "adaptability",
+          "id": "w2-162",
+          "detail": {
+            "ipa": "/əˌdæptəˈbɪləti/",
+            "pos": "n.",
+            "common": "适应能力；适应性",
+            "context": "适应能力；这里是研究所考察的个人发展结果之一。本处“adaptability”表示“适应能力”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 179,
+          "end": 188,
+          "surface": "long-term",
+          "lemma": "long-term",
+          "id": "w2-179",
+          "detail": {
+            "ipa": "/ˌlɔːŋˈtɜːrm/",
+            "pos": "adj.",
+            "common": "长期的；长远的",
+            "context": "长期的；强调持续发展或长远影响。本处“long-term personal growth”表示“长期个人成长”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 189,
+          "end": 197,
+          "surface": "personal",
+          "lemma": "personal",
+          "id": "w2-189",
+          "detail": {
+            "ipa": "/ˈpɜːrsənəl/",
+            "pos": "adj.",
+            "common": "个人的；私人的；亲自的",
+            "context": "个人的。本处“long-term personal growth”表示“长期个人成长”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 198,
+          "end": 204,
+          "surface": "growth",
+          "lemma": "growth",
+          "id": "w2-198",
+          "detail": {
+            "ipa": "/ɡroʊθ/",
+            "pos": "n.",
+            "common": "增长；成长；发展",
+            "context": "成长；在此主要指个人能力与素质的长期提升。本处“long-term personal growth”表示“长期个人成长”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "A growing body of research suggests that individuals who pursue their genuine interests tend to achieve better outcomes in terms of self-management, adaptability and long-term personal growth.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 9,
+          "surface": "growing",
+          "lemma": "grow",
+          "id": "w3-2",
+          "detail": {
+            "ipa": "/ɡroʊɪŋ/",
+            "pos": "adj.",
+            "common": "不断增加的；增长中的",
+            "context": "越来越多的；用来修饰研究的数量。本处“a growing body of research”表示“越来越多的研究”。",
+            "form": "grow 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "body",
+          "lemma": "body",
+          "id": "w3-10",
+          "detail": {
+            "ipa": "/ˈbɑːdi/",
+            "pos": "n.",
+            "common": "身体；主体；一批；一系列",
+            "context": "一批、一系列；a body of research 指一系列研究，不是身体。本处“a growing body of research”表示“越来越多的研究”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 18,
+          "end": 26,
+          "surface": "research",
+          "lemma": "research",
+          "id": "w3-18",
+          "detail": {
+            "ipa": "/ˈriːsɜːrtʃ/",
+            "pos": "n.",
+            "common": "研究；调查",
+            "context": "研究；作为依据支持后面的分析结论。本处“a growing body of research”表示“越来越多的研究”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 27,
+          "end": 35,
+          "surface": "suggests",
+          "lemma": "suggest",
+          "id": "w3-27",
+          "detail": {
+            "ipa": "/səˈdʒests/",
+            "pos": "v.",
+            "common": "建议；提议；表明",
+            "context": "表明；研究结果支持后面的判断，并非提出建议。本处“suggests that”表示“表明……”。",
+            "form": "suggest 的第三人称单数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 41,
+          "end": 52,
+          "surface": "individuals",
+          "lemma": "individual",
+          "id": "w3-41",
+          "detail": {
+            "ipa": "/ˌɪndɪˈvɪdʒuəlz/",
+            "pos": "n.",
+            "common": "个人；个体",
+            "context": "个人；指研究所讨论的人。本处“individuals who”表示“……的个人”。",
+            "form": "individual 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 57,
+          "end": 63,
+          "surface": "pursue",
+          "lemma": "pursue",
+          "id": "w3-57",
+          "detail": {
+            "ipa": "/pərˈsuː/",
+            "pos": "v.",
+            "common": "追求；继续进行；从事",
+            "context": "追求。这里用于“who pursue their genuine”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 70,
+          "end": 77,
+          "surface": "genuine",
+          "lemma": "genuine",
+          "id": "w3-70",
+          "detail": {
+            "ipa": "/ˈdʒenjuɪn/",
+            "pos": "adj.",
+            "common": "真正的；真诚的",
+            "context": "真正的、发自内心的；指自己真正感兴趣的事。这里用于“their genuine interests tend”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 78,
+          "end": 87,
+          "surface": "interests",
+          "lemma": "interest",
+          "id": "w3-78",
+          "detail": {
+            "ipa": "/ˈɪntrəsts/",
+            "pos": "n.",
+            "common": "兴趣；利益；利息",
+            "context": "兴趣；这里指发自内心的爱好，不是利息或利益。这里用于“genuine interests tend to”。",
+            "form": "interest 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 88,
+          "end": 92,
+          "surface": "tend",
+          "lemma": "tend",
+          "id": "w3-88",
+          "detail": {
+            "ipa": "/tend/",
+            "pos": "v.",
+            "common": "往往；倾向于；照料",
+            "context": "往往、倾向于；研究概括的一般趋势，不是绝对保证。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 96,
+          "end": 103,
+          "surface": "achieve",
+          "lemma": "achieve",
+          "id": "w3-96",
+          "detail": {
+            "ipa": "/əˈtʃiːv/",
+            "pos": "v.",
+            "common": "实现；取得；达到",
+            "context": "实现。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 104,
+          "end": 110,
+          "surface": "better",
+          "lemma": "better",
+          "id": "w3-104",
+          "detail": {
+            "ipa": "/ˈbetər/",
+            "pos": "adj./adv.",
+            "common": "更好的；更合适的；更好地",
+            "context": "更好的。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 111,
+          "end": 119,
+          "surface": "outcomes",
+          "lemma": "outcome",
+          "id": "w3-111",
+          "detail": {
+            "ipa": "/ˈaʊtkʌmz/",
+            "pos": "n.",
+            "common": "结果；成果",
+            "context": "结果、成效；这里指研究观察到的发展结果。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。",
+            "form": "outcome 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 123,
+          "end": 128,
+          "surface": "terms",
+          "lemma": "term",
+          "id": "w3-123",
+          "detail": {
+            "ipa": "/tɜːrmz/",
+            "pos": "n.",
+            "common": "术语；期限；学期；条件",
+            "context": "方面；in terms of 用于列出衡量结果的维度。本处“in terms of”表示“在……方面”。",
+            "form": "term 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 132,
+          "end": 147,
+          "surface": "self-management",
+          "lemma": "self-management",
+          "id": "w3-132",
+          "detail": {
+            "ipa": "/ˌself ˈmænɪdʒmənt/",
+            "pos": "n.",
+            "common": "自我管理",
+            "context": "自我管理。本处“self-management”表示“自我管理”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 149,
+          "end": 161,
+          "surface": "adaptability",
+          "lemma": "adaptability",
+          "id": "w3-149",
+          "detail": {
+            "ipa": "/əˌdæptəˈbɪləti/",
+            "pos": "n.",
+            "common": "适应能力；适应性",
+            "context": "适应能力；这里是研究所考察的个人发展结果之一。本处“adaptability”表示“适应能力”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 166,
+          "end": 175,
+          "surface": "long-term",
+          "lemma": "long-term",
+          "id": "w3-166",
+          "detail": {
+            "ipa": "/ˌlɔːŋˈtɜːrm/",
+            "pos": "adj.",
+            "common": "长期的；长远的",
+            "context": "长期的；强调持续发展或长远影响。本处“long-term personal growth”表示“长期个人成长”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 176,
+          "end": 184,
+          "surface": "personal",
+          "lemma": "personal",
+          "id": "w3-176",
+          "detail": {
+            "ipa": "/ˈpɜːrsənəl/",
+            "pos": "adj.",
+            "common": "个人的；私人的；亲自的",
+            "context": "个人的。本处“long-term personal growth”表示“长期个人成长”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 185,
+          "end": 191,
+          "surface": "growth",
+          "lemma": "growth",
+          "id": "w3-185",
+          "detail": {
+            "ipa": "/ɡroʊθ/",
+            "pos": "n.",
+            "common": "增长；成长；发展",
+            "context": "成长；在此主要指个人能力与素质的长期提升。本处“long-term personal growth”表示“长期个人成长”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "A growing body of research suggests that individuals who develop disciplined work habits and take action promptly tend to achieve better outcomes in terms of self-management, adaptability and long-term personal growth.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 9,
+          "surface": "growing",
+          "lemma": "grow",
+          "id": "w4-2",
+          "detail": {
+            "ipa": "/ɡroʊɪŋ/",
+            "pos": "adj.",
+            "common": "不断增加的；增长中的",
+            "context": "越来越多的；用来修饰研究的数量。本处“a growing body of research”表示“越来越多的研究”。",
+            "form": "grow 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "body",
+          "lemma": "body",
+          "id": "w4-10",
+          "detail": {
+            "ipa": "/ˈbɑːdi/",
+            "pos": "n.",
+            "common": "身体；主体；一批；一系列",
+            "context": "一批、一系列；a body of research 指一系列研究，不是身体。本处“a growing body of research”表示“越来越多的研究”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 18,
+          "end": 26,
+          "surface": "research",
+          "lemma": "research",
+          "id": "w4-18",
+          "detail": {
+            "ipa": "/ˈriːsɜːrtʃ/",
+            "pos": "n.",
+            "common": "研究；调查",
+            "context": "研究；作为依据支持后面的分析结论。本处“a growing body of research”表示“越来越多的研究”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 27,
+          "end": 35,
+          "surface": "suggests",
+          "lemma": "suggest",
+          "id": "w4-27",
+          "detail": {
+            "ipa": "/səˈdʒests/",
+            "pos": "v.",
+            "common": "建议；提议；表明",
+            "context": "表明；研究结果支持后面的判断，并非提出建议。本处“suggests that”表示“表明……”。",
+            "form": "suggest 的第三人称单数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 41,
+          "end": 52,
+          "surface": "individuals",
+          "lemma": "individual",
+          "id": "w4-41",
+          "detail": {
+            "ipa": "/ˌɪndɪˈvɪdʒuəlz/",
+            "pos": "n.",
+            "common": "个人；个体",
+            "context": "个人；指研究所讨论的人。本处“individuals who”表示“……的个人”。",
+            "form": "individual 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 57,
+          "end": 64,
+          "surface": "develop",
+          "lemma": "develop",
+          "id": "w4-57",
+          "detail": {
+            "ipa": "/dɪˈveləp/",
+            "pos": "v.",
+            "common": "发展；培养；逐渐出现",
+            "context": "养成；这里指培养自律的做事习惯。这里用于“who develop disciplined work”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 65,
+          "end": 76,
+          "surface": "disciplined",
+          "lemma": "discipline",
+          "id": "w4-65",
+          "detail": {
+            "ipa": "/ˈdɪsəplɪnd/",
+            "pos": "adj.",
+            "common": "自律的；有纪律的",
+            "context": "自律的；用来描述良好的做事习惯。这里用于“develop disciplined work habits”。",
+            "form": "discipline 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 77,
+          "end": 81,
+          "surface": "work",
+          "lemma": "work",
+          "id": "w4-77",
+          "detail": {
+            "ipa": "/wɜːrk/",
+            "pos": "v./n.",
+            "common": "工作；运转；作品；工作任务",
+            "context": "工作、做事；这里讨论做事习惯、学习工作效率或应完成的任务。本处“work habits”表示“做事习惯”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 82,
+          "end": 88,
+          "surface": "habits",
+          "lemma": "habit",
+          "id": "w4-82",
+          "detail": {
+            "ipa": "/ˈhæbɪts/",
+            "pos": "n.",
+            "common": "习惯",
+            "context": "习惯。本处“work habits”表示“做事习惯”。",
+            "form": "habit 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 93,
+          "end": 97,
+          "surface": "take",
+          "lemma": "take",
+          "id": "w4-93",
+          "detail": {
+            "ipa": "/teɪk/",
+            "pos": "v.",
+            "common": "拿；采取；进行；花费",
+            "context": "采取；take action 表示付诸行动。本处“take action promptly”表示“及时采取行动”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 98,
+          "end": 104,
+          "surface": "action",
+          "lemma": "action",
+          "id": "w4-98",
+          "detail": {
+            "ipa": "/ˈækʃən/",
+            "pos": "n.",
+            "common": "行动；行为；措施",
+            "context": "行动；强调把认识或想法真正付诸实践。本处“take action promptly”表示“及时采取行动”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 105,
+          "end": 113,
+          "surface": "promptly",
+          "lemma": "promptly",
+          "id": "w4-105",
+          "detail": {
+            "ipa": "/ˈprɑːmptli/",
+            "pos": "adv.",
+            "common": "及时地；迅速地",
+            "context": "及时地。本处“take action promptly”表示“及时采取行动”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 114,
+          "end": 118,
+          "surface": "tend",
+          "lemma": "tend",
+          "id": "w4-114",
+          "detail": {
+            "ipa": "/tend/",
+            "pos": "v.",
+            "common": "往往；倾向于；照料",
+            "context": "往往、倾向于；研究概括的一般趋势，不是绝对保证。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 122,
+          "end": 129,
+          "surface": "achieve",
+          "lemma": "achieve",
+          "id": "w4-122",
+          "detail": {
+            "ipa": "/əˈtʃiːv/",
+            "pos": "v.",
+            "common": "实现；取得；达到",
+            "context": "实现。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 130,
+          "end": 136,
+          "surface": "better",
+          "lemma": "better",
+          "id": "w4-130",
+          "detail": {
+            "ipa": "/ˈbetər/",
+            "pos": "adj./adv.",
+            "common": "更好的；更合适的；更好地",
+            "context": "更好的。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 137,
+          "end": 145,
+          "surface": "outcomes",
+          "lemma": "outcome",
+          "id": "w4-137",
+          "detail": {
+            "ipa": "/ˈaʊtkʌmz/",
+            "pos": "n.",
+            "common": "结果；成果",
+            "context": "结果、成效；这里指研究观察到的发展结果。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。",
+            "form": "outcome 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 149,
+          "end": 154,
+          "surface": "terms",
+          "lemma": "term",
+          "id": "w4-149",
+          "detail": {
+            "ipa": "/tɜːrmz/",
+            "pos": "n.",
+            "common": "术语；期限；学期；条件",
+            "context": "方面；in terms of 用于列出衡量结果的维度。本处“in terms of”表示“在……方面”。",
+            "form": "term 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 158,
+          "end": 173,
+          "surface": "self-management",
+          "lemma": "self-management",
+          "id": "w4-158",
+          "detail": {
+            "ipa": "/ˌself ˈmænɪdʒmənt/",
+            "pos": "n.",
+            "common": "自我管理",
+            "context": "自我管理。本处“self-management”表示“自我管理”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 175,
+          "end": 187,
+          "surface": "adaptability",
+          "lemma": "adaptability",
+          "id": "w4-175",
+          "detail": {
+            "ipa": "/əˌdæptəˈbɪləti/",
+            "pos": "n.",
+            "common": "适应能力；适应性",
+            "context": "适应能力；这里是研究所考察的个人发展结果之一。本处“adaptability”表示“适应能力”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 192,
+          "end": 201,
+          "surface": "long-term",
+          "lemma": "long-term",
+          "id": "w4-192",
+          "detail": {
+            "ipa": "/ˌlɔːŋˈtɜːrm/",
+            "pos": "adj.",
+            "common": "长期的；长远的",
+            "context": "长期的；强调持续发展或长远影响。本处“long-term personal growth”表示“长期个人成长”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 202,
+          "end": 210,
+          "surface": "personal",
+          "lemma": "personal",
+          "id": "w4-202",
+          "detail": {
+            "ipa": "/ˈpɜːrsənəl/",
+            "pos": "adj.",
+            "common": "个人的；私人的；亲自的",
+            "context": "个人的。本处“long-term personal growth”表示“长期个人成长”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 211,
+          "end": 217,
+          "surface": "growth",
+          "lemma": "growth",
+          "id": "w4-211",
+          "detail": {
+            "ipa": "/ɡroʊθ/",
+            "pos": "n.",
+            "common": "增长；成长；发展",
+            "context": "成长；在此主要指个人能力与素质的长期提升。本处“long-term personal growth”表示“长期个人成长”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "A growing body of research suggests that individuals who persevere in the face of setbacks tend to achieve better outcomes in terms of self-management, adaptability and long-term personal growth.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 9,
+          "surface": "growing",
+          "lemma": "grow",
+          "id": "w5-2",
+          "detail": {
+            "ipa": "/ɡroʊɪŋ/",
+            "pos": "adj.",
+            "common": "不断增加的；增长中的",
+            "context": "越来越多的；用来修饰研究的数量。本处“a growing body of research”表示“越来越多的研究”。",
+            "form": "grow 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "body",
+          "lemma": "body",
+          "id": "w5-10",
+          "detail": {
+            "ipa": "/ˈbɑːdi/",
+            "pos": "n.",
+            "common": "身体；主体；一批；一系列",
+            "context": "一批、一系列；a body of research 指一系列研究，不是身体。本处“a growing body of research”表示“越来越多的研究”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 18,
+          "end": 26,
+          "surface": "research",
+          "lemma": "research",
+          "id": "w5-18",
+          "detail": {
+            "ipa": "/ˈriːsɜːrtʃ/",
+            "pos": "n.",
+            "common": "研究；调查",
+            "context": "研究；作为依据支持后面的分析结论。本处“a growing body of research”表示“越来越多的研究”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 27,
+          "end": 35,
+          "surface": "suggests",
+          "lemma": "suggest",
+          "id": "w5-27",
+          "detail": {
+            "ipa": "/səˈdʒests/",
+            "pos": "v.",
+            "common": "建议；提议；表明",
+            "context": "表明；研究结果支持后面的判断，并非提出建议。本处“suggests that”表示“表明……”。",
+            "form": "suggest 的第三人称单数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 41,
+          "end": 52,
+          "surface": "individuals",
+          "lemma": "individual",
+          "id": "w5-41",
+          "detail": {
+            "ipa": "/ˌɪndɪˈvɪdʒuəlz/",
+            "pos": "n.",
+            "common": "个人；个体",
+            "context": "个人；指研究所讨论的人。本处“individuals who”表示“……的个人”。",
+            "form": "individual 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 57,
+          "end": 66,
+          "surface": "persevere",
+          "lemma": "persevere",
+          "id": "w5-57",
+          "detail": {
+            "ipa": "/ˌpɜːrsəˈvɪr/",
+            "pos": "v.",
+            "common": "坚持不懈；锲而不舍",
+            "context": "坚持不懈。这里用于“who persevere in the”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 74,
+          "end": 78,
+          "surface": "face",
+          "lemma": "face",
+          "id": "w5-74",
+          "detail": {
+            "ipa": "/feɪs/",
+            "pos": "n.",
+            "common": "面对；面临；脸",
+            "context": "面对；in the face of 是固定表达，表示面对逆境或挫折。本处“in the face of setbacks”表示“面对挫折”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 82,
+          "end": 90,
+          "surface": "setbacks",
+          "lemma": "setback",
+          "id": "w5-82",
+          "detail": {
+            "ipa": "/ˈsetbæks/",
+            "pos": "n.",
+            "common": "挫折；阻碍",
+            "context": "挫折。本处“in the face of setbacks”表示“面对挫折”。",
+            "form": "setback 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 91,
+          "end": 95,
+          "surface": "tend",
+          "lemma": "tend",
+          "id": "w5-91",
+          "detail": {
+            "ipa": "/tend/",
+            "pos": "v.",
+            "common": "往往；倾向于；照料",
+            "context": "往往、倾向于；研究概括的一般趋势，不是绝对保证。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 99,
+          "end": 106,
+          "surface": "achieve",
+          "lemma": "achieve",
+          "id": "w5-99",
+          "detail": {
+            "ipa": "/əˈtʃiːv/",
+            "pos": "v.",
+            "common": "实现；取得；达到",
+            "context": "实现。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 107,
+          "end": 113,
+          "surface": "better",
+          "lemma": "better",
+          "id": "w5-107",
+          "detail": {
+            "ipa": "/ˈbetər/",
+            "pos": "adj./adv.",
+            "common": "更好的；更合适的；更好地",
+            "context": "更好的。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 114,
+          "end": 122,
+          "surface": "outcomes",
+          "lemma": "outcome",
+          "id": "w5-114",
+          "detail": {
+            "ipa": "/ˈaʊtkʌmz/",
+            "pos": "n.",
+            "common": "结果；成果",
+            "context": "结果、成效；这里指研究观察到的发展结果。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。",
+            "form": "outcome 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 126,
+          "end": 131,
+          "surface": "terms",
+          "lemma": "term",
+          "id": "w5-126",
+          "detail": {
+            "ipa": "/tɜːrmz/",
+            "pos": "n.",
+            "common": "术语；期限；学期；条件",
+            "context": "方面；in terms of 用于列出衡量结果的维度。本处“in terms of”表示“在……方面”。",
+            "form": "term 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 135,
+          "end": 150,
+          "surface": "self-management",
+          "lemma": "self-management",
+          "id": "w5-135",
+          "detail": {
+            "ipa": "/ˌself ˈmænɪdʒmənt/",
+            "pos": "n.",
+            "common": "自我管理",
+            "context": "自我管理。本处“self-management”表示“自我管理”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 152,
+          "end": 164,
+          "surface": "adaptability",
+          "lemma": "adaptability",
+          "id": "w5-152",
+          "detail": {
+            "ipa": "/əˌdæptəˈbɪləti/",
+            "pos": "n.",
+            "common": "适应能力；适应性",
+            "context": "适应能力；这里是研究所考察的个人发展结果之一。本处“adaptability”表示“适应能力”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 169,
+          "end": 178,
+          "surface": "long-term",
+          "lemma": "long-term",
+          "id": "w5-169",
+          "detail": {
+            "ipa": "/ˌlɔːŋˈtɜːrm/",
+            "pos": "adj.",
+            "common": "长期的；长远的",
+            "context": "长期的；强调持续发展或长远影响。本处“long-term personal growth”表示“长期个人成长”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 179,
+          "end": 187,
+          "surface": "personal",
+          "lemma": "personal",
+          "id": "w5-179",
+          "detail": {
+            "ipa": "/ˈpɜːrsənəl/",
+            "pos": "adj.",
+            "common": "个人的；私人的；亲自的",
+            "context": "个人的。本处“long-term personal growth”表示“长期个人成长”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 188,
+          "end": 194,
+          "surface": "growth",
+          "lemma": "growth",
+          "id": "w5-188",
+          "detail": {
+            "ipa": "/ɡroʊθ/",
+            "pos": "n.",
+            "common": "增长；成长；发展",
+            "context": "成长；在此主要指个人能力与素质的长期提升。本处“long-term personal growth”表示“长期个人成长”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "A growing body of research suggests that individuals who are willing to embrace worthwhile challenges tend to achieve better outcomes in terms of self-management, adaptability and long-term personal growth.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 9,
+          "surface": "growing",
+          "lemma": "grow",
+          "id": "w6-2",
+          "detail": {
+            "ipa": "/ɡroʊɪŋ/",
+            "pos": "adj.",
+            "common": "不断增加的；增长中的",
+            "context": "越来越多的；用来修饰研究的数量。本处“a growing body of research”表示“越来越多的研究”。",
+            "form": "grow 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "body",
+          "lemma": "body",
+          "id": "w6-10",
+          "detail": {
+            "ipa": "/ˈbɑːdi/",
+            "pos": "n.",
+            "common": "身体；主体；一批；一系列",
+            "context": "一批、一系列；a body of research 指一系列研究，不是身体。本处“a growing body of research”表示“越来越多的研究”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 18,
+          "end": 26,
+          "surface": "research",
+          "lemma": "research",
+          "id": "w6-18",
+          "detail": {
+            "ipa": "/ˈriːsɜːrtʃ/",
+            "pos": "n.",
+            "common": "研究；调查",
+            "context": "研究；作为依据支持后面的分析结论。本处“a growing body of research”表示“越来越多的研究”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 27,
+          "end": 35,
+          "surface": "suggests",
+          "lemma": "suggest",
+          "id": "w6-27",
+          "detail": {
+            "ipa": "/səˈdʒests/",
+            "pos": "v.",
+            "common": "建议；提议；表明",
+            "context": "表明；研究结果支持后面的判断，并非提出建议。本处“suggests that”表示“表明……”。",
+            "form": "suggest 的第三人称单数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 41,
+          "end": 52,
+          "surface": "individuals",
+          "lemma": "individual",
+          "id": "w6-41",
+          "detail": {
+            "ipa": "/ˌɪndɪˈvɪdʒuəlz/",
+            "pos": "n.",
+            "common": "个人；个体",
+            "context": "个人；指研究所讨论的人。本处“individuals who”表示“……的个人”。",
+            "form": "individual 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 61,
+          "end": 68,
+          "surface": "willing",
+          "lemma": "willing",
+          "id": "w6-61",
+          "detail": {
+            "ipa": "/ˈwɪlɪŋ/",
+            "pos": "adj.",
+            "common": "愿意的；乐意的；自愿的",
+            "context": "愿意的；be willing to 表示愿意主动去做。本处“are willing to”表示“愿意”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 72,
+          "end": 79,
+          "surface": "embrace",
+          "lemma": "embrace",
+          "id": "w6-72",
+          "detail": {
+            "ipa": "/ɪmˈbreɪs/",
+            "pos": "v.",
+            "common": "拥抱；欣然接受",
+            "context": "欣然接受、迎接；这里指主动面对有价值的挑战。这里用于“to embrace worthwhile challenges”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 80,
+          "end": 90,
+          "surface": "worthwhile",
+          "lemma": "worthwhile",
+          "id": "w6-80",
+          "detail": {
+            "ipa": "/ˌwɜːrθˈwaɪl/",
+            "pos": "adj.",
+            "common": "值得做的；有价值的",
+            "context": "值得做的。本处“worthwhile challenges”表示“有价值的挑战”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 91,
+          "end": 101,
+          "surface": "challenges",
+          "lemma": "challenge",
+          "id": "w6-91",
+          "detail": {
+            "ipa": "/ˈtʃælɪndʒɪz/",
+            "pos": "n.",
+            "common": "挑战；难题；质疑",
+            "context": "有价值的挑战；强调主动面对困难而非回避。本处“worthwhile challenges”表示“有价值的挑战”。",
+            "form": "challenge 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 102,
+          "end": 106,
+          "surface": "tend",
+          "lemma": "tend",
+          "id": "w6-102",
+          "detail": {
+            "ipa": "/tend/",
+            "pos": "v.",
+            "common": "往往；倾向于；照料",
+            "context": "往往、倾向于；研究概括的一般趋势，不是绝对保证。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 110,
+          "end": 117,
+          "surface": "achieve",
+          "lemma": "achieve",
+          "id": "w6-110",
+          "detail": {
+            "ipa": "/əˈtʃiːv/",
+            "pos": "v.",
+            "common": "实现；取得；达到",
+            "context": "实现。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 118,
+          "end": 124,
+          "surface": "better",
+          "lemma": "better",
+          "id": "w6-118",
+          "detail": {
+            "ipa": "/ˈbetər/",
+            "pos": "adj./adv.",
+            "common": "更好的；更合适的；更好地",
+            "context": "更好的。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 125,
+          "end": 133,
+          "surface": "outcomes",
+          "lemma": "outcome",
+          "id": "w6-125",
+          "detail": {
+            "ipa": "/ˈaʊtkʌmz/",
+            "pos": "n.",
+            "common": "结果；成果",
+            "context": "结果、成效；这里指研究观察到的发展结果。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。",
+            "form": "outcome 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 137,
+          "end": 142,
+          "surface": "terms",
+          "lemma": "term",
+          "id": "w6-137",
+          "detail": {
+            "ipa": "/tɜːrmz/",
+            "pos": "n.",
+            "common": "术语；期限；学期；条件",
+            "context": "方面；in terms of 用于列出衡量结果的维度。本处“in terms of”表示“在……方面”。",
+            "form": "term 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 146,
+          "end": 161,
+          "surface": "self-management",
+          "lemma": "self-management",
+          "id": "w6-146",
+          "detail": {
+            "ipa": "/ˌself ˈmænɪdʒmənt/",
+            "pos": "n.",
+            "common": "自我管理",
+            "context": "自我管理。本处“self-management”表示“自我管理”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 163,
+          "end": 175,
+          "surface": "adaptability",
+          "lemma": "adaptability",
+          "id": "w6-163",
+          "detail": {
+            "ipa": "/əˌdæptəˈbɪləti/",
+            "pos": "n.",
+            "common": "适应能力；适应性",
+            "context": "适应能力；这里是研究所考察的个人发展结果之一。本处“adaptability”表示“适应能力”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 180,
+          "end": 189,
+          "surface": "long-term",
+          "lemma": "long-term",
+          "id": "w6-180",
+          "detail": {
+            "ipa": "/ˌlɔːŋˈtɜːrm/",
+            "pos": "adj.",
+            "common": "长期的；长远的",
+            "context": "长期的；强调持续发展或长远影响。本处“long-term personal growth”表示“长期个人成长”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 190,
+          "end": 198,
+          "surface": "personal",
+          "lemma": "personal",
+          "id": "w6-190",
+          "detail": {
+            "ipa": "/ˈpɜːrsənəl/",
+            "pos": "adj.",
+            "common": "个人的；私人的；亲自的",
+            "context": "个人的。本处“long-term personal growth”表示“长期个人成长”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 199,
+          "end": 205,
+          "surface": "growth",
+          "lemma": "growth",
+          "id": "w6-199",
+          "detail": {
+            "ipa": "/ɡroʊθ/",
+            "pos": "n.",
+            "common": "增长；成长；发展",
+            "context": "成长；在此主要指个人能力与素质的长期提升。本处“long-term personal growth”表示“长期个人成长”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "A growing body of research suggests that individuals who turn ideas into concrete action tend to achieve better outcomes in terms of self-management, adaptability and long-term personal growth.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 9,
+          "surface": "growing",
+          "lemma": "grow",
+          "id": "w7-2",
+          "detail": {
+            "ipa": "/ɡroʊɪŋ/",
+            "pos": "adj.",
+            "common": "不断增加的；增长中的",
+            "context": "越来越多的；用来修饰研究的数量。本处“a growing body of research”表示“越来越多的研究”。",
+            "form": "grow 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "body",
+          "lemma": "body",
+          "id": "w7-10",
+          "detail": {
+            "ipa": "/ˈbɑːdi/",
+            "pos": "n.",
+            "common": "身体；主体；一批；一系列",
+            "context": "一批、一系列；a body of research 指一系列研究，不是身体。本处“a growing body of research”表示“越来越多的研究”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 18,
+          "end": 26,
+          "surface": "research",
+          "lemma": "research",
+          "id": "w7-18",
+          "detail": {
+            "ipa": "/ˈriːsɜːrtʃ/",
+            "pos": "n.",
+            "common": "研究；调查",
+            "context": "研究；作为依据支持后面的分析结论。本处“a growing body of research”表示“越来越多的研究”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 27,
+          "end": 35,
+          "surface": "suggests",
+          "lemma": "suggest",
+          "id": "w7-27",
+          "detail": {
+            "ipa": "/səˈdʒests/",
+            "pos": "v.",
+            "common": "建议；提议；表明",
+            "context": "表明；研究结果支持后面的判断，并非提出建议。本处“suggests that”表示“表明……”。",
+            "form": "suggest 的第三人称单数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 41,
+          "end": 52,
+          "surface": "individuals",
+          "lemma": "individual",
+          "id": "w7-41",
+          "detail": {
+            "ipa": "/ˌɪndɪˈvɪdʒuəlz/",
+            "pos": "n.",
+            "common": "个人；个体",
+            "context": "个人；指研究所讨论的人。本处“individuals who”表示“……的个人”。",
+            "form": "individual 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 57,
+          "end": 61,
+          "surface": "turn",
+          "lemma": "turn",
+          "id": "w7-57",
+          "detail": {
+            "ipa": "/tɜːrn/",
+            "pos": "v.",
+            "common": "转变；转向；转动；轮次",
+            "context": "转化；turn ideas into action 指把想法付诸行动。这里用于“who turn ideas into”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 62,
+          "end": 67,
+          "surface": "ideas",
+          "lemma": "idea",
+          "id": "w7-62",
+          "detail": {
+            "ipa": "/aɪˈdiːəz/",
+            "pos": "n.",
+            "common": "想法；主意；观念",
+            "context": "想法。这里用于“turn ideas into concrete”。",
+            "form": "idea 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 73,
+          "end": 81,
+          "surface": "concrete",
+          "lemma": "concrete",
+          "id": "w7-73",
+          "detail": {
+            "ipa": "/ˈkɑːŋkriːt/",
+            "pos": "adj./n.",
+            "common": "具体的；实在的；混凝土",
+            "context": "具体的、实在的；修饰 action，强调实际行动而非空想。本处“concrete action”表示“具体行动”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 82,
+          "end": 88,
+          "surface": "action",
+          "lemma": "action",
+          "id": "w7-82",
+          "detail": {
+            "ipa": "/ˈækʃən/",
+            "pos": "n.",
+            "common": "行动；行为；措施",
+            "context": "行动；强调把认识或想法真正付诸实践。本处“concrete action”表示“具体行动”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 89,
+          "end": 93,
+          "surface": "tend",
+          "lemma": "tend",
+          "id": "w7-89",
+          "detail": {
+            "ipa": "/tend/",
+            "pos": "v.",
+            "common": "往往；倾向于；照料",
+            "context": "往往、倾向于；研究概括的一般趋势，不是绝对保证。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 97,
+          "end": 104,
+          "surface": "achieve",
+          "lemma": "achieve",
+          "id": "w7-97",
+          "detail": {
+            "ipa": "/əˈtʃiːv/",
+            "pos": "v.",
+            "common": "实现；取得；达到",
+            "context": "实现。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 105,
+          "end": 111,
+          "surface": "better",
+          "lemma": "better",
+          "id": "w7-105",
+          "detail": {
+            "ipa": "/ˈbetər/",
+            "pos": "adj./adv.",
+            "common": "更好的；更合适的；更好地",
+            "context": "更好的。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 112,
+          "end": 120,
+          "surface": "outcomes",
+          "lemma": "outcome",
+          "id": "w7-112",
+          "detail": {
+            "ipa": "/ˈaʊtkʌmz/",
+            "pos": "n.",
+            "common": "结果；成果",
+            "context": "结果、成效；这里指研究观察到的发展结果。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。",
+            "form": "outcome 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 124,
+          "end": 129,
+          "surface": "terms",
+          "lemma": "term",
+          "id": "w7-124",
+          "detail": {
+            "ipa": "/tɜːrmz/",
+            "pos": "n.",
+            "common": "术语；期限；学期；条件",
+            "context": "方面；in terms of 用于列出衡量结果的维度。本处“in terms of”表示“在……方面”。",
+            "form": "term 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 133,
+          "end": 148,
+          "surface": "self-management",
+          "lemma": "self-management",
+          "id": "w7-133",
+          "detail": {
+            "ipa": "/ˌself ˈmænɪdʒmənt/",
+            "pos": "n.",
+            "common": "自我管理",
+            "context": "自我管理。本处“self-management”表示“自我管理”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 150,
+          "end": 162,
+          "surface": "adaptability",
+          "lemma": "adaptability",
+          "id": "w7-150",
+          "detail": {
+            "ipa": "/əˌdæptəˈbɪləti/",
+            "pos": "n.",
+            "common": "适应能力；适应性",
+            "context": "适应能力；这里是研究所考察的个人发展结果之一。本处“adaptability”表示“适应能力”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 167,
+          "end": 176,
+          "surface": "long-term",
+          "lemma": "long-term",
+          "id": "w7-167",
+          "detail": {
+            "ipa": "/ˌlɔːŋˈtɜːrm/",
+            "pos": "adj.",
+            "common": "长期的；长远的",
+            "context": "长期的；强调持续发展或长远影响。本处“long-term personal growth”表示“长期个人成长”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 177,
+          "end": 185,
+          "surface": "personal",
+          "lemma": "personal",
+          "id": "w7-177",
+          "detail": {
+            "ipa": "/ˈpɜːrsənəl/",
+            "pos": "adj.",
+            "common": "个人的；私人的；亲自的",
+            "context": "个人的。本处“long-term personal growth”表示“长期个人成长”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 186,
+          "end": 192,
+          "surface": "growth",
+          "lemma": "growth",
+          "id": "w7-186",
+          "detail": {
+            "ipa": "/ɡroʊθ/",
+            "pos": "n.",
+            "common": "增长；成长；发展",
+            "context": "成长；在此主要指个人能力与素质的长期提升。本处“long-term personal growth”表示“长期个人成长”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "A growing body of research suggests that societies that attach greater importance to positive family education and parental role modeling tend to achieve better outcomes in terms of social trust, social cohesion and collective well-being.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 9,
+          "surface": "growing",
+          "lemma": "grow",
+          "id": "w8-2",
+          "detail": {
+            "ipa": "/ɡroʊɪŋ/",
+            "pos": "adj.",
+            "common": "不断增加的；增长中的",
+            "context": "越来越多的；用来修饰研究的数量。本处“a growing body of research”表示“越来越多的研究”。",
+            "form": "grow 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "body",
+          "lemma": "body",
+          "id": "w8-10",
+          "detail": {
+            "ipa": "/ˈbɑːdi/",
+            "pos": "n.",
+            "common": "身体；主体；一批；一系列",
+            "context": "一批、一系列；a body of research 指一系列研究，不是身体。本处“a growing body of research”表示“越来越多的研究”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 18,
+          "end": 26,
+          "surface": "research",
+          "lemma": "research",
+          "id": "w8-18",
+          "detail": {
+            "ipa": "/ˈriːsɜːrtʃ/",
+            "pos": "n.",
+            "common": "研究；调查",
+            "context": "研究；作为依据支持后面的分析结论。本处“a growing body of research”表示“越来越多的研究”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 27,
+          "end": 35,
+          "surface": "suggests",
+          "lemma": "suggest",
+          "id": "w8-27",
+          "detail": {
+            "ipa": "/səˈdʒests/",
+            "pos": "v.",
+            "common": "建议；提议；表明",
+            "context": "表明；研究结果支持后面的判断，并非提出建议。本处“suggests that”表示“表明……”。",
+            "form": "suggest 的第三人称单数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 41,
+          "end": 50,
+          "surface": "societies",
+          "lemma": "society",
+          "id": "w8-41",
+          "detail": {
+            "ipa": "/səˈsaɪətiz/",
+            "pos": "n.",
+            "common": "社会；团体；协会",
+            "context": "社会。本处“societies that”表示“……的社会”。",
+            "form": "society 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 56,
+          "end": 62,
+          "surface": "attach",
+          "lemma": "attach",
+          "id": "w8-56",
+          "detail": {
+            "ipa": "/əˈtætʃ/",
+            "pos": "v.",
+            "common": "附上；赋予；认为具有",
+            "context": "给予；与 importance to 连用表示重视。本处“attach greater importance to”表示“更加重视”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 63,
+          "end": 70,
+          "surface": "greater",
+          "lemma": "great",
+          "id": "w8-63",
+          "detail": {
+            "ipa": "/ˈɡreɪtər/",
+            "pos": "adj.",
+            "common": "更大的；大的；程度高的；重要的；出色的",
+            "context": "更大的、更强的；修饰重视程度或动力。本处“attach greater importance to”表示“更加重视”。",
+            "form": "great 的比较级"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 71,
+          "end": 81,
+          "surface": "importance",
+          "lemma": "importance",
+          "id": "w8-71",
+          "detail": {
+            "ipa": "/ɪmˈpɔːrtəns/",
+            "pos": "n.",
+            "common": "重要性",
+            "context": "重要性；强调主题值得重视的程度。本处“attach greater importance to”表示“更加重视”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 85,
+          "end": 93,
+          "surface": "positive",
+          "lemma": "positive",
+          "id": "w8-85",
+          "detail": {
+            "ipa": "/ˈpɑːzətɪv/",
+            "pos": "adj.",
+            "common": "积极的；正面的；肯定的",
+            "context": "积极的。本处“positive family education and parental role modeling”表示“积极的家庭教育与父母榜样示范”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 94,
+          "end": 100,
+          "surface": "family",
+          "lemma": "family",
+          "id": "w8-94",
+          "detail": {
+            "ipa": "/ˈfæməli/",
+            "pos": "n.",
+            "common": "家庭；家人；家族",
+            "context": "家庭。本处“positive family education and parental role modeling”表示“积极的家庭教育与父母榜样示范”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 101,
+          "end": 110,
+          "surface": "education",
+          "lemma": "education",
+          "id": "w8-101",
+          "detail": {
+            "ipa": "/ˌedʒuˈkeɪʃən/",
+            "pos": "n.",
+            "common": "教育；培养；教育程度",
+            "context": "教育；这里强调适合个体特点的教育或积极家庭教育。本处“positive family education and parental role modeling”表示“积极的家庭教育与父母榜样示范”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 115,
+          "end": 123,
+          "surface": "parental",
+          "lemma": "parental",
+          "id": "w8-115",
+          "detail": {
+            "ipa": "/pəˈrentəl/",
+            "pos": "adj.",
+            "common": "父母的；家长的",
+            "context": "父母的。本处“positive family education and parental role modeling”表示“积极的家庭教育与父母榜样示范”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 124,
+          "end": 128,
+          "surface": "role",
+          "lemma": "role",
+          "id": "w8-124",
+          "detail": {
+            "ipa": "/roʊl/",
+            "pos": "n.",
+            "common": "作用；角色；职责",
+            "context": "榜样作用；parental role modeling 指父母以身作则。本处“positive family education and parental role modeling”表示“积极的家庭教育与父母榜样示范”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 129,
+          "end": 137,
+          "surface": "modeling",
+          "lemma": "model",
+          "id": "w8-129",
+          "detail": {
+            "ipa": "/ˈmɑːdəlɪŋ/",
+            "pos": "n.",
+            "common": "模型；榜样；示范",
+            "context": "示范；role modeling 指父母通过榜样作用进行引导。本处“positive family education and parental role modeling”表示“积极的家庭教育与父母榜样示范”。",
+            "form": "model 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 138,
+          "end": 142,
+          "surface": "tend",
+          "lemma": "tend",
+          "id": "w8-138",
+          "detail": {
+            "ipa": "/tend/",
+            "pos": "v.",
+            "common": "往往；倾向于；照料",
+            "context": "往往、倾向于；研究概括的一般趋势，不是绝对保证。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 146,
+          "end": 153,
+          "surface": "achieve",
+          "lemma": "achieve",
+          "id": "w8-146",
+          "detail": {
+            "ipa": "/əˈtʃiːv/",
+            "pos": "v.",
+            "common": "实现；取得；达到",
+            "context": "实现。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 154,
+          "end": 160,
+          "surface": "better",
+          "lemma": "better",
+          "id": "w8-154",
+          "detail": {
+            "ipa": "/ˈbetər/",
+            "pos": "adj./adv.",
+            "common": "更好的；更合适的；更好地",
+            "context": "更好的。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 161,
+          "end": 169,
+          "surface": "outcomes",
+          "lemma": "outcome",
+          "id": "w8-161",
+          "detail": {
+            "ipa": "/ˈaʊtkʌmz/",
+            "pos": "n.",
+            "common": "结果；成果",
+            "context": "结果、成效；这里指研究观察到的发展结果。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。",
+            "form": "outcome 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 173,
+          "end": 178,
+          "surface": "terms",
+          "lemma": "term",
+          "id": "w8-173",
+          "detail": {
+            "ipa": "/tɜːrmz/",
+            "pos": "n.",
+            "common": "术语；期限；学期；条件",
+            "context": "方面；in terms of 用于列出衡量结果的维度。本处“in terms of”表示“在……方面”。",
+            "form": "term 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 182,
+          "end": 188,
+          "surface": "social",
+          "lemma": "social",
+          "id": "w8-182",
+          "detail": {
+            "ipa": "/ˈsoʊʃəl/",
+            "pos": "adj.",
+            "common": "社会的；社交的；群体的",
+            "context": "社会的。本处“social trust”表示“社会信任”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 189,
+          "end": 194,
+          "surface": "trust",
+          "lemma": "trust",
+          "id": "w8-189",
+          "detail": {
+            "ipa": "/trʌst/",
+            "pos": "n.",
+            "common": "信任；信赖",
+            "context": "信任；指社会成员或人际交往中相互信赖。本处“social trust”表示“社会信任”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 196,
+          "end": 202,
+          "surface": "social",
+          "lemma": "social",
+          "id": "w8-196",
+          "detail": {
+            "ipa": "/ˈsoʊʃəl/",
+            "pos": "adj.",
+            "common": "社会的；社交的；群体的",
+            "context": "社会的。本处“social cohesion”表示“社会凝聚力”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 203,
+          "end": 211,
+          "surface": "cohesion",
+          "lemma": "cohesion",
+          "id": "w8-203",
+          "detail": {
+            "ipa": "/koʊˈhiːʒən/",
+            "pos": "n.",
+            "common": "凝聚力；结合",
+            "context": "凝聚力；指社会或民族成员团结一致的程度。本处“social cohesion”表示“社会凝聚力”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 216,
+          "end": 226,
+          "surface": "collective",
+          "lemma": "collective",
+          "id": "w8-216",
+          "detail": {
+            "ipa": "/kəˈlektɪv/",
+            "pos": "adj.",
+            "common": "集体的；共同的",
+            "context": "集体的、共同的；限定 well-being，强调大家共同的福祉。本处“collective well-being”表示“集体福祉”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 227,
+          "end": 237,
+          "surface": "well-being",
+          "lemma": "well-being",
+          "id": "w8-227",
+          "detail": {
+            "ipa": "/ˌwelˈbiːɪŋ/",
+            "pos": "n.",
+            "common": "身心健康；幸福；安康",
+            "context": "福祉、身心健康；结合话题指个人、家庭或社会的良好状态。本处“collective well-being”表示“集体福祉”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "A growing body of research suggests that individuals who use smartphones in a balanced and responsible way tend to achieve better outcomes in terms of self-management, adaptability and long-term personal growth.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 9,
+          "surface": "growing",
+          "lemma": "grow",
+          "id": "w9-2",
+          "detail": {
+            "ipa": "/ɡroʊɪŋ/",
+            "pos": "adj.",
+            "common": "不断增加的；增长中的",
+            "context": "越来越多的；用来修饰研究的数量。本处“a growing body of research”表示“越来越多的研究”。",
+            "form": "grow 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "body",
+          "lemma": "body",
+          "id": "w9-10",
+          "detail": {
+            "ipa": "/ˈbɑːdi/",
+            "pos": "n.",
+            "common": "身体；主体；一批；一系列",
+            "context": "一批、一系列；a body of research 指一系列研究，不是身体。本处“a growing body of research”表示“越来越多的研究”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 18,
+          "end": 26,
+          "surface": "research",
+          "lemma": "research",
+          "id": "w9-18",
+          "detail": {
+            "ipa": "/ˈriːsɜːrtʃ/",
+            "pos": "n.",
+            "common": "研究；调查",
+            "context": "研究；作为依据支持后面的分析结论。本处“a growing body of research”表示“越来越多的研究”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 27,
+          "end": 35,
+          "surface": "suggests",
+          "lemma": "suggest",
+          "id": "w9-27",
+          "detail": {
+            "ipa": "/səˈdʒests/",
+            "pos": "v.",
+            "common": "建议；提议；表明",
+            "context": "表明；研究结果支持后面的判断，并非提出建议。本处“suggests that”表示“表明……”。",
+            "form": "suggest 的第三人称单数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 41,
+          "end": 52,
+          "surface": "individuals",
+          "lemma": "individual",
+          "id": "w9-41",
+          "detail": {
+            "ipa": "/ˌɪndɪˈvɪdʒuəlz/",
+            "pos": "n.",
+            "common": "个人；个体",
+            "context": "个人；指研究所讨论的人。本处“individuals who”表示“……的个人”。",
+            "form": "individual 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 57,
+          "end": 60,
+          "surface": "use",
+          "lemma": "use",
+          "id": "w9-57",
+          "detail": {
+            "ipa": "/juːz/",
+            "pos": "v.",
+            "common": "使用；运用",
+            "context": "使用、运用；这里强调平衡且负责任地使用数字技术。这里用于“who use smartphones in”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 61,
+          "end": 72,
+          "surface": "smartphones",
+          "lemma": "smartphone",
+          "id": "w9-61",
+          "detail": {
+            "ipa": "/ˈsmɑːrtfoʊnz/",
+            "pos": "n.",
+            "common": "智能手机",
+            "context": "智能手机。这里用于“use smartphones in a”。",
+            "form": "smartphone 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 78,
+          "end": 86,
+          "surface": "balanced",
+          "lemma": "balanced",
+          "id": "w9-78",
+          "detail": {
+            "ipa": "/ˈbælənst/",
+            "pos": "adj.",
+            "common": "平衡的；均衡的",
+            "context": "平衡的、适度的；强调不过度使用技术，或均衡发展。这里用于“a balanced and responsible”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 91,
+          "end": 102,
+          "surface": "responsible",
+          "lemma": "responsible",
+          "id": "w9-91",
+          "detail": {
+            "ipa": "/rɪˈspɑːnsəbəl/",
+            "pos": "adj.",
+            "common": "负责的；有责任心的",
+            "context": "负责的。这里用于“and responsible way tend”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 103,
+          "end": 106,
+          "surface": "way",
+          "lemma": "way",
+          "id": "w9-103",
+          "detail": {
+            "ipa": "/weɪ/",
+            "pos": "n.",
+            "common": "方式；方法；道路；方向",
+            "context": "方式；描述采取行动或使用技术的方式。这里用于“responsible way tend to”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 107,
+          "end": 111,
+          "surface": "tend",
+          "lemma": "tend",
+          "id": "w9-107",
+          "detail": {
+            "ipa": "/tend/",
+            "pos": "v.",
+            "common": "往往；倾向于；照料",
+            "context": "往往、倾向于；研究概括的一般趋势，不是绝对保证。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 115,
+          "end": 122,
+          "surface": "achieve",
+          "lemma": "achieve",
+          "id": "w9-115",
+          "detail": {
+            "ipa": "/əˈtʃiːv/",
+            "pos": "v.",
+            "common": "实现；取得；达到",
+            "context": "实现。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 123,
+          "end": 129,
+          "surface": "better",
+          "lemma": "better",
+          "id": "w9-123",
+          "detail": {
+            "ipa": "/ˈbetər/",
+            "pos": "adj./adv.",
+            "common": "更好的；更合适的；更好地",
+            "context": "更好的。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 130,
+          "end": 138,
+          "surface": "outcomes",
+          "lemma": "outcome",
+          "id": "w9-130",
+          "detail": {
+            "ipa": "/ˈaʊtkʌmz/",
+            "pos": "n.",
+            "common": "结果；成果",
+            "context": "结果、成效；这里指研究观察到的发展结果。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。",
+            "form": "outcome 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 142,
+          "end": 147,
+          "surface": "terms",
+          "lemma": "term",
+          "id": "w9-142",
+          "detail": {
+            "ipa": "/tɜːrmz/",
+            "pos": "n.",
+            "common": "术语；期限；学期；条件",
+            "context": "方面；in terms of 用于列出衡量结果的维度。本处“in terms of”表示“在……方面”。",
+            "form": "term 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 151,
+          "end": 166,
+          "surface": "self-management",
+          "lemma": "self-management",
+          "id": "w9-151",
+          "detail": {
+            "ipa": "/ˌself ˈmænɪdʒmənt/",
+            "pos": "n.",
+            "common": "自我管理",
+            "context": "自我管理。本处“self-management”表示“自我管理”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 168,
+          "end": 180,
+          "surface": "adaptability",
+          "lemma": "adaptability",
+          "id": "w9-168",
+          "detail": {
+            "ipa": "/əˌdæptəˈbɪləti/",
+            "pos": "n.",
+            "common": "适应能力；适应性",
+            "context": "适应能力；这里是研究所考察的个人发展结果之一。本处“adaptability”表示“适应能力”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 185,
+          "end": 194,
+          "surface": "long-term",
+          "lemma": "long-term",
+          "id": "w9-185",
+          "detail": {
+            "ipa": "/ˌlɔːŋˈtɜːrm/",
+            "pos": "adj.",
+            "common": "长期的；长远的",
+            "context": "长期的；强调持续发展或长远影响。本处“long-term personal growth”表示“长期个人成长”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 195,
+          "end": 203,
+          "surface": "personal",
+          "lemma": "personal",
+          "id": "w9-195",
+          "detail": {
+            "ipa": "/ˈpɜːrsənəl/",
+            "pos": "adj.",
+            "common": "个人的；私人的；亲自的",
+            "context": "个人的。本处“long-term personal growth”表示“长期个人成长”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 204,
+          "end": 210,
+          "surface": "growth",
+          "lemma": "growth",
+          "id": "w9-204",
+          "detail": {
+            "ipa": "/ɡroʊθ/",
+            "pos": "n.",
+            "common": "增长；成长；发展",
+            "context": "成长；在此主要指个人能力与素质的长期提升。本处“long-term personal growth”表示“长期个人成长”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "A growing body of research suggests that societies that place greater emphasis on family responsibility and care for older family members tend to achieve better outcomes in terms of social trust, social cohesion and collective well-being.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 9,
+          "surface": "growing",
+          "lemma": "grow",
+          "id": "w10-2",
+          "detail": {
+            "ipa": "/ɡroʊɪŋ/",
+            "pos": "adj.",
+            "common": "不断增加的；增长中的",
+            "context": "越来越多的；用来修饰研究的数量。本处“a growing body of research”表示“越来越多的研究”。",
+            "form": "grow 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "body",
+          "lemma": "body",
+          "id": "w10-10",
+          "detail": {
+            "ipa": "/ˈbɑːdi/",
+            "pos": "n.",
+            "common": "身体；主体；一批；一系列",
+            "context": "一批、一系列；a body of research 指一系列研究，不是身体。本处“a growing body of research”表示“越来越多的研究”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 18,
+          "end": 26,
+          "surface": "research",
+          "lemma": "research",
+          "id": "w10-18",
+          "detail": {
+            "ipa": "/ˈriːsɜːrtʃ/",
+            "pos": "n.",
+            "common": "研究；调查",
+            "context": "研究；作为依据支持后面的分析结论。本处“a growing body of research”表示“越来越多的研究”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 27,
+          "end": 35,
+          "surface": "suggests",
+          "lemma": "suggest",
+          "id": "w10-27",
+          "detail": {
+            "ipa": "/səˈdʒests/",
+            "pos": "v.",
+            "common": "建议；提议；表明",
+            "context": "表明；研究结果支持后面的判断，并非提出建议。本处“suggests that”表示“表明……”。",
+            "form": "suggest 的第三人称单数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 41,
+          "end": 50,
+          "surface": "societies",
+          "lemma": "society",
+          "id": "w10-41",
+          "detail": {
+            "ipa": "/səˈsaɪətiz/",
+            "pos": "n.",
+            "common": "社会；团体；协会",
+            "context": "社会。本处“societies that”表示“……的社会”。",
+            "form": "society 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 56,
+          "end": 61,
+          "surface": "place",
+          "lemma": "place",
+          "id": "w10-56",
+          "detail": {
+            "ipa": "/pleɪs/",
+            "pos": "v.",
+            "common": "放置；给予；地方",
+            "context": "给予；place emphasis on 相当于“重视”，不是地点。本处“place greater emphasis on”表示“更加重视”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 62,
+          "end": 69,
+          "surface": "greater",
+          "lemma": "great",
+          "id": "w10-62",
+          "detail": {
+            "ipa": "/ˈɡreɪtər/",
+            "pos": "adj.",
+            "common": "更大的；大的；程度高的；重要的；出色的",
+            "context": "更大的、更强的；修饰重视程度或动力。本处“place greater emphasis on”表示“更加重视”。",
+            "form": "great 的比较级"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 70,
+          "end": 78,
+          "surface": "emphasis",
+          "lemma": "emphasis",
+          "id": "w10-70",
+          "detail": {
+            "ipa": "/ˈemfəsɪs/",
+            "pos": "n.",
+            "common": "重视；强调；重点",
+            "context": "重视、强调；place emphasis on 表示重视某事。本处“place greater emphasis on”表示“更加重视”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 82,
+          "end": 88,
+          "surface": "family",
+          "lemma": "family",
+          "id": "w10-82",
+          "detail": {
+            "ipa": "/ˈfæməli/",
+            "pos": "n.",
+            "common": "家庭；家人；家族",
+            "context": "家庭。本处“family responsibility and care for older family members”表示“家庭责任以及对年长家庭成员的关爱”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 89,
+          "end": 103,
+          "surface": "responsibility",
+          "lemma": "responsibility",
+          "id": "w10-89",
+          "detail": {
+            "ipa": "/rɪˌspɑːnsəˈbɪləti/",
+            "pos": "n.",
+            "common": "责任；职责；负责",
+            "context": "责任；指对父母、家庭或社会应承担的责任。本处“family responsibility and care for older family members”表示“家庭责任以及对年长家庭成员的关爱”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 108,
+          "end": 112,
+          "surface": "care",
+          "lemma": "care",
+          "id": "w10-108",
+          "detail": {
+            "ipa": "/ker/",
+            "pos": "n.",
+            "common": "照顾；护理；小心；关心",
+            "context": "关爱、照顾；这里指对父母或家庭成员的关心。本处“family responsibility and care for older family members”表示“家庭责任以及对年长家庭成员的关爱”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 117,
+          "end": 122,
+          "surface": "older",
+          "lemma": "old",
+          "id": "w10-117",
+          "detail": {
+            "ipa": "/ˈoʊldər/",
+            "pos": "adj.",
+            "common": "更年老的；年老的；旧的；存在时间长的",
+            "context": "年老的。本处“family responsibility and care for older family members”表示“家庭责任以及对年长家庭成员的关爱”。",
+            "form": "old 的比较级"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 123,
+          "end": 129,
+          "surface": "family",
+          "lemma": "family",
+          "id": "w10-123",
+          "detail": {
+            "ipa": "/ˈfæməli/",
+            "pos": "n.",
+            "common": "家庭；家人；家族",
+            "context": "家庭。本处“family responsibility and care for older family members”表示“家庭责任以及对年长家庭成员的关爱”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 130,
+          "end": 137,
+          "surface": "members",
+          "lemma": "member",
+          "id": "w10-130",
+          "detail": {
+            "ipa": "/ˈmembərz/",
+            "pos": "n.",
+            "common": "成员；会员",
+            "context": "成员。本处“family responsibility and care for older family members”表示“家庭责任以及对年长家庭成员的关爱”。",
+            "form": "member 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 138,
+          "end": 142,
+          "surface": "tend",
+          "lemma": "tend",
+          "id": "w10-138",
+          "detail": {
+            "ipa": "/tend/",
+            "pos": "v.",
+            "common": "往往；倾向于；照料",
+            "context": "往往、倾向于；研究概括的一般趋势，不是绝对保证。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 146,
+          "end": 153,
+          "surface": "achieve",
+          "lemma": "achieve",
+          "id": "w10-146",
+          "detail": {
+            "ipa": "/əˈtʃiːv/",
+            "pos": "v.",
+            "common": "实现；取得；达到",
+            "context": "实现。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 154,
+          "end": 160,
+          "surface": "better",
+          "lemma": "better",
+          "id": "w10-154",
+          "detail": {
+            "ipa": "/ˈbetər/",
+            "pos": "adj./adv.",
+            "common": "更好的；更合适的；更好地",
+            "context": "更好的。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 161,
+          "end": 169,
+          "surface": "outcomes",
+          "lemma": "outcome",
+          "id": "w10-161",
+          "detail": {
+            "ipa": "/ˈaʊtkʌmz/",
+            "pos": "n.",
+            "common": "结果；成果",
+            "context": "结果、成效；这里指研究观察到的发展结果。本处“tend to achieve better outcomes”表示“往往取得更好的结果”。",
+            "form": "outcome 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 173,
+          "end": 178,
+          "surface": "terms",
+          "lemma": "term",
+          "id": "w10-173",
+          "detail": {
+            "ipa": "/tɜːrmz/",
+            "pos": "n.",
+            "common": "术语；期限；学期；条件",
+            "context": "方面；in terms of 用于列出衡量结果的维度。本处“in terms of”表示“在……方面”。",
+            "form": "term 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 182,
+          "end": 188,
+          "surface": "social",
+          "lemma": "social",
+          "id": "w10-182",
+          "detail": {
+            "ipa": "/ˈsoʊʃəl/",
+            "pos": "adj.",
+            "common": "社会的；社交的；群体的",
+            "context": "社会的。本处“social trust”表示“社会信任”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 189,
+          "end": 194,
+          "surface": "trust",
+          "lemma": "trust",
+          "id": "w10-189",
+          "detail": {
+            "ipa": "/trʌst/",
+            "pos": "n.",
+            "common": "信任；信赖",
+            "context": "信任；指社会成员或人际交往中相互信赖。本处“social trust”表示“社会信任”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 196,
+          "end": 202,
+          "surface": "social",
+          "lemma": "social",
+          "id": "w10-196",
+          "detail": {
+            "ipa": "/ˈsoʊʃəl/",
+            "pos": "adj.",
+            "common": "社会的；社交的；群体的",
+            "context": "社会的。本处“social cohesion”表示“社会凝聚力”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 203,
+          "end": 211,
+          "surface": "cohesion",
+          "lemma": "cohesion",
+          "id": "w10-203",
+          "detail": {
+            "ipa": "/koʊˈhiːʒən/",
+            "pos": "n.",
+            "common": "凝聚力；结合",
+            "context": "凝聚力；指社会或民族成员团结一致的程度。本处“social cohesion”表示“社会凝聚力”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 216,
+          "end": 226,
+          "surface": "collective",
+          "lemma": "collective",
+          "id": "w10-216",
+          "detail": {
+            "ipa": "/kəˈlektɪv/",
+            "pos": "adj.",
+            "common": "集体的；共同的",
+            "context": "集体的、共同的；限定 well-being，强调大家共同的福祉。本处“collective well-being”表示“集体福祉”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 227,
+          "end": 237,
+          "surface": "well-being",
+          "lemma": "well-being",
+          "id": "w10-227",
+          "detail": {
+            "ipa": "/ˌwelˈbiːɪŋ/",
+            "pos": "n.",
+            "common": "身心健康；幸福；安康",
+            "context": "福祉、身心健康；结合话题指个人、家庭或社会的良好状态。本处“collective well-being”表示“集体福祉”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    }
+  ]
+}

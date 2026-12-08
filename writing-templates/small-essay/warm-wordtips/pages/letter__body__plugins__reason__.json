@@ -1,0 +1,2609 @@
+{
+  "version": "20260911-small-warm1",
+  "route": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/reason/",
+  "sources": [],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "The reasons for recommending X to you are as follows.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 11,
+          "surface": "reasons",
+          "lemma": "reason",
+          "id": "w0-4",
+          "detail": {
+            "ipa": "/ˈriːzənz/",
+            "pos": "n.",
+            "common": "原因；理由",
+            "context": "原因。本处 reasons for recommending 表示“推荐的理由”。",
+            "form": "reason 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 16,
+          "end": 28,
+          "surface": "recommending",
+          "lemma": "recommend",
+          "id": "w0-16",
+          "detail": {
+            "ipa": "/ˌrekəˈmendɪŋ/",
+            "pos": "v.",
+            "common": "推荐；建议",
+            "context": "推荐。本处 reasons for recommending 表示“推荐的理由”。",
+            "form": "recommend 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 45,
+          "end": 52,
+          "surface": "follows",
+          "lemma": "follow",
+          "id": "w0-45",
+          "detail": {
+            "ipa": "/ˈfɑːloʊz/",
+            "pos": "v.",
+            "common": "跟随；接着出现；遵循",
+            "context": "如下；as follows 用于引出具体理由、计划或纪要内容。本处 as follows 表示“如下，用来引出后续内容”。",
+            "form": "follow 的 第三人称单数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "First and foremost, X can bring you numerous benefits, such as A, B and C.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 10,
+          "end": 18,
+          "surface": "foremost",
+          "lemma": "foremost",
+          "id": "w1-10",
+          "detail": {
+            "ipa": "/ˈfɔːrmoʊst/",
+            "pos": "adv.",
+            "common": "首先；最重要地",
+            "context": "最重要地；first and foremost 用于引出第一个重点。本处 First and foremost 表示“首先，最重要的是”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 26,
+          "end": 31,
+          "surface": "bring",
+          "lemma": "bring",
+          "id": "w1-26",
+          "detail": {
+            "ipa": "/brɪŋ/",
+            "pos": "v.",
+            "common": "带来；拿来",
+            "context": "带来。此处用于“can bring you numerous”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 36,
+          "end": 44,
+          "surface": "numerous",
+          "lemma": "numerous",
+          "id": "w1-36",
+          "detail": {
+            "ipa": "/ˈnuːmərəs/",
+            "pos": "adj.",
+            "common": "许多的；众多的",
+            "context": "许多的。本处 numerous benefits 表示“许多益处”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 45,
+          "end": 53,
+          "surface": "benefits",
+          "lemma": "benefit",
+          "id": "w1-45",
+          "detail": {
+            "ipa": "/ˈbenɪfɪts/",
+            "pos": "n.",
+            "common": "好处；益处；利益",
+            "context": "好处。本处 numerous benefits 表示“许多益处”。",
+            "form": "benefit 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "In addition, X is widely recognized and enjoys a good reputation.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 11,
+          "surface": "addition",
+          "lemma": "addition",
+          "id": "w2-3",
+          "detail": {
+            "ipa": "/əˈdɪʃən/",
+            "pos": "n.",
+            "common": "增加；添加物",
+            "context": "在 in addition 中表示“此外”，衔接补充信息。本处 In addition 表示“此外，用于补充另一点”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 18,
+          "end": 24,
+          "surface": "widely",
+          "lemma": "widely",
+          "id": "w2-18",
+          "detail": {
+            "ipa": "/ˈwaɪdli/",
+            "pos": "adv.",
+            "common": "广泛地；普遍地",
+            "context": "广泛地。本处 widely recognized 表示“广受认可”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 25,
+          "end": 35,
+          "surface": "recognized",
+          "lemma": "recognize",
+          "id": "w2-25",
+          "detail": {
+            "ipa": "/ˈrekəɡnaɪzd/",
+            "pos": "v.",
+            "common": "认出；认可；承认",
+            "context": "认出。本处 widely recognized 表示“广受认可”。",
+            "form": "recognize 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 40,
+          "end": 46,
+          "surface": "enjoys",
+          "lemma": "enjoy",
+          "id": "w2-40",
+          "detail": {
+            "ipa": "/ɪnˈdʒɔɪz/",
+            "pos": "v.",
+            "common": "享受；喜欢；享有",
+            "context": "享受。本处 enjoys a good reputation 表示“享有良好声誉”。",
+            "form": "enjoy 的 第三人称单数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 49,
+          "end": 53,
+          "surface": "good",
+          "lemma": "good",
+          "id": "w2-49",
+          "detail": {
+            "ipa": "/ɡʊd/",
+            "pos": "adj.",
+            "common": "好的；优秀的",
+            "context": "好的。本处 enjoys a good reputation 表示“享有良好声誉”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 54,
+          "end": 64,
+          "surface": "reputation",
+          "lemma": "reputation",
+          "id": "w2-54",
+          "detail": {
+            "ipa": "/ˌrepjəˈteɪʃən/",
+            "pos": "n.",
+            "common": "名声；声誉",
+            "context": "声誉、口碑；此处用于说明推荐对象得到好评。本处 enjoys a good reputation 表示“享有良好声誉”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Last but not least, it is so X that it never fails to attract me and leave a deep impression on me.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 39,
+          "end": 44,
+          "surface": "never",
+          "lemma": "never",
+          "id": "w3-39",
+          "detail": {
+            "ipa": "/ˈnevər/",
+            "pos": "adv.",
+            "common": "从不；绝不",
+            "context": "从不。本处 never fails to attract me 表示“总能吸引我，注意双重否定”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 45,
+          "end": 50,
+          "surface": "fails",
+          "lemma": "fail",
+          "id": "w3-45",
+          "detail": {
+            "ipa": "/feɪlz/",
+            "pos": "v.",
+            "common": "未能做到；失败；不及格",
+            "context": "未能做到。本处 never fails to attract me 表示“总能吸引我，注意双重否定”。",
+            "form": "fail 的 第三人称单数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 54,
+          "end": 61,
+          "surface": "attract",
+          "lemma": "attract",
+          "id": "w3-54",
+          "detail": {
+            "ipa": "/əˈtrækt/",
+            "pos": "v.",
+            "common": "吸引",
+            "context": "吸引。本处 never fails to attract me 表示“总能吸引我，注意双重否定”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 69,
+          "end": 74,
+          "surface": "leave",
+          "lemma": "leave",
+          "id": "w3-69",
+          "detail": {
+            "ipa": "/liːv/",
+            "pos": "v.",
+            "common": "离开；留下",
+            "context": "留下；与 impression 搭配表示留下印象。本处 leave a deep impression on me 表示“给我留下深刻印象”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 77,
+          "end": 81,
+          "surface": "deep",
+          "lemma": "deep",
+          "id": "w3-77",
+          "detail": {
+            "ipa": "/diːp/",
+            "pos": "adj.",
+            "common": "深的；深刻的",
+            "context": "深的。本处 leave a deep impression on me 表示“给我留下深刻印象”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 82,
+          "end": 92,
+          "surface": "impression",
+          "lemma": "impression",
+          "id": "w3-82",
+          "detail": {
+            "ipa": "/ɪmˈpreʃən/",
+            "pos": "n.",
+            "common": "印象；感想",
+            "context": "印象。本处 leave a deep impression on me 表示“给我留下深刻印象”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "X 可换：interesting / promising / yummy / splendid",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 5,
+          "end": 16,
+          "surface": "interesting",
+          "lemma": "interesting",
+          "id": "w4-5",
+          "detail": {
+            "ipa": "/ˈɪntrəstɪŋ/",
+            "pos": "adj.",
+            "common": "有趣的；引人入胜的",
+            "context": "有趣的。此处用于“X 可换：interesting / promising / yummy”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 19,
+          "end": 28,
+          "surface": "promising",
+          "lemma": "promising",
+          "id": "w4-19",
+          "detail": {
+            "ipa": "/ˈprɑːmɪsɪŋ/",
+            "pos": "adj.",
+            "common": "有前途的；有希望的",
+            "context": "有前途的。此处用于“interesting / promising / yummy / splendid”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 31,
+          "end": 36,
+          "surface": "yummy",
+          "lemma": "yummy",
+          "id": "w4-31",
+          "detail": {
+            "ipa": "/ˈjʌmi/",
+            "pos": "adj.",
+            "common": "美味的；好吃的",
+            "context": "美味的。此处用于“promising / yummy / splendid”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 39,
+          "end": 47,
+          "surface": "splendid",
+          "lemma": "splendid",
+          "id": "w4-39",
+          "detail": {
+            "ipa": "/ˈsplendɪd/",
+            "pos": "adj.",
+            "common": "极好的；壮丽的",
+            "context": "极好的。此处用于“yummy / splendid”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "I believe I fully meet your requirements. / I believe he/she fully meets your requirements.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 9,
+          "surface": "believe",
+          "lemma": "believe",
+          "id": "w5-2",
+          "detail": {
+            "ipa": "/bɪˈliːv/",
+            "pos": "v.",
+            "common": "相信；认为",
+            "context": "相信。此处用于“I believe I fully”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 12,
+          "end": 17,
+          "surface": "fully",
+          "lemma": "fully",
+          "id": "w5-12",
+          "detail": {
+            "ipa": "/ˈfʊli/",
+            "pos": "adv.",
+            "common": "充分地；完全地",
+            "context": "充分地。此处用于“I fully meet your”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 18,
+          "end": 22,
+          "surface": "meet",
+          "lemma": "meet",
+          "id": "w5-18",
+          "detail": {
+            "ipa": "/miːt/",
+            "pos": "v.",
+            "common": "遇见；满足；达到",
+            "context": "满足；meet requirements 指符合要求，不是见面。本处 meet your requirements 表示“满足你的要求”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 28,
+          "end": 40,
+          "surface": "requirements",
+          "lemma": "requirement",
+          "id": "w5-28",
+          "detail": {
+            "ipa": "/rɪˈkwaɪərmənts/",
+            "pos": "n.",
+            "common": "要求；条件；必需之物",
+            "context": "要求、条件；此处是任务或岗位对参与者的要求。本处 meet your requirements 表示“满足你的要求”。",
+            "form": "requirement 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 46,
+          "end": 53,
+          "surface": "believe",
+          "lemma": "believe",
+          "id": "w5-46",
+          "detail": {
+            "ipa": "/bɪˈliːv/",
+            "pos": "v.",
+            "common": "相信；认为",
+            "context": "相信。此处用于“I believe he/she”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 61,
+          "end": 66,
+          "surface": "fully",
+          "lemma": "fully",
+          "id": "w5-61",
+          "detail": {
+            "ipa": "/ˈfʊli/",
+            "pos": "adv.",
+            "common": "充分地；完全地",
+            "context": "充分地。此处用于“she fully meets your”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 67,
+          "end": 72,
+          "surface": "meets",
+          "lemma": "meet",
+          "id": "w5-67",
+          "detail": {
+            "ipa": "/miːts/",
+            "pos": "v.",
+            "common": "遇见；满足；达到",
+            "context": "满足；meet requirements 指符合要求，不是见面。本处 meets your requirements 表示“满足你的要求”。",
+            "form": "meet 的 第三人称单数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 78,
+          "end": 90,
+          "surface": "requirements",
+          "lemma": "requirement",
+          "id": "w5-78",
+          "detail": {
+            "ipa": "/rɪˈkwaɪərmənts/",
+            "pos": "n.",
+            "common": "要求；条件；必需之物",
+            "context": "要求、条件；此处是任务或岗位对参与者的要求。本处 meets your requirements 表示“满足你的要求”。",
+            "form": "requirement 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Over the past X years, I have maintained an average score of 90 and consistently performed as a straight-A student.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 9,
+          "end": 13,
+          "surface": "past",
+          "lemma": "past",
+          "id": "w6-9",
+          "detail": {
+            "ipa": "/pæst/",
+            "pos": "adj.",
+            "common": "过去的；以往的",
+            "context": "过去的。此处用于“the past X years”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 16,
+          "end": 21,
+          "surface": "years",
+          "lemma": "year",
+          "id": "w6-16",
+          "detail": {
+            "ipa": "/jɪrz/",
+            "pos": "n.",
+            "common": "年；年份",
+            "context": "年。此处用于“X years, I have”这一表达。",
+            "form": "year 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 30,
+          "end": 40,
+          "surface": "maintained",
+          "lemma": "maintain",
+          "id": "w6-30",
+          "detail": {
+            "ipa": "/meɪnˈteɪnd/",
+            "pos": "v.",
+            "common": "保持；维持；维护",
+            "context": "保持。本处 maintained an average score 表示“保持平均分”。",
+            "form": "maintain 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 44,
+          "end": 51,
+          "surface": "average",
+          "lemma": "average",
+          "id": "w6-44",
+          "detail": {
+            "ipa": "/ˈævərɪdʒ/",
+            "pos": "adj./n.",
+            "common": "平均的；通常的；平均数",
+            "context": "平均的。本处 maintained an average score 表示“保持平均分”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 52,
+          "end": 57,
+          "surface": "score",
+          "lemma": "score",
+          "id": "w6-52",
+          "detail": {
+            "ipa": "/skɔːr/",
+            "pos": "n.",
+            "common": "分数；成绩",
+            "context": "分数。本处 maintained an average score 表示“保持平均分”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 68,
+          "end": 80,
+          "surface": "consistently",
+          "lemma": "consistently",
+          "id": "w6-68",
+          "detail": {
+            "ipa": "/kənˈsɪstəntli/",
+            "pos": "adv.",
+            "common": "一贯地；持续地",
+            "context": "一贯地。本处 consistently performed as a straight-A student 表示“一直保持各科全优的表现”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 81,
+          "end": 90,
+          "surface": "performed",
+          "lemma": "perform",
+          "id": "w6-81",
+          "detail": {
+            "ipa": "/pərˈfɔːrmd/",
+            "pos": "v.",
+            "common": "表现；表演；执行",
+            "context": "表现。本处 consistently performed as a straight-A student 表示“一直保持各科全优的表现”。",
+            "form": "perform 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 96,
+          "end": 106,
+          "surface": "straight-A",
+          "lemma": "straight-a",
+          "id": "w6-96",
+          "detail": {
+            "ipa": "/ˌstreɪtˈeɪ/",
+            "pos": "adj.",
+            "common": "各科成绩全优的",
+            "context": "各科全优的；用于描述持续优秀的学习表现。本处 consistently performed as a straight-A student 表示“一直保持各科全优的表现”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 107,
+          "end": 114,
+          "surface": "student",
+          "lemma": "student",
+          "id": "w6-107",
+          "detail": {
+            "ipa": "/ˈstuːdənt/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生。本处 consistently performed as a straight-A student 表示“一直保持各科全优的表现”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "I am confident, optimistic and creative; more importantly, I have strong communication skills.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 5,
+          "end": 14,
+          "surface": "confident",
+          "lemma": "confident",
+          "id": "w7-5",
+          "detail": {
+            "ipa": "/ˈkɑːnfɪdənt/",
+            "pos": "adj.",
+            "common": "自信的；确信的",
+            "context": "自信的。本处 confident, optimistic and creative 表示“自信、乐观而且有创造力”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 16,
+          "end": 26,
+          "surface": "optimistic",
+          "lemma": "optimistic",
+          "id": "w7-16",
+          "detail": {
+            "ipa": "/ˌɑːptəˈmɪstɪk/",
+            "pos": "adj.",
+            "common": "乐观的",
+            "context": "乐观的。本处 confident, optimistic and creative 表示“自信、乐观而且有创造力”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 31,
+          "end": 39,
+          "surface": "creative",
+          "lemma": "creative",
+          "id": "w7-31",
+          "detail": {
+            "ipa": "/kriˈeɪtɪv/",
+            "pos": "adj.",
+            "common": "有创造力的；创新的",
+            "context": "有创造力的。本处 confident, optimistic and creative 表示“自信、乐观而且有创造力”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 46,
+          "end": 57,
+          "surface": "importantly",
+          "lemma": "importantly",
+          "id": "w7-46",
+          "detail": {
+            "ipa": "/ɪmˈpɔːrtəntli/",
+            "pos": "adv.",
+            "common": "重要地；值得重视的是",
+            "context": "重要地。本处 more importantly 表示“更重要的是”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 66,
+          "end": 72,
+          "surface": "strong",
+          "lemma": "strong",
+          "id": "w7-66",
+          "detail": {
+            "ipa": "/strɔːŋ/",
+            "pos": "adj.",
+            "common": "强烈的；强壮的；有力的",
+            "context": "强烈的。本处 strong communication skills 表示“良好的沟通能力”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 73,
+          "end": 86,
+          "surface": "communication",
+          "lemma": "communication",
+          "id": "w7-73",
+          "detail": {
+            "ipa": "/kəˌmjuːnɪˈkeɪʃən/",
+            "pos": "n.",
+            "common": "沟通；交流；通信",
+            "context": "沟通能力；指与他人交流、协作的能力。本处 strong communication skills 表示“良好的沟通能力”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 87,
+          "end": 93,
+          "surface": "skills",
+          "lemma": "skill",
+          "id": "w7-87",
+          "detail": {
+            "ipa": "/skɪlz/",
+            "pos": "n.",
+            "common": "技能；技巧；能力",
+            "context": "技能。本处 strong communication skills 表示“良好的沟通能力”。",
+            "form": "skill 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "I have worked as X and gained substantial experience in this field.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 7,
+          "end": 13,
+          "surface": "worked",
+          "lemma": "work",
+          "id": "w8-7",
+          "detail": {
+            "ipa": "/wɜːrkt/",
+            "pos": "v.",
+            "common": "工作；运转；作品；工作任务",
+            "context": "运转、工作；这里描述电子词典或按键能否正常使用。此处用于“have worked as X”这一表达。",
+            "form": "work 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 23,
+          "end": 29,
+          "surface": "gained",
+          "lemma": "gain",
+          "id": "w8-23",
+          "detail": {
+            "ipa": "/ɡeɪnd/",
+            "pos": "v.",
+            "common": "获得；取得；增加",
+            "context": "获得。本处 gained substantial experience in this field 表示“在这个领域积累了丰富经验”。",
+            "form": "gain 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 30,
+          "end": 41,
+          "surface": "substantial",
+          "lemma": "substantial",
+          "id": "w8-30",
+          "detail": {
+            "ipa": "/səbˈstænʃəl/",
+            "pos": "adj.",
+            "common": "大量的；可观的；实质性的",
+            "context": "大量的。本处 gained substantial experience in this field 表示“在这个领域积累了丰富经验”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 42,
+          "end": 52,
+          "surface": "experience",
+          "lemma": "experience",
+          "id": "w8-42",
+          "detail": {
+            "ipa": "/ɪkˈspɪriəns/",
+            "pos": "n.",
+            "common": "经历；经验；体验",
+            "context": "经历。本处 gained substantial experience in this field 表示“在这个领域积累了丰富经验”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 61,
+          "end": 66,
+          "surface": "field",
+          "lemma": "field",
+          "id": "w8-61",
+          "detail": {
+            "ipa": "/fiːld/",
+            "pos": "n.",
+            "common": "领域；专业；田野",
+            "context": "领域；指与申请岗位相关的专业或工作领域。本处 gained substantial experience in this field 表示“在这个领域积累了丰富经验”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "人称变化：申请／求职用 I；推荐他人时将 I / my 改为 he / she、his / her，并相应调整动词；告示中的志愿者可用 they / their。",
+      "kind": "sentence",
+      "items": []
+    },
+    {
+      "index": 10,
+      "text": "You are to write an email to James Cook, a newly-arrived Australian professor, recommending some tourist attractions in your city. Please give reasons for your recommendation.  Use “Li Ming” instead.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 11,
+          "end": 16,
+          "surface": "write",
+          "lemma": "write",
+          "id": "w10-11",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。本处 write an email 表示“写一封电子邮件”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 20,
+          "end": 25,
+          "surface": "email",
+          "lemma": "email",
+          "id": "w10-20",
+          "detail": {
+            "ipa": "/ˈiːmeɪl/",
+            "pos": "n.",
+            "common": "电子邮件",
+            "context": "电子邮件。本处 write an email 表示“写一封电子邮件”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 43,
+          "end": 56,
+          "surface": "newly-arrived",
+          "lemma": "newly-arrived",
+          "id": "w10-43",
+          "detail": {
+            "ipa": "/ˌnuːliəˈraɪvd/",
+            "pos": "adj.",
+            "common": "新到的；刚到任的",
+            "context": "新到的。此处用于“a newly-arrived Australian professor”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 68,
+          "end": 77,
+          "surface": "professor",
+          "lemma": "professor",
+          "id": "w10-68",
+          "detail": {
+            "ipa": "/prəˈfesər/",
+            "pos": "n.",
+            "common": "教授",
+            "context": "教授。此处用于“Australian professor, recommending some”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 79,
+          "end": 91,
+          "surface": "recommending",
+          "lemma": "recommend",
+          "id": "w10-79",
+          "detail": {
+            "ipa": "/ˌrekəˈmendɪŋ/",
+            "pos": "v.",
+            "common": "推荐；建议",
+            "context": "推荐。此处用于“professor, recommending some tourist”这一表达。",
+            "form": "recommend 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 97,
+          "end": 104,
+          "surface": "tourist",
+          "lemma": "tourist",
+          "id": "w10-97",
+          "detail": {
+            "ipa": "/ˈtʊrɪst/",
+            "pos": "n.",
+            "common": "游客；旅游者",
+            "context": "游客。本处 tourist attractions 表示“旅游景点”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 105,
+          "end": 116,
+          "surface": "attractions",
+          "lemma": "attraction",
+          "id": "w10-105",
+          "detail": {
+            "ipa": "/əˈtrækʃənz/",
+            "pos": "n.",
+            "common": "有吸引力的地方；吸引力；景点",
+            "context": "有吸引力的地方。本处 tourist attractions 表示“旅游景点”。",
+            "form": "attraction 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 125,
+          "end": 129,
+          "surface": "city",
+          "lemma": "city",
+          "id": "w10-125",
+          "detail": {
+            "ipa": "/ˈsɪti/",
+            "pos": "n.",
+            "common": "城市；都市",
+            "context": "城市。此处用于“your city. Please give”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 138,
+          "end": 142,
+          "surface": "give",
+          "lemma": "give",
+          "id": "w10-138",
+          "detail": {
+            "ipa": "/ɡɪv/",
+            "pos": "v.",
+            "common": "给；提供；作出",
+            "context": "给出、提供；此处用于提出建议、理由或信息。本处 give reasons for your recommendation 表示“说明推荐理由”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 143,
+          "end": 150,
+          "surface": "reasons",
+          "lemma": "reason",
+          "id": "w10-143",
+          "detail": {
+            "ipa": "/ˈriːzənz/",
+            "pos": "n.",
+            "common": "原因；理由",
+            "context": "原因。本处 give reasons for your recommendation 表示“说明推荐理由”。",
+            "form": "reason 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 160,
+          "end": 174,
+          "surface": "recommendation",
+          "lemma": "recommendation",
+          "id": "w10-160",
+          "detail": {
+            "ipa": "/ˌrekəmenˈdeɪʃən/",
+            "pos": "n.",
+            "common": "推荐；建议",
+            "context": "推荐。本处 give reasons for your recommendation 表示“说明推荐理由”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 177,
+          "end": 180,
+          "surface": "Use",
+          "lemma": "use",
+          "id": "w10-177",
+          "detail": {
+            "ipa": "/juːz/",
+            "pos": "v.",
+            "common": "使用；利用",
+            "context": "使用。本处 Use “Li Ming” instead 表示“用“李明”代替真实姓名”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 191,
+          "end": 198,
+          "surface": "instead",
+          "lemma": "instead",
+          "id": "w10-191",
+          "detail": {
+            "ipa": "/ɪnˈsted/",
+            "pos": "adv.",
+            "common": "代替；反而",
+            "context": "代替。本处 Use “Li Ming” instead 表示“用“李明”代替真实姓名”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "Dear Professor Cook,",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "Dear",
+          "lemma": "dear",
+          "id": "w11-0",
+          "detail": {
+            "ipa": "/dɪr/",
+            "pos": "adj.",
+            "common": "亲爱的；珍贵的",
+            "context": "亲爱的、尊敬的；用于信件开头的礼貌称呼。本处 Dear Professor 表示“对教授的礼貌称呼”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 5,
+          "end": 14,
+          "surface": "Professor",
+          "lemma": "professor",
+          "id": "w11-5",
+          "detail": {
+            "ipa": "/prəˈfesər/",
+            "pos": "n.",
+            "common": "教授",
+            "context": "教授。本处 Dear Professor 表示“对教授的礼貌称呼”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "I am very glad to know that you have arrived in our city, and I am writing this email to recommend the Palace Museum and the Summer Palace to you.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 5,
+          "end": 9,
+          "surface": "very",
+          "lemma": "very",
+          "id": "w12-5",
+          "detail": {
+            "ipa": "/ˈveri/",
+            "pos": "adv.",
+            "common": "非常；很",
+            "context": "非常。此处用于“am very glad to”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "glad",
+          "lemma": "glad",
+          "id": "w12-10",
+          "detail": {
+            "ipa": "/ɡlæd/",
+            "pos": "adj.",
+            "common": "高兴的；乐意的",
+            "context": "高兴的。此处用于“very glad to know”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 18,
+          "end": 22,
+          "surface": "know",
+          "lemma": "know",
+          "id": "w12-18",
+          "detail": {
+            "ipa": "/noʊ/",
+            "pos": "v.",
+            "common": "知道；了解",
+            "context": "知道。此处用于“to know that you”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 37,
+          "end": 44,
+          "surface": "arrived",
+          "lemma": "arrive",
+          "id": "w12-37",
+          "detail": {
+            "ipa": "/əˈraɪvd/",
+            "pos": "v.",
+            "common": "到达；到来",
+            "context": "到达。本处 arrived in our city 表示“来到我们的城市”。",
+            "form": "arrive 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 52,
+          "end": 56,
+          "surface": "city",
+          "lemma": "city",
+          "id": "w12-52",
+          "detail": {
+            "ipa": "/ˈsɪti/",
+            "pos": "n.",
+            "common": "城市；都市",
+            "context": "城市。本处 arrived in our city 表示“来到我们的城市”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 67,
+          "end": 74,
+          "surface": "writing",
+          "lemma": "write",
+          "id": "w12-67",
+          "detail": {
+            "ipa": "/ˈraɪtɪŋ/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。本处 am writing this email 表示“写这封电子邮件，接下来说明写信目的”。",
+            "form": "write 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 80,
+          "end": 85,
+          "surface": "email",
+          "lemma": "email",
+          "id": "w12-80",
+          "detail": {
+            "ipa": "/ˈiːmeɪl/",
+            "pos": "n.",
+            "common": "电子邮件",
+            "context": "电子邮件。本处 am writing this email 表示“写这封电子邮件，接下来说明写信目的”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 89,
+          "end": 98,
+          "surface": "recommend",
+          "lemma": "recommend",
+          "id": "w12-89",
+          "detail": {
+            "ipa": "/ˌrekəˈmend/",
+            "pos": "v.",
+            "common": "推荐；建议",
+            "context": "推荐。此处用于“to recommend the Palace”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "The reasons for recommending these attractions to you are as follows. First and foremost, they can bring you numerous benefits, such as broadening your horizons, enriching your life and deepening your understanding of traditional culture. In addition, these attractions are widely recognized and enjoy good reputations. Last but not least, the Palace Museum is so splendid that it never fails to attract me and leave a deep impression on me.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 11,
+          "surface": "reasons",
+          "lemma": "reason",
+          "id": "w13-4",
+          "detail": {
+            "ipa": "/ˈriːzənz/",
+            "pos": "n.",
+            "common": "原因；理由",
+            "context": "原因。本处 reasons for recommending 表示“推荐的理由”。",
+            "form": "reason 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 16,
+          "end": 28,
+          "surface": "recommending",
+          "lemma": "recommend",
+          "id": "w13-16",
+          "detail": {
+            "ipa": "/ˌrekəˈmendɪŋ/",
+            "pos": "v.",
+            "common": "推荐；建议",
+            "context": "推荐。本处 reasons for recommending 表示“推荐的理由”。",
+            "form": "recommend 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 35,
+          "end": 46,
+          "surface": "attractions",
+          "lemma": "attraction",
+          "id": "w13-35",
+          "detail": {
+            "ipa": "/əˈtrækʃənz/",
+            "pos": "n.",
+            "common": "有吸引力的地方；吸引力；景点",
+            "context": "有吸引力的地方。此处用于“these attractions to you”这一表达。",
+            "form": "attraction 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 61,
+          "end": 68,
+          "surface": "follows",
+          "lemma": "follow",
+          "id": "w13-61",
+          "detail": {
+            "ipa": "/ˈfɑːloʊz/",
+            "pos": "v.",
+            "common": "跟随；接着出现；遵循",
+            "context": "如下；as follows 用于引出具体理由、计划或纪要内容。本处 as follows 表示“如下，用来引出后续内容”。",
+            "form": "follow 的 第三人称单数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 80,
+          "end": 88,
+          "surface": "foremost",
+          "lemma": "foremost",
+          "id": "w13-80",
+          "detail": {
+            "ipa": "/ˈfɔːrmoʊst/",
+            "pos": "adv.",
+            "common": "首先；最重要地",
+            "context": "最重要地；first and foremost 用于引出第一个重点。本处 First and foremost 表示“首先，最重要的是”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 99,
+          "end": 104,
+          "surface": "bring",
+          "lemma": "bring",
+          "id": "w13-99",
+          "detail": {
+            "ipa": "/brɪŋ/",
+            "pos": "v.",
+            "common": "带来；拿来",
+            "context": "带来。此处用于“can bring you numerous”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 109,
+          "end": 117,
+          "surface": "numerous",
+          "lemma": "numerous",
+          "id": "w13-109",
+          "detail": {
+            "ipa": "/ˈnuːmərəs/",
+            "pos": "adj.",
+            "common": "许多的；众多的",
+            "context": "许多的。本处 numerous benefits 表示“许多益处”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 118,
+          "end": 126,
+          "surface": "benefits",
+          "lemma": "benefit",
+          "id": "w13-118",
+          "detail": {
+            "ipa": "/ˈbenɪfɪts/",
+            "pos": "n.",
+            "common": "好处；益处；利益",
+            "context": "好处。本处 numerous benefits 表示“许多益处”。",
+            "form": "benefit 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 136,
+          "end": 146,
+          "surface": "broadening",
+          "lemma": "broaden",
+          "id": "w13-136",
+          "detail": {
+            "ipa": "/ˈbrɔːdənɪŋ/",
+            "pos": "v.",
+            "common": "拓宽；扩大",
+            "context": "拓宽。本处 broadening your horizons 表示“开阔你的眼界”。",
+            "form": "broaden 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 152,
+          "end": 160,
+          "surface": "horizons",
+          "lemma": "horizon",
+          "id": "w13-152",
+          "detail": {
+            "ipa": "/həˈraɪzənz/",
+            "pos": "n.",
+            "common": "地平线；视野；眼界",
+            "context": "眼界、见识；broaden horizons 是开阔视野，不是拓宽地平线。本处 broadening your horizons 表示“开阔你的眼界”。",
+            "form": "horizon 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 162,
+          "end": 171,
+          "surface": "enriching",
+          "lemma": "enrich",
+          "id": "w13-162",
+          "detail": {
+            "ipa": "/ɪnˈrɪtʃɪŋ/",
+            "pos": "v.",
+            "common": "丰富；充实",
+            "context": "丰富；使校园生活、个人生活或经历更加充实。此处用于“horizons, enriching your life”这一表达。",
+            "form": "enrich 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 177,
+          "end": 181,
+          "surface": "life",
+          "lemma": "life",
+          "id": "w13-177",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生活；生命",
+            "context": "生活。此处用于“your life and deepening”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 186,
+          "end": 195,
+          "surface": "deepening",
+          "lemma": "deepen",
+          "id": "w13-186",
+          "detail": {
+            "ipa": "/ˈdiːpənɪŋ/",
+            "pos": "v.",
+            "common": "加深；深化",
+            "context": "加深。本处 deepening your understanding 表示“加深你的理解”。",
+            "form": "deepen 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 201,
+          "end": 214,
+          "surface": "understanding",
+          "lemma": "understanding",
+          "id": "w13-201",
+          "detail": {
+            "ipa": "/ˌʌndərˈstændɪŋ/",
+            "pos": "n.",
+            "common": "理解；认识",
+            "context": "理解。本处 deepening your understanding 表示“加深你的理解”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 218,
+          "end": 229,
+          "surface": "traditional",
+          "lemma": "traditional",
+          "id": "w13-218",
+          "detail": {
+            "ipa": "/trəˈdɪʃənəl/",
+            "pos": "adj.",
+            "common": "传统的；习俗的",
+            "context": "传统的。本处 traditional culture 表示“传统文化”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 230,
+          "end": 237,
+          "surface": "culture",
+          "lemma": "culture",
+          "id": "w13-230",
+          "detail": {
+            "ipa": "/ˈkʌltʃər/",
+            "pos": "n.",
+            "common": "文化；文明；习俗",
+            "context": "文化。本处 traditional culture 表示“传统文化”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 242,
+          "end": 250,
+          "surface": "addition",
+          "lemma": "addition",
+          "id": "w13-242",
+          "detail": {
+            "ipa": "/əˈdɪʃən/",
+            "pos": "n.",
+            "common": "增加；添加物",
+            "context": "在 in addition 中表示“此外”，衔接补充信息。本处 In addition 表示“此外，用于补充另一点”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 258,
+          "end": 269,
+          "surface": "attractions",
+          "lemma": "attraction",
+          "id": "w13-258",
+          "detail": {
+            "ipa": "/əˈtrækʃənz/",
+            "pos": "n.",
+            "common": "有吸引力的地方；吸引力；景点",
+            "context": "有吸引力的地方。此处用于“these attractions are widely”这一表达。",
+            "form": "attraction 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 274,
+          "end": 280,
+          "surface": "widely",
+          "lemma": "widely",
+          "id": "w13-274",
+          "detail": {
+            "ipa": "/ˈwaɪdli/",
+            "pos": "adv.",
+            "common": "广泛地；普遍地",
+            "context": "广泛地。本处 widely recognized 表示“广受认可”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 281,
+          "end": 291,
+          "surface": "recognized",
+          "lemma": "recognize",
+          "id": "w13-281",
+          "detail": {
+            "ipa": "/ˈrekəɡnaɪzd/",
+            "pos": "v.",
+            "common": "认出；认可；承认",
+            "context": "认出。本处 widely recognized 表示“广受认可”。",
+            "form": "recognize 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 296,
+          "end": 301,
+          "surface": "enjoy",
+          "lemma": "enjoy",
+          "id": "w13-296",
+          "detail": {
+            "ipa": "/ɪnˈdʒɔɪ/",
+            "pos": "v.",
+            "common": "享受；喜欢；享有",
+            "context": "享受。本处 enjoy good reputations 表示“享有良好声誉”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 302,
+          "end": 306,
+          "surface": "good",
+          "lemma": "good",
+          "id": "w13-302",
+          "detail": {
+            "ipa": "/ɡʊd/",
+            "pos": "adj.",
+            "common": "好的；优秀的",
+            "context": "好的。本处 enjoy good reputations 表示“享有良好声誉”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 307,
+          "end": 318,
+          "surface": "reputations",
+          "lemma": "reputation",
+          "id": "w13-307",
+          "detail": {
+            "ipa": "/ˌrepjəˈteɪʃənz/",
+            "pos": "n.",
+            "common": "名声；声誉",
+            "context": "声誉、口碑；此处用于说明推荐对象得到好评。本处 enjoy good reputations 表示“享有良好声誉”。",
+            "form": "reputation 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 364,
+          "end": 372,
+          "surface": "splendid",
+          "lemma": "splendid",
+          "id": "w13-364",
+          "detail": {
+            "ipa": "/ˈsplendɪd/",
+            "pos": "adj.",
+            "common": "极好的；壮丽的",
+            "context": "极好的。此处用于“so splendid that it”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 381,
+          "end": 386,
+          "surface": "never",
+          "lemma": "never",
+          "id": "w13-381",
+          "detail": {
+            "ipa": "/ˈnevər/",
+            "pos": "adv.",
+            "common": "从不；绝不",
+            "context": "从不。本处 never fails to attract me 表示“总能吸引我，注意双重否定”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 387,
+          "end": 392,
+          "surface": "fails",
+          "lemma": "fail",
+          "id": "w13-387",
+          "detail": {
+            "ipa": "/feɪlz/",
+            "pos": "v.",
+            "common": "未能做到；失败；不及格",
+            "context": "未能做到。本处 never fails to attract me 表示“总能吸引我，注意双重否定”。",
+            "form": "fail 的 第三人称单数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 396,
+          "end": 403,
+          "surface": "attract",
+          "lemma": "attract",
+          "id": "w13-396",
+          "detail": {
+            "ipa": "/əˈtrækt/",
+            "pos": "v.",
+            "common": "吸引",
+            "context": "吸引。本处 never fails to attract me 表示“总能吸引我，注意双重否定”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 411,
+          "end": 416,
+          "surface": "leave",
+          "lemma": "leave",
+          "id": "w13-411",
+          "detail": {
+            "ipa": "/liːv/",
+            "pos": "v.",
+            "common": "离开；留下",
+            "context": "留下；与 impression 搭配表示留下印象。本处 leave a deep impression on me 表示“给我留下深刻印象”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 419,
+          "end": 423,
+          "surface": "deep",
+          "lemma": "deep",
+          "id": "w13-419",
+          "detail": {
+            "ipa": "/diːp/",
+            "pos": "adj.",
+            "common": "深的；深刻的",
+            "context": "深的。本处 leave a deep impression on me 表示“给我留下深刻印象”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 424,
+          "end": 434,
+          "surface": "impression",
+          "lemma": "impression",
+          "id": "w13-424",
+          "detail": {
+            "ipa": "/ɪmˈpreʃən/",
+            "pos": "n.",
+            "common": "印象；感想",
+            "context": "印象。本处 leave a deep impression on me 表示“给我留下深刻印象”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "I sincerely hope that you can accept my recommendation. I'm looking forward to hearing from you.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 11,
+          "surface": "sincerely",
+          "lemma": "sincerely",
+          "id": "w14-2",
+          "detail": {
+            "ipa": "/sɪnˈsɪrli/",
+            "pos": "adv.",
+            "common": "真诚地；诚挚地",
+            "context": "真诚地；正文中表示诚恳态度，落款 Yours sincerely 则是礼貌结尾。本处 sincerely hope 表示“真诚地希望”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 12,
+          "end": 16,
+          "surface": "hope",
+          "lemma": "hope",
+          "id": "w14-12",
+          "detail": {
+            "ipa": "/hoʊp/",
+            "pos": "v.",
+            "common": "希望；期望",
+            "context": "希望。本处 sincerely hope 表示“真诚地希望”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 30,
+          "end": 36,
+          "surface": "accept",
+          "lemma": "accept",
+          "id": "w14-30",
+          "detail": {
+            "ipa": "/əkˈsept/",
+            "pos": "v.",
+            "common": "接受；同意",
+            "context": "接受。本处 accept my recommendation 表示“接受我的推荐”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 40,
+          "end": 54,
+          "surface": "recommendation",
+          "lemma": "recommendation",
+          "id": "w14-40",
+          "detail": {
+            "ipa": "/ˌrekəmenˈdeɪʃən/",
+            "pos": "n.",
+            "common": "推荐；建议",
+            "context": "推荐。本处 accept my recommendation 表示“接受我的推荐”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 60,
+          "end": 67,
+          "surface": "looking",
+          "lemma": "look",
+          "id": "w14-60",
+          "detail": {
+            "ipa": "/ˈlʊkɪŋ/",
+            "pos": "v.",
+            "common": "看；看起来；期待",
+            "context": "看。本处 looking forward to hearing from you 表示“期待收到你的回复”。",
+            "form": "look 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 68,
+          "end": 75,
+          "surface": "forward",
+          "lemma": "forward",
+          "id": "w14-68",
+          "detail": {
+            "ipa": "/ˈfɔːrwərd/",
+            "pos": "adv.",
+            "common": "向前；往前",
+            "context": "在 look forward to 中表达期待；不是让对方往前走。本处 looking forward to hearing from you 表示“期待收到你的回复”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 79,
+          "end": 86,
+          "surface": "hearing",
+          "lemma": "hear",
+          "id": "w14-79",
+          "detail": {
+            "ipa": "/ˈhɪrɪŋ/",
+            "pos": "v.",
+            "common": "听见；听说；得知",
+            "context": "听见。本处 looking forward to hearing from you 表示“期待收到你的回复”。",
+            "form": "hear 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "Yours sincerely,",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 6,
+          "end": 15,
+          "surface": "sincerely",
+          "lemma": "sincerely",
+          "id": "w15-6",
+          "detail": {
+            "ipa": "/sɪnˈsɪrli/",
+            "pos": "adv.",
+            "common": "真诚地；诚挚地",
+            "context": "真诚地；正文中表示诚恳态度，落款 Yours sincerely 则是礼貌结尾。本处 Yours sincerely 表示“书信结尾的礼貌用语，相当于“此致／谨上””。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": "Li Ming",
+      "kind": "sentence",
+      "items": []
+    },
+    {
+      "index": 17,
+      "text": "Dear Professor Cook,",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "Dear",
+          "lemma": "dear",
+          "id": "w17-0",
+          "detail": {
+            "ipa": "/dɪr/",
+            "pos": "adj.",
+            "common": "亲爱的；珍贵的",
+            "context": "亲爱的、尊敬的；用于信件开头的礼貌称呼。本处 Dear Professor 表示“对教授的礼貌称呼”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 5,
+          "end": 14,
+          "surface": "Professor",
+          "lemma": "professor",
+          "id": "w17-5",
+          "detail": {
+            "ipa": "/prəˈfesər/",
+            "pos": "n.",
+            "common": "教授",
+            "context": "教授。本处 Dear Professor 表示“对教授的礼貌称呼”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": "Welcome to our city. If you have time for sightseeing, I strongly recommend the Palace Museum and the Summer Palace.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "Welcome",
+          "lemma": "welcome",
+          "id": "w18-0",
+          "detail": {
+            "ipa": "/ˈwelkəm/",
+            "pos": "v.",
+            "common": "欢迎；迎接",
+            "context": "欢迎。此处用于“Welcome to our”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 15,
+          "end": 19,
+          "surface": "city",
+          "lemma": "city",
+          "id": "w18-15",
+          "detail": {
+            "ipa": "/ˈsɪti/",
+            "pos": "n.",
+            "common": "城市；都市",
+            "context": "城市。此处用于“our city. If you”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 33,
+          "end": 37,
+          "surface": "time",
+          "lemma": "time",
+          "id": "w18-33",
+          "detail": {
+            "ipa": "/taɪm/",
+            "pos": "n.",
+            "common": "时间；时刻；次数",
+            "context": "时间。本处 time for sightseeing 表示“可用于观光的时间”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 42,
+          "end": 53,
+          "surface": "sightseeing",
+          "lemma": "sightseeing",
+          "id": "w18-42",
+          "detail": {
+            "ipa": "/ˈsaɪtsiːɪŋ/",
+            "pos": "n.",
+            "common": "观光；游览",
+            "context": "观光。本处 time for sightseeing 表示“可用于观光的时间”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 57,
+          "end": 65,
+          "surface": "strongly",
+          "lemma": "strongly",
+          "id": "w18-57",
+          "detail": {
+            "ipa": "/ˈstrɔːŋli/",
+            "pos": "adv.",
+            "common": "强烈地；非常",
+            "context": "强烈地。本处 strongly recommend 表示“强烈推荐”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 66,
+          "end": 75,
+          "surface": "recommend",
+          "lemma": "recommend",
+          "id": "w18-66",
+          "detail": {
+            "ipa": "/ˌrekəˈmend/",
+            "pos": "v.",
+            "common": "推荐；建议",
+            "context": "推荐。本处 strongly recommend 表示“强烈推荐”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "text": "The Palace Museum is ideal for learning about imperial architecture, traditional art and Chinese history, while the Summer Palace offers beautiful gardens and a more relaxing atmosphere. Both places are easy to reach by public transport and can give a first-time visitor a vivid impression of Beijing's cultural heritage. If your schedule is limited, you can visit the Palace Museum in the morning and spend the afternoon walking around the lake at the Summer Palace.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 21,
+          "end": 26,
+          "surface": "ideal",
+          "lemma": "ideal",
+          "id": "w19-21",
+          "detail": {
+            "ipa": "/aɪˈdiːəl/",
+            "pos": "adj.",
+            "common": "理想的；最合适的",
+            "context": "理想的。本处 ideal for learning 表示“非常适合学习、了解”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 31,
+          "end": 39,
+          "surface": "learning",
+          "lemma": "learn",
+          "id": "w19-31",
+          "detail": {
+            "ipa": "/lɜːrnɪŋ/",
+            "pos": "v.",
+            "common": "学习；学会",
+            "context": "学习。本处 ideal for learning 表示“非常适合学习、了解”。",
+            "form": "learn 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 46,
+          "end": 54,
+          "surface": "imperial",
+          "lemma": "imperial",
+          "id": "w19-46",
+          "detail": {
+            "ipa": "/ɪmˈpɪriəl/",
+            "pos": "adj.",
+            "common": "帝国的；皇家的",
+            "context": "帝国的。本处 imperial architecture 表示“皇家建筑”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 55,
+          "end": 67,
+          "surface": "architecture",
+          "lemma": "architecture",
+          "id": "w19-55",
+          "detail": {
+            "ipa": "/ˈɑːrkətektʃər/",
+            "pos": "n.",
+            "common": "建筑；建筑风格；建筑学",
+            "context": "建筑。本处 imperial architecture 表示“皇家建筑”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 69,
+          "end": 80,
+          "surface": "traditional",
+          "lemma": "traditional",
+          "id": "w19-69",
+          "detail": {
+            "ipa": "/trəˈdɪʃənəl/",
+            "pos": "adj.",
+            "common": "传统的；习俗的",
+            "context": "传统的。本处 traditional art 表示“传统艺术”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 81,
+          "end": 84,
+          "surface": "art",
+          "lemma": "art",
+          "id": "w19-81",
+          "detail": {
+            "ipa": "/ɑːrt/",
+            "pos": "n.",
+            "common": "艺术；美术；技巧",
+            "context": "艺术。本处 traditional art 表示“传统艺术”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 89,
+          "end": 96,
+          "surface": "Chinese",
+          "lemma": "chinese",
+          "id": "w19-89",
+          "detail": {
+            "ipa": "/tʃaɪˈniːz/",
+            "pos": "adj.",
+            "common": "中国的；汉语的",
+            "context": "中国的或汉语的；这里限定后面的具体名词。本处 Chinese history 表示“中国历史”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 97,
+          "end": 104,
+          "surface": "history",
+          "lemma": "history",
+          "id": "w19-97",
+          "detail": {
+            "ipa": "/ˈhɪstəri/",
+            "pos": "n.",
+            "common": "历史；经历",
+            "context": "历史。本处 Chinese history 表示“中国历史”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 130,
+          "end": 136,
+          "surface": "offers",
+          "lemma": "offer",
+          "id": "w19-130",
+          "detail": {
+            "ipa": "/ˈɔːfərz/",
+            "pos": "v.",
+            "common": "提供；给予；提出",
+            "context": "提供。此处用于“Palace offers beautiful gardens”这一表达。",
+            "form": "offer 的 第三人称单数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 137,
+          "end": 146,
+          "surface": "beautiful",
+          "lemma": "beautiful",
+          "id": "w19-137",
+          "detail": {
+            "ipa": "/ˈbjuːtəfəl/",
+            "pos": "adj.",
+            "common": "美丽的；优美的",
+            "context": "美丽的。本处 beautiful gardens 表示“美丽的园林”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 147,
+          "end": 154,
+          "surface": "gardens",
+          "lemma": "garden",
+          "id": "w19-147",
+          "detail": {
+            "ipa": "/ˈɡɑːrdənz/",
+            "pos": "n.",
+            "common": "花园；园林",
+            "context": "花园。本处 beautiful gardens 表示“美丽的园林”。",
+            "form": "garden 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 166,
+          "end": 174,
+          "surface": "relaxing",
+          "lemma": "relax",
+          "id": "w19-166",
+          "detail": {
+            "ipa": "/rɪˈlæksɪŋ/",
+            "pos": "adj.",
+            "common": "令人放松的；轻松的",
+            "context": "令人放松的。本处 a more relaxing atmosphere 表示“更加轻松的氛围”。",
+            "form": "relax 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 175,
+          "end": 185,
+          "surface": "atmosphere",
+          "lemma": "atmosphere",
+          "id": "w19-175",
+          "detail": {
+            "ipa": "/ˈætməsfɪr/",
+            "pos": "n.",
+            "common": "气氛；氛围；大气",
+            "context": "气氛。本处 a more relaxing atmosphere 表示“更加轻松的氛围”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 192,
+          "end": 198,
+          "surface": "places",
+          "lemma": "place",
+          "id": "w19-192",
+          "detail": {
+            "ipa": "/pleɪsɪz/",
+            "pos": "n.",
+            "common": "地点；场所；地方",
+            "context": "地点。此处用于“Both places are easy”这一表达。",
+            "form": "place 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 203,
+          "end": 207,
+          "surface": "easy",
+          "lemma": "easy",
+          "id": "w19-203",
+          "detail": {
+            "ipa": "/ˈiːzi/",
+            "pos": "adj.",
+            "common": "容易的；轻松的；不费力的",
+            "context": "容易的。本处 easy to reach by public transport 表示“乘公共交通容易抵达”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 211,
+          "end": 216,
+          "surface": "reach",
+          "lemma": "reach",
+          "id": "w19-211",
+          "detail": {
+            "ipa": "/riːtʃ/",
+            "pos": "v.",
+            "common": "到达；抵达；伸手够到",
+            "context": "到达；说明乘公共交通可以方便地抵达景点。本处 easy to reach by public transport 表示“乘公共交通容易抵达”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 220,
+          "end": 226,
+          "surface": "public",
+          "lemma": "public",
+          "id": "w19-220",
+          "detail": {
+            "ipa": "/ˈpʌblɪk/",
+            "pos": "adj.",
+            "common": "公众的；公共的；公开的",
+            "context": "公众的。本处 easy to reach by public transport 表示“乘公共交通容易抵达”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 227,
+          "end": 236,
+          "surface": "transport",
+          "lemma": "transport",
+          "id": "w19-227",
+          "detail": {
+            "ipa": "/ˈtrænspɔːrt/",
+            "pos": "n.",
+            "common": "交通运输；交通工具",
+            "context": "交通运输。本处 easy to reach by public transport 表示“乘公共交通容易抵达”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 245,
+          "end": 249,
+          "surface": "give",
+          "lemma": "give",
+          "id": "w19-245",
+          "detail": {
+            "ipa": "/ɡɪv/",
+            "pos": "v.",
+            "common": "给；提供；作出",
+            "context": "给出、提供；此处用于提出建议、理由或信息。此处用于“can give a first-time”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 252,
+          "end": 262,
+          "surface": "first-time",
+          "lemma": "first-time",
+          "id": "w19-252",
+          "detail": {
+            "ipa": "/ˈfɜːrstˌtaɪm/",
+            "pos": "adj.",
+            "common": "初次的；第一次的",
+            "context": "初次的。本处 first-time visitor 表示“初次来访的游客”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 263,
+          "end": 270,
+          "surface": "visitor",
+          "lemma": "visitor",
+          "id": "w19-263",
+          "detail": {
+            "ipa": "/ˈvɪzɪtər/",
+            "pos": "n.",
+            "common": "访客；游客",
+            "context": "访客。本处 first-time visitor 表示“初次来访的游客”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 273,
+          "end": 278,
+          "surface": "vivid",
+          "lemma": "vivid",
+          "id": "w19-273",
+          "detail": {
+            "ipa": "/ˈvɪvɪd/",
+            "pos": "adj.",
+            "common": "生动的；鲜明的",
+            "context": "生动的。此处用于“a vivid impression of”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 279,
+          "end": 289,
+          "surface": "impression",
+          "lemma": "impression",
+          "id": "w19-279",
+          "detail": {
+            "ipa": "/ɪmˈpreʃən/",
+            "pos": "n.",
+            "common": "印象；感想",
+            "context": "印象。此处用于“vivid impression of Beijing's”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 303,
+          "end": 311,
+          "surface": "cultural",
+          "lemma": "cultural",
+          "id": "w19-303",
+          "detail": {
+            "ipa": "/ˈkʌltʃərəl/",
+            "pos": "adj.",
+            "common": "文化的；与文化或艺术有关的",
+            "context": "文化的。本处 cultural heritage 表示“文化遗产”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 312,
+          "end": 320,
+          "surface": "heritage",
+          "lemma": "heritage",
+          "id": "w19-312",
+          "detail": {
+            "ipa": "/ˈherɪtɪdʒ/",
+            "pos": "n.",
+            "common": "遗产；传统；传承",
+            "context": "遗产。本处 cultural heritage 表示“文化遗产”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 330,
+          "end": 338,
+          "surface": "schedule",
+          "lemma": "schedule",
+          "id": "w19-330",
+          "detail": {
+            "ipa": "/ˈskedʒuːl/",
+            "pos": "n.",
+            "common": "时间表；日程安排",
+            "context": "时间表。本处 your schedule is limited 表示“你的时间安排比较紧张”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 342,
+          "end": 349,
+          "surface": "limited",
+          "lemma": "limit",
+          "id": "w19-342",
+          "detail": {
+            "ipa": "/ˈlɪmɪtɪd/",
+            "pos": "adj.",
+            "common": "有限的；受限制的",
+            "context": "有限的。本处 your schedule is limited 表示“你的时间安排比较紧张”。",
+            "form": "limit 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 359,
+          "end": 364,
+          "surface": "visit",
+          "lemma": "visit",
+          "id": "w19-359",
+          "detail": {
+            "ipa": "/ˈvɪzɪt/",
+            "pos": "v.",
+            "common": "参观；访问；探访",
+            "context": "参观、走访；根据具体对象，可指参观景点或走访老房屋。此处用于“can visit the Palace”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 390,
+          "end": 397,
+          "surface": "morning",
+          "lemma": "morning",
+          "id": "w19-390",
+          "detail": {
+            "ipa": "/ˈmɔːrnɪŋ/",
+            "pos": "n.",
+            "common": "早晨；上午",
+            "context": "早晨。本处 in the morning 表示“在上午”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 402,
+          "end": 407,
+          "surface": "spend",
+          "lemma": "spend",
+          "id": "w19-402",
+          "detail": {
+            "ipa": "/spend/",
+            "pos": "v.",
+            "common": "花费；度过",
+            "context": "花费。本处 spend the afternoon walking around the lake 表示“下午沿着湖边散步”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 412,
+          "end": 421,
+          "surface": "afternoon",
+          "lemma": "afternoon",
+          "id": "w19-412",
+          "detail": {
+            "ipa": "/ˌæftərˈnuːn/",
+            "pos": "n.",
+            "common": "下午",
+            "context": "下午。本处 spend the afternoon walking around the lake 表示“下午沿着湖边散步”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 422,
+          "end": 429,
+          "surface": "walking",
+          "lemma": "walk",
+          "id": "w19-422",
+          "detail": {
+            "ipa": "/wɔːkɪŋ/",
+            "pos": "v.",
+            "common": "步行；散步",
+            "context": "散步；描述在颐和园沿湖步行的行程。本处 spend the afternoon walking around the lake 表示“下午沿着湖边散步”。",
+            "form": "walk 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 441,
+          "end": 445,
+          "surface": "lake",
+          "lemma": "lake",
+          "id": "w19-441",
+          "detail": {
+            "ipa": "/leɪk/",
+            "pos": "n.",
+            "common": "湖；湖泊",
+            "context": "湖。本处 spend the afternoon walking around the lake 表示“下午沿着湖边散步”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "text": "I hope these suggestions make your stay more enjoyable.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 6,
+          "surface": "hope",
+          "lemma": "hope",
+          "id": "w20-2",
+          "detail": {
+            "ipa": "/hoʊp/",
+            "pos": "v.",
+            "common": "希望；期望",
+            "context": "希望。此处用于“I hope these suggestions”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 13,
+          "end": 24,
+          "surface": "suggestions",
+          "lemma": "suggestion",
+          "id": "w20-13",
+          "detail": {
+            "ipa": "/səˈdʒestʃənz/",
+            "pos": "n.",
+            "common": "建议；提议",
+            "context": "建议。此处用于“these suggestions make your”这一表达。",
+            "form": "suggestion 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 25,
+          "end": 29,
+          "surface": "make",
+          "lemma": "make",
+          "id": "w20-25",
+          "detail": {
+            "ipa": "/meɪk/",
+            "pos": "v.",
+            "common": "制作；使得；作出",
+            "context": "使、让；表示使生活或经历变得更加丰富愉快。本处 make your stay more enjoyable 表示“使你的逗留更加愉快”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 35,
+          "end": 39,
+          "surface": "stay",
+          "lemma": "stay",
+          "id": "w20-35",
+          "detail": {
+            "ipa": "/steɪ/",
+            "pos": "n.",
+            "common": "停留；逗留；保持",
+            "context": "停留。本处 make your stay more enjoyable 表示“使你的逗留更加愉快”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 45,
+          "end": 54,
+          "surface": "enjoyable",
+          "lemma": "enjoyable",
+          "id": "w20-45",
+          "detail": {
+            "ipa": "/ɪnˈdʒɔɪəbəl/",
+            "pos": "adj.",
+            "common": "令人愉快的；有乐趣的",
+            "context": "令人愉快的。本处 make your stay more enjoyable 表示“使你的逗留更加愉快”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "text": "Yours sincerely,",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 6,
+          "end": 15,
+          "surface": "sincerely",
+          "lemma": "sincerely",
+          "id": "w21-6",
+          "detail": {
+            "ipa": "/sɪnˈsɪrli/",
+            "pos": "adv.",
+            "common": "真诚地；诚挚地",
+            "context": "真诚地；正文中表示诚恳态度，落款 Yours sincerely 则是礼貌结尾。本处 Yours sincerely 表示“书信结尾的礼貌用语，相当于“此致／谨上””。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "text": "Li Ming",
+      "kind": "sentence",
+      "items": []
+    }
+  ]
+}

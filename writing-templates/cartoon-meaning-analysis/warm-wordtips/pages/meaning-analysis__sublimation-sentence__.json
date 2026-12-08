@@ -1,0 +1,136 @@
+{
+  "version": "20260921-cartoon-meaning1",
+  "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/sublimation-sentence/",
+  "sources": [],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "More importantly, these effects are not immediate but accumulative over time, continually shaping the future.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 5,
+          "end": 16,
+          "surface": "importantly",
+          "lemma": "importantly",
+          "id": "w0-5",
+          "detail": {
+            "ipa": "/ɪmˈpɔːrtəntli/",
+            "pos": "adv.",
+            "common": "重要地；值得重视的是",
+            "context": "重要地。本处 more importantly 表示“更重要的是”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 24,
+          "end": 31,
+          "surface": "effects",
+          "lemma": "effect",
+          "id": "w0-24",
+          "detail": {
+            "ipa": "/ɪˈfekts/",
+            "pos": "n.",
+            "common": "效果；影响；作用",
+            "context": "影响、作用；指前文讨论的这些影响。本处 these effects 表示“这些影响”。",
+            "form": "effect 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 40,
+          "end": 49,
+          "surface": "immediate",
+          "lemma": "immediate",
+          "id": "w0-40",
+          "detail": {
+            "ipa": "/ɪˈmiːdiət/",
+            "pos": "adj.",
+            "common": "立即的；眼前的；直接的",
+            "context": "立即显现的。本处 not immediate 表示“并非立竿见影”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 54,
+          "end": 66,
+          "surface": "accumulative",
+          "lemma": "accumulative",
+          "id": "w0-54",
+          "detail": {
+            "ipa": "/əˈkjuːmjələtɪv/",
+            "pos": "adj.",
+            "common": "累积的；积聚的",
+            "context": "随着时间不断累积的。本处 accumulative over time 表示“随着时间累积”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 72,
+          "end": 76,
+          "surface": "time",
+          "lemma": "time",
+          "id": "w0-72",
+          "detail": {
+            "ipa": "/taɪm/",
+            "pos": "n.",
+            "common": "时间；时刻；次数",
+            "context": "时间。本处 over time 表示“随着时间推移”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 78,
+          "end": 89,
+          "surface": "continually",
+          "lemma": "continually",
+          "id": "w0-78",
+          "detail": {
+            "ipa": "/kənˈtɪnjuəli/",
+            "pos": "adv.",
+            "common": "持续地；不断地",
+            "context": "持续地、不断地。本处 continually shaping 表示“持续塑造”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 90,
+          "end": 97,
+          "surface": "shaping",
+          "lemma": "shape",
+          "id": "w0-90",
+          "detail": {
+            "ipa": "/ˈʃeɪpɪŋ/",
+            "pos": "v.",
+            "common": "塑造；形成；影响",
+            "context": "塑造、影响。本处 shaping the future 表示“塑造未来”。",
+            "form": "shape 的现在分词形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 102,
+          "end": 108,
+          "surface": "future",
+          "lemma": "future",
+          "id": "w0-102",
+          "detail": {
+            "ipa": "/ˈfjuːtʃər/",
+            "pos": "n.",
+            "common": "未来；将来",
+            "context": "未来。本处 the future 表示“未来”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    }
+  ]
+}

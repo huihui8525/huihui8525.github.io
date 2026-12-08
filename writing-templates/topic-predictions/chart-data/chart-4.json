@@ -1,0 +1,1032 @@
+{
+  "number": 4,
+  "title": "实习参与与岗位选择",
+  "name": "某高校学生实习参与情况与岗位选择因素",
+  "theme": {
+    "text": "students' internship participation and their job preferences at a university in 2026",
+    "cn": "",
+    "value": "",
+    "label": "",
+    "id": "chart-4-01"
+  },
+  "kind": "按年级比较 · 双静态图表",
+  "leftTitle": "各年级学生实习参与比例",
+  "rightTitle": "选择实习岗位的主要因素",
+  "leftType": "bar",
+  "leftLabels": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
+  ],
+  "leftValues": [
+    [
+      12,
+      29,
+      56,
+      78
+    ]
+  ],
+  "series": [
+    "2026年"
+  ],
+  "rightType": "horizontal",
+  "rightLabels": [
+    "学习机会",
+    "专业相关性",
+    "薪酬待遇",
+    "工作地点"
+  ],
+  "rightValues": [
+    42,
+    30,
+    18,
+    10
+  ],
+  "note": "图一调查2026年各年级本科生；图二调查当年参加过实习的受访学生，单选。",
+  "leftIntro": {
+    "text": "the percentage of students participating in internships",
+    "cn": "参加实习学生比例",
+    "value": "",
+    "label": "",
+    "id": "chart-4-02"
+  },
+  "leftRows": [
+    {
+      "text": "in the first year",
+      "cn": "大一",
+      "value": "12%",
+      "label": "",
+      "id": "chart-4-03"
+    },
+    {
+      "text": "in the second year",
+      "cn": "大二",
+      "value": "29%",
+      "label": "",
+      "id": "chart-4-04"
+    },
+    {
+      "text": "in the third year",
+      "cn": "大三",
+      "value": "56%",
+      "label": "",
+      "id": "chart-4-05"
+    },
+    {
+      "text": "in the fourth year",
+      "cn": "大四",
+      "value": "78%",
+      "label": "",
+      "id": "chart-4-06"
+    }
+  ],
+  "rightRows": [
+    {
+      "text": "learning opportunities",
+      "cn": "学习机会",
+      "value": "42%",
+      "label": "",
+      "id": "chart-4-07"
+    },
+    {
+      "text": "major relevance",
+      "cn": "专业相关性",
+      "value": "30%",
+      "label": "",
+      "id": "chart-4-08"
+    },
+    {
+      "text": "pay",
+      "cn": "薪酬待遇",
+      "value": "18%",
+      "label": "",
+      "id": "chart-4-09"
+    },
+    {
+      "text": "work location",
+      "cn": "工作地点",
+      "value": "10%",
+      "label": "",
+      "id": "chart-4-10"
+    }
+  ],
+  "benefitTitle": "实习获益",
+  "benefits": [
+    {
+      "text": "acquiring work experience",
+      "cn": "获得工作经验",
+      "value": "",
+      "label": "",
+      "id": "chart-4-12"
+    },
+    {
+      "text": "improving practical skills",
+      "cn": "提升实践技能",
+      "value": "",
+      "label": "",
+      "id": "chart-4-13"
+    },
+    {
+      "text": "improving career readiness",
+      "cn": "做好职业准备",
+      "value": "",
+      "label": "",
+      "id": "chart-4-14"
+    }
+  ],
+  "benefitSentence": {
+    "text": "First and foremost, this pattern can be partly explained by the tangible benefits, including acquiring work experience, improving practical skills and improving career readiness.",
+    "cn": "首先，这一数据格局可以部分归因于切实的益处，包括获得工作经验、提升实践技能和做好职业准备。",
+    "value": "",
+    "label": "",
+    "id": "chart-4-15"
+  },
+  "reason2Title": "就业观念",
+  "reason2": {
+    "text": "Equally important, changing attitudes and priorities regarding employment have led students to place greater emphasis on long-term competitiveness and career development.",
+    "cn": "同样重要的是，围绕就业的态度和关注重点发生变化，使学生越来越重视长期竞争力和职业发展。",
+    "value": "",
+    "label": "",
+    "id": "chart-4-16"
+  },
+  "reason3Title": "群体特征和人生阶段",
+  "reason3": {
+    "text": "At the individual level, personal characteristics and life stage often shape people's needs, priorities and choices.",
+    "cn": "在个人层面，个人特征和人生阶段往往会影响人们的需求、优先事项和选择。",
+    "value": "",
+    "label": "",
+    "id": "chart-4-17"
+  },
+  "lead": {
+    "text": "Several factors may account for this pattern.",
+    "cn": "",
+    "value": "",
+    "label": "",
+    "id": "chart-4-11"
+  },
+  "path": "/baoge/reading-review/writing-templates/topic-predictions/large/chart/4/",
+  "blocks": [
+    {
+      "text": "students' internship participation and their job preferences at a university in 2026",
+      "cn": "",
+      "value": "",
+      "label": "",
+      "id": "chart-4-01",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "students",
+          "key": "students"
+        },
+        {
+          "start": 10,
+          "end": 20,
+          "surface": "internship",
+          "key": "internship"
+        },
+        {
+          "start": 21,
+          "end": 34,
+          "surface": "participation",
+          "key": "participation"
+        },
+        {
+          "start": 35,
+          "end": 38,
+          "surface": "and",
+          "key": "and"
+        },
+        {
+          "start": 39,
+          "end": 44,
+          "surface": "their",
+          "key": "their"
+        },
+        {
+          "start": 45,
+          "end": 48,
+          "surface": "job",
+          "key": "job"
+        },
+        {
+          "start": 49,
+          "end": 60,
+          "surface": "preferences",
+          "key": "preferences"
+        },
+        {
+          "start": 61,
+          "end": 63,
+          "surface": "at",
+          "key": "at"
+        },
+        {
+          "start": 64,
+          "end": 65,
+          "surface": "a",
+          "key": "a"
+        },
+        {
+          "start": 66,
+          "end": 76,
+          "surface": "university",
+          "key": "university"
+        },
+        {
+          "start": 77,
+          "end": 79,
+          "surface": "in",
+          "key": "in"
+        }
+      ]
+    },
+    {
+      "text": "the percentage of students participating in internships",
+      "cn": "参加实习学生比例",
+      "value": "",
+      "label": "",
+      "id": "chart-4-02",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 3,
+          "surface": "the",
+          "key": "the"
+        },
+        {
+          "start": 4,
+          "end": 14,
+          "surface": "percentage",
+          "key": "percentage"
+        },
+        {
+          "start": 15,
+          "end": 17,
+          "surface": "of",
+          "key": "of"
+        },
+        {
+          "start": 18,
+          "end": 26,
+          "surface": "students",
+          "key": "students"
+        },
+        {
+          "start": 27,
+          "end": 40,
+          "surface": "participating",
+          "key": "participating"
+        },
+        {
+          "start": 41,
+          "end": 43,
+          "surface": "in",
+          "key": "in"
+        },
+        {
+          "start": 44,
+          "end": 55,
+          "surface": "internships",
+          "key": "internships"
+        }
+      ]
+    },
+    {
+      "text": "in the first year",
+      "cn": "大一",
+      "value": "12%",
+      "label": "",
+      "id": "chart-4-03",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 2,
+          "surface": "in",
+          "key": "in"
+        },
+        {
+          "start": 3,
+          "end": 6,
+          "surface": "the",
+          "key": "the"
+        },
+        {
+          "start": 7,
+          "end": 12,
+          "surface": "first",
+          "key": "first"
+        },
+        {
+          "start": 13,
+          "end": 17,
+          "surface": "year",
+          "key": "year"
+        }
+      ]
+    },
+    {
+      "text": "in the second year",
+      "cn": "大二",
+      "value": "29%",
+      "label": "",
+      "id": "chart-4-04",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 2,
+          "surface": "in",
+          "key": "in"
+        },
+        {
+          "start": 3,
+          "end": 6,
+          "surface": "the",
+          "key": "the"
+        },
+        {
+          "start": 7,
+          "end": 13,
+          "surface": "second",
+          "key": "second"
+        },
+        {
+          "start": 14,
+          "end": 18,
+          "surface": "year",
+          "key": "year"
+        }
+      ]
+    },
+    {
+      "text": "in the third year",
+      "cn": "大三",
+      "value": "56%",
+      "label": "",
+      "id": "chart-4-05",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 2,
+          "surface": "in",
+          "key": "in"
+        },
+        {
+          "start": 3,
+          "end": 6,
+          "surface": "the",
+          "key": "the"
+        },
+        {
+          "start": 7,
+          "end": 12,
+          "surface": "third",
+          "key": "third"
+        },
+        {
+          "start": 13,
+          "end": 17,
+          "surface": "year",
+          "key": "year"
+        }
+      ]
+    },
+    {
+      "text": "in the fourth year",
+      "cn": "大四",
+      "value": "78%",
+      "label": "",
+      "id": "chart-4-06",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 2,
+          "surface": "in",
+          "key": "in"
+        },
+        {
+          "start": 3,
+          "end": 6,
+          "surface": "the",
+          "key": "the"
+        },
+        {
+          "start": 7,
+          "end": 13,
+          "surface": "fourth",
+          "key": "fourth"
+        },
+        {
+          "start": 14,
+          "end": 18,
+          "surface": "year",
+          "key": "year"
+        }
+      ]
+    },
+    {
+      "text": "learning opportunities",
+      "cn": "学习机会",
+      "value": "42%",
+      "label": "",
+      "id": "chart-4-07",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "learning",
+          "key": "learning"
+        },
+        {
+          "start": 9,
+          "end": 22,
+          "surface": "opportunities",
+          "key": "opportunities"
+        }
+      ]
+    },
+    {
+      "text": "major relevance",
+      "cn": "专业相关性",
+      "value": "30%",
+      "label": "",
+      "id": "chart-4-08",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "major",
+          "key": "major"
+        },
+        {
+          "start": 6,
+          "end": 15,
+          "surface": "relevance",
+          "key": "relevance"
+        }
+      ]
+    },
+    {
+      "text": "pay",
+      "cn": "薪酬待遇",
+      "value": "18%",
+      "label": "",
+      "id": "chart-4-09",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 3,
+          "surface": "pay",
+          "key": "pay"
+        }
+      ]
+    },
+    {
+      "text": "work location",
+      "cn": "工作地点",
+      "value": "10%",
+      "label": "",
+      "id": "chart-4-10",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "work",
+          "key": "work"
+        },
+        {
+          "start": 5,
+          "end": 13,
+          "surface": "location",
+          "key": "location"
+        }
+      ]
+    },
+    {
+      "text": "Several factors may account for this pattern.",
+      "cn": "",
+      "value": "",
+      "label": "",
+      "id": "chart-4-11",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "Several",
+          "key": "several"
+        },
+        {
+          "start": 8,
+          "end": 15,
+          "surface": "factors",
+          "key": "factors"
+        },
+        {
+          "start": 16,
+          "end": 19,
+          "surface": "may",
+          "key": "may"
+        },
+        {
+          "start": 20,
+          "end": 27,
+          "surface": "account",
+          "key": "account"
+        },
+        {
+          "start": 28,
+          "end": 31,
+          "surface": "for",
+          "key": "for"
+        },
+        {
+          "start": 32,
+          "end": 36,
+          "surface": "this",
+          "key": "this"
+        },
+        {
+          "start": 37,
+          "end": 44,
+          "surface": "pattern",
+          "key": "pattern"
+        }
+      ]
+    },
+    {
+      "text": "acquiring work experience",
+      "cn": "获得工作经验",
+      "value": "",
+      "label": "",
+      "id": "chart-4-12",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "acquiring",
+          "key": "acquiring"
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "work",
+          "key": "work"
+        },
+        {
+          "start": 15,
+          "end": 25,
+          "surface": "experience",
+          "key": "experience"
+        }
+      ]
+    },
+    {
+      "text": "improving practical skills",
+      "cn": "提升实践技能",
+      "value": "",
+      "label": "",
+      "id": "chart-4-13",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "improving",
+          "key": "improving"
+        },
+        {
+          "start": 10,
+          "end": 19,
+          "surface": "practical",
+          "key": "practical"
+        },
+        {
+          "start": 20,
+          "end": 26,
+          "surface": "skills",
+          "key": "skills"
+        }
+      ]
+    },
+    {
+      "text": "improving career readiness",
+      "cn": "做好职业准备",
+      "value": "",
+      "label": "",
+      "id": "chart-4-14",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "improving",
+          "key": "improving"
+        },
+        {
+          "start": 10,
+          "end": 16,
+          "surface": "career",
+          "key": "career"
+        },
+        {
+          "start": 17,
+          "end": 26,
+          "surface": "readiness",
+          "key": "readiness"
+        }
+      ]
+    },
+    {
+      "text": "First and foremost, this pattern can be partly explained by the tangible benefits, including acquiring work experience, improving practical skills and improving career readiness.",
+      "cn": "首先，这一数据格局可以部分归因于切实的益处，包括获得工作经验、提升实践技能和做好职业准备。",
+      "value": "",
+      "label": "",
+      "id": "chart-4-15",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "First",
+          "key": "first"
+        },
+        {
+          "start": 6,
+          "end": 9,
+          "surface": "and",
+          "key": "and"
+        },
+        {
+          "start": 10,
+          "end": 18,
+          "surface": "foremost",
+          "key": "foremost"
+        },
+        {
+          "start": 20,
+          "end": 24,
+          "surface": "this",
+          "key": "this"
+        },
+        {
+          "start": 25,
+          "end": 32,
+          "surface": "pattern",
+          "key": "pattern"
+        },
+        {
+          "start": 33,
+          "end": 36,
+          "surface": "can",
+          "key": "can"
+        },
+        {
+          "start": 37,
+          "end": 39,
+          "surface": "be",
+          "key": "be"
+        },
+        {
+          "start": 40,
+          "end": 46,
+          "surface": "partly",
+          "key": "partly"
+        },
+        {
+          "start": 47,
+          "end": 56,
+          "surface": "explained",
+          "key": "explained"
+        },
+        {
+          "start": 57,
+          "end": 59,
+          "surface": "by",
+          "key": "by"
+        },
+        {
+          "start": 60,
+          "end": 63,
+          "surface": "the",
+          "key": "the"
+        },
+        {
+          "start": 64,
+          "end": 72,
+          "surface": "tangible",
+          "key": "tangible"
+        },
+        {
+          "start": 73,
+          "end": 81,
+          "surface": "benefits",
+          "key": "benefits"
+        },
+        {
+          "start": 83,
+          "end": 92,
+          "surface": "including",
+          "key": "including"
+        },
+        {
+          "start": 93,
+          "end": 102,
+          "surface": "acquiring",
+          "key": "acquiring"
+        },
+        {
+          "start": 103,
+          "end": 107,
+          "surface": "work",
+          "key": "work"
+        },
+        {
+          "start": 108,
+          "end": 118,
+          "surface": "experience",
+          "key": "experience"
+        },
+        {
+          "start": 120,
+          "end": 129,
+          "surface": "improving",
+          "key": "improving"
+        },
+        {
+          "start": 130,
+          "end": 139,
+          "surface": "practical",
+          "key": "practical"
+        },
+        {
+          "start": 140,
+          "end": 146,
+          "surface": "skills",
+          "key": "skills"
+        },
+        {
+          "start": 147,
+          "end": 150,
+          "surface": "and",
+          "key": "and"
+        },
+        {
+          "start": 151,
+          "end": 160,
+          "surface": "improving",
+          "key": "improving"
+        },
+        {
+          "start": 161,
+          "end": 167,
+          "surface": "career",
+          "key": "career"
+        },
+        {
+          "start": 168,
+          "end": 177,
+          "surface": "readiness",
+          "key": "readiness"
+        }
+      ]
+    },
+    {
+      "text": "Equally important, changing attitudes and priorities regarding employment have led students to place greater emphasis on long-term competitiveness and career development.",
+      "cn": "同样重要的是，围绕就业的态度和关注重点发生变化，使学生越来越重视长期竞争力和职业发展。",
+      "value": "",
+      "label": "",
+      "id": "chart-4-16",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "Equally",
+          "key": "equally"
+        },
+        {
+          "start": 8,
+          "end": 17,
+          "surface": "important",
+          "key": "important"
+        },
+        {
+          "start": 19,
+          "end": 27,
+          "surface": "changing",
+          "key": "changing"
+        },
+        {
+          "start": 28,
+          "end": 37,
+          "surface": "attitudes",
+          "key": "attitudes"
+        },
+        {
+          "start": 38,
+          "end": 41,
+          "surface": "and",
+          "key": "and"
+        },
+        {
+          "start": 42,
+          "end": 52,
+          "surface": "priorities",
+          "key": "priorities"
+        },
+        {
+          "start": 53,
+          "end": 62,
+          "surface": "regarding",
+          "key": "regarding"
+        },
+        {
+          "start": 63,
+          "end": 73,
+          "surface": "employment",
+          "key": "employment"
+        },
+        {
+          "start": 74,
+          "end": 78,
+          "surface": "have",
+          "key": "have"
+        },
+        {
+          "start": 79,
+          "end": 82,
+          "surface": "led",
+          "key": "led"
+        },
+        {
+          "start": 83,
+          "end": 91,
+          "surface": "students",
+          "key": "students"
+        },
+        {
+          "start": 92,
+          "end": 94,
+          "surface": "to",
+          "key": "to"
+        },
+        {
+          "start": 95,
+          "end": 100,
+          "surface": "place",
+          "key": "place"
+        },
+        {
+          "start": 101,
+          "end": 108,
+          "surface": "greater",
+          "key": "greater"
+        },
+        {
+          "start": 109,
+          "end": 117,
+          "surface": "emphasis",
+          "key": "emphasis"
+        },
+        {
+          "start": 118,
+          "end": 120,
+          "surface": "on",
+          "key": "on"
+        },
+        {
+          "start": 121,
+          "end": 130,
+          "surface": "long-term",
+          "key": "long-term"
+        },
+        {
+          "start": 131,
+          "end": 146,
+          "surface": "competitiveness",
+          "key": "competitiveness"
+        },
+        {
+          "start": 147,
+          "end": 150,
+          "surface": "and",
+          "key": "and"
+        },
+        {
+          "start": 151,
+          "end": 157,
+          "surface": "career",
+          "key": "career"
+        },
+        {
+          "start": 158,
+          "end": 169,
+          "surface": "development",
+          "key": "development"
+        }
+      ]
+    },
+    {
+      "text": "At the individual level, personal characteristics and life stage often shape people's needs, priorities and choices.",
+      "cn": "在个人层面，个人特征和人生阶段往往会影响人们的需求、优先事项和选择。",
+      "value": "",
+      "label": "",
+      "id": "chart-4-17",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 2,
+          "surface": "At",
+          "key": "at"
+        },
+        {
+          "start": 3,
+          "end": 6,
+          "surface": "the",
+          "key": "the"
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "surface": "individual",
+          "key": "individual"
+        },
+        {
+          "start": 18,
+          "end": 23,
+          "surface": "level",
+          "key": "level"
+        },
+        {
+          "start": 25,
+          "end": 33,
+          "surface": "personal",
+          "key": "personal"
+        },
+        {
+          "start": 34,
+          "end": 49,
+          "surface": "characteristics",
+          "key": "characteristics"
+        },
+        {
+          "start": 50,
+          "end": 53,
+          "surface": "and",
+          "key": "and"
+        },
+        {
+          "start": 54,
+          "end": 58,
+          "surface": "life",
+          "key": "life"
+        },
+        {
+          "start": 59,
+          "end": 64,
+          "surface": "stage",
+          "key": "stage"
+        },
+        {
+          "start": 65,
+          "end": 70,
+          "surface": "often",
+          "key": "often"
+        },
+        {
+          "start": 71,
+          "end": 76,
+          "surface": "shape",
+          "key": "shape"
+        },
+        {
+          "start": 77,
+          "end": 85,
+          "surface": "people's",
+          "key": "people's"
+        },
+        {
+          "start": 86,
+          "end": 91,
+          "surface": "needs",
+          "key": "needs"
+        },
+        {
+          "start": 93,
+          "end": 103,
+          "surface": "priorities",
+          "key": "priorities"
+        },
+        {
+          "start": 104,
+          "end": 107,
+          "surface": "and",
+          "key": "and"
+        },
+        {
+          "start": 108,
+          "end": 115,
+          "surface": "choices",
+          "key": "choices"
+        }
+      ]
+    }
+  ]
+}

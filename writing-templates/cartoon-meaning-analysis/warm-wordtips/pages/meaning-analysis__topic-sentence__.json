@@ -1,0 +1,324 @@
+{
+  "version": "20260911-cartoon-warm1",
+  "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topic-sentence/",
+  "sources": [
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topic-sentence/#word-1",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topic-sentence/",
+      "lemma": "surface",
+      "memory": "sur- 在……上面 + face 面；脸：就在一个东西的 face 面上，而不是里面 → 表面；表层。",
+      "head": "01 surface /ˈsɜːfɪs/ n. 表面；表层"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topic-sentence/#word-2",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topic-sentence/",
+      "lemma": "meaning",
+      "memory": "mean 意思是；意味着 + -ing：一个东西 mean 意味着什么，就是它所表达的 → 意思；意义。",
+      "head": "02 meaning /ˈmiːnɪŋ/ n. 意思；意义"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topic-sentence/#word-3",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topic-sentence/",
+      "lemma": "cartoon",
+      "memory": "car 汽车 + toon≈图：把一辆 car 汽车画成夸张搞笑的“图”，车会说话、会做表情 → 漫画；卡通画。",
+      "head": "03 cartoon /kɑːˈtuːn/ n. 漫画；卡通画"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topic-sentence/#word-4",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topic-sentence/",
+      "lemma": "attention",
+      "memory": "at 在 + tent 帐篷 + ion：大家都站 at tent 帐篷旁边，盯着帐篷里发生了什么，注意力全被吸引过去 → 注意；关注。",
+      "head": "04 attention /əˈtenʃən/ n. 注意；关注"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topic-sentence/#word-5",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topic-sentence/",
+      "lemma": "broader",
+      "memory": "b≈八条 + road 路 + er 更……：八条 road 路一起向四面八方铺开，范围越来越大 → 更广泛的；更宽广的。",
+      "head": "05 broader /ˈbrɔːdə/ adj. 更广泛的；更宽广的"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topic-sentence/#word-6",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topic-sentence/",
+      "lemma": "significance",
+      "memory": "sign 标志；含义 + fi + cance：看到一个 sign 标志，不能只看表面的符号，还要理解它背后代表的重要含义 → 意义；重要性。",
+      "head": "06 significance /sɪɡˈnɪfɪkəns/ n. 意义；重要性"
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "Beyond its surface meaning, the cartoon draws attention to the broader significance of 【T】.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "Beyond",
+          "lemma": "beyond",
+          "id": "w0-0",
+          "detail": {
+            "ipa": "/bɪˈjɑːnd/",
+            "pos": "prep.",
+            "common": "超出；在……之外；除了……以外",
+            "context": "超出。本处“beyond its surface meaning”表示“超越其表面含义”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 11,
+          "end": 18,
+          "surface": "surface",
+          "lemma": "surface",
+          "id": "w0-11",
+          "detail": {
+            "ipa": "/ˈsɜːfɪs/",
+            "pos": "n.",
+            "common": "表面；表层",
+            "context": "表层、表面；这里指漫画直观呈现的含义。本处“beyond its surface meaning”表示“超越其表面含义”。"
+          },
+          "memory": "sur- 在……上面 + face 面；脸：就在一个东西的 face 面上，而不是里面 → 表面；表层。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topic-sentence/#word-1",
+          "memoryHeadword": "surface"
+        },
+        {
+          "start": 19,
+          "end": 26,
+          "surface": "meaning",
+          "lemma": "meaning",
+          "id": "w0-19",
+          "detail": {
+            "ipa": "/ˈmiːnɪŋ/",
+            "pos": "n.",
+            "common": "意思；意义",
+            "context": "意义、含义；这里讨论漫画表达的内容与寓意。本处“beyond its surface meaning”表示“超越其表面含义”。"
+          },
+          "memory": "mean 意思是；意味着 + -ing：一个东西 mean 意味着什么，就是它所表达的 → 意思；意义。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topic-sentence/#word-2",
+          "memoryHeadword": "meaning"
+        },
+        {
+          "start": 32,
+          "end": 39,
+          "surface": "cartoon",
+          "lemma": "cartoon",
+          "id": "w0-32",
+          "detail": {
+            "ipa": "/kɑːˈtuːn/",
+            "pos": "n.",
+            "common": "漫画；卡通画",
+            "context": "漫画。这里用于“the cartoon draws attention”。"
+          },
+          "memory": "car 汽车 + toon≈图：把一辆 car 汽车画成夸张搞笑的“图”，车会说话、会做表情 → 漫画；卡通画。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topic-sentence/#word-3",
+          "memoryHeadword": "cartoon"
+        },
+        {
+          "start": 40,
+          "end": 45,
+          "surface": "draws",
+          "lemma": "draw",
+          "id": "w0-40",
+          "detail": {
+            "ipa": "/drɔːz/",
+            "pos": "v.",
+            "common": "画；吸引；引起；汲取",
+            "context": "引起、吸引；draws attention to 表示引起人们对主题的关注。本处“draws attention to”表示“把注意力引向；引起人们对……的关注”。",
+            "form": "draw 的第三人称单数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 46,
+          "end": 55,
+          "surface": "attention",
+          "lemma": "attention",
+          "id": "w0-46",
+          "detail": {
+            "ipa": "/əˈtenʃən/",
+            "pos": "n.",
+            "common": "注意；关注",
+            "context": "注意、关注；漫画希望引起人们对主题的思考。本处“draws attention to”表示“把注意力引向；引起人们对……的关注”。"
+          },
+          "memory": "at 在 + tent 帐篷 + ion：大家都站 at tent 帐篷旁边，盯着帐篷里发生了什么，注意力全被吸引过去 → 注意；关注。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topic-sentence/#word-4",
+          "memoryHeadword": "attention"
+        },
+        {
+          "start": 63,
+          "end": 70,
+          "surface": "broader",
+          "lemma": "broad",
+          "id": "w0-63",
+          "detail": {
+            "ipa": "/ˈbrɔːdər/",
+            "pos": "adj.",
+            "common": "更宽的；宽的；广泛的；概括性的",
+            "context": "更广泛、更深远的；由画面表层引向主题背后的意义。本处“broader significance”表示“更深远、更广泛的意义”。",
+            "form": "broad 的比较级"
+          },
+          "memory": "b≈八条 + road 路 + er 更……：八条 road 路一起向四面八方铺开，范围越来越大 → 更广泛的；更宽广的。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topic-sentence/#word-5",
+          "memoryHeadword": "broader"
+        },
+        {
+          "start": 71,
+          "end": 83,
+          "surface": "significance",
+          "lemma": "significance",
+          "id": "w0-71",
+          "detail": {
+            "ipa": "/sɪɡˈnɪfɪkəns/",
+            "pos": "n.",
+            "common": "意义；重要性",
+            "context": "意义。本处“broader significance”表示“更深远、更广泛的意义”。"
+          },
+          "memory": "sign 标志；含义 + fi + cance：看到一个 sign 标志，不能只看表面的符号，还要理解它背后代表的重要含义 → 意义；重要性。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topic-sentence/#word-6",
+          "memoryHeadword": "significance"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "01 surface  n. 表面；表层",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 10,
+          "surface": "surface",
+          "lemma": "surface",
+          "id": "w1-3",
+          "detail": {
+            "ipa": "/ˈsɜːfɪs/",
+            "pos": "n.",
+            "common": "表面；表层",
+            "context": "表层、表面；这里指漫画直观呈现的含义；这是本页单词讲解中的主词。"
+          },
+          "memory": "sur- 在……上面 + face 面；脸：就在一个东西的 face 面上，而不是里面 → 表面；表层。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topic-sentence/#word-1",
+          "memoryHeadword": "surface"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "02 meaning  n. 意思；意义",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 10,
+          "surface": "meaning",
+          "lemma": "meaning",
+          "id": "w2-3",
+          "detail": {
+            "ipa": "/ˈmiːnɪŋ/",
+            "pos": "n.",
+            "common": "意思；意义",
+            "context": "意义、含义；这里讨论漫画表达的内容与寓意；这是本页单词讲解中的主词。"
+          },
+          "memory": "mean 意思是；意味着 + -ing：一个东西 mean 意味着什么，就是它所表达的 → 意思；意义。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topic-sentence/#word-2",
+          "memoryHeadword": "meaning"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "03 cartoon  n. 漫画；卡通画",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 10,
+          "surface": "cartoon",
+          "lemma": "cartoon",
+          "id": "w3-3",
+          "detail": {
+            "ipa": "/kɑːˈtuːn/",
+            "pos": "n.",
+            "common": "漫画；卡通画",
+            "context": "漫画；这是本页单词讲解中的主词。"
+          },
+          "memory": "car 汽车 + toon≈图：把一辆 car 汽车画成夸张搞笑的“图”，车会说话、会做表情 → 漫画；卡通画。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topic-sentence/#word-3",
+          "memoryHeadword": "cartoon"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "04 attention  n. 注意；关注",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 12,
+          "surface": "attention",
+          "lemma": "attention",
+          "id": "w4-3",
+          "detail": {
+            "ipa": "/əˈtenʃən/",
+            "pos": "n.",
+            "common": "注意；关注",
+            "context": "注意、关注；漫画希望引起人们对主题的思考；这是本页单词讲解中的主词。"
+          },
+          "memory": "at 在 + tent 帐篷 + ion：大家都站 at tent 帐篷旁边，盯着帐篷里发生了什么，注意力全被吸引过去 → 注意；关注。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topic-sentence/#word-4",
+          "memoryHeadword": "attention"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "05 broader  adj. 更广泛的；更宽广的",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 10,
+          "surface": "broader",
+          "lemma": "broad",
+          "id": "w5-3",
+          "detail": {
+            "ipa": "/ˈbrɔːdər/",
+            "pos": "adj.",
+            "common": "更宽的；宽的；广泛的；概括性的",
+            "context": "更广泛、更深远的；由画面表层引向主题背后的意义；这是本页单词讲解中的主词。",
+            "form": "broad 的比较级"
+          },
+          "memory": "b≈八条 + road 路 + er 更……：八条 road 路一起向四面八方铺开，范围越来越大 → 更广泛的；更宽广的。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topic-sentence/#word-5",
+          "memoryHeadword": "broader"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "06 significance  n. 意义；重要性",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 15,
+          "surface": "significance",
+          "lemma": "significance",
+          "id": "w6-3",
+          "detail": {
+            "ipa": "/sɪɡˈnɪfɪkəns/",
+            "pos": "n.",
+            "common": "意义；重要性",
+            "context": "意义；这是本页单词讲解中的主词。"
+          },
+          "memory": "sign 标志；含义 + fi + cance：看到一个 sign 标志，不能只看表面的符号，还要理解它背后代表的重要含义 → 意义；重要性。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topic-sentence/#word-6",
+          "memoryHeadword": "significance"
+        }
+      ]
+    }
+  ]
+}

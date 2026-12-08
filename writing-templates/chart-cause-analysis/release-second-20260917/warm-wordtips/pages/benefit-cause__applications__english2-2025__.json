@@ -1,0 +1,1310 @@
+{
+  "route": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/applications/english2-2025/",
+  "blocks": [
+    {
+      "index": 0,
+      "text": "this pattern",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "数据特征",
+      "items": [
+        {
+          "id": "b0-w0",
+          "start": 5,
+          "end": 12,
+          "surface": "pattern",
+          "lemma": "pattern",
+          "context": "上述图表呈现的数据格局；用来概括前文描述的数据特征。此处“this pattern”表示“上述数据格局”。",
+          "detail": {
+            "ipa": "/ˈpætərn/",
+            "pos": "n.",
+            "common": "模式；规律；图案；分布格局",
+            "context": "上述图表呈现的数据格局；用来概括前文描述的数据特征。此处“this pattern”表示“上述数据格局”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "the high proportion",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "数据特征",
+      "items": [
+        {
+          "id": "b1-w0",
+          "start": 4,
+          "end": 8,
+          "surface": "high",
+          "lemma": "high",
+          "context": "高的。此处“the high proportion”表示“上述较高比例”。",
+          "detail": {
+            "ipa": "/haɪ/",
+            "pos": "adj.",
+            "common": "高的；程度高的；数量大的",
+            "context": "高的。此处“the high proportion”表示“上述较高比例”。"
+          }
+        },
+        {
+          "id": "b1-w1",
+          "start": 9,
+          "end": 19,
+          "surface": "proportion",
+          "lemma": "proportion",
+          "context": "比例、占比；表示某一类人在受访者或总体中所占的份额。此处“the high proportion”表示“上述较高比例”。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-8",
+          "ipa": "/prəˈpɔːʃn/",
+          "pos": "n.",
+          "meaning": "比例；占比",
+          "memory": "portion 部分；份额：看每一个 portion 部分到底占多少，就是看 proportion → 比例；占比。",
+          "sourceWord": "proportion"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "the high proportion of elderly people who choose to watch TV",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "数据特征",
+      "items": [
+        {
+          "id": "b2-w0",
+          "start": 4,
+          "end": 8,
+          "surface": "high",
+          "lemma": "high",
+          "context": "高的。此处“the high proportion of elderly people who choose to watch TV”表示“选择看电视的老年人所占的较高比例”。",
+          "detail": {
+            "ipa": "/haɪ/",
+            "pos": "adj.",
+            "common": "高的；程度高的；数量大的",
+            "context": "高的。此处“the high proportion of elderly people who choose to watch TV”表示“选择看电视的老年人所占的较高比例”。"
+          }
+        },
+        {
+          "id": "b2-w1",
+          "start": 9,
+          "end": 19,
+          "surface": "proportion",
+          "lemma": "proportion",
+          "context": "比例、占比；表示某一类人在受访者或总体中所占的份额。此处“the high proportion of elderly people who choose to watch TV”表示“选择看电视的老年人所占的较高比例”。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-8",
+          "ipa": "/prəˈpɔːʃn/",
+          "pos": "n.",
+          "meaning": "比例；占比",
+          "memory": "portion 部分；份额：看每一个 portion 部分到底占多少，就是看 proportion → 比例；占比。",
+          "sourceWord": "proportion"
+        },
+        {
+          "id": "b2-w2",
+          "start": 23,
+          "end": 30,
+          "surface": "elderly",
+          "lemma": "elderly",
+          "context": "年长的。此处“the high proportion of elderly people who choose to watch TV”表示“选择看电视的老年人所占的较高比例”。",
+          "detail": {
+            "ipa": "/ˈeldərli/",
+            "pos": "adj.",
+            "common": "年长的；上了年纪的",
+            "context": "年长的。此处“the high proportion of elderly people who choose to watch TV”表示“选择看电视的老年人所占的较高比例”。"
+          }
+        },
+        {
+          "id": "b2-w3",
+          "start": 31,
+          "end": 37,
+          "surface": "people",
+          "lemma": "people",
+          "context": "人。此处“the high proportion of elderly people who choose to watch TV”表示“选择看电视的老年人所占的较高比例”。",
+          "detail": {
+            "ipa": "/ˈpiːpəl/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "context": "人。此处“the high proportion of elderly people who choose to watch TV”表示“选择看电视的老年人所占的较高比例”。"
+          }
+        },
+        {
+          "id": "b2-w4",
+          "start": 42,
+          "end": 48,
+          "surface": "choose",
+          "lemma": "choose",
+          "context": "选择。此处“the high proportion of elderly people who choose to watch TV”表示“选择看电视的老年人所占的较高比例”。",
+          "detail": {
+            "ipa": "/tʃuːz/",
+            "pos": "v.",
+            "common": "选择；挑选；决定",
+            "context": "选择。此处“the high proportion of elderly people who choose to watch TV”表示“选择看电视的老年人所占的较高比例”。"
+          }
+        },
+        {
+          "id": "b2-w5",
+          "start": 52,
+          "end": 57,
+          "surface": "watch",
+          "lemma": "watch",
+          "context": "观看；watch TV 指看电视。此处“the high proportion of elderly people who choose to watch TV”表示“选择看电视的老年人所占的较高比例”。",
+          "detail": {
+            "ipa": "/wɑːtʃ/",
+            "pos": "v.",
+            "common": "观看；注视；留意",
+            "context": "观看；watch TV 指看电视。此处“the high proportion of elderly people who choose to watch TV”表示“选择看电视的老年人所占的较高比例”。"
+          }
+        },
+        {
+          "id": "b2-w6",
+          "start": 58,
+          "end": 60,
+          "surface": "TV",
+          "lemma": "TV",
+          "context": "电视。此处“the high proportion of elderly people who choose to watch TV”表示“选择看电视的老年人所占的较高比例”。",
+          "detail": {
+            "ipa": "/ˌtiːˈviː/",
+            "pos": "n.",
+            "common": "电视；电视节目（television 的缩写）",
+            "context": "电视。此处“the high proportion of elderly people who choose to watch TV”表示“选择看电视的老年人所占的较高比例”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "making daily life more convenient",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "ABC 短语 · 三档共用",
+      "items": [
+        {
+          "id": "b3-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "making",
+          "lemma": "make",
+          "context": "制作。此处“making daily life more convenient”表示“便利日常生活”。",
+          "detail": {
+            "ipa": "/meɪkɪŋ/",
+            "pos": "v.",
+            "common": "制作；使；让；作出",
+            "form": "make 的 -ing 形式，表示相应动作或持续状态",
+            "context": "制作。此处“making daily life more convenient”表示“便利日常生活”。"
+          }
+        },
+        {
+          "id": "b3-w1",
+          "start": 7,
+          "end": 12,
+          "surface": "daily",
+          "lemma": "daily",
+          "context": "每天的。此处“making daily life more convenient”表示“便利日常生活”。",
+          "detail": {
+            "ipa": "/ˈdeɪli/",
+            "pos": "adj.",
+            "common": "每天的；日常的",
+            "context": "每天的。此处“making daily life more convenient”表示“便利日常生活”。"
+          }
+        },
+        {
+          "id": "b3-w2",
+          "start": 13,
+          "end": 17,
+          "surface": "life",
+          "lemma": "life",
+          "context": "生命。此处“making daily life more convenient”表示“便利日常生活”。",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生命；生活；人生",
+            "context": "生命。此处“making daily life more convenient”表示“便利日常生活”。"
+          }
+        },
+        {
+          "id": "b3-w3",
+          "start": 23,
+          "end": 33,
+          "surface": "convenient",
+          "lemma": "convenient",
+          "context": "方便的。此处“making daily life more convenient”表示“便利日常生活”。",
+          "detail": {
+            "ipa": "/kənˈviːniənt/",
+            "pos": "adj.",
+            "common": "方便的；便利的；合适的",
+            "context": "方便的。此处“making daily life more convenient”表示“便利日常生活”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "relieving stress",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "ABC 短语 · 三档共用",
+      "items": [
+        {
+          "id": "b4-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "relieving",
+          "lemma": "relieve",
+          "context": "缓解。此处“relieving stress”表示“缓解压力”。",
+          "detail": {
+            "ipa": "/rɪˈliːvɪŋ/",
+            "pos": "v.",
+            "common": "缓解；减轻；解除",
+            "form": "relieve 的 -ing 形式，表示相应动作或持续状态",
+            "context": "缓解。此处“relieving stress”表示“缓解压力”。"
+          }
+        },
+        {
+          "id": "b4-w1",
+          "start": 10,
+          "end": 16,
+          "surface": "stress",
+          "lemma": "stress",
+          "context": "压力。此处“relieving stress”表示“缓解压力”。",
+          "detail": {
+            "ipa": "/stres/",
+            "pos": "n.",
+            "common": "压力；紧张；重音；强调",
+            "context": "压力。此处“relieving stress”表示“缓解压力”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "offering easy access to useful information",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "ABC 短语 · 三档共用",
+      "items": [
+        {
+          "id": "b5-w0",
+          "start": 0,
+          "end": 8,
+          "surface": "offering",
+          "lemma": "offer",
+          "context": "提供。此处“offering easy access to useful information”表示“方便获取有用信息”。",
+          "detail": {
+            "ipa": "/ˈɔːfərɪŋ/",
+            "pos": "v.",
+            "common": "提供；给予；主动提出",
+            "context": "提供。此处“offering easy access to useful information”表示“方便获取有用信息”。"
+          }
+        },
+        {
+          "id": "b5-w1",
+          "start": 9,
+          "end": 13,
+          "surface": "easy",
+          "lemma": "easy",
+          "context": "容易的。此处“offering easy access to useful information”表示“方便获取有用信息”。",
+          "detail": {
+            "ipa": "/ˈiːzi/",
+            "pos": "adj.",
+            "common": "容易的；轻松的；不费力的",
+            "context": "容易的。此处“offering easy access to useful information”表示“方便获取有用信息”。"
+          }
+        },
+        {
+          "id": "b5-w2",
+          "start": 14,
+          "end": 20,
+          "surface": "access",
+          "lemma": "access",
+          "context": "获得或使用的机会；access to 后接可以获得的资源、服务或信息。此处“offering easy access to useful information”表示“方便获取有用信息”。",
+          "detail": {
+            "ipa": "/ˈækses/",
+            "pos": "n.",
+            "common": "使用权；获取机会；接触或进入的途径",
+            "context": "获得或使用的机会；access to 后接可以获得的资源、服务或信息。此处“offering easy access to useful information”表示“方便获取有用信息”。"
+          }
+        },
+        {
+          "id": "b5-w3",
+          "start": 24,
+          "end": 30,
+          "surface": "useful",
+          "lemma": "useful",
+          "context": "有用的。此处“offering easy access to useful information”表示“方便获取有用信息”。",
+          "detail": {
+            "ipa": "/ˈjuːsfəl/",
+            "pos": "adj.",
+            "common": "有用的；有益的",
+            "context": "有用的。此处“offering easy access to useful information”表示“方便获取有用信息”。"
+          }
+        },
+        {
+          "id": "b5-w4",
+          "start": 31,
+          "end": 42,
+          "surface": "information",
+          "lemma": "information",
+          "context": "信息。此处“offering easy access to useful information”表示“方便获取有用信息”。",
+          "detail": {
+            "ipa": "/ˌɪnfərˈmeɪʃən/",
+            "pos": "n.",
+            "common": "信息；资料；消息",
+            "context": "信息。此处“offering easy access to useful information”表示“方便获取有用信息”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "First and foremost, this pattern can partly be explained by the tangible benefits, including making daily life more convenient, relieving stress and offering easy access to useful information.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "reason-english-block",
+      "section": "三档完整句",
+      "items": [
+        {
+          "id": "b6-w0",
+          "start": 10,
+          "end": 18,
+          "surface": "foremost",
+          "lemma": "foremost",
+          "context": "与 first and 构成“首先／首要的是”，用来引出第一个原因。",
+          "detail": {
+            "ipa": "/ˈfɔːrmoʊst/",
+            "pos": "adv.",
+            "common": "首先；首要地",
+            "context": "与 first and 构成“首先／首要的是”，用来引出第一个原因。"
+          }
+        },
+        {
+          "id": "b6-w1",
+          "start": 25,
+          "end": 32,
+          "surface": "pattern",
+          "lemma": "pattern",
+          "context": "上述图表呈现的数据格局；用来概括前文描述的数据特征。此处“this pattern”表示“上述数据格局”。",
+          "detail": {
+            "ipa": "/ˈpætərn/",
+            "pos": "n.",
+            "common": "模式；规律；图案；分布格局",
+            "context": "上述图表呈现的数据格局；用来概括前文描述的数据特征。此处“this pattern”表示“上述数据格局”。"
+          }
+        },
+        {
+          "id": "b6-w2",
+          "start": 37,
+          "end": 43,
+          "surface": "partly",
+          "lemma": "partly",
+          "context": "在一定程度上；说明益处可以解释这一现象的一部分原因，并不是唯一原因。",
+          "detail": {
+            "ipa": "/ˈpɑːrtli/",
+            "pos": "adv.",
+            "common": "部分地；在一定程度上",
+            "context": "在一定程度上；说明益处可以解释这一现象的一部分原因，并不是唯一原因。"
+          }
+        },
+        {
+          "id": "b6-w3",
+          "start": 47,
+          "end": 56,
+          "surface": "explained",
+          "lemma": "explain",
+          "context": "解释；此处为被动表达 explained by，表示数据特征可以用后面的益处来解释。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-0",
+          "ipa": "/ɪkˈspleɪn/",
+          "pos": "v.",
+          "meaning": "解释；说明",
+          "memory": "plain 清楚的；明白的：把一件事情说得 plain、说清楚，就是 explain → 解释；说明。",
+          "sourceWord": "explain"
+        },
+        {
+          "id": "b6-w4",
+          "start": 64,
+          "end": 72,
+          "surface": "tangible",
+          "lemma": "tangible",
+          "context": "切实的、实际可感受到的；修饰 benefits，强调实际好处。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-1",
+          "ipa": "/ˈtændʒəbl/",
+          "pos": "adj.",
+          "meaning": "切实的；有形的",
+          "memory": "tang “烫” + ible 能……的：能“烫”到手、能真切感受到，说明不是虚的 → 切实的；有形的。",
+          "sourceWord": "tangible"
+        },
+        {
+          "id": "b6-w5",
+          "start": 73,
+          "end": 81,
+          "surface": "benefits",
+          "lemma": "benefit",
+          "context": "益处、好处；这里指人们从产品、服务或活动中获得的实际好处。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-2",
+          "ipa": "/ˈbenɪfɪt/",
+          "pos": "n.",
+          "meaning": "益处；好处",
+          "memory": "Be 变 + ne 能 + fit，重点抓 fit 健康的；合适的：能让你变得更 fit，就是一种 benefit → 益处；好处。",
+          "sourceWord": "benefit"
+        },
+        {
+          "id": "b6-w6",
+          "start": 83,
+          "end": 92,
+          "surface": "including",
+          "lemma": "including",
+          "context": "包括；引出三项具体益处 A、B 和 C。",
+          "detail": {
+            "ipa": "/ɪnˈkluːdɪŋ/",
+            "pos": "prep.",
+            "common": "包括；包含在内",
+            "context": "包括；引出三项具体益处 A、B 和 C。"
+          }
+        },
+        {
+          "id": "b6-w7",
+          "start": 93,
+          "end": 99,
+          "surface": "making",
+          "lemma": "make",
+          "context": "制作。此处“making daily life more convenient”表示“便利日常生活”。",
+          "detail": {
+            "ipa": "/meɪkɪŋ/",
+            "pos": "v.",
+            "common": "制作；使；让；作出",
+            "form": "make 的 -ing 形式，表示相应动作或持续状态",
+            "context": "制作。此处“making daily life more convenient”表示“便利日常生活”。"
+          }
+        },
+        {
+          "id": "b6-w8",
+          "start": 100,
+          "end": 105,
+          "surface": "daily",
+          "lemma": "daily",
+          "context": "每天的。此处“making daily life more convenient”表示“便利日常生活”。",
+          "detail": {
+            "ipa": "/ˈdeɪli/",
+            "pos": "adj.",
+            "common": "每天的；日常的",
+            "context": "每天的。此处“making daily life more convenient”表示“便利日常生活”。"
+          }
+        },
+        {
+          "id": "b6-w9",
+          "start": 106,
+          "end": 110,
+          "surface": "life",
+          "lemma": "life",
+          "context": "生命。此处“making daily life more convenient”表示“便利日常生活”。",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生命；生活；人生",
+            "context": "生命。此处“making daily life more convenient”表示“便利日常生活”。"
+          }
+        },
+        {
+          "id": "b6-w10",
+          "start": 116,
+          "end": 126,
+          "surface": "convenient",
+          "lemma": "convenient",
+          "context": "方便的。此处“making daily life more convenient”表示“便利日常生活”。",
+          "detail": {
+            "ipa": "/kənˈviːniənt/",
+            "pos": "adj.",
+            "common": "方便的；便利的；合适的",
+            "context": "方便的。此处“making daily life more convenient”表示“便利日常生活”。"
+          }
+        },
+        {
+          "id": "b6-w11",
+          "start": 128,
+          "end": 137,
+          "surface": "relieving",
+          "lemma": "relieve",
+          "context": "缓解。此处“relieving stress”表示“缓解压力”。",
+          "detail": {
+            "ipa": "/rɪˈliːvɪŋ/",
+            "pos": "v.",
+            "common": "缓解；减轻；解除",
+            "form": "relieve 的 -ing 形式，表示相应动作或持续状态",
+            "context": "缓解。此处“relieving stress”表示“缓解压力”。"
+          }
+        },
+        {
+          "id": "b6-w12",
+          "start": 138,
+          "end": 144,
+          "surface": "stress",
+          "lemma": "stress",
+          "context": "压力。此处“relieving stress”表示“缓解压力”。",
+          "detail": {
+            "ipa": "/stres/",
+            "pos": "n.",
+            "common": "压力；紧张；重音；强调",
+            "context": "压力。此处“relieving stress”表示“缓解压力”。"
+          }
+        },
+        {
+          "id": "b6-w13",
+          "start": 149,
+          "end": 157,
+          "surface": "offering",
+          "lemma": "offer",
+          "context": "提供。此处“offering easy access to useful information”表示“方便获取有用信息”。",
+          "detail": {
+            "ipa": "/ˈɔːfərɪŋ/",
+            "pos": "v.",
+            "common": "提供；给予；主动提出",
+            "context": "提供。此处“offering easy access to useful information”表示“方便获取有用信息”。"
+          }
+        },
+        {
+          "id": "b6-w14",
+          "start": 158,
+          "end": 162,
+          "surface": "easy",
+          "lemma": "easy",
+          "context": "容易的。此处“offering easy access to useful information”表示“方便获取有用信息”。",
+          "detail": {
+            "ipa": "/ˈiːzi/",
+            "pos": "adj.",
+            "common": "容易的；轻松的；不费力的",
+            "context": "容易的。此处“offering easy access to useful information”表示“方便获取有用信息”。"
+          }
+        },
+        {
+          "id": "b6-w15",
+          "start": 163,
+          "end": 169,
+          "surface": "access",
+          "lemma": "access",
+          "context": "获得或使用的机会；access to 后接可以获得的资源、服务或信息。此处“offering easy access to useful information”表示“方便获取有用信息”。",
+          "detail": {
+            "ipa": "/ˈækses/",
+            "pos": "n.",
+            "common": "使用权；获取机会；接触或进入的途径",
+            "context": "获得或使用的机会；access to 后接可以获得的资源、服务或信息。此处“offering easy access to useful information”表示“方便获取有用信息”。"
+          }
+        },
+        {
+          "id": "b6-w16",
+          "start": 173,
+          "end": 179,
+          "surface": "useful",
+          "lemma": "useful",
+          "context": "有用的。此处“offering easy access to useful information”表示“方便获取有用信息”。",
+          "detail": {
+            "ipa": "/ˈjuːsfəl/",
+            "pos": "adj.",
+            "common": "有用的；有益的",
+            "context": "有用的。此处“offering easy access to useful information”表示“方便获取有用信息”。"
+          }
+        },
+        {
+          "id": "b6-w17",
+          "start": 180,
+          "end": 191,
+          "surface": "information",
+          "lemma": "information",
+          "context": "信息。此处“offering easy access to useful information”表示“方便获取有用信息”。",
+          "detail": {
+            "ipa": "/ˌɪnfərˈmeɪʃən/",
+            "pos": "n.",
+            "common": "信息；资料；消息",
+            "context": "信息。此处“offering easy access to useful information”表示“方便获取有用信息”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "First and foremost, the high proportion can partly be explained by the tangible benefits, including making daily life more convenient, relieving stress and offering easy access to useful information.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "reason-english-block",
+      "section": "三档完整句",
+      "items": [
+        {
+          "id": "b7-w0",
+          "start": 10,
+          "end": 18,
+          "surface": "foremost",
+          "lemma": "foremost",
+          "context": "与 first and 构成“首先／首要的是”，用来引出第一个原因。",
+          "detail": {
+            "ipa": "/ˈfɔːrmoʊst/",
+            "pos": "adv.",
+            "common": "首先；首要地",
+            "context": "与 first and 构成“首先／首要的是”，用来引出第一个原因。"
+          }
+        },
+        {
+          "id": "b7-w1",
+          "start": 24,
+          "end": 28,
+          "surface": "high",
+          "lemma": "high",
+          "context": "高的。此处“the high proportion”表示“上述较高比例”。",
+          "detail": {
+            "ipa": "/haɪ/",
+            "pos": "adj.",
+            "common": "高的；程度高的；数量大的",
+            "context": "高的。此处“the high proportion”表示“上述较高比例”。"
+          }
+        },
+        {
+          "id": "b7-w2",
+          "start": 29,
+          "end": 39,
+          "surface": "proportion",
+          "lemma": "proportion",
+          "context": "比例、占比；表示某一类人在受访者或总体中所占的份额。此处“the high proportion”表示“上述较高比例”。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-8",
+          "ipa": "/prəˈpɔːʃn/",
+          "pos": "n.",
+          "meaning": "比例；占比",
+          "memory": "portion 部分；份额：看每一个 portion 部分到底占多少，就是看 proportion → 比例；占比。",
+          "sourceWord": "proportion"
+        },
+        {
+          "id": "b7-w3",
+          "start": 44,
+          "end": 50,
+          "surface": "partly",
+          "lemma": "partly",
+          "context": "在一定程度上；说明益处可以解释这一现象的一部分原因，并不是唯一原因。",
+          "detail": {
+            "ipa": "/ˈpɑːrtli/",
+            "pos": "adv.",
+            "common": "部分地；在一定程度上",
+            "context": "在一定程度上；说明益处可以解释这一现象的一部分原因，并不是唯一原因。"
+          }
+        },
+        {
+          "id": "b7-w4",
+          "start": 54,
+          "end": 63,
+          "surface": "explained",
+          "lemma": "explain",
+          "context": "解释；此处为被动表达 explained by，表示数据特征可以用后面的益处来解释。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-0",
+          "ipa": "/ɪkˈspleɪn/",
+          "pos": "v.",
+          "meaning": "解释；说明",
+          "memory": "plain 清楚的；明白的：把一件事情说得 plain、说清楚，就是 explain → 解释；说明。",
+          "sourceWord": "explain"
+        },
+        {
+          "id": "b7-w5",
+          "start": 71,
+          "end": 79,
+          "surface": "tangible",
+          "lemma": "tangible",
+          "context": "切实的、实际可感受到的；修饰 benefits，强调实际好处。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-1",
+          "ipa": "/ˈtændʒəbl/",
+          "pos": "adj.",
+          "meaning": "切实的；有形的",
+          "memory": "tang “烫” + ible 能……的：能“烫”到手、能真切感受到，说明不是虚的 → 切实的；有形的。",
+          "sourceWord": "tangible"
+        },
+        {
+          "id": "b7-w6",
+          "start": 80,
+          "end": 88,
+          "surface": "benefits",
+          "lemma": "benefit",
+          "context": "益处、好处；这里指人们从产品、服务或活动中获得的实际好处。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-2",
+          "ipa": "/ˈbenɪfɪt/",
+          "pos": "n.",
+          "meaning": "益处；好处",
+          "memory": "Be 变 + ne 能 + fit，重点抓 fit 健康的；合适的：能让你变得更 fit，就是一种 benefit → 益处；好处。",
+          "sourceWord": "benefit"
+        },
+        {
+          "id": "b7-w7",
+          "start": 90,
+          "end": 99,
+          "surface": "including",
+          "lemma": "including",
+          "context": "包括；引出三项具体益处 A、B 和 C。",
+          "detail": {
+            "ipa": "/ɪnˈkluːdɪŋ/",
+            "pos": "prep.",
+            "common": "包括；包含在内",
+            "context": "包括；引出三项具体益处 A、B 和 C。"
+          }
+        },
+        {
+          "id": "b7-w8",
+          "start": 100,
+          "end": 106,
+          "surface": "making",
+          "lemma": "make",
+          "context": "制作。此处“making daily life more convenient”表示“便利日常生活”。",
+          "detail": {
+            "ipa": "/meɪkɪŋ/",
+            "pos": "v.",
+            "common": "制作；使；让；作出",
+            "form": "make 的 -ing 形式，表示相应动作或持续状态",
+            "context": "制作。此处“making daily life more convenient”表示“便利日常生活”。"
+          }
+        },
+        {
+          "id": "b7-w9",
+          "start": 107,
+          "end": 112,
+          "surface": "daily",
+          "lemma": "daily",
+          "context": "每天的。此处“making daily life more convenient”表示“便利日常生活”。",
+          "detail": {
+            "ipa": "/ˈdeɪli/",
+            "pos": "adj.",
+            "common": "每天的；日常的",
+            "context": "每天的。此处“making daily life more convenient”表示“便利日常生活”。"
+          }
+        },
+        {
+          "id": "b7-w10",
+          "start": 113,
+          "end": 117,
+          "surface": "life",
+          "lemma": "life",
+          "context": "生命。此处“making daily life more convenient”表示“便利日常生活”。",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生命；生活；人生",
+            "context": "生命。此处“making daily life more convenient”表示“便利日常生活”。"
+          }
+        },
+        {
+          "id": "b7-w11",
+          "start": 123,
+          "end": 133,
+          "surface": "convenient",
+          "lemma": "convenient",
+          "context": "方便的。此处“making daily life more convenient”表示“便利日常生活”。",
+          "detail": {
+            "ipa": "/kənˈviːniənt/",
+            "pos": "adj.",
+            "common": "方便的；便利的；合适的",
+            "context": "方便的。此处“making daily life more convenient”表示“便利日常生活”。"
+          }
+        },
+        {
+          "id": "b7-w12",
+          "start": 135,
+          "end": 144,
+          "surface": "relieving",
+          "lemma": "relieve",
+          "context": "缓解。此处“relieving stress”表示“缓解压力”。",
+          "detail": {
+            "ipa": "/rɪˈliːvɪŋ/",
+            "pos": "v.",
+            "common": "缓解；减轻；解除",
+            "form": "relieve 的 -ing 形式，表示相应动作或持续状态",
+            "context": "缓解。此处“relieving stress”表示“缓解压力”。"
+          }
+        },
+        {
+          "id": "b7-w13",
+          "start": 145,
+          "end": 151,
+          "surface": "stress",
+          "lemma": "stress",
+          "context": "压力。此处“relieving stress”表示“缓解压力”。",
+          "detail": {
+            "ipa": "/stres/",
+            "pos": "n.",
+            "common": "压力；紧张；重音；强调",
+            "context": "压力。此处“relieving stress”表示“缓解压力”。"
+          }
+        },
+        {
+          "id": "b7-w14",
+          "start": 156,
+          "end": 164,
+          "surface": "offering",
+          "lemma": "offer",
+          "context": "提供。此处“offering easy access to useful information”表示“方便获取有用信息”。",
+          "detail": {
+            "ipa": "/ˈɔːfərɪŋ/",
+            "pos": "v.",
+            "common": "提供；给予；主动提出",
+            "context": "提供。此处“offering easy access to useful information”表示“方便获取有用信息”。"
+          }
+        },
+        {
+          "id": "b7-w15",
+          "start": 165,
+          "end": 169,
+          "surface": "easy",
+          "lemma": "easy",
+          "context": "容易的。此处“offering easy access to useful information”表示“方便获取有用信息”。",
+          "detail": {
+            "ipa": "/ˈiːzi/",
+            "pos": "adj.",
+            "common": "容易的；轻松的；不费力的",
+            "context": "容易的。此处“offering easy access to useful information”表示“方便获取有用信息”。"
+          }
+        },
+        {
+          "id": "b7-w16",
+          "start": 170,
+          "end": 176,
+          "surface": "access",
+          "lemma": "access",
+          "context": "获得或使用的机会；access to 后接可以获得的资源、服务或信息。此处“offering easy access to useful information”表示“方便获取有用信息”。",
+          "detail": {
+            "ipa": "/ˈækses/",
+            "pos": "n.",
+            "common": "使用权；获取机会；接触或进入的途径",
+            "context": "获得或使用的机会；access to 后接可以获得的资源、服务或信息。此处“offering easy access to useful information”表示“方便获取有用信息”。"
+          }
+        },
+        {
+          "id": "b7-w17",
+          "start": 180,
+          "end": 186,
+          "surface": "useful",
+          "lemma": "useful",
+          "context": "有用的。此处“offering easy access to useful information”表示“方便获取有用信息”。",
+          "detail": {
+            "ipa": "/ˈjuːsfəl/",
+            "pos": "adj.",
+            "common": "有用的；有益的",
+            "context": "有用的。此处“offering easy access to useful information”表示“方便获取有用信息”。"
+          }
+        },
+        {
+          "id": "b7-w18",
+          "start": 187,
+          "end": 198,
+          "surface": "information",
+          "lemma": "information",
+          "context": "信息。此处“offering easy access to useful information”表示“方便获取有用信息”。",
+          "detail": {
+            "ipa": "/ˌɪnfərˈmeɪʃən/",
+            "pos": "n.",
+            "common": "信息；资料；消息",
+            "context": "信息。此处“offering easy access to useful information”表示“方便获取有用信息”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "First and foremost, the high proportion of elderly people who choose to watch TV can partly be explained by the tangible benefits, including making daily life more convenient, relieving stress and offering easy access to useful information.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "reason-english-block",
+      "section": "三档完整句",
+      "items": [
+        {
+          "id": "b8-w0",
+          "start": 10,
+          "end": 18,
+          "surface": "foremost",
+          "lemma": "foremost",
+          "context": "与 first and 构成“首先／首要的是”，用来引出第一个原因。",
+          "detail": {
+            "ipa": "/ˈfɔːrmoʊst/",
+            "pos": "adv.",
+            "common": "首先；首要地",
+            "context": "与 first and 构成“首先／首要的是”，用来引出第一个原因。"
+          }
+        },
+        {
+          "id": "b8-w1",
+          "start": 24,
+          "end": 28,
+          "surface": "high",
+          "lemma": "high",
+          "context": "高的。此处“the high proportion of elderly people who choose to watch TV”表示“选择看电视的老年人所占的较高比例”。",
+          "detail": {
+            "ipa": "/haɪ/",
+            "pos": "adj.",
+            "common": "高的；程度高的；数量大的",
+            "context": "高的。此处“the high proportion of elderly people who choose to watch TV”表示“选择看电视的老年人所占的较高比例”。"
+          }
+        },
+        {
+          "id": "b8-w2",
+          "start": 29,
+          "end": 39,
+          "surface": "proportion",
+          "lemma": "proportion",
+          "context": "比例、占比；表示某一类人在受访者或总体中所占的份额。此处“the high proportion of elderly people who choose to watch TV”表示“选择看电视的老年人所占的较高比例”。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-8",
+          "ipa": "/prəˈpɔːʃn/",
+          "pos": "n.",
+          "meaning": "比例；占比",
+          "memory": "portion 部分；份额：看每一个 portion 部分到底占多少，就是看 proportion → 比例；占比。",
+          "sourceWord": "proportion"
+        },
+        {
+          "id": "b8-w3",
+          "start": 43,
+          "end": 50,
+          "surface": "elderly",
+          "lemma": "elderly",
+          "context": "年长的。此处“the high proportion of elderly people who choose to watch TV”表示“选择看电视的老年人所占的较高比例”。",
+          "detail": {
+            "ipa": "/ˈeldərli/",
+            "pos": "adj.",
+            "common": "年长的；上了年纪的",
+            "context": "年长的。此处“the high proportion of elderly people who choose to watch TV”表示“选择看电视的老年人所占的较高比例”。"
+          }
+        },
+        {
+          "id": "b8-w4",
+          "start": 51,
+          "end": 57,
+          "surface": "people",
+          "lemma": "people",
+          "context": "人。此处“the high proportion of elderly people who choose to watch TV”表示“选择看电视的老年人所占的较高比例”。",
+          "detail": {
+            "ipa": "/ˈpiːpəl/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "context": "人。此处“the high proportion of elderly people who choose to watch TV”表示“选择看电视的老年人所占的较高比例”。"
+          }
+        },
+        {
+          "id": "b8-w5",
+          "start": 62,
+          "end": 68,
+          "surface": "choose",
+          "lemma": "choose",
+          "context": "选择。此处“the high proportion of elderly people who choose to watch TV”表示“选择看电视的老年人所占的较高比例”。",
+          "detail": {
+            "ipa": "/tʃuːz/",
+            "pos": "v.",
+            "common": "选择；挑选；决定",
+            "context": "选择。此处“the high proportion of elderly people who choose to watch TV”表示“选择看电视的老年人所占的较高比例”。"
+          }
+        },
+        {
+          "id": "b8-w6",
+          "start": 72,
+          "end": 77,
+          "surface": "watch",
+          "lemma": "watch",
+          "context": "观看；watch TV 指看电视。此处“the high proportion of elderly people who choose to watch TV”表示“选择看电视的老年人所占的较高比例”。",
+          "detail": {
+            "ipa": "/wɑːtʃ/",
+            "pos": "v.",
+            "common": "观看；注视；留意",
+            "context": "观看；watch TV 指看电视。此处“the high proportion of elderly people who choose to watch TV”表示“选择看电视的老年人所占的较高比例”。"
+          }
+        },
+        {
+          "id": "b8-w7",
+          "start": 78,
+          "end": 80,
+          "surface": "TV",
+          "lemma": "TV",
+          "context": "电视。此处“the high proportion of elderly people who choose to watch TV”表示“选择看电视的老年人所占的较高比例”。",
+          "detail": {
+            "ipa": "/ˌtiːˈviː/",
+            "pos": "n.",
+            "common": "电视；电视节目（television 的缩写）",
+            "context": "电视。此处“the high proportion of elderly people who choose to watch TV”表示“选择看电视的老年人所占的较高比例”。"
+          }
+        },
+        {
+          "id": "b8-w8",
+          "start": 85,
+          "end": 91,
+          "surface": "partly",
+          "lemma": "partly",
+          "context": "在一定程度上；说明益处可以解释这一现象的一部分原因，并不是唯一原因。",
+          "detail": {
+            "ipa": "/ˈpɑːrtli/",
+            "pos": "adv.",
+            "common": "部分地；在一定程度上",
+            "context": "在一定程度上；说明益处可以解释这一现象的一部分原因，并不是唯一原因。"
+          }
+        },
+        {
+          "id": "b8-w9",
+          "start": 95,
+          "end": 104,
+          "surface": "explained",
+          "lemma": "explain",
+          "context": "解释；此处为被动表达 explained by，表示数据特征可以用后面的益处来解释。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-0",
+          "ipa": "/ɪkˈspleɪn/",
+          "pos": "v.",
+          "meaning": "解释；说明",
+          "memory": "plain 清楚的；明白的：把一件事情说得 plain、说清楚，就是 explain → 解释；说明。",
+          "sourceWord": "explain"
+        },
+        {
+          "id": "b8-w10",
+          "start": 112,
+          "end": 120,
+          "surface": "tangible",
+          "lemma": "tangible",
+          "context": "切实的、实际可感受到的；修饰 benefits，强调实际好处。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-1",
+          "ipa": "/ˈtændʒəbl/",
+          "pos": "adj.",
+          "meaning": "切实的；有形的",
+          "memory": "tang “烫” + ible 能……的：能“烫”到手、能真切感受到，说明不是虚的 → 切实的；有形的。",
+          "sourceWord": "tangible"
+        },
+        {
+          "id": "b8-w11",
+          "start": 121,
+          "end": 129,
+          "surface": "benefits",
+          "lemma": "benefit",
+          "context": "益处、好处；这里指人们从产品、服务或活动中获得的实际好处。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-2",
+          "ipa": "/ˈbenɪfɪt/",
+          "pos": "n.",
+          "meaning": "益处；好处",
+          "memory": "Be 变 + ne 能 + fit，重点抓 fit 健康的；合适的：能让你变得更 fit，就是一种 benefit → 益处；好处。",
+          "sourceWord": "benefit"
+        },
+        {
+          "id": "b8-w12",
+          "start": 131,
+          "end": 140,
+          "surface": "including",
+          "lemma": "including",
+          "context": "包括；引出三项具体益处 A、B 和 C。",
+          "detail": {
+            "ipa": "/ɪnˈkluːdɪŋ/",
+            "pos": "prep.",
+            "common": "包括；包含在内",
+            "context": "包括；引出三项具体益处 A、B 和 C。"
+          }
+        },
+        {
+          "id": "b8-w13",
+          "start": 141,
+          "end": 147,
+          "surface": "making",
+          "lemma": "make",
+          "context": "制作。此处“making daily life more convenient”表示“便利日常生活”。",
+          "detail": {
+            "ipa": "/meɪkɪŋ/",
+            "pos": "v.",
+            "common": "制作；使；让；作出",
+            "form": "make 的 -ing 形式，表示相应动作或持续状态",
+            "context": "制作。此处“making daily life more convenient”表示“便利日常生活”。"
+          }
+        },
+        {
+          "id": "b8-w14",
+          "start": 148,
+          "end": 153,
+          "surface": "daily",
+          "lemma": "daily",
+          "context": "每天的。此处“making daily life more convenient”表示“便利日常生活”。",
+          "detail": {
+            "ipa": "/ˈdeɪli/",
+            "pos": "adj.",
+            "common": "每天的；日常的",
+            "context": "每天的。此处“making daily life more convenient”表示“便利日常生活”。"
+          }
+        },
+        {
+          "id": "b8-w15",
+          "start": 154,
+          "end": 158,
+          "surface": "life",
+          "lemma": "life",
+          "context": "生命。此处“making daily life more convenient”表示“便利日常生活”。",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生命；生活；人生",
+            "context": "生命。此处“making daily life more convenient”表示“便利日常生活”。"
+          }
+        },
+        {
+          "id": "b8-w16",
+          "start": 164,
+          "end": 174,
+          "surface": "convenient",
+          "lemma": "convenient",
+          "context": "方便的。此处“making daily life more convenient”表示“便利日常生活”。",
+          "detail": {
+            "ipa": "/kənˈviːniənt/",
+            "pos": "adj.",
+            "common": "方便的；便利的；合适的",
+            "context": "方便的。此处“making daily life more convenient”表示“便利日常生活”。"
+          }
+        },
+        {
+          "id": "b8-w17",
+          "start": 176,
+          "end": 185,
+          "surface": "relieving",
+          "lemma": "relieve",
+          "context": "缓解。此处“relieving stress”表示“缓解压力”。",
+          "detail": {
+            "ipa": "/rɪˈliːvɪŋ/",
+            "pos": "v.",
+            "common": "缓解；减轻；解除",
+            "form": "relieve 的 -ing 形式，表示相应动作或持续状态",
+            "context": "缓解。此处“relieving stress”表示“缓解压力”。"
+          }
+        },
+        {
+          "id": "b8-w18",
+          "start": 186,
+          "end": 192,
+          "surface": "stress",
+          "lemma": "stress",
+          "context": "压力。此处“relieving stress”表示“缓解压力”。",
+          "detail": {
+            "ipa": "/stres/",
+            "pos": "n.",
+            "common": "压力；紧张；重音；强调",
+            "context": "压力。此处“relieving stress”表示“缓解压力”。"
+          }
+        },
+        {
+          "id": "b8-w19",
+          "start": 197,
+          "end": 205,
+          "surface": "offering",
+          "lemma": "offer",
+          "context": "提供。此处“offering easy access to useful information”表示“方便获取有用信息”。",
+          "detail": {
+            "ipa": "/ˈɔːfərɪŋ/",
+            "pos": "v.",
+            "common": "提供；给予；主动提出",
+            "context": "提供。此处“offering easy access to useful information”表示“方便获取有用信息”。"
+          }
+        },
+        {
+          "id": "b8-w20",
+          "start": 206,
+          "end": 210,
+          "surface": "easy",
+          "lemma": "easy",
+          "context": "容易的。此处“offering easy access to useful information”表示“方便获取有用信息”。",
+          "detail": {
+            "ipa": "/ˈiːzi/",
+            "pos": "adj.",
+            "common": "容易的；轻松的；不费力的",
+            "context": "容易的。此处“offering easy access to useful information”表示“方便获取有用信息”。"
+          }
+        },
+        {
+          "id": "b8-w21",
+          "start": 211,
+          "end": 217,
+          "surface": "access",
+          "lemma": "access",
+          "context": "获得或使用的机会；access to 后接可以获得的资源、服务或信息。此处“offering easy access to useful information”表示“方便获取有用信息”。",
+          "detail": {
+            "ipa": "/ˈækses/",
+            "pos": "n.",
+            "common": "使用权；获取机会；接触或进入的途径",
+            "context": "获得或使用的机会；access to 后接可以获得的资源、服务或信息。此处“offering easy access to useful information”表示“方便获取有用信息”。"
+          }
+        },
+        {
+          "id": "b8-w22",
+          "start": 221,
+          "end": 227,
+          "surface": "useful",
+          "lemma": "useful",
+          "context": "有用的。此处“offering easy access to useful information”表示“方便获取有用信息”。",
+          "detail": {
+            "ipa": "/ˈjuːsfəl/",
+            "pos": "adj.",
+            "common": "有用的；有益的",
+            "context": "有用的。此处“offering easy access to useful information”表示“方便获取有用信息”。"
+          }
+        },
+        {
+          "id": "b8-w23",
+          "start": 228,
+          "end": 239,
+          "surface": "information",
+          "lemma": "information",
+          "context": "信息。此处“offering easy access to useful information”表示“方便获取有用信息”。",
+          "detail": {
+            "ipa": "/ˌɪnfərˈmeɪʃən/",
+            "pos": "n.",
+            "common": "信息；资料；消息",
+            "context": "信息。此处“offering easy access to useful information”表示“方便获取有用信息”。"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-8",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 8,
+      "heading": "proportion  n. 比例；占比",
+      "word": "proportion",
+      "lemmas": [
+        "proportion"
+      ],
+      "ipa": "/prəˈpɔːʃn/",
+      "pos": "n.",
+      "meaning": "比例；占比",
+      "memory": "portion 部分；份额：看每一个 portion 部分到底占多少，就是看 proportion → 比例；占比。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-0",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 0,
+      "heading": "explain  v. 解释；说明",
+      "word": "explain",
+      "lemmas": [
+        "explain"
+      ],
+      "ipa": "/ɪkˈspleɪn/",
+      "pos": "v.",
+      "meaning": "解释；说明",
+      "memory": "plain 清楚的；明白的：把一件事情说得 plain、说清楚，就是 explain → 解释；说明。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-1",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 1,
+      "heading": "tangible  adj. 切实的；有形的",
+      "word": "tangible",
+      "lemmas": [
+        "tangible"
+      ],
+      "ipa": "/ˈtændʒəbl/",
+      "pos": "adj.",
+      "meaning": "切实的；有形的",
+      "memory": "tang “烫” + ible 能……的：能“烫”到手、能真切感受到，说明不是虚的 → 切实的；有形的。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-2",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 2,
+      "heading": "benefit  n. 益处；好处",
+      "word": "benefit",
+      "lemmas": [
+        "benefit"
+      ],
+      "ipa": "/ˈbenɪfɪt/",
+      "pos": "n.",
+      "meaning": "益处；好处",
+      "memory": "Be 变 + ne 能 + fit，重点抓 fit 健康的；合适的：能让你变得更 fit，就是一种 benefit → 益处；好处。"
+    }
+  ],
+  "detailVersion": "20260917-benefit1"
+}

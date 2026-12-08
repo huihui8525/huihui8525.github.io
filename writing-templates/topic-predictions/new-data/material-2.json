@@ -1,0 +1,2945 @@
+{
+  "id": "material-2",
+  "kind": "material",
+  "number": 2,
+  "title": "善用AI并保持思考",
+  "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/material/2/",
+  "sections": [
+    {
+      "id": "section-1",
+      "title": "题干与材料",
+      "style": "",
+      "blocks": [
+        "material-2-b001",
+        "material-2-b002"
+      ]
+    },
+    {
+      "id": "section-2",
+      "title": "观点Q与第一段调用",
+      "style": "",
+      "blocks": [
+        "material-2-b003",
+        "material-2-b004"
+      ]
+    },
+    {
+      "id": "section-3",
+      "title": "主题词",
+      "style": "theme-block",
+      "blocks": [
+        "material-2-b005"
+      ]
+    },
+    {
+      "id": "section-4",
+      "title": "SmileBar记忆密码",
+      "style": "cause-block",
+      "blocks": [
+        "material-2-b006",
+        "material-2-b007",
+        "material-2-b008"
+      ]
+    },
+    {
+      "id": "section-5",
+      "title": "研究句",
+      "style": "",
+      "blocks": [
+        "material-2-b009"
+      ]
+    },
+    {
+      "id": "section-6",
+      "title": "例子",
+      "style": "",
+      "blocks": [
+        "material-2-b010",
+        "material-2-b011"
+      ]
+    },
+    {
+      "id": "section-7",
+      "title": "结尾点题与行动",
+      "style": "",
+      "blocks": [
+        "material-2-b012",
+        "material-2-b013"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "id": "material-2-b001",
+      "text": "Read the following excerpt from an article and write an essay. In your essay, you should explain whether or to what extent you agree with the author. Support your argument with reasons and relevant examples.",
+      "cn": "",
+      "label": "写作要求",
+      "mode": "prompt",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "Read",
+          "key": "read",
+          "audioId": "n0243"
+        },
+        {
+          "start": 5,
+          "end": 8,
+          "surface": "the",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 9,
+          "end": 18,
+          "surface": "following",
+          "key": "following",
+          "audioId": "n0009"
+        },
+        {
+          "start": 19,
+          "end": 26,
+          "surface": "excerpt",
+          "key": "excerpt",
+          "audioId": "n0337"
+        },
+        {
+          "start": 27,
+          "end": 31,
+          "surface": "from",
+          "key": "from",
+          "audioId": "n0338"
+        },
+        {
+          "start": 32,
+          "end": 34,
+          "surface": "an",
+          "key": "an",
+          "audioId": "n0002"
+        },
+        {
+          "start": 35,
+          "end": 42,
+          "surface": "article",
+          "key": "article",
+          "audioId": "n0339"
+        },
+        {
+          "start": 43,
+          "end": 46,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 47,
+          "end": 52,
+          "surface": "write",
+          "key": "write",
+          "audioId": "n0001"
+        },
+        {
+          "start": 53,
+          "end": 55,
+          "surface": "an",
+          "key": "an",
+          "audioId": "n0002"
+        },
+        {
+          "start": 56,
+          "end": 61,
+          "surface": "essay",
+          "key": "essay",
+          "audioId": "n0003"
+        },
+        {
+          "start": 63,
+          "end": 65,
+          "surface": "In",
+          "key": "in",
+          "audioId": "n0011"
+        },
+        {
+          "start": 66,
+          "end": 70,
+          "surface": "your",
+          "key": "your",
+          "audioId": "n0012"
+        },
+        {
+          "start": 71,
+          "end": 76,
+          "surface": "essay",
+          "key": "essay",
+          "audioId": "n0003"
+        },
+        {
+          "start": 78,
+          "end": 81,
+          "surface": "you",
+          "key": "you",
+          "audioId": "n0013"
+        },
+        {
+          "start": 82,
+          "end": 88,
+          "surface": "should",
+          "key": "should",
+          "audioId": "n0014"
+        },
+        {
+          "start": 89,
+          "end": 96,
+          "surface": "explain",
+          "key": "explain",
+          "audioId": "n0340"
+        },
+        {
+          "start": 97,
+          "end": 104,
+          "surface": "whether",
+          "key": "whether",
+          "audioId": "n0341"
+        },
+        {
+          "start": 105,
+          "end": 107,
+          "surface": "or",
+          "key": "or",
+          "audioId": "n0342"
+        },
+        {
+          "start": 108,
+          "end": 110,
+          "surface": "to",
+          "key": "to",
+          "audioId": "n0084"
+        },
+        {
+          "start": 111,
+          "end": 115,
+          "surface": "what",
+          "key": "what",
+          "audioId": "n0079"
+        },
+        {
+          "start": 116,
+          "end": 122,
+          "surface": "extent",
+          "key": "extent",
+          "audioId": "n0343"
+        },
+        {
+          "start": 123,
+          "end": 126,
+          "surface": "you",
+          "key": "you",
+          "audioId": "n0013"
+        },
+        {
+          "start": 127,
+          "end": 132,
+          "surface": "agree",
+          "key": "agree",
+          "audioId": "n0344"
+        },
+        {
+          "start": 133,
+          "end": 137,
+          "surface": "with",
+          "key": "with",
+          "audioId": "n0089"
+        },
+        {
+          "start": 138,
+          "end": 141,
+          "surface": "the",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 142,
+          "end": 148,
+          "surface": "author",
+          "key": "author",
+          "audioId": "n0345"
+        },
+        {
+          "start": 150,
+          "end": 157,
+          "surface": "Support",
+          "key": "support",
+          "audioId": "n0346"
+        },
+        {
+          "start": 158,
+          "end": 162,
+          "surface": "your",
+          "key": "your",
+          "audioId": "n0012"
+        },
+        {
+          "start": 163,
+          "end": 171,
+          "surface": "argument",
+          "key": "argument",
+          "audioId": "n0347"
+        },
+        {
+          "start": 172,
+          "end": 176,
+          "surface": "with",
+          "key": "with",
+          "audioId": "n0089"
+        },
+        {
+          "start": 177,
+          "end": 184,
+          "surface": "reasons",
+          "key": "reasons",
+          "audioId": "n0348"
+        },
+        {
+          "start": 185,
+          "end": 188,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 189,
+          "end": 197,
+          "surface": "relevant",
+          "key": "relevant",
+          "audioId": "n0349"
+        },
+        {
+          "start": 198,
+          "end": 206,
+          "surface": "examples",
+          "key": "examples",
+          "audioId": "n0350"
+        }
+      ]
+    },
+    {
+      "id": "material-2-b002",
+      "text": "An AI tool can produce an answer in seconds, but receiving an answer is not the same as understanding it. The educational value of such tools depends on how learners use them. Students who question an explanation, check it against other sources and discuss it with classmates remain active participants in learning. Those who simply copy a response may finish a task without developing the ability to solve a similar problem alone. Schools should therefore teach students to use AI as a partner in inquiry, not as a substitute for judgment. The aim is better thinking, rather than merely faster completion.",
+      "cn": "人工智能工具可以在几秒钟内给出答案，但拿到答案不等于理解答案。这类工具的教育价值取决于学习者如何使用它们。质疑解释、对照其他来源核查，并与同学讨论的学生，仍然是学习的主动参与者。仅仅复制回答的人可能完成了任务，却没有形成独立解决类似问题的能力。因此，学校应当教学生把人工智能作为探究过程中的伙伴，而不是判断力的替代品。目标应当是更好地思考，而不仅仅是更快地完成任务。",
+      "label": "材料原文",
+      "mode": "excerpt",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 2,
+          "surface": "An",
+          "key": "an",
+          "audioId": "n0002"
+        },
+        {
+          "start": 3,
+          "end": 5,
+          "surface": "AI",
+          "key": "ai",
+          "audioId": "n0120"
+        },
+        {
+          "start": 6,
+          "end": 10,
+          "surface": "tool",
+          "key": "tool",
+          "audioId": "n0460"
+        },
+        {
+          "start": 11,
+          "end": 14,
+          "surface": "can",
+          "key": "can",
+          "audioId": "n0182"
+        },
+        {
+          "start": 15,
+          "end": 22,
+          "surface": "produce",
+          "key": "produce",
+          "audioId": "n0461"
+        },
+        {
+          "start": 23,
+          "end": 25,
+          "surface": "an",
+          "key": "an",
+          "audioId": "n0002"
+        },
+        {
+          "start": 26,
+          "end": 32,
+          "surface": "answer",
+          "key": "answer",
+          "audioId": "n0024"
+        },
+        {
+          "start": 33,
+          "end": 35,
+          "surface": "in",
+          "key": "in",
+          "audioId": "n0011"
+        },
+        {
+          "start": 36,
+          "end": 43,
+          "surface": "seconds",
+          "key": "seconds",
+          "audioId": "n0462"
+        },
+        {
+          "start": 45,
+          "end": 48,
+          "surface": "but",
+          "key": "but",
+          "audioId": "n0463"
+        },
+        {
+          "start": 49,
+          "end": 58,
+          "surface": "receiving",
+          "key": "receiving",
+          "audioId": "n0464"
+        },
+        {
+          "start": 59,
+          "end": 61,
+          "surface": "an",
+          "key": "an",
+          "audioId": "n0002"
+        },
+        {
+          "start": 62,
+          "end": 68,
+          "surface": "answer",
+          "key": "answer",
+          "audioId": "n0024"
+        },
+        {
+          "start": 69,
+          "end": 71,
+          "surface": "is",
+          "key": "is",
+          "audioId": "n0059"
+        },
+        {
+          "start": 72,
+          "end": 75,
+          "surface": "not",
+          "key": "not",
+          "audioId": "n0358"
+        },
+        {
+          "start": 76,
+          "end": 79,
+          "surface": "the",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 80,
+          "end": 84,
+          "surface": "same",
+          "key": "same",
+          "audioId": "n0465"
+        },
+        {
+          "start": 85,
+          "end": 87,
+          "surface": "as",
+          "key": "as",
+          "audioId": "n0058"
+        },
+        {
+          "start": 88,
+          "end": 101,
+          "surface": "understanding",
+          "key": "understanding",
+          "audioId": "n0362"
+        },
+        {
+          "start": 102,
+          "end": 104,
+          "surface": "it",
+          "key": "it",
+          "audioId": "n0131"
+        },
+        {
+          "start": 106,
+          "end": 109,
+          "surface": "The",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 110,
+          "end": 121,
+          "surface": "educational",
+          "key": "educational",
+          "audioId": "n0265"
+        },
+        {
+          "start": 122,
+          "end": 127,
+          "surface": "value",
+          "key": "value",
+          "audioId": "n0466"
+        },
+        {
+          "start": 128,
+          "end": 130,
+          "surface": "of",
+          "key": "of",
+          "audioId": "n0004"
+        },
+        {
+          "start": 131,
+          "end": 135,
+          "surface": "such",
+          "key": "such",
+          "audioId": "n0467"
+        },
+        {
+          "start": 136,
+          "end": 141,
+          "surface": "tools",
+          "key": "tools",
+          "audioId": "n0143"
+        },
+        {
+          "start": 142,
+          "end": 149,
+          "surface": "depends",
+          "key": "depends",
+          "audioId": "n0468"
+        },
+        {
+          "start": 150,
+          "end": 152,
+          "surface": "on",
+          "key": "on",
+          "audioId": "n0007"
+        },
+        {
+          "start": 153,
+          "end": 156,
+          "surface": "how",
+          "key": "how",
+          "audioId": "n0355"
+        },
+        {
+          "start": 157,
+          "end": 165,
+          "surface": "learners",
+          "key": "learners",
+          "audioId": "n0366"
+        },
+        {
+          "start": 166,
+          "end": 169,
+          "surface": "use",
+          "key": "use",
+          "audioId": "n0121"
+        },
+        {
+          "start": 170,
+          "end": 174,
+          "surface": "them",
+          "key": "them",
+          "audioId": "n0413"
+        },
+        {
+          "start": 176,
+          "end": 184,
+          "surface": "Students",
+          "key": "students",
+          "audioId": "n0351"
+        },
+        {
+          "start": 185,
+          "end": 188,
+          "surface": "who",
+          "key": "who",
+          "audioId": "n0098"
+        },
+        {
+          "start": 189,
+          "end": 197,
+          "surface": "question",
+          "key": "question",
+          "audioId": "n0469"
+        },
+        {
+          "start": 198,
+          "end": 200,
+          "surface": "an",
+          "key": "an",
+          "audioId": "n0002"
+        },
+        {
+          "start": 201,
+          "end": 212,
+          "surface": "explanation",
+          "key": "explanation",
+          "audioId": "n0353"
+        },
+        {
+          "start": 214,
+          "end": 219,
+          "surface": "check",
+          "key": "check",
+          "audioId": "n0137"
+        },
+        {
+          "start": 220,
+          "end": 222,
+          "surface": "it",
+          "key": "it",
+          "audioId": "n0131"
+        },
+        {
+          "start": 223,
+          "end": 230,
+          "surface": "against",
+          "key": "against",
+          "audioId": "n0470"
+        },
+        {
+          "start": 231,
+          "end": 236,
+          "surface": "other",
+          "key": "other",
+          "audioId": "n0471"
+        },
+        {
+          "start": 237,
+          "end": 244,
+          "surface": "sources",
+          "key": "sources",
+          "audioId": "n0472"
+        },
+        {
+          "start": 245,
+          "end": 248,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 249,
+          "end": 256,
+          "surface": "discuss",
+          "key": "discuss",
+          "audioId": "n0408"
+        },
+        {
+          "start": 257,
+          "end": 259,
+          "surface": "it",
+          "key": "it",
+          "audioId": "n0131"
+        },
+        {
+          "start": 260,
+          "end": 264,
+          "surface": "with",
+          "key": "with",
+          "audioId": "n0089"
+        },
+        {
+          "start": 265,
+          "end": 275,
+          "surface": "classmates",
+          "key": "classmates",
+          "audioId": "n0429"
+        },
+        {
+          "start": 276,
+          "end": 282,
+          "surface": "remain",
+          "key": "remain",
+          "audioId": "n0473"
+        },
+        {
+          "start": 283,
+          "end": 289,
+          "surface": "active",
+          "key": "active",
+          "audioId": "n0474"
+        },
+        {
+          "start": 290,
+          "end": 302,
+          "surface": "participants",
+          "key": "participants",
+          "audioId": "n0475"
+        },
+        {
+          "start": 303,
+          "end": 305,
+          "surface": "in",
+          "key": "in",
+          "audioId": "n0011"
+        },
+        {
+          "start": 306,
+          "end": 314,
+          "surface": "learning",
+          "key": "learning",
+          "audioId": "n0056"
+        },
+        {
+          "start": 316,
+          "end": 321,
+          "surface": "Those",
+          "key": "those",
+          "audioId": "n0476"
+        },
+        {
+          "start": 322,
+          "end": 325,
+          "surface": "who",
+          "key": "who",
+          "audioId": "n0098"
+        },
+        {
+          "start": 326,
+          "end": 332,
+          "surface": "simply",
+          "key": "simply",
+          "audioId": "n0477"
+        },
+        {
+          "start": 333,
+          "end": 337,
+          "surface": "copy",
+          "key": "copy",
+          "audioId": "n0478"
+        },
+        {
+          "start": 338,
+          "end": 339,
+          "surface": "a",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 340,
+          "end": 348,
+          "surface": "response",
+          "key": "response",
+          "audioId": "n0479"
+        },
+        {
+          "start": 349,
+          "end": 352,
+          "surface": "may",
+          "key": "may",
+          "audioId": "n0387"
+        },
+        {
+          "start": 353,
+          "end": 359,
+          "surface": "finish",
+          "key": "finish",
+          "audioId": "n0480"
+        },
+        {
+          "start": 360,
+          "end": 361,
+          "surface": "a",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 362,
+          "end": 366,
+          "surface": "task",
+          "key": "task",
+          "audioId": "n0370"
+        },
+        {
+          "start": 367,
+          "end": 374,
+          "surface": "without",
+          "key": "without",
+          "audioId": "n0163"
+        },
+        {
+          "start": 375,
+          "end": 385,
+          "surface": "developing",
+          "key": "developing",
+          "audioId": "n0481"
+        },
+        {
+          "start": 386,
+          "end": 389,
+          "surface": "the",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 390,
+          "end": 397,
+          "surface": "ability",
+          "key": "ability",
+          "audioId": "n0116"
+        },
+        {
+          "start": 398,
+          "end": 400,
+          "surface": "to",
+          "key": "to",
+          "audioId": "n0084"
+        },
+        {
+          "start": 401,
+          "end": 406,
+          "surface": "solve",
+          "key": "solve",
+          "audioId": "n0085"
+        },
+        {
+          "start": 407,
+          "end": 408,
+          "surface": "a",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 409,
+          "end": 416,
+          "surface": "similar",
+          "key": "similar",
+          "audioId": "n0482"
+        },
+        {
+          "start": 417,
+          "end": 424,
+          "surface": "problem",
+          "key": "problem",
+          "audioId": "n0114"
+        },
+        {
+          "start": 425,
+          "end": 430,
+          "surface": "alone",
+          "key": "alone",
+          "audioId": "n0400"
+        },
+        {
+          "start": 432,
+          "end": 439,
+          "surface": "Schools",
+          "key": "schools",
+          "audioId": "n0483"
+        },
+        {
+          "start": 440,
+          "end": 446,
+          "surface": "should",
+          "key": "should",
+          "audioId": "n0014"
+        },
+        {
+          "start": 447,
+          "end": 456,
+          "surface": "therefore",
+          "key": "therefore",
+          "audioId": "n0388"
+        },
+        {
+          "start": 457,
+          "end": 462,
+          "surface": "teach",
+          "key": "teach",
+          "audioId": "n0484"
+        },
+        {
+          "start": 463,
+          "end": 471,
+          "surface": "students",
+          "key": "students",
+          "audioId": "n0351"
+        },
+        {
+          "start": 472,
+          "end": 474,
+          "surface": "to",
+          "key": "to",
+          "audioId": "n0084"
+        },
+        {
+          "start": 475,
+          "end": 478,
+          "surface": "use",
+          "key": "use",
+          "audioId": "n0121"
+        },
+        {
+          "start": 479,
+          "end": 481,
+          "surface": "AI",
+          "key": "ai",
+          "audioId": "n0120"
+        },
+        {
+          "start": 482,
+          "end": 484,
+          "surface": "as",
+          "key": "as",
+          "audioId": "n0058"
+        },
+        {
+          "start": 485,
+          "end": 486,
+          "surface": "a",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 487,
+          "end": 494,
+          "surface": "partner",
+          "key": "partner",
+          "audioId": "n0485"
+        },
+        {
+          "start": 495,
+          "end": 497,
+          "surface": "in",
+          "key": "in",
+          "audioId": "n0011"
+        },
+        {
+          "start": 498,
+          "end": 505,
+          "surface": "inquiry",
+          "key": "inquiry",
+          "audioId": "n0486"
+        },
+        {
+          "start": 507,
+          "end": 510,
+          "surface": "not",
+          "key": "not",
+          "audioId": "n0358"
+        },
+        {
+          "start": 511,
+          "end": 513,
+          "surface": "as",
+          "key": "as",
+          "audioId": "n0058"
+        },
+        {
+          "start": 514,
+          "end": 515,
+          "surface": "a",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 516,
+          "end": 526,
+          "surface": "substitute",
+          "key": "substitute",
+          "audioId": "n0487"
+        },
+        {
+          "start": 527,
+          "end": 530,
+          "surface": "for",
+          "key": "for",
+          "audioId": "n0255"
+        },
+        {
+          "start": 531,
+          "end": 539,
+          "surface": "judgment",
+          "key": "judgment",
+          "audioId": "n0157"
+        },
+        {
+          "start": 541,
+          "end": 544,
+          "surface": "The",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 545,
+          "end": 548,
+          "surface": "aim",
+          "key": "aim",
+          "audioId": "n0488"
+        },
+        {
+          "start": 549,
+          "end": 551,
+          "surface": "is",
+          "key": "is",
+          "audioId": "n0059"
+        },
+        {
+          "start": 552,
+          "end": 558,
+          "surface": "better",
+          "key": "better",
+          "audioId": "n0104"
+        },
+        {
+          "start": 559,
+          "end": 567,
+          "surface": "thinking",
+          "key": "thinking",
+          "audioId": "n0146"
+        },
+        {
+          "start": 569,
+          "end": 575,
+          "surface": "rather",
+          "key": "rather",
+          "audioId": "n0396"
+        },
+        {
+          "start": 576,
+          "end": 580,
+          "surface": "than",
+          "key": "than",
+          "audioId": "n0105"
+        },
+        {
+          "start": 581,
+          "end": 587,
+          "surface": "merely",
+          "key": "merely",
+          "audioId": "n0489"
+        },
+        {
+          "start": 588,
+          "end": 594,
+          "surface": "faster",
+          "key": "faster",
+          "audioId": "n0490"
+        },
+        {
+          "start": 595,
+          "end": 605,
+          "surface": "completion",
+          "key": "completion",
+          "audioId": "n0491"
+        }
+      ]
+    },
+    {
+      "id": "material-2-b003",
+      "text": "The author argues that schools should teach students to use AI as a partner in inquiry, not as a substitute for judgment. I largely agree with this view.",
+      "cn": "",
+      "label": "基础版",
+      "mode": "sentence",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 3,
+          "surface": "The",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 4,
+          "end": 10,
+          "surface": "author",
+          "key": "author",
+          "audioId": "n0345"
+        },
+        {
+          "start": 11,
+          "end": 17,
+          "surface": "argues",
+          "key": "argues",
+          "audioId": "n0401"
+        },
+        {
+          "start": 18,
+          "end": 22,
+          "surface": "that",
+          "key": "that",
+          "audioId": "n0096"
+        },
+        {
+          "start": 23,
+          "end": 30,
+          "surface": "schools",
+          "key": "schools",
+          "audioId": "n0483"
+        },
+        {
+          "start": 31,
+          "end": 37,
+          "surface": "should",
+          "key": "should",
+          "audioId": "n0014"
+        },
+        {
+          "start": 38,
+          "end": 43,
+          "surface": "teach",
+          "key": "teach",
+          "audioId": "n0484"
+        },
+        {
+          "start": 44,
+          "end": 52,
+          "surface": "students",
+          "key": "students",
+          "audioId": "n0351"
+        },
+        {
+          "start": 53,
+          "end": 55,
+          "surface": "to",
+          "key": "to",
+          "audioId": "n0084"
+        },
+        {
+          "start": 56,
+          "end": 59,
+          "surface": "use",
+          "key": "use",
+          "audioId": "n0121"
+        },
+        {
+          "start": 60,
+          "end": 62,
+          "surface": "AI",
+          "key": "ai",
+          "audioId": "n0120"
+        },
+        {
+          "start": 63,
+          "end": 65,
+          "surface": "as",
+          "key": "as",
+          "audioId": "n0058"
+        },
+        {
+          "start": 66,
+          "end": 67,
+          "surface": "a",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 68,
+          "end": 75,
+          "surface": "partner",
+          "key": "partner",
+          "audioId": "n0485"
+        },
+        {
+          "start": 76,
+          "end": 78,
+          "surface": "in",
+          "key": "in",
+          "audioId": "n0011"
+        },
+        {
+          "start": 79,
+          "end": 86,
+          "surface": "inquiry",
+          "key": "inquiry",
+          "audioId": "n0486"
+        },
+        {
+          "start": 88,
+          "end": 91,
+          "surface": "not",
+          "key": "not",
+          "audioId": "n0358"
+        },
+        {
+          "start": 92,
+          "end": 94,
+          "surface": "as",
+          "key": "as",
+          "audioId": "n0058"
+        },
+        {
+          "start": 95,
+          "end": 96,
+          "surface": "a",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 97,
+          "end": 107,
+          "surface": "substitute",
+          "key": "substitute",
+          "audioId": "n0487"
+        },
+        {
+          "start": 108,
+          "end": 111,
+          "surface": "for",
+          "key": "for",
+          "audioId": "n0255"
+        },
+        {
+          "start": 112,
+          "end": 120,
+          "surface": "judgment",
+          "key": "judgment",
+          "audioId": "n0157"
+        },
+        {
+          "start": 122,
+          "end": 123,
+          "surface": "I",
+          "key": "i",
+          "audioId": "n0040"
+        },
+        {
+          "start": 124,
+          "end": 131,
+          "surface": "largely",
+          "key": "largely",
+          "audioId": "n0402"
+        },
+        {
+          "start": 132,
+          "end": 137,
+          "surface": "agree",
+          "key": "agree",
+          "audioId": "n0344"
+        },
+        {
+          "start": 138,
+          "end": 142,
+          "surface": "with",
+          "key": "with",
+          "audioId": "n0089"
+        },
+        {
+          "start": 143,
+          "end": 147,
+          "surface": "this",
+          "key": "this",
+          "audioId": "n0356"
+        },
+        {
+          "start": 148,
+          "end": 152,
+          "surface": "view",
+          "key": "view",
+          "audioId": "n0403"
+        }
+      ],
+      "audioId": "n0492"
+    },
+    {
+      "id": "material-2-b004",
+      "text": "The author argues that AI can support genuine learning when students use its answers as a starting point, check the information and exchange their own ideas with others. I largely agree with this view.",
+      "cn": "",
+      "label": "高阶版",
+      "mode": "sentence",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 3,
+          "surface": "The",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 4,
+          "end": 10,
+          "surface": "author",
+          "key": "author",
+          "audioId": "n0345"
+        },
+        {
+          "start": 11,
+          "end": 17,
+          "surface": "argues",
+          "key": "argues",
+          "audioId": "n0401"
+        },
+        {
+          "start": 18,
+          "end": 22,
+          "surface": "that",
+          "key": "that",
+          "audioId": "n0096"
+        },
+        {
+          "start": 23,
+          "end": 25,
+          "surface": "AI",
+          "key": "ai",
+          "audioId": "n0120"
+        },
+        {
+          "start": 26,
+          "end": 29,
+          "surface": "can",
+          "key": "can",
+          "audioId": "n0182"
+        },
+        {
+          "start": 30,
+          "end": 37,
+          "surface": "support",
+          "key": "support",
+          "audioId": "n0346"
+        },
+        {
+          "start": 38,
+          "end": 45,
+          "surface": "genuine",
+          "key": "genuine",
+          "audioId": "n0493"
+        },
+        {
+          "start": 46,
+          "end": 54,
+          "surface": "learning",
+          "key": "learning",
+          "audioId": "n0056"
+        },
+        {
+          "start": 55,
+          "end": 59,
+          "surface": "when",
+          "key": "when",
+          "audioId": "n0365"
+        },
+        {
+          "start": 60,
+          "end": 68,
+          "surface": "students",
+          "key": "students",
+          "audioId": "n0351"
+        },
+        {
+          "start": 69,
+          "end": 72,
+          "surface": "use",
+          "key": "use",
+          "audioId": "n0121"
+        },
+        {
+          "start": 73,
+          "end": 76,
+          "surface": "its",
+          "key": "its",
+          "audioId": "n0018"
+        },
+        {
+          "start": 77,
+          "end": 84,
+          "surface": "answers",
+          "key": "answers",
+          "audioId": "n0159"
+        },
+        {
+          "start": 85,
+          "end": 87,
+          "surface": "as",
+          "key": "as",
+          "audioId": "n0058"
+        },
+        {
+          "start": 88,
+          "end": 89,
+          "surface": "a",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 90,
+          "end": 98,
+          "surface": "starting",
+          "key": "starting",
+          "audioId": "n0494"
+        },
+        {
+          "start": 99,
+          "end": 104,
+          "surface": "point",
+          "key": "point",
+          "audioId": "n0495"
+        },
+        {
+          "start": 106,
+          "end": 111,
+          "surface": "check",
+          "key": "check",
+          "audioId": "n0137"
+        },
+        {
+          "start": 112,
+          "end": 115,
+          "surface": "the",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 116,
+          "end": 127,
+          "surface": "information",
+          "key": "information",
+          "audioId": "n0168"
+        },
+        {
+          "start": 128,
+          "end": 131,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 132,
+          "end": 140,
+          "surface": "exchange",
+          "key": "exchange",
+          "audioId": "n0496"
+        },
+        {
+          "start": 141,
+          "end": 146,
+          "surface": "their",
+          "key": "their",
+          "audioId": "n0410"
+        },
+        {
+          "start": 147,
+          "end": 150,
+          "surface": "own",
+          "key": "own",
+          "audioId": "n0497"
+        },
+        {
+          "start": 151,
+          "end": 156,
+          "surface": "ideas",
+          "key": "ideas",
+          "audioId": "n0407"
+        },
+        {
+          "start": 157,
+          "end": 161,
+          "surface": "with",
+          "key": "with",
+          "audioId": "n0089"
+        },
+        {
+          "start": 162,
+          "end": 168,
+          "surface": "others",
+          "key": "others",
+          "audioId": "n0106"
+        },
+        {
+          "start": 170,
+          "end": 171,
+          "surface": "I",
+          "key": "i",
+          "audioId": "n0040"
+        },
+        {
+          "start": 172,
+          "end": 179,
+          "surface": "largely",
+          "key": "largely",
+          "audioId": "n0402"
+        },
+        {
+          "start": 180,
+          "end": 185,
+          "surface": "agree",
+          "key": "agree",
+          "audioId": "n0344"
+        },
+        {
+          "start": 186,
+          "end": 190,
+          "surface": "with",
+          "key": "with",
+          "audioId": "n0089"
+        },
+        {
+          "start": 191,
+          "end": 195,
+          "surface": "this",
+          "key": "this",
+          "audioId": "n0356"
+        },
+        {
+          "start": 196,
+          "end": 200,
+          "surface": "view",
+          "key": "view",
+          "audioId": "n0403"
+        }
+      ],
+      "audioId": "n0498"
+    },
+    {
+      "id": "material-2-b005",
+      "text": "responsible use of AI tools",
+      "cn": "负责任地使用人工智能工具",
+      "label": "",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 11,
+          "surface": "responsible",
+          "key": "responsible",
+          "audioId": "n0119"
+        },
+        {
+          "start": 12,
+          "end": 15,
+          "surface": "use",
+          "key": "use",
+          "audioId": "n0121"
+        },
+        {
+          "start": 16,
+          "end": 18,
+          "surface": "of",
+          "key": "of",
+          "audioId": "n0004"
+        },
+        {
+          "start": 19,
+          "end": 21,
+          "surface": "AI",
+          "key": "ai",
+          "audioId": "n0120"
+        },
+        {
+          "start": 22,
+          "end": 27,
+          "surface": "tools",
+          "key": "tools",
+          "audioId": "n0143"
+        }
+      ],
+      "audioId": "n0499"
+    },
+    {
+      "id": "material-2-b006",
+      "text": "improving cognitive skills",
+      "cn": "提升认知能力",
+      "label": "A",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "improving",
+          "key": "improving",
+          "audioId": "n0072"
+        },
+        {
+          "start": 10,
+          "end": 19,
+          "surface": "cognitive",
+          "key": "cognitive",
+          "audioId": "n0500"
+        },
+        {
+          "start": 20,
+          "end": 26,
+          "surface": "skills",
+          "key": "skills",
+          "audioId": "n0073"
+        }
+      ],
+      "audioId": "n0501"
+    },
+    {
+      "id": "material-2-b007",
+      "text": "acquiring new knowledge and perspectives",
+      "cn": "获得新知识与新视角",
+      "label": "B",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "acquiring",
+          "key": "acquiring",
+          "audioId": "n0068"
+        },
+        {
+          "start": 10,
+          "end": 13,
+          "surface": "new",
+          "key": "new",
+          "audioId": "n0149"
+        },
+        {
+          "start": 14,
+          "end": 23,
+          "surface": "knowledge",
+          "key": "knowledge",
+          "audioId": "n0028"
+        },
+        {
+          "start": 24,
+          "end": 27,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 28,
+          "end": 40,
+          "surface": "perspectives",
+          "key": "perspectives",
+          "audioId": "n0502"
+        }
+      ],
+      "audioId": "n0503"
+    },
+    {
+      "id": "material-2-b008",
+      "text": "saving time",
+      "cn": "节省时间",
+      "label": "C",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "saving",
+          "key": "saving",
+          "audioId": "n0312"
+        },
+        {
+          "start": 7,
+          "end": 11,
+          "surface": "time",
+          "key": "time",
+          "audioId": "n0457"
+        }
+      ],
+      "audioId": "n0504"
+    },
+    {
+      "id": "material-2-b009",
+      "text": "A growing body of research suggests that people who place greater emphasis on responsible use of AI tools often perform better than others in terms of personal growth, career development and quality of life.",
+      "cn": "",
+      "label": "两版共用",
+      "mode": "sentence",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "surface": "A",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 2,
+          "end": 9,
+          "surface": "growing",
+          "key": "growing",
+          "audioId": "n0092"
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "body",
+          "key": "body",
+          "audioId": "n0093"
+        },
+        {
+          "start": 15,
+          "end": 17,
+          "surface": "of",
+          "key": "of",
+          "audioId": "n0004"
+        },
+        {
+          "start": 18,
+          "end": 26,
+          "surface": "research",
+          "key": "research",
+          "audioId": "n0094"
+        },
+        {
+          "start": 27,
+          "end": 35,
+          "surface": "suggests",
+          "key": "suggests",
+          "audioId": "n0095"
+        },
+        {
+          "start": 36,
+          "end": 40,
+          "surface": "that",
+          "key": "that",
+          "audioId": "n0096"
+        },
+        {
+          "start": 41,
+          "end": 47,
+          "surface": "people",
+          "key": "people",
+          "audioId": "n0097"
+        },
+        {
+          "start": 48,
+          "end": 51,
+          "surface": "who",
+          "key": "who",
+          "audioId": "n0098"
+        },
+        {
+          "start": 52,
+          "end": 57,
+          "surface": "place",
+          "key": "place",
+          "audioId": "n0099"
+        },
+        {
+          "start": 58,
+          "end": 65,
+          "surface": "greater",
+          "key": "greater",
+          "audioId": "n0100"
+        },
+        {
+          "start": 66,
+          "end": 74,
+          "surface": "emphasis",
+          "key": "emphasis",
+          "audioId": "n0101"
+        },
+        {
+          "start": 75,
+          "end": 77,
+          "surface": "on",
+          "key": "on",
+          "audioId": "n0007"
+        },
+        {
+          "start": 78,
+          "end": 89,
+          "surface": "responsible",
+          "key": "responsible",
+          "audioId": "n0119"
+        },
+        {
+          "start": 90,
+          "end": 93,
+          "surface": "use",
+          "key": "use",
+          "audioId": "n0121"
+        },
+        {
+          "start": 94,
+          "end": 96,
+          "surface": "of",
+          "key": "of",
+          "audioId": "n0004"
+        },
+        {
+          "start": 97,
+          "end": 99,
+          "surface": "AI",
+          "key": "ai",
+          "audioId": "n0120"
+        },
+        {
+          "start": 100,
+          "end": 105,
+          "surface": "tools",
+          "key": "tools",
+          "audioId": "n0143"
+        },
+        {
+          "start": 106,
+          "end": 111,
+          "surface": "often",
+          "key": "often",
+          "audioId": "n0102"
+        },
+        {
+          "start": 112,
+          "end": 119,
+          "surface": "perform",
+          "key": "perform",
+          "audioId": "n0103"
+        },
+        {
+          "start": 120,
+          "end": 126,
+          "surface": "better",
+          "key": "better",
+          "audioId": "n0104"
+        },
+        {
+          "start": 127,
+          "end": 131,
+          "surface": "than",
+          "key": "than",
+          "audioId": "n0105"
+        },
+        {
+          "start": 132,
+          "end": 138,
+          "surface": "others",
+          "key": "others",
+          "audioId": "n0106"
+        },
+        {
+          "start": 139,
+          "end": 141,
+          "surface": "in",
+          "key": "in",
+          "audioId": "n0011"
+        },
+        {
+          "start": 142,
+          "end": 147,
+          "surface": "terms",
+          "key": "terms",
+          "audioId": "n0107"
+        },
+        {
+          "start": 148,
+          "end": 150,
+          "surface": "of",
+          "key": "of",
+          "audioId": "n0004"
+        },
+        {
+          "start": 151,
+          "end": 159,
+          "surface": "personal",
+          "key": "personal",
+          "audioId": "n0108"
+        },
+        {
+          "start": 160,
+          "end": 166,
+          "surface": "growth",
+          "key": "growth",
+          "audioId": "n0109"
+        },
+        {
+          "start": 168,
+          "end": 174,
+          "surface": "career",
+          "key": "career",
+          "audioId": "n0075"
+        },
+        {
+          "start": 175,
+          "end": 186,
+          "surface": "development",
+          "key": "development",
+          "audioId": "n0110"
+        },
+        {
+          "start": 187,
+          "end": 190,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 191,
+          "end": 198,
+          "surface": "quality",
+          "key": "quality",
+          "audioId": "n0111"
+        },
+        {
+          "start": 199,
+          "end": 201,
+          "surface": "of",
+          "key": "of",
+          "audioId": "n0004"
+        },
+        {
+          "start": 202,
+          "end": 206,
+          "surface": "life",
+          "key": "life",
+          "audioId": "n0112"
+        }
+      ],
+      "audioId": "n0505"
+    },
+    {
+      "id": "material-2-b010",
+      "text": "For example, in an online group discussion, this can help a student share ideas, get useful advice and build trust with classmates while working together on a difficult task.",
+      "cn": "",
+      "label": "基础版",
+      "mode": "sentence",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 3,
+          "surface": "For",
+          "key": "for",
+          "audioId": "n0255"
+        },
+        {
+          "start": 4,
+          "end": 11,
+          "surface": "example",
+          "key": "example",
+          "audioId": "n0421"
+        },
+        {
+          "start": 13,
+          "end": 15,
+          "surface": "in",
+          "key": "in",
+          "audioId": "n0011"
+        },
+        {
+          "start": 16,
+          "end": 18,
+          "surface": "an",
+          "key": "an",
+          "audioId": "n0002"
+        },
+        {
+          "start": 19,
+          "end": 25,
+          "surface": "online",
+          "key": "online",
+          "audioId": "n0422"
+        },
+        {
+          "start": 26,
+          "end": 31,
+          "surface": "group",
+          "key": "group",
+          "audioId": "n0423"
+        },
+        {
+          "start": 32,
+          "end": 42,
+          "surface": "discussion",
+          "key": "discussion",
+          "audioId": "n0394"
+        },
+        {
+          "start": 44,
+          "end": 48,
+          "surface": "this",
+          "key": "this",
+          "audioId": "n0356"
+        },
+        {
+          "start": 49,
+          "end": 52,
+          "surface": "can",
+          "key": "can",
+          "audioId": "n0182"
+        },
+        {
+          "start": 53,
+          "end": 57,
+          "surface": "help",
+          "key": "help",
+          "audioId": "n0424"
+        },
+        {
+          "start": 58,
+          "end": 59,
+          "surface": "a",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 60,
+          "end": 67,
+          "surface": "student",
+          "key": "student",
+          "audioId": "n0035"
+        },
+        {
+          "start": 68,
+          "end": 73,
+          "surface": "share",
+          "key": "share",
+          "audioId": "n0425"
+        },
+        {
+          "start": 74,
+          "end": 79,
+          "surface": "ideas",
+          "key": "ideas",
+          "audioId": "n0407"
+        },
+        {
+          "start": 81,
+          "end": 84,
+          "surface": "get",
+          "key": "get",
+          "audioId": "n0041"
+        },
+        {
+          "start": 85,
+          "end": 91,
+          "surface": "useful",
+          "key": "useful",
+          "audioId": "n0406"
+        },
+        {
+          "start": 92,
+          "end": 98,
+          "surface": "advice",
+          "key": "advice",
+          "audioId": "n0426"
+        },
+        {
+          "start": 99,
+          "end": 102,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 103,
+          "end": 108,
+          "surface": "build",
+          "key": "build",
+          "audioId": "n0427"
+        },
+        {
+          "start": 109,
+          "end": 114,
+          "surface": "trust",
+          "key": "trust",
+          "audioId": "n0428"
+        },
+        {
+          "start": 115,
+          "end": 119,
+          "surface": "with",
+          "key": "with",
+          "audioId": "n0089"
+        },
+        {
+          "start": 120,
+          "end": 130,
+          "surface": "classmates",
+          "key": "classmates",
+          "audioId": "n0429"
+        },
+        {
+          "start": 131,
+          "end": 136,
+          "surface": "while",
+          "key": "while",
+          "audioId": "n0214"
+        },
+        {
+          "start": 137,
+          "end": 144,
+          "surface": "working",
+          "key": "working",
+          "audioId": "n0430"
+        },
+        {
+          "start": 145,
+          "end": 153,
+          "surface": "together",
+          "key": "together",
+          "audioId": "n0431"
+        },
+        {
+          "start": 154,
+          "end": 156,
+          "surface": "on",
+          "key": "on",
+          "audioId": "n0007"
+        },
+        {
+          "start": 157,
+          "end": 158,
+          "surface": "a",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 159,
+          "end": 168,
+          "surface": "difficult",
+          "key": "difficult",
+          "audioId": "n0432"
+        },
+        {
+          "start": 169,
+          "end": 173,
+          "surface": "task",
+          "key": "task",
+          "audioId": "n0370"
+        }
+      ],
+      "audioId": "n0433"
+    },
+    {
+      "id": "material-2-b011",
+      "text": "For example, in an online group discussion, this can help a student check AI answers against textbooks, spot errors and explain corrections to classmates while working together on a difficult task.",
+      "cn": "",
+      "label": "高阶版 · 贴题例子",
+      "mode": "sentence",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 3,
+          "surface": "For",
+          "key": "for",
+          "audioId": "n0255"
+        },
+        {
+          "start": 4,
+          "end": 11,
+          "surface": "example",
+          "key": "example",
+          "audioId": "n0421"
+        },
+        {
+          "start": 13,
+          "end": 15,
+          "surface": "in",
+          "key": "in",
+          "audioId": "n0011"
+        },
+        {
+          "start": 16,
+          "end": 18,
+          "surface": "an",
+          "key": "an",
+          "audioId": "n0002"
+        },
+        {
+          "start": 19,
+          "end": 25,
+          "surface": "online",
+          "key": "online",
+          "audioId": "n0422"
+        },
+        {
+          "start": 26,
+          "end": 31,
+          "surface": "group",
+          "key": "group",
+          "audioId": "n0423"
+        },
+        {
+          "start": 32,
+          "end": 42,
+          "surface": "discussion",
+          "key": "discussion",
+          "audioId": "n0394"
+        },
+        {
+          "start": 44,
+          "end": 48,
+          "surface": "this",
+          "key": "this",
+          "audioId": "n0356"
+        },
+        {
+          "start": 49,
+          "end": 52,
+          "surface": "can",
+          "key": "can",
+          "audioId": "n0182"
+        },
+        {
+          "start": 53,
+          "end": 57,
+          "surface": "help",
+          "key": "help",
+          "audioId": "n0424"
+        },
+        {
+          "start": 58,
+          "end": 59,
+          "surface": "a",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 60,
+          "end": 67,
+          "surface": "student",
+          "key": "student",
+          "audioId": "n0035"
+        },
+        {
+          "start": 68,
+          "end": 73,
+          "surface": "check",
+          "key": "check",
+          "audioId": "n0137"
+        },
+        {
+          "start": 74,
+          "end": 76,
+          "surface": "AI",
+          "key": "ai",
+          "audioId": "n0120"
+        },
+        {
+          "start": 77,
+          "end": 84,
+          "surface": "answers",
+          "key": "answers",
+          "audioId": "n0159"
+        },
+        {
+          "start": 85,
+          "end": 92,
+          "surface": "against",
+          "key": "against",
+          "audioId": "n0470"
+        },
+        {
+          "start": 93,
+          "end": 102,
+          "surface": "textbooks",
+          "key": "textbooks",
+          "audioId": "n0506"
+        },
+        {
+          "start": 104,
+          "end": 108,
+          "surface": "spot",
+          "key": "spot",
+          "audioId": "n0507"
+        },
+        {
+          "start": 109,
+          "end": 115,
+          "surface": "errors",
+          "key": "errors",
+          "audioId": "n0508"
+        },
+        {
+          "start": 116,
+          "end": 119,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 120,
+          "end": 127,
+          "surface": "explain",
+          "key": "explain",
+          "audioId": "n0340"
+        },
+        {
+          "start": 128,
+          "end": 139,
+          "surface": "corrections",
+          "key": "corrections",
+          "audioId": "n0509"
+        },
+        {
+          "start": 140,
+          "end": 142,
+          "surface": "to",
+          "key": "to",
+          "audioId": "n0084"
+        },
+        {
+          "start": 143,
+          "end": 153,
+          "surface": "classmates",
+          "key": "classmates",
+          "audioId": "n0429"
+        },
+        {
+          "start": 154,
+          "end": 159,
+          "surface": "while",
+          "key": "while",
+          "audioId": "n0214"
+        },
+        {
+          "start": 160,
+          "end": 167,
+          "surface": "working",
+          "key": "working",
+          "audioId": "n0430"
+        },
+        {
+          "start": 168,
+          "end": 176,
+          "surface": "together",
+          "key": "together",
+          "audioId": "n0431"
+        },
+        {
+          "start": 177,
+          "end": 179,
+          "surface": "on",
+          "key": "on",
+          "audioId": "n0007"
+        },
+        {
+          "start": 180,
+          "end": 181,
+          "surface": "a",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 182,
+          "end": 191,
+          "surface": "difficult",
+          "key": "difficult",
+          "audioId": "n0432"
+        },
+        {
+          "start": 192,
+          "end": 196,
+          "surface": "task",
+          "key": "task",
+          "audioId": "n0370"
+        }
+      ],
+      "audioId": "n0510"
+    },
+    {
+      "id": "material-2-b012",
+      "text": "Taken together, the discussion above highlights both the importance of the topic mentioned above and the need for sustained practical commitment. The key is to translate this recognition into practice. In this way, the benefits can be more fully realized over time.",
+      "cn": "",
+      "label": "基础版",
+      "mode": "sentence",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "Taken",
+          "key": "taken",
+          "audioId": "n0440"
+        },
+        {
+          "start": 6,
+          "end": 14,
+          "surface": "together",
+          "key": "together",
+          "audioId": "n0431"
+        },
+        {
+          "start": 16,
+          "end": 19,
+          "surface": "the",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 20,
+          "end": 30,
+          "surface": "discussion",
+          "key": "discussion",
+          "audioId": "n0394"
+        },
+        {
+          "start": 31,
+          "end": 36,
+          "surface": "above",
+          "key": "above",
+          "audioId": "n0441"
+        },
+        {
+          "start": 37,
+          "end": 47,
+          "surface": "highlights",
+          "key": "highlights",
+          "audioId": "n0442"
+        },
+        {
+          "start": 48,
+          "end": 52,
+          "surface": "both",
+          "key": "both",
+          "audioId": "n0443"
+        },
+        {
+          "start": 53,
+          "end": 56,
+          "surface": "the",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 57,
+          "end": 67,
+          "surface": "importance",
+          "key": "importance",
+          "audioId": "n0444"
+        },
+        {
+          "start": 68,
+          "end": 70,
+          "surface": "of",
+          "key": "of",
+          "audioId": "n0004"
+        },
+        {
+          "start": 71,
+          "end": 74,
+          "surface": "the",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 75,
+          "end": 80,
+          "surface": "topic",
+          "key": "topic",
+          "audioId": "n0445"
+        },
+        {
+          "start": 81,
+          "end": 90,
+          "surface": "mentioned",
+          "key": "mentioned",
+          "audioId": "n0446"
+        },
+        {
+          "start": 91,
+          "end": 96,
+          "surface": "above",
+          "key": "above",
+          "audioId": "n0441"
+        },
+        {
+          "start": 97,
+          "end": 100,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 101,
+          "end": 104,
+          "surface": "the",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 105,
+          "end": 109,
+          "surface": "need",
+          "key": "need",
+          "audioId": "n0308"
+        },
+        {
+          "start": 110,
+          "end": 113,
+          "surface": "for",
+          "key": "for",
+          "audioId": "n0255"
+        },
+        {
+          "start": 114,
+          "end": 123,
+          "surface": "sustained",
+          "key": "sustained",
+          "audioId": "n0447"
+        },
+        {
+          "start": 124,
+          "end": 133,
+          "surface": "practical",
+          "key": "practical",
+          "audioId": "n0069"
+        },
+        {
+          "start": 134,
+          "end": 144,
+          "surface": "commitment",
+          "key": "commitment",
+          "audioId": "n0448"
+        },
+        {
+          "start": 146,
+          "end": 149,
+          "surface": "The",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 150,
+          "end": 153,
+          "surface": "key",
+          "key": "key",
+          "audioId": "n0449"
+        },
+        {
+          "start": 154,
+          "end": 156,
+          "surface": "is",
+          "key": "is",
+          "audioId": "n0059"
+        },
+        {
+          "start": 157,
+          "end": 159,
+          "surface": "to",
+          "key": "to",
+          "audioId": "n0084"
+        },
+        {
+          "start": 160,
+          "end": 169,
+          "surface": "translate",
+          "key": "translate",
+          "audioId": "n0450"
+        },
+        {
+          "start": 170,
+          "end": 174,
+          "surface": "this",
+          "key": "this",
+          "audioId": "n0356"
+        },
+        {
+          "start": 175,
+          "end": 186,
+          "surface": "recognition",
+          "key": "recognition",
+          "audioId": "n0451"
+        },
+        {
+          "start": 187,
+          "end": 191,
+          "surface": "into",
+          "key": "into",
+          "audioId": "n0029"
+        },
+        {
+          "start": 192,
+          "end": 200,
+          "surface": "practice",
+          "key": "practice",
+          "audioId": "n0030"
+        },
+        {
+          "start": 202,
+          "end": 204,
+          "surface": "In",
+          "key": "in",
+          "audioId": "n0011"
+        },
+        {
+          "start": 205,
+          "end": 209,
+          "surface": "this",
+          "key": "this",
+          "audioId": "n0356"
+        },
+        {
+          "start": 210,
+          "end": 213,
+          "surface": "way",
+          "key": "way",
+          "audioId": "n0452"
+        },
+        {
+          "start": 215,
+          "end": 218,
+          "surface": "the",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 219,
+          "end": 227,
+          "surface": "benefits",
+          "key": "benefits",
+          "audioId": "n0453"
+        },
+        {
+          "start": 228,
+          "end": 231,
+          "surface": "can",
+          "key": "can",
+          "audioId": "n0182"
+        },
+        {
+          "start": 232,
+          "end": 234,
+          "surface": "be",
+          "key": "be",
+          "audioId": "n0253"
+        },
+        {
+          "start": 235,
+          "end": 239,
+          "surface": "more",
+          "key": "more",
+          "audioId": "n0298"
+        },
+        {
+          "start": 240,
+          "end": 245,
+          "surface": "fully",
+          "key": "fully",
+          "audioId": "n0454"
+        },
+        {
+          "start": 246,
+          "end": 254,
+          "surface": "realized",
+          "key": "realized",
+          "audioId": "n0455"
+        },
+        {
+          "start": 255,
+          "end": 259,
+          "surface": "over",
+          "key": "over",
+          "audioId": "n0456"
+        },
+        {
+          "start": 260,
+          "end": 264,
+          "surface": "time",
+          "key": "time",
+          "audioId": "n0457"
+        }
+      ],
+      "audioId": "n0458"
+    },
+    {
+      "id": "material-2-b013",
+      "text": "Taken together, the discussion above highlights both the importance of responsible use of AI tools and the need for sustained practical commitment. The key is to translate this recognition into practice. In this way, the benefits can be more fully realized over time.",
+      "cn": "",
+      "label": "高阶版",
+      "mode": "sentence",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "Taken",
+          "key": "taken",
+          "audioId": "n0440"
+        },
+        {
+          "start": 6,
+          "end": 14,
+          "surface": "together",
+          "key": "together",
+          "audioId": "n0431"
+        },
+        {
+          "start": 16,
+          "end": 19,
+          "surface": "the",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 20,
+          "end": 30,
+          "surface": "discussion",
+          "key": "discussion",
+          "audioId": "n0394"
+        },
+        {
+          "start": 31,
+          "end": 36,
+          "surface": "above",
+          "key": "above",
+          "audioId": "n0441"
+        },
+        {
+          "start": 37,
+          "end": 47,
+          "surface": "highlights",
+          "key": "highlights",
+          "audioId": "n0442"
+        },
+        {
+          "start": 48,
+          "end": 52,
+          "surface": "both",
+          "key": "both",
+          "audioId": "n0443"
+        },
+        {
+          "start": 53,
+          "end": 56,
+          "surface": "the",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 57,
+          "end": 67,
+          "surface": "importance",
+          "key": "importance",
+          "audioId": "n0444"
+        },
+        {
+          "start": 68,
+          "end": 70,
+          "surface": "of",
+          "key": "of",
+          "audioId": "n0004"
+        },
+        {
+          "start": 71,
+          "end": 82,
+          "surface": "responsible",
+          "key": "responsible",
+          "audioId": "n0119"
+        },
+        {
+          "start": 83,
+          "end": 86,
+          "surface": "use",
+          "key": "use",
+          "audioId": "n0121"
+        },
+        {
+          "start": 87,
+          "end": 89,
+          "surface": "of",
+          "key": "of",
+          "audioId": "n0004"
+        },
+        {
+          "start": 90,
+          "end": 92,
+          "surface": "AI",
+          "key": "ai",
+          "audioId": "n0120"
+        },
+        {
+          "start": 93,
+          "end": 98,
+          "surface": "tools",
+          "key": "tools",
+          "audioId": "n0143"
+        },
+        {
+          "start": 99,
+          "end": 102,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 103,
+          "end": 106,
+          "surface": "the",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 107,
+          "end": 111,
+          "surface": "need",
+          "key": "need",
+          "audioId": "n0308"
+        },
+        {
+          "start": 112,
+          "end": 115,
+          "surface": "for",
+          "key": "for",
+          "audioId": "n0255"
+        },
+        {
+          "start": 116,
+          "end": 125,
+          "surface": "sustained",
+          "key": "sustained",
+          "audioId": "n0447"
+        },
+        {
+          "start": 126,
+          "end": 135,
+          "surface": "practical",
+          "key": "practical",
+          "audioId": "n0069"
+        },
+        {
+          "start": 136,
+          "end": 146,
+          "surface": "commitment",
+          "key": "commitment",
+          "audioId": "n0448"
+        },
+        {
+          "start": 148,
+          "end": 151,
+          "surface": "The",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 152,
+          "end": 155,
+          "surface": "key",
+          "key": "key",
+          "audioId": "n0449"
+        },
+        {
+          "start": 156,
+          "end": 158,
+          "surface": "is",
+          "key": "is",
+          "audioId": "n0059"
+        },
+        {
+          "start": 159,
+          "end": 161,
+          "surface": "to",
+          "key": "to",
+          "audioId": "n0084"
+        },
+        {
+          "start": 162,
+          "end": 171,
+          "surface": "translate",
+          "key": "translate",
+          "audioId": "n0450"
+        },
+        {
+          "start": 172,
+          "end": 176,
+          "surface": "this",
+          "key": "this",
+          "audioId": "n0356"
+        },
+        {
+          "start": 177,
+          "end": 188,
+          "surface": "recognition",
+          "key": "recognition",
+          "audioId": "n0451"
+        },
+        {
+          "start": 189,
+          "end": 193,
+          "surface": "into",
+          "key": "into",
+          "audioId": "n0029"
+        },
+        {
+          "start": 194,
+          "end": 202,
+          "surface": "practice",
+          "key": "practice",
+          "audioId": "n0030"
+        },
+        {
+          "start": 204,
+          "end": 206,
+          "surface": "In",
+          "key": "in",
+          "audioId": "n0011"
+        },
+        {
+          "start": 207,
+          "end": 211,
+          "surface": "this",
+          "key": "this",
+          "audioId": "n0356"
+        },
+        {
+          "start": 212,
+          "end": 215,
+          "surface": "way",
+          "key": "way",
+          "audioId": "n0452"
+        },
+        {
+          "start": 217,
+          "end": 220,
+          "surface": "the",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 221,
+          "end": 229,
+          "surface": "benefits",
+          "key": "benefits",
+          "audioId": "n0453"
+        },
+        {
+          "start": 230,
+          "end": 233,
+          "surface": "can",
+          "key": "can",
+          "audioId": "n0182"
+        },
+        {
+          "start": 234,
+          "end": 236,
+          "surface": "be",
+          "key": "be",
+          "audioId": "n0253"
+        },
+        {
+          "start": 237,
+          "end": 241,
+          "surface": "more",
+          "key": "more",
+          "audioId": "n0298"
+        },
+        {
+          "start": 242,
+          "end": 247,
+          "surface": "fully",
+          "key": "fully",
+          "audioId": "n0454"
+        },
+        {
+          "start": 248,
+          "end": 256,
+          "surface": "realized",
+          "key": "realized",
+          "audioId": "n0455"
+        },
+        {
+          "start": 257,
+          "end": 261,
+          "surface": "over",
+          "key": "over",
+          "audioId": "n0456"
+        },
+        {
+          "start": 262,
+          "end": 266,
+          "surface": "time",
+          "key": "time",
+          "audioId": "n0457"
+        }
+      ],
+      "audioId": "n0511"
+    }
+  ]
+}

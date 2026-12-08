@@ -1,0 +1,5144 @@
+{
+  "version": "20261112-small101112",
+  "route": "/baoge/reading-review/writing-templates/homework/combined/models/predictions/12/",
+  "blocks": [
+    {
+      "id": "prediction-12-wordblock-001",
+      "text": "As for the lessons, they mainly include a short presentation and some interactive activities.",
+      "textSha256": "e72321ccd0eb7ddf7cada0b03d0d263830d58f1d038b03523d2f9b8353de5845",
+      "items": [
+        {
+          "id": "prediction-12-wordblock-001-w001",
+          "surface": "As",
+          "start": 0,
+          "end": 2,
+          "detail": {
+            "lemma": "as",
+            "ipa": "/əz; æz/",
+            "pos": "conj.; prep.",
+            "common": "如同；作为；当……时",
+            "context": "与for连用，表示“关于；至于”",
+            "phrase": {
+              "text": "As for",
+              "meaning": "关于；至于"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-001-w002",
+          "surface": "for",
+          "start": 3,
+          "end": 6,
+          "detail": {
+            "lemma": "for",
+            "ipa": "/fər; fɔːr/",
+            "pos": "prep.",
+            "common": "对于；为了；对应于",
+            "context": "为了；因；对于，引出对象、原因或活动",
+            "phrase": {
+              "text": "As for",
+              "meaning": "关于；至于"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-001-w003",
+          "surface": "the",
+          "start": 7,
+          "end": 10,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "这；该（定冠词）"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-001-w004",
+          "surface": "lessons",
+          "start": 11,
+          "end": 18,
+          "detail": {
+            "lemma": "lesson",
+            "ipa": "/ˈlesənz/",
+            "pos": "n. 复数",
+            "common": "课程；教训",
+            "context": "面向老年居民的智能手机课程",
+            "form": "原形：lesson"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-001-w005",
+          "surface": "they",
+          "start": 20,
+          "end": 24,
+          "detail": {
+            "lemma": "they",
+            "ipa": "/ðeɪ/",
+            "pos": "pron.",
+            "common": "他们；它们",
+            "context": "指前文所述的课程或志愿者"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-001-w006",
+          "surface": "mainly",
+          "start": 25,
+          "end": 31,
+          "detail": {
+            "lemma": "mainly",
+            "ipa": "/ˈmeɪnli/",
+            "pos": "adv.",
+            "common": "主要地",
+            "context": "主要地"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-001-w007",
+          "surface": "include",
+          "start": 32,
+          "end": 39,
+          "detail": {
+            "lemma": "include",
+            "ipa": "/ɪnˈkluːd/",
+            "pos": "v.",
+            "common": "包括",
+            "context": "列举培训内容或志愿者职责"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-001-w008",
+          "surface": "a",
+          "start": 40,
+          "end": 41,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个（不定冠词）",
+            "context": "一；一个（不定冠词）",
+            "phrase": {
+              "text": "a short presentation",
+              "meaning": "简短汇报；简短讲解"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-001-w009",
+          "surface": "short",
+          "start": 42,
+          "end": 47,
+          "detail": {
+            "lemma": "short",
+            "ipa": "/ʃɔːrt/",
+            "pos": "adj.",
+            "common": "短的；简短的",
+            "context": "短的；简短的",
+            "phrase": {
+              "text": "a short presentation",
+              "meaning": "简短汇报；简短讲解"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-001-w010",
+          "surface": "presentation",
+          "start": 48,
+          "end": 60,
+          "detail": {
+            "lemma": "presentation",
+            "ipa": "/ˌprezənˈteɪʃən/",
+            "pos": "n.",
+            "common": "报告；展示；讲解",
+            "context": "活动中的简短汇报或讲解",
+            "phrase": {
+              "text": "a short presentation",
+              "meaning": "简短汇报；简短讲解"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-001-w011",
+          "surface": "and",
+          "start": 61,
+          "end": 64,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-001-w012",
+          "surface": "some",
+          "start": 65,
+          "end": 69,
+          "detail": {
+            "lemma": "some",
+            "ipa": "/səm; sʌm/",
+            "pos": "限定词",
+            "common": "一些",
+            "context": "一些，限定互动活动"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-001-w013",
+          "surface": "interactive",
+          "start": 70,
+          "end": 81,
+          "detail": {
+            "lemma": "interactive",
+            "ipa": "/ˌɪntərˈæktɪv/",
+            "pos": "adj.",
+            "common": "互动的",
+            "context": "参与者能够交流和参与的活动",
+            "phrase": {
+              "text": "interactive activities",
+              "meaning": "互动活动"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-001-w014",
+          "surface": "activities",
+          "start": 82,
+          "end": 92,
+          "detail": {
+            "lemma": "activity",
+            "ipa": "/ækˈtɪvətiz/",
+            "pos": "n. 复数",
+            "common": "活动",
+            "context": "培训或课程中的互动活动",
+            "phrase": {
+              "text": "interactive activities",
+              "meaning": "互动活动"
+            },
+            "form": "原形：activity"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-12-wordblock-002",
+      "text": "They are to be held at the community centre from 9 to 11 a.m. on June 12th.",
+      "textSha256": "42fe4b02352893b5b818d9642bd8be7f0ab894af2ea31d1cfba9afa7d9432f23",
+      "items": [
+        {
+          "id": "prediction-12-wordblock-002-w001",
+          "surface": "They",
+          "start": 0,
+          "end": 4,
+          "detail": {
+            "lemma": "they",
+            "ipa": "/ðeɪ/",
+            "pos": "pron.",
+            "common": "他们；它们",
+            "context": "指前文所述的课程或志愿者"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-002-w002",
+          "surface": "are",
+          "start": 5,
+          "end": 8,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/ɑːr; ər/",
+            "pos": "v.",
+            "common": "是；be的复数形式",
+            "context": "是；be的复数形式",
+            "phrase": {
+              "text": "are to be held",
+              "meaning": "定于……举行"
+            },
+            "form": "原形：be"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-002-w003",
+          "surface": "to",
+          "start": 9,
+          "end": 11,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "不定式标记或介词，连接动作与其对象",
+            "phrase": {
+              "text": "are to be held",
+              "meaning": "定于……举行"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-002-w004",
+          "surface": "be",
+          "start": 12,
+          "end": 14,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动或进行时",
+            "context": "是；成为；构成被动或进行时",
+            "phrase": {
+              "text": "are to be held",
+              "meaning": "定于……举行"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-002-w005",
+          "surface": "held",
+          "start": 15,
+          "end": 19,
+          "detail": {
+            "lemma": "hold",
+            "ipa": "/held/",
+            "pos": "v. 过去分词",
+            "common": "举行；举办",
+            "context": "举行；举办",
+            "phrase": {
+              "text": "are to be held",
+              "meaning": "定于……举行"
+            },
+            "form": "原形：hold"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-002-w006",
+          "surface": "at",
+          "start": 20,
+          "end": 22,
+          "detail": {
+            "lemma": "at",
+            "ipa": "/ət; æt/",
+            "pos": "prep.",
+            "common": "在某时刻或地点",
+            "context": "在某个时间或地点；在good at中表示擅长"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-002-w007",
+          "surface": "the",
+          "start": 23,
+          "end": 26,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "这；该（定冠词）"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-002-w008",
+          "surface": "community",
+          "start": 27,
+          "end": 36,
+          "detail": {
+            "lemma": "community",
+            "ipa": "/kəˈmjuːnəti/",
+            "pos": "n.",
+            "common": "社区",
+            "context": "手机助老课程服务的社区",
+            "phrase": {
+              "text": "community centre",
+              "meaning": "社区中心"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-002-w009",
+          "surface": "centre",
+          "start": 37,
+          "end": 43,
+          "detail": {
+            "lemma": "centre",
+            "ipa": "/ˈsentər/",
+            "pos": "n.",
+            "common": "中心",
+            "context": "学生中心或社区中心",
+            "phrase": {
+              "text": "community centre",
+              "meaning": "社区中心"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-002-w010",
+          "surface": "from",
+          "start": 44,
+          "end": 48,
+          "detail": {
+            "lemma": "from",
+            "ipa": "/frəm; frʌm/",
+            "pos": "prep.",
+            "common": "从；来自",
+            "context": "从；来自，或用于resulted from表示原因"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-002-w011",
+          "surface": "to",
+          "start": 51,
+          "end": 53,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "不定式标记或介词，连接动作与其对象"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-002-w012",
+          "surface": "a.m.",
+          "start": 57,
+          "end": 61,
+          "detail": {
+            "lemma": "a.m.",
+            "ipa": "/ˌeɪ ˈem/",
+            "pos": "缩写",
+            "common": "上午",
+            "context": "上午，标明课程的举行时间"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-002-w013",
+          "surface": "on",
+          "start": 62,
+          "end": 64,
+          "detail": {
+            "lemma": "on",
+            "ipa": "/ɑːn/",
+            "pos": "prep.",
+            "common": "在……上；关于；处于",
+            "context": "在……上；关于；处于"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-002-w014",
+          "surface": "June",
+          "start": 65,
+          "end": 69,
+          "detail": {
+            "lemma": "June",
+            "ipa": "/dʒuːn/",
+            "pos": "n.",
+            "common": "六月",
+            "context": "会议或课程安排中的月份"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-12-wordblock-003",
+      "text": "The main duties include showing basic steps and answering questions. Applicants should be patient and good at communication.",
+      "textSha256": "1ee2b014f190587843811d447de5fa8ef1c31aebef445b06075576dc1494339a",
+      "items": [
+        {
+          "id": "prediction-12-wordblock-003-w001",
+          "surface": "The",
+          "start": 0,
+          "end": 3,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "这；该（定冠词）",
+            "phrase": {
+              "text": "The main duties include",
+              "meaning": "主要职责包括……"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-003-w002",
+          "surface": "main",
+          "start": 4,
+          "end": 8,
+          "detail": {
+            "lemma": "main",
+            "ipa": "/meɪn/",
+            "pos": "adj.",
+            "common": "主要的",
+            "context": "主要职责",
+            "phrase": {
+              "text": "The main duties include",
+              "meaning": "主要职责包括……"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-003-w003",
+          "surface": "duties",
+          "start": 9,
+          "end": 15,
+          "detail": {
+            "lemma": "duty",
+            "ipa": "/ˈduːtiz/",
+            "pos": "n. 复数",
+            "common": "职责；任务",
+            "context": "志愿者需要承担的工作",
+            "phrase": {
+              "text": "The main duties include",
+              "meaning": "主要职责包括……"
+            },
+            "form": "原形：duty"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-003-w004",
+          "surface": "include",
+          "start": 16,
+          "end": 23,
+          "detail": {
+            "lemma": "include",
+            "ipa": "/ɪnˈkluːd/",
+            "pos": "v.",
+            "common": "包括",
+            "context": "列举培训内容或志愿者职责",
+            "phrase": {
+              "text": "The main duties include",
+              "meaning": "主要职责包括……"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-003-w005",
+          "surface": "showing",
+          "start": 24,
+          "end": 31,
+          "detail": {
+            "lemma": "show",
+            "ipa": "/ˈʃoʊɪŋ/",
+            "pos": "v. -ing形式",
+            "common": "展示；演示",
+            "context": "演示手机操作的基本步骤",
+            "phrase": {
+              "text": "showing basic steps",
+              "meaning": "演示基本步骤"
+            },
+            "form": "原形：show"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-003-w006",
+          "surface": "basic",
+          "start": 32,
+          "end": 37,
+          "detail": {
+            "lemma": "basic",
+            "ipa": "/ˈbeɪsɪk/",
+            "pos": "adj.",
+            "common": "基础的；基本的",
+            "context": "手机操作的基本步骤",
+            "phrase": {
+              "text": "showing basic steps",
+              "meaning": "演示基本步骤"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-003-w007",
+          "surface": "steps",
+          "start": 38,
+          "end": 43,
+          "detail": {
+            "lemma": "step",
+            "ipa": "/steps/",
+            "pos": "n. 复数",
+            "common": "步骤；措施",
+            "context": "操作步骤或为纠正错误采取的措施",
+            "phrase": {
+              "text": "showing basic steps",
+              "meaning": "演示基本步骤"
+            },
+            "form": "原形：step"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-003-w008",
+          "surface": "and",
+          "start": 44,
+          "end": 47,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-003-w009",
+          "surface": "answering",
+          "start": 48,
+          "end": 57,
+          "detail": {
+            "lemma": "answer",
+            "ipa": "/ˈænsərɪŋ/",
+            "pos": "v. -ing形式",
+            "common": "回答",
+            "context": "回答老年居民的问题",
+            "phrase": {
+              "text": "answering questions",
+              "meaning": "回答问题"
+            },
+            "form": "原形：answer"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-003-w010",
+          "surface": "questions",
+          "start": 58,
+          "end": 67,
+          "detail": {
+            "lemma": "question",
+            "ipa": "/ˈkwestʃənz/",
+            "pos": "n. 复数",
+            "common": "问题",
+            "context": "老年居民对手机操作提出的问题",
+            "phrase": {
+              "text": "answering questions",
+              "meaning": "回答问题"
+            },
+            "form": "原形：question"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-003-w011",
+          "surface": "Applicants",
+          "start": 69,
+          "end": 79,
+          "detail": {
+            "lemma": "applicant",
+            "ipa": "/ˈæplɪkənts/",
+            "pos": "n. 复数",
+            "common": "申请者",
+            "context": "报名担任志愿者的人",
+            "phrase": {
+              "text": "Applicants should be",
+              "meaning": "申请者应当……"
+            },
+            "form": "原形：applicant"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-003-w012",
+          "surface": "should",
+          "start": 80,
+          "end": 86,
+          "detail": {
+            "lemma": "should",
+            "ipa": "/ʃəd; ʃʊd/",
+            "pos": "modal v.",
+            "common": "应该；应当",
+            "context": "应该；应当",
+            "phrase": {
+              "text": "Applicants should be",
+              "meaning": "申请者应当……"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-003-w013",
+          "surface": "be",
+          "start": 87,
+          "end": 89,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动或进行时",
+            "context": "是；成为；构成被动或进行时",
+            "phrase": {
+              "text": "Applicants should be",
+              "meaning": "申请者应当……"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-003-w014",
+          "surface": "patient",
+          "start": 90,
+          "end": 97,
+          "detail": {
+            "lemma": "patient",
+            "ipa": "/ˈpeɪʃənt/",
+            "pos": "adj.",
+            "common": "有耐心的",
+            "context": "志愿者应当耐心辅导老年居民"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-003-w015",
+          "surface": "and",
+          "start": 98,
+          "end": 101,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-003-w016",
+          "surface": "good",
+          "start": 102,
+          "end": 106,
+          "detail": {
+            "lemma": "good",
+            "ipa": "/ɡʊd/",
+            "pos": "adj.",
+            "common": "好的；良好的",
+            "context": "好的；良好的",
+            "phrase": {
+              "text": "good at communication",
+              "meaning": "善于沟通"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-003-w017",
+          "surface": "at",
+          "start": 107,
+          "end": 109,
+          "detail": {
+            "lemma": "at",
+            "ipa": "/ət; æt/",
+            "pos": "prep.",
+            "common": "在某时刻或地点",
+            "context": "在某个时间或地点；在good at中表示擅长",
+            "phrase": {
+              "text": "good at communication",
+              "meaning": "善于沟通"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-003-w018",
+          "surface": "communication",
+          "start": 110,
+          "end": 123,
+          "detail": {
+            "lemma": "communication",
+            "ipa": "/kəˌmjuːnɪˈkeɪʃən/",
+            "pos": "n.",
+            "common": "沟通；交流",
+            "context": "志愿者与老年居民沟通的能力",
+            "phrase": {
+              "text": "good at communication",
+              "meaning": "善于沟通"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-12-wordblock-004",
+      "text": "Wang Lei would prepare a guide, Zhang Hua would recruit six volunteers, and Li Ming would confirm the venue by June 7th.",
+      "textSha256": "aab73ebd5aeee53cb13b87afeb50c1e1d927e9a418facb08dce23799cfcc8aff",
+      "items": [
+        {
+          "id": "prediction-12-wordblock-004-w001",
+          "surface": "Wang",
+          "start": 0,
+          "end": 4,
+          "detail": {
+            "lemma": "Wang",
+            "ipa": "/wɑːŋ/",
+            "pos": "专有名词",
+            "common": "王",
+            "context": "参会人Wang Lei的姓",
+            "phrase": {
+              "text": "Wang Lei",
+              "meaning": "王磊"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-004-w002",
+          "surface": "Lei",
+          "start": 5,
+          "end": 8,
+          "detail": {
+            "lemma": "Lei",
+            "ipa": "/leɪ/",
+            "pos": "专有名词",
+            "common": "磊",
+            "context": "参会人Wang Lei的名字部分",
+            "phrase": {
+              "text": "Wang Lei",
+              "meaning": "王磊"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-004-w003",
+          "surface": "would",
+          "start": 9,
+          "end": 14,
+          "detail": {
+            "lemma": "would",
+            "ipa": "/wʊd/",
+            "pos": "modal v.",
+            "common": "将会；愿意",
+            "context": "将会，在纪要中记录会议确定的后续安排"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-004-w004",
+          "surface": "prepare",
+          "start": 15,
+          "end": 22,
+          "detail": {
+            "lemma": "prepare",
+            "ipa": "/prɪˈper/",
+            "pos": "v.",
+            "common": "准备",
+            "context": "准备",
+            "phrase": {
+              "text": "prepare a guide",
+              "meaning": "准备指南"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-004-w005",
+          "surface": "a",
+          "start": 23,
+          "end": 24,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个（不定冠词）",
+            "context": "一；一个（不定冠词）",
+            "phrase": {
+              "text": "prepare a guide",
+              "meaning": "准备指南"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-004-w006",
+          "surface": "guide",
+          "start": 25,
+          "end": 30,
+          "detail": {
+            "lemma": "guide",
+            "ipa": "/ɡaɪd/",
+            "pos": "n.",
+            "common": "指南；导游",
+            "context": "帮助老年居民学习手机操作的指南",
+            "phrase": {
+              "text": "prepare a guide",
+              "meaning": "准备指南"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-004-w007",
+          "surface": "Zhang",
+          "start": 32,
+          "end": 37,
+          "detail": {
+            "lemma": "Zhang",
+            "ipa": "/dʒɑːŋ/",
+            "pos": "专有名词",
+            "common": "张",
+            "context": "参会人Zhang Hua的姓",
+            "phrase": {
+              "text": "Zhang Hua",
+              "meaning": "张华"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-004-w008",
+          "surface": "Hua",
+          "start": 38,
+          "end": 41,
+          "detail": {
+            "lemma": "Hua",
+            "ipa": "/hwɑː/",
+            "pos": "专有名词",
+            "common": "华",
+            "context": "参会人Zhang Hua的名字部分",
+            "phrase": {
+              "text": "Zhang Hua",
+              "meaning": "张华"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-004-w009",
+          "surface": "would",
+          "start": 42,
+          "end": 47,
+          "detail": {
+            "lemma": "would",
+            "ipa": "/wʊd/",
+            "pos": "modal v.",
+            "common": "将会；愿意",
+            "context": "将会，在纪要中记录会议确定的后续安排"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-004-w010",
+          "surface": "recruit",
+          "start": 48,
+          "end": 55,
+          "detail": {
+            "lemma": "recruit",
+            "ipa": "/rɪˈkruːt/",
+            "pos": "v.",
+            "common": "招募",
+            "context": "招募参加服务的志愿者"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-004-w011",
+          "surface": "six",
+          "start": 56,
+          "end": 59,
+          "detail": {
+            "lemma": "six",
+            "ipa": "/sɪks/",
+            "pos": "数词",
+            "common": "六",
+            "context": "计划招募的志愿者人数"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-004-w012",
+          "surface": "volunteers",
+          "start": 60,
+          "end": 70,
+          "detail": {
+            "lemma": "volunteer",
+            "ipa": "/ˌvɑːlənˈtɪrz/",
+            "pos": "n. 复数",
+            "common": "志愿者",
+            "context": "协助培训或开展手机辅导的人",
+            "form": "原形：volunteer"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-004-w013",
+          "surface": "and",
+          "start": 72,
+          "end": 75,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-004-w014",
+          "surface": "Li",
+          "start": 76,
+          "end": 78,
+          "detail": {
+            "lemma": "Li",
+            "ipa": "/liː/",
+            "pos": "专有名词",
+            "common": "李",
+            "context": "李，题目指定署名或记录人Li Ming的姓",
+            "phrase": {
+              "text": "Li Ming",
+              "meaning": "李明"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-004-w015",
+          "surface": "Ming",
+          "start": 79,
+          "end": 83,
+          "detail": {
+            "lemma": "Ming",
+            "ipa": "/mɪŋ/",
+            "pos": "专有名词",
+            "common": "明",
+            "context": "明，Li Ming的名字部分",
+            "phrase": {
+              "text": "Li Ming",
+              "meaning": "李明"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-004-w016",
+          "surface": "would",
+          "start": 84,
+          "end": 89,
+          "detail": {
+            "lemma": "would",
+            "ipa": "/wʊd/",
+            "pos": "modal v.",
+            "common": "将会；愿意",
+            "context": "将会，在纪要中记录会议确定的后续安排"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-004-w017",
+          "surface": "confirm",
+          "start": 90,
+          "end": 97,
+          "detail": {
+            "lemma": "confirm",
+            "ipa": "/kənˈfɜːrm/",
+            "pos": "v.",
+            "common": "确认",
+            "context": "确认课程场地",
+            "phrase": {
+              "text": "confirm the venue",
+              "meaning": "确认场地"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-004-w018",
+          "surface": "the",
+          "start": 98,
+          "end": 101,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "这；该（定冠词）",
+            "phrase": {
+              "text": "confirm the venue",
+              "meaning": "确认场地"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-004-w019",
+          "surface": "venue",
+          "start": 102,
+          "end": 107,
+          "detail": {
+            "lemma": "venue",
+            "ipa": "/ˈvenjuː/",
+            "pos": "n.",
+            "common": "活动场地",
+            "context": "开展社区手机课程的场地",
+            "phrase": {
+              "text": "confirm the venue",
+              "meaning": "确认场地"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-004-w020",
+          "surface": "by",
+          "start": 108,
+          "end": 110,
+          "detail": {
+            "lemma": "by",
+            "ipa": "/baɪ/",
+            "pos": "prep.",
+            "common": "由；被",
+            "context": "在……之前；由，具体见本句搭配"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-004-w021",
+          "surface": "June",
+          "start": 111,
+          "end": 115,
+          "detail": {
+            "lemma": "June",
+            "ipa": "/dʒuːn/",
+            "pos": "n.",
+            "common": "六月",
+            "context": "会议或课程安排中的月份"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-12-wordblock-005",
+      "text": "Members agreed to offer smartphone lessons on video calls and maps.",
+      "textSha256": "0e9b050aa7a28ecb22255d3b680599b6246fb9de38016d59e66373c799fc999f",
+      "items": [
+        {
+          "id": "prediction-12-wordblock-005-w001",
+          "surface": "Members",
+          "start": 0,
+          "end": 7,
+          "detail": {
+            "lemma": "member",
+            "ipa": "/ˈmembərz/",
+            "pos": "n. 复数",
+            "common": "成员",
+            "context": "参加筹备会议的成员",
+            "form": "原形：member"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-005-w002",
+          "surface": "agreed",
+          "start": 8,
+          "end": 14,
+          "detail": {
+            "lemma": "agree",
+            "ipa": "/əˈɡriːd/",
+            "pos": "v. 过去式",
+            "common": "同意",
+            "context": "与会者同意开展手机课程",
+            "phrase": {
+              "text": "agreed to offer",
+              "meaning": "同意开设"
+            },
+            "form": "原形：agree"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-005-w003",
+          "surface": "to",
+          "start": 15,
+          "end": 17,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "不定式标记或介词，连接动作与其对象",
+            "phrase": {
+              "text": "agreed to offer",
+              "meaning": "同意开设"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-005-w004",
+          "surface": "offer",
+          "start": 18,
+          "end": 23,
+          "detail": {
+            "lemma": "offer",
+            "ipa": "/ˈɔːfər/",
+            "pos": "v.",
+            "common": "提供",
+            "context": "开设课程或提供帮助",
+            "phrase": {
+              "text": "agreed to offer",
+              "meaning": "同意开设"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-005-w005",
+          "surface": "smartphone",
+          "start": 24,
+          "end": 34,
+          "detail": {
+            "lemma": "smartphone",
+            "ipa": "/ˈsmɑːrtfoʊn/",
+            "pos": "n.",
+            "common": "智能手机",
+            "context": "课程要教授使用的智能手机",
+            "phrase": {
+              "text": "smartphone lessons",
+              "meaning": "智能手机课程"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-005-w006",
+          "surface": "lessons",
+          "start": 35,
+          "end": 42,
+          "detail": {
+            "lemma": "lesson",
+            "ipa": "/ˈlesənz/",
+            "pos": "n. 复数",
+            "common": "课程；教训",
+            "context": "面向老年居民的智能手机课程",
+            "phrase": {
+              "text": "smartphone lessons",
+              "meaning": "智能手机课程"
+            },
+            "form": "原形：lesson"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-005-w007",
+          "surface": "on",
+          "start": 43,
+          "end": 45,
+          "detail": {
+            "lemma": "on",
+            "ipa": "/ɑːn/",
+            "pos": "prep.",
+            "common": "在……上；关于；处于",
+            "context": "在……上；关于；处于"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-005-w008",
+          "surface": "video",
+          "start": 46,
+          "end": 51,
+          "detail": {
+            "lemma": "video",
+            "ipa": "/ˈvɪdioʊ/",
+            "pos": "n. 作定语",
+            "common": "视频",
+            "context": "视频通话中的视频",
+            "phrase": {
+              "text": "video calls",
+              "meaning": "视频通话"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-005-w009",
+          "surface": "calls",
+          "start": 52,
+          "end": 57,
+          "detail": {
+            "lemma": "call",
+            "ipa": "/kɔːlz/",
+            "pos": "n. 复数",
+            "common": "通话；呼叫",
+            "context": "视频通话",
+            "phrase": {
+              "text": "video calls",
+              "meaning": "视频通话"
+            },
+            "form": "原形：call"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-005-w010",
+          "surface": "and",
+          "start": 58,
+          "end": 61,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-005-w011",
+          "surface": "maps",
+          "start": 62,
+          "end": 66,
+          "detail": {
+            "lemma": "map",
+            "ipa": "/mæps/",
+            "pos": "n. 复数",
+            "common": "地图",
+            "context": "智能手机中的地图功能",
+            "form": "原形：map"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-12-wordblock-006",
+      "text": "The lessons would take place at the community centre from 9 to 11 a.m. on June 12th.",
+      "textSha256": "a39078fc76b75420a4410ce3069a8cbdaa889caa419a2910aaa805ebc94ca230",
+      "items": [
+        {
+          "id": "prediction-12-wordblock-006-w001",
+          "surface": "The",
+          "start": 0,
+          "end": 3,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "这；该（定冠词）"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-006-w002",
+          "surface": "lessons",
+          "start": 4,
+          "end": 11,
+          "detail": {
+            "lemma": "lesson",
+            "ipa": "/ˈlesənz/",
+            "pos": "n. 复数",
+            "common": "课程；教训",
+            "context": "面向老年居民的智能手机课程",
+            "form": "原形：lesson"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-006-w003",
+          "surface": "would",
+          "start": 12,
+          "end": 17,
+          "detail": {
+            "lemma": "would",
+            "ipa": "/wʊd/",
+            "pos": "modal v.",
+            "common": "将会；愿意",
+            "context": "将会，在纪要中记录会议确定的后续安排"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-006-w004",
+          "surface": "take",
+          "start": 18,
+          "end": 22,
+          "detail": {
+            "lemma": "take",
+            "ipa": "/teɪk/",
+            "pos": "v.",
+            "common": "承担；采取；进行",
+            "context": "用于take responsibility或take place等搭配",
+            "phrase": {
+              "text": "take place",
+              "meaning": "举行"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-006-w005",
+          "surface": "place",
+          "start": 23,
+          "end": 28,
+          "detail": {
+            "lemma": "place",
+            "ipa": "/pleɪs/",
+            "pos": "v.",
+            "common": "放置；安置；给予",
+            "context": "放置；安置；给予",
+            "phrase": {
+              "text": "take place",
+              "meaning": "举行"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-006-w006",
+          "surface": "at",
+          "start": 29,
+          "end": 31,
+          "detail": {
+            "lemma": "at",
+            "ipa": "/ət; æt/",
+            "pos": "prep.",
+            "common": "在某时刻或地点",
+            "context": "在某个时间或地点；在good at中表示擅长"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-006-w007",
+          "surface": "the",
+          "start": 32,
+          "end": 35,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "这；该（定冠词）"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-006-w008",
+          "surface": "community",
+          "start": 36,
+          "end": 45,
+          "detail": {
+            "lemma": "community",
+            "ipa": "/kəˈmjuːnəti/",
+            "pos": "n.",
+            "common": "社区",
+            "context": "手机助老课程服务的社区",
+            "phrase": {
+              "text": "community centre",
+              "meaning": "社区中心"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-006-w009",
+          "surface": "centre",
+          "start": 46,
+          "end": 52,
+          "detail": {
+            "lemma": "centre",
+            "ipa": "/ˈsentər/",
+            "pos": "n.",
+            "common": "中心",
+            "context": "学生中心或社区中心",
+            "phrase": {
+              "text": "community centre",
+              "meaning": "社区中心"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-006-w010",
+          "surface": "from",
+          "start": 53,
+          "end": 57,
+          "detail": {
+            "lemma": "from",
+            "ipa": "/frəm; frʌm/",
+            "pos": "prep.",
+            "common": "从；来自",
+            "context": "从；来自，或用于resulted from表示原因"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-006-w011",
+          "surface": "to",
+          "start": 60,
+          "end": 62,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "不定式标记或介词，连接动作与其对象"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-006-w012",
+          "surface": "a.m.",
+          "start": 66,
+          "end": 70,
+          "detail": {
+            "lemma": "a.m.",
+            "ipa": "/ˌeɪ ˈem/",
+            "pos": "缩写",
+            "common": "上午",
+            "context": "上午，标明课程的举行时间"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-006-w013",
+          "surface": "on",
+          "start": 71,
+          "end": 73,
+          "detail": {
+            "lemma": "on",
+            "ipa": "/ɑːn/",
+            "pos": "prep.",
+            "common": "在……上；关于；处于",
+            "context": "在……上；关于；处于"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-006-w014",
+          "surface": "June",
+          "start": 74,
+          "end": 78,
+          "detail": {
+            "lemma": "June",
+            "ipa": "/dʒuːn/",
+            "pos": "n.",
+            "common": "六月",
+            "context": "会议或课程安排中的月份"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-12-wordblock-007",
+      "text": "Six volunteers would demonstrate phone functions and offer individual support. They should be patient and able to explain things clearly.",
+      "textSha256": "0e3e2acfb24ee008faa57d909aa69909da00b33ce494c565ce7d471f7a7e56b8",
+      "items": [
+        {
+          "id": "prediction-12-wordblock-007-w001",
+          "surface": "Six",
+          "start": 0,
+          "end": 3,
+          "detail": {
+            "lemma": "six",
+            "ipa": "/sɪks/",
+            "pos": "数词",
+            "common": "六",
+            "context": "计划招募的志愿者人数"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-007-w002",
+          "surface": "volunteers",
+          "start": 4,
+          "end": 14,
+          "detail": {
+            "lemma": "volunteer",
+            "ipa": "/ˌvɑːlənˈtɪrz/",
+            "pos": "n. 复数",
+            "common": "志愿者",
+            "context": "协助培训或开展手机辅导的人",
+            "form": "原形：volunteer"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-007-w003",
+          "surface": "would",
+          "start": 15,
+          "end": 20,
+          "detail": {
+            "lemma": "would",
+            "ipa": "/wʊd/",
+            "pos": "modal v.",
+            "common": "将会；愿意",
+            "context": "将会，在纪要中记录会议确定的后续安排"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-007-w004",
+          "surface": "demonstrate",
+          "start": 21,
+          "end": 32,
+          "detail": {
+            "lemma": "demonstrate",
+            "ipa": "/ˈdemənstreɪt/",
+            "pos": "v.",
+            "common": "演示；表明",
+            "context": "向老年居民演示手机功能"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-007-w005",
+          "surface": "phone",
+          "start": 33,
+          "end": 38,
+          "detail": {
+            "lemma": "phone",
+            "ipa": "/foʊn/",
+            "pos": "n.",
+            "common": "电话；手机",
+            "context": "课程中讲解的智能手机",
+            "phrase": {
+              "text": "phone functions",
+              "meaning": "手机功能"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-007-w006",
+          "surface": "functions",
+          "start": 39,
+          "end": 48,
+          "detail": {
+            "lemma": "function",
+            "ipa": "/ˈfʌŋkʃənz/",
+            "pos": "n. 复数",
+            "common": "功能",
+            "context": "手机的功能",
+            "phrase": {
+              "text": "phone functions",
+              "meaning": "手机功能"
+            },
+            "form": "原形：function"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-007-w007",
+          "surface": "and",
+          "start": 49,
+          "end": 52,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-007-w008",
+          "surface": "offer",
+          "start": 53,
+          "end": 58,
+          "detail": {
+            "lemma": "offer",
+            "ipa": "/ˈɔːfər/",
+            "pos": "v.",
+            "common": "提供",
+            "context": "开设课程或提供帮助"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-007-w009",
+          "surface": "individual",
+          "start": 59,
+          "end": 69,
+          "detail": {
+            "lemma": "individual",
+            "ipa": "/ˌɪndɪˈvɪdʒuəl/",
+            "pos": "adj.",
+            "common": "个别的；个人的",
+            "context": "针对每位居民提供的一对一帮助",
+            "phrase": {
+              "text": "individual support",
+              "meaning": "一对一帮助"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-007-w010",
+          "surface": "support",
+          "start": 70,
+          "end": 77,
+          "detail": {
+            "lemma": "support",
+            "ipa": "/səˈpɔːrt/",
+            "pos": "n.",
+            "common": "支持；帮助",
+            "context": "志愿者提供的支持或一对一帮助",
+            "phrase": {
+              "text": "individual support",
+              "meaning": "一对一帮助"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-007-w011",
+          "surface": "They",
+          "start": 79,
+          "end": 83,
+          "detail": {
+            "lemma": "they",
+            "ipa": "/ðeɪ/",
+            "pos": "pron.",
+            "common": "他们；它们",
+            "context": "指前文所述的课程或志愿者"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-007-w012",
+          "surface": "should",
+          "start": 84,
+          "end": 90,
+          "detail": {
+            "lemma": "should",
+            "ipa": "/ʃəd; ʃʊd/",
+            "pos": "modal v.",
+            "common": "应该；应当",
+            "context": "应该；应当"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-007-w013",
+          "surface": "be",
+          "start": 91,
+          "end": 93,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动或进行时",
+            "context": "是；成为；构成被动或进行时"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-007-w014",
+          "surface": "patient",
+          "start": 94,
+          "end": 101,
+          "detail": {
+            "lemma": "patient",
+            "ipa": "/ˈpeɪʃənt/",
+            "pos": "adj.",
+            "common": "有耐心的",
+            "context": "志愿者应当耐心辅导老年居民"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-007-w015",
+          "surface": "and",
+          "start": 102,
+          "end": 105,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-007-w016",
+          "surface": "able",
+          "start": 106,
+          "end": 110,
+          "detail": {
+            "lemma": "able",
+            "ipa": "/ˈeɪbəl/",
+            "pos": "adj.",
+            "common": "有能力的",
+            "context": "能够清楚地解释事情",
+            "phrase": {
+              "text": "able to explain things clearly",
+              "meaning": "能够清楚地解释事情"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-007-w017",
+          "surface": "to",
+          "start": 111,
+          "end": 113,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "不定式标记或介词，连接动作与其对象",
+            "phrase": {
+              "text": "able to explain things clearly",
+              "meaning": "能够清楚地解释事情"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-007-w018",
+          "surface": "explain",
+          "start": 114,
+          "end": 121,
+          "detail": {
+            "lemma": "explain",
+            "ipa": "/ɪkˈspleɪn/",
+            "pos": "v.",
+            "common": "解释；说明",
+            "context": "解释；说明",
+            "phrase": {
+              "text": "able to explain things clearly",
+              "meaning": "能够清楚地解释事情"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-007-w019",
+          "surface": "things",
+          "start": 122,
+          "end": 128,
+          "detail": {
+            "lemma": "thing",
+            "ipa": "/θɪŋz/",
+            "pos": "n. 复数",
+            "common": "事情；事物",
+            "context": "需要向老年居民解释的手机操作",
+            "phrase": {
+              "text": "able to explain things clearly",
+              "meaning": "能够清楚地解释事情"
+            },
+            "form": "原形：thing"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-007-w020",
+          "surface": "clearly",
+          "start": 129,
+          "end": 136,
+          "detail": {
+            "lemma": "clearly",
+            "ipa": "/ˈklɪrli/",
+            "pos": "adv.",
+            "common": "清楚地；明确地",
+            "context": "清楚地陈述贡献或解释操作",
+            "phrase": {
+              "text": "able to explain things clearly",
+              "meaning": "能够清楚地解释事情"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-12-wordblock-008",
+      "text": "Wang Lei would prepare a guide, Zhang Hua would recruit volunteers, and Li Ming would confirm the venue by June 7th.",
+      "textSha256": "274637ce8cab16baba98810775783ce166ac1e5a8e7bb04c4f41614e02ba74ba",
+      "items": [
+        {
+          "id": "prediction-12-wordblock-008-w001",
+          "surface": "Wang",
+          "start": 0,
+          "end": 4,
+          "detail": {
+            "lemma": "Wang",
+            "ipa": "/wɑːŋ/",
+            "pos": "专有名词",
+            "common": "王",
+            "context": "参会人Wang Lei的姓",
+            "phrase": {
+              "text": "Wang Lei",
+              "meaning": "王磊"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-008-w002",
+          "surface": "Lei",
+          "start": 5,
+          "end": 8,
+          "detail": {
+            "lemma": "Lei",
+            "ipa": "/leɪ/",
+            "pos": "专有名词",
+            "common": "磊",
+            "context": "参会人Wang Lei的名字部分",
+            "phrase": {
+              "text": "Wang Lei",
+              "meaning": "王磊"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-008-w003",
+          "surface": "would",
+          "start": 9,
+          "end": 14,
+          "detail": {
+            "lemma": "would",
+            "ipa": "/wʊd/",
+            "pos": "modal v.",
+            "common": "将会；愿意",
+            "context": "将会，在纪要中记录会议确定的后续安排"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-008-w004",
+          "surface": "prepare",
+          "start": 15,
+          "end": 22,
+          "detail": {
+            "lemma": "prepare",
+            "ipa": "/prɪˈper/",
+            "pos": "v.",
+            "common": "准备",
+            "context": "准备",
+            "phrase": {
+              "text": "prepare a guide",
+              "meaning": "准备指南"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-008-w005",
+          "surface": "a",
+          "start": 23,
+          "end": 24,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个（不定冠词）",
+            "context": "一；一个（不定冠词）",
+            "phrase": {
+              "text": "prepare a guide",
+              "meaning": "准备指南"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-008-w006",
+          "surface": "guide",
+          "start": 25,
+          "end": 30,
+          "detail": {
+            "lemma": "guide",
+            "ipa": "/ɡaɪd/",
+            "pos": "n.",
+            "common": "指南；导游",
+            "context": "帮助老年居民学习手机操作的指南",
+            "phrase": {
+              "text": "prepare a guide",
+              "meaning": "准备指南"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-008-w007",
+          "surface": "Zhang",
+          "start": 32,
+          "end": 37,
+          "detail": {
+            "lemma": "Zhang",
+            "ipa": "/dʒɑːŋ/",
+            "pos": "专有名词",
+            "common": "张",
+            "context": "参会人Zhang Hua的姓",
+            "phrase": {
+              "text": "Zhang Hua",
+              "meaning": "张华"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-008-w008",
+          "surface": "Hua",
+          "start": 38,
+          "end": 41,
+          "detail": {
+            "lemma": "Hua",
+            "ipa": "/hwɑː/",
+            "pos": "专有名词",
+            "common": "华",
+            "context": "参会人Zhang Hua的名字部分",
+            "phrase": {
+              "text": "Zhang Hua",
+              "meaning": "张华"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-008-w009",
+          "surface": "would",
+          "start": 42,
+          "end": 47,
+          "detail": {
+            "lemma": "would",
+            "ipa": "/wʊd/",
+            "pos": "modal v.",
+            "common": "将会；愿意",
+            "context": "将会，在纪要中记录会议确定的后续安排"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-008-w010",
+          "surface": "recruit",
+          "start": 48,
+          "end": 55,
+          "detail": {
+            "lemma": "recruit",
+            "ipa": "/rɪˈkruːt/",
+            "pos": "v.",
+            "common": "招募",
+            "context": "招募参加服务的志愿者",
+            "phrase": {
+              "text": "recruit volunteers",
+              "meaning": "招募志愿者"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-008-w011",
+          "surface": "volunteers",
+          "start": 56,
+          "end": 66,
+          "detail": {
+            "lemma": "volunteer",
+            "ipa": "/ˌvɑːlənˈtɪrz/",
+            "pos": "n. 复数",
+            "common": "志愿者",
+            "context": "协助培训或开展手机辅导的人",
+            "phrase": {
+              "text": "recruit volunteers",
+              "meaning": "招募志愿者"
+            },
+            "form": "原形：volunteer"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-008-w012",
+          "surface": "and",
+          "start": 68,
+          "end": 71,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-008-w013",
+          "surface": "Li",
+          "start": 72,
+          "end": 74,
+          "detail": {
+            "lemma": "Li",
+            "ipa": "/liː/",
+            "pos": "专有名词",
+            "common": "李",
+            "context": "李，题目指定署名或记录人Li Ming的姓",
+            "phrase": {
+              "text": "Li Ming",
+              "meaning": "李明"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-008-w014",
+          "surface": "Ming",
+          "start": 75,
+          "end": 79,
+          "detail": {
+            "lemma": "Ming",
+            "ipa": "/mɪŋ/",
+            "pos": "专有名词",
+            "common": "明",
+            "context": "明，Li Ming的名字部分",
+            "phrase": {
+              "text": "Li Ming",
+              "meaning": "李明"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-008-w015",
+          "surface": "would",
+          "start": 80,
+          "end": 85,
+          "detail": {
+            "lemma": "would",
+            "ipa": "/wʊd/",
+            "pos": "modal v.",
+            "common": "将会；愿意",
+            "context": "将会，在纪要中记录会议确定的后续安排"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-008-w016",
+          "surface": "confirm",
+          "start": 86,
+          "end": 93,
+          "detail": {
+            "lemma": "confirm",
+            "ipa": "/kənˈfɜːrm/",
+            "pos": "v.",
+            "common": "确认",
+            "context": "确认课程场地",
+            "phrase": {
+              "text": "confirm the venue",
+              "meaning": "确认场地"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-008-w017",
+          "surface": "the",
+          "start": 94,
+          "end": 97,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "这；该（定冠词）",
+            "phrase": {
+              "text": "confirm the venue",
+              "meaning": "确认场地"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-008-w018",
+          "surface": "venue",
+          "start": 98,
+          "end": 103,
+          "detail": {
+            "lemma": "venue",
+            "ipa": "/ˈvenjuː/",
+            "pos": "n.",
+            "common": "活动场地",
+            "context": "开展社区手机课程的场地",
+            "phrase": {
+              "text": "confirm the venue",
+              "meaning": "确认场地"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-008-w019",
+          "surface": "by",
+          "start": 104,
+          "end": 106,
+          "detail": {
+            "lemma": "by",
+            "ipa": "/baɪ/",
+            "pos": "prep.",
+            "common": "由；被",
+            "context": "在……之前；由，具体见本句搭配"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-008-w020",
+          "surface": "June",
+          "start": 107,
+          "end": 111,
+          "detail": {
+            "lemma": "June",
+            "ipa": "/dʒuːn/",
+            "pos": "n.",
+            "common": "六月",
+            "context": "会议或课程安排中的月份"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-12-wordblock-009",
+      "text": "Subject: Community Smartphone Lessons",
+      "textSha256": "770e5c58b4072c3919c8547f4b92b5c4bda8e593f6501f2ac22255d28f40b74b",
+      "items": [
+        {
+          "id": "prediction-12-wordblock-009-w001",
+          "surface": "Subject",
+          "start": 0,
+          "end": 7,
+          "detail": {
+            "lemma": "subject",
+            "ipa": "/ˈsʌbdʒɪkt/",
+            "pos": "n.",
+            "common": "主题；科目",
+            "context": "本次会议讨论的主题"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-009-w002",
+          "surface": "Community",
+          "start": 9,
+          "end": 18,
+          "detail": {
+            "lemma": "community",
+            "ipa": "/kəˈmjuːnəti/",
+            "pos": "n.",
+            "common": "社区",
+            "context": "手机助老课程服务的社区"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-009-w003",
+          "surface": "Smartphone",
+          "start": 19,
+          "end": 29,
+          "detail": {
+            "lemma": "smartphone",
+            "ipa": "/ˈsmɑːrtfoʊn/",
+            "pos": "n.",
+            "common": "智能手机",
+            "context": "课程要教授使用的智能手机",
+            "phrase": {
+              "text": "Smartphone Lessons",
+              "meaning": "智能手机课程"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-009-w004",
+          "surface": "Lessons",
+          "start": 30,
+          "end": 37,
+          "detail": {
+            "lemma": "lesson",
+            "ipa": "/ˈlesənz/",
+            "pos": "n. 复数",
+            "common": "课程；教训",
+            "context": "面向老年居民的智能手机课程",
+            "phrase": {
+              "text": "Smartphone Lessons",
+              "meaning": "智能手机课程"
+            },
+            "form": "原形：lesson"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-12-wordblock-010",
+      "text": "Date: June 3rd, 2027",
+      "textSha256": "ac25336d85fd93a1106951497aa9fe415b5b7683378e5c5a7f51f84df8539b6b",
+      "items": [
+        {
+          "id": "prediction-12-wordblock-010-w001",
+          "surface": "Date",
+          "start": 0,
+          "end": 4,
+          "detail": {
+            "lemma": "date",
+            "ipa": "/deɪt/",
+            "pos": "n.",
+            "common": "日期",
+            "context": "会议召开的日期"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-010-w002",
+          "surface": "June",
+          "start": 6,
+          "end": 10,
+          "detail": {
+            "lemma": "June",
+            "ipa": "/dʒuːn/",
+            "pos": "n.",
+            "common": "六月",
+            "context": "会议或课程安排中的月份"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-12-wordblock-011",
+      "text": "Location: Room 201",
+      "textSha256": "ae30008c78ba2f1ebbf31c830cdfc01f323501c65419d85196912449ff7f7d0e",
+      "items": [
+        {
+          "id": "prediction-12-wordblock-011-w001",
+          "surface": "Location",
+          "start": 0,
+          "end": 8,
+          "detail": {
+            "lemma": "location",
+            "ipa": "/loʊˈkeɪʃən/",
+            "pos": "n.",
+            "common": "地点；位置",
+            "context": "会议召开的地点"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-011-w002",
+          "surface": "Room",
+          "start": 10,
+          "end": 14,
+          "detail": {
+            "lemma": "room",
+            "ipa": "/ruːm/",
+            "pos": "n.",
+            "common": "房间；室",
+            "context": "会议召开的201室"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-12-wordblock-012",
+      "text": "Present: Li Ming, Wang Lei and Zhang Hua",
+      "textSha256": "7f7a3ee5c2a0da0234cd3786731fa200b3f88971aacaabe7c65ced8ce8bbdb2c",
+      "items": [
+        {
+          "id": "prediction-12-wordblock-012-w001",
+          "surface": "Present",
+          "start": 0,
+          "end": 7,
+          "detail": {
+            "lemma": "present",
+            "ipa": "/ˈprezənt/",
+            "pos": "adj.",
+            "common": "在场的；出席的",
+            "context": "纪要中列出本次会议的参会人员"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-012-w002",
+          "surface": "Li",
+          "start": 9,
+          "end": 11,
+          "detail": {
+            "lemma": "Li",
+            "ipa": "/liː/",
+            "pos": "专有名词",
+            "common": "李",
+            "context": "李，题目指定署名或记录人Li Ming的姓",
+            "phrase": {
+              "text": "Li Ming",
+              "meaning": "李明"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-012-w003",
+          "surface": "Ming",
+          "start": 12,
+          "end": 16,
+          "detail": {
+            "lemma": "Ming",
+            "ipa": "/mɪŋ/",
+            "pos": "专有名词",
+            "common": "明",
+            "context": "明，Li Ming的名字部分",
+            "phrase": {
+              "text": "Li Ming",
+              "meaning": "李明"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-012-w004",
+          "surface": "Wang",
+          "start": 18,
+          "end": 22,
+          "detail": {
+            "lemma": "Wang",
+            "ipa": "/wɑːŋ/",
+            "pos": "专有名词",
+            "common": "王",
+            "context": "参会人Wang Lei的姓",
+            "phrase": {
+              "text": "Wang Lei",
+              "meaning": "王磊"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-012-w005",
+          "surface": "Lei",
+          "start": 23,
+          "end": 26,
+          "detail": {
+            "lemma": "Lei",
+            "ipa": "/leɪ/",
+            "pos": "专有名词",
+            "common": "磊",
+            "context": "参会人Wang Lei的名字部分",
+            "phrase": {
+              "text": "Wang Lei",
+              "meaning": "王磊"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-012-w006",
+          "surface": "and",
+          "start": 27,
+          "end": 30,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-012-w007",
+          "surface": "Zhang",
+          "start": 31,
+          "end": 36,
+          "detail": {
+            "lemma": "Zhang",
+            "ipa": "/dʒɑːŋ/",
+            "pos": "专有名词",
+            "common": "张",
+            "context": "参会人Zhang Hua的姓",
+            "phrase": {
+              "text": "Zhang Hua",
+              "meaning": "张华"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-012-w008",
+          "surface": "Hua",
+          "start": 37,
+          "end": 40,
+          "detail": {
+            "lemma": "Hua",
+            "ipa": "/hwɑː/",
+            "pos": "专有名词",
+            "common": "华",
+            "context": "参会人Zhang Hua的名字部分",
+            "phrase": {
+              "text": "Zhang Hua",
+              "meaning": "张华"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-12-wordblock-013",
+      "text": "The minutes are as follows:",
+      "textSha256": "dd0c808f4151cbd86dda88ec27136886d0d6ac8bfc100527efdb55514d9590d3",
+      "items": [
+        {
+          "id": "prediction-12-wordblock-013-w001",
+          "surface": "The",
+          "start": 0,
+          "end": 3,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "这；该（定冠词）",
+            "phrase": {
+              "text": "The minutes are as follows",
+              "meaning": "会议纪要如下"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-013-w002",
+          "surface": "minutes",
+          "start": 4,
+          "end": 11,
+          "detail": {
+            "lemma": "minutes",
+            "ipa": "/ˈmɪnɪts/",
+            "pos": "n. 复数",
+            "common": "会议纪要；分钟",
+            "context": "会议纪要，记录本次会议的信息和决定",
+            "phrase": {
+              "text": "The minutes are as follows",
+              "meaning": "会议纪要如下"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-013-w003",
+          "surface": "are",
+          "start": 12,
+          "end": 15,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/ɑːr; ər/",
+            "pos": "v.",
+            "common": "是；be的复数形式",
+            "context": "是；be的复数形式",
+            "phrase": {
+              "text": "The minutes are as follows",
+              "meaning": "会议纪要如下"
+            },
+            "form": "原形：be"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-013-w004",
+          "surface": "as",
+          "start": 16,
+          "end": 18,
+          "detail": {
+            "lemma": "as",
+            "ipa": "/əz; æz/",
+            "pos": "conj.; prep.",
+            "common": "如同；作为；当……时",
+            "context": "与for连用，表示“关于；至于”",
+            "phrase": {
+              "text": "The minutes are as follows",
+              "meaning": "会议纪要如下"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-013-w005",
+          "surface": "follows",
+          "start": 19,
+          "end": 26,
+          "detail": {
+            "lemma": "follow",
+            "ipa": "/ˈfɑːloʊz/",
+            "pos": "v.",
+            "common": "接着；如下",
+            "context": "接着；如下",
+            "phrase": {
+              "text": "The minutes are as follows",
+              "meaning": "会议纪要如下"
+            },
+            "form": "原形：follow"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-12-wordblock-014",
+      "text": "1. As for the lessons, they mainly include a short presentation and some interactive activities. They aim to improve older residents' confidence and enrich their lives. They are to be held at the community centre from 9 to 11 a.m. on June 12th.",
+      "textSha256": "0f40d317281a2e41f906979224a233042ba80c0d4b174a57ffa3813623d7914c",
+      "items": [
+        {
+          "id": "prediction-12-wordblock-014-w001",
+          "surface": "As",
+          "start": 3,
+          "end": 5,
+          "detail": {
+            "lemma": "as",
+            "ipa": "/əz; æz/",
+            "pos": "conj.; prep.",
+            "common": "如同；作为；当……时",
+            "context": "与for连用，表示“关于；至于”",
+            "phrase": {
+              "text": "As for",
+              "meaning": "关于；至于"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w002",
+          "surface": "for",
+          "start": 6,
+          "end": 9,
+          "detail": {
+            "lemma": "for",
+            "ipa": "/fər; fɔːr/",
+            "pos": "prep.",
+            "common": "对于；为了；对应于",
+            "context": "为了；因；对于，引出对象、原因或活动",
+            "phrase": {
+              "text": "As for",
+              "meaning": "关于；至于"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w003",
+          "surface": "the",
+          "start": 10,
+          "end": 13,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "这；该（定冠词）"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w004",
+          "surface": "lessons",
+          "start": 14,
+          "end": 21,
+          "detail": {
+            "lemma": "lesson",
+            "ipa": "/ˈlesənz/",
+            "pos": "n. 复数",
+            "common": "课程；教训",
+            "context": "面向老年居民的智能手机课程",
+            "form": "原形：lesson"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w005",
+          "surface": "they",
+          "start": 23,
+          "end": 27,
+          "detail": {
+            "lemma": "they",
+            "ipa": "/ðeɪ/",
+            "pos": "pron.",
+            "common": "他们；它们",
+            "context": "指前文所述的课程或志愿者"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w006",
+          "surface": "mainly",
+          "start": 28,
+          "end": 34,
+          "detail": {
+            "lemma": "mainly",
+            "ipa": "/ˈmeɪnli/",
+            "pos": "adv.",
+            "common": "主要地",
+            "context": "主要地"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w007",
+          "surface": "include",
+          "start": 35,
+          "end": 42,
+          "detail": {
+            "lemma": "include",
+            "ipa": "/ɪnˈkluːd/",
+            "pos": "v.",
+            "common": "包括",
+            "context": "列举培训内容或志愿者职责"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w008",
+          "surface": "a",
+          "start": 43,
+          "end": 44,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个（不定冠词）",
+            "context": "一；一个（不定冠词）",
+            "phrase": {
+              "text": "a short presentation",
+              "meaning": "简短汇报；简短讲解"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w009",
+          "surface": "short",
+          "start": 45,
+          "end": 50,
+          "detail": {
+            "lemma": "short",
+            "ipa": "/ʃɔːrt/",
+            "pos": "adj.",
+            "common": "短的；简短的",
+            "context": "短的；简短的",
+            "phrase": {
+              "text": "a short presentation",
+              "meaning": "简短汇报；简短讲解"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w010",
+          "surface": "presentation",
+          "start": 51,
+          "end": 63,
+          "detail": {
+            "lemma": "presentation",
+            "ipa": "/ˌprezənˈteɪʃən/",
+            "pos": "n.",
+            "common": "报告；展示；讲解",
+            "context": "活动中的简短汇报或讲解",
+            "phrase": {
+              "text": "a short presentation",
+              "meaning": "简短汇报；简短讲解"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w011",
+          "surface": "and",
+          "start": 64,
+          "end": 67,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w012",
+          "surface": "some",
+          "start": 68,
+          "end": 72,
+          "detail": {
+            "lemma": "some",
+            "ipa": "/səm; sʌm/",
+            "pos": "限定词",
+            "common": "一些",
+            "context": "一些，限定互动活动"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w013",
+          "surface": "interactive",
+          "start": 73,
+          "end": 84,
+          "detail": {
+            "lemma": "interactive",
+            "ipa": "/ˌɪntərˈæktɪv/",
+            "pos": "adj.",
+            "common": "互动的",
+            "context": "参与者能够交流和参与的活动",
+            "phrase": {
+              "text": "interactive activities",
+              "meaning": "互动活动"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w014",
+          "surface": "activities",
+          "start": 85,
+          "end": 95,
+          "detail": {
+            "lemma": "activity",
+            "ipa": "/ækˈtɪvətiz/",
+            "pos": "n. 复数",
+            "common": "活动",
+            "context": "培训或课程中的互动活动",
+            "phrase": {
+              "text": "interactive activities",
+              "meaning": "互动活动"
+            },
+            "form": "原形：activity"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w015",
+          "surface": "They",
+          "start": 97,
+          "end": 101,
+          "detail": {
+            "lemma": "they",
+            "ipa": "/ðeɪ/",
+            "pos": "pron.",
+            "common": "他们；它们",
+            "context": "指前文所述的课程或志愿者"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w016",
+          "surface": "aim",
+          "start": 102,
+          "end": 105,
+          "detail": {
+            "lemma": "aim",
+            "ipa": "/eɪm/",
+            "pos": "v.",
+            "common": "旨在；力求",
+            "context": "课程旨在达到的目的"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w017",
+          "surface": "to",
+          "start": 106,
+          "end": 108,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "不定式标记或介词，连接动作与其对象"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w018",
+          "surface": "improve",
+          "start": 109,
+          "end": 116,
+          "detail": {
+            "lemma": "improve",
+            "ipa": "/ɪmˈpruːv/",
+            "pos": "v.",
+            "common": "提高；改善",
+            "context": "提高技能、能力或信心"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w019",
+          "surface": "older",
+          "start": 117,
+          "end": 122,
+          "detail": {
+            "lemma": "old",
+            "ipa": "/ˈoʊldər/",
+            "pos": "adj. 比较级",
+            "common": "年纪较大的",
+            "context": "接受手机辅导的老年居民",
+            "phrase": {
+              "text": "older residents' confidence",
+              "meaning": "老年居民的信心"
+            },
+            "form": "原形：old"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w020",
+          "surface": "residents'",
+          "start": 123,
+          "end": 133,
+          "detail": {
+            "lemma": "resident",
+            "ipa": "/ˈrezɪdənts/",
+            "pos": "n. 复数所有格",
+            "common": "居民的",
+            "context": "老年居民的，修饰confidence或其他名词",
+            "phrase": {
+              "text": "older residents' confidence",
+              "meaning": "老年居民的信心"
+            },
+            "form": "原形：resident"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w021",
+          "surface": "confidence",
+          "start": 134,
+          "end": 144,
+          "detail": {
+            "lemma": "confidence",
+            "ipa": "/ˈkɑːnfɪdəns/",
+            "pos": "n.",
+            "common": "信心；自信",
+            "context": "信心，指老年居民使用智能手机的信心",
+            "phrase": {
+              "text": "older residents' confidence",
+              "meaning": "老年居民的信心"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w022",
+          "surface": "and",
+          "start": 145,
+          "end": 148,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w023",
+          "surface": "enrich",
+          "start": 149,
+          "end": 155,
+          "detail": {
+            "lemma": "enrich",
+            "ipa": "/ɪnˈrɪtʃ/",
+            "pos": "v.",
+            "common": "丰富；充实",
+            "context": "丰富；充实",
+            "phrase": {
+              "text": "enrich their lives",
+              "meaning": "丰富他们的生活"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w024",
+          "surface": "their",
+          "start": 156,
+          "end": 161,
+          "detail": {
+            "lemma": "their",
+            "ipa": "/ðer/",
+            "pos": "det.",
+            "common": "他们的；她们的；它们的",
+            "context": "他们的；她们的；它们的",
+            "phrase": {
+              "text": "enrich their lives",
+              "meaning": "丰富他们的生活"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w025",
+          "surface": "lives",
+          "start": 162,
+          "end": 167,
+          "detail": {
+            "lemma": "life",
+            "ipa": "/laɪvz/",
+            "pos": "n.",
+            "common": "生活；生命（复数）",
+            "context": "生活，指老年居民的生活",
+            "phrase": {
+              "text": "enrich their lives",
+              "meaning": "丰富他们的生活"
+            },
+            "form": "原形：life"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w026",
+          "surface": "They",
+          "start": 169,
+          "end": 173,
+          "detail": {
+            "lemma": "they",
+            "ipa": "/ðeɪ/",
+            "pos": "pron.",
+            "common": "他们；它们",
+            "context": "指前文所述的课程或志愿者"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w027",
+          "surface": "are",
+          "start": 174,
+          "end": 177,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/ɑːr; ər/",
+            "pos": "v.",
+            "common": "是；be的复数形式",
+            "context": "是；be的复数形式",
+            "phrase": {
+              "text": "are to be held",
+              "meaning": "定于……举行"
+            },
+            "form": "原形：be"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w028",
+          "surface": "to",
+          "start": 178,
+          "end": 180,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "不定式标记或介词，连接动作与其对象",
+            "phrase": {
+              "text": "are to be held",
+              "meaning": "定于……举行"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w029",
+          "surface": "be",
+          "start": 181,
+          "end": 183,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动或进行时",
+            "context": "是；成为；构成被动或进行时",
+            "phrase": {
+              "text": "are to be held",
+              "meaning": "定于……举行"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w030",
+          "surface": "held",
+          "start": 184,
+          "end": 188,
+          "detail": {
+            "lemma": "hold",
+            "ipa": "/held/",
+            "pos": "v. 过去分词",
+            "common": "举行；举办",
+            "context": "举行；举办",
+            "phrase": {
+              "text": "are to be held",
+              "meaning": "定于……举行"
+            },
+            "form": "原形：hold"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w031",
+          "surface": "at",
+          "start": 189,
+          "end": 191,
+          "detail": {
+            "lemma": "at",
+            "ipa": "/ət; æt/",
+            "pos": "prep.",
+            "common": "在某时刻或地点",
+            "context": "在某个时间或地点；在good at中表示擅长"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w032",
+          "surface": "the",
+          "start": 192,
+          "end": 195,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "这；该（定冠词）"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w033",
+          "surface": "community",
+          "start": 196,
+          "end": 205,
+          "detail": {
+            "lemma": "community",
+            "ipa": "/kəˈmjuːnəti/",
+            "pos": "n.",
+            "common": "社区",
+            "context": "手机助老课程服务的社区",
+            "phrase": {
+              "text": "community centre",
+              "meaning": "社区中心"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w034",
+          "surface": "centre",
+          "start": 206,
+          "end": 212,
+          "detail": {
+            "lemma": "centre",
+            "ipa": "/ˈsentər/",
+            "pos": "n.",
+            "common": "中心",
+            "context": "学生中心或社区中心",
+            "phrase": {
+              "text": "community centre",
+              "meaning": "社区中心"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w035",
+          "surface": "from",
+          "start": 213,
+          "end": 217,
+          "detail": {
+            "lemma": "from",
+            "ipa": "/frəm; frʌm/",
+            "pos": "prep.",
+            "common": "从；来自",
+            "context": "从；来自，或用于resulted from表示原因"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w036",
+          "surface": "to",
+          "start": 220,
+          "end": 222,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "不定式标记或介词，连接动作与其对象"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w037",
+          "surface": "a.m.",
+          "start": 226,
+          "end": 230,
+          "detail": {
+            "lemma": "a.m.",
+            "ipa": "/ˌeɪ ˈem/",
+            "pos": "缩写",
+            "common": "上午",
+            "context": "上午，标明课程的举行时间"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w038",
+          "surface": "on",
+          "start": 231,
+          "end": 233,
+          "detail": {
+            "lemma": "on",
+            "ipa": "/ɑːn/",
+            "pos": "prep.",
+            "common": "在……上；关于；处于",
+            "context": "在……上；关于；处于"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-014-w039",
+          "surface": "June",
+          "start": 234,
+          "end": 238,
+          "detail": {
+            "lemma": "June",
+            "ipa": "/dʒuːn/",
+            "pos": "n.",
+            "common": "六月",
+            "context": "会议或课程安排中的月份"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-12-wordblock-015",
+      "text": "2. The main duties include showing basic steps and answering questions. Applicants should be patient and good at communication.",
+      "textSha256": "a45ab90fa942de254e9fb349c5d9c5177d046868a9049ffb78b78d629ebc7545",
+      "items": [
+        {
+          "id": "prediction-12-wordblock-015-w001",
+          "surface": "The",
+          "start": 3,
+          "end": 6,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "这；该（定冠词）",
+            "phrase": {
+              "text": "The main duties include",
+              "meaning": "主要职责包括……"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-015-w002",
+          "surface": "main",
+          "start": 7,
+          "end": 11,
+          "detail": {
+            "lemma": "main",
+            "ipa": "/meɪn/",
+            "pos": "adj.",
+            "common": "主要的",
+            "context": "主要职责",
+            "phrase": {
+              "text": "The main duties include",
+              "meaning": "主要职责包括……"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-015-w003",
+          "surface": "duties",
+          "start": 12,
+          "end": 18,
+          "detail": {
+            "lemma": "duty",
+            "ipa": "/ˈduːtiz/",
+            "pos": "n. 复数",
+            "common": "职责；任务",
+            "context": "志愿者需要承担的工作",
+            "phrase": {
+              "text": "The main duties include",
+              "meaning": "主要职责包括……"
+            },
+            "form": "原形：duty"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-015-w004",
+          "surface": "include",
+          "start": 19,
+          "end": 26,
+          "detail": {
+            "lemma": "include",
+            "ipa": "/ɪnˈkluːd/",
+            "pos": "v.",
+            "common": "包括",
+            "context": "列举培训内容或志愿者职责",
+            "phrase": {
+              "text": "The main duties include",
+              "meaning": "主要职责包括……"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-015-w005",
+          "surface": "showing",
+          "start": 27,
+          "end": 34,
+          "detail": {
+            "lemma": "show",
+            "ipa": "/ˈʃoʊɪŋ/",
+            "pos": "v. -ing形式",
+            "common": "展示；演示",
+            "context": "演示手机操作的基本步骤",
+            "phrase": {
+              "text": "showing basic steps",
+              "meaning": "演示基本步骤"
+            },
+            "form": "原形：show"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-015-w006",
+          "surface": "basic",
+          "start": 35,
+          "end": 40,
+          "detail": {
+            "lemma": "basic",
+            "ipa": "/ˈbeɪsɪk/",
+            "pos": "adj.",
+            "common": "基础的；基本的",
+            "context": "手机操作的基本步骤",
+            "phrase": {
+              "text": "showing basic steps",
+              "meaning": "演示基本步骤"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-015-w007",
+          "surface": "steps",
+          "start": 41,
+          "end": 46,
+          "detail": {
+            "lemma": "step",
+            "ipa": "/steps/",
+            "pos": "n. 复数",
+            "common": "步骤；措施",
+            "context": "操作步骤或为纠正错误采取的措施",
+            "phrase": {
+              "text": "showing basic steps",
+              "meaning": "演示基本步骤"
+            },
+            "form": "原形：step"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-015-w008",
+          "surface": "and",
+          "start": 47,
+          "end": 50,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-015-w009",
+          "surface": "answering",
+          "start": 51,
+          "end": 60,
+          "detail": {
+            "lemma": "answer",
+            "ipa": "/ˈænsərɪŋ/",
+            "pos": "v. -ing形式",
+            "common": "回答",
+            "context": "回答老年居民的问题",
+            "phrase": {
+              "text": "answering questions",
+              "meaning": "回答问题"
+            },
+            "form": "原形：answer"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-015-w010",
+          "surface": "questions",
+          "start": 61,
+          "end": 70,
+          "detail": {
+            "lemma": "question",
+            "ipa": "/ˈkwestʃənz/",
+            "pos": "n. 复数",
+            "common": "问题",
+            "context": "老年居民对手机操作提出的问题",
+            "phrase": {
+              "text": "answering questions",
+              "meaning": "回答问题"
+            },
+            "form": "原形：question"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-015-w011",
+          "surface": "Applicants",
+          "start": 72,
+          "end": 82,
+          "detail": {
+            "lemma": "applicant",
+            "ipa": "/ˈæplɪkənts/",
+            "pos": "n. 复数",
+            "common": "申请者",
+            "context": "报名担任志愿者的人",
+            "phrase": {
+              "text": "Applicants should be",
+              "meaning": "申请者应当……"
+            },
+            "form": "原形：applicant"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-015-w012",
+          "surface": "should",
+          "start": 83,
+          "end": 89,
+          "detail": {
+            "lemma": "should",
+            "ipa": "/ʃəd; ʃʊd/",
+            "pos": "modal v.",
+            "common": "应该；应当",
+            "context": "应该；应当",
+            "phrase": {
+              "text": "Applicants should be",
+              "meaning": "申请者应当……"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-015-w013",
+          "surface": "be",
+          "start": 90,
+          "end": 92,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动或进行时",
+            "context": "是；成为；构成被动或进行时",
+            "phrase": {
+              "text": "Applicants should be",
+              "meaning": "申请者应当……"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-015-w014",
+          "surface": "patient",
+          "start": 93,
+          "end": 100,
+          "detail": {
+            "lemma": "patient",
+            "ipa": "/ˈpeɪʃənt/",
+            "pos": "adj.",
+            "common": "有耐心的",
+            "context": "志愿者应当耐心辅导老年居民"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-015-w015",
+          "surface": "and",
+          "start": 101,
+          "end": 104,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-015-w016",
+          "surface": "good",
+          "start": 105,
+          "end": 109,
+          "detail": {
+            "lemma": "good",
+            "ipa": "/ɡʊd/",
+            "pos": "adj.",
+            "common": "好的；良好的",
+            "context": "好的；良好的",
+            "phrase": {
+              "text": "good at communication",
+              "meaning": "善于沟通"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-015-w017",
+          "surface": "at",
+          "start": 110,
+          "end": 112,
+          "detail": {
+            "lemma": "at",
+            "ipa": "/ət; æt/",
+            "pos": "prep.",
+            "common": "在某时刻或地点",
+            "context": "在某个时间或地点；在good at中表示擅长",
+            "phrase": {
+              "text": "good at communication",
+              "meaning": "善于沟通"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-015-w018",
+          "surface": "communication",
+          "start": 113,
+          "end": 126,
+          "detail": {
+            "lemma": "communication",
+            "ipa": "/kəˌmjuːnɪˈkeɪʃən/",
+            "pos": "n.",
+            "common": "沟通；交流",
+            "context": "志愿者与老年居民沟通的能力",
+            "phrase": {
+              "text": "good at communication",
+              "meaning": "善于沟通"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-12-wordblock-016",
+      "text": "3. Wang Lei would prepare a guide, Zhang Hua would recruit six volunteers, and Li Ming would confirm the venue by June 7th.",
+      "textSha256": "91dc65113cd2a510f4f93c1180aedfcd2cb56d647c5e7b64ff7a7ef174ff151c",
+      "items": [
+        {
+          "id": "prediction-12-wordblock-016-w001",
+          "surface": "Wang",
+          "start": 3,
+          "end": 7,
+          "detail": {
+            "lemma": "Wang",
+            "ipa": "/wɑːŋ/",
+            "pos": "专有名词",
+            "common": "王",
+            "context": "参会人Wang Lei的姓",
+            "phrase": {
+              "text": "Wang Lei",
+              "meaning": "王磊"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-016-w002",
+          "surface": "Lei",
+          "start": 8,
+          "end": 11,
+          "detail": {
+            "lemma": "Lei",
+            "ipa": "/leɪ/",
+            "pos": "专有名词",
+            "common": "磊",
+            "context": "参会人Wang Lei的名字部分",
+            "phrase": {
+              "text": "Wang Lei",
+              "meaning": "王磊"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-016-w003",
+          "surface": "would",
+          "start": 12,
+          "end": 17,
+          "detail": {
+            "lemma": "would",
+            "ipa": "/wʊd/",
+            "pos": "modal v.",
+            "common": "将会；愿意",
+            "context": "将会，在纪要中记录会议确定的后续安排"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-016-w004",
+          "surface": "prepare",
+          "start": 18,
+          "end": 25,
+          "detail": {
+            "lemma": "prepare",
+            "ipa": "/prɪˈper/",
+            "pos": "v.",
+            "common": "准备",
+            "context": "准备",
+            "phrase": {
+              "text": "prepare a guide",
+              "meaning": "准备指南"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-016-w005",
+          "surface": "a",
+          "start": 26,
+          "end": 27,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个（不定冠词）",
+            "context": "一；一个（不定冠词）",
+            "phrase": {
+              "text": "prepare a guide",
+              "meaning": "准备指南"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-016-w006",
+          "surface": "guide",
+          "start": 28,
+          "end": 33,
+          "detail": {
+            "lemma": "guide",
+            "ipa": "/ɡaɪd/",
+            "pos": "n.",
+            "common": "指南；导游",
+            "context": "帮助老年居民学习手机操作的指南",
+            "phrase": {
+              "text": "prepare a guide",
+              "meaning": "准备指南"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-016-w007",
+          "surface": "Zhang",
+          "start": 35,
+          "end": 40,
+          "detail": {
+            "lemma": "Zhang",
+            "ipa": "/dʒɑːŋ/",
+            "pos": "专有名词",
+            "common": "张",
+            "context": "参会人Zhang Hua的姓",
+            "phrase": {
+              "text": "Zhang Hua",
+              "meaning": "张华"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-016-w008",
+          "surface": "Hua",
+          "start": 41,
+          "end": 44,
+          "detail": {
+            "lemma": "Hua",
+            "ipa": "/hwɑː/",
+            "pos": "专有名词",
+            "common": "华",
+            "context": "参会人Zhang Hua的名字部分",
+            "phrase": {
+              "text": "Zhang Hua",
+              "meaning": "张华"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-016-w009",
+          "surface": "would",
+          "start": 45,
+          "end": 50,
+          "detail": {
+            "lemma": "would",
+            "ipa": "/wʊd/",
+            "pos": "modal v.",
+            "common": "将会；愿意",
+            "context": "将会，在纪要中记录会议确定的后续安排"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-016-w010",
+          "surface": "recruit",
+          "start": 51,
+          "end": 58,
+          "detail": {
+            "lemma": "recruit",
+            "ipa": "/rɪˈkruːt/",
+            "pos": "v.",
+            "common": "招募",
+            "context": "招募参加服务的志愿者"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-016-w011",
+          "surface": "six",
+          "start": 59,
+          "end": 62,
+          "detail": {
+            "lemma": "six",
+            "ipa": "/sɪks/",
+            "pos": "数词",
+            "common": "六",
+            "context": "计划招募的志愿者人数"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-016-w012",
+          "surface": "volunteers",
+          "start": 63,
+          "end": 73,
+          "detail": {
+            "lemma": "volunteer",
+            "ipa": "/ˌvɑːlənˈtɪrz/",
+            "pos": "n. 复数",
+            "common": "志愿者",
+            "context": "协助培训或开展手机辅导的人",
+            "form": "原形：volunteer"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-016-w013",
+          "surface": "and",
+          "start": 75,
+          "end": 78,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-016-w014",
+          "surface": "Li",
+          "start": 79,
+          "end": 81,
+          "detail": {
+            "lemma": "Li",
+            "ipa": "/liː/",
+            "pos": "专有名词",
+            "common": "李",
+            "context": "李，题目指定署名或记录人Li Ming的姓",
+            "phrase": {
+              "text": "Li Ming",
+              "meaning": "李明"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-016-w015",
+          "surface": "Ming",
+          "start": 82,
+          "end": 86,
+          "detail": {
+            "lemma": "Ming",
+            "ipa": "/mɪŋ/",
+            "pos": "专有名词",
+            "common": "明",
+            "context": "明，Li Ming的名字部分",
+            "phrase": {
+              "text": "Li Ming",
+              "meaning": "李明"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-016-w016",
+          "surface": "would",
+          "start": 87,
+          "end": 92,
+          "detail": {
+            "lemma": "would",
+            "ipa": "/wʊd/",
+            "pos": "modal v.",
+            "common": "将会；愿意",
+            "context": "将会，在纪要中记录会议确定的后续安排"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-016-w017",
+          "surface": "confirm",
+          "start": 93,
+          "end": 100,
+          "detail": {
+            "lemma": "confirm",
+            "ipa": "/kənˈfɜːrm/",
+            "pos": "v.",
+            "common": "确认",
+            "context": "确认课程场地",
+            "phrase": {
+              "text": "confirm the venue",
+              "meaning": "确认场地"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-016-w018",
+          "surface": "the",
+          "start": 101,
+          "end": 104,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "这；该（定冠词）",
+            "phrase": {
+              "text": "confirm the venue",
+              "meaning": "确认场地"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-016-w019",
+          "surface": "venue",
+          "start": 105,
+          "end": 110,
+          "detail": {
+            "lemma": "venue",
+            "ipa": "/ˈvenjuː/",
+            "pos": "n.",
+            "common": "活动场地",
+            "context": "开展社区手机课程的场地",
+            "phrase": {
+              "text": "confirm the venue",
+              "meaning": "确认场地"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-016-w020",
+          "surface": "by",
+          "start": 111,
+          "end": 113,
+          "detail": {
+            "lemma": "by",
+            "ipa": "/baɪ/",
+            "pos": "prep.",
+            "common": "由；被",
+            "context": "在……之前；由，具体见本句搭配"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-016-w021",
+          "surface": "June",
+          "start": 114,
+          "end": 118,
+          "detail": {
+            "lemma": "June",
+            "ipa": "/dʒuːn/",
+            "pos": "n.",
+            "common": "六月",
+            "context": "会议或课程安排中的月份"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-12-wordblock-017",
+      "text": "Recorded by: Li Ming",
+      "textSha256": "004c13514e3ada01fa35b350aedd2c7ea0cb930c64fec553c4147c28b1556a75",
+      "items": [
+        {
+          "id": "prediction-12-wordblock-017-w001",
+          "surface": "Recorded",
+          "start": 0,
+          "end": 8,
+          "detail": {
+            "lemma": "record",
+            "ipa": "/rɪˈkɔːrdɪd/",
+            "pos": "v. 过去分词",
+            "common": "记录的",
+            "context": "由李明记录会议纪要",
+            "phrase": {
+              "text": "Recorded by",
+              "meaning": "记录人"
+            },
+            "form": "原形：record"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-017-w002",
+          "surface": "by",
+          "start": 9,
+          "end": 11,
+          "detail": {
+            "lemma": "by",
+            "ipa": "/baɪ/",
+            "pos": "prep.",
+            "common": "由；被",
+            "context": "在……之前；由，具体见本句搭配",
+            "phrase": {
+              "text": "Recorded by",
+              "meaning": "记录人"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-017-w003",
+          "surface": "Li",
+          "start": 13,
+          "end": 15,
+          "detail": {
+            "lemma": "Li",
+            "ipa": "/liː/",
+            "pos": "专有名词",
+            "common": "李",
+            "context": "李，题目指定署名或记录人Li Ming的姓",
+            "phrase": {
+              "text": "Li Ming",
+              "meaning": "李明"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-017-w004",
+          "surface": "Ming",
+          "start": 16,
+          "end": 20,
+          "detail": {
+            "lemma": "Ming",
+            "ipa": "/mɪŋ/",
+            "pos": "专有名词",
+            "common": "明",
+            "context": "明，Li Ming的名字部分",
+            "phrase": {
+              "text": "Li Ming",
+              "meaning": "李明"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-12-wordblock-018",
+      "text": "Subject: Community Smartphone Lessons",
+      "textSha256": "770e5c58b4072c3919c8547f4b92b5c4bda8e593f6501f2ac22255d28f40b74b",
+      "items": [
+        {
+          "id": "prediction-12-wordblock-018-w001",
+          "surface": "Subject",
+          "start": 0,
+          "end": 7,
+          "detail": {
+            "lemma": "subject",
+            "ipa": "/ˈsʌbdʒɪkt/",
+            "pos": "n.",
+            "common": "主题；科目",
+            "context": "本次会议讨论的主题"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-018-w002",
+          "surface": "Community",
+          "start": 9,
+          "end": 18,
+          "detail": {
+            "lemma": "community",
+            "ipa": "/kəˈmjuːnəti/",
+            "pos": "n.",
+            "common": "社区",
+            "context": "手机助老课程服务的社区"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-018-w003",
+          "surface": "Smartphone",
+          "start": 19,
+          "end": 29,
+          "detail": {
+            "lemma": "smartphone",
+            "ipa": "/ˈsmɑːrtfoʊn/",
+            "pos": "n.",
+            "common": "智能手机",
+            "context": "课程要教授使用的智能手机",
+            "phrase": {
+              "text": "Smartphone Lessons",
+              "meaning": "智能手机课程"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-018-w004",
+          "surface": "Lessons",
+          "start": 30,
+          "end": 37,
+          "detail": {
+            "lemma": "lesson",
+            "ipa": "/ˈlesənz/",
+            "pos": "n. 复数",
+            "common": "课程；教训",
+            "context": "面向老年居民的智能手机课程",
+            "phrase": {
+              "text": "Smartphone Lessons",
+              "meaning": "智能手机课程"
+            },
+            "form": "原形：lesson"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-12-wordblock-019",
+      "text": "Date: June 3rd, 2027",
+      "textSha256": "ac25336d85fd93a1106951497aa9fe415b5b7683378e5c5a7f51f84df8539b6b",
+      "items": [
+        {
+          "id": "prediction-12-wordblock-019-w001",
+          "surface": "Date",
+          "start": 0,
+          "end": 4,
+          "detail": {
+            "lemma": "date",
+            "ipa": "/deɪt/",
+            "pos": "n.",
+            "common": "日期",
+            "context": "会议召开的日期"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-019-w002",
+          "surface": "June",
+          "start": 6,
+          "end": 10,
+          "detail": {
+            "lemma": "June",
+            "ipa": "/dʒuːn/",
+            "pos": "n.",
+            "common": "六月",
+            "context": "会议或课程安排中的月份"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-12-wordblock-020",
+      "text": "Location: Room 201",
+      "textSha256": "ae30008c78ba2f1ebbf31c830cdfc01f323501c65419d85196912449ff7f7d0e",
+      "items": [
+        {
+          "id": "prediction-12-wordblock-020-w001",
+          "surface": "Location",
+          "start": 0,
+          "end": 8,
+          "detail": {
+            "lemma": "location",
+            "ipa": "/loʊˈkeɪʃən/",
+            "pos": "n.",
+            "common": "地点；位置",
+            "context": "会议召开的地点"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-020-w002",
+          "surface": "Room",
+          "start": 10,
+          "end": 14,
+          "detail": {
+            "lemma": "room",
+            "ipa": "/ruːm/",
+            "pos": "n.",
+            "common": "房间；室",
+            "context": "会议召开的201室"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-12-wordblock-021",
+      "text": "Present: Li Ming, Wang Lei and Zhang Hua",
+      "textSha256": "7f7a3ee5c2a0da0234cd3786731fa200b3f88971aacaabe7c65ced8ce8bbdb2c",
+      "items": [
+        {
+          "id": "prediction-12-wordblock-021-w001",
+          "surface": "Present",
+          "start": 0,
+          "end": 7,
+          "detail": {
+            "lemma": "present",
+            "ipa": "/ˈprezənt/",
+            "pos": "adj.",
+            "common": "在场的；出席的",
+            "context": "纪要中列出本次会议的参会人员"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-021-w002",
+          "surface": "Li",
+          "start": 9,
+          "end": 11,
+          "detail": {
+            "lemma": "Li",
+            "ipa": "/liː/",
+            "pos": "专有名词",
+            "common": "李",
+            "context": "李，题目指定署名或记录人Li Ming的姓",
+            "phrase": {
+              "text": "Li Ming",
+              "meaning": "李明"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-021-w003",
+          "surface": "Ming",
+          "start": 12,
+          "end": 16,
+          "detail": {
+            "lemma": "Ming",
+            "ipa": "/mɪŋ/",
+            "pos": "专有名词",
+            "common": "明",
+            "context": "明，Li Ming的名字部分",
+            "phrase": {
+              "text": "Li Ming",
+              "meaning": "李明"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-021-w004",
+          "surface": "Wang",
+          "start": 18,
+          "end": 22,
+          "detail": {
+            "lemma": "Wang",
+            "ipa": "/wɑːŋ/",
+            "pos": "专有名词",
+            "common": "王",
+            "context": "参会人Wang Lei的姓",
+            "phrase": {
+              "text": "Wang Lei",
+              "meaning": "王磊"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-021-w005",
+          "surface": "Lei",
+          "start": 23,
+          "end": 26,
+          "detail": {
+            "lemma": "Lei",
+            "ipa": "/leɪ/",
+            "pos": "专有名词",
+            "common": "磊",
+            "context": "参会人Wang Lei的名字部分",
+            "phrase": {
+              "text": "Wang Lei",
+              "meaning": "王磊"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-021-w006",
+          "surface": "and",
+          "start": 27,
+          "end": 30,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-021-w007",
+          "surface": "Zhang",
+          "start": 31,
+          "end": 36,
+          "detail": {
+            "lemma": "Zhang",
+            "ipa": "/dʒɑːŋ/",
+            "pos": "专有名词",
+            "common": "张",
+            "context": "参会人Zhang Hua的姓",
+            "phrase": {
+              "text": "Zhang Hua",
+              "meaning": "张华"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-021-w008",
+          "surface": "Hua",
+          "start": 37,
+          "end": 40,
+          "detail": {
+            "lemma": "Hua",
+            "ipa": "/hwɑː/",
+            "pos": "专有名词",
+            "common": "华",
+            "context": "参会人Zhang Hua的名字部分",
+            "phrase": {
+              "text": "Zhang Hua",
+              "meaning": "张华"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-12-wordblock-022",
+      "text": "The minutes are as follows:",
+      "textSha256": "dd0c808f4151cbd86dda88ec27136886d0d6ac8bfc100527efdb55514d9590d3",
+      "items": [
+        {
+          "id": "prediction-12-wordblock-022-w001",
+          "surface": "The",
+          "start": 0,
+          "end": 3,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "这；该（定冠词）",
+            "phrase": {
+              "text": "The minutes are as follows",
+              "meaning": "会议纪要如下"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-022-w002",
+          "surface": "minutes",
+          "start": 4,
+          "end": 11,
+          "detail": {
+            "lemma": "minutes",
+            "ipa": "/ˈmɪnɪts/",
+            "pos": "n. 复数",
+            "common": "会议纪要；分钟",
+            "context": "会议纪要，记录本次会议的信息和决定",
+            "phrase": {
+              "text": "The minutes are as follows",
+              "meaning": "会议纪要如下"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-022-w003",
+          "surface": "are",
+          "start": 12,
+          "end": 15,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/ɑːr; ər/",
+            "pos": "v.",
+            "common": "是；be的复数形式",
+            "context": "是；be的复数形式",
+            "phrase": {
+              "text": "The minutes are as follows",
+              "meaning": "会议纪要如下"
+            },
+            "form": "原形：be"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-022-w004",
+          "surface": "as",
+          "start": 16,
+          "end": 18,
+          "detail": {
+            "lemma": "as",
+            "ipa": "/əz; æz/",
+            "pos": "conj.; prep.",
+            "common": "如同；作为；当……时",
+            "context": "与for连用，表示“关于；至于”",
+            "phrase": {
+              "text": "The minutes are as follows",
+              "meaning": "会议纪要如下"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-022-w005",
+          "surface": "follows",
+          "start": 19,
+          "end": 26,
+          "detail": {
+            "lemma": "follow",
+            "ipa": "/ˈfɑːloʊz/",
+            "pos": "v.",
+            "common": "接着；如下",
+            "context": "接着；如下",
+            "phrase": {
+              "text": "The minutes are as follows",
+              "meaning": "会议纪要如下"
+            },
+            "form": "原形：follow"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-12-wordblock-023",
+      "text": "1. Members agreed to offer smartphone lessons on video calls and maps at the community centre from 9 to 11 a.m. on June 12th.",
+      "textSha256": "ce8a231a494435e2d1a3048ed921e071c5a06bcb176fe5ea33d95272c039e47b",
+      "items": [
+        {
+          "id": "prediction-12-wordblock-023-w001",
+          "surface": "Members",
+          "start": 3,
+          "end": 10,
+          "detail": {
+            "lemma": "member",
+            "ipa": "/ˈmembərz/",
+            "pos": "n. 复数",
+            "common": "成员",
+            "context": "参加筹备会议的成员",
+            "form": "原形：member"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-023-w002",
+          "surface": "agreed",
+          "start": 11,
+          "end": 17,
+          "detail": {
+            "lemma": "agree",
+            "ipa": "/əˈɡriːd/",
+            "pos": "v. 过去式",
+            "common": "同意",
+            "context": "与会者同意开展手机课程",
+            "phrase": {
+              "text": "agreed to offer",
+              "meaning": "同意开设"
+            },
+            "form": "原形：agree"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-023-w003",
+          "surface": "to",
+          "start": 18,
+          "end": 20,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "不定式标记或介词，连接动作与其对象",
+            "phrase": {
+              "text": "agreed to offer",
+              "meaning": "同意开设"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-023-w004",
+          "surface": "offer",
+          "start": 21,
+          "end": 26,
+          "detail": {
+            "lemma": "offer",
+            "ipa": "/ˈɔːfər/",
+            "pos": "v.",
+            "common": "提供",
+            "context": "开设课程或提供帮助",
+            "phrase": {
+              "text": "agreed to offer",
+              "meaning": "同意开设"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-023-w005",
+          "surface": "smartphone",
+          "start": 27,
+          "end": 37,
+          "detail": {
+            "lemma": "smartphone",
+            "ipa": "/ˈsmɑːrtfoʊn/",
+            "pos": "n.",
+            "common": "智能手机",
+            "context": "课程要教授使用的智能手机",
+            "phrase": {
+              "text": "smartphone lessons",
+              "meaning": "智能手机课程"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-023-w006",
+          "surface": "lessons",
+          "start": 38,
+          "end": 45,
+          "detail": {
+            "lemma": "lesson",
+            "ipa": "/ˈlesənz/",
+            "pos": "n. 复数",
+            "common": "课程；教训",
+            "context": "面向老年居民的智能手机课程",
+            "phrase": {
+              "text": "smartphone lessons",
+              "meaning": "智能手机课程"
+            },
+            "form": "原形：lesson"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-023-w007",
+          "surface": "on",
+          "start": 46,
+          "end": 48,
+          "detail": {
+            "lemma": "on",
+            "ipa": "/ɑːn/",
+            "pos": "prep.",
+            "common": "在……上；关于；处于",
+            "context": "在……上；关于；处于"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-023-w008",
+          "surface": "video",
+          "start": 49,
+          "end": 54,
+          "detail": {
+            "lemma": "video",
+            "ipa": "/ˈvɪdioʊ/",
+            "pos": "n. 作定语",
+            "common": "视频",
+            "context": "视频通话中的视频",
+            "phrase": {
+              "text": "video calls",
+              "meaning": "视频通话"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-023-w009",
+          "surface": "calls",
+          "start": 55,
+          "end": 60,
+          "detail": {
+            "lemma": "call",
+            "ipa": "/kɔːlz/",
+            "pos": "n. 复数",
+            "common": "通话；呼叫",
+            "context": "视频通话",
+            "phrase": {
+              "text": "video calls",
+              "meaning": "视频通话"
+            },
+            "form": "原形：call"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-023-w010",
+          "surface": "and",
+          "start": 61,
+          "end": 64,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-023-w011",
+          "surface": "maps",
+          "start": 65,
+          "end": 69,
+          "detail": {
+            "lemma": "map",
+            "ipa": "/mæps/",
+            "pos": "n. 复数",
+            "common": "地图",
+            "context": "智能手机中的地图功能",
+            "form": "原形：map"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-023-w012",
+          "surface": "at",
+          "start": 70,
+          "end": 72,
+          "detail": {
+            "lemma": "at",
+            "ipa": "/ət; æt/",
+            "pos": "prep.",
+            "common": "在某时刻或地点",
+            "context": "在某个时间或地点；在good at中表示擅长"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-023-w013",
+          "surface": "the",
+          "start": 73,
+          "end": 76,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "这；该（定冠词）"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-023-w014",
+          "surface": "community",
+          "start": 77,
+          "end": 86,
+          "detail": {
+            "lemma": "community",
+            "ipa": "/kəˈmjuːnəti/",
+            "pos": "n.",
+            "common": "社区",
+            "context": "手机助老课程服务的社区",
+            "phrase": {
+              "text": "community centre",
+              "meaning": "社区中心"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-023-w015",
+          "surface": "centre",
+          "start": 87,
+          "end": 93,
+          "detail": {
+            "lemma": "centre",
+            "ipa": "/ˈsentər/",
+            "pos": "n.",
+            "common": "中心",
+            "context": "学生中心或社区中心",
+            "phrase": {
+              "text": "community centre",
+              "meaning": "社区中心"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-023-w016",
+          "surface": "from",
+          "start": 94,
+          "end": 98,
+          "detail": {
+            "lemma": "from",
+            "ipa": "/frəm; frʌm/",
+            "pos": "prep.",
+            "common": "从；来自",
+            "context": "从；来自，或用于resulted from表示原因"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-023-w017",
+          "surface": "to",
+          "start": 101,
+          "end": 103,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "不定式标记或介词，连接动作与其对象"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-023-w018",
+          "surface": "a.m.",
+          "start": 107,
+          "end": 111,
+          "detail": {
+            "lemma": "a.m.",
+            "ipa": "/ˌeɪ ˈem/",
+            "pos": "缩写",
+            "common": "上午",
+            "context": "上午，标明课程的举行时间"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-023-w019",
+          "surface": "on",
+          "start": 112,
+          "end": 114,
+          "detail": {
+            "lemma": "on",
+            "ipa": "/ɑːn/",
+            "pos": "prep.",
+            "common": "在……上；关于；处于",
+            "context": "在……上；关于；处于"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-023-w020",
+          "surface": "June",
+          "start": 115,
+          "end": 119,
+          "detail": {
+            "lemma": "June",
+            "ipa": "/dʒuːn/",
+            "pos": "n.",
+            "common": "六月",
+            "context": "会议或课程安排中的月份"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-12-wordblock-024",
+      "text": "2. Six volunteers would demonstrate phone functions and offer individual support. They should be patient and able to explain things clearly.",
+      "textSha256": "ee143bda81c1ded1d5367aa9f359553d0b5768e4e01f0455e6f0b8719a751e26",
+      "items": [
+        {
+          "id": "prediction-12-wordblock-024-w001",
+          "surface": "Six",
+          "start": 3,
+          "end": 6,
+          "detail": {
+            "lemma": "six",
+            "ipa": "/sɪks/",
+            "pos": "数词",
+            "common": "六",
+            "context": "计划招募的志愿者人数"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-024-w002",
+          "surface": "volunteers",
+          "start": 7,
+          "end": 17,
+          "detail": {
+            "lemma": "volunteer",
+            "ipa": "/ˌvɑːlənˈtɪrz/",
+            "pos": "n. 复数",
+            "common": "志愿者",
+            "context": "协助培训或开展手机辅导的人",
+            "form": "原形：volunteer"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-024-w003",
+          "surface": "would",
+          "start": 18,
+          "end": 23,
+          "detail": {
+            "lemma": "would",
+            "ipa": "/wʊd/",
+            "pos": "modal v.",
+            "common": "将会；愿意",
+            "context": "将会，在纪要中记录会议确定的后续安排"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-024-w004",
+          "surface": "demonstrate",
+          "start": 24,
+          "end": 35,
+          "detail": {
+            "lemma": "demonstrate",
+            "ipa": "/ˈdemənstreɪt/",
+            "pos": "v.",
+            "common": "演示；表明",
+            "context": "向老年居民演示手机功能"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-024-w005",
+          "surface": "phone",
+          "start": 36,
+          "end": 41,
+          "detail": {
+            "lemma": "phone",
+            "ipa": "/foʊn/",
+            "pos": "n.",
+            "common": "电话；手机",
+            "context": "课程中讲解的智能手机",
+            "phrase": {
+              "text": "phone functions",
+              "meaning": "手机功能"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-024-w006",
+          "surface": "functions",
+          "start": 42,
+          "end": 51,
+          "detail": {
+            "lemma": "function",
+            "ipa": "/ˈfʌŋkʃənz/",
+            "pos": "n. 复数",
+            "common": "功能",
+            "context": "手机的功能",
+            "phrase": {
+              "text": "phone functions",
+              "meaning": "手机功能"
+            },
+            "form": "原形：function"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-024-w007",
+          "surface": "and",
+          "start": 52,
+          "end": 55,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-024-w008",
+          "surface": "offer",
+          "start": 56,
+          "end": 61,
+          "detail": {
+            "lemma": "offer",
+            "ipa": "/ˈɔːfər/",
+            "pos": "v.",
+            "common": "提供",
+            "context": "开设课程或提供帮助"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-024-w009",
+          "surface": "individual",
+          "start": 62,
+          "end": 72,
+          "detail": {
+            "lemma": "individual",
+            "ipa": "/ˌɪndɪˈvɪdʒuəl/",
+            "pos": "adj.",
+            "common": "个别的；个人的",
+            "context": "针对每位居民提供的一对一帮助",
+            "phrase": {
+              "text": "individual support",
+              "meaning": "一对一帮助"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-024-w010",
+          "surface": "support",
+          "start": 73,
+          "end": 80,
+          "detail": {
+            "lemma": "support",
+            "ipa": "/səˈpɔːrt/",
+            "pos": "n.",
+            "common": "支持；帮助",
+            "context": "志愿者提供的支持或一对一帮助",
+            "phrase": {
+              "text": "individual support",
+              "meaning": "一对一帮助"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-024-w011",
+          "surface": "They",
+          "start": 82,
+          "end": 86,
+          "detail": {
+            "lemma": "they",
+            "ipa": "/ðeɪ/",
+            "pos": "pron.",
+            "common": "他们；它们",
+            "context": "指前文所述的课程或志愿者"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-024-w012",
+          "surface": "should",
+          "start": 87,
+          "end": 93,
+          "detail": {
+            "lemma": "should",
+            "ipa": "/ʃəd; ʃʊd/",
+            "pos": "modal v.",
+            "common": "应该；应当",
+            "context": "应该；应当"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-024-w013",
+          "surface": "be",
+          "start": 94,
+          "end": 96,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动或进行时",
+            "context": "是；成为；构成被动或进行时"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-024-w014",
+          "surface": "patient",
+          "start": 97,
+          "end": 104,
+          "detail": {
+            "lemma": "patient",
+            "ipa": "/ˈpeɪʃənt/",
+            "pos": "adj.",
+            "common": "有耐心的",
+            "context": "志愿者应当耐心辅导老年居民"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-024-w015",
+          "surface": "and",
+          "start": 105,
+          "end": 108,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-024-w016",
+          "surface": "able",
+          "start": 109,
+          "end": 113,
+          "detail": {
+            "lemma": "able",
+            "ipa": "/ˈeɪbəl/",
+            "pos": "adj.",
+            "common": "有能力的",
+            "context": "能够清楚地解释事情",
+            "phrase": {
+              "text": "able to explain things clearly",
+              "meaning": "能够清楚地解释事情"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-024-w017",
+          "surface": "to",
+          "start": 114,
+          "end": 116,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "不定式标记或介词，连接动作与其对象",
+            "phrase": {
+              "text": "able to explain things clearly",
+              "meaning": "能够清楚地解释事情"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-024-w018",
+          "surface": "explain",
+          "start": 117,
+          "end": 124,
+          "detail": {
+            "lemma": "explain",
+            "ipa": "/ɪkˈspleɪn/",
+            "pos": "v.",
+            "common": "解释；说明",
+            "context": "解释；说明",
+            "phrase": {
+              "text": "able to explain things clearly",
+              "meaning": "能够清楚地解释事情"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-024-w019",
+          "surface": "things",
+          "start": 125,
+          "end": 131,
+          "detail": {
+            "lemma": "thing",
+            "ipa": "/θɪŋz/",
+            "pos": "n. 复数",
+            "common": "事情；事物",
+            "context": "需要向老年居民解释的手机操作",
+            "phrase": {
+              "text": "able to explain things clearly",
+              "meaning": "能够清楚地解释事情"
+            },
+            "form": "原形：thing"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-024-w020",
+          "surface": "clearly",
+          "start": 132,
+          "end": 139,
+          "detail": {
+            "lemma": "clearly",
+            "ipa": "/ˈklɪrli/",
+            "pos": "adv.",
+            "common": "清楚地；明确地",
+            "context": "清楚地陈述贡献或解释操作",
+            "phrase": {
+              "text": "able to explain things clearly",
+              "meaning": "能够清楚地解释事情"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-12-wordblock-025",
+      "text": "3. Wang Lei would prepare a guide, Zhang Hua would recruit volunteers, and Li Ming would confirm the venue by June 7th.",
+      "textSha256": "e655f832f55fb40125d3fc78626bcddafcbdf6cb74d71a08b882b57b2b9cf401",
+      "items": [
+        {
+          "id": "prediction-12-wordblock-025-w001",
+          "surface": "Wang",
+          "start": 3,
+          "end": 7,
+          "detail": {
+            "lemma": "Wang",
+            "ipa": "/wɑːŋ/",
+            "pos": "专有名词",
+            "common": "王",
+            "context": "参会人Wang Lei的姓",
+            "phrase": {
+              "text": "Wang Lei",
+              "meaning": "王磊"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-025-w002",
+          "surface": "Lei",
+          "start": 8,
+          "end": 11,
+          "detail": {
+            "lemma": "Lei",
+            "ipa": "/leɪ/",
+            "pos": "专有名词",
+            "common": "磊",
+            "context": "参会人Wang Lei的名字部分",
+            "phrase": {
+              "text": "Wang Lei",
+              "meaning": "王磊"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-025-w003",
+          "surface": "would",
+          "start": 12,
+          "end": 17,
+          "detail": {
+            "lemma": "would",
+            "ipa": "/wʊd/",
+            "pos": "modal v.",
+            "common": "将会；愿意",
+            "context": "将会，在纪要中记录会议确定的后续安排"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-025-w004",
+          "surface": "prepare",
+          "start": 18,
+          "end": 25,
+          "detail": {
+            "lemma": "prepare",
+            "ipa": "/prɪˈper/",
+            "pos": "v.",
+            "common": "准备",
+            "context": "准备",
+            "phrase": {
+              "text": "prepare a guide",
+              "meaning": "准备指南"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-025-w005",
+          "surface": "a",
+          "start": 26,
+          "end": 27,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个（不定冠词）",
+            "context": "一；一个（不定冠词）",
+            "phrase": {
+              "text": "prepare a guide",
+              "meaning": "准备指南"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-025-w006",
+          "surface": "guide",
+          "start": 28,
+          "end": 33,
+          "detail": {
+            "lemma": "guide",
+            "ipa": "/ɡaɪd/",
+            "pos": "n.",
+            "common": "指南；导游",
+            "context": "帮助老年居民学习手机操作的指南",
+            "phrase": {
+              "text": "prepare a guide",
+              "meaning": "准备指南"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-025-w007",
+          "surface": "Zhang",
+          "start": 35,
+          "end": 40,
+          "detail": {
+            "lemma": "Zhang",
+            "ipa": "/dʒɑːŋ/",
+            "pos": "专有名词",
+            "common": "张",
+            "context": "参会人Zhang Hua的姓",
+            "phrase": {
+              "text": "Zhang Hua",
+              "meaning": "张华"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-025-w008",
+          "surface": "Hua",
+          "start": 41,
+          "end": 44,
+          "detail": {
+            "lemma": "Hua",
+            "ipa": "/hwɑː/",
+            "pos": "专有名词",
+            "common": "华",
+            "context": "参会人Zhang Hua的名字部分",
+            "phrase": {
+              "text": "Zhang Hua",
+              "meaning": "张华"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-025-w009",
+          "surface": "would",
+          "start": 45,
+          "end": 50,
+          "detail": {
+            "lemma": "would",
+            "ipa": "/wʊd/",
+            "pos": "modal v.",
+            "common": "将会；愿意",
+            "context": "将会，在纪要中记录会议确定的后续安排"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-025-w010",
+          "surface": "recruit",
+          "start": 51,
+          "end": 58,
+          "detail": {
+            "lemma": "recruit",
+            "ipa": "/rɪˈkruːt/",
+            "pos": "v.",
+            "common": "招募",
+            "context": "招募参加服务的志愿者",
+            "phrase": {
+              "text": "recruit volunteers",
+              "meaning": "招募志愿者"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-025-w011",
+          "surface": "volunteers",
+          "start": 59,
+          "end": 69,
+          "detail": {
+            "lemma": "volunteer",
+            "ipa": "/ˌvɑːlənˈtɪrz/",
+            "pos": "n. 复数",
+            "common": "志愿者",
+            "context": "协助培训或开展手机辅导的人",
+            "phrase": {
+              "text": "recruit volunteers",
+              "meaning": "招募志愿者"
+            },
+            "form": "原形：volunteer"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-025-w012",
+          "surface": "and",
+          "start": 71,
+          "end": 74,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-025-w013",
+          "surface": "Li",
+          "start": 75,
+          "end": 77,
+          "detail": {
+            "lemma": "Li",
+            "ipa": "/liː/",
+            "pos": "专有名词",
+            "common": "李",
+            "context": "李，题目指定署名或记录人Li Ming的姓",
+            "phrase": {
+              "text": "Li Ming",
+              "meaning": "李明"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-025-w014",
+          "surface": "Ming",
+          "start": 78,
+          "end": 82,
+          "detail": {
+            "lemma": "Ming",
+            "ipa": "/mɪŋ/",
+            "pos": "专有名词",
+            "common": "明",
+            "context": "明，Li Ming的名字部分",
+            "phrase": {
+              "text": "Li Ming",
+              "meaning": "李明"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-025-w015",
+          "surface": "would",
+          "start": 83,
+          "end": 88,
+          "detail": {
+            "lemma": "would",
+            "ipa": "/wʊd/",
+            "pos": "modal v.",
+            "common": "将会；愿意",
+            "context": "将会，在纪要中记录会议确定的后续安排"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-025-w016",
+          "surface": "confirm",
+          "start": 89,
+          "end": 96,
+          "detail": {
+            "lemma": "confirm",
+            "ipa": "/kənˈfɜːrm/",
+            "pos": "v.",
+            "common": "确认",
+            "context": "确认课程场地",
+            "phrase": {
+              "text": "confirm the venue",
+              "meaning": "确认场地"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-025-w017",
+          "surface": "the",
+          "start": 97,
+          "end": 100,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "这；该（定冠词）",
+            "phrase": {
+              "text": "confirm the venue",
+              "meaning": "确认场地"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-025-w018",
+          "surface": "venue",
+          "start": 101,
+          "end": 106,
+          "detail": {
+            "lemma": "venue",
+            "ipa": "/ˈvenjuː/",
+            "pos": "n.",
+            "common": "活动场地",
+            "context": "开展社区手机课程的场地",
+            "phrase": {
+              "text": "confirm the venue",
+              "meaning": "确认场地"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-025-w019",
+          "surface": "by",
+          "start": 107,
+          "end": 109,
+          "detail": {
+            "lemma": "by",
+            "ipa": "/baɪ/",
+            "pos": "prep.",
+            "common": "由；被",
+            "context": "在……之前；由，具体见本句搭配"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-025-w020",
+          "surface": "June",
+          "start": 110,
+          "end": 114,
+          "detail": {
+            "lemma": "June",
+            "ipa": "/dʒuːn/",
+            "pos": "n.",
+            "common": "六月",
+            "context": "会议或课程安排中的月份"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-12-wordblock-026",
+      "text": "Recorded by: Li Ming",
+      "textSha256": "004c13514e3ada01fa35b350aedd2c7ea0cb930c64fec553c4147c28b1556a75",
+      "items": [
+        {
+          "id": "prediction-12-wordblock-026-w001",
+          "surface": "Recorded",
+          "start": 0,
+          "end": 8,
+          "detail": {
+            "lemma": "record",
+            "ipa": "/rɪˈkɔːrdɪd/",
+            "pos": "v. 过去分词",
+            "common": "记录的",
+            "context": "由李明记录会议纪要",
+            "phrase": {
+              "text": "Recorded by",
+              "meaning": "记录人"
+            },
+            "form": "原形：record"
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-026-w002",
+          "surface": "by",
+          "start": 9,
+          "end": 11,
+          "detail": {
+            "lemma": "by",
+            "ipa": "/baɪ/",
+            "pos": "prep.",
+            "common": "由；被",
+            "context": "在……之前；由，具体见本句搭配",
+            "phrase": {
+              "text": "Recorded by",
+              "meaning": "记录人"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-026-w003",
+          "surface": "Li",
+          "start": 13,
+          "end": 15,
+          "detail": {
+            "lemma": "Li",
+            "ipa": "/liː/",
+            "pos": "专有名词",
+            "common": "李",
+            "context": "李，题目指定署名或记录人Li Ming的姓",
+            "phrase": {
+              "text": "Li Ming",
+              "meaning": "李明"
+            }
+          }
+        },
+        {
+          "id": "prediction-12-wordblock-026-w004",
+          "surface": "Ming",
+          "start": 16,
+          "end": 20,
+          "detail": {
+            "lemma": "Ming",
+            "ipa": "/mɪŋ/",
+            "pos": "专有名词",
+            "common": "明",
+            "context": "明，Li Ming的名字部分",
+            "phrase": {
+              "text": "Li Ming",
+              "meaning": "李明"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

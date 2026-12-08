@@ -1,0 +1,1220 @@
+{
+  "version": "20260911-small-warm1",
+  "route": "/baoge/reading-review/writing-templates/small-essay/minutes/",
+  "sources": [],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "Subject: 主题",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "Subject",
+          "lemma": "subject",
+          "id": "w0-0",
+          "detail": {
+            "ipa": "/ˈsʌbdʒɪkt/",
+            "pos": "n.",
+            "common": "主题；题目；学科；主语",
+            "context": "主题；此处是纪要或备忘录的主题栏，不是语法主语或“主体”。此处用于“Subject”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Date: May 1st, 2026",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "Date",
+          "lemma": "date",
+          "id": "w1-0",
+          "detail": {
+            "ipa": "/deɪt/",
+            "pos": "n.",
+            "common": "日期；约会",
+            "context": "日期；在格式中填写会议或发文日期。此处用于“Date: May 1st”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Location: 地点",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "Location",
+          "lemma": "location",
+          "id": "w2-0",
+          "detail": {
+            "ipa": "/loʊˈkeɪʃən/",
+            "pos": "n.",
+            "common": "地点；位置",
+            "context": "地点；此处填写会议举行的地点。此处用于“Location”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Present: 出席者（题干有则写）",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "Present",
+          "lemma": "present",
+          "id": "w3-0",
+          "detail": {
+            "ipa": "/ˈprezənt/",
+            "pos": "adj.",
+            "common": "出席的；在场的；目前的",
+            "context": "出席的、在场的；作为纪要字段，提示在后面填写出席者姓名。此处用于“Present”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "The minutes are as follows:",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 11,
+          "surface": "minutes",
+          "lemma": "minutes",
+          "id": "w4-4",
+          "detail": {
+            "ipa": "/ˈmɪnɪts/",
+            "pos": "n.",
+            "common": "会议纪要；会议记录；分钟（复数）",
+            "context": "会议纪要、会议记录；这里不是表示时长的“几分钟”。此处用于“The minutes are as”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 19,
+          "end": 26,
+          "surface": "follows",
+          "lemma": "follow",
+          "id": "w4-19",
+          "detail": {
+            "ipa": "/ˈfɑːloʊz/",
+            "pos": "v.",
+            "common": "跟随；接着出现；遵循",
+            "context": "如下；as follows 用于引出具体理由、计划或纪要内容。本处 as follows 表示“如下，用来引出后续内容”。",
+            "form": "follow 的 第三人称单数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Directions:",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "Directions",
+          "lemma": "direction",
+          "id": "w5-0",
+          "detail": {
+            "ipa": "/dəˈrekʃənz/",
+            "pos": "n.",
+            "common": "方向；指示；说明",
+            "context": "写作要求；引出题目规定的任务与限制。此处用于“Directions”这一表达。",
+            "form": "direction 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Suppose your class has held a meeting to discuss a charity sale for children in need. Write the minutes of the meeting to record",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "Suppose",
+          "lemma": "suppose",
+          "id": "w6-0",
+          "detail": {
+            "ipa": "/səˈpoʊz/",
+            "pos": "v.",
+            "common": "假设；认为；推想",
+            "context": "假设；引出需要根据其写作的情境。此处用于“Suppose your class”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 13,
+          "end": 18,
+          "surface": "class",
+          "lemma": "class",
+          "id": "w6-13",
+          "detail": {
+            "ipa": "/klæs/",
+            "pos": "n.",
+            "common": "班级；课程；类别",
+            "context": "班级。此处用于“your class has held”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 23,
+          "end": 27,
+          "surface": "held",
+          "lemma": "hold",
+          "id": "w6-23",
+          "detail": {
+            "ipa": "/held/",
+            "pos": "v.",
+            "common": "举行；举办；拿着",
+            "context": "举行。此处用于“has held a meeting”这一表达。",
+            "form": "hold 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 30,
+          "end": 37,
+          "surface": "meeting",
+          "lemma": "meeting",
+          "id": "w6-30",
+          "detail": {
+            "ipa": "/ˈmiːtɪŋ/",
+            "pos": "n.",
+            "common": "会议；会面",
+            "context": "会议；此处指需要记录的班级会议，或会议举行的房间。此处用于“a meeting to discuss”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 41,
+          "end": 48,
+          "surface": "discuss",
+          "lemma": "discuss",
+          "id": "w6-41",
+          "detail": {
+            "ipa": "/dɪˈskʌs/",
+            "pos": "v.",
+            "common": "讨论；商议",
+            "context": "讨论。此处用于“to discuss a charity”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 51,
+          "end": 58,
+          "surface": "charity",
+          "lemma": "charity",
+          "id": "w6-51",
+          "detail": {
+            "ipa": "/ˈtʃærəti/",
+            "pos": "n.",
+            "common": "慈善；慈善机构；救济",
+            "context": "慈善；义卖、捐赠或拍卖旨在帮助有困难的儿童。本处 a charity sale 表示“一场慈善义卖”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 59,
+          "end": 63,
+          "surface": "sale",
+          "lemma": "sale",
+          "id": "w6-59",
+          "detail": {
+            "ipa": "/seɪl/",
+            "pos": "n.",
+            "common": "销售；义卖；减价出售",
+            "context": "销售。本处 a charity sale 表示“一场慈善义卖”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 68,
+          "end": 76,
+          "surface": "children",
+          "lemma": "child",
+          "id": "w6-68",
+          "detail": {
+            "ipa": "/ˈtʃɪldrən/",
+            "pos": "n.",
+            "common": "孩子；儿童；子女",
+            "context": "孩子。本处 children in need 表示“有困难、需要帮助的儿童”。",
+            "form": "child 的复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 80,
+          "end": 84,
+          "surface": "need",
+          "lemma": "need",
+          "id": "w6-80",
+          "detail": {
+            "ipa": "/niːd/",
+            "pos": "n.",
+            "common": "需要；需求；必要",
+            "context": "需要。本处 children in need 表示“有困难、需要帮助的儿童”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 86,
+          "end": 91,
+          "surface": "Write",
+          "lemma": "write",
+          "id": "w6-86",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。本处 Write the minutes 表示“记录会议纪要”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 96,
+          "end": 103,
+          "surface": "minutes",
+          "lemma": "minutes",
+          "id": "w6-96",
+          "detail": {
+            "ipa": "/ˈmɪnɪts/",
+            "pos": "n.",
+            "common": "会议纪要；会议记录；分钟（复数）",
+            "context": "会议纪要、会议记录；这里不是表示时长的“几分钟”。本处 the minutes of the meeting 表示“这次会议的纪要”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 111,
+          "end": 118,
+          "surface": "meeting",
+          "lemma": "meeting",
+          "id": "w6-111",
+          "detail": {
+            "ipa": "/ˈmiːtɪŋ/",
+            "pos": "n.",
+            "common": "会议；会面",
+            "context": "会议；此处指需要记录的班级会议，或会议举行的房间。本处 the minutes of the meeting 表示“这次会议的纪要”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 122,
+          "end": 128,
+          "surface": "record",
+          "lemma": "record",
+          "id": "w6-122",
+          "detail": {
+            "ipa": "/rɪˈkɔːrd/",
+            "pos": "v.",
+            "common": "记录；记载；录制",
+            "context": "记录；把调查状况或会议内容记下来。此处用于“to record”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "the main arrangements, and",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 8,
+          "surface": "main",
+          "lemma": "main",
+          "id": "w7-4",
+          "detail": {
+            "ipa": "/meɪn/",
+            "pos": "adj.",
+            "common": "主要的；最重要的",
+            "context": "主要的。本处 the main arrangements 表示“主要安排”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 9,
+          "end": 21,
+          "surface": "arrangements",
+          "lemma": "arrangement",
+          "id": "w7-9",
+          "detail": {
+            "ipa": "/əˈreɪndʒmənts/",
+            "pos": "n.",
+            "common": "安排；筹备；布置",
+            "context": "安排。本处 the main arrangements 表示“主要安排”。",
+            "form": "arrangement 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "the duties and requirements for volunteers.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 10,
+          "surface": "duties",
+          "lemma": "duty",
+          "id": "w8-4",
+          "detail": {
+            "ipa": "/ˈduːtiz/",
+            "pos": "n.",
+            "common": "职责；义务；任务",
+            "context": "职责；用于招募时说明参与者需要完成的任务。本处 the duties and requirements for volunteers 表示“志愿者的职责和条件”。",
+            "form": "duty 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 15,
+          "end": 27,
+          "surface": "requirements",
+          "lemma": "requirement",
+          "id": "w8-15",
+          "detail": {
+            "ipa": "/rɪˈkwaɪərmənts/",
+            "pos": "n.",
+            "common": "要求；条件；必需之物",
+            "context": "要求、条件；此处是任务或岗位对参与者的要求。本处 the duties and requirements for volunteers 表示“志愿者的职责和条件”。",
+            "form": "requirement 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 32,
+          "end": 42,
+          "surface": "volunteers",
+          "lemma": "volunteer",
+          "id": "w8-32",
+          "detail": {
+            "ipa": "/ˌvɑːlənˈtɪrz/",
+            "pos": "n.",
+            "common": "志愿者；自愿参加者",
+            "context": "志愿者。本处 the duties and requirements for volunteers 表示“志愿者的职责和条件”。",
+            "form": "volunteer 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "You should write about 100 words.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 11,
+          "end": 16,
+          "surface": "write",
+          "lemma": "write",
+          "id": "w9-11",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。此处用于“should write about 100 words”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 27,
+          "end": 32,
+          "surface": "words",
+          "lemma": "word",
+          "id": "w9-27",
+          "detail": {
+            "ipa": "/wɜːrdz/",
+            "pos": "n.",
+            "common": "单词；词；话语",
+            "context": "单词；这里用于计算题目要求的写作长度。本处 about 100 words 表示“大约一百词，规定写作长度”。",
+            "form": "word 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "Subject: A Charity Sale",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "Subject",
+          "lemma": "subject",
+          "id": "w10-0",
+          "detail": {
+            "ipa": "/ˈsʌbdʒɪkt/",
+            "pos": "n.",
+            "common": "主题；题目；学科；主语",
+            "context": "主题；此处是纪要或备忘录的主题栏，不是语法主语或“主体”。此处用于“Subject: A Charity”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 11,
+          "end": 18,
+          "surface": "Charity",
+          "lemma": "charity",
+          "id": "w10-11",
+          "detail": {
+            "ipa": "/ˈtʃærəti/",
+            "pos": "n.",
+            "common": "慈善；慈善机构；救济",
+            "context": "慈善；义卖、捐赠或拍卖旨在帮助有困难的儿童。本处 A Charity Sale 表示“一场慈善义卖”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 19,
+          "end": 23,
+          "surface": "Sale",
+          "lemma": "sale",
+          "id": "w10-19",
+          "detail": {
+            "ipa": "/seɪl/",
+            "pos": "n.",
+            "common": "销售；义卖；减价出售",
+            "context": "销售。本处 A Charity Sale 表示“一场慈善义卖”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "Date: May 1st, 2026",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "Date",
+          "lemma": "date",
+          "id": "w11-0",
+          "detail": {
+            "ipa": "/deɪt/",
+            "pos": "n.",
+            "common": "日期；约会",
+            "context": "日期；在格式中填写会议或发文日期。此处用于“Date: May 1st”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "Location: No. 3 Meeting Hall",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "Location",
+          "lemma": "location",
+          "id": "w12-0",
+          "detail": {
+            "ipa": "/loʊˈkeɪʃən/",
+            "pos": "n.",
+            "common": "地点；位置",
+            "context": "地点；此处填写会议举行的地点。此处用于“Location: No. 3 Meeting”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 16,
+          "end": 23,
+          "surface": "Meeting",
+          "lemma": "meeting",
+          "id": "w12-16",
+          "detail": {
+            "ipa": "/ˈmiːtɪŋ/",
+            "pos": "n.",
+            "common": "会议；会面",
+            "context": "会议；此处指需要记录的班级会议，或会议举行的房间。此处用于“Meeting Hall”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 24,
+          "end": 28,
+          "surface": "Hall",
+          "lemma": "hall",
+          "id": "w12-24",
+          "detail": {
+            "ipa": "/hɔːl/",
+            "pos": "n.",
+            "common": "大厅；礼堂",
+            "context": "大厅。此处用于“Meeting Hall”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "Present: Class Committee Members",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "Present",
+          "lemma": "present",
+          "id": "w13-0",
+          "detail": {
+            "ipa": "/ˈprezənt/",
+            "pos": "adj.",
+            "common": "出席的；在场的；目前的",
+            "context": "出席的、在场的；作为纪要字段，提示在后面填写出席者姓名。此处用于“Present: Class Committee”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 9,
+          "end": 14,
+          "surface": "Class",
+          "lemma": "class",
+          "id": "w13-9",
+          "detail": {
+            "ipa": "/klæs/",
+            "pos": "n.",
+            "common": "班级；课程；类别",
+            "context": "班级。本处 Class Committee Members 表示“班委会成员”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 15,
+          "end": 24,
+          "surface": "Committee",
+          "lemma": "committee",
+          "id": "w13-15",
+          "detail": {
+            "ipa": "/kəˈmɪti/",
+            "pos": "n.",
+            "common": "委员会",
+            "context": "委员会。本处 Class Committee Members 表示“班委会成员”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 25,
+          "end": 32,
+          "surface": "Members",
+          "lemma": "member",
+          "id": "w13-25",
+          "detail": {
+            "ipa": "/ˈmembərz/",
+            "pos": "n.",
+            "common": "成员；会员",
+            "context": "成员。本处 Class Committee Members 表示“班委会成员”。",
+            "form": "member 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "The minutes are as follows:",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 11,
+          "surface": "minutes",
+          "lemma": "minutes",
+          "id": "w14-4",
+          "detail": {
+            "ipa": "/ˈmɪnɪts/",
+            "pos": "n.",
+            "common": "会议纪要；会议记录；分钟（复数）",
+            "context": "会议纪要、会议记录；这里不是表示时长的“几分钟”。此处用于“The minutes are as”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 19,
+          "end": 26,
+          "surface": "follows",
+          "lemma": "follow",
+          "id": "w14-19",
+          "detail": {
+            "ipa": "/ˈfɑːloʊz/",
+            "pos": "v.",
+            "common": "跟随；接着出现；遵循",
+            "context": "如下；as follows 用于引出具体理由、计划或纪要内容。本处 as follows 表示“如下，用来引出后续内容”。",
+            "form": "follow 的 第三人称单数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "As for the charity sale, it mainly includes a short presentation, a donation activity and a charity auction.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 11,
+          "end": 18,
+          "surface": "charity",
+          "lemma": "charity",
+          "id": "w15-11",
+          "detail": {
+            "ipa": "/ˈtʃærəti/",
+            "pos": "n.",
+            "common": "慈善；慈善机构；救济",
+            "context": "慈善；义卖、捐赠或拍卖旨在帮助有困难的儿童。此处用于“the charity sale, it”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 19,
+          "end": 23,
+          "surface": "sale",
+          "lemma": "sale",
+          "id": "w15-19",
+          "detail": {
+            "ipa": "/seɪl/",
+            "pos": "n.",
+            "common": "销售；义卖；减价出售",
+            "context": "销售。此处用于“charity sale, it mainly”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 28,
+          "end": 34,
+          "surface": "mainly",
+          "lemma": "mainly",
+          "id": "w15-28",
+          "detail": {
+            "ipa": "/ˈmeɪnli/",
+            "pos": "adv.",
+            "common": "主要地；大部分地",
+            "context": "主要地。此处用于“it mainly includes a”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 35,
+          "end": 43,
+          "surface": "includes",
+          "lemma": "include",
+          "id": "w15-35",
+          "detail": {
+            "ipa": "/ɪnˈkluːdz/",
+            "pos": "v.",
+            "common": "包括；包含",
+            "context": "包括；列举活动安排、故事内容或主要职责。此处用于“mainly includes a short”这一表达。",
+            "form": "include 的 第三人称单数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 46,
+          "end": 51,
+          "surface": "short",
+          "lemma": "short",
+          "id": "w15-46",
+          "detail": {
+            "ipa": "/ʃɔːrt/",
+            "pos": "adj.",
+            "common": "短的；简短的",
+            "context": "短的。本处 a short presentation 表示“简短介绍或展示”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 52,
+          "end": 64,
+          "surface": "presentation",
+          "lemma": "presentation",
+          "id": "w15-52",
+          "detail": {
+            "ipa": "/ˌprezənˈteɪʃən/",
+            "pos": "n.",
+            "common": "介绍；展示；演示报告",
+            "context": "介绍。本处 a short presentation 表示“简短介绍或展示”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 68,
+          "end": 76,
+          "surface": "donation",
+          "lemma": "donation",
+          "id": "w15-68",
+          "detail": {
+            "ipa": "/doʊˈneɪʃən/",
+            "pos": "n.",
+            "common": "捐赠；捐款；捐赠物",
+            "context": "捐赠。本处 a donation activity 表示“一项捐赠活动”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 77,
+          "end": 85,
+          "surface": "activity",
+          "lemma": "activity",
+          "id": "w15-77",
+          "detail": {
+            "ipa": "/ækˈtɪvəti/",
+            "pos": "n.",
+            "common": "活动；行动；活跃状态",
+            "context": "活动。本处 a donation activity 表示“一项捐赠活动”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 92,
+          "end": 99,
+          "surface": "charity",
+          "lemma": "charity",
+          "id": "w15-92",
+          "detail": {
+            "ipa": "/ˈtʃærəti/",
+            "pos": "n.",
+            "common": "慈善；慈善机构；救济",
+            "context": "慈善；义卖、捐赠或拍卖旨在帮助有困难的儿童。本处 a charity auction 表示“一场慈善拍卖”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 100,
+          "end": 107,
+          "surface": "auction",
+          "lemma": "auction",
+          "id": "w15-100",
+          "detail": {
+            "ipa": "/ˈɔːkʃən/",
+            "pos": "n.",
+            "common": "拍卖；拍卖会",
+            "context": "拍卖。本处 a charity auction 表示“一场慈善拍卖”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": "It is to be held in the school hall at 3 p.m. on May 10th. It aims to help children in need and develop students' sense of responsibility.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 12,
+          "end": 16,
+          "surface": "held",
+          "lemma": "hold",
+          "id": "w16-12",
+          "detail": {
+            "ipa": "/held/",
+            "pos": "v.",
+            "common": "举行；举办；拿着",
+            "context": "举行。本处 is to be held 表示“将要举行”。",
+            "form": "hold 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 24,
+          "end": 30,
+          "surface": "school",
+          "lemma": "school",
+          "id": "w16-24",
+          "detail": {
+            "ipa": "/skuːl/",
+            "pos": "n.",
+            "common": "学校；学派",
+            "context": "学校。本处 the school hall 表示“学校礼堂”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 31,
+          "end": 35,
+          "surface": "hall",
+          "lemma": "hall",
+          "id": "w16-31",
+          "detail": {
+            "ipa": "/hɔːl/",
+            "pos": "n.",
+            "common": "大厅；礼堂",
+            "context": "大厅。本处 the school hall 表示“学校礼堂”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 62,
+          "end": 66,
+          "surface": "aims",
+          "lemma": "aim",
+          "id": "w16-62",
+          "detail": {
+            "ipa": "/eɪmz/",
+            "pos": "v.",
+            "common": "旨在；力求",
+            "context": "旨在；aim to 引出活动希望达到的目的。此处用于“It aims to help”这一表达。",
+            "form": "aim 的 第三人称单数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 70,
+          "end": 74,
+          "surface": "help",
+          "lemma": "help",
+          "id": "w16-70",
+          "detail": {
+            "ipa": "/help/",
+            "pos": "v.",
+            "common": "帮助",
+            "context": "帮助。此处用于“to help children in”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 75,
+          "end": 83,
+          "surface": "children",
+          "lemma": "child",
+          "id": "w16-75",
+          "detail": {
+            "ipa": "/ˈtʃɪldrən/",
+            "pos": "n.",
+            "common": "孩子；儿童；子女",
+            "context": "孩子。本处 children in need 表示“有困难、需要帮助的儿童”。",
+            "form": "child 的复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 87,
+          "end": 91,
+          "surface": "need",
+          "lemma": "need",
+          "id": "w16-87",
+          "detail": {
+            "ipa": "/niːd/",
+            "pos": "n.",
+            "common": "需要；需求；必要",
+            "context": "需要。本处 children in need 表示“有困难、需要帮助的儿童”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 96,
+          "end": 103,
+          "surface": "develop",
+          "lemma": "develop",
+          "id": "w16-96",
+          "detail": {
+            "ipa": "/dɪˈveləp/",
+            "pos": "v.",
+            "common": "发展；培养；逐渐出现",
+            "context": "培养；使同学们形成责任意识。本处 develop students' sense of responsibility 表示“培养学生的责任感”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 104,
+          "end": 112,
+          "surface": "students",
+          "lemma": "student",
+          "id": "w16-104",
+          "detail": {
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生。本处 develop students' sense of responsibility 表示“培养学生的责任感”。",
+            "form": "student 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 114,
+          "end": 119,
+          "surface": "sense",
+          "lemma": "sense",
+          "id": "w16-114",
+          "detail": {
+            "ipa": "/sens/",
+            "pos": "n.",
+            "common": "意识；感觉；意义",
+            "context": "意识；sense of responsibility 指责任意识。本处 develop students' sense of responsibility 表示“培养学生的责任感”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 123,
+          "end": 137,
+          "surface": "responsibility",
+          "lemma": "responsibility",
+          "id": "w16-123",
+          "detail": {
+            "ipa": "/rɪˌspɑːnsəˈbɪləti/",
+            "pos": "n.",
+            "common": "责任；职责；负责",
+            "context": "责任；根据搭配可表示责任意识或承担过错责任。本处 develop students' sense of responsibility 表示“培养学生的责任感”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": "The main duties include preparing the materials and helping with the activities. Volunteers should be responsible and patient.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 8,
+          "surface": "main",
+          "lemma": "main",
+          "id": "w17-4",
+          "detail": {
+            "ipa": "/meɪn/",
+            "pos": "adj.",
+            "common": "主要的；最重要的",
+            "context": "主要的。本处 The main duties include 表示“主要职责包括”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 9,
+          "end": 15,
+          "surface": "duties",
+          "lemma": "duty",
+          "id": "w17-9",
+          "detail": {
+            "ipa": "/ˈduːtiz/",
+            "pos": "n.",
+            "common": "职责；义务；任务",
+            "context": "职责；用于招募时说明参与者需要完成的任务。本处 The main duties include 表示“主要职责包括”。",
+            "form": "duty 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 16,
+          "end": 23,
+          "surface": "include",
+          "lemma": "include",
+          "id": "w17-16",
+          "detail": {
+            "ipa": "/ɪnˈkluːd/",
+            "pos": "v.",
+            "common": "包括；包含",
+            "context": "包括；列举活动安排、故事内容或主要职责。本处 The main duties include 表示“主要职责包括”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 24,
+          "end": 33,
+          "surface": "preparing",
+          "lemma": "prepare",
+          "id": "w17-24",
+          "detail": {
+            "ipa": "/prɪˈperɪŋ/",
+            "pos": "v.",
+            "common": "准备；筹备",
+            "context": "准备。本处 preparing the materials 表示“准备材料”。",
+            "form": "prepare 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 38,
+          "end": 47,
+          "surface": "materials",
+          "lemma": "material",
+          "id": "w17-38",
+          "detail": {
+            "ipa": "/məˈtɪriəlz/",
+            "pos": "n.",
+            "common": "材料；资料；物料",
+            "context": "资料、材料；这里指活动准备所需的文件、用品或展示材料。本处 preparing the materials 表示“准备材料”。",
+            "form": "material 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 52,
+          "end": 59,
+          "surface": "helping",
+          "lemma": "help",
+          "id": "w17-52",
+          "detail": {
+            "ipa": "/ˈhelpɪŋ/",
+            "pos": "v.",
+            "common": "帮助",
+            "context": "帮助。此处用于“and helping with the”这一表达。",
+            "form": "help 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 69,
+          "end": 79,
+          "surface": "activities",
+          "lemma": "activity",
+          "id": "w17-69",
+          "detail": {
+            "ipa": "/ækˈtɪvətiz/",
+            "pos": "n.",
+            "common": "活动；行动；活跃状态",
+            "context": "活动。此处用于“the activities. Volunteers should”这一表达。",
+            "form": "activity 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 81,
+          "end": 91,
+          "surface": "Volunteers",
+          "lemma": "volunteer",
+          "id": "w17-81",
+          "detail": {
+            "ipa": "/ˌvɑːlənˈtɪrz/",
+            "pos": "n.",
+            "common": "志愿者；自愿参加者",
+            "context": "志愿者。此处用于“Volunteers should be”这一表达。",
+            "form": "volunteer 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 102,
+          "end": 113,
+          "surface": "responsible",
+          "lemma": "responsible",
+          "id": "w17-102",
+          "detail": {
+            "ipa": "/rɪˈspɑːnsəbəl/",
+            "pos": "adj.",
+            "common": "负责的；有责任心的",
+            "context": "有责任心的；招募参与者时要求的品质。本处 responsible and patient 表示“有责任心且有耐心”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 118,
+          "end": 125,
+          "surface": "patient",
+          "lemma": "patient",
+          "id": "w17-118",
+          "detail": {
+            "ipa": "/ˈpeɪʃənt/",
+            "pos": "adj.",
+            "common": "有耐心的；能忍耐的",
+            "context": "有耐心的；这里是品质形容词，不是名词“病人”。本处 responsible and patient 表示“有责任心且有耐心”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    }
+  ]
+}

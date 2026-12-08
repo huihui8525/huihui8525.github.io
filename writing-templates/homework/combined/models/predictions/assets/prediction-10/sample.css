@@ -1,0 +1,20 @@
+.prediction-page .prompt-email{margin:18px 0;padding:16px 20px;border-left:3px solid #d8c6a5;background:#faf5eb}
+.prediction-page .prompt-email p{margin:7px 0}
+.prediction-page .prompt-signoff{text-align:right}
+.prediction-page .material-version h3{font-size:19px;margin-bottom:18px}
+.prediction-page .material-version h4{margin-top:20px}
+.prediction-page .material-list{padding-left:24px;margin:10px 0}
+.prediction-page .material-list li{padding-left:4px;margin:14px 0;color:#796140}
+.prediction-page .support-list{list-style:none;padding:0;margin:10px 0}
+.prediction-page .support-list li{margin:14px 0}
+.prediction-page .material-zh{font-size:14px;color:#756b5c}
+.prediction-page .support-list [lang=en]{color:#26734d}
+.prediction-page .prediction-essay .homework-salutation{text-align:left;text-indent:0;margin-bottom:16px}
+.prediction-page .prediction-essay .homework-model-body p{text-indent:2em}
+.prediction-page .prediction-essay .homework-signoff{margin:0 0 22px}
+.prediction-page .prediction-essay .homework-signoff p{text-align:right;text-align-last:right;text-indent:0;margin:0}
+.prediction-page .homework-translation-content p{white-space:normal}
+@media(max-width:600px){.prediction-page .prompt-email{padding:12px 13px}.prediction-page .material-version h3{font-size:18px}.prediction-page .material-version .bilingual [lang=en]{font-size:17px}}
+.prediction-page h1 .essay-kind{white-space:nowrap}
+
+.genre-notice .notice-title{text-align:center;font-weight:700}.model-header{margin:.3em 0!important;text-indent:0!important}.genre-notice .model-header:not(.notice-title){text-align:right}.genre-minutes .homework-signoff{text-align:left}.genre-minutes .notice-en{text-indent:0!important}

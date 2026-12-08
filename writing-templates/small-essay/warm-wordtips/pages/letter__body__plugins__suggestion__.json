@@ -1,0 +1,1648 @@
+{
+  "version": "20260911-small-warm1",
+  "route": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/suggestion/",
+  "sources": [],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "make some suggestions",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "make",
+          "lemma": "make",
+          "id": "w0-0",
+          "detail": {
+            "ipa": "/meɪk/",
+            "pos": "v.",
+            "common": "制作；使得；作出",
+            "context": "作出、提出；在此搭配中表示作出某种安排或行动。此处用于“make some suggestions”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 10,
+          "end": 21,
+          "surface": "suggestions",
+          "lemma": "suggestion",
+          "id": "w0-10",
+          "detail": {
+            "ipa": "/səˈdʒestʃənz/",
+            "pos": "n.",
+            "common": "建议；提议",
+            "context": "建议。此处用于“some suggestions”这一表达。",
+            "form": "suggestion 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "give advice",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "give",
+          "lemma": "give",
+          "id": "w1-0",
+          "detail": {
+            "ipa": "/ɡɪv/",
+            "pos": "v.",
+            "common": "给；提供；作出",
+            "context": "给出、提供；此处用于提出建议、理由或信息。本处 give advice 表示“提出建议”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 5,
+          "end": 11,
+          "surface": "advice",
+          "lemma": "advice",
+          "id": "w1-5",
+          "detail": {
+            "ipa": "/ədˈvaɪs/",
+            "pos": "n.",
+            "common": "建议；忠告",
+            "context": "建议。本处 give advice 表示“提出建议”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "give some tips",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "give",
+          "lemma": "give",
+          "id": "w2-0",
+          "detail": {
+            "ipa": "/ɡɪv/",
+            "pos": "v.",
+            "common": "给；提供；作出",
+            "context": "给出、提供；此处用于提出建议、理由或信息。本处 give some tips 表示“给出一些实用建议”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "tips",
+          "lemma": "tip",
+          "id": "w2-10",
+          "detail": {
+            "ipa": "/tɪps/",
+            "pos": "n.",
+            "common": "建议；实用提示；小费",
+            "context": "建议。本处 give some tips 表示“给出一些实用建议”。",
+            "form": "tip 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "how to prepare",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 7,
+          "end": 14,
+          "surface": "prepare",
+          "lemma": "prepare",
+          "id": "w3-7",
+          "detail": {
+            "ipa": "/prɪˈper/",
+            "pos": "v.",
+            "common": "准备；筹备",
+            "context": "准备。此处用于“to prepare”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "how to get prepared for X",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 7,
+          "end": 10,
+          "surface": "get",
+          "lemma": "get",
+          "id": "w4-7",
+          "detail": {
+            "ipa": "/ɡet/",
+            "pos": "v.",
+            "common": "获得；变得；到达",
+            "context": "变得；get prepared for 表示为某事做好准备。本处 get prepared for 表示“为……做好准备”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 11,
+          "end": 19,
+          "surface": "prepared",
+          "lemma": "prepare",
+          "id": "w4-11",
+          "detail": {
+            "ipa": "/prɪˈperd/",
+            "pos": "v.",
+            "common": "准备；筹备",
+            "context": "准备。本处 get prepared for 表示“为……做好准备”。",
+            "form": "prepare 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "what should I do",
+      "kind": "phrase",
+      "items": []
+    },
+    {
+      "index": 6,
+      "text": "Can you give me some advice?",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 8,
+          "end": 12,
+          "surface": "give",
+          "lemma": "give",
+          "id": "w6-8",
+          "detail": {
+            "ipa": "/ɡɪv/",
+            "pos": "v.",
+            "common": "给；提供；作出",
+            "context": "给出、提供；此处用于提出建议、理由或信息。此处用于“you give me some”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 21,
+          "end": 27,
+          "surface": "advice",
+          "lemma": "advice",
+          "id": "w6-21",
+          "detail": {
+            "ipa": "/ədˈvaɪs/",
+            "pos": "n.",
+            "common": "建议；忠告",
+            "context": "建议。此处用于“some advice”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "判断：题干要求给建议、给方法、给 tips 或告诉对方“应该怎么做”，使用【建议】。",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 17,
+          "end": 21,
+          "surface": "tips",
+          "lemma": "tip",
+          "id": "w7-17",
+          "detail": {
+            "ipa": "/tɪps/",
+            "pos": "n.",
+            "common": "建议；实用提示；小费",
+            "context": "建议。此处用于“tips”这一表达。",
+            "form": "tip 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "Here are some useful suggestions about X.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 14,
+          "end": 20,
+          "surface": "useful",
+          "lemma": "useful",
+          "id": "w8-14",
+          "detail": {
+            "ipa": "/ˈjuːsfəl/",
+            "pos": "adj.",
+            "common": "有用的；实用的",
+            "context": "有用的。本处 Here are some useful suggestions 表示“下面是一些实用的建议”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 21,
+          "end": 32,
+          "surface": "suggestions",
+          "lemma": "suggestion",
+          "id": "w8-21",
+          "detail": {
+            "ipa": "/səˈdʒestʃənz/",
+            "pos": "n.",
+            "common": "建议；提议",
+            "context": "建议。本处 Here are some useful suggestions 表示“下面是一些实用的建议”。",
+            "form": "suggestion 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "First and foremost, it is necessary for you to 动词 + 名词1.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 10,
+          "end": 18,
+          "surface": "foremost",
+          "lemma": "foremost",
+          "id": "w9-10",
+          "detail": {
+            "ipa": "/ˈfɔːrmoʊst/",
+            "pos": "adv.",
+            "common": "首先；最重要地",
+            "context": "最重要地；first and foremost 用于引出第一个重点。本处 First and foremost 表示“首先，最重要的是”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 26,
+          "end": 35,
+          "surface": "necessary",
+          "lemma": "necessary",
+          "id": "w9-26",
+          "detail": {
+            "ipa": "/ˈnesəseri/",
+            "pos": "adj.",
+            "common": "必要的；必需的",
+            "context": "必要的。本处 it is necessary 表示“有必要”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "In addition, you are supposed to 动词 + 名词2.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 11,
+          "surface": "addition",
+          "lemma": "addition",
+          "id": "w10-3",
+          "detail": {
+            "ipa": "/əˈdɪʃən/",
+            "pos": "n.",
+            "common": "增加；添加物",
+            "context": "在 in addition 中表示“此外”，衔接补充信息。本处 In addition 表示“此外，用于补充另一点”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 21,
+          "end": 29,
+          "surface": "supposed",
+          "lemma": "suppose",
+          "id": "w10-21",
+          "detail": {
+            "ipa": "/səˈpoʊzd/",
+            "pos": "adj.",
+            "common": "被要求的；应该的",
+            "context": "应该；be supposed to 在此表示应当完成的任务。本处 are supposed to 表示“应该；按要求应当”。",
+            "form": "be supposed to + 动词原形，表示“应该／应当”"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "Last but not least, 名词3 should be 动词-ed.",
+      "kind": "sentence",
+      "items": []
+    },
+    {
+      "index": 12,
+      "text": "主干句, which would be beneficial to you/students.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 20,
+          "end": 30,
+          "surface": "beneficial",
+          "lemma": "beneficial",
+          "id": "w12-20",
+          "detail": {
+            "ipa": "/ˌbenɪˈfɪʃəl/",
+            "pos": "adj.",
+            "common": "有益的；有利的",
+            "context": "有益的。本处 beneficial to you 表示“对你有益”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 38,
+          "end": 46,
+          "surface": "students",
+          "lemma": "student",
+          "id": "w12-38",
+          "detail": {
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生。此处用于“you/students”这一表达。",
+            "form": "student 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "主干句, which would bring convenience to you/students.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 17,
+          "end": 22,
+          "surface": "bring",
+          "lemma": "bring",
+          "id": "w13-17",
+          "detail": {
+            "ipa": "/brɪŋ/",
+            "pos": "v.",
+            "common": "带来；拿来",
+            "context": "带来。本处 bring convenience to you 表示“给你带来便利”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 23,
+          "end": 34,
+          "surface": "convenience",
+          "lemma": "convenience",
+          "id": "w13-23",
+          "detail": {
+            "ipa": "/kənˈviːniəns/",
+            "pos": "n.",
+            "common": "方便；便利",
+            "context": "方便。本处 bring convenience to you 表示“给你带来便利”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 42,
+          "end": 50,
+          "surface": "students",
+          "lemma": "student",
+          "id": "w13-42",
+          "detail": {
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生。此处用于“you/students”这一表达。",
+            "form": "student 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "主干句 so that you/students can do A, do B and do C.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 16,
+          "end": 24,
+          "surface": "students",
+          "lemma": "student",
+          "id": "w14-16",
+          "detail": {
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生。此处用于“you/students can do”这一表达。",
+            "form": "student 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "主干句 because + 原因.",
+      "kind": "sentence",
+      "items": []
+    },
+    {
+      "index": 16,
+      "text": "A foreign friend of yours has recently graduated from college and intends to find a job in China. Write him/her an email to make some suggestions.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 9,
+          "surface": "foreign",
+          "lemma": "foreign",
+          "id": "w16-2",
+          "detail": {
+            "ipa": "/ˈfɔːrən/",
+            "pos": "adj.",
+            "common": "外国的；外来的",
+            "context": "外国的。此处用于“A foreign friend of”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 10,
+          "end": 16,
+          "surface": "friend",
+          "lemma": "friend",
+          "id": "w16-10",
+          "detail": {
+            "ipa": "/frend/",
+            "pos": "n.",
+            "common": "朋友；友人",
+            "context": "朋友。此处用于“foreign friend of yours”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 30,
+          "end": 38,
+          "surface": "recently",
+          "lemma": "recently",
+          "id": "w16-30",
+          "detail": {
+            "ipa": "/ˈriːsəntli/",
+            "pos": "adv.",
+            "common": "最近；近来",
+            "context": "最近。本处 recently graduated from college 表示“最近大学毕业”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 39,
+          "end": 48,
+          "surface": "graduated",
+          "lemma": "graduate",
+          "id": "w16-39",
+          "detail": {
+            "ipa": "/ˈɡrædʒueɪtɪd/",
+            "pos": "v.",
+            "common": "毕业；获得学位",
+            "context": "毕业；说明题目中的外国朋友刚刚大学毕业。本处 recently graduated from college 表示“最近大学毕业”。",
+            "form": "graduate 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 54,
+          "end": 61,
+          "surface": "college",
+          "lemma": "college",
+          "id": "w16-54",
+          "detail": {
+            "ipa": "/ˈkɑːlɪdʒ/",
+            "pos": "n.",
+            "common": "学院；大学",
+            "context": "学院。本处 recently graduated from college 表示“最近大学毕业”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 66,
+          "end": 73,
+          "surface": "intends",
+          "lemma": "intend",
+          "id": "w16-66",
+          "detail": {
+            "ipa": "/ɪnˈtendz/",
+            "pos": "v.",
+            "common": "打算；计划",
+            "context": "打算。本处 intends to find a job 表示“打算找工作”。",
+            "form": "intend 的 第三人称单数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 77,
+          "end": 81,
+          "surface": "find",
+          "lemma": "find",
+          "id": "w16-77",
+          "detail": {
+            "ipa": "/faɪnd/",
+            "pos": "v.",
+            "common": "找到；发现",
+            "context": "找到；查找所需要的东西。本处 intends to find a job 表示“打算找工作”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 84,
+          "end": 87,
+          "surface": "job",
+          "lemma": "job",
+          "id": "w16-84",
+          "detail": {
+            "ipa": "/dʒɑːb/",
+            "pos": "n.",
+            "common": "工作；职位；任务",
+            "context": "工作。本处 intends to find a job 表示“打算找工作”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 91,
+          "end": 96,
+          "surface": "China",
+          "lemma": "china",
+          "id": "w16-91",
+          "detail": {
+            "ipa": "/ˈtʃaɪnə/",
+            "pos": "n.",
+            "common": "中国；瓷器",
+            "context": "中国。此处用于“in China. Write him”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 98,
+          "end": 103,
+          "surface": "Write",
+          "lemma": "write",
+          "id": "w16-98",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。此处用于“Write him/her”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 115,
+          "end": 120,
+          "surface": "email",
+          "lemma": "email",
+          "id": "w16-115",
+          "detail": {
+            "ipa": "/ˈiːmeɪl/",
+            "pos": "n.",
+            "common": "电子邮件",
+            "context": "电子邮件。此处用于“an email to make”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 124,
+          "end": 128,
+          "surface": "make",
+          "lemma": "make",
+          "id": "w16-124",
+          "detail": {
+            "ipa": "/meɪk/",
+            "pos": "v.",
+            "common": "制作；使得；作出",
+            "context": "作出、提出；在此搭配中表示作出某种安排或行动。此处用于“to make some suggestions”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 134,
+          "end": 145,
+          "surface": "suggestions",
+          "lemma": "suggestion",
+          "id": "w16-134",
+          "detail": {
+            "ipa": "/səˈdʒestʃənz/",
+            "pos": "n.",
+            "common": "建议；提议",
+            "context": "建议。此处用于“some suggestions”这一表达。",
+            "form": "suggestion 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": "下载 apps",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 7,
+          "surface": "apps",
+          "lemma": "app",
+          "id": "w17-3",
+          "detail": {
+            "ipa": "/æps/",
+            "pos": "n.",
+            "common": "应用程序",
+            "context": "应用程序。此处用于“apps”这一表达。",
+            "form": "app 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": "First and foremost, it is necessary for you to learn Chinese well so that you can get more job opportunities and make more Chinese friends.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 10,
+          "end": 18,
+          "surface": "foremost",
+          "lemma": "foremost",
+          "id": "w18-10",
+          "detail": {
+            "ipa": "/ˈfɔːrmoʊst/",
+            "pos": "adv.",
+            "common": "首先；最重要地",
+            "context": "最重要地；first and foremost 用于引出第一个重点。本处 First and foremost 表示“首先，最重要的是”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 26,
+          "end": 35,
+          "surface": "necessary",
+          "lemma": "necessary",
+          "id": "w18-26",
+          "detail": {
+            "ipa": "/ˈnesəseri/",
+            "pos": "adj.",
+            "common": "必要的；必需的",
+            "context": "必要的。本处 it is necessary 表示“有必要”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 47,
+          "end": 52,
+          "surface": "learn",
+          "lemma": "learn",
+          "id": "w18-47",
+          "detail": {
+            "ipa": "/lɜːrn/",
+            "pos": "v.",
+            "common": "学习；学会",
+            "context": "学习。本处 learn Chinese well 表示“学好汉语”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 53,
+          "end": 60,
+          "surface": "Chinese",
+          "lemma": "chinese",
+          "id": "w18-53",
+          "detail": {
+            "ipa": "/tʃaɪˈniːz/",
+            "pos": "n.",
+            "common": "汉语；中文",
+            "context": "汉语；这里指需要学习或使用的语言。本处 learn Chinese well 表示“学好汉语”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 61,
+          "end": 65,
+          "surface": "well",
+          "lemma": "well",
+          "id": "w18-61",
+          "detail": {
+            "ipa": "/wel/",
+            "pos": "adv.",
+            "common": "好；充分地；顺利地",
+            "context": "好。本处 learn Chinese well 表示“学好汉语”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 82,
+          "end": 85,
+          "surface": "get",
+          "lemma": "get",
+          "id": "w18-82",
+          "detail": {
+            "ipa": "/ɡet/",
+            "pos": "v.",
+            "common": "获得；变得；到达",
+            "context": "获得。此处用于“can get more job”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 91,
+          "end": 94,
+          "surface": "job",
+          "lemma": "job",
+          "id": "w18-91",
+          "detail": {
+            "ipa": "/dʒɑːb/",
+            "pos": "n.",
+            "common": "工作；职位；任务",
+            "context": "工作。本处 job opportunities 表示“就业机会”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 95,
+          "end": 108,
+          "surface": "opportunities",
+          "lemma": "opportunity",
+          "id": "w18-95",
+          "detail": {
+            "ipa": "/ˌɑːpərˈtuːnətiz/",
+            "pos": "n.",
+            "common": "机会；时机",
+            "context": "机会。本处 job opportunities 表示“就业机会”。",
+            "form": "opportunity 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 113,
+          "end": 117,
+          "surface": "make",
+          "lemma": "make",
+          "id": "w18-113",
+          "detail": {
+            "ipa": "/meɪk/",
+            "pos": "v.",
+            "common": "制作；使得；作出",
+            "context": "结交；make friends 表示交朋友。本处 make more Chinese friends 表示“结交更多中国朋友”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 123,
+          "end": 130,
+          "surface": "Chinese",
+          "lemma": "chinese",
+          "id": "w18-123",
+          "detail": {
+            "ipa": "/tʃaɪˈniːz/",
+            "pos": "adj.",
+            "common": "中国的；汉语的",
+            "context": "中国的或汉语的；这里限定后面的具体名词。本处 make more Chinese friends 表示“结交更多中国朋友”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 131,
+          "end": 138,
+          "surface": "friends",
+          "lemma": "friend",
+          "id": "w18-131",
+          "detail": {
+            "ipa": "/frendz/",
+            "pos": "n.",
+            "common": "朋友；友人",
+            "context": "朋友。本处 make more Chinese friends 表示“结交更多中国朋友”。",
+            "form": "friend 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "text": "In addition, you are supposed to download some job-hunting applications, which would bring convenience to you.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 11,
+          "surface": "addition",
+          "lemma": "addition",
+          "id": "w19-3",
+          "detail": {
+            "ipa": "/əˈdɪʃən/",
+            "pos": "n.",
+            "common": "增加；添加物",
+            "context": "在 in addition 中表示“此外”，衔接补充信息。本处 In addition 表示“此外，用于补充另一点”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 21,
+          "end": 29,
+          "surface": "supposed",
+          "lemma": "suppose",
+          "id": "w19-21",
+          "detail": {
+            "ipa": "/səˈpoʊzd/",
+            "pos": "adj.",
+            "common": "被要求的；应该的",
+            "context": "应该；be supposed to 在此表示应当完成的任务。本处 are supposed to 表示“应该；按要求应当”。",
+            "form": "be supposed to + 动词原形，表示“应该／应当”"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 33,
+          "end": 41,
+          "surface": "download",
+          "lemma": "download",
+          "id": "w19-33",
+          "detail": {
+            "ipa": "/ˌdaʊnˈloʊd/",
+            "pos": "v.",
+            "common": "下载",
+            "context": "下载。此处用于“to download some job-hunting”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 47,
+          "end": 58,
+          "surface": "job-hunting",
+          "lemma": "job-hunting",
+          "id": "w19-47",
+          "detail": {
+            "ipa": "/ˈdʒɑːbˌhʌntɪŋ/",
+            "pos": "adj./n.",
+            "common": "求职的；求职",
+            "context": "求职的。本处 job-hunting applications 表示“求职类应用程序”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 59,
+          "end": 71,
+          "surface": "applications",
+          "lemma": "application",
+          "id": "w19-59",
+          "detail": {
+            "ipa": "/ˌæplɪˈkeɪʃənz/",
+            "pos": "n.",
+            "common": "应用程序；申请；应用",
+            "context": "应用程序；求职场景中指手机上的求职软件，不是申请书。本处 job-hunting applications 表示“求职类应用程序”。",
+            "form": "application 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 85,
+          "end": 90,
+          "surface": "bring",
+          "lemma": "bring",
+          "id": "w19-85",
+          "detail": {
+            "ipa": "/brɪŋ/",
+            "pos": "v.",
+            "common": "带来；拿来",
+            "context": "带来。本处 bring convenience to you 表示“给你带来便利”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 91,
+          "end": 102,
+          "surface": "convenience",
+          "lemma": "convenience",
+          "id": "w19-91",
+          "detail": {
+            "ipa": "/kənˈviːniəns/",
+            "pos": "n.",
+            "common": "方便；便利",
+            "context": "方便。本处 bring convenience to you 表示“给你带来便利”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "text": "Last but not least, a Chinese resume should be made, which would be beneficial to you.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 22,
+          "end": 29,
+          "surface": "Chinese",
+          "lemma": "chinese",
+          "id": "w20-22",
+          "detail": {
+            "ipa": "/tʃaɪˈniːz/",
+            "pos": "adj.",
+            "common": "中国的；汉语的",
+            "context": "中国的或汉语的；这里限定后面的具体名词。本处 a Chinese resume 表示“一份中文简历”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 30,
+          "end": 36,
+          "surface": "resume",
+          "lemma": "resume",
+          "id": "w20-30",
+          "detail": {
+            "ipa": "/ˈrezəmeɪ/",
+            "pos": "n.",
+            "common": "简历；个人履历",
+            "context": "简历；此处指求职时使用的履历材料，不是动词“重新开始”。本处 a Chinese resume 表示“一份中文简历”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 47,
+          "end": 51,
+          "surface": "made",
+          "lemma": "make",
+          "id": "w20-47",
+          "detail": {
+            "ipa": "/meɪd/",
+            "pos": "v.",
+            "common": "制作；使得；作出",
+            "context": "制作；a resume should be made 表示应制作一份简历。此处用于“be made, which would”这一表达。",
+            "form": "make 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 68,
+          "end": 78,
+          "surface": "beneficial",
+          "lemma": "beneficial",
+          "id": "w20-68",
+          "detail": {
+            "ipa": "/ˌbenɪˈfɪʃəl/",
+            "pos": "adj.",
+            "common": "有益的；有利的",
+            "context": "有益的。本处 beneficial to you 表示“对你有益”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "text": "Write a letter to your university library, making suggestions for improving its service.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "Write",
+          "lemma": "write",
+          "id": "w21-0",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。本处 Write a letter 表示“写一封信”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 8,
+          "end": 14,
+          "surface": "letter",
+          "lemma": "letter",
+          "id": "w21-8",
+          "detail": {
+            "ipa": "/ˈletər/",
+            "pos": "n.",
+            "common": "信；字母",
+            "context": "信。本处 Write a letter 表示“写一封信”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 23,
+          "end": 33,
+          "surface": "university",
+          "lemma": "university",
+          "id": "w21-23",
+          "detail": {
+            "ipa": "/ˌjuːnɪˈvɜːrsəti/",
+            "pos": "n.",
+            "common": "大学",
+            "context": "大学。此处用于“your university library, making”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 34,
+          "end": 41,
+          "surface": "library",
+          "lemma": "library",
+          "id": "w21-34",
+          "detail": {
+            "ipa": "/ˈlaɪbreri/",
+            "pos": "n.",
+            "common": "图书馆",
+            "context": "图书馆。此处用于“university library, making suggestions”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 43,
+          "end": 49,
+          "surface": "making",
+          "lemma": "make",
+          "id": "w21-43",
+          "detail": {
+            "ipa": "/meɪkɪŋ/",
+            "pos": "v.",
+            "common": "制作；使得；作出",
+            "context": "作出、提出；在此搭配中表示作出某种安排或行动。此处用于“library, making suggestions for”这一表达。",
+            "form": "make 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 50,
+          "end": 61,
+          "surface": "suggestions",
+          "lemma": "suggestion",
+          "id": "w21-50",
+          "detail": {
+            "ipa": "/səˈdʒestʃənz/",
+            "pos": "n.",
+            "common": "建议；提议",
+            "context": "建议。此处用于“making suggestions for improving”这一表达。",
+            "form": "suggestion 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 66,
+          "end": 75,
+          "surface": "improving",
+          "lemma": "improve",
+          "id": "w21-66",
+          "detail": {
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "提高；改善",
+            "context": "提高。本处 improving its service 表示“改善其服务”。",
+            "form": "improve 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 80,
+          "end": 87,
+          "surface": "service",
+          "lemma": "service",
+          "id": "w21-80",
+          "detail": {
+            "ipa": "/ˈsɜːrvɪs/",
+            "pos": "n.",
+            "common": "服务",
+            "context": "服务；此处讨论机构或商店向使用者提供的服务。本处 improving its service 表示“改善其服务”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "text": "First and foremost, it is necessary for our library to purchase more books so that students can broaden their horizons, arouse their interest in reading and enrich their campus life.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 10,
+          "end": 18,
+          "surface": "foremost",
+          "lemma": "foremost",
+          "id": "w22-10",
+          "detail": {
+            "ipa": "/ˈfɔːrmoʊst/",
+            "pos": "adv.",
+            "common": "首先；最重要地",
+            "context": "最重要地；first and foremost 用于引出第一个重点。本处 First and foremost 表示“首先，最重要的是”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 26,
+          "end": 35,
+          "surface": "necessary",
+          "lemma": "necessary",
+          "id": "w22-26",
+          "detail": {
+            "ipa": "/ˈnesəseri/",
+            "pos": "adj.",
+            "common": "必要的；必需的",
+            "context": "必要的。本处 it is necessary 表示“有必要”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 44,
+          "end": 51,
+          "surface": "library",
+          "lemma": "library",
+          "id": "w22-44",
+          "detail": {
+            "ipa": "/ˈlaɪbreri/",
+            "pos": "n.",
+            "common": "图书馆",
+            "context": "图书馆。此处用于“our library to purchase”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 55,
+          "end": 63,
+          "surface": "purchase",
+          "lemma": "purchase",
+          "id": "w22-55",
+          "detail": {
+            "ipa": "/ˈpɜːrtʃəs/",
+            "pos": "v.",
+            "common": "购买；采购；购买物",
+            "context": "购买。本处 purchase more books 表示“采购更多书籍”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 69,
+          "end": 74,
+          "surface": "books",
+          "lemma": "book",
+          "id": "w22-69",
+          "detail": {
+            "ipa": "/bʊks/",
+            "pos": "n.",
+            "common": "书；书籍；本子",
+            "context": "书籍；此处是图书馆采购或学生阅读、借阅的书。本处 purchase more books 表示“采购更多书籍”。",
+            "form": "book 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 83,
+          "end": 91,
+          "surface": "students",
+          "lemma": "student",
+          "id": "w22-83",
+          "detail": {
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生。此处用于“that students can broaden”这一表达。",
+            "form": "student 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 96,
+          "end": 103,
+          "surface": "broaden",
+          "lemma": "broaden",
+          "id": "w22-96",
+          "detail": {
+            "ipa": "/ˈbrɔːdən/",
+            "pos": "v.",
+            "common": "拓宽；扩大",
+            "context": "拓宽。本处 broaden their horizons 表示“开阔他们的眼界”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 110,
+          "end": 118,
+          "surface": "horizons",
+          "lemma": "horizon",
+          "id": "w22-110",
+          "detail": {
+            "ipa": "/həˈraɪzənz/",
+            "pos": "n.",
+            "common": "地平线；视野；眼界",
+            "context": "眼界、见识；broaden horizons 是开阔视野，不是拓宽地平线。本处 broaden their horizons 表示“开阔他们的眼界”。",
+            "form": "horizon 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 120,
+          "end": 126,
+          "surface": "arouse",
+          "lemma": "arouse",
+          "id": "w22-120",
+          "detail": {
+            "ipa": "/əˈraʊz/",
+            "pos": "v.",
+            "common": "激起；唤起",
+            "context": "激发；此处通常与 interest 搭配，表示激发兴趣。本处 arouse their interest in reading 表示“激发他们的阅读兴趣”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 133,
+          "end": 141,
+          "surface": "interest",
+          "lemma": "interest",
+          "id": "w22-133",
+          "detail": {
+            "ipa": "/ˈɪntrəst/",
+            "pos": "n.",
+            "common": "兴趣；利益；利息",
+            "context": "兴趣；指对语言、音乐、阅读或文化产生的兴趣，不是金融利息。本处 arouse their interest in reading 表示“激发他们的阅读兴趣”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 145,
+          "end": 152,
+          "surface": "reading",
+          "lemma": "read",
+          "id": "w22-145",
+          "detail": {
+            "ipa": "/riːdɪŋ/",
+            "pos": "v.",
+            "common": "阅读；读",
+            "context": "阅读。本处 arouse their interest in reading 表示“激发他们的阅读兴趣”。",
+            "form": "read 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 157,
+          "end": 163,
+          "surface": "enrich",
+          "lemma": "enrich",
+          "id": "w22-157",
+          "detail": {
+            "ipa": "/ɪnˈrɪtʃ/",
+            "pos": "v.",
+            "common": "丰富；充实",
+            "context": "丰富；使校园生活、个人生活或经历更加充实。本处 enrich their campus life 表示“丰富他们的校园生活”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 170,
+          "end": 176,
+          "surface": "campus",
+          "lemma": "campus",
+          "id": "w22-170",
+          "detail": {
+            "ipa": "/ˈkæmpəs/",
+            "pos": "n.",
+            "common": "校园",
+            "context": "校园。本处 enrich their campus life 表示“丰富他们的校园生活”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 177,
+          "end": 181,
+          "surface": "life",
+          "lemma": "life",
+          "id": "w22-177",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生活；生命",
+            "context": "生活。本处 enrich their campus life 表示“丰富他们的校园生活”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "text": "In addition, our library is supposed to prolong the opening time, which would bring convenience to students.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 11,
+          "surface": "addition",
+          "lemma": "addition",
+          "id": "w23-3",
+          "detail": {
+            "ipa": "/əˈdɪʃən/",
+            "pos": "n.",
+            "common": "增加；添加物",
+            "context": "在 in addition 中表示“此外”，衔接补充信息。本处 In addition 表示“此外，用于补充另一点”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 17,
+          "end": 24,
+          "surface": "library",
+          "lemma": "library",
+          "id": "w23-17",
+          "detail": {
+            "ipa": "/ˈlaɪbreri/",
+            "pos": "n.",
+            "common": "图书馆",
+            "context": "图书馆。此处用于“our library is supposed”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 28,
+          "end": 36,
+          "surface": "supposed",
+          "lemma": "suppose",
+          "id": "w23-28",
+          "detail": {
+            "ipa": "/səˈpoʊzd/",
+            "pos": "adj.",
+            "common": "被要求的；应该的",
+            "context": "应该；be supposed to 在此表示应当完成的任务。本处 is supposed to 表示“应该；按要求应当”。",
+            "form": "be supposed to + 动词原形，表示“应该／应当”"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 40,
+          "end": 47,
+          "surface": "prolong",
+          "lemma": "prolong",
+          "id": "w23-40",
+          "detail": {
+            "ipa": "/prəˈlɔːŋ/",
+            "pos": "v.",
+            "common": "延长；延续",
+            "context": "延长。本处 prolong the opening time 表示“延长开放时间”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 52,
+          "end": 59,
+          "surface": "opening",
+          "lemma": "opening",
+          "id": "w23-52",
+          "detail": {
+            "ipa": "/ˈoʊpənɪŋ/",
+            "pos": "n.",
+            "common": "开放；开始",
+            "context": "开放；opening hours/time 指对外开放的时间。本处 prolong the opening time 表示“延长开放时间”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 60,
+          "end": 64,
+          "surface": "time",
+          "lemma": "time",
+          "id": "w23-60",
+          "detail": {
+            "ipa": "/taɪm/",
+            "pos": "n.",
+            "common": "时间；时刻；次数",
+            "context": "时间。本处 prolong the opening time 表示“延长开放时间”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 78,
+          "end": 83,
+          "surface": "bring",
+          "lemma": "bring",
+          "id": "w23-78",
+          "detail": {
+            "ipa": "/brɪŋ/",
+            "pos": "v.",
+            "common": "带来；拿来",
+            "context": "带来。本处 bring convenience to students 表示“给学生带来便利”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 84,
+          "end": 95,
+          "surface": "convenience",
+          "lemma": "convenience",
+          "id": "w23-84",
+          "detail": {
+            "ipa": "/kənˈviːniəns/",
+            "pos": "n.",
+            "common": "方便；便利",
+            "context": "方便。本处 bring convenience to students 表示“给学生带来便利”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 99,
+          "end": 107,
+          "surface": "students",
+          "lemma": "student",
+          "id": "w23-99",
+          "detail": {
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生。本处 bring convenience to students 表示“给学生带来便利”。",
+            "form": "student 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "text": "Last but not least, the booking system should be improved, which would be beneficial to students.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 24,
+          "end": 31,
+          "surface": "booking",
+          "lemma": "booking",
+          "id": "w24-24",
+          "detail": {
+            "ipa": "/ˈbʊkɪŋ/",
+            "pos": "n.",
+            "common": "预约；预订",
+            "context": "预约；booking system 是供图书借阅使用的预约系统。本处 booking system 表示“预约系统”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 32,
+          "end": 38,
+          "surface": "system",
+          "lemma": "system",
+          "id": "w24-32",
+          "detail": {
+            "ipa": "/ˈsɪstəm/",
+            "pos": "n.",
+            "common": "系统；制度",
+            "context": "系统。本处 booking system 表示“预约系统”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 49,
+          "end": 57,
+          "surface": "improved",
+          "lemma": "improve",
+          "id": "w24-49",
+          "detail": {
+            "ipa": "/ɪmˈpruːvd/",
+            "pos": "v.",
+            "common": "提高；改善",
+            "context": "提高。此处用于“be improved, which would”这一表达。",
+            "form": "improve 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 74,
+          "end": 84,
+          "surface": "beneficial",
+          "lemma": "beneficial",
+          "id": "w24-74",
+          "detail": {
+            "ipa": "/ˌbenɪˈfɪʃəl/",
+            "pos": "adj.",
+            "common": "有益的；有利的",
+            "context": "有益的。本处 beneficial to students 表示“对学生有益”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 88,
+          "end": 96,
+          "surface": "students",
+          "lemma": "student",
+          "id": "w24-88",
+          "detail": {
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生。本处 beneficial to students 表示“对学生有益”。",
+            "form": "student 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    }
+  ]
+}

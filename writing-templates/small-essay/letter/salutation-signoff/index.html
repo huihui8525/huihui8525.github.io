@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN" data-small-warm="20260911-small-warm1">
+  <head><!--bf-offline--><script>window.__BG="../../../../../..";</script><script src="../../../../../../_offline-data.js"></script><script src="../../../../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>人称落款</title>
+    <link rel="stylesheet" href="../../../release-assets/portal.css?v=20260912-small-homework-release1">
+    <link rel="stylesheet" href="../../../style.css?v=20260912-small-homework-release1">
+  <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="../../warm-wordtips/warm.css?v=20260912-small-homework-release1">
+  </head>
+  <body class="writing-page letter-salutation-page">
+    <main>
+      <a class="back" href="../index.html?v=20260912-small-homework-release1">返回书信</a>
+      <section class="hero">
+        <span class="kicker">书信 · 02</span>
+        <h1>人称落款</h1>
+      </section>
+
+      <div class="letter-detail-stack">
+        <section class="letter-detail-card">
+          <div class="letter-detail-head"><span class="letter-card-index">一</span><h2>人称—写给谁</h2></div>
+          <div class="letter-detail-body">
+            <div class="letter-inline-rows">
+              <div class="letter-inline-row"><strong>写给机构</strong><p class="letter-en">Dear Sir or Madam,</p></div>
+              <div class="letter-inline-row"><strong>写给个人</strong><div><p class="letter-en">Dear 人名,</p><p class="letter-cn">有人名直接抄；无人名自己编。人名首字母大写。</p></div></div>
+              <div class="letter-inline-row"><strong>写给集体</strong><p class="letter-en">Dear 集体名,</p></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="letter-detail-card">
+          <div class="letter-detail-head"><span class="letter-card-index">三</span><h2>落款—谁写的</h2></div>
+          <div class="letter-detail-body">
+            <div class="letter-inline-rows">
+              <div class="letter-inline-row"><strong>1. 礼貌语</strong><p class="letter-en">Yours sincerely,</p></div>
+              <div class="letter-inline-row"><strong>2. 写信者</strong><p class="letter-en">Li Ming / Zhang Wei</p></div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  <script src="../../warm-wordtips/select.js?v=20260912-small-homework-release1"></script>
+    <script src="../../warm-wordtips/warm.js?v=20260912-small-homework-release1"></script>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

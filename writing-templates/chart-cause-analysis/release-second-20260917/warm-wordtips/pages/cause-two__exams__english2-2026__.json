@@ -1,0 +1,1360 @@
+{
+  "route": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/exams/english2-2026/",
+  "blocks": [
+    {
+      "index": 0,
+      "text": "At the institutional level, supportive policies and sustained public investment have created favorable conditions for the expansion of X.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "政府政策",
+      "items": [
+        {
+          "id": "b0-w0",
+          "start": 7,
+          "end": 20,
+          "surface": "institutional",
+          "lemma": "institutional",
+          "context": "制度的；这里说明政策与公共投资发挥作用的制度层面。",
+          "sourceId": "cause2-government-1",
+          "ipa": "/ˌɪnstɪˈtjuːʃənl/",
+          "pos": "adj.",
+          "meaning": "制度的；机构的",
+          "memory": "institution 机构；制度 + al 形容词后缀：和 institution 有关 → 制度的；机构的。",
+          "sourceWord": "institutional"
+        },
+        {
+          "id": "b0-w1",
+          "start": 21,
+          "end": 26,
+          "surface": "level",
+          "lemma": "level",
+          "context": "层面；at the institutional level 表示“在制度层面”。",
+          "detail": {
+            "ipa": "/ˈlevəl/",
+            "pos": "n.",
+            "common": "水平；层次；程度",
+            "context": "层面；at the institutional level 表示“在制度层面”。"
+          }
+        },
+        {
+          "id": "b0-w2",
+          "start": 28,
+          "end": 38,
+          "surface": "supportive",
+          "lemma": "supportive",
+          "context": "支持性的；修饰 policies，指有助于相关领域发展的政策。",
+          "detail": {
+            "ipa": "/səˈpɔːrtɪv/",
+            "pos": "adj.",
+            "common": "给予支持的；支持性的",
+            "context": "支持性的；修饰 policies，指有助于相关领域发展的政策。"
+          }
+        },
+        {
+          "id": "b0-w3",
+          "start": 39,
+          "end": 47,
+          "surface": "policies",
+          "lemma": "policy",
+          "context": "政策；这里指政府为相关领域提供的政策支持。",
+          "sourceId": "cause2-government-2",
+          "ipa": "/ˈpɒləsi/",
+          "pos": "n.",
+          "meaning": "政策",
+          "memory": "police 警察 → policy 政策：police 警察执行各种政策和规定 → 政策。",
+          "sourceWord": "policy"
+        },
+        {
+          "id": "b0-w4",
+          "start": 52,
+          "end": 61,
+          "surface": "sustained",
+          "lemma": "sustained",
+          "context": "持续的；强调投入或公众教育并非短期、一次性的。",
+          "sourceId": "cause2-government-3",
+          "ipa": "/səˈsteɪnd/",
+          "pos": "adj.",
+          "meaning": "持续的；持久的",
+          "memory": "sustain 维持；保持 + ed：一直 sustain、一直维持下去 → 持续的；持久的。",
+          "sourceWord": "sustained"
+        },
+        {
+          "id": "b0-w5",
+          "start": 62,
+          "end": 68,
+          "surface": "public",
+          "lemma": "public",
+          "context": "公共的、面向公众的；用于公共投资、公共服务或公众教育。",
+          "detail": {
+            "ipa": "/ˈpʌblɪk/",
+            "pos": "adj.",
+            "common": "公众的；公共的；公开的",
+            "context": "公共的、面向公众的；用于公共投资、公共服务或公众教育。"
+          }
+        },
+        {
+          "id": "b0-w6",
+          "start": 69,
+          "end": 79,
+          "surface": "investment",
+          "lemma": "investment",
+          "context": "投入；这里主要指用于公共领域的资金和资源投入。",
+          "detail": {
+            "ipa": "/ɪnˈvestmənt/",
+            "pos": "n.",
+            "common": "投资；投入；投资额",
+            "context": "投入；这里主要指用于公共领域的资金和资源投入。"
+          }
+        },
+        {
+          "id": "b0-w7",
+          "start": 85,
+          "end": 92,
+          "surface": "created",
+          "lemma": "create",
+          "context": "创造；政策与投入为相关领域的发展创造条件。",
+          "detail": {
+            "ipa": "/kriˈeɪtɪd/",
+            "pos": "v.",
+            "common": "创造；创立；造成；产生",
+            "form": "create 的过去式／过去分词",
+            "context": "创造；政策与投入为相关领域的发展创造条件。"
+          }
+        },
+        {
+          "id": "b0-w8",
+          "start": 93,
+          "end": 102,
+          "surface": "favorable",
+          "lemma": "favorable",
+          "context": "有利的；修饰 conditions，表示有助于相关领域发展的条件。",
+          "sourceId": "cause2-government-4",
+          "ipa": "/ˈfeɪvərəbl/",
+          "pos": "adj.",
+          "meaning": "有利的；赞成的",
+          "memory": "favor 支持；喜爱 + able：大家都 favor、都支持，说明条件是 favorable → 有利的；赞成的。",
+          "sourceWord": "favorable"
+        },
+        {
+          "id": "b0-w9",
+          "start": 103,
+          "end": 113,
+          "surface": "conditions",
+          "lemma": "condition",
+          "context": "条件；这里指促进相关领域发展的外部条件。",
+          "detail": {
+            "ipa": "/kənˈdɪʃənz/",
+            "pos": "n.",
+            "common": "条件；状况；环境",
+            "form": "condition 的复数形式",
+            "context": "条件；这里指促进相关领域发展的外部条件。"
+          }
+        },
+        {
+          "id": "b0-w10",
+          "start": 122,
+          "end": 131,
+          "surface": "expansion",
+          "lemma": "expansion",
+          "context": "扩大、扩展；指设施、服务或项目覆盖范围和规模的扩大。",
+          "sourceId": "cause2-government-5",
+          "ipa": "/ɪkˈspænʃn/",
+          "pos": "n.",
+          "meaning": "扩张；扩大",
+          "memory": "expand 扩大；扩张：expand 是动作，expansion 就是扩大这一过程 → 扩张；扩大。",
+          "sourceWord": "expansion"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "outdoor facilities and activity programs for children",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "政府政策",
+      "items": [
+        {
+          "id": "b1-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "outdoor",
+          "lemma": "outdoor",
+          "context": "户外的。此处“outdoor facilities and activity programs for children”表示“儿童户外设施及活动项目”。",
+          "detail": {
+            "ipa": "/ˈaʊtdɔːr/",
+            "pos": "adj.",
+            "common": "户外的；室外的",
+            "context": "户外的。此处“outdoor facilities and activity programs for children”表示“儿童户外设施及活动项目”。"
+          }
+        },
+        {
+          "id": "b1-w1",
+          "start": 8,
+          "end": 18,
+          "surface": "facilities",
+          "lemma": "facility",
+          "context": "设施。此处“outdoor facilities and activity programs for children”表示“儿童户外设施及活动项目”。",
+          "detail": {
+            "ipa": "/fəˈsɪlətiz/",
+            "pos": "n.",
+            "common": "设施；设备；场所",
+            "form": "facility 的复数形式",
+            "context": "设施。此处“outdoor facilities and activity programs for children”表示“儿童户外设施及活动项目”。"
+          }
+        },
+        {
+          "id": "b1-w2",
+          "start": 23,
+          "end": 31,
+          "surface": "activity",
+          "lemma": "activity",
+          "context": "活动。此处“outdoor facilities and activity programs for children”表示“儿童户外设施及活动项目”。",
+          "detail": {
+            "ipa": "/ækˈtɪvəti/",
+            "pos": "n.",
+            "common": "活动；行动；活跃状态",
+            "context": "活动。此处“outdoor facilities and activity programs for children”表示“儿童户外设施及活动项目”。"
+          }
+        },
+        {
+          "id": "b1-w3",
+          "start": 32,
+          "end": 40,
+          "surface": "programs",
+          "lemma": "program",
+          "context": "项目；这里指组织开展的活动或实践项目。此处“outdoor facilities and activity programs for children”表示“儿童户外设施及活动项目”。",
+          "detail": {
+            "ipa": "/ˈproʊɡræmz/",
+            "pos": "n.",
+            "common": "项目；计划；节目；程序",
+            "form": "program 的复数形式",
+            "context": "项目；这里指组织开展的活动或实践项目。此处“outdoor facilities and activity programs for children”表示“儿童户外设施及活动项目”。"
+          }
+        },
+        {
+          "id": "b1-w4",
+          "start": 45,
+          "end": 53,
+          "surface": "children",
+          "lemma": "child",
+          "context": "孩子。此处“outdoor facilities and activity programs for children”表示“儿童户外设施及活动项目”。",
+          "detail": {
+            "ipa": "/ˈtʃɪldrən/",
+            "pos": "n.",
+            "common": "孩子；儿童；子女",
+            "form": "child 的不规则复数",
+            "context": "孩子。此处“outdoor facilities and activity programs for children”表示“儿童户外设施及活动项目”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "At the institutional level, supportive policies and sustained public investment have created favorable conditions for the expansion of outdoor facilities and activity programs for children.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "政府政策",
+      "items": [
+        {
+          "id": "b2-w0",
+          "start": 7,
+          "end": 20,
+          "surface": "institutional",
+          "lemma": "institutional",
+          "context": "制度的；这里说明政策与公共投资发挥作用的制度层面。",
+          "sourceId": "cause2-government-1",
+          "ipa": "/ˌɪnstɪˈtjuːʃənl/",
+          "pos": "adj.",
+          "meaning": "制度的；机构的",
+          "memory": "institution 机构；制度 + al 形容词后缀：和 institution 有关 → 制度的；机构的。",
+          "sourceWord": "institutional"
+        },
+        {
+          "id": "b2-w1",
+          "start": 21,
+          "end": 26,
+          "surface": "level",
+          "lemma": "level",
+          "context": "层面；at the institutional level 表示“在制度层面”。",
+          "detail": {
+            "ipa": "/ˈlevəl/",
+            "pos": "n.",
+            "common": "水平；层次；程度",
+            "context": "层面；at the institutional level 表示“在制度层面”。"
+          }
+        },
+        {
+          "id": "b2-w2",
+          "start": 28,
+          "end": 38,
+          "surface": "supportive",
+          "lemma": "supportive",
+          "context": "支持性的；修饰 policies，指有助于相关领域发展的政策。",
+          "detail": {
+            "ipa": "/səˈpɔːrtɪv/",
+            "pos": "adj.",
+            "common": "给予支持的；支持性的",
+            "context": "支持性的；修饰 policies，指有助于相关领域发展的政策。"
+          }
+        },
+        {
+          "id": "b2-w3",
+          "start": 39,
+          "end": 47,
+          "surface": "policies",
+          "lemma": "policy",
+          "context": "政策；这里指政府为相关领域提供的政策支持。",
+          "sourceId": "cause2-government-2",
+          "ipa": "/ˈpɒləsi/",
+          "pos": "n.",
+          "meaning": "政策",
+          "memory": "police 警察 → policy 政策：police 警察执行各种政策和规定 → 政策。",
+          "sourceWord": "policy"
+        },
+        {
+          "id": "b2-w4",
+          "start": 52,
+          "end": 61,
+          "surface": "sustained",
+          "lemma": "sustained",
+          "context": "持续的；强调投入或公众教育并非短期、一次性的。",
+          "sourceId": "cause2-government-3",
+          "ipa": "/səˈsteɪnd/",
+          "pos": "adj.",
+          "meaning": "持续的；持久的",
+          "memory": "sustain 维持；保持 + ed：一直 sustain、一直维持下去 → 持续的；持久的。",
+          "sourceWord": "sustained"
+        },
+        {
+          "id": "b2-w5",
+          "start": 62,
+          "end": 68,
+          "surface": "public",
+          "lemma": "public",
+          "context": "公共的、面向公众的；用于公共投资、公共服务或公众教育。",
+          "detail": {
+            "ipa": "/ˈpʌblɪk/",
+            "pos": "adj.",
+            "common": "公众的；公共的；公开的",
+            "context": "公共的、面向公众的；用于公共投资、公共服务或公众教育。"
+          }
+        },
+        {
+          "id": "b2-w6",
+          "start": 69,
+          "end": 79,
+          "surface": "investment",
+          "lemma": "investment",
+          "context": "投入；这里主要指用于公共领域的资金和资源投入。",
+          "detail": {
+            "ipa": "/ɪnˈvestmənt/",
+            "pos": "n.",
+            "common": "投资；投入；投资额",
+            "context": "投入；这里主要指用于公共领域的资金和资源投入。"
+          }
+        },
+        {
+          "id": "b2-w7",
+          "start": 85,
+          "end": 92,
+          "surface": "created",
+          "lemma": "create",
+          "context": "创造；政策与投入为相关领域的发展创造条件。",
+          "detail": {
+            "ipa": "/kriˈeɪtɪd/",
+            "pos": "v.",
+            "common": "创造；创立；造成；产生",
+            "form": "create 的过去式／过去分词",
+            "context": "创造；政策与投入为相关领域的发展创造条件。"
+          }
+        },
+        {
+          "id": "b2-w8",
+          "start": 93,
+          "end": 102,
+          "surface": "favorable",
+          "lemma": "favorable",
+          "context": "有利的；修饰 conditions，表示有助于相关领域发展的条件。",
+          "sourceId": "cause2-government-4",
+          "ipa": "/ˈfeɪvərəbl/",
+          "pos": "adj.",
+          "meaning": "有利的；赞成的",
+          "memory": "favor 支持；喜爱 + able：大家都 favor、都支持，说明条件是 favorable → 有利的；赞成的。",
+          "sourceWord": "favorable"
+        },
+        {
+          "id": "b2-w9",
+          "start": 103,
+          "end": 113,
+          "surface": "conditions",
+          "lemma": "condition",
+          "context": "条件；这里指促进相关领域发展的外部条件。",
+          "detail": {
+            "ipa": "/kənˈdɪʃənz/",
+            "pos": "n.",
+            "common": "条件；状况；环境",
+            "form": "condition 的复数形式",
+            "context": "条件；这里指促进相关领域发展的外部条件。"
+          }
+        },
+        {
+          "id": "b2-w10",
+          "start": 122,
+          "end": 131,
+          "surface": "expansion",
+          "lemma": "expansion",
+          "context": "扩大、扩展；指设施、服务或项目覆盖范围和规模的扩大。",
+          "sourceId": "cause2-government-5",
+          "ipa": "/ɪkˈspænʃn/",
+          "pos": "n.",
+          "meaning": "扩张；扩大",
+          "memory": "expand 扩大；扩张：expand 是动作，expansion 就是扩大这一过程 → 扩张；扩大。",
+          "sourceWord": "expansion"
+        },
+        {
+          "id": "b2-w11",
+          "start": 135,
+          "end": 142,
+          "surface": "outdoor",
+          "lemma": "outdoor",
+          "context": "户外的。此处“outdoor facilities and activity programs for children”表示“儿童户外设施及活动项目”。",
+          "detail": {
+            "ipa": "/ˈaʊtdɔːr/",
+            "pos": "adj.",
+            "common": "户外的；室外的",
+            "context": "户外的。此处“outdoor facilities and activity programs for children”表示“儿童户外设施及活动项目”。"
+          }
+        },
+        {
+          "id": "b2-w12",
+          "start": 143,
+          "end": 153,
+          "surface": "facilities",
+          "lemma": "facility",
+          "context": "设施。此处“outdoor facilities and activity programs for children”表示“儿童户外设施及活动项目”。",
+          "detail": {
+            "ipa": "/fəˈsɪlətiz/",
+            "pos": "n.",
+            "common": "设施；设备；场所",
+            "form": "facility 的复数形式",
+            "context": "设施。此处“outdoor facilities and activity programs for children”表示“儿童户外设施及活动项目”。"
+          }
+        },
+        {
+          "id": "b2-w13",
+          "start": 158,
+          "end": 166,
+          "surface": "activity",
+          "lemma": "activity",
+          "context": "活动。此处“outdoor facilities and activity programs for children”表示“儿童户外设施及活动项目”。",
+          "detail": {
+            "ipa": "/ækˈtɪvəti/",
+            "pos": "n.",
+            "common": "活动；行动；活跃状态",
+            "context": "活动。此处“outdoor facilities and activity programs for children”表示“儿童户外设施及活动项目”。"
+          }
+        },
+        {
+          "id": "b2-w14",
+          "start": 167,
+          "end": 175,
+          "surface": "programs",
+          "lemma": "program",
+          "context": "项目；这里指组织开展的活动或实践项目。此处“outdoor facilities and activity programs for children”表示“儿童户外设施及活动项目”。",
+          "detail": {
+            "ipa": "/ˈproʊɡræmz/",
+            "pos": "n.",
+            "common": "项目；计划；节目；程序",
+            "form": "program 的复数形式",
+            "context": "项目；这里指组织开展的活动或实践项目。此处“outdoor facilities and activity programs for children”表示“儿童户外设施及活动项目”。"
+          }
+        },
+        {
+          "id": "b2-w15",
+          "start": 180,
+          "end": 188,
+          "surface": "children",
+          "lemma": "child",
+          "context": "孩子。此处“outdoor facilities and activity programs for children”表示“儿童户外设施及活动项目”。",
+          "detail": {
+            "ipa": "/ˈtʃɪldrən/",
+            "pos": "n.",
+            "common": "孩子；儿童；子女",
+            "form": "child 的不规则复数",
+            "context": "孩子。此处“outdoor facilities and activity programs for children”表示“儿童户外设施及活动项目”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "At the institutional level, supportive policies and sustained public investment have created favorable conditions for the development of outdoor activities for children.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "政府政策",
+      "items": [
+        {
+          "id": "b3-w0",
+          "start": 7,
+          "end": 20,
+          "surface": "institutional",
+          "lemma": "institutional",
+          "context": "制度的；这里说明政策与公共投资发挥作用的制度层面。",
+          "sourceId": "cause2-government-1",
+          "ipa": "/ˌɪnstɪˈtjuːʃənl/",
+          "pos": "adj.",
+          "meaning": "制度的；机构的",
+          "memory": "institution 机构；制度 + al 形容词后缀：和 institution 有关 → 制度的；机构的。",
+          "sourceWord": "institutional"
+        },
+        {
+          "id": "b3-w1",
+          "start": 21,
+          "end": 26,
+          "surface": "level",
+          "lemma": "level",
+          "context": "层面；at the institutional level 表示“在制度层面”。",
+          "detail": {
+            "ipa": "/ˈlevəl/",
+            "pos": "n.",
+            "common": "水平；层次；程度",
+            "context": "层面；at the institutional level 表示“在制度层面”。"
+          }
+        },
+        {
+          "id": "b3-w2",
+          "start": 28,
+          "end": 38,
+          "surface": "supportive",
+          "lemma": "supportive",
+          "context": "支持性的；修饰 policies，指有助于相关领域发展的政策。",
+          "detail": {
+            "ipa": "/səˈpɔːrtɪv/",
+            "pos": "adj.",
+            "common": "给予支持的；支持性的",
+            "context": "支持性的；修饰 policies，指有助于相关领域发展的政策。"
+          }
+        },
+        {
+          "id": "b3-w3",
+          "start": 39,
+          "end": 47,
+          "surface": "policies",
+          "lemma": "policy",
+          "context": "政策；这里指政府为相关领域提供的政策支持。",
+          "sourceId": "cause2-government-2",
+          "ipa": "/ˈpɒləsi/",
+          "pos": "n.",
+          "meaning": "政策",
+          "memory": "police 警察 → policy 政策：police 警察执行各种政策和规定 → 政策。",
+          "sourceWord": "policy"
+        },
+        {
+          "id": "b3-w4",
+          "start": 52,
+          "end": 61,
+          "surface": "sustained",
+          "lemma": "sustained",
+          "context": "持续的；强调投入或公众教育并非短期、一次性的。",
+          "sourceId": "cause2-government-3",
+          "ipa": "/səˈsteɪnd/",
+          "pos": "adj.",
+          "meaning": "持续的；持久的",
+          "memory": "sustain 维持；保持 + ed：一直 sustain、一直维持下去 → 持续的；持久的。",
+          "sourceWord": "sustained"
+        },
+        {
+          "id": "b3-w5",
+          "start": 62,
+          "end": 68,
+          "surface": "public",
+          "lemma": "public",
+          "context": "公共的、面向公众的；用于公共投资、公共服务或公众教育。",
+          "detail": {
+            "ipa": "/ˈpʌblɪk/",
+            "pos": "adj.",
+            "common": "公众的；公共的；公开的",
+            "context": "公共的、面向公众的；用于公共投资、公共服务或公众教育。"
+          }
+        },
+        {
+          "id": "b3-w6",
+          "start": 69,
+          "end": 79,
+          "surface": "investment",
+          "lemma": "investment",
+          "context": "投入；这里主要指用于公共领域的资金和资源投入。",
+          "detail": {
+            "ipa": "/ɪnˈvestmənt/",
+            "pos": "n.",
+            "common": "投资；投入；投资额",
+            "context": "投入；这里主要指用于公共领域的资金和资源投入。"
+          }
+        },
+        {
+          "id": "b3-w7",
+          "start": 85,
+          "end": 92,
+          "surface": "created",
+          "lemma": "create",
+          "context": "创造；政策与投入为相关领域的发展创造条件。",
+          "detail": {
+            "ipa": "/kriˈeɪtɪd/",
+            "pos": "v.",
+            "common": "创造；创立；造成；产生",
+            "form": "create 的过去式／过去分词",
+            "context": "创造；政策与投入为相关领域的发展创造条件。"
+          }
+        },
+        {
+          "id": "b3-w8",
+          "start": 93,
+          "end": 102,
+          "surface": "favorable",
+          "lemma": "favorable",
+          "context": "有利的；修饰 conditions，表示有助于相关领域发展的条件。",
+          "sourceId": "cause2-government-4",
+          "ipa": "/ˈfeɪvərəbl/",
+          "pos": "adj.",
+          "meaning": "有利的；赞成的",
+          "memory": "favor 支持；喜爱 + able：大家都 favor、都支持，说明条件是 favorable → 有利的；赞成的。",
+          "sourceWord": "favorable"
+        },
+        {
+          "id": "b3-w9",
+          "start": 103,
+          "end": 113,
+          "surface": "conditions",
+          "lemma": "condition",
+          "context": "条件；这里指促进相关领域发展的外部条件。",
+          "detail": {
+            "ipa": "/kənˈdɪʃənz/",
+            "pos": "n.",
+            "common": "条件；状况；环境",
+            "form": "condition 的复数形式",
+            "context": "条件；这里指促进相关领域发展的外部条件。"
+          }
+        },
+        {
+          "id": "b3-w10",
+          "start": 122,
+          "end": 133,
+          "surface": "development",
+          "lemma": "development",
+          "context": "发展、成长；这里描述相关活动的发展或个人的全面成长。此处“the development of outdoor activities for children”表示“儿童户外活动的发展”。",
+          "detail": {
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展、成长；这里描述相关活动的发展或个人的全面成长。此处“the development of outdoor activities for children”表示“儿童户外活动的发展”。"
+          }
+        },
+        {
+          "id": "b3-w11",
+          "start": 137,
+          "end": 144,
+          "surface": "outdoor",
+          "lemma": "outdoor",
+          "context": "户外的。此处“the development of outdoor activities for children”表示“儿童户外活动的发展”。",
+          "detail": {
+            "ipa": "/ˈaʊtdɔːr/",
+            "pos": "adj.",
+            "common": "户外的；室外的",
+            "context": "户外的。此处“the development of outdoor activities for children”表示“儿童户外活动的发展”。"
+          }
+        },
+        {
+          "id": "b3-w12",
+          "start": 145,
+          "end": 155,
+          "surface": "activities",
+          "lemma": "activity",
+          "context": "活动。此处“the development of outdoor activities for children”表示“儿童户外活动的发展”。",
+          "detail": {
+            "ipa": "/ækˈtɪvətiz/",
+            "pos": "n.",
+            "common": "活动；行动；活跃状态",
+            "form": "activity 的复数形式",
+            "context": "活动。此处“the development of outdoor activities for children”表示“儿童户外活动的发展”。"
+          }
+        },
+        {
+          "id": "b3-w13",
+          "start": 160,
+          "end": 168,
+          "surface": "children",
+          "lemma": "child",
+          "context": "孩子。此处“the development of outdoor activities for children”表示“儿童户外活动的发展”。",
+          "detail": {
+            "ipa": "/ˈtʃɪldrən/",
+            "pos": "n.",
+            "common": "孩子；儿童；子女",
+            "form": "child 的不规则复数",
+            "context": "孩子。此处“the development of outdoor activities for children”表示“儿童户外活动的发展”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Equally important, changing attitudes and priorities regarding 话题 have led people/consumers/students to place greater emphasis on X.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "观念转变",
+      "items": [
+        {
+          "id": "b4-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "Equally",
+          "lemma": "equally",
+          "context": "同样地；equally important 表示接下来的原因同样重要。",
+          "sourceId": "cause2-attitudes-1",
+          "ipa": "/ˈiːkwəli/",
+          "pos": "adv.",
+          "meaning": "同样地；同等地",
+          "memory": "equal 相等的；同等的 + ly：两边 equal、一样重要 → 同样地；同等地。",
+          "sourceWord": "equally"
+        },
+        {
+          "id": "b4-w1",
+          "start": 8,
+          "end": 17,
+          "surface": "important",
+          "lemma": "important",
+          "context": "重要的；用来强调观念转变也是重要原因。",
+          "detail": {
+            "ipa": "/ɪmˈpɔːrtənt/",
+            "pos": "adj.",
+            "common": "重要的；有重大影响的",
+            "context": "重要的；用来强调观念转变也是重要原因。"
+          }
+        },
+        {
+          "id": "b4-w2",
+          "start": 19,
+          "end": 27,
+          "surface": "changing",
+          "lemma": "change",
+          "context": "变化、转变；这里涉及态度、关注重点或行为的改变。",
+          "detail": {
+            "ipa": "/ˈtʃeɪndʒɪŋ/",
+            "pos": "adj.",
+            "common": "变化中的；不断改变的",
+            "form": "change 的现在分词在此修饰 attitudes 和 priorities",
+            "context": "变化、转变；这里涉及态度、关注重点或行为的改变。"
+          }
+        },
+        {
+          "id": "b4-w3",
+          "start": 28,
+          "end": 37,
+          "surface": "attitudes",
+          "lemma": "attitude",
+          "context": "态度、观念；这里指人们对消费、教育、休闲等话题的看法。",
+          "sourceId": "cause2-attitudes-2",
+          "ipa": "/ˈætɪtjuːd/",
+          "pos": "n.",
+          "meaning": "态度；看法",
+          "memory": "at 爱+ ti踢 + tu兔 + de的，一个人态度是，爱踢兔子的。",
+          "sourceWord": "attitude"
+        },
+        {
+          "id": "b4-w4",
+          "start": 42,
+          "end": 52,
+          "surface": "priorities",
+          "lemma": "priority",
+          "context": "优先关注的事项；这里指人们对某一话题最看重的事情。",
+          "sourceId": "cause2-attitudes-3",
+          "ipa": "/praɪˈɒrəti/",
+          "pos": "n.",
+          "meaning": "优先事项；优先级",
+          "memory": "prior 在先的；优先的 + ity 名词后缀：必须 prior、先处理的事情，就是 priority → 优先事项；优先级。",
+          "sourceWord": "priority"
+        },
+        {
+          "id": "b4-w5",
+          "start": 53,
+          "end": 62,
+          "surface": "regarding",
+          "lemma": "regarding",
+          "context": "关于、就……而言；后接消费、健康、教育等话题。",
+          "sourceId": "cause2-attitudes-4",
+          "ipa": "/rɪˈɡɑːdɪŋ/",
+          "pos": "prep.",
+          "meaning": "关于；就……而言",
+          "memory": "regard 关注；看待 → regarding 关于：你正在 regard、关注哪个话题，你说的内容就是 regarding 它 → 关于；就……而言。",
+          "sourceWord": "regarding"
+        },
+        {
+          "id": "b4-w6",
+          "start": 71,
+          "end": 74,
+          "surface": "led",
+          "lemma": "led",
+          "context": "使、促使；have led somebody to do 表示已经促使某人做某事。",
+          "sourceId": "cause2-attitudes-5",
+          "ipa": "/led/",
+          "pos": "v.",
+          "meaning": "导致了；引领了",
+          "memory": "lead 导致；引领：led 就是 lead 的过去式 → 导致了；引领了。",
+          "sourceWord": "led"
+        },
+        {
+          "id": "b4-w7",
+          "start": 75,
+          "end": 81,
+          "surface": "people",
+          "lemma": "people",
+          "context": "人们；在本题中指相关活动、消费或调查涉及的人群。",
+          "detail": {
+            "ipa": "/ˈpiːpəl/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "context": "人们；在本题中指相关活动、消费或调查涉及的人群。"
+          }
+        },
+        {
+          "id": "b4-w8",
+          "start": 82,
+          "end": 91,
+          "surface": "consumers",
+          "lemma": "consumer",
+          "context": "消费者；指作出购买或消费选择的人。",
+          "detail": {
+            "ipa": "/kənˈsuːmərz/",
+            "pos": "n.",
+            "common": "消费者；用户；使用者",
+            "form": "consumer 的复数形式",
+            "context": "消费者；指作出购买或消费选择的人。"
+          }
+        },
+        {
+          "id": "b4-w9",
+          "start": 92,
+          "end": 100,
+          "surface": "students",
+          "lemma": "student",
+          "context": "学生；指接受教育、参加学习或实践活动的人。此处“students”表示“学生”。",
+          "detail": {
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生；学习者",
+            "form": "student 的复数形式",
+            "context": "学生；指接受教育、参加学习或实践活动的人。此处“students”表示“学生”。"
+          }
+        },
+        {
+          "id": "b4-w10",
+          "start": 104,
+          "end": 129,
+          "surface": "place greater emphasis on",
+          "lemma": "place greater emphasis on",
+          "context": "更加重视；on 后接人们重视的内容 X。",
+          "sourceId": "cause2-attitudes-6",
+          "ipa": "/pleɪs ˌɡreɪtər ˈemfəsɪs ɒn/",
+          "pos": "phr.",
+          "meaning": "更加重视",
+          "memory": "place 放置 + greater 更大的 + emphasis 强调 + on 在……上 → place greater emphasis on 更加重视：把更大的“强调”放到某件事上 → 更加重视。",
+          "sourceWord": "place greater emphasis on"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "parenting",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "观念转变",
+      "items": [
+        {
+          "id": "b5-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "parenting",
+          "lemma": "parenting",
+          "context": "育儿。此处“parenting”表示“育儿”。",
+          "detail": {
+            "ipa": "/ˈperəntɪŋ/",
+            "pos": "n.",
+            "common": "育儿；养育子女；父母教养",
+            "context": "育儿。此处“parenting”表示“育儿”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "parents",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "观念转变",
+      "items": [
+        {
+          "id": "b6-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "parents",
+          "lemma": "parent",
+          "context": "父母、家长；指为儿童成长和户外活动作出选择的人。此处“parents”表示“父母”。",
+          "detail": {
+            "ipa": "/ˈperənts/",
+            "pos": "n.",
+            "common": "父亲或母亲；家长",
+            "form": "parent 的复数形式",
+            "context": "父母、家长；指为儿童成长和户外活动作出选择的人。此处“parents”表示“父母”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "children's outdoor experiences and all-round development",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "观念转变",
+      "items": [
+        {
+          "id": "b7-w0",
+          "start": 0,
+          "end": 10,
+          "surface": "children's",
+          "lemma": "child",
+          "context": "孩子。此处“children's outdoor experiences and all-round development”表示“儿童的户外体验与全面发展”。",
+          "detail": {
+            "ipa": "/ˈtʃɪldrənz/",
+            "pos": "n.",
+            "common": "孩子；儿童；子女",
+            "form": "children 的所有格，表示“孩子们的”",
+            "context": "孩子。此处“children's outdoor experiences and all-round development”表示“儿童的户外体验与全面发展”。"
+          }
+        },
+        {
+          "id": "b7-w1",
+          "start": 11,
+          "end": 18,
+          "surface": "outdoor",
+          "lemma": "outdoor",
+          "context": "户外的。此处“children's outdoor experiences and all-round development”表示“儿童的户外体验与全面发展”。",
+          "detail": {
+            "ipa": "/ˈaʊtdɔːr/",
+            "pos": "adj.",
+            "common": "户外的；室外的",
+            "context": "户外的。此处“children's outdoor experiences and all-round development”表示“儿童的户外体验与全面发展”。"
+          }
+        },
+        {
+          "id": "b7-w2",
+          "start": 19,
+          "end": 30,
+          "surface": "experiences",
+          "lemma": "experience",
+          "context": "体验；这里强调亲身参加活动或使用产品服务获得的感受。此处“children's outdoor experiences and all-round development”表示“儿童的户外体验与全面发展”。",
+          "detail": {
+            "ipa": "/ɪkˈspɪriənsɪz/",
+            "pos": "n.",
+            "common": "经验；经历；体验",
+            "form": "experience 的复数形式",
+            "context": "体验；这里强调亲身参加活动或使用产品服务获得的感受。此处“children's outdoor experiences and all-round development”表示“儿童的户外体验与全面发展”。"
+          }
+        },
+        {
+          "id": "b7-w3",
+          "start": 35,
+          "end": 44,
+          "surface": "all-round",
+          "lemma": "all-round",
+          "context": "全面的。此处“children's outdoor experiences and all-round development”表示“儿童的户外体验与全面发展”。",
+          "detail": {
+            "ipa": "/ˌɔːlˈraʊnd/",
+            "pos": "adj.",
+            "common": "全面的；多方面的；多才多艺的",
+            "context": "全面的。此处“children's outdoor experiences and all-round development”表示“儿童的户外体验与全面发展”。"
+          }
+        },
+        {
+          "id": "b7-w4",
+          "start": 45,
+          "end": 56,
+          "surface": "development",
+          "lemma": "development",
+          "context": "发展、成长；这里描述相关活动的发展或个人的全面成长。此处“children's outdoor experiences and all-round development”表示“儿童的户外体验与全面发展”。",
+          "detail": {
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展、成长；这里描述相关活动的发展或个人的全面成长。此处“children's outdoor experiences and all-round development”表示“儿童的户外体验与全面发展”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "Equally important, changing attitudes and priorities regarding parenting have led parents to place greater emphasis on children's outdoor experiences and all-round development.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "观念转变",
+      "items": [
+        {
+          "id": "b8-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "Equally",
+          "lemma": "equally",
+          "context": "同样地；equally important 表示接下来的原因同样重要。",
+          "sourceId": "cause2-attitudes-1",
+          "ipa": "/ˈiːkwəli/",
+          "pos": "adv.",
+          "meaning": "同样地；同等地",
+          "memory": "equal 相等的；同等的 + ly：两边 equal、一样重要 → 同样地；同等地。",
+          "sourceWord": "equally"
+        },
+        {
+          "id": "b8-w1",
+          "start": 8,
+          "end": 17,
+          "surface": "important",
+          "lemma": "important",
+          "context": "重要的；用来强调观念转变也是重要原因。",
+          "detail": {
+            "ipa": "/ɪmˈpɔːrtənt/",
+            "pos": "adj.",
+            "common": "重要的；有重大影响的",
+            "context": "重要的；用来强调观念转变也是重要原因。"
+          }
+        },
+        {
+          "id": "b8-w2",
+          "start": 19,
+          "end": 27,
+          "surface": "changing",
+          "lemma": "change",
+          "context": "变化、转变；这里涉及态度、关注重点或行为的改变。",
+          "detail": {
+            "ipa": "/ˈtʃeɪndʒɪŋ/",
+            "pos": "adj.",
+            "common": "变化中的；不断改变的",
+            "form": "change 的现在分词在此修饰 attitudes 和 priorities",
+            "context": "变化、转变；这里涉及态度、关注重点或行为的改变。"
+          }
+        },
+        {
+          "id": "b8-w3",
+          "start": 28,
+          "end": 37,
+          "surface": "attitudes",
+          "lemma": "attitude",
+          "context": "态度、观念；这里指人们对消费、教育、休闲等话题的看法。",
+          "sourceId": "cause2-attitudes-2",
+          "ipa": "/ˈætɪtjuːd/",
+          "pos": "n.",
+          "meaning": "态度；看法",
+          "memory": "at 爱+ ti踢 + tu兔 + de的，一个人态度是，爱踢兔子的。",
+          "sourceWord": "attitude"
+        },
+        {
+          "id": "b8-w4",
+          "start": 42,
+          "end": 52,
+          "surface": "priorities",
+          "lemma": "priority",
+          "context": "优先关注的事项；这里指人们对某一话题最看重的事情。",
+          "sourceId": "cause2-attitudes-3",
+          "ipa": "/praɪˈɒrəti/",
+          "pos": "n.",
+          "meaning": "优先事项；优先级",
+          "memory": "prior 在先的；优先的 + ity 名词后缀：必须 prior、先处理的事情，就是 priority → 优先事项；优先级。",
+          "sourceWord": "priority"
+        },
+        {
+          "id": "b8-w5",
+          "start": 53,
+          "end": 62,
+          "surface": "regarding",
+          "lemma": "regarding",
+          "context": "关于、就……而言；后接消费、健康、教育等话题。此处“regarding parenting”表示“关于育儿”。",
+          "sourceId": "cause2-attitudes-4",
+          "ipa": "/rɪˈɡɑːdɪŋ/",
+          "pos": "prep.",
+          "meaning": "关于；就……而言",
+          "memory": "regard 关注；看待 → regarding 关于：你正在 regard、关注哪个话题，你说的内容就是 regarding 它 → 关于；就……而言。",
+          "sourceWord": "regarding"
+        },
+        {
+          "id": "b8-w6",
+          "start": 63,
+          "end": 72,
+          "surface": "parenting",
+          "lemma": "parenting",
+          "context": "育儿。此处“regarding parenting”表示“关于育儿”。",
+          "detail": {
+            "ipa": "/ˈperəntɪŋ/",
+            "pos": "n.",
+            "common": "育儿；养育子女；父母教养",
+            "context": "育儿。此处“regarding parenting”表示“关于育儿”。"
+          }
+        },
+        {
+          "id": "b8-w7",
+          "start": 78,
+          "end": 81,
+          "surface": "led",
+          "lemma": "led",
+          "context": "使、促使；have led somebody to do 表示已经促使某人做某事。",
+          "sourceId": "cause2-attitudes-5",
+          "ipa": "/led/",
+          "pos": "v.",
+          "meaning": "导致了；引领了",
+          "memory": "lead 导致；引领：led 就是 lead 的过去式 → 导致了；引领了。",
+          "sourceWord": "led"
+        },
+        {
+          "id": "b8-w8",
+          "start": 82,
+          "end": 89,
+          "surface": "parents",
+          "lemma": "parent",
+          "context": "父母、家长；指为儿童成长和户外活动作出选择的人。此处“parents”表示“父母”。",
+          "detail": {
+            "ipa": "/ˈperənts/",
+            "pos": "n.",
+            "common": "父亲或母亲；家长",
+            "form": "parent 的复数形式",
+            "context": "父母、家长；指为儿童成长和户外活动作出选择的人。此处“parents”表示“父母”。"
+          }
+        },
+        {
+          "id": "b8-w9",
+          "start": 93,
+          "end": 118,
+          "surface": "place greater emphasis on",
+          "lemma": "place greater emphasis on",
+          "context": "更加重视；on 后接人们重视的内容 X。",
+          "sourceId": "cause2-attitudes-6",
+          "ipa": "/pleɪs ˌɡreɪtər ˈemfəsɪs ɒn/",
+          "pos": "phr.",
+          "meaning": "更加重视",
+          "memory": "place 放置 + greater 更大的 + emphasis 强调 + on 在……上 → place greater emphasis on 更加重视：把更大的“强调”放到某件事上 → 更加重视。",
+          "sourceWord": "place greater emphasis on"
+        },
+        {
+          "id": "b8-w10",
+          "start": 119,
+          "end": 129,
+          "surface": "children's",
+          "lemma": "child",
+          "context": "孩子。此处“children's outdoor experiences and all-round development”表示“儿童的户外体验与全面发展”。",
+          "detail": {
+            "ipa": "/ˈtʃɪldrənz/",
+            "pos": "n.",
+            "common": "孩子；儿童；子女",
+            "form": "children 的所有格，表示“孩子们的”",
+            "context": "孩子。此处“children's outdoor experiences and all-round development”表示“儿童的户外体验与全面发展”。"
+          }
+        },
+        {
+          "id": "b8-w11",
+          "start": 130,
+          "end": 137,
+          "surface": "outdoor",
+          "lemma": "outdoor",
+          "context": "户外的。此处“children's outdoor experiences and all-round development”表示“儿童的户外体验与全面发展”。",
+          "detail": {
+            "ipa": "/ˈaʊtdɔːr/",
+            "pos": "adj.",
+            "common": "户外的；室外的",
+            "context": "户外的。此处“children's outdoor experiences and all-round development”表示“儿童的户外体验与全面发展”。"
+          }
+        },
+        {
+          "id": "b8-w12",
+          "start": 138,
+          "end": 149,
+          "surface": "experiences",
+          "lemma": "experience",
+          "context": "体验；这里强调亲身参加活动或使用产品服务获得的感受。此处“children's outdoor experiences and all-round development”表示“儿童的户外体验与全面发展”。",
+          "detail": {
+            "ipa": "/ɪkˈspɪriənsɪz/",
+            "pos": "n.",
+            "common": "经验；经历；体验",
+            "form": "experience 的复数形式",
+            "context": "体验；这里强调亲身参加活动或使用产品服务获得的感受。此处“children's outdoor experiences and all-round development”表示“儿童的户外体验与全面发展”。"
+          }
+        },
+        {
+          "id": "b8-w13",
+          "start": 154,
+          "end": 163,
+          "surface": "all-round",
+          "lemma": "all-round",
+          "context": "全面的。此处“children's outdoor experiences and all-round development”表示“儿童的户外体验与全面发展”。",
+          "detail": {
+            "ipa": "/ˌɔːlˈraʊnd/",
+            "pos": "adj.",
+            "common": "全面的；多方面的；多才多艺的",
+            "context": "全面的。此处“children's outdoor experiences and all-round development”表示“儿童的户外体验与全面发展”。"
+          }
+        },
+        {
+          "id": "b8-w14",
+          "start": 164,
+          "end": 175,
+          "surface": "development",
+          "lemma": "development",
+          "context": "发展、成长；这里描述相关活动的发展或个人的全面成长。此处“children's outdoor experiences and all-round development”表示“儿童的户外体验与全面发展”。",
+          "detail": {
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展、成长；这里描述相关活动的发展或个人的全面成长。此处“children's outdoor experiences and all-round development”表示“儿童的户外体验与全面发展”。"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "word": "institutional",
+      "ipa": "/ˌɪnstɪˈtjuːʃənl/",
+      "meaning": "制度的；机构的",
+      "memory": "institution 机构；制度 + al 形容词后缀：和 institution 有关 → 制度的；机构的。",
+      "sourceIndex": 527,
+      "id": "cause2-government-1",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/government/",
+      "category": "government",
+      "cardIndex": 0,
+      "pos": "adj."
+    },
+    {
+      "word": "policy",
+      "ipa": "/ˈpɒləsi/",
+      "meaning": "政策",
+      "memory": "police 警察 → policy 政策：police 警察执行各种政策和规定 → 政策。",
+      "sourceIndex": 529,
+      "id": "cause2-government-2",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/government/",
+      "category": "government",
+      "cardIndex": 1,
+      "pos": "n."
+    },
+    {
+      "word": "sustained",
+      "ipa": "/səˈsteɪnd/",
+      "meaning": "持续的；持久的",
+      "memory": "sustain 维持；保持 + ed：一直 sustain、一直维持下去 → 持续的；持久的。",
+      "sourceIndex": 531,
+      "id": "cause2-government-3",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/government/",
+      "category": "government",
+      "cardIndex": 2,
+      "pos": "adj."
+    },
+    {
+      "word": "favorable",
+      "ipa": "/ˈfeɪvərəbl/",
+      "meaning": "有利的；赞成的",
+      "memory": "favor 支持；喜爱 + able：大家都 favor、都支持，说明条件是 favorable → 有利的；赞成的。",
+      "sourceIndex": 533,
+      "id": "cause2-government-4",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/government/",
+      "category": "government",
+      "cardIndex": 3,
+      "pos": "adj."
+    },
+    {
+      "word": "expansion",
+      "ipa": "/ɪkˈspænʃn/",
+      "meaning": "扩张；扩大",
+      "memory": "expand 扩大；扩张：expand 是动作，expansion 就是扩大这一过程 → 扩张；扩大。",
+      "sourceIndex": 535,
+      "id": "cause2-government-5",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/government/",
+      "category": "government",
+      "cardIndex": 4,
+      "pos": "n."
+    },
+    {
+      "word": "equally",
+      "ipa": "/ˈiːkwəli/",
+      "meaning": "同样地；同等地",
+      "memory": "equal 相等的；同等的 + ly：两边 equal、一样重要 → 同样地；同等地。",
+      "sourceIndex": 554,
+      "id": "cause2-attitudes-1",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/attitudes/",
+      "category": "attitudes",
+      "cardIndex": 0,
+      "pos": "adv."
+    },
+    {
+      "word": "attitude",
+      "ipa": "/ˈætɪtjuːd/",
+      "meaning": "态度；看法",
+      "memory": "at 爱+ ti踢 + tu兔 + de的，一个人态度是，爱踢兔子的。",
+      "sourceIndex": 556,
+      "id": "cause2-attitudes-2",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/attitudes/",
+      "category": "attitudes",
+      "cardIndex": 1,
+      "pos": "n."
+    },
+    {
+      "word": "priority",
+      "ipa": "/praɪˈɒrəti/",
+      "meaning": "优先事项；优先级",
+      "memory": "prior 在先的；优先的 + ity 名词后缀：必须 prior、先处理的事情，就是 priority → 优先事项；优先级。",
+      "sourceIndex": 558,
+      "id": "cause2-attitudes-3",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/attitudes/",
+      "category": "attitudes",
+      "cardIndex": 2,
+      "pos": "n."
+    },
+    {
+      "word": "regarding",
+      "ipa": "/rɪˈɡɑːdɪŋ/",
+      "meaning": "关于；就……而言",
+      "memory": "regard 关注；看待 → regarding 关于：你正在 regard、关注哪个话题，你说的内容就是 regarding 它 → 关于；就……而言。",
+      "sourceIndex": 560,
+      "id": "cause2-attitudes-4",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/attitudes/",
+      "category": "attitudes",
+      "cardIndex": 3,
+      "pos": "prep."
+    },
+    {
+      "word": "led",
+      "ipa": "/led/",
+      "meaning": "导致了；引领了",
+      "memory": "lead 导致；引领：led 就是 lead 的过去式 → 导致了；引领了。",
+      "sourceIndex": 562,
+      "id": "cause2-attitudes-5",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/attitudes/",
+      "category": "attitudes",
+      "cardIndex": 4,
+      "pos": "v."
+    },
+    {
+      "word": "place greater emphasis on",
+      "ipa": "/pleɪs ˌɡreɪtər ˈemfəsɪs ɒn/",
+      "meaning": "更加重视",
+      "memory": "place 放置 + greater 更大的 + emphasis 强调 + on 在……上 → place greater emphasis on 更加重视：把更大的“强调”放到某件事上 → 更加重视。",
+      "sourceIndex": 564,
+      "id": "cause2-attitudes-6",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/attitudes/",
+      "category": "attitudes",
+      "cardIndex": 5,
+      "pos": "phr."
+    }
+  ],
+  "detailVersion": "20260917-cause2-1"
+}

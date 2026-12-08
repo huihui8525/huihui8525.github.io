@@ -1,0 +1,2612 @@
+{
+  "version": "20260911-small-warm1",
+  "route": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/response/",
+  "sources": [],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "I found X both A and B, and it has left a lasting impression on me.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 7,
+          "surface": "found",
+          "lemma": "find",
+          "id": "w0-2",
+          "detail": {
+            "ipa": "/faʊnd/",
+            "pos": "v.",
+            "common": "找到；发现",
+            "context": "发现、觉得；find + 对象 + 形容词用于表达评价。此处用于“I found X both”这一表达。",
+            "form": "find 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 35,
+          "end": 39,
+          "surface": "left",
+          "lemma": "leave",
+          "id": "w0-35",
+          "detail": {
+            "ipa": "/left/",
+            "pos": "v.",
+            "common": "离开；留下",
+            "context": "留下；与 impression 搭配表示留下印象。此处用于“has left a lasting”这一表达。",
+            "form": "leave 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 42,
+          "end": 49,
+          "surface": "lasting",
+          "lemma": "lasting",
+          "id": "w0-42",
+          "detail": {
+            "ipa": "/ˈlæstɪŋ/",
+            "pos": "adj.",
+            "common": "持久的；持续的",
+            "context": "持久的；修饰 impression，表示印象久久保留。本处 a lasting impression 表示“持久而深刻的印象”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 50,
+          "end": 60,
+          "surface": "impression",
+          "lemma": "impression",
+          "id": "w0-50",
+          "detail": {
+            "ipa": "/ɪmˈpreʃən/",
+            "pos": "n.",
+            "common": "印象；感想",
+            "context": "印象。本处 a lasting impression 表示“持久而深刻的印象”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "A／B：interesting + meaningful / vivid + impressive / informative + inspiring / enjoyable + memorable / useful + practical",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 4,
+          "end": 15,
+          "surface": "interesting",
+          "lemma": "interesting",
+          "id": "w1-4",
+          "detail": {
+            "ipa": "/ˈɪntrəstɪŋ/",
+            "pos": "adj.",
+            "common": "有趣的；引人入胜的",
+            "context": "有趣的。此处用于“B：interesting + meaningful / vivid”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 18,
+          "end": 28,
+          "surface": "meaningful",
+          "lemma": "meaningful",
+          "id": "w1-18",
+          "detail": {
+            "ipa": "/ˈmiːnɪŋfəl/",
+            "pos": "adj.",
+            "common": "有意义的；意味深长的",
+            "context": "有意义的。此处用于“interesting + meaningful / vivid + impressive”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 31,
+          "end": 36,
+          "surface": "vivid",
+          "lemma": "vivid",
+          "id": "w1-31",
+          "detail": {
+            "ipa": "/ˈvɪvɪd/",
+            "pos": "adj.",
+            "common": "生动的；鲜明的",
+            "context": "生动的。此处用于“meaningful / vivid + impressive / informative”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 39,
+          "end": 49,
+          "surface": "impressive",
+          "lemma": "impressive",
+          "id": "w1-39",
+          "detail": {
+            "ipa": "/ɪmˈpresɪv/",
+            "pos": "adj.",
+            "common": "令人印象深刻的；令人赞叹的",
+            "context": "令人印象深刻的；用来评价视频、活动或角色。此处用于“vivid + impressive / informative + inspiring”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 52,
+          "end": 63,
+          "surface": "informative",
+          "lemma": "informative",
+          "id": "w1-52",
+          "detail": {
+            "ipa": "/ɪnˈfɔːrmətɪv/",
+            "pos": "adj.",
+            "common": "信息丰富的；增进见闻的",
+            "context": "信息丰富的。此处用于“impressive / informative + inspiring / enjoyable”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 66,
+          "end": 75,
+          "surface": "inspiring",
+          "lemma": "inspiring",
+          "id": "w1-66",
+          "detail": {
+            "ipa": "/ɪnˈspaɪrɪŋ/",
+            "pos": "adj.",
+            "common": "鼓舞人心的；启发人的",
+            "context": "鼓舞人心的。此处用于“informative + inspiring / enjoyable + memorable”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 78,
+          "end": 87,
+          "surface": "enjoyable",
+          "lemma": "enjoyable",
+          "id": "w1-78",
+          "detail": {
+            "ipa": "/ɪnˈdʒɔɪəbəl/",
+            "pos": "adj.",
+            "common": "令人愉快的；有乐趣的",
+            "context": "令人愉快的。此处用于“inspiring / enjoyable + memorable / useful”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 90,
+          "end": 99,
+          "surface": "memorable",
+          "lemma": "memorable",
+          "id": "w1-90",
+          "detail": {
+            "ipa": "/ˈmemərəbəl/",
+            "pos": "adj.",
+            "common": "难忘的；值得纪念的",
+            "context": "难忘的。此处用于“enjoyable + memorable / useful + practical”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 102,
+          "end": 108,
+          "surface": "useful",
+          "lemma": "useful",
+          "id": "w1-102",
+          "detail": {
+            "ipa": "/ˈjuːsfəl/",
+            "pos": "adj.",
+            "common": "有用的；实用的",
+            "context": "有用的。此处用于“memorable / useful + practical”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 111,
+          "end": 120,
+          "surface": "practical",
+          "lemma": "practical",
+          "id": "w1-111",
+          "detail": {
+            "ipa": "/ˈpræktɪkəl/",
+            "pos": "adj.",
+            "common": "实际的；实践的；实用的",
+            "context": "实际的。此处用于“useful + practical”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "47. Directions:",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 14,
+          "surface": "Directions",
+          "lemma": "direction",
+          "id": "w2-4",
+          "detail": {
+            "ipa": "/dəˈrekʃənz/",
+            "pos": "n.",
+            "common": "方向；指示；说明",
+            "context": "写作要求；引出题目规定的任务与限制。此处用于“Directions”这一表达。",
+            "form": "direction 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Suppose your friend Jack has shared with you a video of his family’s travel in China. Write an email to tell him1) how you feel about the video, and2) your wish to learn more about their travel.Write your answer in about 100 words on the ANSWER SHEET.Do not use your own name in your email; use “Li Ming” instead. (10 points)",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "Suppose",
+          "lemma": "suppose",
+          "id": "w3-0",
+          "detail": {
+            "ipa": "/səˈpoʊz/",
+            "pos": "v.",
+            "common": "假设；认为；推想",
+            "context": "假设；引出需要根据其写作的情境。此处用于“Suppose your friend”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 13,
+          "end": 19,
+          "surface": "friend",
+          "lemma": "friend",
+          "id": "w3-13",
+          "detail": {
+            "ipa": "/frend/",
+            "pos": "n.",
+            "common": "朋友；友人",
+            "context": "朋友。此处用于“your friend Jack has”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "surface": "shared",
+          "lemma": "share",
+          "id": "w3-29",
+          "detail": {
+            "ipa": "/ʃerd/",
+            "pos": "v.",
+            "common": "分享；共同使用",
+            "context": "分享。此处用于“has shared with you”这一表达。",
+            "form": "share 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 47,
+          "end": 52,
+          "surface": "video",
+          "lemma": "video",
+          "id": "w3-47",
+          "detail": {
+            "ipa": "/ˈvɪdioʊ/",
+            "pos": "n.",
+            "common": "视频；录像",
+            "context": "视频。此处用于“a video of his”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 60,
+          "end": 68,
+          "surface": "family’s",
+          "lemma": "family",
+          "id": "w3-60",
+          "detail": {
+            "ipa": "/ˈfæməliz/",
+            "pos": "n.",
+            "common": "家庭；家人；家族",
+            "context": "家庭。此处用于“his family’s travel in”这一表达。",
+            "form": "所有格形式，表示所属关系"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 69,
+          "end": 75,
+          "surface": "travel",
+          "lemma": "travel",
+          "id": "w3-69",
+          "detail": {
+            "ipa": "/ˈtrævəl/",
+            "pos": "n.",
+            "common": "旅行；出行；旅游",
+            "context": "旅行；此处指对方一家在中国旅行的经历。此处用于“family’s travel in China”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 79,
+          "end": 84,
+          "surface": "China",
+          "lemma": "china",
+          "id": "w3-79",
+          "detail": {
+            "ipa": "/ˈtʃaɪnə/",
+            "pos": "n.",
+            "common": "中国；瓷器",
+            "context": "中国。此处用于“in China. Write an”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 86,
+          "end": 91,
+          "surface": "Write",
+          "lemma": "write",
+          "id": "w3-86",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。本处 Write an email 表示“写一封电子邮件”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 95,
+          "end": 100,
+          "surface": "email",
+          "lemma": "email",
+          "id": "w3-95",
+          "detail": {
+            "ipa": "/ˈiːmeɪl/",
+            "pos": "n.",
+            "common": "电子邮件",
+            "context": "电子邮件。本处 Write an email 表示“写一封电子邮件”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 104,
+          "end": 108,
+          "surface": "tell",
+          "lemma": "tell",
+          "id": "w3-104",
+          "detail": {
+            "ipa": "/tel/",
+            "pos": "v.",
+            "common": "告诉；讲述；辨别",
+            "context": "告诉。此处用于“to tell him1) how”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 123,
+          "end": 127,
+          "surface": "feel",
+          "lemma": "feel",
+          "id": "w3-123",
+          "detail": {
+            "ipa": "/fiːl/",
+            "pos": "v.",
+            "common": "感到；觉得；触摸",
+            "context": "感到；题目要求表达观看视频后的感受。此处用于“you feel about the”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 138,
+          "end": 143,
+          "surface": "video",
+          "lemma": "video",
+          "id": "w3-138",
+          "detail": {
+            "ipa": "/ˈvɪdioʊ/",
+            "pos": "n.",
+            "common": "视频；录像",
+            "context": "视频。此处用于“the video, and2) your”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 156,
+          "end": 160,
+          "surface": "wish",
+          "lemma": "wish",
+          "id": "w3-156",
+          "detail": {
+            "ipa": "/wɪʃ/",
+            "pos": "n.",
+            "common": "愿望；希望；祝愿",
+            "context": "愿望。此处用于“your wish to learn”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 164,
+          "end": 169,
+          "surface": "learn",
+          "lemma": "learn",
+          "id": "w3-164",
+          "detail": {
+            "ipa": "/lɜːrn/",
+            "pos": "v.",
+            "common": "学习；学会",
+            "context": "学习。此处用于“to learn more about”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 187,
+          "end": 193,
+          "surface": "travel",
+          "lemma": "travel",
+          "id": "w3-187",
+          "detail": {
+            "ipa": "/ˈtrævəl/",
+            "pos": "n.",
+            "common": "旅行；出行；旅游",
+            "context": "旅行；此处指对方一家在中国旅行的经历。此处用于“their travel.Write your”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 194,
+          "end": 199,
+          "surface": "Write",
+          "lemma": "write",
+          "id": "w3-194",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。此处用于“Write your answer”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 205,
+          "end": 211,
+          "surface": "answer",
+          "lemma": "answer",
+          "id": "w3-205",
+          "detail": {
+            "ipa": "/ˈænsər/",
+            "pos": "n.",
+            "common": "答案；答复；回答",
+            "context": "答案。此处用于“your answer in about”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 225,
+          "end": 230,
+          "surface": "words",
+          "lemma": "word",
+          "id": "w3-225",
+          "detail": {
+            "ipa": "/wɜːrdz/",
+            "pos": "n.",
+            "common": "单词；词；话语",
+            "context": "单词；这里用于计算题目要求的写作长度。本处 about 100 words 表示“大约一百词，规定写作长度”。",
+            "form": "word 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 238,
+          "end": 244,
+          "surface": "ANSWER",
+          "lemma": "answer",
+          "id": "w3-238",
+          "detail": {
+            "ipa": "/ˈænsər/",
+            "pos": "n.",
+            "common": "答案；答复；回答",
+            "context": "答案。本处 the ANSWER SHEET 表示“答题纸，不是普通床单”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 245,
+          "end": 250,
+          "surface": "SHEET",
+          "lemma": "sheet",
+          "id": "w3-245",
+          "detail": {
+            "ipa": "/ʃiːt/",
+            "pos": "n.",
+            "common": "纸张；表单；薄片",
+            "context": "纸张；ANSWER SHEET 指答题纸。本处 the ANSWER SHEET 表示“答题纸，不是普通床单”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 258,
+          "end": 261,
+          "surface": "use",
+          "lemma": "use",
+          "id": "w3-258",
+          "detail": {
+            "ipa": "/juːz/",
+            "pos": "v.",
+            "common": "使用；利用",
+            "context": "使用。此处用于“not use your own”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 271,
+          "end": 275,
+          "surface": "name",
+          "lemma": "name",
+          "id": "w3-271",
+          "detail": {
+            "ipa": "/neɪm/",
+            "pos": "n./v.",
+            "common": "名字；名称；命名",
+            "context": "名字。此处用于“own name in your”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 284,
+          "end": 289,
+          "surface": "email",
+          "lemma": "email",
+          "id": "w3-284",
+          "detail": {
+            "ipa": "/ˈiːmeɪl/",
+            "pos": "n.",
+            "common": "电子邮件",
+            "context": "电子邮件。此处用于“your email; use “Li”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 291,
+          "end": 294,
+          "surface": "use",
+          "lemma": "use",
+          "id": "w3-291",
+          "detail": {
+            "ipa": "/juːz/",
+            "pos": "v.",
+            "common": "使用；利用",
+            "context": "使用。本处 use “Li Ming” instead 表示“用“李明”代替真实姓名”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 305,
+          "end": 312,
+          "surface": "instead",
+          "lemma": "instead",
+          "id": "w3-305",
+          "detail": {
+            "ipa": "/ɪnˈsted/",
+            "pos": "adv.",
+            "common": "代替；反而",
+            "context": "代替。本处 use “Li Ming” instead 表示“用“李明”代替真实姓名”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 318,
+          "end": 324,
+          "surface": "points",
+          "lemma": "point",
+          "id": "w3-318",
+          "detail": {
+            "ipa": "/pɔɪnts/",
+            "pos": "n.",
+            "common": "分数；要点；观点",
+            "context": "分；这里表示这道题的分值。此处用于“points”这一表达。",
+            "form": "point 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "I found the video of your family's travel in China both interesting and impressive, and it has left a lasting impression on me.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 7,
+          "surface": "found",
+          "lemma": "find",
+          "id": "w4-2",
+          "detail": {
+            "ipa": "/faʊnd/",
+            "pos": "v.",
+            "common": "找到；发现",
+            "context": "发现、觉得；find + 对象 + 形容词用于表达评价。此处用于“I found the video”这一表达。",
+            "form": "find 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 12,
+          "end": 17,
+          "surface": "video",
+          "lemma": "video",
+          "id": "w4-12",
+          "detail": {
+            "ipa": "/ˈvɪdioʊ/",
+            "pos": "n.",
+            "common": "视频；录像",
+            "context": "视频。此处用于“the video of your”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 26,
+          "end": 34,
+          "surface": "family's",
+          "lemma": "family",
+          "id": "w4-26",
+          "detail": {
+            "ipa": "/ˈfæməliz/",
+            "pos": "n.",
+            "common": "家庭；家人；家族",
+            "context": "家庭。此处用于“your family's travel in”这一表达。",
+            "form": "所有格形式，表示所属关系"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 35,
+          "end": 41,
+          "surface": "travel",
+          "lemma": "travel",
+          "id": "w4-35",
+          "detail": {
+            "ipa": "/ˈtrævəl/",
+            "pos": "n.",
+            "common": "旅行；出行；旅游",
+            "context": "旅行；此处指对方一家在中国旅行的经历。此处用于“family's travel in China”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 45,
+          "end": 50,
+          "surface": "China",
+          "lemma": "china",
+          "id": "w4-45",
+          "detail": {
+            "ipa": "/ˈtʃaɪnə/",
+            "pos": "n.",
+            "common": "中国；瓷器",
+            "context": "中国。此处用于“in China both interesting”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 56,
+          "end": 67,
+          "surface": "interesting",
+          "lemma": "interesting",
+          "id": "w4-56",
+          "detail": {
+            "ipa": "/ˈɪntrəstɪŋ/",
+            "pos": "adj.",
+            "common": "有趣的；引人入胜的",
+            "context": "有趣的。本处 interesting and impressive 表示“有趣且令人印象深刻”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 72,
+          "end": 82,
+          "surface": "impressive",
+          "lemma": "impressive",
+          "id": "w4-72",
+          "detail": {
+            "ipa": "/ɪmˈpresɪv/",
+            "pos": "adj.",
+            "common": "令人印象深刻的；令人赞叹的",
+            "context": "令人印象深刻的；用来评价视频、活动或角色。本处 interesting and impressive 表示“有趣且令人印象深刻”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 95,
+          "end": 99,
+          "surface": "left",
+          "lemma": "leave",
+          "id": "w4-95",
+          "detail": {
+            "ipa": "/left/",
+            "pos": "v.",
+            "common": "离开；留下",
+            "context": "留下；与 impression 搭配表示留下印象。此处用于“has left a lasting”这一表达。",
+            "form": "leave 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 102,
+          "end": 109,
+          "surface": "lasting",
+          "lemma": "lasting",
+          "id": "w4-102",
+          "detail": {
+            "ipa": "/ˈlæstɪŋ/",
+            "pos": "adj.",
+            "common": "持久的；持续的",
+            "context": "持久的；修饰 impression，表示印象久久保留。本处 a lasting impression 表示“持久而深刻的印象”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 110,
+          "end": 120,
+          "surface": "impression",
+          "lemma": "impression",
+          "id": "w4-110",
+          "detail": {
+            "ipa": "/ɪmˈpreʃən/",
+            "pos": "n.",
+            "common": "印象；感想",
+            "context": "印象。本处 a lasting impression 表示“持久而深刻的印象”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Had it not been for your assistance, I might not have been able to do X.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 25,
+          "end": 35,
+          "surface": "assistance",
+          "lemma": "assistance",
+          "id": "w5-25",
+          "detail": {
+            "ipa": "/əˈsɪstəns/",
+            "pos": "n.",
+            "common": "帮助；协助",
+            "context": "帮助。此处用于“your assistance, I might”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 59,
+          "end": 63,
+          "surface": "able",
+          "lemma": "able",
+          "id": "w5-59",
+          "detail": {
+            "ipa": "/ˈeɪbəl/",
+            "pos": "adj.",
+            "common": "能够的；有能力的",
+            "context": "能够的。此处用于“been able to do”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "With your help, however, I was able to solve many problems.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "help",
+          "lemma": "help",
+          "id": "w6-10",
+          "detail": {
+            "ipa": "/help/",
+            "pos": "n.",
+            "common": "帮助",
+            "context": "帮助。本处 With your help 表示“在你的帮助下”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 16,
+          "end": 23,
+          "surface": "however",
+          "lemma": "however",
+          "id": "w6-16",
+          "detail": {
+            "ipa": "/haʊˈevər/",
+            "pos": "adv.",
+            "common": "然而；不过",
+            "context": "然而。此处用于“help, however, I was”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 31,
+          "end": 35,
+          "surface": "able",
+          "lemma": "able",
+          "id": "w6-31",
+          "detail": {
+            "ipa": "/ˈeɪbəl/",
+            "pos": "adj.",
+            "common": "能够的；有能力的",
+            "context": "能够的。此处用于“was able to solve”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 39,
+          "end": 44,
+          "surface": "solve",
+          "lemma": "solve",
+          "id": "w6-39",
+          "detail": {
+            "ipa": "/sɑːlv/",
+            "pos": "v.",
+            "common": "解决；解答",
+            "context": "解决。本处 solve many problems 表示“解决许多问题”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 50,
+          "end": 58,
+          "surface": "problems",
+          "lemma": "problem",
+          "id": "w6-50",
+          "detail": {
+            "ipa": "/ˈprɑːbləmz/",
+            "pos": "n.",
+            "common": "问题；困难；故障",
+            "context": "问题。本处 solve many problems 表示“解决许多问题”。",
+            "form": "problem 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Although many people talk about being selfless and helping others, few actually practice what they preach.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 14,
+          "end": 20,
+          "surface": "people",
+          "lemma": "people",
+          "id": "w7-14",
+          "detail": {
+            "ipa": "/ˈpiːpəl/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "context": "人。此处用于“many people talk about”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 21,
+          "end": 25,
+          "surface": "talk",
+          "lemma": "talk",
+          "id": "w7-21",
+          "detail": {
+            "ipa": "/tɔːk/",
+            "pos": "v./n.",
+            "common": "交谈；讨论；谈话",
+            "context": "交谈。此处用于“people talk about being”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 38,
+          "end": 46,
+          "surface": "selfless",
+          "lemma": "selfless",
+          "id": "w7-38",
+          "detail": {
+            "ipa": "/ˈselfləs/",
+            "pos": "adj.",
+            "common": "无私的；忘我的",
+            "context": "无私的。本处 being selfless 表示“做到无私”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 51,
+          "end": 58,
+          "surface": "helping",
+          "lemma": "help",
+          "id": "w7-51",
+          "detail": {
+            "ipa": "/ˈhelpɪŋ/",
+            "pos": "v.",
+            "common": "帮助",
+            "context": "帮助。此处用于“and helping others, few”这一表达。",
+            "form": "help 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 71,
+          "end": 79,
+          "surface": "actually",
+          "lemma": "actually",
+          "id": "w7-71",
+          "detail": {
+            "ipa": "/ˈæktʃuəli/",
+            "pos": "adv.",
+            "common": "实际上；确实",
+            "context": "实际上。此处用于“few actually practice what”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 80,
+          "end": 88,
+          "surface": "practice",
+          "lemma": "practice",
+          "id": "w7-80",
+          "detail": {
+            "ipa": "/ˈpræktɪs/",
+            "pos": "v.",
+            "common": "练习；实践；实行",
+            "context": "练习。本处 practice what they preach 表示“言行一致；把所宣扬的事情付诸行动”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 99,
+          "end": 105,
+          "surface": "preach",
+          "lemma": "preach",
+          "id": "w7-99",
+          "detail": {
+            "ipa": "/priːtʃ/",
+            "pos": "v.",
+            "common": "宣扬；说教；传道",
+            "context": "宣扬；practice what they preach 表示言行一致。本处 practice what they preach 表示“言行一致；把所宣扬的事情付诸行动”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "Your actions, however, have shown that you are a true exception.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 5,
+          "end": 12,
+          "surface": "actions",
+          "lemma": "action",
+          "id": "w8-5",
+          "detail": {
+            "ipa": "/ˈækʃənz/",
+            "pos": "n.",
+            "common": "行动；行为；措施",
+            "context": "行动。此处用于“Your actions, however, have”这一表达。",
+            "form": "action 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 14,
+          "end": 21,
+          "surface": "however",
+          "lemma": "however",
+          "id": "w8-14",
+          "detail": {
+            "ipa": "/haʊˈevər/",
+            "pos": "adv.",
+            "common": "然而；不过",
+            "context": "然而。此处用于“actions, however, have shown”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 28,
+          "end": 33,
+          "surface": "shown",
+          "lemma": "show",
+          "id": "w8-28",
+          "detail": {
+            "ipa": "/ʃoʊn/",
+            "pos": "v.",
+            "common": "展示；表现；演出",
+            "context": "展示；指活动中演示的内容或行动所体现的品质。此处用于“have shown that you”这一表达。",
+            "form": "show 的过去分词，have shown 表示已经通过行动表现出来"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 49,
+          "end": 53,
+          "surface": "true",
+          "lemma": "true",
+          "id": "w8-49",
+          "detail": {
+            "ipa": "/truː/",
+            "pos": "adj.",
+            "common": "真正的；真实的",
+            "context": "真正的。本处 a true exception 表示“真正的例外；与前文提到的人不同”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 54,
+          "end": 63,
+          "surface": "exception",
+          "lemma": "exception",
+          "id": "w8-54",
+          "detail": {
+            "ipa": "/ɪkˈsepʃən/",
+            "pos": "n.",
+            "common": "例外；例外情况",
+            "context": "例外；表扬对方用实际行动践行助人为乐。本处 a true exception 表示“真正的例外；与前文提到的人不同”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "Your intelligence and diligence have truly earned you this achievement.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 5,
+          "end": 17,
+          "surface": "intelligence",
+          "lemma": "intelligence",
+          "id": "w9-5",
+          "detail": {
+            "ipa": "/ɪnˈtelɪdʒəns/",
+            "pos": "n.",
+            "common": "智力；智能；情报",
+            "context": "智力。本处 intelligence and diligence 表示“才智和勤奋”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 22,
+          "end": 31,
+          "surface": "diligence",
+          "lemma": "diligence",
+          "id": "w9-22",
+          "detail": {
+            "ipa": "/ˈdɪlɪdʒəns/",
+            "pos": "n.",
+            "common": "勤奋；勤勉",
+            "context": "勤奋。本处 intelligence and diligence 表示“才智和勤奋”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 37,
+          "end": 42,
+          "surface": "truly",
+          "lemma": "truly",
+          "id": "w9-37",
+          "detail": {
+            "ipa": "/ˈtruːli/",
+            "pos": "adv.",
+            "common": "真正地；确实；真诚地",
+            "context": "真正地。此处用于“have truly earned you”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 43,
+          "end": 49,
+          "surface": "earned",
+          "lemma": "earn",
+          "id": "w9-43",
+          "detail": {
+            "ipa": "/ɜːrnd/",
+            "pos": "v.",
+            "common": "赢得；获得；赚得",
+            "context": "赢得。本处 earned you this achievement 表示“使你赢得这项成就”。",
+            "form": "earn 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 59,
+          "end": 70,
+          "surface": "achievement",
+          "lemma": "achievement",
+          "id": "w9-59",
+          "detail": {
+            "ipa": "/əˈtʃiːvmənt/",
+            "pos": "n.",
+            "common": "成就；成绩；实现",
+            "context": "成就。本处 earned you this achievement 表示“使你赢得这项成就”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "I can well imagine how proud your parents must be of you and how eagerly they look forward to seeing your continued success.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 6,
+          "end": 10,
+          "surface": "well",
+          "lemma": "well",
+          "id": "w10-6",
+          "detail": {
+            "ipa": "/wel/",
+            "pos": "adv.",
+            "common": "好；充分地；顺利地",
+            "context": "好。此处用于“can well imagine how”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 11,
+          "end": 18,
+          "surface": "imagine",
+          "lemma": "imagine",
+          "id": "w10-11",
+          "detail": {
+            "ipa": "/ɪˈmædʒɪn/",
+            "pos": "v.",
+            "common": "想象；设想",
+            "context": "想象。此处用于“well imagine how proud”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 23,
+          "end": 28,
+          "surface": "proud",
+          "lemma": "proud",
+          "id": "w10-23",
+          "detail": {
+            "ipa": "/praʊd/",
+            "pos": "adj.",
+            "common": "自豪的；骄傲的",
+            "context": "自豪的。本处 how proud your parents must be 表示“你的父母一定多么为你自豪”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 34,
+          "end": 41,
+          "surface": "parents",
+          "lemma": "parent",
+          "id": "w10-34",
+          "detail": {
+            "ipa": "/ˈperənts/",
+            "pos": "n.",
+            "common": "父亲或母亲；家长",
+            "context": "父亲或母亲。本处 how proud your parents must be 表示“你的父母一定多么为你自豪”。",
+            "form": "parent 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 65,
+          "end": 72,
+          "surface": "eagerly",
+          "lemma": "eagerly",
+          "id": "w10-65",
+          "detail": {
+            "ipa": "/ˈiːɡərli/",
+            "pos": "adv.",
+            "common": "热切地；渴望地",
+            "context": "热切地。此处用于“how eagerly they look”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 78,
+          "end": 82,
+          "surface": "look",
+          "lemma": "look",
+          "id": "w10-78",
+          "detail": {
+            "ipa": "/lʊk/",
+            "pos": "v.",
+            "common": "看；看起来；期待",
+            "context": "看。本处 look forward to seeing your continued success 表示“期待看到你继续取得成功”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 83,
+          "end": 90,
+          "surface": "forward",
+          "lemma": "forward",
+          "id": "w10-83",
+          "detail": {
+            "ipa": "/ˈfɔːrwərd/",
+            "pos": "adv.",
+            "common": "向前；往前",
+            "context": "在 look forward to 中表达期待；不是让对方往前走。本处 look forward to seeing your continued success 表示“期待看到你继续取得成功”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 94,
+          "end": 100,
+          "surface": "seeing",
+          "lemma": "see",
+          "id": "w10-94",
+          "detail": {
+            "ipa": "/siːɪŋ/",
+            "pos": "v.",
+            "common": "看见；看出；理解",
+            "context": "看见。本处 look forward to seeing your continued success 表示“期待看到你继续取得成功”。",
+            "form": "see 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 106,
+          "end": 115,
+          "surface": "continued",
+          "lemma": "continue",
+          "id": "w10-106",
+          "detail": {
+            "ipa": "/kənˈtɪnjuːd/",
+            "pos": "v.",
+            "common": "继续；持续",
+            "context": "继续。本处 look forward to seeing your continued success 表示“期待看到你继续取得成功”。",
+            "form": "continue 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 116,
+          "end": 123,
+          "surface": "success",
+          "lemma": "success",
+          "id": "w10-116",
+          "detail": {
+            "ipa": "/səkˈses/",
+            "pos": "n.",
+            "common": "成功；成就",
+            "context": "成功。本处 look forward to seeing your continued success 表示“期待看到你继续取得成功”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "I sincerely apologize for X.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 11,
+          "surface": "sincerely",
+          "lemma": "sincerely",
+          "id": "w11-2",
+          "detail": {
+            "ipa": "/sɪnˈsɪrli/",
+            "pos": "adv.",
+            "common": "真诚地；诚挚地",
+            "context": "真诚地；正文中表示诚恳态度，落款 Yours sincerely 则是礼貌结尾。本处 sincerely apologize 表示“诚挚地道歉”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 12,
+          "end": 21,
+          "surface": "apologize",
+          "lemma": "apologize",
+          "id": "w11-12",
+          "detail": {
+            "ipa": "/əˈpɑːlədʒaɪz/",
+            "pos": "v.",
+            "common": "道歉；认错",
+            "context": "道歉；为信中承认的过失表达歉意。本处 sincerely apologize 表示“诚挚地道歉”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "I made this mistake because I was so careless that I failed to do Y.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 6,
+          "surface": "made",
+          "lemma": "make",
+          "id": "w12-2",
+          "detail": {
+            "ipa": "/meɪd/",
+            "pos": "v.",
+            "common": "制作；使得；作出",
+            "context": "犯下；made this mistake 指犯了这个错误。本处 made this mistake 表示“犯下这个错误”。",
+            "form": "make 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 12,
+          "end": 19,
+          "surface": "mistake",
+          "lemma": "mistake",
+          "id": "w12-12",
+          "detail": {
+            "ipa": "/mɪˈsteɪk/",
+            "pos": "n.",
+            "common": "错误；过失",
+            "context": "错误。本处 made this mistake 表示“犯下这个错误”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 37,
+          "end": 45,
+          "surface": "careless",
+          "lemma": "careless",
+          "id": "w12-37",
+          "detail": {
+            "ipa": "/ˈkerləs/",
+            "pos": "adj.",
+            "common": "粗心的；疏忽的",
+            "context": "粗心的。本处 so careless 表示“如此粗心”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 53,
+          "end": 59,
+          "surface": "failed",
+          "lemma": "fail",
+          "id": "w12-53",
+          "detail": {
+            "ipa": "/feɪld/",
+            "pos": "v.",
+            "common": "未能做到；失败；不及格",
+            "context": "未能做到。此处用于“I failed to do”这一表达。",
+            "form": "fail 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "I take full responsibility, and I assure you that this will not happen again.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 6,
+          "surface": "take",
+          "lemma": "take",
+          "id": "w13-2",
+          "detail": {
+            "ipa": "/teɪk/",
+            "pos": "v.",
+            "common": "拿；采取；进行；花费",
+            "context": "承担；take responsibility 表示承担责任。本处 take full responsibility 表示“承担全部责任”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 7,
+          "end": 11,
+          "surface": "full",
+          "lemma": "full",
+          "id": "w13-7",
+          "detail": {
+            "ipa": "/fʊl/",
+            "pos": "adj.",
+            "common": "满的；完全的；全面的",
+            "context": "满的。本处 take full responsibility 表示“承担全部责任”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 12,
+          "end": 26,
+          "surface": "responsibility",
+          "lemma": "responsibility",
+          "id": "w13-12",
+          "detail": {
+            "ipa": "/rɪˌspɑːnsəˈbɪləti/",
+            "pos": "n.",
+            "common": "责任；职责；负责",
+            "context": "责任；根据搭配可表示责任意识或承担过错责任。本处 take full responsibility 表示“承担全部责任”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 34,
+          "end": 40,
+          "surface": "assure",
+          "lemma": "assure",
+          "id": "w13-34",
+          "detail": {
+            "ipa": "/əˈʃʊr/",
+            "pos": "v.",
+            "common": "向……保证；使确信",
+            "context": "向……保证；保证同类错误不会再次发生。本处 I assure you 表示“我向你保证”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 64,
+          "end": 70,
+          "surface": "happen",
+          "lemma": "happen",
+          "id": "w13-64",
+          "detail": {
+            "ipa": "/ˈhæpən/",
+            "pos": "v.",
+            "common": "发生；出现",
+            "context": "发生。本处 will not happen again 表示“不会再次发生”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "To make up for it, I will + 解决办法.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 7,
+          "surface": "make",
+          "lemma": "make",
+          "id": "w14-3",
+          "detail": {
+            "ipa": "/meɪk/",
+            "pos": "v.",
+            "common": "制作；使得；作出",
+            "context": "与 up for 搭配表示“弥补”。本处 make up for it 表示“对此作出弥补”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "To make up for my fault, I will satisfy any reasonable request you make.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 7,
+          "surface": "make",
+          "lemma": "make",
+          "id": "w15-3",
+          "detail": {
+            "ipa": "/meɪk/",
+            "pos": "v.",
+            "common": "制作；使得；作出",
+            "context": "与 up for 搭配表示“弥补”。本处 make up for my fault 表示“弥补我的过错”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 18,
+          "end": 23,
+          "surface": "fault",
+          "lemma": "fault",
+          "id": "w15-18",
+          "detail": {
+            "ipa": "/fɔːlt/",
+            "pos": "n.",
+            "common": "过错；责任；故障",
+            "context": "过错；指写信人需要弥补的错误。本处 make up for my fault 表示“弥补我的过错”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 32,
+          "end": 39,
+          "surface": "satisfy",
+          "lemma": "satisfy",
+          "id": "w15-32",
+          "detail": {
+            "ipa": "/ˈsætɪsfaɪ/",
+            "pos": "v.",
+            "common": "满足；使满意；符合（要求）",
+            "context": "满足。本处 satisfy any reasonable request 表示“满足任何合理的要求”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 44,
+          "end": 54,
+          "surface": "reasonable",
+          "lemma": "reasonable",
+          "id": "w15-44",
+          "detail": {
+            "ipa": "/ˈriːzənəbəl/",
+            "pos": "adj.",
+            "common": "合理的；合情理的；公道的",
+            "context": "合理的。本处 satisfy any reasonable request 表示“满足任何合理的要求”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 55,
+          "end": 62,
+          "surface": "request",
+          "lemma": "request",
+          "id": "w15-55",
+          "detail": {
+            "ipa": "/rɪˈkwest/",
+            "pos": "n.",
+            "common": "请求；要求",
+            "context": "请求。本处 satisfy any reasonable request 表示“满足任何合理的要求”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 67,
+          "end": 71,
+          "surface": "make",
+          "lemma": "make",
+          "id": "w15-67",
+          "detail": {
+            "ipa": "/meɪk/",
+            "pos": "v.",
+            "common": "制作；使得；作出",
+            "context": "作出、提出；在此搭配中表示作出某种安排或行动。此处用于“you make”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": "灵活原因：若不是“粗心”，第 2 句可改为：I made this mistake because + 原因.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 24,
+          "end": 28,
+          "surface": "made",
+          "lemma": "make",
+          "id": "w16-24",
+          "detail": {
+            "ipa": "/meɪd/",
+            "pos": "v.",
+            "common": "制作；使得；作出",
+            "context": "犯下；made this mistake 指犯了这个错误。本处 made this mistake 表示“犯下这个错误”。",
+            "form": "make 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 34,
+          "end": 41,
+          "surface": "mistake",
+          "lemma": "mistake",
+          "id": "w16-34",
+          "detail": {
+            "ipa": "/mɪˈsteɪk/",
+            "pos": "n.",
+            "common": "错误；过失",
+            "context": "错误。本处 made this mistake 表示“犯下这个错误”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": "51. Directions:",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 14,
+          "surface": "Directions",
+          "lemma": "direction",
+          "id": "w17-4",
+          "detail": {
+            "ipa": "/dəˈrekʃənz/",
+            "pos": "n.",
+            "common": "方向；指示；说明",
+            "context": "写作要求；引出题目规定的任务与限制。此处用于“Directions”这一表达。",
+            "form": "direction 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": "You have just come back from Canada and found a music CD in your luggage that you forgot to return to Bob, your landlord there. Write him a letter to",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 14,
+          "end": 18,
+          "surface": "come",
+          "lemma": "come",
+          "id": "w18-14",
+          "detail": {
+            "ipa": "/kʌm/",
+            "pos": "v.",
+            "common": "来；来到",
+            "context": "来。此处用于“just come back from”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 19,
+          "end": 23,
+          "surface": "back",
+          "lemma": "back",
+          "id": "w18-19",
+          "detail": {
+            "ipa": "/bæk/",
+            "pos": "adv.",
+            "common": "回去；回来；向后",
+            "context": "回去。此处用于“come back from Canada”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 40,
+          "end": 45,
+          "surface": "found",
+          "lemma": "find",
+          "id": "w18-40",
+          "detail": {
+            "ipa": "/faʊnd/",
+            "pos": "v.",
+            "common": "找到；发现",
+            "context": "发现、觉得；find + 对象 + 形容词用于表达评价。此处用于“and found a music”这一表达。",
+            "form": "find 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 48,
+          "end": 53,
+          "surface": "music",
+          "lemma": "music",
+          "id": "w18-48",
+          "detail": {
+            "ipa": "/ˈmjuːzɪk/",
+            "pos": "n.",
+            "common": "音乐",
+            "context": "音乐。本处 music CD 表示“音乐光盘”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 54,
+          "end": 56,
+          "surface": "CD",
+          "lemma": "cd",
+          "id": "w18-54",
+          "detail": {
+            "ipa": "/ˌsiːˈdiː/",
+            "pos": "n.",
+            "common": "光盘；唱片",
+            "context": "光盘。本处 music CD 表示“音乐光盘”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 65,
+          "end": 72,
+          "surface": "luggage",
+          "lemma": "luggage",
+          "id": "w18-65",
+          "detail": {
+            "ipa": "/ˈlʌɡɪdʒ/",
+            "pos": "n.",
+            "common": "行李",
+            "context": "行李；道歉情境中误把他人的光盘放入行李。本处 your luggage 表示“你的行李”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 82,
+          "end": 88,
+          "surface": "forgot",
+          "lemma": "forget",
+          "id": "w18-82",
+          "detail": {
+            "ipa": "/fərˈɡɑːt/",
+            "pos": "v.",
+            "common": "忘记；遗忘",
+            "context": "忘记。本处 forgot to return 表示“忘记归还”。",
+            "form": "forget 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 92,
+          "end": 98,
+          "surface": "return",
+          "lemma": "return",
+          "id": "w18-92",
+          "detail": {
+            "ipa": "/rɪˈtɜːrn/",
+            "pos": "v.",
+            "common": "归还；返回；回报",
+            "context": "归还；此处是把不属于自己的光盘还给对方。本处 forgot to return 表示“忘记归还”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 112,
+          "end": 120,
+          "surface": "landlord",
+          "lemma": "landlord",
+          "id": "w18-112",
+          "detail": {
+            "ipa": "/ˈlændlɔːrd/",
+            "pos": "n.",
+            "common": "房东；地主",
+            "context": "房东；道歉信的收信人是出租房屋给写信人的人。本处 your landlord 表示“你的房东”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 128,
+          "end": 133,
+          "surface": "Write",
+          "lemma": "write",
+          "id": "w18-128",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。此处用于“Write him a”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 140,
+          "end": 146,
+          "surface": "letter",
+          "lemma": "letter",
+          "id": "w18-140",
+          "detail": {
+            "ipa": "/ˈletər/",
+            "pos": "n.",
+            "common": "信；字母",
+            "context": "信。此处用于“a letter to”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "text": "1) make an apology, and2) suggest a solution.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 7,
+          "surface": "make",
+          "lemma": "make",
+          "id": "w19-3",
+          "detail": {
+            "ipa": "/meɪk/",
+            "pos": "v.",
+            "common": "制作；使得；作出",
+            "context": "作出、提出；在此搭配中表示作出某种安排或行动。本处 make an apology 表示“作出道歉”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 11,
+          "end": 18,
+          "surface": "apology",
+          "lemma": "apology",
+          "id": "w19-11",
+          "detail": {
+            "ipa": "/əˈpɑːlədʒi/",
+            "pos": "n.",
+            "common": "道歉；歉意",
+            "context": "道歉、歉意；对自己的过错表示抱歉。本处 make an apology 表示“作出道歉”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 26,
+          "end": 33,
+          "surface": "suggest",
+          "lemma": "suggest",
+          "id": "w19-26",
+          "detail": {
+            "ipa": "/səˈdʒest/",
+            "pos": "v.",
+            "common": "建议；提议；表明",
+            "context": "建议、提出；指提出解决问题的办法或保护措施。本处 suggest a solution 表示“提出解决办法”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 36,
+          "end": 44,
+          "surface": "solution",
+          "lemma": "solution",
+          "id": "w19-36",
+          "detail": {
+            "ipa": "/səˈluːʃən/",
+            "pos": "n.",
+            "common": "解决办法；解决方案",
+            "context": "解决办法。本处 suggest a solution 表示“提出解决办法”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "text": "You should write about 100 words on ANSWER SHEET 2.Do not sign your own name at the end of the letter. Use “Li Ming” instead.Do not write the address. (10 points)",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 11,
+          "end": 16,
+          "surface": "write",
+          "lemma": "write",
+          "id": "w20-11",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。此处用于“should write about 100 words”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 27,
+          "end": 32,
+          "surface": "words",
+          "lemma": "word",
+          "id": "w20-27",
+          "detail": {
+            "ipa": "/wɜːrdz/",
+            "pos": "n.",
+            "common": "单词；词；话语",
+            "context": "单词；这里用于计算题目要求的写作长度。本处 about 100 words 表示“大约一百词，规定写作长度”。",
+            "form": "word 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "surface": "ANSWER",
+          "lemma": "answer",
+          "id": "w20-36",
+          "detail": {
+            "ipa": "/ˈænsər/",
+            "pos": "n.",
+            "common": "答案；答复；回答",
+            "context": "答案。此处用于“on ANSWER SHEET 2.Do”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 43,
+          "end": 48,
+          "surface": "SHEET",
+          "lemma": "sheet",
+          "id": "w20-43",
+          "detail": {
+            "ipa": "/ʃiːt/",
+            "pos": "n.",
+            "common": "纸张；表单；薄片",
+            "context": "纸张；ANSWER SHEET 指答题纸。此处用于“ANSWER SHEET 2.Do not”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 58,
+          "end": 62,
+          "surface": "sign",
+          "lemma": "sign",
+          "id": "w20-58",
+          "detail": {
+            "ipa": "/saɪn/",
+            "pos": "v.",
+            "common": "签名；署名；签署",
+            "context": "署名；题干要求不要写自己的真实姓名。本处 sign your own name 表示“署上你自己的姓名”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 72,
+          "end": 76,
+          "surface": "name",
+          "lemma": "name",
+          "id": "w20-72",
+          "detail": {
+            "ipa": "/neɪm/",
+            "pos": "n./v.",
+            "common": "名字；名称；命名",
+            "context": "名字。本处 sign your own name 表示“署上你自己的姓名”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 84,
+          "end": 87,
+          "surface": "end",
+          "lemma": "end",
+          "id": "w20-84",
+          "detail": {
+            "ipa": "/end/",
+            "pos": "n./v.",
+            "common": "结尾；结束；末端",
+            "context": "结尾。本处 the end of the letter 表示“书信的结尾”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 95,
+          "end": 101,
+          "surface": "letter",
+          "lemma": "letter",
+          "id": "w20-95",
+          "detail": {
+            "ipa": "/ˈletər/",
+            "pos": "n.",
+            "common": "信；字母",
+            "context": "信。本处 the end of the letter 表示“书信的结尾”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 103,
+          "end": 106,
+          "surface": "Use",
+          "lemma": "use",
+          "id": "w20-103",
+          "detail": {
+            "ipa": "/juːz/",
+            "pos": "v.",
+            "common": "使用；利用",
+            "context": "使用。本处 Use “Li Ming” instead 表示“用“李明”代替真实姓名”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 117,
+          "end": 124,
+          "surface": "instead",
+          "lemma": "instead",
+          "id": "w20-117",
+          "detail": {
+            "ipa": "/ɪnˈsted/",
+            "pos": "adv.",
+            "common": "代替；反而",
+            "context": "代替。本处 Use “Li Ming” instead 表示“用“李明”代替真实姓名”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 132,
+          "end": 137,
+          "surface": "write",
+          "lemma": "write",
+          "id": "w20-132",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。本处 write the address 表示“写出地址”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 142,
+          "end": 149,
+          "surface": "address",
+          "lemma": "address",
+          "id": "w20-142",
+          "detail": {
+            "ipa": "/ˈædres/",
+            "pos": "n.",
+            "common": "地址；通信地址",
+            "context": "地址；题干说明不必写通信地址。本处 write the address 表示“写出地址”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 155,
+          "end": 161,
+          "surface": "points",
+          "lemma": "point",
+          "id": "w20-155",
+          "detail": {
+            "ipa": "/pɔɪnts/",
+            "pos": "n.",
+            "common": "分数；要点；观点",
+            "context": "分；这里表示这道题的分值。此处用于“points”这一表达。",
+            "form": "point 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "text": "I sincerely apologize for failing to return your music CD.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 11,
+          "surface": "sincerely",
+          "lemma": "sincerely",
+          "id": "w21-2",
+          "detail": {
+            "ipa": "/sɪnˈsɪrli/",
+            "pos": "adv.",
+            "common": "真诚地；诚挚地",
+            "context": "真诚地；正文中表示诚恳态度，落款 Yours sincerely 则是礼貌结尾。本处 sincerely apologize 表示“诚挚地道歉”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 12,
+          "end": 21,
+          "surface": "apologize",
+          "lemma": "apologize",
+          "id": "w21-12",
+          "detail": {
+            "ipa": "/əˈpɑːlədʒaɪz/",
+            "pos": "v.",
+            "common": "道歉；认错",
+            "context": "道歉；为信中承认的过失表达歉意。本处 sincerely apologize 表示“诚挚地道歉”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 26,
+          "end": 33,
+          "surface": "failing",
+          "lemma": "fail",
+          "id": "w21-26",
+          "detail": {
+            "ipa": "/feɪlɪŋ/",
+            "pos": "v.",
+            "common": "未能做到；失败；不及格",
+            "context": "未能做到。本处 failing to return 表示“未能归还”。",
+            "form": "fail 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 37,
+          "end": 43,
+          "surface": "return",
+          "lemma": "return",
+          "id": "w21-37",
+          "detail": {
+            "ipa": "/rɪˈtɜːrn/",
+            "pos": "v.",
+            "common": "归还；返回；回报",
+            "context": "归还；此处是把不属于自己的光盘还给对方。本处 failing to return 表示“未能归还”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 49,
+          "end": 54,
+          "surface": "music",
+          "lemma": "music",
+          "id": "w21-49",
+          "detail": {
+            "ipa": "/ˈmjuːzɪk/",
+            "pos": "n.",
+            "common": "音乐",
+            "context": "音乐。本处 music CD 表示“音乐光盘”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 55,
+          "end": 57,
+          "surface": "CD",
+          "lemma": "cd",
+          "id": "w21-55",
+          "detail": {
+            "ipa": "/ˌsiːˈdiː/",
+            "pos": "n.",
+            "common": "光盘；唱片",
+            "context": "光盘。本处 music CD 表示“音乐光盘”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "text": "I made this mistake because I was so careless that I failed to check my luggage carefully before leaving Canada.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 6,
+          "surface": "made",
+          "lemma": "make",
+          "id": "w22-2",
+          "detail": {
+            "ipa": "/meɪd/",
+            "pos": "v.",
+            "common": "制作；使得；作出",
+            "context": "犯下；made this mistake 指犯了这个错误。本处 made this mistake 表示“犯下这个错误”。",
+            "form": "make 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 12,
+          "end": 19,
+          "surface": "mistake",
+          "lemma": "mistake",
+          "id": "w22-12",
+          "detail": {
+            "ipa": "/mɪˈsteɪk/",
+            "pos": "n.",
+            "common": "错误；过失",
+            "context": "错误。本处 made this mistake 表示“犯下这个错误”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 37,
+          "end": 45,
+          "surface": "careless",
+          "lemma": "careless",
+          "id": "w22-37",
+          "detail": {
+            "ipa": "/ˈkerləs/",
+            "pos": "adj.",
+            "common": "粗心的；疏忽的",
+            "context": "粗心的。本处 so careless 表示“如此粗心”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 53,
+          "end": 59,
+          "surface": "failed",
+          "lemma": "fail",
+          "id": "w22-53",
+          "detail": {
+            "ipa": "/feɪld/",
+            "pos": "v.",
+            "common": "未能做到；失败；不及格",
+            "context": "未能做到。本处 failed to check my luggage carefully 表示“未能仔细检查行李”。",
+            "form": "fail 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 63,
+          "end": 68,
+          "surface": "check",
+          "lemma": "check",
+          "id": "w22-63",
+          "detail": {
+            "ipa": "/tʃek/",
+            "pos": "v.",
+            "common": "检查；核实；检查步骤",
+            "context": "检查。本处 failed to check my luggage carefully 表示“未能仔细检查行李”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 72,
+          "end": 79,
+          "surface": "luggage",
+          "lemma": "luggage",
+          "id": "w22-72",
+          "detail": {
+            "ipa": "/ˈlʌɡɪdʒ/",
+            "pos": "n.",
+            "common": "行李",
+            "context": "行李；道歉情境中误把他人的光盘放入行李。本处 failed to check my luggage carefully 表示“未能仔细检查行李”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 80,
+          "end": 89,
+          "surface": "carefully",
+          "lemma": "carefully",
+          "id": "w22-80",
+          "detail": {
+            "ipa": "/ˈkerfəli/",
+            "pos": "adv.",
+            "common": "仔细地；小心地",
+            "context": "仔细地。本处 failed to check my luggage carefully 表示“未能仔细检查行李”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 97,
+          "end": 104,
+          "surface": "leaving",
+          "lemma": "leave",
+          "id": "w22-97",
+          "detail": {
+            "ipa": "/liːvɪŋ/",
+            "pos": "v.",
+            "common": "离开；留下",
+            "context": "离开；这里指离开加拿大前检查行李。此处用于“before leaving Canada”这一表达。",
+            "form": "leave 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "text": "I take full responsibility, and I assure you that this will not happen again.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 6,
+          "surface": "take",
+          "lemma": "take",
+          "id": "w23-2",
+          "detail": {
+            "ipa": "/teɪk/",
+            "pos": "v.",
+            "common": "拿；采取；进行；花费",
+            "context": "承担；take responsibility 表示承担责任。本处 take full responsibility 表示“承担全部责任”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 7,
+          "end": 11,
+          "surface": "full",
+          "lemma": "full",
+          "id": "w23-7",
+          "detail": {
+            "ipa": "/fʊl/",
+            "pos": "adj.",
+            "common": "满的；完全的；全面的",
+            "context": "满的。本处 take full responsibility 表示“承担全部责任”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 12,
+          "end": 26,
+          "surface": "responsibility",
+          "lemma": "responsibility",
+          "id": "w23-12",
+          "detail": {
+            "ipa": "/rɪˌspɑːnsəˈbɪləti/",
+            "pos": "n.",
+            "common": "责任；职责；负责",
+            "context": "责任；根据搭配可表示责任意识或承担过错责任。本处 take full responsibility 表示“承担全部责任”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 34,
+          "end": 40,
+          "surface": "assure",
+          "lemma": "assure",
+          "id": "w23-34",
+          "detail": {
+            "ipa": "/əˈʃʊr/",
+            "pos": "v.",
+            "common": "向……保证；使确信",
+            "context": "向……保证；保证同类错误不会再次发生。本处 I assure you 表示“我向你保证”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 64,
+          "end": 70,
+          "surface": "happen",
+          "lemma": "happen",
+          "id": "w23-64",
+          "detail": {
+            "ipa": "/ˈhæpən/",
+            "pos": "v.",
+            "common": "发生；出现",
+            "context": "发生。本处 will not happen again 表示“不会再次发生”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "text": "To make up for it, I will send the CD back to you by express mail tomorrow.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 7,
+          "surface": "make",
+          "lemma": "make",
+          "id": "w24-3",
+          "detail": {
+            "ipa": "/meɪk/",
+            "pos": "v.",
+            "common": "制作；使得；作出",
+            "context": "与 up for 搭配表示“弥补”。本处 make up for it 表示“对此作出弥补”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 26,
+          "end": 30,
+          "surface": "send",
+          "lemma": "send",
+          "id": "w24-26",
+          "detail": {
+            "ipa": "/send/",
+            "pos": "v.",
+            "common": "寄送；发送；派遣",
+            "context": "寄送。此处用于“will send the CD”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 35,
+          "end": 37,
+          "surface": "CD",
+          "lemma": "cd",
+          "id": "w24-35",
+          "detail": {
+            "ipa": "/ˌsiːˈdiː/",
+            "pos": "n.",
+            "common": "光盘；唱片",
+            "context": "光盘。此处用于“the CD back to”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 38,
+          "end": 42,
+          "surface": "back",
+          "lemma": "back",
+          "id": "w24-38",
+          "detail": {
+            "ipa": "/bæk/",
+            "pos": "adv.",
+            "common": "回去；回来；向后",
+            "context": "回去。此处用于“CD back to you”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 53,
+          "end": 60,
+          "surface": "express",
+          "lemma": "express",
+          "id": "w24-53",
+          "detail": {
+            "ipa": "/ɪkˈspres/",
+            "pos": "v.",
+            "common": "表达；表示",
+            "context": "表达。本处 express mail 表示“快递邮件”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 61,
+          "end": 65,
+          "surface": "mail",
+          "lemma": "mail",
+          "id": "w24-61",
+          "detail": {
+            "ipa": "/meɪl/",
+            "pos": "n.",
+            "common": "邮件；邮政",
+            "context": "邮件。本处 express mail 表示“快递邮件”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 66,
+          "end": 74,
+          "surface": "tomorrow",
+          "lemma": "tomorrow",
+          "id": "w24-66",
+          "detail": {
+            "ipa": "/təˈmɑːroʊ/",
+            "pos": "adv./n.",
+            "common": "明天；未来",
+            "context": "明天。此处用于“mail tomorrow”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    }
+  ]
+}

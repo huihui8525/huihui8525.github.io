@@ -1,0 +1,55 @@
+.unified-homework-page .homework-reference-question {
+  margin-top: 14px;
+}
+
+.unified-homework-page .homework-reference-question .homework-question-heading {
+  margin: 0 0 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(139, 108, 63, 0.22);
+}
+
+.unified-homework-page .homework-reference-question > .homework-translation {
+  margin-top: 16px;
+}
+
+/*
+ * Unified model-answer typography for combined homework 6-11.
+ * Homework 5 is the accepted reference: 18px with a 1.68 line-height.
+ * Keep each page's existing alignment and limit the rule to the six target pages.
+ */
+main[data-homework-wordtips$="/model-6.json"] .homework-reference-question .homework-question,
+main[data-homework-wordtips$="/combined-model7.json"] .homework-reference-question .homework-question,
+main[data-homework-wordtips$="/model-8.json"] .homework-reference-question .homework-question,
+main[data-homework-source-route$="/notice-2020/"] .homework-reference-question .homework-question,
+main[data-homework-wordtips$="/2019.json"] .homework-reference-question .homework-question,
+main[data-homework-wordtips$="/2023.json"] .homework-reference-question .homework-question {
+  font-size: 18px;
+  line-height: 1.68;
+}
+
+main[data-homework-wordtips$="/model-6.json"] .homework-model-answer :is(.notice-en, .homework-salutation, .homework-signoff p, .notice-paper-title, .notice-paper-date),
+main[data-homework-wordtips$="/combined-model7.json"] .homework-model-answer :is(.notice-en, .homework-salutation, .homework-signoff p, .notice-paper-title, .notice-paper-date),
+main[data-homework-wordtips$="/model-8.json"] .homework-model-answer :is(.notice-en, .homework-salutation, .homework-signoff p, .notice-paper-title, .notice-paper-date),
+main[data-homework-source-route$="/notice-2020/"] .homework-model-answer :is(.notice-en, .homework-salutation, .homework-signoff p, .notice-paper-title, .notice-paper-date),
+main[data-homework-wordtips$="/2019.json"] .homework-model-answer :is(.notice-en, .homework-salutation, .homework-signoff p, .notice-paper-title, .notice-paper-date),
+main[data-homework-wordtips$="/2023.json"] .homework-model-answer :is(.notice-en, .homework-salutation, .homework-signoff p, .notice-paper-title, .notice-paper-date) {
+  font-size: 18px;
+  line-height: 1.68;
+}
+
+.writing-page main[data-homework-source-route$="/notice-2020/"] .homework-model-answer .notice-paper-title.small-expression,
+.writing-page main[data-homework-source-route$="/notice-2020/"] .homework-model-answer .notice-paper-date.small-expression {
+  font-size: 18px;
+  line-height: 1.68;
+}
+
+@media (max-width: 520px) {
+  .unified-homework-page .homework-reference-question {
+    margin-top: 12px;
+  }
+
+  .unified-homework-page .homework-reference-question .homework-question-heading {
+    margin-bottom: 12px;
+    padding-bottom: 9px;
+  }
+}

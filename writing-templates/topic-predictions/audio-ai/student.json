@@ -1,0 +1,2361 @@
+{
+  "version": 1,
+  "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/ai/",
+  "blocks": [
+    {
+      "id": "block-001",
+      "chartId": "chart-1",
+      "selector": "#chart-1 .theme-block .en-phrase",
+      "displayText": "AI-assisted learning",
+      "spokenText": "AI-assisted learning",
+      "meaning": "人工智能辅助学习",
+      "kind": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 2,
+          "surface": "AI",
+          "key": "ai",
+          "audioId": "ai-005"
+        },
+        {
+          "start": 3,
+          "end": 11,
+          "surface": "assisted",
+          "key": "assisted",
+          "audioId": "ai-010"
+        },
+        {
+          "start": 12,
+          "end": 20,
+          "surface": "learning",
+          "key": "learning",
+          "audioId": "ai-031"
+        }
+      ],
+      "audioId": "ai-061"
+    },
+    {
+      "id": "block-002",
+      "chartId": "chart-1",
+      "selector": "#chart-1 .name-block .en-phrase",
+      "displayText": "students' main purposes for using AI learning tools at a university",
+      "spokenText": "students' main purposes for using AI learning tools at a university",
+      "meaning": "某高校学生使用人工智能学习工具的主要目的调查",
+      "kind": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "students'",
+          "key": "students'",
+          "audioId": "ai-049"
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "main",
+          "key": "main",
+          "audioId": "ai-032"
+        },
+        {
+          "start": 15,
+          "end": 23,
+          "surface": "purposes",
+          "key": "purposes",
+          "audioId": "ai-046"
+        },
+        {
+          "start": 24,
+          "end": 27,
+          "surface": "for",
+          "key": "for",
+          "audioId": "ai-021"
+        },
+        {
+          "start": 28,
+          "end": 33,
+          "surface": "using",
+          "key": "using",
+          "audioId": "ai-060"
+        },
+        {
+          "start": 34,
+          "end": 36,
+          "surface": "AI",
+          "key": "ai",
+          "audioId": "ai-005"
+        },
+        {
+          "start": 37,
+          "end": 45,
+          "surface": "learning",
+          "key": "learning",
+          "audioId": "ai-031"
+        },
+        {
+          "start": 46,
+          "end": 51,
+          "surface": "tools",
+          "key": "tools",
+          "audioId": "ai-056"
+        },
+        {
+          "start": 52,
+          "end": 54,
+          "surface": "at",
+          "key": "at",
+          "audioId": "ai-011"
+        },
+        {
+          "start": 55,
+          "end": 56,
+          "surface": "a",
+          "key": "a",
+          "audioId": "ai-001"
+        },
+        {
+          "start": 57,
+          "end": 67,
+          "surface": "university",
+          "key": "university",
+          "audioId": "ai-058"
+        }
+      ],
+      "audioId": "ai-062"
+    },
+    {
+      "id": "block-003",
+      "chartId": "chart-1",
+      "selector": "#chart-1 .variable-list li:nth-child(1) p",
+      "displayText": "understanding difficult concepts",
+      "spokenText": "understanding difficult concepts",
+      "meaning": "理解知识难点",
+      "kind": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 13,
+          "surface": "understanding",
+          "key": "understanding",
+          "audioId": "ai-057"
+        },
+        {
+          "start": 14,
+          "end": 23,
+          "surface": "difficult",
+          "key": "difficult",
+          "audioId": "ai-015"
+        },
+        {
+          "start": 24,
+          "end": 32,
+          "surface": "concepts",
+          "key": "concepts",
+          "audioId": "ai-012"
+        }
+      ],
+      "audioId": "ai-063"
+    },
+    {
+      "id": "block-004",
+      "chartId": "chart-1",
+      "selector": "#chart-1 .variable-list li:nth-child(2) p",
+      "displayText": "language learning",
+      "spokenText": "language learning",
+      "meaning": "语言学习",
+      "kind": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "language",
+          "key": "language",
+          "audioId": "ai-030"
+        },
+        {
+          "start": 9,
+          "end": 17,
+          "surface": "learning",
+          "key": "learning",
+          "audioId": "ai-031"
+        }
+      ],
+      "audioId": "ai-064"
+    },
+    {
+      "id": "block-005",
+      "chartId": "chart-1",
+      "selector": "#chart-1 .variable-list li:nth-child(3) p",
+      "displayText": "organizing study materials ‼️organize v.组织/整理",
+      "spokenText": "organizing study materials",
+      "meaning": "整理学习资料",
+      "kind": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "organizing",
+          "key": "organizing",
+          "audioId": "ai-040"
+        },
+        {
+          "start": 11,
+          "end": 16,
+          "surface": "study",
+          "key": "study",
+          "audioId": "ai-050"
+        },
+        {
+          "start": 17,
+          "end": 26,
+          "surface": "materials",
+          "key": "materials",
+          "audioId": "ai-033"
+        },
+        {
+          "start": 29,
+          "end": 37,
+          "surface": "organize",
+          "key": "organize",
+          "audioId": "ai-039"
+        }
+      ],
+      "audioId": "ai-065"
+    },
+    {
+      "id": "block-006",
+      "chartId": "chart-1",
+      "selector": "#chart-1 .variable-list li:nth-child(4) p",
+      "displayText": "generating ideas",
+      "spokenText": "generating ideas",
+      "meaning": "激发创意",
+      "kind": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "generating",
+          "key": "generating",
+          "audioId": "ai-023"
+        },
+        {
+          "start": 11,
+          "end": 16,
+          "surface": "ideas",
+          "key": "ideas",
+          "audioId": "ai-025"
+        }
+      ],
+      "audioId": "ai-066"
+    },
+    {
+      "id": "block-007",
+      "chartId": "chart-1",
+      "selector": "#chart-1 .variable-list li:nth-child(5) p",
+      "displayText": "other purposes",
+      "spokenText": "other purposes",
+      "meaning": "其他",
+      "kind": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "other",
+          "key": "other",
+          "audioId": "ai-041"
+        },
+        {
+          "start": 6,
+          "end": 14,
+          "surface": "purposes",
+          "key": "purposes",
+          "audioId": "ai-046"
+        }
+      ],
+      "audioId": "ai-067"
+    },
+    {
+      "id": "block-008",
+      "chartId": "chart-1",
+      "selector": "#chart-1 .word-list li:nth-child(1) strong[lang=\"en\"]",
+      "displayText": "purpose",
+      "spokenText": "purpose",
+      "meaning": "目的",
+      "kind": "word",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "purpose",
+          "key": "purpose",
+          "audioId": "ai-045"
+        }
+      ],
+      "audioId": "ai-045"
+    },
+    {
+      "id": "block-009",
+      "chartId": "chart-1",
+      "selector": "#chart-1 .word-list li:nth-child(2) strong[lang=\"en\"]",
+      "displayText": "assist",
+      "spokenText": "assist",
+      "meaning": "帮助；协助",
+      "kind": "word",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "assist",
+          "key": "assist",
+          "audioId": "ai-009"
+        }
+      ],
+      "audioId": "ai-009"
+    },
+    {
+      "id": "block-010",
+      "chartId": "chart-1",
+      "selector": "#chart-1 .word-list li:nth-child(3) strong[lang=\"en\"]",
+      "displayText": "tool",
+      "spokenText": "tool",
+      "meaning": "工具",
+      "kind": "word",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "tool",
+          "key": "tool",
+          "audioId": "ai-055"
+        }
+      ],
+      "audioId": "ai-055"
+    },
+    {
+      "id": "block-011",
+      "chartId": "chart-1",
+      "selector": "#chart-1 .word-list li:nth-child(4) strong[lang=\"en\"]",
+      "displayText": "materials",
+      "spokenText": "materials",
+      "meaning": "资料",
+      "kind": "word",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "materials",
+          "key": "materials",
+          "audioId": "ai-033"
+        }
+      ],
+      "audioId": "ai-033"
+    },
+    {
+      "id": "block-012",
+      "chartId": "chart-1",
+      "selector": "#chart-1 .word-list li:nth-child(5) strong[lang=\"en\"]",
+      "displayText": "generate",
+      "spokenText": "generate",
+      "meaning": "激发",
+      "kind": "word",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "generate",
+          "key": "generate",
+          "audioId": "ai-022"
+        }
+      ],
+      "audioId": "ai-022"
+    },
+    {
+      "id": "block-013",
+      "chartId": "chart-1",
+      "selector": "#chart-1 .memory-list li:nth-child(1) p",
+      "displayText": "offering easier access to knowledge",
+      "spokenText": "offering easier access to knowledge",
+      "meaning": "使知识更易获取",
+      "kind": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "offering",
+          "key": "offering",
+          "audioId": "ai-038"
+        },
+        {
+          "start": 9,
+          "end": 15,
+          "surface": "easier",
+          "key": "easier",
+          "audioId": "ai-016"
+        },
+        {
+          "start": 16,
+          "end": 22,
+          "surface": "access",
+          "key": "access",
+          "audioId": "ai-002"
+        },
+        {
+          "start": 23,
+          "end": 25,
+          "surface": "to",
+          "key": "to",
+          "audioId": "ai-054"
+        },
+        {
+          "start": 26,
+          "end": 35,
+          "surface": "knowledge",
+          "key": "knowledge",
+          "audioId": "ai-029"
+        }
+      ],
+      "audioId": "ai-068"
+    },
+    {
+      "id": "block-014",
+      "chartId": "chart-1",
+      "selector": "#chart-1 .memory-list li:nth-child(2) p",
+      "displayText": "improving study efficiency",
+      "spokenText": "improving study efficiency",
+      "meaning": "提高学习效率",
+      "kind": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "improving",
+          "key": "improving",
+          "audioId": "ai-026"
+        },
+        {
+          "start": 10,
+          "end": 15,
+          "surface": "study",
+          "key": "study",
+          "audioId": "ai-050"
+        },
+        {
+          "start": 16,
+          "end": 26,
+          "surface": "efficiency",
+          "key": "efficiency",
+          "audioId": "ai-017"
+        }
+      ],
+      "audioId": "ai-069"
+    },
+    {
+      "id": "block-015",
+      "chartId": "chart-1",
+      "selector": "#chart-1 .memory-list li:nth-child(3) p",
+      "displayText": "allowing greater flexibility in learning",
+      "spokenText": "allowing greater flexibility in learning",
+      "meaning": "让学习更加灵活",
+      "kind": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "allowing",
+          "key": "allowing",
+          "audioId": "ai-006"
+        },
+        {
+          "start": 9,
+          "end": 16,
+          "surface": "greater",
+          "key": "greater",
+          "audioId": "ai-024"
+        },
+        {
+          "start": 17,
+          "end": 28,
+          "surface": "flexibility",
+          "key": "flexibility",
+          "audioId": "ai-020"
+        },
+        {
+          "start": 29,
+          "end": 31,
+          "surface": "in",
+          "key": "in",
+          "audioId": "ai-027"
+        },
+        {
+          "start": 32,
+          "end": 40,
+          "surface": "learning",
+          "key": "learning",
+          "audioId": "ai-031"
+        }
+      ],
+      "audioId": "ai-070"
+    },
+    {
+      "id": "block-016",
+      "chartId": "chart-1",
+      "selector": "#chart-1 .cause-lead:nth-of-type(1)",
+      "displayText": "总论：Several factors may account for these findings.",
+      "spokenText": "Several factors may account for these findings.",
+      "meaning": "若干因素可能解释这些调查结果。",
+      "kind": "template_sentence",
+      "tokens": [
+        {
+          "start": 3,
+          "end": 10,
+          "surface": "Several",
+          "key": "several",
+          "audioId": "ai-048"
+        },
+        {
+          "start": 11,
+          "end": 18,
+          "surface": "factors",
+          "key": "factors",
+          "audioId": "ai-018"
+        },
+        {
+          "start": 19,
+          "end": 22,
+          "surface": "may",
+          "key": "may",
+          "audioId": "ai-034"
+        },
+        {
+          "start": 23,
+          "end": 30,
+          "surface": "account",
+          "key": "account",
+          "audioId": "ai-003"
+        },
+        {
+          "start": 31,
+          "end": 34,
+          "surface": "for",
+          "key": "for",
+          "audioId": "ai-021"
+        },
+        {
+          "start": 35,
+          "end": 40,
+          "surface": "these",
+          "key": "these",
+          "audioId": "ai-051"
+        },
+        {
+          "start": 41,
+          "end": 49,
+          "surface": "findings",
+          "key": "findings",
+          "audioId": "ai-019"
+        }
+      ],
+      "audioId": "ai-071"
+    },
+    {
+      "id": "block-017",
+      "chartId": "chart-2",
+      "selector": "#chart-2 .theme-block .en-phrase",
+      "displayText": "AI-assisted learning",
+      "spokenText": "AI-assisted learning",
+      "meaning": "AI辅助学习",
+      "kind": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 2,
+          "surface": "AI",
+          "key": "ai",
+          "audioId": "ai-005"
+        },
+        {
+          "start": 3,
+          "end": 11,
+          "surface": "assisted",
+          "key": "assisted",
+          "audioId": "ai-010"
+        },
+        {
+          "start": 12,
+          "end": 20,
+          "surface": "learning",
+          "key": "learning",
+          "audioId": "ai-031"
+        }
+      ],
+      "audioId": "ai-061"
+    },
+    {
+      "id": "block-018",
+      "chartId": "chart-2",
+      "selector": "#chart-2 .name-block .en-phrase",
+      "displayText": "students' use of AI learning tools and main concerns at a university",
+      "spokenText": "students' use of AI learning tools and main concerns at a university",
+      "meaning": "某高校学生使用AI学习工具的情况与首要关注点",
+      "kind": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "students'",
+          "key": "students'",
+          "audioId": "ai-049"
+        },
+        {
+          "start": 10,
+          "end": 13,
+          "surface": "use",
+          "key": "use",
+          "audioId": "ai-059"
+        },
+        {
+          "start": 14,
+          "end": 16,
+          "surface": "of",
+          "key": "of",
+          "audioId": "ai-037"
+        },
+        {
+          "start": 17,
+          "end": 19,
+          "surface": "AI",
+          "key": "ai",
+          "audioId": "ai-005"
+        },
+        {
+          "start": 20,
+          "end": 28,
+          "surface": "learning",
+          "key": "learning",
+          "audioId": "ai-031"
+        },
+        {
+          "start": 29,
+          "end": 34,
+          "surface": "tools",
+          "key": "tools",
+          "audioId": "ai-056"
+        },
+        {
+          "start": 35,
+          "end": 38,
+          "surface": "and",
+          "key": "and",
+          "audioId": "ai-007"
+        },
+        {
+          "start": 39,
+          "end": 43,
+          "surface": "main",
+          "key": "main",
+          "audioId": "ai-032"
+        },
+        {
+          "start": 44,
+          "end": 52,
+          "surface": "concerns",
+          "key": "concerns",
+          "audioId": "ai-013"
+        },
+        {
+          "start": 53,
+          "end": 55,
+          "surface": "at",
+          "key": "at",
+          "audioId": "ai-011"
+        },
+        {
+          "start": 56,
+          "end": 57,
+          "surface": "a",
+          "key": "a",
+          "audioId": "ai-001"
+        },
+        {
+          "start": 58,
+          "end": 68,
+          "surface": "university",
+          "key": "university",
+          "audioId": "ai-058"
+        }
+      ],
+      "audioId": "ai-072"
+    },
+    {
+      "id": "block-019",
+      "chartId": "chart-2",
+      "selector": "#chart-2 .variable-list li:nth-child(1) p",
+      "displayText": "regular use",
+      "spokenText": "regular use",
+      "meaning": "经常使用",
+      "kind": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "regular",
+          "key": "regular",
+          "audioId": "ai-047"
+        },
+        {
+          "start": 8,
+          "end": 11,
+          "surface": "use",
+          "key": "use",
+          "audioId": "ai-059"
+        }
+      ],
+      "audioId": "ai-073"
+    },
+    {
+      "id": "block-020",
+      "chartId": "chart-2",
+      "selector": "#chart-2 .variable-list li:nth-child(2) p",
+      "displayText": "occasional use",
+      "spokenText": "occasional use",
+      "meaning": "偶尔使用",
+      "kind": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "occasional",
+          "key": "occasional",
+          "audioId": "ai-036"
+        },
+        {
+          "start": 11,
+          "end": 14,
+          "surface": "use",
+          "key": "use",
+          "audioId": "ai-059"
+        }
+      ],
+      "audioId": "ai-074"
+    },
+    {
+      "id": "block-021",
+      "chartId": "chart-2",
+      "selector": "#chart-2 .variable-list li:nth-child(3) p",
+      "displayText": "non-use",
+      "spokenText": "non-use",
+      "meaning": "从不使用",
+      "kind": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "non-use",
+          "key": "non-use",
+          "audioId": "ai-035"
+        }
+      ],
+      "audioId": "ai-035"
+    },
+    {
+      "id": "block-022",
+      "chartId": "chart-2",
+      "selector": "#chart-2 .variable-list li:nth-child(4) p",
+      "displayText": "answer accuracy",
+      "spokenText": "answer accuracy",
+      "meaning": "答案准确性",
+      "kind": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "answer",
+          "key": "answer",
+          "audioId": "ai-008"
+        },
+        {
+          "start": 7,
+          "end": 15,
+          "surface": "accuracy",
+          "key": "accuracy",
+          "audioId": "ai-004"
+        }
+      ],
+      "audioId": "ai-075"
+    },
+    {
+      "id": "block-023",
+      "chartId": "chart-2",
+      "selector": "#chart-2 .variable-list li:nth-child(5) p",
+      "displayText": "independent thinking",
+      "spokenText": "independent thinking",
+      "meaning": "独立思考能力",
+      "kind": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 11,
+          "surface": "independent",
+          "key": "independent",
+          "audioId": "ai-028"
+        },
+        {
+          "start": 12,
+          "end": 20,
+          "surface": "thinking",
+          "key": "thinking",
+          "audioId": "ai-052"
+        }
+      ],
+      "audioId": "ai-076"
+    },
+    {
+      "id": "block-024",
+      "chartId": "chart-2",
+      "selector": "#chart-2 .variable-list li:nth-child(6) p",
+      "displayText": "privacy protection",
+      "spokenText": "privacy protection",
+      "meaning": "隐私保护",
+      "kind": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "privacy",
+          "key": "privacy",
+          "audioId": "ai-043"
+        },
+        {
+          "start": 8,
+          "end": 18,
+          "surface": "protection",
+          "key": "protection",
+          "audioId": "ai-044"
+        }
+      ],
+      "audioId": "ai-077"
+    },
+    {
+      "id": "block-025",
+      "chartId": "chart-2",
+      "selector": "#chart-2 .variable-list li:nth-child(7) p",
+      "displayText": "cost",
+      "spokenText": "cost",
+      "meaning": "使用费用",
+      "kind": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "cost",
+          "key": "cost",
+          "audioId": "ai-014"
+        }
+      ],
+      "audioId": "ai-014"
+    },
+    {
+      "id": "block-026",
+      "chartId": "chart-2",
+      "selector": "#chart-2 .word-list li:nth-child(1) strong[lang=\"en\"]",
+      "displayText": "regular",
+      "spokenText": "regular",
+      "meaning": "经常的；有规律的",
+      "kind": "word",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "regular",
+          "key": "regular",
+          "audioId": "ai-047"
+        }
+      ],
+      "audioId": "ai-047"
+    },
+    {
+      "id": "block-027",
+      "chartId": "chart-2",
+      "selector": "#chart-2 .word-list li:nth-child(2) strong[lang=\"en\"]",
+      "displayText": "occasional",
+      "spokenText": "occasional",
+      "meaning": "偶尔的",
+      "kind": "word",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "occasional",
+          "key": "occasional",
+          "audioId": "ai-036"
+        }
+      ],
+      "audioId": "ai-036"
+    },
+    {
+      "id": "block-028",
+      "chartId": "chart-2",
+      "selector": "#chart-2 .word-list li:nth-child(3) strong[lang=\"en\"]",
+      "displayText": "accuracy",
+      "spokenText": "accuracy",
+      "meaning": "准确性；准确度",
+      "kind": "word",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "accuracy",
+          "key": "accuracy",
+          "audioId": "ai-004"
+        }
+      ],
+      "audioId": "ai-004"
+    },
+    {
+      "id": "block-029",
+      "chartId": "chart-2",
+      "selector": "#chart-2 .word-list li:nth-child(4) strong[lang=\"en\"]",
+      "displayText": "privacy",
+      "spokenText": "privacy",
+      "meaning": "隐私",
+      "kind": "word",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "privacy",
+          "key": "privacy",
+          "audioId": "ai-043"
+        }
+      ],
+      "audioId": "ai-043"
+    },
+    {
+      "id": "block-030",
+      "chartId": "chart-2",
+      "selector": "#chart-2 .memory-list li:nth-child(1) p",
+      "displayText": "offering easier access to knowledge",
+      "spokenText": "offering easier access to knowledge",
+      "meaning": "使知识更易获取",
+      "kind": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "offering",
+          "key": "offering",
+          "audioId": "ai-038"
+        },
+        {
+          "start": 9,
+          "end": 15,
+          "surface": "easier",
+          "key": "easier",
+          "audioId": "ai-016"
+        },
+        {
+          "start": 16,
+          "end": 22,
+          "surface": "access",
+          "key": "access",
+          "audioId": "ai-002"
+        },
+        {
+          "start": 23,
+          "end": 25,
+          "surface": "to",
+          "key": "to",
+          "audioId": "ai-054"
+        },
+        {
+          "start": 26,
+          "end": 35,
+          "surface": "knowledge",
+          "key": "knowledge",
+          "audioId": "ai-029"
+        }
+      ],
+      "audioId": "ai-068"
+    },
+    {
+      "id": "block-031",
+      "chartId": "chart-2",
+      "selector": "#chart-2 .memory-list li:nth-child(2) p",
+      "displayText": "improving study efficiency",
+      "spokenText": "improving study efficiency",
+      "meaning": "提高学习效率",
+      "kind": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "improving",
+          "key": "improving",
+          "audioId": "ai-026"
+        },
+        {
+          "start": 10,
+          "end": 15,
+          "surface": "study",
+          "key": "study",
+          "audioId": "ai-050"
+        },
+        {
+          "start": 16,
+          "end": 26,
+          "surface": "efficiency",
+          "key": "efficiency",
+          "audioId": "ai-017"
+        }
+      ],
+      "audioId": "ai-069"
+    },
+    {
+      "id": "block-032",
+      "chartId": "chart-2",
+      "selector": "#chart-2 .memory-list li:nth-child(3) p",
+      "displayText": "allowing greater flexibility in learning",
+      "spokenText": "allowing greater flexibility in learning",
+      "meaning": "让学习更加灵活",
+      "kind": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "allowing",
+          "key": "allowing",
+          "audioId": "ai-006"
+        },
+        {
+          "start": 9,
+          "end": 16,
+          "surface": "greater",
+          "key": "greater",
+          "audioId": "ai-024"
+        },
+        {
+          "start": 17,
+          "end": 28,
+          "surface": "flexibility",
+          "key": "flexibility",
+          "audioId": "ai-020"
+        },
+        {
+          "start": 29,
+          "end": 31,
+          "surface": "in",
+          "key": "in",
+          "audioId": "ai-027"
+        },
+        {
+          "start": 32,
+          "end": 40,
+          "surface": "learning",
+          "key": "learning",
+          "audioId": "ai-031"
+        }
+      ],
+      "audioId": "ai-070"
+    },
+    {
+      "id": "block-033",
+      "chartId": "chart-2",
+      "selector": "#chart-2 .cause-lead:nth-of-type(1)",
+      "displayText": "第一种思路总论：Several factors may account for this pattern.",
+      "spokenText": "Several factors may account for this pattern.",
+      "meaning": "若干因素可能解释这种情况。",
+      "kind": "template_sentence",
+      "tokens": [
+        {
+          "start": 8,
+          "end": 15,
+          "surface": "Several",
+          "key": "several",
+          "audioId": "ai-048"
+        },
+        {
+          "start": 16,
+          "end": 23,
+          "surface": "factors",
+          "key": "factors",
+          "audioId": "ai-018"
+        },
+        {
+          "start": 24,
+          "end": 27,
+          "surface": "may",
+          "key": "may",
+          "audioId": "ai-034"
+        },
+        {
+          "start": 28,
+          "end": 35,
+          "surface": "account",
+          "key": "account",
+          "audioId": "ai-003"
+        },
+        {
+          "start": 36,
+          "end": 39,
+          "surface": "for",
+          "key": "for",
+          "audioId": "ai-021"
+        },
+        {
+          "start": 40,
+          "end": 44,
+          "surface": "this",
+          "key": "this",
+          "audioId": "ai-053"
+        },
+        {
+          "start": 45,
+          "end": 52,
+          "surface": "pattern",
+          "key": "pattern",
+          "audioId": "ai-042"
+        }
+      ],
+      "audioId": "ai-078"
+    },
+    {
+      "id": "block-034",
+      "chartId": "chart-2",
+      "selector": "#chart-2 .cause-lead:nth-of-type(3)",
+      "displayText": "第二种思路总论：Several factors may account for these findings.",
+      "spokenText": "Several factors may account for these findings.",
+      "meaning": "若干因素可能解释这些调查结果。",
+      "kind": "template_sentence",
+      "tokens": [
+        {
+          "start": 8,
+          "end": 15,
+          "surface": "Several",
+          "key": "several",
+          "audioId": "ai-048"
+        },
+        {
+          "start": 16,
+          "end": 23,
+          "surface": "factors",
+          "key": "factors",
+          "audioId": "ai-018"
+        },
+        {
+          "start": 24,
+          "end": 27,
+          "surface": "may",
+          "key": "may",
+          "audioId": "ai-034"
+        },
+        {
+          "start": 28,
+          "end": 35,
+          "surface": "account",
+          "key": "account",
+          "audioId": "ai-003"
+        },
+        {
+          "start": 36,
+          "end": 39,
+          "surface": "for",
+          "key": "for",
+          "audioId": "ai-021"
+        },
+        {
+          "start": 40,
+          "end": 45,
+          "surface": "these",
+          "key": "these",
+          "audioId": "ai-051"
+        },
+        {
+          "start": 46,
+          "end": 54,
+          "surface": "findings",
+          "key": "findings",
+          "audioId": "ai-019"
+        }
+      ],
+      "audioId": "ai-071"
+    }
+  ],
+  "glossary": {
+    "a": {
+      "key": "a",
+      "meaning": "一所；一个",
+      "pos": "冠词",
+      "lemma": "a",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-001"
+    },
+    "access": {
+      "key": "access",
+      "meaning": "获取；使用的机会",
+      "pos": "名词",
+      "lemma": "access",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-002"
+    },
+    "account": {
+      "key": "account",
+      "meaning": "解释；说明（account for）",
+      "pos": "动词",
+      "lemma": "account",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-003"
+    },
+    "accuracy": {
+      "key": "accuracy",
+      "meaning": "准确性；准确度",
+      "pos": "名词",
+      "lemma": "accuracy",
+      "memory": [
+        "①accurate adj.准确的—accuracy n.准确",
+        "②ac空调＋cu酷+ra热+cy，空调酷热时候用"
+      ],
+      "meaningSource": "原讲义",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ai-004"
+    },
+    "ai": {
+      "key": "ai",
+      "meaning": "人工智能",
+      "pos": "缩写",
+      "lemma": "AI",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-005"
+    },
+    "allowing": {
+      "key": "allowing",
+      "meaning": "使……能够；允许",
+      "pos": "动词-ing形式",
+      "lemma": "allow",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-006"
+    },
+    "and": {
+      "key": "and",
+      "meaning": "和；与",
+      "pos": "连词",
+      "lemma": "and",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-007"
+    },
+    "answer": {
+      "key": "answer",
+      "meaning": "答案",
+      "pos": "名词",
+      "lemma": "answer",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-008"
+    },
+    "assist": {
+      "key": "assist",
+      "meaning": "帮助；协助",
+      "pos": "动词",
+      "lemma": "assist",
+      "memory": [
+        "（as“作为”＋sist〔sister“姐姐”去掉 er〕：要帮助家人。）"
+      ],
+      "meaningSource": "原讲义",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ai-009"
+    },
+    "assisted": {
+      "key": "assisted",
+      "meaning": "辅助的；由……协助的",
+      "pos": "过去分词",
+      "lemma": "assist",
+      "memory": [
+        "（as“作为”＋sist〔sister“姐姐”去掉 er〕：要帮助家人。）"
+      ],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ai-010"
+    },
+    "at": {
+      "key": "at",
+      "meaning": "在",
+      "pos": "介词",
+      "lemma": "at",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-011"
+    },
+    "concepts": {
+      "key": "concepts",
+      "meaning": "概念；知识概念",
+      "pos": "名词复数",
+      "lemma": "concept",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-012"
+    },
+    "concerns": {
+      "key": "concerns",
+      "meaning": "关注点；顾虑",
+      "pos": "名词复数",
+      "lemma": "concern",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-013"
+    },
+    "cost": {
+      "key": "cost",
+      "meaning": "费用；成本",
+      "pos": "名词",
+      "lemma": "cost",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-014"
+    },
+    "difficult": {
+      "key": "difficult",
+      "meaning": "难的；难以理解的",
+      "pos": "形容词",
+      "lemma": "difficult",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-015"
+    },
+    "easier": {
+      "key": "easier",
+      "meaning": "更容易的",
+      "pos": "形容词比较级",
+      "lemma": "easy",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-016"
+    },
+    "efficiency": {
+      "key": "efficiency",
+      "meaning": "效率",
+      "pos": "名词",
+      "lemma": "efficiency",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-017"
+    },
+    "factors": {
+      "key": "factors",
+      "meaning": "因素",
+      "pos": "名词复数",
+      "lemma": "factor",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-018"
+    },
+    "findings": {
+      "key": "findings",
+      "meaning": "调查结果；研究发现",
+      "pos": "名词复数",
+      "lemma": "finding",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-019"
+    },
+    "flexibility": {
+      "key": "flexibility",
+      "meaning": "灵活性",
+      "pos": "名词",
+      "lemma": "flexibility",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-020"
+    },
+    "for": {
+      "key": "for",
+      "meaning": "对于；为了；在 account for 中构成“解释”",
+      "pos": "介词",
+      "lemma": "for",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-021"
+    },
+    "generate": {
+      "key": "generate",
+      "meaning": "激发；产生",
+      "pos": "动词",
+      "lemma": "generate",
+      "memory": [
+        "（gene“基因”＋rate“速率”：基因被唤醒，想法产生的速率）"
+      ],
+      "meaningSource": "原讲义",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ai-022"
+    },
+    "generating": {
+      "key": "generating",
+      "meaning": "激发；产生",
+      "pos": "动词-ing形式",
+      "lemma": "generate",
+      "memory": [
+        "（gene“基因”＋rate“速率”：基因被唤醒，想法产生的速率）"
+      ],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ai-023"
+    },
+    "greater": {
+      "key": "greater",
+      "meaning": "更大的；更高程度的",
+      "pos": "形容词比较级",
+      "lemma": "great",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-024"
+    },
+    "ideas": {
+      "key": "ideas",
+      "meaning": "想法；创意",
+      "pos": "名词复数",
+      "lemma": "idea",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-025"
+    },
+    "improving": {
+      "key": "improving",
+      "meaning": "提高；改善",
+      "pos": "动词-ing形式",
+      "lemma": "improve",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-026"
+    },
+    "in": {
+      "key": "in",
+      "meaning": "在……方面；在……中",
+      "pos": "介词",
+      "lemma": "in",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-027"
+    },
+    "independent": {
+      "key": "independent",
+      "meaning": "独立的",
+      "pos": "形容词",
+      "lemma": "independent",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-028"
+    },
+    "knowledge": {
+      "key": "knowledge",
+      "meaning": "知识",
+      "pos": "名词",
+      "lemma": "knowledge",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-029"
+    },
+    "language": {
+      "key": "language",
+      "meaning": "语言",
+      "pos": "名词",
+      "lemma": "language",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-030"
+    },
+    "learning": {
+      "key": "learning",
+      "meaning": "学习",
+      "pos": "名词/动词-ing形式",
+      "lemma": "learn",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-031"
+    },
+    "main": {
+      "key": "main",
+      "meaning": "主要的",
+      "pos": "形容词",
+      "lemma": "main",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-032"
+    },
+    "materials": {
+      "key": "materials",
+      "meaning": "资料；材料",
+      "pos": "名词复数",
+      "lemma": "material",
+      "memory": [
+        "（matter“物质”去掉一个 t→mater，再加 ia物质用作材料，学习要用资料。）"
+      ],
+      "meaningSource": "原讲义",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ai-033"
+    },
+    "may": {
+      "key": "may",
+      "meaning": "可能",
+      "pos": "情态动词",
+      "lemma": "may",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-034"
+    },
+    "non-use": {
+      "key": "non-use",
+      "meaning": "不使用",
+      "pos": "名词",
+      "lemma": "non-use",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-035"
+    },
+    "occasional": {
+      "key": "occasional",
+      "meaning": "偶尔的",
+      "pos": "形容词",
+      "lemma": "occasional",
+      "memory": [
+        "（occasion 场合+加 al：只在某些场合才发生, 就是偶尔的。）"
+      ],
+      "meaningSource": "原讲义",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ai-036"
+    },
+    "of": {
+      "key": "of",
+      "meaning": "……的",
+      "pos": "介词",
+      "lemma": "of",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-037"
+    },
+    "offering": {
+      "key": "offering",
+      "meaning": "提供；使……获得",
+      "pos": "动词-ing形式",
+      "lemma": "offer",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-038"
+    },
+    "organize": {
+      "key": "organize",
+      "meaning": "组织；整理",
+      "pos": "动词",
+      "lemma": "organize",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-039"
+    },
+    "organizing": {
+      "key": "organizing",
+      "meaning": "整理；组织",
+      "pos": "动词-ing形式",
+      "lemma": "organize",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-040"
+    },
+    "other": {
+      "key": "other",
+      "meaning": "其他的",
+      "pos": "形容词",
+      "lemma": "other",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-041"
+    },
+    "pattern": {
+      "key": "pattern",
+      "meaning": "情况；模式",
+      "pos": "名词",
+      "lemma": "pattern",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-042"
+    },
+    "privacy": {
+      "key": "privacy",
+      "meaning": "隐私",
+      "pos": "名词",
+      "lemma": "privacy",
+      "memory": [
+        "（private adj.私有的/隐私的）"
+      ],
+      "meaningSource": "原讲义",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ai-043"
+    },
+    "protection": {
+      "key": "protection",
+      "meaning": "保护",
+      "pos": "名词",
+      "lemma": "protection",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-044"
+    },
+    "purpose": {
+      "key": "purpose",
+      "meaning": "目的",
+      "pos": "名词",
+      "lemma": "purpose",
+      "memory": [
+        "（pur “扑”＋pose“姿势”：一见镜头就扑过去摆 pose）"
+      ],
+      "meaningSource": "原讲义",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ai-045"
+    },
+    "purposes": {
+      "key": "purposes",
+      "meaning": "目的",
+      "pos": "名词复数",
+      "lemma": "purpose",
+      "memory": [
+        "（pur “扑”＋pose“姿势”：一见镜头就扑过去摆 pose）"
+      ],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ai-046"
+    },
+    "regular": {
+      "key": "regular",
+      "meaning": "经常的；有规律的",
+      "pos": "形容词",
+      "lemma": "regular",
+      "memory": [
+        "（re 回＋gu 古＋lar 乐：经常回味古乐，每天听一曲）"
+      ],
+      "meaningSource": "原讲义",
+      "memorySource": "原讲义单词讲解",
+      "audioId": "ai-047"
+    },
+    "several": {
+      "key": "several",
+      "meaning": "几个；若干",
+      "pos": "限定词",
+      "lemma": "several",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-048"
+    },
+    "students'": {
+      "key": "students'",
+      "meaning": "学生们的",
+      "pos": "复数名词所有格",
+      "lemma": "student",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-049"
+    },
+    "study": {
+      "key": "study",
+      "meaning": "学习",
+      "pos": "名词",
+      "lemma": "study",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-050"
+    },
+    "these": {
+      "key": "these",
+      "meaning": "这些",
+      "pos": "指示限定词",
+      "lemma": "these",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-051"
+    },
+    "thinking": {
+      "key": "thinking",
+      "meaning": "思考",
+      "pos": "名词/动词-ing形式",
+      "lemma": "think",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-052"
+    },
+    "this": {
+      "key": "this",
+      "meaning": "这种；这个",
+      "pos": "指示限定词",
+      "lemma": "this",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-053"
+    },
+    "to": {
+      "key": "to",
+      "meaning": "向；通向（access to 表示“获取……”）",
+      "pos": "介词",
+      "lemma": "to",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-054"
+    },
+    "tool": {
+      "key": "tool",
+      "meaning": "工具",
+      "pos": "名词",
+      "lemma": "tool",
+      "memory": [],
+      "meaningSource": "原讲义",
+      "memorySource": "",
+      "audioId": "ai-055"
+    },
+    "tools": {
+      "key": "tools",
+      "meaning": "工具",
+      "pos": "名词复数",
+      "lemma": "tool",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-056"
+    },
+    "understanding": {
+      "key": "understanding",
+      "meaning": "理解",
+      "pos": "动词-ing形式",
+      "lemma": "understand",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-057"
+    },
+    "university": {
+      "key": "university",
+      "meaning": "大学；高校",
+      "pos": "名词",
+      "lemma": "university",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-058"
+    },
+    "use": {
+      "key": "use",
+      "meaning": "使用",
+      "pos": "名词",
+      "lemma": "use",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-059"
+    },
+    "using": {
+      "key": "using",
+      "meaning": "使用",
+      "pos": "动词-ing形式",
+      "lemma": "use",
+      "memory": [],
+      "meaningSource": "按本页语境补充",
+      "memorySource": "",
+      "audioId": "ai-060"
+    }
+  },
+  "vocabulary": {
+    "coreWords": [
+      {
+        "itemId": "ai-001",
+        "kind": "word",
+        "spokenText": "a",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-001.m4a",
+        "sha256": "4950f1e5d626b17187c0bf41bef69d3cebc66fae020e90637b8cfccdbe3e26f9"
+      },
+      {
+        "itemId": "ai-002",
+        "kind": "word",
+        "spokenText": "access",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-002.m4a",
+        "sha256": "19f448d79e0f054535c0f994e2536612036e551e8d2df910b336f75b00ce2b6a"
+      },
+      {
+        "itemId": "ai-003",
+        "kind": "word",
+        "spokenText": "account",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-003.m4a",
+        "sha256": "e9f0b93482235c1d5430884075cbe339946567ce44d2a148910db3358a9fe76c"
+      },
+      {
+        "itemId": "ai-004",
+        "kind": "word",
+        "spokenText": "accuracy",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-004.m4a",
+        "sha256": "30bd85ff1602e1ac2b55d1c5a45f93d1b169184a273a8cf496cc4e432139af92"
+      },
+      {
+        "itemId": "ai-005",
+        "kind": "word",
+        "spokenText": "AI",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-005.m4a",
+        "sha256": "16fb1689746011b4546ee72e959eaefe1f4961509f1352709a4866190cdd42cb"
+      },
+      {
+        "itemId": "ai-006",
+        "kind": "word",
+        "spokenText": "allowing",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-006.m4a",
+        "sha256": "bdbed8bf71dd45f79ded756bc0c98c6e94ecec8f362e4139d722b91927feb59f"
+      },
+      {
+        "itemId": "ai-007",
+        "kind": "word",
+        "spokenText": "and",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-007.m4a",
+        "sha256": "8ca0f7fc4eec227cc2edb02d41fd0229c3d26836adf6ed09311bc6b59f15d705"
+      },
+      {
+        "itemId": "ai-008",
+        "kind": "word",
+        "spokenText": "answer",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-008.m4a",
+        "sha256": "5c6726622b288bcdeaca9654213ecba7f46362f34d9a3432d2b13eb16fbcb9a9"
+      },
+      {
+        "itemId": "ai-009",
+        "kind": "word",
+        "spokenText": "assist",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-009.m4a",
+        "sha256": "1ca065855a9ff4e66cbe07668c9096343082944b917034062be67e7da0456d8b"
+      },
+      {
+        "itemId": "ai-010",
+        "kind": "word",
+        "spokenText": "assisted",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-010.m4a",
+        "sha256": "6dd3fb3132e21aeaac5f9a125c02194f0749a34974f8f22b99a68fd6f811cf0c"
+      },
+      {
+        "itemId": "ai-011",
+        "kind": "word",
+        "spokenText": "at",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-011.m4a",
+        "sha256": "a672403c76c2461034e32650c51930d667575dacb32c00003f74e9edecec0439"
+      },
+      {
+        "itemId": "ai-012",
+        "kind": "word",
+        "spokenText": "concepts",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-012.m4a",
+        "sha256": "438ea7e6421aac8e021ac1d83e35fa29e52bd699088f6f2fb7df74b99a44abf7"
+      },
+      {
+        "itemId": "ai-013",
+        "kind": "word",
+        "spokenText": "concerns",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-013.m4a",
+        "sha256": "d56567b6dec8fe57985a9fb6b3fdffc65cddeb26a979d520ac8cd80b2e03626d"
+      },
+      {
+        "itemId": "ai-014",
+        "kind": "word",
+        "spokenText": "cost",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-014.m4a",
+        "sha256": "1c2ff1c81e587c93f0a336462fd9a5cb3bd2d652ba90401946e2cb686f7d47d2"
+      },
+      {
+        "itemId": "ai-015",
+        "kind": "word",
+        "spokenText": "difficult",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-015.m4a",
+        "sha256": "9090fcee35c1c43ef95efc80520cc1fbfcc050f05aeef4aeeab987d080f1c519"
+      },
+      {
+        "itemId": "ai-016",
+        "kind": "word",
+        "spokenText": "easier",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-016.m4a",
+        "sha256": "525ec49e26e6bb559ff63a72fee08c75ccd568e56312b946498d423aa2d2ba05"
+      },
+      {
+        "itemId": "ai-017",
+        "kind": "word",
+        "spokenText": "efficiency",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-017.m4a",
+        "sha256": "fa216b0e8ba45a27322366c385a99b0e2ad4ffc5ec084901bc4e0343ddd0af49"
+      },
+      {
+        "itemId": "ai-018",
+        "kind": "word",
+        "spokenText": "factors",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-018.m4a",
+        "sha256": "6007a07de4de2e4989f70c34c33d4faa8d2f8ffb41200d224788f1bc6be70e4b"
+      },
+      {
+        "itemId": "ai-019",
+        "kind": "word",
+        "spokenText": "findings",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-019.m4a",
+        "sha256": "d0565c850353d85c39f39b6d2f237ff37703908e9f9b9adbd5986892cab55360"
+      },
+      {
+        "itemId": "ai-020",
+        "kind": "word",
+        "spokenText": "flexibility",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-020.m4a",
+        "sha256": "898051fc5476d3682579ef73b848cd0721a581b7360a4018c4cb9e02f9328d84"
+      },
+      {
+        "itemId": "ai-021",
+        "kind": "word",
+        "spokenText": "for",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-021.m4a",
+        "sha256": "2b26126c95d737ac884e988b9622c394b90dfe04b5faa326085d6a4efab1cf4c"
+      },
+      {
+        "itemId": "ai-022",
+        "kind": "word",
+        "spokenText": "generate",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-022.m4a",
+        "sha256": "0ce9a7f7107cc08c811dec90e79b44a788eed4121f4455b96e44bc685678be05"
+      },
+      {
+        "itemId": "ai-023",
+        "kind": "word",
+        "spokenText": "generating",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-023.m4a",
+        "sha256": "086cca20771612fcfa92457fdd6ad210683325a611387027ab60064c14263526"
+      },
+      {
+        "itemId": "ai-024",
+        "kind": "word",
+        "spokenText": "greater",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-024.m4a",
+        "sha256": "b3c3e0dc812e2032b513a61332e3ca00188535e4b65772a19b57555fb350280a"
+      },
+      {
+        "itemId": "ai-025",
+        "kind": "word",
+        "spokenText": "ideas",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-025.m4a",
+        "sha256": "5739737f688779e22559a6c9359be013f8cd7e653cf7c10e55fdf30b29343168"
+      },
+      {
+        "itemId": "ai-026",
+        "kind": "word",
+        "spokenText": "improving",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-026.m4a",
+        "sha256": "9a582ef4247b503caac52f1deab3bb24ab97def361531d76a36fb5e425d209c3"
+      },
+      {
+        "itemId": "ai-027",
+        "kind": "word",
+        "spokenText": "in",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-027.m4a",
+        "sha256": "e79299968444d5a821f944b99745b7e2a7134af17ab8f515d0e6a3184bf8b72f"
+      },
+      {
+        "itemId": "ai-028",
+        "kind": "word",
+        "spokenText": "independent",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-028.m4a",
+        "sha256": "b3c0ad283248d890d2458c8f3456b9e8872ce6d639deb37cf6e6d17dbc849d74"
+      },
+      {
+        "itemId": "ai-029",
+        "kind": "word",
+        "spokenText": "knowledge",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-029.m4a",
+        "sha256": "6f3291ac3597f36576277f6a38854d52dc093a1f098a7b6c74542ec1ebbf55ff"
+      },
+      {
+        "itemId": "ai-030",
+        "kind": "word",
+        "spokenText": "language",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-030.m4a",
+        "sha256": "7e79e216d77298169cd036d71e36a786f9c65c9f202e0fb0969c91eef651bc64"
+      },
+      {
+        "itemId": "ai-031",
+        "kind": "word",
+        "spokenText": "learning",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-031.m4a",
+        "sha256": "3ca937824342c50a09832a5ad205a6ae810d357ecc74e65560d5cf287cc81317"
+      },
+      {
+        "itemId": "ai-032",
+        "kind": "word",
+        "spokenText": "main",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-032.m4a",
+        "sha256": "7ce1aaadade707af2015c28008ac5fca56caa822ac1853719b77866d4c2fa459"
+      },
+      {
+        "itemId": "ai-033",
+        "kind": "word",
+        "spokenText": "materials",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-033.m4a",
+        "sha256": "e677fbf6f7f3e38c7e6e26467f54d34fd6a7f3c040d95f07c5991a0314e01008"
+      },
+      {
+        "itemId": "ai-034",
+        "kind": "word",
+        "spokenText": "may",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-034.m4a",
+        "sha256": "4476c129a10dd2bbed3d76f621e9ef50fe7b00834e6a7e8bb115a0b878327499"
+      },
+      {
+        "itemId": "ai-035",
+        "kind": "word",
+        "spokenText": "non-use",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-035.m4a",
+        "sha256": "11c4ad98c668d688a0a5908b8c812757e0b6e6c2b88bb723884b16cfdae66164"
+      },
+      {
+        "itemId": "ai-036",
+        "kind": "word",
+        "spokenText": "occasional",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-036.m4a",
+        "sha256": "d936c40595603e60e0552eec3815f2f4ce518f1a066ce1854f2092e9217e8582"
+      },
+      {
+        "itemId": "ai-037",
+        "kind": "word",
+        "spokenText": "of",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-037.m4a",
+        "sha256": "a7c4cb513d5cf56015f98b2fcdf4a2dd60a1309b3c5585cc9abaf81ae5543453"
+      },
+      {
+        "itemId": "ai-038",
+        "kind": "word",
+        "spokenText": "offering",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-038.m4a",
+        "sha256": "da50e46f6ed0eba3d257313fcb5877610ca46cf09fb6acc764965c1bea943beb"
+      },
+      {
+        "itemId": "ai-039",
+        "kind": "word",
+        "spokenText": "organize",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-039.m4a",
+        "sha256": "c35ddcffb754d580dd1bf5ecb7d67fc973adccf67c56c7dadc4f035a2264e244"
+      },
+      {
+        "itemId": "ai-040",
+        "kind": "word",
+        "spokenText": "organizing",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-040.m4a",
+        "sha256": "d9ee85098fefd74c17b5c7d2158ec4190fd5be066c9a7e6ea3428c6ddfc466ab"
+      },
+      {
+        "itemId": "ai-041",
+        "kind": "word",
+        "spokenText": "other",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-041.m4a",
+        "sha256": "9947cf74157243f607123bdda8873abd186a637303e79cfee2a62c67e98bcf0d"
+      },
+      {
+        "itemId": "ai-042",
+        "kind": "word",
+        "spokenText": "pattern",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-042.m4a",
+        "sha256": "bf681f256fd12b37055c6f1f9cfdd3def5df2b6438b510ba1f2b0276f9325215"
+      },
+      {
+        "itemId": "ai-043",
+        "kind": "word",
+        "spokenText": "privacy",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-043.m4a",
+        "sha256": "fb77864f196f060c62ad61fc0adb75dc3c086054bd811d55fca0f6be4e4020e8"
+      },
+      {
+        "itemId": "ai-044",
+        "kind": "word",
+        "spokenText": "protection",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-044.m4a",
+        "sha256": "b2e4b6a716379a8d280a98259617e5bf60f371258ad0450be26d49a3d6fc05ed"
+      },
+      {
+        "itemId": "ai-045",
+        "kind": "word",
+        "spokenText": "purpose",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-045.m4a",
+        "sha256": "9389e436cb579124eabbb463d7b446769db67a5b9c217f4b7e16bb8946c43583"
+      },
+      {
+        "itemId": "ai-046",
+        "kind": "word",
+        "spokenText": "purposes",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-046.m4a",
+        "sha256": "a38368c120832ce49254083c0e1d07cc1986419b777adeea697ccfadf73f1c63"
+      },
+      {
+        "itemId": "ai-047",
+        "kind": "word",
+        "spokenText": "regular",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-047.m4a",
+        "sha256": "45c0cd502a300dc724296c48ff22dd652944c98da280724a9658c008ffb65cb2"
+      },
+      {
+        "itemId": "ai-048",
+        "kind": "word",
+        "spokenText": "several",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-048.m4a",
+        "sha256": "af114e201f707e7c22861ee8d0b1e8bb6a97c771573a290a95398a791e056db9"
+      },
+      {
+        "itemId": "ai-049",
+        "kind": "word",
+        "spokenText": "students'",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-049.m4a",
+        "sha256": "e13fac38586fbdf626a2e9bb369cda3ca6dd556b41ff8cc3c1ab1523b4c2c959"
+      },
+      {
+        "itemId": "ai-050",
+        "kind": "word",
+        "spokenText": "study",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-050.m4a",
+        "sha256": "90e062ab9d36cd1972360e9403b88f1602f75b838a538f115a6833cbbee903be"
+      },
+      {
+        "itemId": "ai-051",
+        "kind": "word",
+        "spokenText": "these",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-051.m4a",
+        "sha256": "de465a6e28225613161f7e23ffd765448ec1b447cf552630e778b57aaf15fb18"
+      },
+      {
+        "itemId": "ai-052",
+        "kind": "word",
+        "spokenText": "thinking",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-052.m4a",
+        "sha256": "3754f91fe17023d9c11b3b966d6d920d9f8c60df2fb22b1a200b04852e65c263"
+      },
+      {
+        "itemId": "ai-053",
+        "kind": "word",
+        "spokenText": "this",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-053.m4a",
+        "sha256": "3239147ac23a4b00957668be7885e76feb01e8ebd4eebb12c0ef23cc5dbddda3"
+      },
+      {
+        "itemId": "ai-054",
+        "kind": "word",
+        "spokenText": "to",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-054.m4a",
+        "sha256": "d6e33400be0ee1b31d037902a5e9e9acff0c75a17966ce767ae2246d8e817bb4"
+      },
+      {
+        "itemId": "ai-055",
+        "kind": "word",
+        "spokenText": "tool",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-055.m4a",
+        "sha256": "4b687428a3e64e52330a2c0842a097712471427c02c90c8b3bbac885593eefde"
+      },
+      {
+        "itemId": "ai-056",
+        "kind": "word",
+        "spokenText": "tools",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-056.m4a",
+        "sha256": "99c12185c28e6fb86ebe5c2de9bf1b20ea8cf4b8e8659b15f3474cdad2f3ce93"
+      },
+      {
+        "itemId": "ai-057",
+        "kind": "word",
+        "spokenText": "understanding",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-057.m4a",
+        "sha256": "c8beeb0a85eb4d5e1ca205acea87af70cd11cfcf267fb5bb079b8c29146a9b53"
+      },
+      {
+        "itemId": "ai-058",
+        "kind": "word",
+        "spokenText": "university",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-058.m4a",
+        "sha256": "e082013ee3c4cb0f5275f1c490937eb494055bcc0c75146f39d584b45104dcf0"
+      },
+      {
+        "itemId": "ai-059",
+        "kind": "word",
+        "spokenText": "use",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-059.m4a",
+        "sha256": "99fed129dde621466a564a9c77fe6b873a5d84d6f5a8bb2caba6b40503e032fe"
+      },
+      {
+        "itemId": "ai-060",
+        "kind": "word",
+        "spokenText": "using",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-060.m4a",
+        "sha256": "082c4ac6da0f60786554d49f0ed72b68d43ece062949f148c919cf76aab26526"
+      },
+      {
+        "itemId": "ai-061",
+        "kind": "phrase",
+        "spokenText": "AI-assisted learning",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-061.m4a",
+        "sha256": "bba04689f191f616b7dfd99d46b9ab2bdcadf348d1cc0b2305f38b0dc0f9d216"
+      },
+      {
+        "itemId": "ai-062",
+        "kind": "phrase",
+        "spokenText": "students' main purposes for using AI learning tools at a university",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-062.m4a",
+        "sha256": "d1323b10633832af777afd292c10921f4fc87321da229f00ce506f6ff9ee0ab2"
+      },
+      {
+        "itemId": "ai-063",
+        "kind": "phrase",
+        "spokenText": "understanding difficult concepts",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-063.m4a",
+        "sha256": "c10442b915d393fc64548e9a951eb29541e2fd3b39a50f7ff19f9beb4f7a65e3"
+      },
+      {
+        "itemId": "ai-064",
+        "kind": "phrase",
+        "spokenText": "language learning",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-064.m4a",
+        "sha256": "b6db37a32d2756d7e947dc751dcdb633971af3fa9864f0b426051f17656d1ab7"
+      },
+      {
+        "itemId": "ai-065",
+        "kind": "phrase",
+        "spokenText": "organizing study materials",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-065.m4a",
+        "sha256": "41321e29282f24f9d541ed79ed0c4de783139bce5a8339afb97c9f56ed2e3df1"
+      },
+      {
+        "itemId": "ai-066",
+        "kind": "phrase",
+        "spokenText": "generating ideas",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-066.m4a",
+        "sha256": "3b3ed0e047897b6360674e5052bf5e82e49a1d3b8293317779350a4cea249fdf"
+      },
+      {
+        "itemId": "ai-067",
+        "kind": "phrase",
+        "spokenText": "other purposes",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-067.m4a",
+        "sha256": "e4c183126bbafc48508b1d1063b2c85e3a705b71ba820ca23fd8e78a03da1061"
+      },
+      {
+        "itemId": "ai-068",
+        "kind": "phrase",
+        "spokenText": "offering easier access to knowledge",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-068.m4a",
+        "sha256": "24cc4d765dc5c7e4bc445c644c2bd7b107523014cbef3735e29c2f00f16103e6"
+      },
+      {
+        "itemId": "ai-069",
+        "kind": "phrase",
+        "spokenText": "improving study efficiency",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-069.m4a",
+        "sha256": "3e5b562df8a5bd4290f3f79730a7dc58713350716f77b89ba3788a575d5e4032"
+      },
+      {
+        "itemId": "ai-070",
+        "kind": "phrase",
+        "spokenText": "allowing greater flexibility in learning",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-070.m4a",
+        "sha256": "aa8ff71fcc112444eceee4267eaffc38ee41c669a8d8477b8d79ecb1e651a756"
+      },
+      {
+        "itemId": "ai-072",
+        "kind": "phrase",
+        "spokenText": "students' use of AI learning tools and main concerns at a university",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-072.m4a",
+        "sha256": "553ab51675fe11daa71a687a520b83ccff383fd71d6f376ac887c94ef6e8de45"
+      },
+      {
+        "itemId": "ai-073",
+        "kind": "phrase",
+        "spokenText": "regular use",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-073.m4a",
+        "sha256": "7242c36b5c9181c6313f022b5911af817973201f731a353606799643cdd1f91f"
+      },
+      {
+        "itemId": "ai-074",
+        "kind": "phrase",
+        "spokenText": "occasional use",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-074.m4a",
+        "sha256": "1a3db0420aee3b5b262d2d8a67b7aa57379868552c461c8df93891e87bbccf6e"
+      },
+      {
+        "itemId": "ai-075",
+        "kind": "phrase",
+        "spokenText": "answer accuracy",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-075.m4a",
+        "sha256": "aba64523048f84c38dd30b0f3ec9dd760507352f0ac7403713a0cf4c31cab5b2"
+      },
+      {
+        "itemId": "ai-076",
+        "kind": "phrase",
+        "spokenText": "independent thinking",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-076.m4a",
+        "sha256": "6c3b139fbed6a8f6875f986df2d984e2b72837804dd03c576233522fd58ec2fa"
+      },
+      {
+        "itemId": "ai-077",
+        "kind": "phrase",
+        "spokenText": "privacy protection",
+        "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/vocab/ai-077.m4a",
+        "sha256": "164dadfe8792d66ee3c9abee6554a9d7c1603fca62a599e6a573df99d92741a5"
+      }
+    ]
+  },
+  "sentenceAnalysis": [
+    {
+      "itemId": "ai-071",
+      "kind": "template_sentence",
+      "spokenText": "Several factors may account for these findings.",
+      "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/sentence/ai-071.m4a",
+      "sha256": "15f53c1f8a5312014d0f5cf0f61daae00a68730cdbd3fe219ec07db8558e22a6"
+    },
+    {
+      "itemId": "ai-078",
+      "kind": "template_sentence",
+      "spokenText": "Several factors may account for this pattern.",
+      "audioSrc": "/baoge/reading-review/writing-templates/topic-predictions/audio-ai/instant/sentence/ai-078.m4a",
+      "sha256": "fb90f88a84ffba8b0e4518e0817d6f2137278572e0fe42cecc1a5c7fd7db11f4"
+    }
+  ]
+}

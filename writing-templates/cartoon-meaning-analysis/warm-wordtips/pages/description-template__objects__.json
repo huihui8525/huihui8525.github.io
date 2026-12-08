@@ -1,0 +1,736 @@
+{
+  "version": "20260911-cartoon-warm1",
+  "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/objects/",
+  "sources": [],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "confused困惑的",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "confused",
+          "lemma": "confused",
+          "id": "w0-0",
+          "detail": {
+            "ipa": "/kənˈfjuːzd/",
+            "pos": "adj.",
+            "common": "困惑的；糊涂的",
+            "context": "困惑的。本处“confused”表示“困惑的”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "upset沮丧的",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "upset",
+          "lemma": "upset",
+          "id": "w1-0",
+          "detail": {
+            "ipa": "/ʌpˈset/",
+            "pos": "adj.",
+            "common": "沮丧的；心烦的",
+            "context": "沮丧的。本处“upset”表示“沮丧的”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "cheerful开心的",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "cheerful",
+          "lemma": "cheerful",
+          "id": "w2-0",
+          "detail": {
+            "ipa": "/ˈtʃɪrfəl/",
+            "pos": "adj.",
+            "common": "快乐的；兴高采烈的",
+            "context": "快乐的。本处“cheerful”表示“开心的”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "anxious焦虑的",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "anxious",
+          "lemma": "anxious",
+          "id": "w3-0",
+          "detail": {
+            "ipa": "/ˈæŋkʃəs/",
+            "pos": "adj.",
+            "common": "焦虑的；担忧的；渴望的",
+            "context": "焦虑的。本处“anxious”表示“焦虑的”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "tired疲惫的",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "tired",
+          "lemma": "tired",
+          "id": "w4-0",
+          "detail": {
+            "ipa": "/ˈtaɪərd/",
+            "pos": "adj.",
+            "common": "疲倦的；疲惫的",
+            "context": "疲倦的。本处“tired”表示“疲惫的”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "relaxed放松的",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "relaxed",
+          "lemma": "relaxed",
+          "id": "w5-0",
+          "detail": {
+            "ipa": "/rɪˈlækst/",
+            "pos": "adj.",
+            "common": "放松的；轻松的；不紧张的",
+            "context": "放松的。本处“relaxed”表示“放松的”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "hesitant犹豫的",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "hesitant",
+          "lemma": "hesitant",
+          "id": "w6-0",
+          "detail": {
+            "ipa": "/ˈhezɪtənt/",
+            "pos": "adj.",
+            "common": "犹豫的；迟疑的",
+            "context": "犹豫的。本处“hesitant”表示“犹豫的”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "courageous勇敢的",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "courageous",
+          "lemma": "courageous",
+          "id": "w7-0",
+          "detail": {
+            "ipa": "/kəˈreɪdʒəs/",
+            "pos": "adj.",
+            "common": "勇敢的；有胆量的",
+            "context": "勇敢的。本处“courageous”表示“勇敢的”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "weak软弱的",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "weak",
+          "lemma": "weak",
+          "id": "w8-0",
+          "detail": {
+            "ipa": "/wiːk/",
+            "pos": "adj.",
+            "common": "虚弱的；软弱的",
+            "context": "虚弱的。本处“weak”表示“软弱的”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "creative有创造力的",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "creative",
+          "lemma": "creative",
+          "id": "w9-0",
+          "detail": {
+            "ipa": "/kriˈeɪtɪv/",
+            "pos": "adj.",
+            "common": "有创造力的；创新的",
+            "context": "有创造力的。本处“creative”表示“有创造力的”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "inflexible固执的／不灵活的",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "inflexible",
+          "lemma": "inflexible",
+          "id": "w10-0",
+          "detail": {
+            "ipa": "/ɪnˈfleksəbəl/",
+            "pos": "adj.",
+            "common": "不灵活的；固执的",
+            "context": "不灵活的。本处“inflexible”表示“固执的／不灵活的”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "optimistic乐观的",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "optimistic",
+          "lemma": "optimistic",
+          "id": "w11-0",
+          "detail": {
+            "ipa": "/ˌɑːptəˈmɪstɪk/",
+            "pos": "adj.",
+            "common": "乐观的",
+            "context": "乐观的。本处“optimistic”表示“乐观的”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "pessimistic悲观的",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 11,
+          "surface": "pessimistic",
+          "lemma": "pessimistic",
+          "id": "w12-0",
+          "detail": {
+            "ipa": "/ˌpesɪˈmɪstɪk/",
+            "pos": "adj.",
+            "common": "悲观的",
+            "context": "悲观的。本处“pessimistic”表示“悲观的”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "diligent / hard-working勤奋的",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "diligent",
+          "lemma": "diligent",
+          "id": "w13-0",
+          "detail": {
+            "ipa": "/ˈdɪlɪdʒənt/",
+            "pos": "adj.",
+            "common": "勤奋的；用功的",
+            "context": "勤奋的。本处“diligent / hard-working”表示“勤奋的”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 11,
+          "end": 23,
+          "surface": "hard-working",
+          "lemma": "hard-working",
+          "id": "w13-11",
+          "detail": {
+            "ipa": "/ˌhɑːrd ˈwɜːrkɪŋ/",
+            "pos": "adj.",
+            "common": "勤奋的；努力工作的",
+            "context": "勤奋的。本处“diligent / hard-working”表示“勤奋的”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "lazy懒惰的",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "lazy",
+          "lemma": "lazy",
+          "id": "w14-0",
+          "detail": {
+            "ipa": "/ˈleɪzi/",
+            "pos": "adj.",
+            "common": "懒惰的",
+            "context": "懒惰的。本处“lazy”表示“懒惰的”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "persevering坚持不懈的",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 11,
+          "surface": "persevering",
+          "lemma": "persevere",
+          "id": "w15-0",
+          "detail": {
+            "ipa": "/ˌpɜːrsəˈvɪrɪŋ/",
+            "pos": "adj.",
+            "common": "坚持不懈；锲而不舍",
+            "context": "坚持不懈的；用于描述漫画人物的性格。本处“persevering”表示“坚持不懈的；持续坚持”。",
+            "form": "persevere 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": "open-minded思想开放的",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 11,
+          "surface": "open-minded",
+          "lemma": "open-minded",
+          "id": "w16-0",
+          "detail": {
+            "ipa": "/ˌoʊpən ˈmaɪndɪd/",
+            "pos": "adj.",
+            "common": "思想开放的；愿意接受新观念的",
+            "context": "思想开放的。本处“open-minded”表示“思想开放的”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": "athlete运动员",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "athlete",
+          "lemma": "athlete",
+          "id": "w17-0",
+          "detail": {
+            "ipa": "/ˈæθliːt/",
+            "pos": "n.",
+            "common": "运动员",
+            "context": "运动员。本处“athlete”表示“运动员”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": "graduate毕业生",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "graduate",
+          "lemma": "graduate",
+          "id": "w18-0",
+          "detail": {
+            "ipa": "/ˈɡrædʒuət/",
+            "pos": "n.",
+            "common": "毕业生",
+            "context": "毕业生。本处“graduate”表示“毕业生”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "text": "hairdresser理发师",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 11,
+          "surface": "hairdresser",
+          "lemma": "hairdresser",
+          "id": "w19-0",
+          "detail": {
+            "ipa": "/ˈherdresər/",
+            "pos": "n.",
+            "common": "理发师；美发师",
+            "context": "理发师。本处“hairdresser”表示“理发师”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "text": "goalkeeper守门员",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "goalkeeper",
+          "lemma": "goalkeeper",
+          "id": "w20-0",
+          "detail": {
+            "ipa": "/ˈɡoʊlkiːpər/",
+            "pos": "n.",
+            "common": "守门员",
+            "context": "守门员。本处“goalkeeper”表示“守门员”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "text": "student学生",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "student",
+          "lemma": "student",
+          "id": "w21-0",
+          "detail": {
+            "ipa": "/ˈstuːdənt/",
+            "pos": "n.",
+            "common": "学生；学习者",
+            "context": "学生。本处“student”表示“学生”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "text": "parent / father / mother父母／父亲／母亲",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "parent",
+          "lemma": "parent",
+          "id": "w22-0",
+          "detail": {
+            "ipa": "/ˈperənt/",
+            "pos": "n.",
+            "common": "父亲或母亲；家长",
+            "context": "父亲或母亲。本处“parent / father / mother”表示“父母／父亲／母亲”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 9,
+          "end": 15,
+          "surface": "father",
+          "lemma": "father",
+          "id": "w22-9",
+          "detail": {
+            "ipa": "/ˈfɑːðər/",
+            "pos": "n.",
+            "common": "父亲",
+            "context": "父亲。本处“parent / father / mother”表示“父母／父亲／母亲”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 18,
+          "end": 24,
+          "surface": "mother",
+          "lemma": "mother",
+          "id": "w22-18",
+          "detail": {
+            "ipa": "/ˈmʌðər/",
+            "pos": "n.",
+            "common": "母亲",
+            "context": "母亲。本处“parent / father / mother”表示“父母／父亲／母亲”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "text": "child孩子",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "child",
+          "lemma": "child",
+          "id": "w23-0",
+          "detail": {
+            "ipa": "/tʃaɪld/",
+            "pos": "n.",
+            "common": "孩子；儿童；子女",
+            "context": "孩子。本处“child”表示“孩子”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "text": "traveler / tourist旅行者／游客",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "traveler",
+          "lemma": "traveler",
+          "id": "w24-0",
+          "detail": {
+            "ipa": "/ˈtrævələr/",
+            "pos": "n.",
+            "common": "旅行者；旅客",
+            "context": "旅行者。本处“traveler / tourist”表示“旅行者／游客”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 11,
+          "end": 18,
+          "surface": "tourist",
+          "lemma": "tourist",
+          "id": "w24-11",
+          "detail": {
+            "ipa": "/ˈtʊrɪst/",
+            "pos": "n.",
+            "common": "游客；旅游者",
+            "context": "游客。本处“traveler / tourist”表示“旅行者／游客”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "text": "hiker / climber徒步者／登山者",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "hiker",
+          "lemma": "hiker",
+          "id": "w25-0",
+          "detail": {
+            "ipa": "/ˈhaɪkər/",
+            "pos": "n.",
+            "common": "徒步旅行者",
+            "context": "徒步旅行者。本处“hiker / climber”表示“徒步者／登山者”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 8,
+          "end": 15,
+          "surface": "climber",
+          "lemma": "climber",
+          "id": "w25-8",
+          "detail": {
+            "ipa": "/ˈklaɪmər/",
+            "pos": "n.",
+            "common": "登山者；攀登者",
+            "context": "登山者。本处“hiker / climber”表示“徒步者／登山者”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "text": "reader阅读者",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "reader",
+          "lemma": "reader",
+          "id": "w26-0",
+          "detail": {
+            "ipa": "/ˈriːdər/",
+            "pos": "n.",
+            "common": "读者；阅读者",
+            "context": "读者。本处“reader”表示“阅读者”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "text": "dragon-boat racer龙舟选手",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 11,
+          "surface": "dragon-boat",
+          "lemma": "dragon-boat",
+          "id": "w27-0",
+          "detail": {
+            "ipa": "/ˈdræɡən boʊt/",
+            "pos": "adj.",
+            "common": "龙舟的",
+            "context": "龙舟的。本处“dragon-boat racer”表示“龙舟选手”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 12,
+          "end": 17,
+          "surface": "racer",
+          "lemma": "racer",
+          "id": "w27-12",
+          "detail": {
+            "ipa": "/ˈreɪsər/",
+            "pos": "n.",
+            "common": "参赛者；竞速选手",
+            "context": "参赛者。本处“dragon-boat racer”表示“龙舟选手”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "text": "spectator观众",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "spectator",
+          "lemma": "spectator",
+          "id": "w28-0",
+          "detail": {
+            "ipa": "/ˈspekteɪtər/",
+            "pos": "n.",
+            "common": "观众；旁观者",
+            "context": "观众。本处“spectator”表示“观众”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    }
+  ]
+}

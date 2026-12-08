@@ -1,0 +1,1397 @@
+{
+  "version": "20260911-small-warm1",
+  "route": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/assistance/",
+  "sources": [],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "It would be great if you could help us A and B.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 12,
+          "end": 17,
+          "surface": "great",
+          "lemma": "great",
+          "id": "w0-12",
+          "detail": {
+            "ipa": "/ɡreɪt/",
+            "pos": "adj.",
+            "common": "很大的；出色的",
+            "context": "很大的。本处 It would be great 表示“如果能做到，将会很好”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 31,
+          "end": 35,
+          "surface": "help",
+          "lemma": "help",
+          "id": "w0-31",
+          "detail": {
+            "ipa": "/help/",
+            "pos": "v.",
+            "common": "帮助",
+            "context": "帮助。此处用于“could help us A”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "万能decide on the time and place / prepare the necessary materials / talk with the people involved / confirm the schedule / check the equipment",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 2,
+          "end": 8,
+          "surface": "decide",
+          "lemma": "decide",
+          "id": "w1-2",
+          "detail": {
+            "ipa": "/dɪˈsaɪd/",
+            "pos": "v.",
+            "common": "决定；选定",
+            "context": "决定。本处 decide on the time and place 表示“确定时间和地点”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 16,
+          "end": 20,
+          "surface": "time",
+          "lemma": "time",
+          "id": "w1-16",
+          "detail": {
+            "ipa": "/taɪm/",
+            "pos": "n.",
+            "common": "时间；时刻；次数",
+            "context": "时间。本处 decide on the time and place 表示“确定时间和地点”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 25,
+          "end": 30,
+          "surface": "place",
+          "lemma": "place",
+          "id": "w1-25",
+          "detail": {
+            "ipa": "/pleɪs/",
+            "pos": "n.",
+            "common": "地点；场所；地方",
+            "context": "地点。本处 decide on the time and place 表示“确定时间和地点”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 33,
+          "end": 40,
+          "surface": "prepare",
+          "lemma": "prepare",
+          "id": "w1-33",
+          "detail": {
+            "ipa": "/prɪˈper/",
+            "pos": "v.",
+            "common": "准备；筹备",
+            "context": "准备。本处 prepare the necessary materials 表示“准备必要的材料”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 45,
+          "end": 54,
+          "surface": "necessary",
+          "lemma": "necessary",
+          "id": "w1-45",
+          "detail": {
+            "ipa": "/ˈnesəseri/",
+            "pos": "adj.",
+            "common": "必要的；必需的",
+            "context": "必要的。本处 prepare the necessary materials 表示“准备必要的材料”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 55,
+          "end": 64,
+          "surface": "materials",
+          "lemma": "material",
+          "id": "w1-55",
+          "detail": {
+            "ipa": "/məˈtɪriəlz/",
+            "pos": "n.",
+            "common": "材料；资料；物料",
+            "context": "资料、材料；这里指活动准备所需的文件、用品或展示材料。本处 prepare the necessary materials 表示“准备必要的材料”。",
+            "form": "material 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 67,
+          "end": 71,
+          "surface": "talk",
+          "lemma": "talk",
+          "id": "w1-67",
+          "detail": {
+            "ipa": "/tɔːk/",
+            "pos": "v./n.",
+            "common": "交谈；讨论；谈话",
+            "context": "交谈。本处 talk with the people involved 表示“和相关人员交谈”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 81,
+          "end": 87,
+          "surface": "people",
+          "lemma": "people",
+          "id": "w1-81",
+          "detail": {
+            "ipa": "/ˈpiːpəl/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "context": "人。本处 talk with the people involved 表示“和相关人员交谈”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 88,
+          "end": 96,
+          "surface": "involved",
+          "lemma": "involve",
+          "id": "w1-88",
+          "detail": {
+            "ipa": "/ɪnˈvɑːlvd/",
+            "pos": "adj.",
+            "common": "有关的；参与其中的",
+            "context": "有关的。本处 talk with the people involved 表示“和相关人员交谈”。",
+            "form": "involve 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 99,
+          "end": 106,
+          "surface": "confirm",
+          "lemma": "confirm",
+          "id": "w1-99",
+          "detail": {
+            "ipa": "/kənˈfɜːrm/",
+            "pos": "v.",
+            "common": "确认；证实",
+            "context": "确认。本处 confirm the schedule 表示“确认日程安排”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 111,
+          "end": 119,
+          "surface": "schedule",
+          "lemma": "schedule",
+          "id": "w1-111",
+          "detail": {
+            "ipa": "/ˈskedʒuːl/",
+            "pos": "n.",
+            "common": "时间表；日程安排",
+            "context": "时间表。本处 confirm the schedule 表示“确认日程安排”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 122,
+          "end": 127,
+          "surface": "check",
+          "lemma": "check",
+          "id": "w1-122",
+          "detail": {
+            "ipa": "/tʃek/",
+            "pos": "v.",
+            "common": "检查；核实；检查步骤",
+            "context": "检查。本处 check the equipment 表示“检查设备”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 132,
+          "end": 141,
+          "surface": "equipment",
+          "lemma": "equipment",
+          "id": "w1-132",
+          "detail": {
+            "ipa": "/ɪˈkwɪpmənt/",
+            "pos": "n.",
+            "common": "设备；器材",
+            "context": "设备；活动需要检查的器材，不可数名词。本处 check the equipment 表示“检查设备”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "演讲／报告／展示choose the main content / prepare the slides and materials / practice the presentation",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 8,
+          "end": 14,
+          "surface": "choose",
+          "lemma": "choose",
+          "id": "w2-8",
+          "detail": {
+            "ipa": "/tʃuːz/",
+            "pos": "v.",
+            "common": "选择；挑选；决定",
+            "context": "选择。本处 choose the main content 表示“选定主要内容”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 19,
+          "end": 23,
+          "surface": "main",
+          "lemma": "main",
+          "id": "w2-19",
+          "detail": {
+            "ipa": "/meɪn/",
+            "pos": "adj.",
+            "common": "主要的；最重要的",
+            "context": "主要的。本处 choose the main content 表示“选定主要内容”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 24,
+          "end": 31,
+          "surface": "content",
+          "lemma": "content",
+          "id": "w2-24",
+          "detail": {
+            "ipa": "/ˈkɑːntent/",
+            "pos": "n.",
+            "common": "内容；所包含的材料",
+            "context": "内容。本处 choose the main content 表示“选定主要内容”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 34,
+          "end": 41,
+          "surface": "prepare",
+          "lemma": "prepare",
+          "id": "w2-34",
+          "detail": {
+            "ipa": "/prɪˈper/",
+            "pos": "v.",
+            "common": "准备；筹备",
+            "context": "准备。本处 prepare the slides and materials 表示“准备幻灯片和材料”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 46,
+          "end": 52,
+          "surface": "slides",
+          "lemma": "slide",
+          "id": "w2-46",
+          "detail": {
+            "ipa": "/slaɪdz/",
+            "pos": "n.",
+            "common": "幻灯片；滑梯",
+            "context": "幻灯片；用于活动展示或报告的页面。本处 prepare the slides and materials 表示“准备幻灯片和材料”。",
+            "form": "slide 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 57,
+          "end": 66,
+          "surface": "materials",
+          "lemma": "material",
+          "id": "w2-57",
+          "detail": {
+            "ipa": "/məˈtɪriəlz/",
+            "pos": "n.",
+            "common": "材料；资料；物料",
+            "context": "资料、材料；这里指活动准备所需的文件、用品或展示材料。本处 prepare the slides and materials 表示“准备幻灯片和材料”。",
+            "form": "material 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 69,
+          "end": 77,
+          "surface": "practice",
+          "lemma": "practice",
+          "id": "w2-69",
+          "detail": {
+            "ipa": "/ˈpræktɪs/",
+            "pos": "v.",
+            "common": "练习；实践；实行",
+            "context": "练习。本处 practice the presentation 表示“练习展示或报告”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 82,
+          "end": 94,
+          "surface": "presentation",
+          "lemma": "presentation",
+          "id": "w2-82",
+          "detail": {
+            "ipa": "/ˌprezənˈteɪʃən/",
+            "pos": "n.",
+            "common": "介绍；展示；演示报告",
+            "context": "介绍。本处 practice the presentation 表示“练习展示或报告”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "比赛／辩论choose a suitable topic / invite the participants / make the final preparations",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 5,
+          "end": 11,
+          "surface": "choose",
+          "lemma": "choose",
+          "id": "w3-5",
+          "detail": {
+            "ipa": "/tʃuːz/",
+            "pos": "v.",
+            "common": "选择；挑选；决定",
+            "context": "选择。本处 choose a suitable topic 表示“选择合适的话题”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 14,
+          "end": 22,
+          "surface": "suitable",
+          "lemma": "suitable",
+          "id": "w3-14",
+          "detail": {
+            "ipa": "/ˈsuːtəbəl/",
+            "pos": "adj.",
+            "common": "合适的；适宜的",
+            "context": "合适的。本处 choose a suitable topic 表示“选择合适的话题”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 23,
+          "end": 28,
+          "surface": "topic",
+          "lemma": "topic",
+          "id": "w3-23",
+          "detail": {
+            "ipa": "/ˈtɑːpɪk/",
+            "pos": "n.",
+            "common": "话题；主题；议题",
+            "context": "话题。本处 choose a suitable topic 表示“选择合适的话题”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 31,
+          "end": 37,
+          "surface": "invite",
+          "lemma": "invite",
+          "id": "w3-31",
+          "detail": {
+            "ipa": "/ɪnˈvaɪt/",
+            "pos": "v.",
+            "common": "邀请",
+            "context": "邀请。本处 invite the participants 表示“邀请参与者”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 42,
+          "end": 54,
+          "surface": "participants",
+          "lemma": "participant",
+          "id": "w3-42",
+          "detail": {
+            "ipa": "/pɑːrˈtɪsɪpənts/",
+            "pos": "n.",
+            "common": "参与者；参加者",
+            "context": "参与者。本处 invite the participants 表示“邀请参与者”。",
+            "form": "participant 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 57,
+          "end": 61,
+          "surface": "make",
+          "lemma": "make",
+          "id": "w3-57",
+          "detail": {
+            "ipa": "/meɪk/",
+            "pos": "v.",
+            "common": "制作；使得；作出",
+            "context": "作出、提出；在此搭配中表示作出某种安排或行动。本处 make the final preparations 表示“做好最后的准备”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 66,
+          "end": 71,
+          "surface": "final",
+          "lemma": "final",
+          "id": "w3-66",
+          "detail": {
+            "ipa": "/ˈfaɪnəl/",
+            "pos": "adj.",
+            "common": "最后的；最终的",
+            "context": "最后的。本处 make the final preparations 表示“做好最后的准备”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 72,
+          "end": 84,
+          "surface": "preparations",
+          "lemma": "preparation",
+          "id": "w3-72",
+          "detail": {
+            "ipa": "/ˌprepəˈreɪʃənz/",
+            "pos": "n.",
+            "common": "准备；筹备工作",
+            "context": "准备。本处 make the final preparations 表示“做好最后的准备”。",
+            "form": "preparation 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "调查collect information / organize the results",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 2,
+          "end": 9,
+          "surface": "collect",
+          "lemma": "collect",
+          "id": "w4-2",
+          "detail": {
+            "ipa": "/kəˈlekt/",
+            "pos": "v.",
+            "common": "收集；汇集；领取",
+            "context": "收集。本处 collect information 表示“收集信息”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 10,
+          "end": 21,
+          "surface": "information",
+          "lemma": "information",
+          "id": "w4-10",
+          "detail": {
+            "ipa": "/ˌɪnfərˈmeɪʃən/",
+            "pos": "n.",
+            "common": "信息；资料",
+            "context": "信息。本处 collect information 表示“收集信息”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 24,
+          "end": 32,
+          "surface": "organize",
+          "lemma": "organize",
+          "id": "w4-24",
+          "detail": {
+            "ipa": "/ˈɔːrɡənaɪz/",
+            "pos": "v.",
+            "common": "组织；安排；整理",
+            "context": "组织。本处 organize the results 表示“整理调查结果”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 37,
+          "end": 44,
+          "surface": "results",
+          "lemma": "result",
+          "id": "w4-37",
+          "detail": {
+            "ipa": "/rɪˈzʌlts/",
+            "pos": "n.",
+            "common": "结果；成果；导致",
+            "context": "结果；调查后需要整理的发现或信息。本处 organize the results 表示“整理调查结果”。",
+            "form": "result 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "接待welcome the guests / guide the participants",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 2,
+          "end": 9,
+          "surface": "welcome",
+          "lemma": "welcome",
+          "id": "w5-2",
+          "detail": {
+            "ipa": "/ˈwelkəm/",
+            "pos": "v.",
+            "common": "欢迎；迎接",
+            "context": "欢迎。本处 welcome the guests 表示“迎接来宾”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 14,
+          "end": 20,
+          "surface": "guests",
+          "lemma": "guest",
+          "id": "w5-14",
+          "detail": {
+            "ipa": "/ɡests/",
+            "pos": "n.",
+            "common": "客人；来宾",
+            "context": "客人。本处 welcome the guests 表示“迎接来宾”。",
+            "form": "guest 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 23,
+          "end": 28,
+          "surface": "guide",
+          "lemma": "guide",
+          "id": "w5-23",
+          "detail": {
+            "ipa": "/ɡaɪd/",
+            "pos": "v.",
+            "common": "引导；带领；导游",
+            "context": "引导。本处 guide the participants 表示“引导参与者”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 33,
+          "end": 45,
+          "surface": "participants",
+          "lemma": "participant",
+          "id": "w5-33",
+          "detail": {
+            "ipa": "/pɑːrˈtɪsɪpənts/",
+            "pos": "n.",
+            "common": "参与者；参加者",
+            "context": "参与者。本处 guide the participants 表示“引导参与者”。",
+            "form": "participant 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "宣传／现场make some posters / hand out the materials",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 5,
+          "end": 9,
+          "surface": "make",
+          "lemma": "make",
+          "id": "w6-5",
+          "detail": {
+            "ipa": "/meɪk/",
+            "pos": "v.",
+            "common": "制作；使得；作出",
+            "context": "作出、提出；在此搭配中表示作出某种安排或行动。本处 make some posters 表示“制作一些海报”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 15,
+          "end": 22,
+          "surface": "posters",
+          "lemma": "poster",
+          "id": "w6-15",
+          "detail": {
+            "ipa": "/ˈpoʊstərz/",
+            "pos": "n.",
+            "common": "海报；招贴画",
+            "context": "海报。本处 make some posters 表示“制作一些海报”。",
+            "form": "poster 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 25,
+          "end": 29,
+          "surface": "hand",
+          "lemma": "hand",
+          "id": "w6-25",
+          "detail": {
+            "ipa": "/hænd/",
+            "pos": "v.",
+            "common": "递给；交；手",
+            "context": "递给。本处 hand out the materials 表示“分发材料”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 38,
+          "end": 47,
+          "surface": "materials",
+          "lemma": "material",
+          "id": "w6-38",
+          "detail": {
+            "ipa": "/məˈtɪriəlz/",
+            "pos": "n.",
+            "common": "材料；资料；物料",
+            "context": "资料、材料；这里指活动准备所需的文件、用品或展示材料。本处 hand out the materials 表示“分发材料”。",
+            "form": "material 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Read the following email from your classmate Paul and write him a reply.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "Read",
+          "lemma": "read",
+          "id": "w7-0",
+          "detail": {
+            "ipa": "/riːd/",
+            "pos": "v.",
+            "common": "阅读；读",
+            "context": "阅读。此处用于“Read the following”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 9,
+          "end": 18,
+          "surface": "following",
+          "lemma": "follow",
+          "id": "w7-9",
+          "detail": {
+            "ipa": "/ˈfɑːloʊɪŋ/",
+            "pos": "adj.",
+            "common": "接下来的；下面的",
+            "context": "下面的；题干让你阅读接下来给出的电子邮件。本处 the following email 表示“下面这封电子邮件”。",
+            "form": "follow 的 -ing 形式，此处作前置修饰语"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 19,
+          "end": 24,
+          "surface": "email",
+          "lemma": "email",
+          "id": "w7-19",
+          "detail": {
+            "ipa": "/ˈiːmeɪl/",
+            "pos": "n.",
+            "common": "电子邮件",
+            "context": "电子邮件。本处 the following email 表示“下面这封电子邮件”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 35,
+          "end": 44,
+          "surface": "classmate",
+          "lemma": "classmate",
+          "id": "w7-35",
+          "detail": {
+            "ipa": "/ˈklæsmeɪt/",
+            "pos": "n.",
+            "common": "同班同学",
+            "context": "同班同学。本处 your classmate 表示“你的同班同学”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 54,
+          "end": 59,
+          "surface": "write",
+          "lemma": "write",
+          "id": "w7-54",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。此处用于“and write him a”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 66,
+          "end": 71,
+          "surface": "reply",
+          "lemma": "reply",
+          "id": "w7-66",
+          "detail": {
+            "ipa": "/rɪˈplaɪ/",
+            "pos": "n.",
+            "common": "回复；答复",
+            "context": "回复。此处用于“a reply”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "Dear Li Ming,",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "Dear",
+          "lemma": "dear",
+          "id": "w8-0",
+          "detail": {
+            "ipa": "/dɪr/",
+            "pos": "adj.",
+            "common": "亲爱的；珍贵的",
+            "context": "亲爱的、尊敬的；用于信件开头的礼貌称呼。此处用于“Dear Li Ming”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "I was really excited to hear that you’d invite some young craftsmen to demonstrate their innovative craft-making on campus. May I know more about what they’ll show? Also, I’d like to help with your presentation work. Please let me know what I can do.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 6,
+          "end": 12,
+          "surface": "really",
+          "lemma": "really",
+          "id": "w9-6",
+          "detail": {
+            "ipa": "/ˈriːəli/",
+            "pos": "adv.",
+            "common": "真正地；非常；确实",
+            "context": "真正地。本处 really excited to hear 表示“得知消息后非常兴奋”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 13,
+          "end": 20,
+          "surface": "excited",
+          "lemma": "excited",
+          "id": "w9-13",
+          "detail": {
+            "ipa": "/ɪkˈsaɪtɪd/",
+            "pos": "adj.",
+            "common": "兴奋的；激动的",
+            "context": "兴奋的。本处 really excited to hear 表示“得知消息后非常兴奋”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 24,
+          "end": 28,
+          "surface": "hear",
+          "lemma": "hear",
+          "id": "w9-24",
+          "detail": {
+            "ipa": "/hɪr/",
+            "pos": "v.",
+            "common": "听见；听说；得知",
+            "context": "听见。本处 really excited to hear 表示“得知消息后非常兴奋”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 40,
+          "end": 46,
+          "surface": "invite",
+          "lemma": "invite",
+          "id": "w9-40",
+          "detail": {
+            "ipa": "/ɪnˈvaɪt/",
+            "pos": "v.",
+            "common": "邀请",
+            "context": "邀请。此处用于“you’d invite some young”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 52,
+          "end": 57,
+          "surface": "young",
+          "lemma": "young",
+          "id": "w9-52",
+          "detail": {
+            "ipa": "/jʌŋ/",
+            "pos": "adj.",
+            "common": "年轻的；年幼的",
+            "context": "年轻的。本处 young craftsmen 表示“年轻的手艺人”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 58,
+          "end": 67,
+          "surface": "craftsmen",
+          "lemma": "craftsman",
+          "id": "w9-58",
+          "detail": {
+            "ipa": "/ˈkræftsmən/",
+            "pos": "n.",
+            "common": "工匠；手艺人",
+            "context": "工匠。本处 young craftsmen 表示“年轻的手艺人”。",
+            "form": "craftsman 的复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 71,
+          "end": 82,
+          "surface": "demonstrate",
+          "lemma": "demonstrate",
+          "id": "w9-71",
+          "detail": {
+            "ipa": "/ˈdemənstreɪt/",
+            "pos": "v.",
+            "common": "展示；演示；证明",
+            "context": "展示。此处用于“to demonstrate their innovative”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 89,
+          "end": 99,
+          "surface": "innovative",
+          "lemma": "innovative",
+          "id": "w9-89",
+          "detail": {
+            "ipa": "/ˈɪnəveɪtɪv/",
+            "pos": "adj.",
+            "common": "创新的；有新意的",
+            "context": "创新的。本处 innovative craft-making 表示“有创意的手工艺制作”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 100,
+          "end": 112,
+          "surface": "craft-making",
+          "lemma": "craft-making",
+          "id": "w9-100",
+          "detail": {
+            "ipa": "/ˈkræftˌmeɪkɪŋ/",
+            "pos": "n.",
+            "common": "手工艺制作",
+            "context": "手工艺制作。本处 innovative craft-making 表示“有创意的手工艺制作”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 116,
+          "end": 122,
+          "surface": "campus",
+          "lemma": "campus",
+          "id": "w9-116",
+          "detail": {
+            "ipa": "/ˈkæmpəs/",
+            "pos": "n.",
+            "common": "校园",
+            "context": "校园。此处用于“on campus. May I”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 130,
+          "end": 134,
+          "surface": "know",
+          "lemma": "know",
+          "id": "w9-130",
+          "detail": {
+            "ipa": "/noʊ/",
+            "pos": "v.",
+            "common": "知道；了解",
+            "context": "知道。此处用于“I know more about”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 159,
+          "end": 163,
+          "surface": "show",
+          "lemma": "show",
+          "id": "w9-159",
+          "detail": {
+            "ipa": "/ʃoʊ/",
+            "pos": "v.",
+            "common": "展示；表现；演出",
+            "context": "展示；指活动中演示的内容或行动所体现的品质。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 175,
+          "end": 179,
+          "surface": "like",
+          "lemma": "like",
+          "id": "w9-175",
+          "detail": {
+            "ipa": "/laɪk/",
+            "pos": "v.",
+            "common": "喜欢",
+            "context": "喜欢。此处用于“I’d like to help”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 183,
+          "end": 187,
+          "surface": "help",
+          "lemma": "help",
+          "id": "w9-183",
+          "detail": {
+            "ipa": "/help/",
+            "pos": "v.",
+            "common": "帮助",
+            "context": "帮助。此处用于“to help with your”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 198,
+          "end": 210,
+          "surface": "presentation",
+          "lemma": "presentation",
+          "id": "w9-198",
+          "detail": {
+            "ipa": "/ˌprezənˈteɪʃən/",
+            "pos": "n.",
+            "common": "介绍；展示；演示报告",
+            "context": "介绍。本处 presentation work 表示“展示活动的准备工作”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 211,
+          "end": 215,
+          "surface": "work",
+          "lemma": "work",
+          "id": "w9-211",
+          "detail": {
+            "ipa": "/wɜːrk/",
+            "pos": "n.",
+            "common": "工作；运转；作品；工作任务",
+            "context": "准备工作；此处指活动展示相关的工作。本处 presentation work 表示“展示活动的准备工作”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 224,
+          "end": 227,
+          "surface": "let",
+          "lemma": "let",
+          "id": "w9-224",
+          "detail": {
+            "ipa": "/let/",
+            "pos": "v.",
+            "common": "让；允许",
+            "context": "让。本处 let me know 表示“告诉我；让我知道”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 231,
+          "end": 235,
+          "surface": "know",
+          "lemma": "know",
+          "id": "w9-231",
+          "detail": {
+            "ipa": "/noʊ/",
+            "pos": "v.",
+            "common": "知道；了解",
+            "context": "知道。本处 let me know 表示“告诉我；让我知道”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "Write your answer in about 100 words on the ANSWER SHEET.Do not use your own name in your email; use “Li Ming” instead. (10 points)",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "Write",
+          "lemma": "write",
+          "id": "w10-0",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。此处用于“Write your answer”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 11,
+          "end": 17,
+          "surface": "answer",
+          "lemma": "answer",
+          "id": "w10-11",
+          "detail": {
+            "ipa": "/ˈænsər/",
+            "pos": "n.",
+            "common": "答案；答复；回答",
+            "context": "答案。此处用于“your answer in about”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 31,
+          "end": 36,
+          "surface": "words",
+          "lemma": "word",
+          "id": "w10-31",
+          "detail": {
+            "ipa": "/wɜːrdz/",
+            "pos": "n.",
+            "common": "单词；词；话语",
+            "context": "单词；这里用于计算题目要求的写作长度。本处 about 100 words 表示“大约一百词，规定写作长度”。",
+            "form": "word 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 44,
+          "end": 50,
+          "surface": "ANSWER",
+          "lemma": "answer",
+          "id": "w10-44",
+          "detail": {
+            "ipa": "/ˈænsər/",
+            "pos": "n.",
+            "common": "答案；答复；回答",
+            "context": "答案。本处 the ANSWER SHEET 表示“答题纸，不是普通床单”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 51,
+          "end": 56,
+          "surface": "SHEET",
+          "lemma": "sheet",
+          "id": "w10-51",
+          "detail": {
+            "ipa": "/ʃiːt/",
+            "pos": "n.",
+            "common": "纸张；表单；薄片",
+            "context": "纸张；ANSWER SHEET 指答题纸。本处 the ANSWER SHEET 表示“答题纸，不是普通床单”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 64,
+          "end": 67,
+          "surface": "use",
+          "lemma": "use",
+          "id": "w10-64",
+          "detail": {
+            "ipa": "/juːz/",
+            "pos": "v.",
+            "common": "使用；利用",
+            "context": "使用。此处用于“not use your own”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 77,
+          "end": 81,
+          "surface": "name",
+          "lemma": "name",
+          "id": "w10-77",
+          "detail": {
+            "ipa": "/neɪm/",
+            "pos": "n./v.",
+            "common": "名字；名称；命名",
+            "context": "名字。此处用于“own name in your”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 90,
+          "end": 95,
+          "surface": "email",
+          "lemma": "email",
+          "id": "w10-90",
+          "detail": {
+            "ipa": "/ˈiːmeɪl/",
+            "pos": "n.",
+            "common": "电子邮件",
+            "context": "电子邮件。此处用于“your email; use “Li”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 97,
+          "end": 100,
+          "surface": "use",
+          "lemma": "use",
+          "id": "w10-97",
+          "detail": {
+            "ipa": "/juːz/",
+            "pos": "v.",
+            "common": "使用；利用",
+            "context": "使用。本处 use “Li Ming” instead 表示“用“李明”代替真实姓名”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 111,
+          "end": 118,
+          "surface": "instead",
+          "lemma": "instead",
+          "id": "w10-111",
+          "detail": {
+            "ipa": "/ɪnˈsted/",
+            "pos": "adv.",
+            "common": "代替；反而",
+            "context": "代替。本处 use “Li Ming” instead 表示“用“李明”代替真实姓名”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 124,
+          "end": 130,
+          "surface": "points",
+          "lemma": "point",
+          "id": "w10-124",
+          "detail": {
+            "ipa": "/pɔɪnts/",
+            "pos": "n.",
+            "common": "分数；要点；观点",
+            "context": "分；这里表示这道题的分值。此处用于“points”这一表达。",
+            "form": "point 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "It would be great if you could help us prepare the necessary materials and check the equipment.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 12,
+          "end": 17,
+          "surface": "great",
+          "lemma": "great",
+          "id": "w11-12",
+          "detail": {
+            "ipa": "/ɡreɪt/",
+            "pos": "adj.",
+            "common": "很大的；出色的",
+            "context": "很大的。本处 It would be great 表示“如果能做到，将会很好”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 31,
+          "end": 35,
+          "surface": "help",
+          "lemma": "help",
+          "id": "w11-31",
+          "detail": {
+            "ipa": "/help/",
+            "pos": "v.",
+            "common": "帮助",
+            "context": "帮助。此处用于“could help us prepare”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 39,
+          "end": 46,
+          "surface": "prepare",
+          "lemma": "prepare",
+          "id": "w11-39",
+          "detail": {
+            "ipa": "/prɪˈper/",
+            "pos": "v.",
+            "common": "准备；筹备",
+            "context": "准备。本处 prepare the necessary materials 表示“准备必要的材料”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 51,
+          "end": 60,
+          "surface": "necessary",
+          "lemma": "necessary",
+          "id": "w11-51",
+          "detail": {
+            "ipa": "/ˈnesəseri/",
+            "pos": "adj.",
+            "common": "必要的；必需的",
+            "context": "必要的。本处 prepare the necessary materials 表示“准备必要的材料”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 61,
+          "end": 70,
+          "surface": "materials",
+          "lemma": "material",
+          "id": "w11-61",
+          "detail": {
+            "ipa": "/məˈtɪriəlz/",
+            "pos": "n.",
+            "common": "材料；资料；物料",
+            "context": "资料、材料；这里指活动准备所需的文件、用品或展示材料。本处 prepare the necessary materials 表示“准备必要的材料”。",
+            "form": "material 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 75,
+          "end": 80,
+          "surface": "check",
+          "lemma": "check",
+          "id": "w11-75",
+          "detail": {
+            "ipa": "/tʃek/",
+            "pos": "v.",
+            "common": "检查；核实；检查步骤",
+            "context": "检查。本处 check the equipment 表示“检查设备”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 85,
+          "end": 94,
+          "surface": "equipment",
+          "lemma": "equipment",
+          "id": "w11-85",
+          "detail": {
+            "ipa": "/ɪˈkwɪpmənt/",
+            "pos": "n.",
+            "common": "设备；器材",
+            "context": "设备；活动需要检查的器材，不可数名词。本处 check the equipment 表示“检查设备”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    }
+  ]
+}

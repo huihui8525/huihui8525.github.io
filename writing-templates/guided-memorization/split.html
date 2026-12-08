@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><!--bf-offline--><script>window.__BG="../../../..";</script><script src="../../../../_offline-data.js"></script><script src="../../../../_offline-api.js"></script><!--/bf-offline-->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eef3ff">
+  <title>拆分版带背｜写作带背音频</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css?v=20261006-smallessay1">
+</head>
+<body>
+  <main class="shell">
+    <a class="back" href="index.html">返回写作带背音频</a>
+    <header class="hero">
+      <span class="eyebrow">05 作文模版 · 拆分版</span>
+      <h1>拆分版带背</h1>
+      <p>共 15 次带背。先看对应句子，再跟着录音背。</p>
+    </header>
+    <section class="panel" aria-labelledby="directory-title">
+      <div class="panel-head">
+        <span class="step-number">15</span>
+        <div><h2 id="directory-title">15 次带背目录</h2><p>第1—15次音频已开放</p></div>
+      </div>
+      <div id="lesson-list" class="lesson-list" aria-live="polite">正在加载目录…</div>
+    </section>
+  </main>
+  <script src="./app.js?v=20261006-smallessay1" defer></script>
+  <script src="./background-bridge.js?v=20261010-full2" defer></script>
+<script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

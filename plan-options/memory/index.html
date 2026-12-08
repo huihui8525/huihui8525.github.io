@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN"><head><!--bf-offline--><script>window.__BG="../../../..";</script><script src="../../../../_offline-data.js"></script><script src="../../../../_offline-api.js"></script><!--/bf-offline--><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>选择我的学习规划｜27考研英语</title>
+<link rel="stylesheet" href="../../portal.css">
+<link rel="stylesheet" href="../options.css?v=20261119-options1">
+<script defer src="../options.js?v=20261119-options1"></script></head>
+<body class="options-page"><main class="options-main">
+<a class="back" href="../../student-center/index.html">← 返回学习中心</a>
+<header class="options-heading"><span class="options-kicker">按你的备考进度，选适合的安排</span><h1 id="title">选择我的学习规划</h1><p id="intro">原来的安排继续保留，也可以从现在重新规划。</p></header>
+<div class="options-note"><span aria-hidden="true">✓</span><p>两套安排分别保存。切换规划，不会覆盖另一套的日期和设置。</p></div>
+<p id="status" role="status" aria-live="polite">正在读取你的规划…</p>
+<section class="options-grid" id="choices" aria-label="选择新旧规划" hidden>
+<article class="option-card original"><div class="option-top"><span class="option-tag">原安排</span><span class="last-used" id="last-legacy" hidden>上次使用</span></div><h2 id="old-title">原六周学习规划</h2><p class="option-summary" id="old-summary"></p><div class="option-rhythm" id="old-rhythm"></div><p class="option-date" id="old-date"></p><button id="choose-legacy" data-version="legacy" type="button">继续原规划 <span aria-hidden="true">→</span></button></article>
+<article class="option-card fresh"><div class="option-top"><span class="option-tag">重新安排</span><span class="last-used" id="last-new" hidden>上次使用</span></div><h2 id="new-title">逆天改命规划</h2><p class="option-summary" id="new-summary"></p><div class="option-rhythm" id="new-rhythm"></div><p class="option-date" id="new-date"></p><button id="choose-new" data-version="new" type="button">使用新版规划 <span aria-hidden="true">→</span></button></article>
+</section>
+<p class="options-foot" id="foot"></p><button id="retry" type="button" hidden>重新载入</button>
+</main><script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body></html>

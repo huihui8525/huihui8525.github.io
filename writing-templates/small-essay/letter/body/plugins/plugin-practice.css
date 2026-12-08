@@ -1,0 +1,120 @@
+/* Local, nine-plugin additions only. Existing template/audio selectors are untouched. */
+.letter-plugin-page .plugin-section-body,
+.letter-plugin-page .plugin-practice-stack {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+.letter-plugin-page .plugin-practice-body {
+  padding: 8px;
+  min-width: 0;
+}
+.letter-plugin-page .plugin-en {
+  margin: 0;
+  color: #24211f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  line-height: 1.55;
+  font-weight: 600;
+  text-align: justify;
+  text-align-last: left;
+  overflow-wrap: break-word;
+}
+.letter-plugin-page .plugin-cn {
+  margin: 3px 0 0;
+  color: #77746e;
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: justify;
+  text-align-last: left;
+}
+.letter-plugin-page .plugin-subheading,
+.letter-plugin-page .plugin-full-letter h3 {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #8e2c26;
+}
+.letter-plugin-page .plugin-sentences {
+  margin: 0;
+  padding-left: 21px;
+}
+.letter-plugin-page .plugin-sentences > li {
+  margin: 0 0 9px;
+  padding-left: 1px;
+}
+.letter-plugin-page .plugin-sentences > li:last-child {
+  margin-bottom: 0;
+}
+.letter-plugin-page .plugin-sentences > li::marker {
+  color: #955149;
+  font-size: 13px;
+  font-weight: 700;
+}
+.letter-plugin-page .plugin-fill { color: #bc2828; }
+.letter-plugin-page .plugin-linker { color: #2255bc; }
+.letter-plugin-page .plugin-topic { color: #1d7c45; font-weight: 700; }
+.letter-plugin-page .plugin-underline {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+.letter-plugin-page .plugin-hints {
+  margin: 0 0 8px;
+  padding: 7px 9px;
+  background: #f7f0e4;
+  border-left: 3px solid #c9aa7a;
+  border-radius: 4px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+.letter-plugin-page .plugin-hints ol {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2px 18px;
+  margin: 3px 0 0;
+  padding-left: 19px;
+}
+.letter-plugin-page .plugin-universal {
+  margin: 6px 0;
+  padding: 7px 8px;
+  border-left: 3px solid #c9aa7a;
+  background: #fff8ed;
+}
+.letter-plugin-page .plugin-full-letter {
+  padding: 0;
+  margin: 3px 0 10px;
+}
+.letter-plugin-page .plugin-full-letter + .plugin-full-letter {
+  border-top: 1px solid #e6d9c8;
+  padding-top: 10px;
+}
+.letter-plugin-page .plugin-full-letter p {
+  font: 400 17px/1.58 Georgia, "Times New Roman", serif;
+  color: #24211f;
+  margin: 5px 0;
+  text-align: justify;
+  text-align-last: left;
+  overflow-wrap: break-word;
+}
+.letter-plugin-page .plugin-full-letter .plugin-model-paragraph,
+.letter-plugin-page .letter-model-answer .plugin-model-indent {
+  text-indent: 4ch;
+}
+.letter-plugin-page .plugin-signoff,
+.letter-plugin-page .plugin-signoff p,
+.letter-plugin-page .plugin-full-letter .plugin-signoff,
+.letter-plugin-page .letter-model-answer .plugin-signoff {
+  text-align: right;
+  text-align-last: right;
+  text-indent: 0;
+  margin: 2px 0;
+}
+.letter-plugin-page .plugin-full-letter .plugin-salutation {
+  text-align: left;
+  text-align-last: left;
+  text-indent: 0;
+}
+@media (max-width: 360px) {
+  .letter-plugin-page .plugin-en,
+  .letter-plugin-page .plugin-full-letter p { font-size: 16px; }
+}

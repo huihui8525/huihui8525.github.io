@@ -1,0 +1,9 @@
+.smile-audio-row,.smile-word-audio{display:flex;align-items:center;flex-wrap:wrap;gap:5px;margin:3px 0 4px}
+.smile-audio-button{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-width:44px;min-height:44px;max-width:100%;padding:7px 9px;border:1px solid #ddd1be;border-radius:9px;background:#f5f0e6;color:#795439;font:600 12px/1.4 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;cursor:pointer;touch-action:manipulation}
+.smile-audio-button span{overflow-wrap:anywhere;text-align:left}
+.smile-audio-button svg{flex:none}
+.smile-audio-button[data-audio-state="playing"]{background:#795439;color:#fffaf0;border-color:#795439}
+.smile-audio-button[data-audio-state="loading"]{opacity:.65}
+.smile-audio-button:focus-visible{outline:3px solid #b57948;outline-offset:2px}
+.smile-audio-status{color:#a14536;font-size:12px;line-height:1.5}
+.smile-word-audio{margin:5px 0 8px}

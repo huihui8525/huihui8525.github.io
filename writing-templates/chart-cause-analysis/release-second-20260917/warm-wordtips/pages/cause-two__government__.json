@@ -1,0 +1,1425 @@
+{
+  "route": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/government/",
+  "blocks": [
+    {
+      "index": 0,
+      "text": "At the institutional level, supportive policies and sustained public investment have created favorable conditions for the expansion / development of X.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "政策投入",
+      "items": [
+        {
+          "id": "b0-w0",
+          "start": 7,
+          "end": 20,
+          "surface": "institutional",
+          "lemma": "institutional",
+          "context": "制度的；这里说明政策与公共投资发挥作用的制度层面。",
+          "sourceId": "cause2-government-1",
+          "ipa": "/ˌɪnstɪˈtjuːʃənl/",
+          "pos": "adj.",
+          "meaning": "制度的；机构的",
+          "memory": "institution 机构；制度 + al 形容词后缀：和 institution 有关 → 制度的；机构的。",
+          "sourceWord": "institutional"
+        },
+        {
+          "id": "b0-w1",
+          "start": 21,
+          "end": 26,
+          "surface": "level",
+          "lemma": "level",
+          "context": "层面；at the institutional level 表示“在制度层面”。",
+          "detail": {
+            "ipa": "/ˈlevəl/",
+            "pos": "n.",
+            "common": "水平；层次；程度",
+            "context": "层面；at the institutional level 表示“在制度层面”。"
+          }
+        },
+        {
+          "id": "b0-w2",
+          "start": 28,
+          "end": 38,
+          "surface": "supportive",
+          "lemma": "supportive",
+          "context": "支持性的；修饰 policies，指有助于相关领域发展的政策。",
+          "detail": {
+            "ipa": "/səˈpɔːrtɪv/",
+            "pos": "adj.",
+            "common": "给予支持的；支持性的",
+            "context": "支持性的；修饰 policies，指有助于相关领域发展的政策。"
+          }
+        },
+        {
+          "id": "b0-w3",
+          "start": 39,
+          "end": 47,
+          "surface": "policies",
+          "lemma": "policy",
+          "context": "政策；这里指政府为相关领域提供的政策支持。",
+          "sourceId": "cause2-government-2",
+          "ipa": "/ˈpɒləsi/",
+          "pos": "n.",
+          "meaning": "政策",
+          "memory": "police 警察 → policy 政策：police 警察执行各种政策和规定 → 政策。",
+          "sourceWord": "policy"
+        },
+        {
+          "id": "b0-w4",
+          "start": 52,
+          "end": 61,
+          "surface": "sustained",
+          "lemma": "sustained",
+          "context": "持续的；强调投入或公众教育并非短期、一次性的。",
+          "sourceId": "cause2-government-3",
+          "ipa": "/səˈsteɪnd/",
+          "pos": "adj.",
+          "meaning": "持续的；持久的",
+          "memory": "sustain 维持；保持 + ed：一直 sustain、一直维持下去 → 持续的；持久的。",
+          "sourceWord": "sustained"
+        },
+        {
+          "id": "b0-w5",
+          "start": 62,
+          "end": 68,
+          "surface": "public",
+          "lemma": "public",
+          "context": "公共的、面向公众的；用于公共投资、公共服务或公众教育。",
+          "detail": {
+            "ipa": "/ˈpʌblɪk/",
+            "pos": "adj.",
+            "common": "公众的；公共的；公开的",
+            "context": "公共的、面向公众的；用于公共投资、公共服务或公众教育。"
+          }
+        },
+        {
+          "id": "b0-w6",
+          "start": 69,
+          "end": 79,
+          "surface": "investment",
+          "lemma": "investment",
+          "context": "投入；这里主要指用于公共领域的资金和资源投入。",
+          "detail": {
+            "ipa": "/ɪnˈvestmənt/",
+            "pos": "n.",
+            "common": "投资；投入；投资额",
+            "context": "投入；这里主要指用于公共领域的资金和资源投入。"
+          }
+        },
+        {
+          "id": "b0-w7",
+          "start": 85,
+          "end": 92,
+          "surface": "created",
+          "lemma": "create",
+          "context": "创造；政策与投入为相关领域的发展创造条件。",
+          "detail": {
+            "ipa": "/kriˈeɪtɪd/",
+            "pos": "v.",
+            "common": "创造；创立；造成；产生",
+            "form": "create 的过去式／过去分词",
+            "context": "创造；政策与投入为相关领域的发展创造条件。"
+          }
+        },
+        {
+          "id": "b0-w8",
+          "start": 93,
+          "end": 102,
+          "surface": "favorable",
+          "lemma": "favorable",
+          "context": "有利的；修饰 conditions，表示有助于相关领域发展的条件。",
+          "sourceId": "cause2-government-4",
+          "ipa": "/ˈfeɪvərəbl/",
+          "pos": "adj.",
+          "meaning": "有利的；赞成的",
+          "memory": "favor 支持；喜爱 + able：大家都 favor、都支持，说明条件是 favorable → 有利的；赞成的。",
+          "sourceWord": "favorable"
+        },
+        {
+          "id": "b0-w9",
+          "start": 103,
+          "end": 113,
+          "surface": "conditions",
+          "lemma": "condition",
+          "context": "条件；这里指促进相关领域发展的外部条件。",
+          "detail": {
+            "ipa": "/kənˈdɪʃənz/",
+            "pos": "n.",
+            "common": "条件；状况；环境",
+            "form": "condition 的复数形式",
+            "context": "条件；这里指促进相关领域发展的外部条件。"
+          }
+        },
+        {
+          "id": "b0-w10",
+          "start": 122,
+          "end": 131,
+          "surface": "expansion",
+          "lemma": "expansion",
+          "context": "扩大、扩展；指设施、服务或项目覆盖范围和规模的扩大。",
+          "sourceId": "cause2-government-5",
+          "ipa": "/ɪkˈspænʃn/",
+          "pos": "n.",
+          "meaning": "扩张；扩大",
+          "memory": "expand 扩大；扩张：expand 是动作，expansion 就是扩大这一过程 → 扩张；扩大。",
+          "sourceWord": "expansion"
+        },
+        {
+          "id": "b0-w-development",
+          "start": 134,
+          "end": 145,
+          "surface": "development",
+          "lemma": "development",
+          "context": "发展；这里与 expansion 构成备选表达，指 X 所代表领域、设施、服务或项目的发展。",
+          "detail": {
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展；这里与 expansion 构成备选表达，指 X 所代表领域、设施、服务或项目的发展。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "public fitness facilities",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "政策投入",
+      "items": [
+        {
+          "id": "b1-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "public",
+          "lemma": "public",
+          "context": "公共的、面向公众的；用于公共投资、公共服务或公众教育。此处“public fitness facilities”表示“全民健身”。",
+          "detail": {
+            "ipa": "/ˈpʌblɪk/",
+            "pos": "adj.",
+            "common": "公众的；公共的；公开的",
+            "context": "公共的、面向公众的；用于公共投资、公共服务或公众教育。此处“public fitness facilities”表示“全民健身”。"
+          }
+        },
+        {
+          "id": "b1-w1",
+          "start": 7,
+          "end": 14,
+          "surface": "fitness",
+          "lemma": "fitness",
+          "context": "身体健康。此处“public fitness facilities”表示“全民健身”。",
+          "detail": {
+            "ipa": "/ˈfɪtnəs/",
+            "pos": "n.",
+            "common": "身体健康；体能；适合程度",
+            "context": "身体健康。此处“public fitness facilities”表示“全民健身”。"
+          }
+        },
+        {
+          "id": "b1-w2",
+          "start": 15,
+          "end": 25,
+          "surface": "facilities",
+          "lemma": "facility",
+          "context": "设施。此处“public fitness facilities”表示“全民健身”。",
+          "detail": {
+            "ipa": "/fəˈsɪlətiz/",
+            "pos": "n.",
+            "common": "设施；设备；场所",
+            "form": "facility 的复数形式",
+            "context": "设施。此处“public fitness facilities”表示“全民健身”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "healthcare services",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "政策投入",
+      "items": [
+        {
+          "id": "b2-w0",
+          "start": 0,
+          "end": 10,
+          "surface": "healthcare",
+          "lemma": "healthcare",
+          "context": "医疗。此处“healthcare services”表示“医疗健康”。",
+          "detail": {
+            "ipa": "/ˈhelθker/",
+            "pos": "n.",
+            "common": "医疗；卫生保健；医疗服务",
+            "context": "医疗。此处“healthcare services”表示“医疗健康”。"
+          }
+        },
+        {
+          "id": "b2-w1",
+          "start": 11,
+          "end": 19,
+          "surface": "services",
+          "lemma": "service",
+          "context": "服务；这里指面向公众或消费者提供的服务。此处“healthcare services”表示“医疗健康”。",
+          "detail": {
+            "ipa": "/ˈsɜːrvɪsɪz/",
+            "pos": "n.",
+            "common": "服务；服务业；公共事业",
+            "form": "service 的复数形式",
+            "context": "服务；这里指面向公众或消费者提供的服务。此处“healthcare services”表示“医疗健康”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "elderly-care services",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "政策投入",
+      "items": [
+        {
+          "id": "b3-w0",
+          "start": 0,
+          "end": 12,
+          "surface": "elderly-care",
+          "lemma": "elderly-care",
+          "context": "养老的。此处“elderly-care services”表示“养老”。",
+          "detail": {
+            "ipa": "/ˌeldərliˈker/",
+            "pos": "adj.",
+            "common": "养老的；老年照护的（复合修饰语）",
+            "context": "养老的。此处“elderly-care services”表示“养老”。"
+          }
+        },
+        {
+          "id": "b3-w1",
+          "start": 13,
+          "end": 21,
+          "surface": "services",
+          "lemma": "service",
+          "context": "服务；这里指面向公众或消费者提供的服务。此处“elderly-care services”表示“养老”。",
+          "detail": {
+            "ipa": "/ˈsɜːrvɪsɪz/",
+            "pos": "n.",
+            "common": "服务；服务业；公共事业",
+            "form": "service 的复数形式",
+            "context": "服务；这里指面向公众或消费者提供的服务。此处“elderly-care services”表示“养老”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "public transportation",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "政策投入",
+      "items": [
+        {
+          "id": "b4-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "public",
+          "lemma": "public",
+          "context": "公共的、面向公众的；用于公共投资、公共服务或公众教育。此处“public transportation”表示“交通”。",
+          "detail": {
+            "ipa": "/ˈpʌblɪk/",
+            "pos": "adj.",
+            "common": "公众的；公共的；公开的",
+            "context": "公共的、面向公众的；用于公共投资、公共服务或公众教育。此处“public transportation”表示“交通”。"
+          }
+        },
+        {
+          "id": "b4-w1",
+          "start": 7,
+          "end": 21,
+          "surface": "transportation",
+          "lemma": "transportation",
+          "context": "运输。此处“public transportation”表示“交通”。",
+          "detail": {
+            "ipa": "/ˌtrænspərˈteɪʃən/",
+            "pos": "n.",
+            "common": "运输；交通；交通工具",
+            "context": "运输。此处“public transportation”表示“交通”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "green infrastructure",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "政策投入",
+      "items": [
+        {
+          "id": "b5-w0",
+          "start": 0,
+          "end": 5,
+          "surface": "green",
+          "lemma": "green",
+          "context": "绿色的。此处“green infrastructure”表示“环境”。",
+          "detail": {
+            "ipa": "/ɡriːn/",
+            "pos": "adj.",
+            "common": "绿色的；环保的；不成熟的",
+            "context": "绿色的。此处“green infrastructure”表示“环境”。"
+          }
+        },
+        {
+          "id": "b5-w1",
+          "start": 6,
+          "end": 20,
+          "surface": "infrastructure",
+          "lemma": "infrastructure",
+          "context": "基础设施。此处“green infrastructure”表示“环境”。",
+          "detail": {
+            "ipa": "/ˈɪnfrəstrʌktʃər/",
+            "pos": "n.",
+            "common": "基础设施；基础建设",
+            "context": "基础设施。此处“green infrastructure”表示“环境”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "digital infrastructure",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "政策投入",
+      "items": [
+        {
+          "id": "b6-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "digital",
+          "lemma": "digital",
+          "context": "数字的。此处“digital infrastructure”表示“数字化”。",
+          "detail": {
+            "ipa": "/ˈdɪdʒɪtəl/",
+            "pos": "adj.",
+            "common": "数字的；数码的；数字化的",
+            "context": "数字的。此处“digital infrastructure”表示“数字化”。"
+          }
+        },
+        {
+          "id": "b6-w1",
+          "start": 8,
+          "end": 22,
+          "surface": "infrastructure",
+          "lemma": "infrastructure",
+          "context": "基础设施。此处“digital infrastructure”表示“数字化”。",
+          "detail": {
+            "ipa": "/ˈɪnfrəstrʌktʃər/",
+            "pos": "n.",
+            "common": "基础设施；基础建设",
+            "context": "基础设施。此处“digital infrastructure”表示“数字化”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "educational resources",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "政策投入",
+      "items": [
+        {
+          "id": "b7-w0",
+          "start": 0,
+          "end": 11,
+          "surface": "educational",
+          "lemma": "educational",
+          "context": "教育的。此处“educational resources”表示“教育”。",
+          "detail": {
+            "ipa": "/ˌedʒuˈkeɪʃənəl/",
+            "pos": "adj.",
+            "common": "教育的；有教育意义的",
+            "context": "教育的。此处“educational resources”表示“教育”。"
+          }
+        },
+        {
+          "id": "b7-w1",
+          "start": 12,
+          "end": 21,
+          "surface": "resources",
+          "lemma": "resource",
+          "context": "资源。此处“educational resources”表示“教育”。",
+          "detail": {
+            "ipa": "/ˈriːsɔːrsɪz/",
+            "pos": "n.",
+            "common": "资源；物力；可利用的条件",
+            "form": "resource 的复数形式",
+            "context": "资源。此处“educational resources”表示“教育”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "cultural facilities & programs",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "政策投入",
+      "items": [
+        {
+          "id": "b8-w0",
+          "start": 0,
+          "end": 8,
+          "surface": "cultural",
+          "lemma": "cultural",
+          "context": "文化的。此处“cultural facilities & programs”表示“文化”。",
+          "detail": {
+            "ipa": "/ˈkʌltʃərəl/",
+            "pos": "adj.",
+            "common": "文化的；与文化或艺术有关的",
+            "context": "文化的。此处“cultural facilities & programs”表示“文化”。"
+          }
+        },
+        {
+          "id": "b8-w1",
+          "start": 9,
+          "end": 19,
+          "surface": "facilities",
+          "lemma": "facility",
+          "context": "设施。此处“cultural facilities & programs”表示“文化”。",
+          "detail": {
+            "ipa": "/fəˈsɪlətiz/",
+            "pos": "n.",
+            "common": "设施；设备；场所",
+            "form": "facility 的复数形式",
+            "context": "设施。此处“cultural facilities & programs”表示“文化”。"
+          }
+        },
+        {
+          "id": "b8-w2",
+          "start": 22,
+          "end": 30,
+          "surface": "programs",
+          "lemma": "program",
+          "context": "项目；这里指组织开展的活动或实践项目。此处“cultural facilities & programs”表示“文化”。",
+          "detail": {
+            "ipa": "/ˈproʊɡræmz/",
+            "pos": "n.",
+            "common": "项目；计划；节目；程序",
+            "form": "program 的复数形式",
+            "context": "项目；这里指组织开展的活动或实践项目。此处“cultural facilities & programs”表示“文化”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "rural public services",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "政策投入",
+      "items": [
+        {
+          "id": "b9-w0",
+          "start": 0,
+          "end": 5,
+          "surface": "rural",
+          "lemma": "rural",
+          "context": "乡村的。此处“rural public services”表示“乡村振兴”。",
+          "detail": {
+            "ipa": "/ˈrʊrəl/",
+            "pos": "adj.",
+            "common": "乡村的；农村的",
+            "context": "乡村的。此处“rural public services”表示“乡村振兴”。"
+          }
+        },
+        {
+          "id": "b9-w1",
+          "start": 6,
+          "end": 12,
+          "surface": "public",
+          "lemma": "public",
+          "context": "公共的、面向公众的；用于公共投资、公共服务或公众教育。此处“rural public services”表示“乡村振兴”。",
+          "detail": {
+            "ipa": "/ˈpʌblɪk/",
+            "pos": "adj.",
+            "common": "公众的；公共的；公开的",
+            "context": "公共的、面向公众的；用于公共投资、公共服务或公众教育。此处“rural public services”表示“乡村振兴”。"
+          }
+        },
+        {
+          "id": "b9-w2",
+          "start": 13,
+          "end": 21,
+          "surface": "services",
+          "lemma": "service",
+          "context": "服务；这里指面向公众或消费者提供的服务。此处“rural public services”表示“乡村振兴”。",
+          "detail": {
+            "ipa": "/ˈsɜːrvɪsɪz/",
+            "pos": "n.",
+            "common": "服务；服务业；公共事业",
+            "form": "service 的复数形式",
+            "context": "服务；这里指面向公众或消费者提供的服务。此处“rural public services”表示“乡村振兴”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "At the institutional level, sustained public education and wider access to reliable information have improved people's understanding of X and encouraged corresponding changes in behavior.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "宣传教育与可靠信息",
+      "items": [
+        {
+          "id": "b10-w0",
+          "start": 7,
+          "end": 20,
+          "surface": "institutional",
+          "lemma": "institutional",
+          "context": "制度的；这里说明政策与公共投资发挥作用的制度层面。",
+          "sourceId": "cause2-government-1",
+          "ipa": "/ˌɪnstɪˈtjuːʃənl/",
+          "pos": "adj.",
+          "meaning": "制度的；机构的",
+          "memory": "institution 机构；制度 + al 形容词后缀：和 institution 有关 → 制度的；机构的。",
+          "sourceWord": "institutional"
+        },
+        {
+          "id": "b10-w1",
+          "start": 21,
+          "end": 26,
+          "surface": "level",
+          "lemma": "level",
+          "context": "层面；at the institutional level 表示“在制度层面”。",
+          "detail": {
+            "ipa": "/ˈlevəl/",
+            "pos": "n.",
+            "common": "水平；层次；程度",
+            "context": "层面；at the institutional level 表示“在制度层面”。"
+          }
+        },
+        {
+          "id": "b10-w2",
+          "start": 28,
+          "end": 37,
+          "surface": "sustained",
+          "lemma": "sustained",
+          "context": "持续的；强调投入或公众教育并非短期、一次性的。",
+          "sourceId": "cause2-government-3",
+          "ipa": "/səˈsteɪnd/",
+          "pos": "adj.",
+          "meaning": "持续的；持久的",
+          "memory": "sustain 维持；保持 + ed：一直 sustain、一直维持下去 → 持续的；持久的。",
+          "sourceWord": "sustained"
+        },
+        {
+          "id": "b10-w3",
+          "start": 38,
+          "end": 44,
+          "surface": "public",
+          "lemma": "public",
+          "context": "公共的、面向公众的；用于公共投资、公共服务或公众教育。",
+          "detail": {
+            "ipa": "/ˈpʌblɪk/",
+            "pos": "adj.",
+            "common": "公众的；公共的；公开的",
+            "context": "公共的、面向公众的；用于公共投资、公共服务或公众教育。"
+          }
+        },
+        {
+          "id": "b10-w4",
+          "start": 45,
+          "end": 54,
+          "surface": "education",
+          "lemma": "education",
+          "context": "教育。此处“education”表示“教育”。",
+          "detail": {
+            "ipa": "/ˌedʒuˈkeɪʃən/",
+            "pos": "n.",
+            "common": "教育；培养；教育程度",
+            "context": "教育。此处“education”表示“教育”。"
+          }
+        },
+        {
+          "id": "b10-w5",
+          "start": 59,
+          "end": 64,
+          "surface": "wider",
+          "lemma": "wide",
+          "context": "更广泛的；wider access 指更多人能便捷地获得信息。",
+          "detail": {
+            "ipa": "/ˈwaɪdər/",
+            "pos": "adj.",
+            "common": "更宽的；更广泛的；范围更大的",
+            "form": "wide 的比较级，表示“范围更广的”",
+            "context": "更广泛的；wider access 指更多人能便捷地获得信息。"
+          }
+        },
+        {
+          "id": "b10-w6",
+          "start": 65,
+          "end": 71,
+          "surface": "access",
+          "lemma": "access",
+          "context": "获取的机会或途径；access to reliable information 指获取可靠信息。",
+          "detail": {
+            "ipa": "/ˈækses/",
+            "pos": "n.",
+            "common": "使用权；获取机会；接触或进入的途径",
+            "context": "获取的机会或途径；access to reliable information 指获取可靠信息。"
+          }
+        },
+        {
+          "id": "b10-w7",
+          "start": 75,
+          "end": 83,
+          "surface": "reliable",
+          "lemma": "reliable",
+          "context": "可靠的；用于信息时指可信，用于产品和服务时指性能稳定、值得信赖。此处“reliable”表示“可靠的”。",
+          "detail": {
+            "ipa": "/rɪˈlaɪəbl/",
+            "pos": "adj.",
+            "common": "可靠的；可信赖的",
+            "context": "可靠的；用于信息时指可信，用于产品和服务时指性能稳定、值得信赖。此处“reliable”表示“可靠的”。"
+          }
+        },
+        {
+          "id": "b10-w8",
+          "start": 84,
+          "end": 95,
+          "surface": "information",
+          "lemma": "information",
+          "context": "信息；这里指供公众了解相关议题的可靠信息。",
+          "detail": {
+            "ipa": "/ˌɪnfərˈmeɪʃən/",
+            "pos": "n.",
+            "common": "信息；资料；消息",
+            "context": "信息；这里指供公众了解相关议题的可靠信息。"
+          }
+        },
+        {
+          "id": "b10-w9",
+          "start": 101,
+          "end": 109,
+          "surface": "improved",
+          "lemma": "improve",
+          "context": "提高、增进；这里指增进人们对相关议题的认识。",
+          "detail": {
+            "ipa": "/ɪmˈpruːvd/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "form": "improve 的过去式／过去分词",
+            "context": "提高、增进；这里指增进人们对相关议题的认识。"
+          }
+        },
+        {
+          "id": "b10-w10",
+          "start": 110,
+          "end": 118,
+          "surface": "people's",
+          "lemma": "people",
+          "context": "人们；在本题中指相关活动、消费或调查涉及的人群。",
+          "detail": {
+            "ipa": "/ˈpiːpəlz/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "form": "people 的所有格，表示“人们的”",
+            "context": "人们；在本题中指相关活动、消费或调查涉及的人群。"
+          }
+        },
+        {
+          "id": "b10-w11",
+          "start": 119,
+          "end": 132,
+          "surface": "understanding",
+          "lemma": "understanding",
+          "context": "认识、理解；understanding of X 指对 X 的了解。",
+          "detail": {
+            "ipa": "/ˌʌndərˈstændɪŋ/",
+            "pos": "n.",
+            "common": "理解；认识；了解",
+            "context": "认识、理解；understanding of X 指对 X 的了解。"
+          }
+        },
+        {
+          "id": "b10-w12",
+          "start": 142,
+          "end": 152,
+          "surface": "encouraged",
+          "lemma": "encourage",
+          "context": "促进、推动；这里指促使人们改变相应的行为。",
+          "detail": {
+            "ipa": "/ɪnˈkɜːrɪdʒd/",
+            "pos": "v.",
+            "common": "鼓励；促进；支持",
+            "form": "encourage 的过去式／过去分词",
+            "context": "促进、推动；这里指促使人们改变相应的行为。"
+          }
+        },
+        {
+          "id": "b10-w13",
+          "start": 153,
+          "end": 166,
+          "surface": "corresponding",
+          "lemma": "corresponding",
+          "context": "相应的；说明行为改变与认识的提高相对应。",
+          "sourceId": "cause2-government-6",
+          "ipa": "/ˌkɒrəˈspɒndɪŋ/",
+          "pos": "adj.",
+          "meaning": "相应的；对应的",
+          "memory": "respond 回应 → corresponding 相应的；对应的：这边发生一个变化，那边 respond、出现一个对应变化 → 相应的；对应的。",
+          "sourceWord": "corresponding"
+        },
+        {
+          "id": "b10-w14",
+          "start": 167,
+          "end": 174,
+          "surface": "changes",
+          "lemma": "change",
+          "context": "变化、转变；这里涉及态度、关注重点或行为的改变。",
+          "detail": {
+            "ipa": "/tʃeɪndʒɪz/",
+            "pos": "n.",
+            "common": "变化；改变；转变",
+            "form": "change 的复数形式",
+            "context": "变化、转变；这里涉及态度、关注重点或行为的改变。"
+          }
+        },
+        {
+          "id": "b10-w15",
+          "start": 178,
+          "end": 186,
+          "surface": "behavior",
+          "lemma": "behavior",
+          "context": "行为；指人们在了解相关信息后采取的实际行动。",
+          "sourceId": "cause2-government-7",
+          "ipa": "/bɪˈheɪvjə/",
+          "pos": "n.",
+          "meaning": "行为；表现",
+          "memory": "behave 表现；举止：你怎么 behave，体现出来的就是你的 behavior → 行为；表现。",
+          "sourceWord": "behavior"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "healthy living",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "宣传教育与可靠信息",
+      "items": [
+        {
+          "id": "b11-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "healthy",
+          "lemma": "healthy",
+          "context": "健康的。此处“healthy living”表示“健康生活方式”。",
+          "detail": {
+            "ipa": "/ˈhelθi/",
+            "pos": "adj.",
+            "common": "健康的；有益健康的；良好的",
+            "context": "健康的。此处“healthy living”表示“健康生活方式”。"
+          }
+        },
+        {
+          "id": "b11-w1",
+          "start": 8,
+          "end": 14,
+          "surface": "living",
+          "lemma": "living",
+          "context": "生活；healthy living 指健康的生活方式。此处“healthy living”表示“健康生活方式”。",
+          "detail": {
+            "ipa": "/ˈlɪvɪŋ/",
+            "pos": "n.",
+            "common": "生活；生计",
+            "context": "生活；healthy living 指健康的生活方式。此处“healthy living”表示“健康生活方式”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "environmental protection / low-carbon living",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "宣传教育与可靠信息",
+      "items": [
+        {
+          "id": "b12-w0",
+          "start": 0,
+          "end": 13,
+          "surface": "environmental",
+          "lemma": "environmental",
+          "context": "环境的。此处“environmental protection / low-carbon living”表示“环境保护 / 低碳生活”。",
+          "detail": {
+            "ipa": "/ɪnˌvaɪrənˈmentəl/",
+            "pos": "adj.",
+            "common": "环境的；有关环境保护的",
+            "context": "环境的。此处“environmental protection / low-carbon living”表示“环境保护 / 低碳生活”。"
+          }
+        },
+        {
+          "id": "b12-w1",
+          "start": 14,
+          "end": 24,
+          "surface": "protection",
+          "lemma": "protection",
+          "context": "保护。此处“environmental protection / low-carbon living”表示“环境保护 / 低碳生活”。",
+          "detail": {
+            "ipa": "/prəˈtekʃən/",
+            "pos": "n.",
+            "common": "保护；防护；保障",
+            "context": "保护。此处“environmental protection / low-carbon living”表示“环境保护 / 低碳生活”。"
+          }
+        },
+        {
+          "id": "b12-w2",
+          "start": 27,
+          "end": 37,
+          "surface": "low-carbon",
+          "lemma": "low-carbon",
+          "context": "低碳的。此处“environmental protection / low-carbon living”表示“环境保护 / 低碳生活”。",
+          "detail": {
+            "ipa": "/ˌloʊˈkɑːrbən/",
+            "pos": "adj.",
+            "common": "低碳的；碳排放较少的",
+            "context": "低碳的。此处“environmental protection / low-carbon living”表示“环境保护 / 低碳生活”。"
+          }
+        },
+        {
+          "id": "b12-w3",
+          "start": 38,
+          "end": 44,
+          "surface": "living",
+          "lemma": "living",
+          "context": "生活；healthy living 指健康的生活方式。此处“environmental protection / low-carbon living”表示“环境保护 / 低碳生活”。",
+          "detail": {
+            "ipa": "/ˈlɪvɪŋ/",
+            "pos": "n.",
+            "common": "生活；生计",
+            "context": "生活；healthy living 指健康的生活方式。此处“environmental protection / low-carbon living”表示“环境保护 / 低碳生活”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "cybersecurity / privacy protection",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "宣传教育与可靠信息",
+      "items": [
+        {
+          "id": "b13-w0",
+          "start": 0,
+          "end": 13,
+          "surface": "cybersecurity",
+          "lemma": "cybersecurity",
+          "context": "网络安全。此处“cybersecurity / privacy protection”表示“网络安全 / 隐私保护”。",
+          "detail": {
+            "ipa": "/ˌsaɪbərsɪˈkjʊrəti/",
+            "pos": "n.",
+            "common": "网络安全；计算机系统安全",
+            "context": "网络安全。此处“cybersecurity / privacy protection”表示“网络安全 / 隐私保护”。"
+          }
+        },
+        {
+          "id": "b13-w1",
+          "start": 16,
+          "end": 23,
+          "surface": "privacy",
+          "lemma": "privacy",
+          "context": "隐私。此处“cybersecurity / privacy protection”表示“网络安全 / 隐私保护”。",
+          "detail": {
+            "ipa": "/ˈpraɪvəsi/",
+            "pos": "n.",
+            "common": "隐私；私密；不受打扰的状态",
+            "context": "隐私。此处“cybersecurity / privacy protection”表示“网络安全 / 隐私保护”。"
+          }
+        },
+        {
+          "id": "b13-w2",
+          "start": 24,
+          "end": 34,
+          "surface": "protection",
+          "lemma": "protection",
+          "context": "保护。此处“cybersecurity / privacy protection”表示“网络安全 / 隐私保护”。",
+          "detail": {
+            "ipa": "/prəˈtekʃən/",
+            "pos": "n.",
+            "common": "保护；防护；保障",
+            "context": "保护。此处“cybersecurity / privacy protection”表示“网络安全 / 隐私保护”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "scientific knowledge",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "宣传教育与可靠信息",
+      "items": [
+        {
+          "id": "b14-w0",
+          "start": 0,
+          "end": 10,
+          "surface": "scientific",
+          "lemma": "scientific",
+          "context": "科学的。此处“scientific knowledge”表示“科学知识”。",
+          "detail": {
+            "ipa": "/ˌsaɪənˈtɪfɪk/",
+            "pos": "adj.",
+            "common": "科学的；符合科学方法的",
+            "context": "科学的。此处“scientific knowledge”表示“科学知识”。"
+          }
+        },
+        {
+          "id": "b14-w1",
+          "start": 11,
+          "end": 20,
+          "surface": "knowledge",
+          "lemma": "knowledge",
+          "context": "知识。此处“scientific knowledge”表示“科学知识”。",
+          "detail": {
+            "ipa": "/ˈnɑːlɪdʒ/",
+            "pos": "n.",
+            "common": "知识；学问；了解",
+            "context": "知识。此处“scientific knowledge”表示“科学知识”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "civic responsibility",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "宣传教育与可靠信息",
+      "items": [
+        {
+          "id": "b15-w0",
+          "start": 0,
+          "end": 5,
+          "surface": "civic",
+          "lemma": "civic",
+          "context": "公民的。此处“civic responsibility”表示“公民责任”。",
+          "detail": {
+            "ipa": "/ˈsɪvɪk/",
+            "pos": "adj.",
+            "common": "公民的；市民的；城市的",
+            "context": "公民的。此处“civic responsibility”表示“公民责任”。"
+          }
+        },
+        {
+          "id": "b15-w1",
+          "start": 6,
+          "end": 20,
+          "surface": "responsibility",
+          "lemma": "responsibility",
+          "context": "责任。此处“civic responsibility”表示“公民责任”。",
+          "detail": {
+            "ipa": "/rɪˌspɑːnsəˈbɪləti/",
+            "pos": "n.",
+            "common": "责任；职责；负责",
+            "context": "责任。此处“civic responsibility”表示“公民责任”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": "food safety / road safety / online risks and fraud prevention",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "宣传教育与可靠信息",
+      "items": [
+        {
+          "id": "b16-w0",
+          "start": 0,
+          "end": 4,
+          "surface": "food",
+          "lemma": "food",
+          "context": "食物。此处“food safety / road safety / online risks and fraud prevention”表示“食品安全 / 交通安全 / 网络风险与防诈骗”。",
+          "detail": {
+            "ipa": "/fuːd/",
+            "pos": "n.",
+            "common": "食物；食品",
+            "context": "食物。此处“food safety / road safety / online risks and fraud prevention”表示“食品安全 / 交通安全 / 网络风险与防诈骗”。"
+          }
+        },
+        {
+          "id": "b16-w1",
+          "start": 5,
+          "end": 11,
+          "surface": "safety",
+          "lemma": "safety",
+          "context": "安全。此处“food safety / road safety / online risks and fraud prevention”表示“食品安全 / 交通安全 / 网络风险与防诈骗”。",
+          "detail": {
+            "ipa": "/ˈseɪfti/",
+            "pos": "n.",
+            "common": "安全；安全性；平安",
+            "context": "安全。此处“food safety / road safety / online risks and fraud prevention”表示“食品安全 / 交通安全 / 网络风险与防诈骗”。"
+          }
+        },
+        {
+          "id": "b16-w2",
+          "start": 14,
+          "end": 18,
+          "surface": "road",
+          "lemma": "road",
+          "context": "道路。此处“food safety / road safety / online risks and fraud prevention”表示“食品安全 / 交通安全 / 网络风险与防诈骗”。",
+          "detail": {
+            "ipa": "/roʊd/",
+            "pos": "n.",
+            "common": "道路；公路；途径",
+            "context": "道路。此处“food safety / road safety / online risks and fraud prevention”表示“食品安全 / 交通安全 / 网络风险与防诈骗”。"
+          }
+        },
+        {
+          "id": "b16-w3",
+          "start": 19,
+          "end": 25,
+          "surface": "safety",
+          "lemma": "safety",
+          "context": "安全。此处“food safety / road safety / online risks and fraud prevention”表示“食品安全 / 交通安全 / 网络风险与防诈骗”。",
+          "detail": {
+            "ipa": "/ˈseɪfti/",
+            "pos": "n.",
+            "common": "安全；安全性；平安",
+            "context": "安全。此处“food safety / road safety / online risks and fraud prevention”表示“食品安全 / 交通安全 / 网络风险与防诈骗”。"
+          }
+        },
+        {
+          "id": "b16-w4",
+          "start": 28,
+          "end": 34,
+          "surface": "online",
+          "lemma": "online",
+          "context": "在线的。此处“food safety / road safety / online risks and fraud prevention”表示“食品安全 / 交通安全 / 网络风险与防诈骗”。",
+          "detail": {
+            "ipa": "/ˌɑːnˈlaɪn/",
+            "pos": "adj.",
+            "common": "在线的；网络上的",
+            "context": "在线的。此处“food safety / road safety / online risks and fraud prevention”表示“食品安全 / 交通安全 / 网络风险与防诈骗”。"
+          }
+        },
+        {
+          "id": "b16-w5",
+          "start": 35,
+          "end": 40,
+          "surface": "risks",
+          "lemma": "risk",
+          "context": "风险。此处“food safety / road safety / online risks and fraud prevention”表示“食品安全 / 交通安全 / 网络风险与防诈骗”。",
+          "detail": {
+            "ipa": "/rɪsks/",
+            "pos": "n.",
+            "common": "风险；危险；隐患",
+            "form": "risk 的复数形式",
+            "context": "风险。此处“food safety / road safety / online risks and fraud prevention”表示“食品安全 / 交通安全 / 网络风险与防诈骗”。"
+          }
+        },
+        {
+          "id": "b16-w6",
+          "start": 45,
+          "end": 50,
+          "surface": "fraud",
+          "lemma": "fraud",
+          "context": "欺诈。此处“food safety / road safety / online risks and fraud prevention”表示“食品安全 / 交通安全 / 网络风险与防诈骗”。",
+          "detail": {
+            "ipa": "/frɔːd/",
+            "pos": "n.",
+            "common": "欺诈；诈骗；骗局",
+            "context": "欺诈。此处“food safety / road safety / online risks and fraud prevention”表示“食品安全 / 交通安全 / 网络风险与防诈骗”。"
+          }
+        },
+        {
+          "id": "b16-w7",
+          "start": 51,
+          "end": 61,
+          "surface": "prevention",
+          "lemma": "prevention",
+          "context": "预防。此处“food safety / road safety / online risks and fraud prevention”表示“食品安全 / 交通安全 / 网络风险与防诈骗”。",
+          "detail": {
+            "ipa": "/prɪˈvenʃən/",
+            "pos": "n.",
+            "common": "预防；防止；防范",
+            "context": "预防。此处“food safety / road safety / online risks and fraud prevention”表示“食品安全 / 交通安全 / 网络风险与防诈骗”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": " institutional  adj. 制度的；机构的",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b17-w0",
+          "start": 1,
+          "end": 14,
+          "surface": "institutional",
+          "lemma": "institutional",
+          "context": "制度的；机构的。",
+          "sourceId": "cause2-government-1",
+          "ipa": "/ˌɪnstɪˈtjuːʃənl/",
+          "pos": "adj.",
+          "meaning": "制度的；机构的",
+          "memory": "institution 机构；制度 + al 形容词后缀：和 institution 有关 → 制度的；机构的。",
+          "sourceWord": "institutional"
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": " policy  n. 政策",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b18-w0",
+          "start": 1,
+          "end": 7,
+          "surface": "policy",
+          "lemma": "policy",
+          "context": "政策。",
+          "sourceId": "cause2-government-2",
+          "ipa": "/ˈpɒləsi/",
+          "pos": "n.",
+          "meaning": "政策",
+          "memory": "police 警察 → policy 政策：police 警察执行各种政策和规定 → 政策。",
+          "sourceWord": "policy"
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "text": " sustained  adj. 持续的；持久的",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b19-w0",
+          "start": 1,
+          "end": 10,
+          "surface": "sustained",
+          "lemma": "sustained",
+          "context": "持续的；持久的。",
+          "sourceId": "cause2-government-3",
+          "ipa": "/səˈsteɪnd/",
+          "pos": "adj.",
+          "meaning": "持续的；持久的",
+          "memory": "sustain 维持；保持 + ed：一直 sustain、一直维持下去 → 持续的；持久的。",
+          "sourceWord": "sustained"
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "text": " favorable  adj. 有利的；赞成的",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b20-w0",
+          "start": 1,
+          "end": 10,
+          "surface": "favorable",
+          "lemma": "favorable",
+          "context": "有利的；赞成的。",
+          "sourceId": "cause2-government-4",
+          "ipa": "/ˈfeɪvərəbl/",
+          "pos": "adj.",
+          "meaning": "有利的；赞成的",
+          "memory": "favor 支持；喜爱 + able：大家都 favor、都支持，说明条件是 favorable → 有利的；赞成的。",
+          "sourceWord": "favorable"
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "text": " expansion  n. 扩张；扩大",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b21-w0",
+          "start": 1,
+          "end": 10,
+          "surface": "expansion",
+          "lemma": "expansion",
+          "context": "扩张；扩大。",
+          "sourceId": "cause2-government-5",
+          "ipa": "/ɪkˈspænʃn/",
+          "pos": "n.",
+          "meaning": "扩张；扩大",
+          "memory": "expand 扩大；扩张：expand 是动作，expansion 就是扩大这一过程 → 扩张；扩大。",
+          "sourceWord": "expansion"
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "text": " corresponding  adj. 相应的；对应的",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b22-w0",
+          "start": 1,
+          "end": 14,
+          "surface": "corresponding",
+          "lemma": "corresponding",
+          "context": "相应的；对应的。",
+          "sourceId": "cause2-government-6",
+          "ipa": "/ˌkɒrəˈspɒndɪŋ/",
+          "pos": "adj.",
+          "meaning": "相应的；对应的",
+          "memory": "respond 回应 → corresponding 相应的；对应的：这边发生一个变化，那边 respond、出现一个对应变化 → 相应的；对应的。",
+          "sourceWord": "corresponding"
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "text": " behavior  n. 行为；表现",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b23-w0",
+          "start": 1,
+          "end": 9,
+          "surface": "behavior",
+          "lemma": "behavior",
+          "context": "行为；表现。",
+          "sourceId": "cause2-government-7",
+          "ipa": "/bɪˈheɪvjə/",
+          "pos": "n.",
+          "meaning": "行为；表现",
+          "memory": "behave 表现；举止：你怎么 behave，体现出来的就是你的 behavior → 行为；表现。",
+          "sourceWord": "behavior"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "word": "institutional",
+      "ipa": "/ˌɪnstɪˈtjuːʃənl/",
+      "meaning": "制度的；机构的",
+      "memory": "institution 机构；制度 + al 形容词后缀：和 institution 有关 → 制度的；机构的。",
+      "sourceIndex": 527,
+      "id": "cause2-government-1",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/government/",
+      "category": "government",
+      "cardIndex": 0,
+      "pos": "adj."
+    },
+    {
+      "word": "policy",
+      "ipa": "/ˈpɒləsi/",
+      "meaning": "政策",
+      "memory": "police 警察 → policy 政策：police 警察执行各种政策和规定 → 政策。",
+      "sourceIndex": 529,
+      "id": "cause2-government-2",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/government/",
+      "category": "government",
+      "cardIndex": 1,
+      "pos": "n."
+    },
+    {
+      "word": "sustained",
+      "ipa": "/səˈsteɪnd/",
+      "meaning": "持续的；持久的",
+      "memory": "sustain 维持；保持 + ed：一直 sustain、一直维持下去 → 持续的；持久的。",
+      "sourceIndex": 531,
+      "id": "cause2-government-3",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/government/",
+      "category": "government",
+      "cardIndex": 2,
+      "pos": "adj."
+    },
+    {
+      "word": "favorable",
+      "ipa": "/ˈfeɪvərəbl/",
+      "meaning": "有利的；赞成的",
+      "memory": "favor 支持；喜爱 + able：大家都 favor、都支持，说明条件是 favorable → 有利的；赞成的。",
+      "sourceIndex": 533,
+      "id": "cause2-government-4",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/government/",
+      "category": "government",
+      "cardIndex": 3,
+      "pos": "adj."
+    },
+    {
+      "word": "expansion",
+      "ipa": "/ɪkˈspænʃn/",
+      "meaning": "扩张；扩大",
+      "memory": "expand 扩大；扩张：expand 是动作，expansion 就是扩大这一过程 → 扩张；扩大。",
+      "sourceIndex": 535,
+      "id": "cause2-government-5",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/government/",
+      "category": "government",
+      "cardIndex": 4,
+      "pos": "n."
+    },
+    {
+      "word": "corresponding",
+      "ipa": "/ˌkɒrəˈspɒndɪŋ/",
+      "meaning": "相应的；对应的",
+      "memory": "respond 回应 → corresponding 相应的；对应的：这边发生一个变化，那边 respond、出现一个对应变化 → 相应的；对应的。",
+      "sourceIndex": 537,
+      "id": "cause2-government-6",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/government/",
+      "category": "government",
+      "cardIndex": 5,
+      "pos": "adj."
+    },
+    {
+      "word": "behavior",
+      "ipa": "/bɪˈheɪvjə/",
+      "meaning": "行为；表现",
+      "memory": "behave 表现；举止：你怎么 behave，体现出来的就是你的 behavior → 行为；表现。",
+      "sourceIndex": 539,
+      "id": "cause2-government-7",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/government/",
+      "category": "government",
+      "cardIndex": 6,
+      "pos": "n."
+    }
+  ],
+  "detailVersion": "20260917-cause2-2"
+}

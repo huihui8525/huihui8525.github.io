@@ -1,0 +1,1869 @@
+{
+  "id": "cartoon-5",
+  "kind": "cartoon",
+  "number": 5,
+  "title": "从一餐开始珍惜资源",
+  "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/cartoon/5/",
+  "sections": [
+    {
+      "id": "section-1",
+      "title": "题干与漫画",
+      "style": "",
+      "blocks": [
+        "cartoon-5-b001"
+      ]
+    },
+    {
+      "id": "section-2",
+      "title": "主题词",
+      "style": "theme-block",
+      "blocks": [
+        "cartoon-5-b002"
+      ]
+    },
+    {
+      "id": "section-3",
+      "title": "漫画描述要素",
+      "style": "",
+      "blocks": [
+        "cartoon-5-b003",
+        "cartoon-5-b004",
+        "cartoon-5-b005",
+        "cartoon-5-b006",
+        "cartoon-5-b007",
+        "cartoon-5-b008",
+        "cartoon-5-b009",
+        "cartoon-5-b010"
+      ]
+    },
+    {
+      "id": "section-4",
+      "title": "第一段调用",
+      "style": "",
+      "blocks": [
+        "cartoon-5-b011"
+      ]
+    },
+    {
+      "id": "section-5",
+      "title": "SmileBar记忆密码",
+      "style": "cause-block",
+      "blocks": [
+        "cartoon-5-b012",
+        "cartoon-5-b013",
+        "cartoon-5-b014"
+      ]
+    },
+    {
+      "id": "section-6",
+      "title": "主题词的不同表达",
+      "style": "theme-block",
+      "blocks": [
+        "cartoon-5-b015",
+        "cartoon-5-b016",
+        "cartoon-5-b017",
+        "cartoon-5-b018"
+      ]
+    },
+    {
+      "id": "section-7",
+      "title": "研究句",
+      "style": "",
+      "blocks": [
+        "cartoon-5-b019",
+        "cartoon-5-b020"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "id": "cartoon-5-b001",
+      "text": "Write an essay of 160–200 words based on the following cartoon. In your essay, you should\n1) describe the cartoon briefly,\n2) interpret its intended meaning, and\n3) give your comments.\nWrite your answer on the ANSWER SHEET. (20 points)",
+      "cn": "",
+      "label": "写作要求",
+      "mode": "prompt",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "Write",
+          "key": "write",
+          "audioId": "n0001"
+        },
+        {
+          "start": 6,
+          "end": 8,
+          "surface": "an",
+          "key": "an",
+          "audioId": "n0002"
+        },
+        {
+          "start": 9,
+          "end": 14,
+          "surface": "essay",
+          "key": "essay",
+          "audioId": "n0003"
+        },
+        {
+          "start": 15,
+          "end": 17,
+          "surface": "of",
+          "key": "of",
+          "audioId": "n0004"
+        },
+        {
+          "start": 26,
+          "end": 31,
+          "surface": "words",
+          "key": "words",
+          "audioId": "n0005"
+        },
+        {
+          "start": 32,
+          "end": 37,
+          "surface": "based",
+          "key": "based",
+          "audioId": "n0006"
+        },
+        {
+          "start": 38,
+          "end": 40,
+          "surface": "on",
+          "key": "on",
+          "audioId": "n0007"
+        },
+        {
+          "start": 41,
+          "end": 44,
+          "surface": "the",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 45,
+          "end": 54,
+          "surface": "following",
+          "key": "following",
+          "audioId": "n0009"
+        },
+        {
+          "start": 55,
+          "end": 62,
+          "surface": "cartoon",
+          "key": "cartoon",
+          "audioId": "n0010"
+        },
+        {
+          "start": 64,
+          "end": 66,
+          "surface": "In",
+          "key": "in",
+          "audioId": "n0011"
+        },
+        {
+          "start": 67,
+          "end": 71,
+          "surface": "your",
+          "key": "your",
+          "audioId": "n0012"
+        },
+        {
+          "start": 72,
+          "end": 77,
+          "surface": "essay",
+          "key": "essay",
+          "audioId": "n0003"
+        },
+        {
+          "start": 79,
+          "end": 82,
+          "surface": "you",
+          "key": "you",
+          "audioId": "n0013"
+        },
+        {
+          "start": 83,
+          "end": 89,
+          "surface": "should",
+          "key": "should",
+          "audioId": "n0014"
+        },
+        {
+          "start": 93,
+          "end": 101,
+          "surface": "describe",
+          "key": "describe",
+          "audioId": "n0015"
+        },
+        {
+          "start": 102,
+          "end": 105,
+          "surface": "the",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 106,
+          "end": 113,
+          "surface": "cartoon",
+          "key": "cartoon",
+          "audioId": "n0010"
+        },
+        {
+          "start": 114,
+          "end": 121,
+          "surface": "briefly",
+          "key": "briefly",
+          "audioId": "n0016"
+        },
+        {
+          "start": 126,
+          "end": 135,
+          "surface": "interpret",
+          "key": "interpret",
+          "audioId": "n0017"
+        },
+        {
+          "start": 136,
+          "end": 139,
+          "surface": "its",
+          "key": "its",
+          "audioId": "n0018"
+        },
+        {
+          "start": 140,
+          "end": 148,
+          "surface": "intended",
+          "key": "intended",
+          "audioId": "n0019"
+        },
+        {
+          "start": 149,
+          "end": 156,
+          "surface": "meaning",
+          "key": "meaning",
+          "audioId": "n0020"
+        },
+        {
+          "start": 158,
+          "end": 161,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 165,
+          "end": 169,
+          "surface": "give",
+          "key": "give",
+          "audioId": "n0022"
+        },
+        {
+          "start": 170,
+          "end": 174,
+          "surface": "your",
+          "key": "your",
+          "audioId": "n0012"
+        },
+        {
+          "start": 175,
+          "end": 183,
+          "surface": "comments",
+          "key": "comments",
+          "audioId": "n0023"
+        },
+        {
+          "start": 185,
+          "end": 190,
+          "surface": "Write",
+          "key": "write",
+          "audioId": "n0001"
+        },
+        {
+          "start": 191,
+          "end": 195,
+          "surface": "your",
+          "key": "your",
+          "audioId": "n0012"
+        },
+        {
+          "start": 196,
+          "end": 202,
+          "surface": "answer",
+          "key": "answer",
+          "audioId": "n0024"
+        },
+        {
+          "start": 203,
+          "end": 205,
+          "surface": "on",
+          "key": "on",
+          "audioId": "n0007"
+        },
+        {
+          "start": 206,
+          "end": 209,
+          "surface": "the",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 210,
+          "end": 216,
+          "surface": "ANSWER",
+          "key": "answer",
+          "audioId": "n0024"
+        },
+        {
+          "start": 217,
+          "end": 222,
+          "surface": "SHEET",
+          "key": "sheet",
+          "audioId": "n0025"
+        },
+        {
+          "start": 228,
+          "end": 234,
+          "surface": "points",
+          "key": "points",
+          "audioId": "n0026"
+        }
+      ]
+    },
+    {
+      "id": "cartoon-5-b002",
+      "text": "responsible food consumption",
+      "cn": "负责任的食物消费",
+      "label": "",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 11,
+          "surface": "responsible",
+          "key": "responsible",
+          "audioId": "n0119"
+        },
+        {
+          "start": 12,
+          "end": 16,
+          "surface": "food",
+          "key": "food",
+          "audioId": "n0286"
+        },
+        {
+          "start": 17,
+          "end": 28,
+          "surface": "consumption",
+          "key": "consumption",
+          "audioId": "n0287"
+        }
+      ],
+      "audioId": "n0288"
+    },
+    {
+      "id": "cartoon-5-b003",
+      "text": "in a canteen",
+      "cn": "在食堂里",
+      "label": "位置",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 2,
+          "surface": "in",
+          "key": "in",
+          "audioId": "n0011"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "surface": "a",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 5,
+          "end": 12,
+          "surface": "canteen",
+          "key": "canteen",
+          "audioId": "n0289"
+        }
+      ],
+      "audioId": "n0290"
+    },
+    {
+      "id": "cartoon-5-b004",
+      "text": "a diner",
+      "cn": "一位用餐者",
+      "label": "对象1",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "surface": "a",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 2,
+          "end": 7,
+          "surface": "diner",
+          "key": "diner",
+          "audioId": "n0291"
+        }
+      ],
+      "audioId": "n0292"
+    },
+    {
+      "id": "cartoon-5-b005",
+      "text": "eating a large meal",
+      "cn": "吃着满满一盘食物",
+      "label": "动作1",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "eating",
+          "key": "eating",
+          "audioId": "n0293"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "surface": "a",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 9,
+          "end": 14,
+          "surface": "large",
+          "key": "large",
+          "audioId": "n0294"
+        },
+        {
+          "start": 15,
+          "end": 19,
+          "surface": "meal",
+          "key": "meal",
+          "audioId": "n0295"
+        }
+      ],
+      "audioId": "n0296"
+    },
+    {
+      "id": "cartoon-5-b006",
+      "text": "I'll take more and worry about leftovers later.",
+      "cn": "多拿一点，吃不完再说。",
+      "label": "文字1",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "I'll",
+          "key": "i'll",
+          "audioId": "n0129"
+        },
+        {
+          "start": 5,
+          "end": 9,
+          "surface": "take",
+          "key": "take",
+          "audioId": "n0297"
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "more",
+          "key": "more",
+          "audioId": "n0298"
+        },
+        {
+          "start": 15,
+          "end": 18,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 19,
+          "end": 24,
+          "surface": "worry",
+          "key": "worry",
+          "audioId": "n0299"
+        },
+        {
+          "start": 25,
+          "end": 30,
+          "surface": "about",
+          "key": "about",
+          "audioId": "n0300"
+        },
+        {
+          "start": 31,
+          "end": 40,
+          "surface": "leftovers",
+          "key": "leftovers",
+          "audioId": "n0301"
+        },
+        {
+          "start": 41,
+          "end": 46,
+          "surface": "later",
+          "key": "later",
+          "audioId": "n0302"
+        }
+      ],
+      "audioId": "n0303"
+    },
+    {
+      "id": "cartoon-5-b007",
+      "text": "another diner",
+      "cn": "另一位用餐者",
+      "label": "对象2",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "another",
+          "key": "another",
+          "audioId": "n0045"
+        },
+        {
+          "start": 8,
+          "end": 13,
+          "surface": "diner",
+          "key": "diner",
+          "audioId": "n0291"
+        }
+      ],
+      "audioId": "n0304"
+    },
+    {
+      "id": "cartoon-5-b008",
+      "text": "eating a smaller meal",
+      "cn": "吃着较小份量的食物",
+      "label": "动作2",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "eating",
+          "key": "eating",
+          "audioId": "n0293"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "surface": "a",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 9,
+          "end": 16,
+          "surface": "smaller",
+          "key": "smaller",
+          "audioId": "n0305"
+        },
+        {
+          "start": 17,
+          "end": 21,
+          "surface": "meal",
+          "key": "meal",
+          "audioId": "n0295"
+        }
+      ],
+      "audioId": "n0306"
+    },
+    {
+      "id": "cartoon-5-b009",
+      "text": "Take only what you need. Don't waste food.",
+      "cn": "按需取餐，珍惜粮食。",
+      "label": "文字2",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "Take",
+          "key": "take",
+          "audioId": "n0297"
+        },
+        {
+          "start": 5,
+          "end": 9,
+          "surface": "only",
+          "key": "only",
+          "audioId": "n0307"
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "what",
+          "key": "what",
+          "audioId": "n0079"
+        },
+        {
+          "start": 15,
+          "end": 18,
+          "surface": "you",
+          "key": "you",
+          "audioId": "n0013"
+        },
+        {
+          "start": 19,
+          "end": 23,
+          "surface": "need",
+          "key": "need",
+          "audioId": "n0308"
+        },
+        {
+          "start": 25,
+          "end": 30,
+          "surface": "Don't",
+          "key": "don't",
+          "audioId": "n0309"
+        },
+        {
+          "start": 31,
+          "end": 36,
+          "surface": "waste",
+          "key": "waste",
+          "audioId": "n0310"
+        },
+        {
+          "start": 37,
+          "end": 41,
+          "surface": "food",
+          "key": "food",
+          "audioId": "n0286"
+        }
+      ],
+      "audioId": "n0311"
+    },
+    {
+      "id": "cartoon-5-b010",
+      "text": "Saving starts with one meal",
+      "cn": "节约从一餐开始",
+      "label": "图注",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "Saving",
+          "key": "saving",
+          "audioId": "n0312"
+        },
+        {
+          "start": 7,
+          "end": 13,
+          "surface": "starts",
+          "key": "starts",
+          "audioId": "n0313"
+        },
+        {
+          "start": 14,
+          "end": 18,
+          "surface": "with",
+          "key": "with",
+          "audioId": "n0089"
+        },
+        {
+          "start": 19,
+          "end": 22,
+          "surface": "one",
+          "key": "one",
+          "audioId": "n0314"
+        },
+        {
+          "start": 23,
+          "end": 27,
+          "surface": "meal",
+          "key": "meal",
+          "audioId": "n0295"
+        }
+      ],
+      "audioId": "n0315"
+    },
+    {
+      "id": "cartoon-5-b011",
+      "text": "As is vividly depicted, in a canteen, a diner is eating a large meal and saying, “I'll take more and worry about leftovers later.” Meanwhile, another diner is eating a smaller portion and replying, “Take only what you need. Don't waste food.” The caption reads, “Saving starts with one meal”.",
+      "cn": "",
+      "label": "",
+      "mode": "sentence",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 2,
+          "surface": "As",
+          "key": "as",
+          "audioId": "n0058"
+        },
+        {
+          "start": 3,
+          "end": 5,
+          "surface": "is",
+          "key": "is",
+          "audioId": "n0059"
+        },
+        {
+          "start": 6,
+          "end": 13,
+          "surface": "vividly",
+          "key": "vividly",
+          "audioId": "n0060"
+        },
+        {
+          "start": 14,
+          "end": 22,
+          "surface": "depicted",
+          "key": "depicted",
+          "audioId": "n0061"
+        },
+        {
+          "start": 24,
+          "end": 26,
+          "surface": "in",
+          "key": "in",
+          "audioId": "n0011"
+        },
+        {
+          "start": 27,
+          "end": 28,
+          "surface": "a",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 29,
+          "end": 36,
+          "surface": "canteen",
+          "key": "canteen",
+          "audioId": "n0289"
+        },
+        {
+          "start": 38,
+          "end": 39,
+          "surface": "a",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 40,
+          "end": 45,
+          "surface": "diner",
+          "key": "diner",
+          "audioId": "n0291"
+        },
+        {
+          "start": 46,
+          "end": 48,
+          "surface": "is",
+          "key": "is",
+          "audioId": "n0059"
+        },
+        {
+          "start": 49,
+          "end": 55,
+          "surface": "eating",
+          "key": "eating",
+          "audioId": "n0293"
+        },
+        {
+          "start": 56,
+          "end": 57,
+          "surface": "a",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 58,
+          "end": 63,
+          "surface": "large",
+          "key": "large",
+          "audioId": "n0294"
+        },
+        {
+          "start": 64,
+          "end": 68,
+          "surface": "meal",
+          "key": "meal",
+          "audioId": "n0295"
+        },
+        {
+          "start": 69,
+          "end": 72,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 73,
+          "end": 79,
+          "surface": "saying",
+          "key": "saying",
+          "audioId": "n0062"
+        },
+        {
+          "start": 82,
+          "end": 86,
+          "surface": "I'll",
+          "key": "i'll",
+          "audioId": "n0129"
+        },
+        {
+          "start": 87,
+          "end": 91,
+          "surface": "take",
+          "key": "take",
+          "audioId": "n0297"
+        },
+        {
+          "start": 92,
+          "end": 96,
+          "surface": "more",
+          "key": "more",
+          "audioId": "n0298"
+        },
+        {
+          "start": 97,
+          "end": 100,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 101,
+          "end": 106,
+          "surface": "worry",
+          "key": "worry",
+          "audioId": "n0299"
+        },
+        {
+          "start": 107,
+          "end": 112,
+          "surface": "about",
+          "key": "about",
+          "audioId": "n0300"
+        },
+        {
+          "start": 113,
+          "end": 122,
+          "surface": "leftovers",
+          "key": "leftovers",
+          "audioId": "n0301"
+        },
+        {
+          "start": 123,
+          "end": 128,
+          "surface": "later",
+          "key": "later",
+          "audioId": "n0302"
+        },
+        {
+          "start": 131,
+          "end": 140,
+          "surface": "Meanwhile",
+          "key": "meanwhile",
+          "audioId": "n0063"
+        },
+        {
+          "start": 142,
+          "end": 149,
+          "surface": "another",
+          "key": "another",
+          "audioId": "n0045"
+        },
+        {
+          "start": 150,
+          "end": 155,
+          "surface": "diner",
+          "key": "diner",
+          "audioId": "n0291"
+        },
+        {
+          "start": 156,
+          "end": 158,
+          "surface": "is",
+          "key": "is",
+          "audioId": "n0059"
+        },
+        {
+          "start": 159,
+          "end": 165,
+          "surface": "eating",
+          "key": "eating",
+          "audioId": "n0293"
+        },
+        {
+          "start": 166,
+          "end": 167,
+          "surface": "a",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 168,
+          "end": 175,
+          "surface": "smaller",
+          "key": "smaller",
+          "audioId": "n0305"
+        },
+        {
+          "start": 176,
+          "end": 183,
+          "surface": "portion",
+          "key": "portion",
+          "audioId": "n0316"
+        },
+        {
+          "start": 184,
+          "end": 187,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 188,
+          "end": 196,
+          "surface": "replying",
+          "key": "replying",
+          "audioId": "n0064"
+        },
+        {
+          "start": 199,
+          "end": 203,
+          "surface": "Take",
+          "key": "take",
+          "audioId": "n0297"
+        },
+        {
+          "start": 204,
+          "end": 208,
+          "surface": "only",
+          "key": "only",
+          "audioId": "n0307"
+        },
+        {
+          "start": 209,
+          "end": 213,
+          "surface": "what",
+          "key": "what",
+          "audioId": "n0079"
+        },
+        {
+          "start": 214,
+          "end": 217,
+          "surface": "you",
+          "key": "you",
+          "audioId": "n0013"
+        },
+        {
+          "start": 218,
+          "end": 222,
+          "surface": "need",
+          "key": "need",
+          "audioId": "n0308"
+        },
+        {
+          "start": 224,
+          "end": 229,
+          "surface": "Don't",
+          "key": "don't",
+          "audioId": "n0309"
+        },
+        {
+          "start": 230,
+          "end": 235,
+          "surface": "waste",
+          "key": "waste",
+          "audioId": "n0310"
+        },
+        {
+          "start": 236,
+          "end": 240,
+          "surface": "food",
+          "key": "food",
+          "audioId": "n0286"
+        },
+        {
+          "start": 243,
+          "end": 246,
+          "surface": "The",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 247,
+          "end": 254,
+          "surface": "caption",
+          "key": "caption",
+          "audioId": "n0065"
+        },
+        {
+          "start": 255,
+          "end": 260,
+          "surface": "reads",
+          "key": "reads",
+          "audioId": "n0066"
+        },
+        {
+          "start": 263,
+          "end": 269,
+          "surface": "Saving",
+          "key": "saving",
+          "audioId": "n0312"
+        },
+        {
+          "start": 270,
+          "end": 276,
+          "surface": "starts",
+          "key": "starts",
+          "audioId": "n0313"
+        },
+        {
+          "start": 277,
+          "end": 281,
+          "surface": "with",
+          "key": "with",
+          "audioId": "n0089"
+        },
+        {
+          "start": 282,
+          "end": 285,
+          "surface": "one",
+          "key": "one",
+          "audioId": "n0314"
+        },
+        {
+          "start": 286,
+          "end": 290,
+          "surface": "meal",
+          "key": "meal",
+          "audioId": "n0295"
+        }
+      ],
+      "audioId": "n0317"
+    },
+    {
+      "id": "cartoon-5-b012",
+      "text": "lowering resource consumption",
+      "cn": "降低资源消耗",
+      "label": "A",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "lowering",
+          "key": "lowering",
+          "audioId": "n0318"
+        },
+        {
+          "start": 9,
+          "end": 17,
+          "surface": "resource",
+          "key": "resource",
+          "audioId": "n0319"
+        },
+        {
+          "start": 18,
+          "end": 29,
+          "surface": "consumption",
+          "key": "consumption",
+          "audioId": "n0287"
+        }
+      ],
+      "audioId": "n0320"
+    },
+    {
+      "id": "cartoon-5-b013",
+      "text": "saving money",
+      "cn": "节省金钱",
+      "label": "B",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "saving",
+          "key": "saving",
+          "audioId": "n0312"
+        },
+        {
+          "start": 7,
+          "end": 12,
+          "surface": "money",
+          "key": "money",
+          "audioId": "n0321"
+        }
+      ],
+      "audioId": "n0322"
+    },
+    {
+      "id": "cartoon-5-b014",
+      "text": "realizing sustainable development",
+      "cn": "实现可持续发展",
+      "label": "C",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "realizing",
+          "key": "realizing",
+          "audioId": "n0323"
+        },
+        {
+          "start": 10,
+          "end": 21,
+          "surface": "sustainable",
+          "key": "sustainable",
+          "audioId": "n0226"
+        },
+        {
+          "start": 22,
+          "end": 33,
+          "surface": "development",
+          "key": "development",
+          "audioId": "n0110"
+        }
+      ],
+      "audioId": "n0324"
+    },
+    {
+      "id": "cartoon-5-b015",
+      "text": "responsible food consumption",
+      "cn": "负责任的食物消费",
+      "label": "1",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 11,
+          "surface": "responsible",
+          "key": "responsible",
+          "audioId": "n0119"
+        },
+        {
+          "start": 12,
+          "end": 16,
+          "surface": "food",
+          "key": "food",
+          "audioId": "n0286"
+        },
+        {
+          "start": 17,
+          "end": 28,
+          "surface": "consumption",
+          "key": "consumption",
+          "audioId": "n0287"
+        }
+      ],
+      "audioId": "n0288"
+    },
+    {
+      "id": "cartoon-5-b016",
+      "text": "consuming food without unnecessary waste",
+      "cn": "消费食物时避免不必要的浪费",
+      "label": "2",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "consuming",
+          "key": "consuming",
+          "audioId": "n0325"
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "food",
+          "key": "food",
+          "audioId": "n0286"
+        },
+        {
+          "start": 15,
+          "end": 22,
+          "surface": "without",
+          "key": "without",
+          "audioId": "n0163"
+        },
+        {
+          "start": 23,
+          "end": 34,
+          "surface": "unnecessary",
+          "key": "unnecessary",
+          "audioId": "n0326"
+        },
+        {
+          "start": 35,
+          "end": 40,
+          "surface": "waste",
+          "key": "waste",
+          "audioId": "n0310"
+        }
+      ],
+      "audioId": "n0327"
+    },
+    {
+      "id": "cartoon-5-b017",
+      "text": "reducing food waste through responsible consumption",
+      "cn": "通过负责任的消费减少食物浪费",
+      "label": "3",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "reducing",
+          "key": "reducing",
+          "audioId": "n0328"
+        },
+        {
+          "start": 9,
+          "end": 13,
+          "surface": "food",
+          "key": "food",
+          "audioId": "n0286"
+        },
+        {
+          "start": 14,
+          "end": 19,
+          "surface": "waste",
+          "key": "waste",
+          "audioId": "n0310"
+        },
+        {
+          "start": 20,
+          "end": 27,
+          "surface": "through",
+          "key": "through",
+          "audioId": "n0141"
+        },
+        {
+          "start": 28,
+          "end": 39,
+          "surface": "responsible",
+          "key": "responsible",
+          "audioId": "n0119"
+        },
+        {
+          "start": 40,
+          "end": 51,
+          "surface": "consumption",
+          "key": "consumption",
+          "audioId": "n0287"
+        }
+      ],
+      "audioId": "n0329"
+    },
+    {
+      "id": "cartoon-5-b018",
+      "text": "taking only the food we need and reducing waste",
+      "cn": "按需取餐并减少浪费",
+      "label": "4",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "taking",
+          "key": "taking",
+          "audioId": "n0330"
+        },
+        {
+          "start": 7,
+          "end": 11,
+          "surface": "only",
+          "key": "only",
+          "audioId": "n0307"
+        },
+        {
+          "start": 12,
+          "end": 15,
+          "surface": "the",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 16,
+          "end": 20,
+          "surface": "food",
+          "key": "food",
+          "audioId": "n0286"
+        },
+        {
+          "start": 21,
+          "end": 23,
+          "surface": "we",
+          "key": "we",
+          "audioId": "n0080"
+        },
+        {
+          "start": 24,
+          "end": 28,
+          "surface": "need",
+          "key": "need",
+          "audioId": "n0308"
+        },
+        {
+          "start": 29,
+          "end": 32,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 33,
+          "end": 41,
+          "surface": "reducing",
+          "key": "reducing",
+          "audioId": "n0328"
+        },
+        {
+          "start": 42,
+          "end": 47,
+          "surface": "waste",
+          "key": "waste",
+          "audioId": "n0310"
+        }
+      ],
+      "audioId": "n0331"
+    },
+    {
+      "id": "cartoon-5-b019",
+      "text": "A growing body of research suggests that societies and countries that place greater emphasis on responsible food consumption often perform better than others in terms of social cohesion, sustainable development and people's quality of life.",
+      "cn": "",
+      "label": "基础版",
+      "mode": "sentence",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "surface": "A",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 2,
+          "end": 9,
+          "surface": "growing",
+          "key": "growing",
+          "audioId": "n0092"
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "body",
+          "key": "body",
+          "audioId": "n0093"
+        },
+        {
+          "start": 15,
+          "end": 17,
+          "surface": "of",
+          "key": "of",
+          "audioId": "n0004"
+        },
+        {
+          "start": 18,
+          "end": 26,
+          "surface": "research",
+          "key": "research",
+          "audioId": "n0094"
+        },
+        {
+          "start": 27,
+          "end": 35,
+          "surface": "suggests",
+          "key": "suggests",
+          "audioId": "n0095"
+        },
+        {
+          "start": 36,
+          "end": 40,
+          "surface": "that",
+          "key": "that",
+          "audioId": "n0096"
+        },
+        {
+          "start": 41,
+          "end": 50,
+          "surface": "societies",
+          "key": "societies",
+          "audioId": "n0222"
+        },
+        {
+          "start": 51,
+          "end": 54,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 55,
+          "end": 64,
+          "surface": "countries",
+          "key": "countries",
+          "audioId": "n0223"
+        },
+        {
+          "start": 65,
+          "end": 69,
+          "surface": "that",
+          "key": "that",
+          "audioId": "n0096"
+        },
+        {
+          "start": 70,
+          "end": 75,
+          "surface": "place",
+          "key": "place",
+          "audioId": "n0099"
+        },
+        {
+          "start": 76,
+          "end": 83,
+          "surface": "greater",
+          "key": "greater",
+          "audioId": "n0100"
+        },
+        {
+          "start": 84,
+          "end": 92,
+          "surface": "emphasis",
+          "key": "emphasis",
+          "audioId": "n0101"
+        },
+        {
+          "start": 93,
+          "end": 95,
+          "surface": "on",
+          "key": "on",
+          "audioId": "n0007"
+        },
+        {
+          "start": 96,
+          "end": 107,
+          "surface": "responsible",
+          "key": "responsible",
+          "audioId": "n0119"
+        },
+        {
+          "start": 108,
+          "end": 112,
+          "surface": "food",
+          "key": "food",
+          "audioId": "n0286"
+        },
+        {
+          "start": 113,
+          "end": 124,
+          "surface": "consumption",
+          "key": "consumption",
+          "audioId": "n0287"
+        },
+        {
+          "start": 125,
+          "end": 130,
+          "surface": "often",
+          "key": "often",
+          "audioId": "n0102"
+        },
+        {
+          "start": 131,
+          "end": 138,
+          "surface": "perform",
+          "key": "perform",
+          "audioId": "n0103"
+        },
+        {
+          "start": 139,
+          "end": 145,
+          "surface": "better",
+          "key": "better",
+          "audioId": "n0104"
+        },
+        {
+          "start": 146,
+          "end": 150,
+          "surface": "than",
+          "key": "than",
+          "audioId": "n0105"
+        },
+        {
+          "start": 151,
+          "end": 157,
+          "surface": "others",
+          "key": "others",
+          "audioId": "n0106"
+        },
+        {
+          "start": 158,
+          "end": 160,
+          "surface": "in",
+          "key": "in",
+          "audioId": "n0011"
+        },
+        {
+          "start": 161,
+          "end": 166,
+          "surface": "terms",
+          "key": "terms",
+          "audioId": "n0107"
+        },
+        {
+          "start": 167,
+          "end": 169,
+          "surface": "of",
+          "key": "of",
+          "audioId": "n0004"
+        },
+        {
+          "start": 170,
+          "end": 176,
+          "surface": "social",
+          "key": "social",
+          "audioId": "n0224"
+        },
+        {
+          "start": 177,
+          "end": 185,
+          "surface": "cohesion",
+          "key": "cohesion",
+          "audioId": "n0225"
+        },
+        {
+          "start": 187,
+          "end": 198,
+          "surface": "sustainable",
+          "key": "sustainable",
+          "audioId": "n0226"
+        },
+        {
+          "start": 199,
+          "end": 210,
+          "surface": "development",
+          "key": "development",
+          "audioId": "n0110"
+        },
+        {
+          "start": 211,
+          "end": 214,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 215,
+          "end": 223,
+          "surface": "people's",
+          "key": "people's",
+          "audioId": "n0227"
+        },
+        {
+          "start": 224,
+          "end": 231,
+          "surface": "quality",
+          "key": "quality",
+          "audioId": "n0111"
+        },
+        {
+          "start": 232,
+          "end": 234,
+          "surface": "of",
+          "key": "of",
+          "audioId": "n0004"
+        },
+        {
+          "start": 235,
+          "end": 239,
+          "surface": "life",
+          "key": "life",
+          "audioId": "n0112"
+        }
+      ],
+      "audioId": "n0332"
+    },
+    {
+      "id": "cartoon-5-b020",
+      "text": "A growing body of research suggests that societies and countries that place greater emphasis on reducing food waste through responsible consumption often perform better than others in terms of food waste reduction, resource efficiency and environmental protection.",
+      "cn": "",
+      "label": "高阶版",
+      "mode": "sentence",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "surface": "A",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 2,
+          "end": 9,
+          "surface": "growing",
+          "key": "growing",
+          "audioId": "n0092"
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "body",
+          "key": "body",
+          "audioId": "n0093"
+        },
+        {
+          "start": 15,
+          "end": 17,
+          "surface": "of",
+          "key": "of",
+          "audioId": "n0004"
+        },
+        {
+          "start": 18,
+          "end": 26,
+          "surface": "research",
+          "key": "research",
+          "audioId": "n0094"
+        },
+        {
+          "start": 27,
+          "end": 35,
+          "surface": "suggests",
+          "key": "suggests",
+          "audioId": "n0095"
+        },
+        {
+          "start": 36,
+          "end": 40,
+          "surface": "that",
+          "key": "that",
+          "audioId": "n0096"
+        },
+        {
+          "start": 41,
+          "end": 50,
+          "surface": "societies",
+          "key": "societies",
+          "audioId": "n0222"
+        },
+        {
+          "start": 51,
+          "end": 54,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 55,
+          "end": 64,
+          "surface": "countries",
+          "key": "countries",
+          "audioId": "n0223"
+        },
+        {
+          "start": 65,
+          "end": 69,
+          "surface": "that",
+          "key": "that",
+          "audioId": "n0096"
+        },
+        {
+          "start": 70,
+          "end": 75,
+          "surface": "place",
+          "key": "place",
+          "audioId": "n0099"
+        },
+        {
+          "start": 76,
+          "end": 83,
+          "surface": "greater",
+          "key": "greater",
+          "audioId": "n0100"
+        },
+        {
+          "start": 84,
+          "end": 92,
+          "surface": "emphasis",
+          "key": "emphasis",
+          "audioId": "n0101"
+        },
+        {
+          "start": 93,
+          "end": 95,
+          "surface": "on",
+          "key": "on",
+          "audioId": "n0007"
+        },
+        {
+          "start": 96,
+          "end": 104,
+          "surface": "reducing",
+          "key": "reducing",
+          "audioId": "n0328"
+        },
+        {
+          "start": 105,
+          "end": 109,
+          "surface": "food",
+          "key": "food",
+          "audioId": "n0286"
+        },
+        {
+          "start": 110,
+          "end": 115,
+          "surface": "waste",
+          "key": "waste",
+          "audioId": "n0310"
+        },
+        {
+          "start": 116,
+          "end": 123,
+          "surface": "through",
+          "key": "through",
+          "audioId": "n0141"
+        },
+        {
+          "start": 124,
+          "end": 135,
+          "surface": "responsible",
+          "key": "responsible",
+          "audioId": "n0119"
+        },
+        {
+          "start": 136,
+          "end": 147,
+          "surface": "consumption",
+          "key": "consumption",
+          "audioId": "n0287"
+        },
+        {
+          "start": 148,
+          "end": 153,
+          "surface": "often",
+          "key": "often",
+          "audioId": "n0102"
+        },
+        {
+          "start": 154,
+          "end": 161,
+          "surface": "perform",
+          "key": "perform",
+          "audioId": "n0103"
+        },
+        {
+          "start": 162,
+          "end": 168,
+          "surface": "better",
+          "key": "better",
+          "audioId": "n0104"
+        },
+        {
+          "start": 169,
+          "end": 173,
+          "surface": "than",
+          "key": "than",
+          "audioId": "n0105"
+        },
+        {
+          "start": 174,
+          "end": 180,
+          "surface": "others",
+          "key": "others",
+          "audioId": "n0106"
+        },
+        {
+          "start": 181,
+          "end": 183,
+          "surface": "in",
+          "key": "in",
+          "audioId": "n0011"
+        },
+        {
+          "start": 184,
+          "end": 189,
+          "surface": "terms",
+          "key": "terms",
+          "audioId": "n0107"
+        },
+        {
+          "start": 190,
+          "end": 192,
+          "surface": "of",
+          "key": "of",
+          "audioId": "n0004"
+        },
+        {
+          "start": 193,
+          "end": 197,
+          "surface": "food",
+          "key": "food",
+          "audioId": "n0286"
+        },
+        {
+          "start": 198,
+          "end": 203,
+          "surface": "waste",
+          "key": "waste",
+          "audioId": "n0310"
+        },
+        {
+          "start": 204,
+          "end": 213,
+          "surface": "reduction",
+          "key": "reduction",
+          "audioId": "n0333"
+        },
+        {
+          "start": 215,
+          "end": 223,
+          "surface": "resource",
+          "key": "resource",
+          "audioId": "n0319"
+        },
+        {
+          "start": 224,
+          "end": 234,
+          "surface": "efficiency",
+          "key": "efficiency",
+          "audioId": "n0154"
+        },
+        {
+          "start": 235,
+          "end": 238,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 239,
+          "end": 252,
+          "surface": "environmental",
+          "key": "environmental",
+          "audioId": "n0334"
+        },
+        {
+          "start": 253,
+          "end": 263,
+          "surface": "protection",
+          "key": "protection",
+          "audioId": "n0335"
+        }
+      ],
+      "audioId": "n0336"
+    }
+  ],
+  "image": "/baoge/reading-review/writing-templates/topic-predictions/new-assets/cartoon-5.png"
+}

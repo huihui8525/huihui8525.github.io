@@ -1,0 +1,4452 @@
+{
+  "version": "20260911-small-warm1",
+  "route": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+  "sources": [],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "introduce X",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "introduce",
+          "lemma": "introduce",
+          "id": "w0-0",
+          "detail": {
+            "ipa": "/ˌɪntrəˈduːs/",
+            "pos": "v.",
+            "common": "介绍；引入；推行",
+            "context": "介绍；向收信人说明活动或事物的具体内容。此处用于“introduce X”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "briefly introduce X",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "briefly",
+          "lemma": "briefly",
+          "id": "w1-0",
+          "detail": {
+            "ipa": "/ˈbriːfli/",
+            "pos": "adv.",
+            "common": "简要地；短暂地",
+            "context": "简要地。本处 briefly introduce 表示“简要介绍”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 8,
+          "end": 17,
+          "surface": "introduce",
+          "lemma": "introduce",
+          "id": "w1-8",
+          "detail": {
+            "ipa": "/ˌɪntrəˈduːs/",
+            "pos": "v.",
+            "common": "介绍；引入；推行",
+            "context": "介绍；向收信人说明活动或事物的具体内容。本处 briefly introduce 表示“简要介绍”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "tell sb. about X",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "tell",
+          "lemma": "tell",
+          "id": "w2-0",
+          "detail": {
+            "ipa": "/tel/",
+            "pos": "v.",
+            "common": "告诉；讲述；辨别",
+            "context": "告诉。此处用于“tell sb. about”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "tell sb. the details",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "tell",
+          "lemma": "tell",
+          "id": "w3-0",
+          "detail": {
+            "ipa": "/tel/",
+            "pos": "v.",
+            "common": "告诉；讲述；辨别",
+            "context": "告诉。本处 tell sb. the details 表示“告诉某人具体信息”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 13,
+          "end": 20,
+          "surface": "details",
+          "lemma": "detail",
+          "id": "w3-13",
+          "detail": {
+            "ipa": "/ˈdiːteɪlz/",
+            "pos": "n.",
+            "common": "细节；具体信息",
+            "context": "细节。本处 tell sb. the details 表示“告诉某人具体信息”。",
+            "form": "detail 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "inform sb. about the details",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "inform",
+          "lemma": "inform",
+          "id": "w4-0",
+          "detail": {
+            "ipa": "/ɪnˈfɔːrm/",
+            "pos": "v.",
+            "common": "通知；告知",
+            "context": "通知。此处用于“inform sb. about”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 21,
+          "end": 28,
+          "surface": "details",
+          "lemma": "detail",
+          "id": "w4-21",
+          "detail": {
+            "ipa": "/ˈdiːteɪlz/",
+            "pos": "n.",
+            "common": "细节；具体信息",
+            "context": "细节。此处用于“the details”这一表达。",
+            "form": "detail 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "provide relevant information about X",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "provide",
+          "lemma": "provide",
+          "id": "w5-0",
+          "detail": {
+            "ipa": "/prəˈvaɪd/",
+            "pos": "v.",
+            "common": "提供；供应",
+            "context": "提供。本处 provide relevant information 表示“提供相关信息”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 8,
+          "end": 16,
+          "surface": "relevant",
+          "lemma": "relevant",
+          "id": "w5-8",
+          "detail": {
+            "ipa": "/ˈreləvənt/",
+            "pos": "adj.",
+            "common": "相关的；切题的；适用的",
+            "context": "相关的。本处 provide relevant information 表示“提供相关信息”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 17,
+          "end": 28,
+          "surface": "information",
+          "lemma": "information",
+          "id": "w5-17",
+          "detail": {
+            "ipa": "/ˌɪnfərˈmeɪʃən/",
+            "pos": "n.",
+            "common": "信息；资料",
+            "context": "信息。本处 provide relevant information 表示“提供相关信息”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "specify the details of X",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "specify",
+          "lemma": "specify",
+          "id": "w6-0",
+          "detail": {
+            "ipa": "/ˈspesɪfaɪ/",
+            "pos": "v.",
+            "common": "明确说明；具体列出",
+            "context": "明确说明。本处 specify the details 表示“明确说明细节”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 12,
+          "end": 19,
+          "surface": "details",
+          "lemma": "detail",
+          "id": "w6-12",
+          "detail": {
+            "ipa": "/ˈdiːteɪlz/",
+            "pos": "n.",
+            "common": "细节；具体信息",
+            "context": "细节。本处 specify the details 表示“明确说明细节”。",
+            "form": "detail 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "know more about X / tell me a bit more about X",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "know",
+          "lemma": "know",
+          "id": "w7-0",
+          "detail": {
+            "ipa": "/noʊ/",
+            "pos": "v.",
+            "common": "知道；了解",
+            "context": "知道。此处用于“know more about”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 20,
+          "end": 24,
+          "surface": "tell",
+          "lemma": "tell",
+          "id": "w7-20",
+          "detail": {
+            "ipa": "/tel/",
+            "pos": "v.",
+            "common": "告诉；讲述；辨别",
+            "context": "告诉。此处用于“X / tell me a”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 30,
+          "end": 33,
+          "surface": "bit",
+          "lemma": "bit",
+          "id": "w7-30",
+          "detail": {
+            "ipa": "/bɪt/",
+            "pos": "n.",
+            "common": "一点；少量；小块",
+            "context": "一点。本处 a bit more 表示“再多一点”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "what they’ll show",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 13,
+          "end": 17,
+          "surface": "show",
+          "lemma": "show",
+          "id": "w8-13",
+          "detail": {
+            "ipa": "/ʃoʊ/",
+            "pos": "v.",
+            "common": "展示；表现；演出",
+            "context": "展示；指活动中演示的内容或行动所体现的品质。此处用于“they’ll show”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "As for X, it mainly includes A, B and C.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 13,
+          "end": 19,
+          "surface": "mainly",
+          "lemma": "mainly",
+          "id": "w9-13",
+          "detail": {
+            "ipa": "/ˈmeɪnli/",
+            "pos": "adv.",
+            "common": "主要地；大部分地",
+            "context": "主要地。此处用于“it mainly includes A”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 20,
+          "end": 28,
+          "surface": "includes",
+          "lemma": "include",
+          "id": "w9-20",
+          "detail": {
+            "ipa": "/ɪnˈkluːdz/",
+            "pos": "v.",
+            "common": "包括；包含",
+            "context": "包括；列举活动安排、故事内容或主要职责。此处用于“mainly includes A, B”这一表达。",
+            "form": "include 的 第三人称单数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "a short presentation",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 2,
+          "end": 7,
+          "surface": "short",
+          "lemma": "short",
+          "id": "w10-2",
+          "detail": {
+            "ipa": "/ʃɔːrt/",
+            "pos": "adj.",
+            "common": "短的；简短的",
+            "context": "短的。本处 a short presentation 表示“简短介绍或展示”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 8,
+          "end": 20,
+          "surface": "presentation",
+          "lemma": "presentation",
+          "id": "w10-8",
+          "detail": {
+            "ipa": "/ˌprezənˈteɪʃən/",
+            "pos": "n.",
+            "common": "介绍；展示；演示报告",
+            "context": "介绍。本处 a short presentation 表示“简短介绍或展示”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "a group discussion",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 2,
+          "end": 7,
+          "surface": "group",
+          "lemma": "group",
+          "id": "w11-2",
+          "detail": {
+            "ipa": "/ɡruːp/",
+            "pos": "n.",
+            "common": "组；群体；小组",
+            "context": "组。本处 a group discussion 表示“小组讨论”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 8,
+          "end": 18,
+          "surface": "discussion",
+          "lemma": "discussion",
+          "id": "w11-8",
+          "detail": {
+            "ipa": "/dɪˈskʌʃən/",
+            "pos": "n.",
+            "common": "讨论；商讨",
+            "context": "讨论。本处 a group discussion 表示“小组讨论”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "some interactive activities",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 5,
+          "end": 16,
+          "surface": "interactive",
+          "lemma": "interactive",
+          "id": "w12-5",
+          "detail": {
+            "ipa": "/ˌɪntərˈæktɪv/",
+            "pos": "adj.",
+            "common": "互动的；交互的",
+            "context": "互动的。本处 interactive activities 表示“互动活动”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 17,
+          "end": 27,
+          "surface": "activities",
+          "lemma": "activity",
+          "id": "w12-17",
+          "detail": {
+            "ipa": "/ækˈtɪvətiz/",
+            "pos": "n.",
+            "common": "活动；行动；活跃状态",
+            "context": "活动。本处 interactive activities 表示“互动活动”。",
+            "form": "activity 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "an opening ceremony",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 3,
+          "end": 10,
+          "surface": "opening",
+          "lemma": "opening",
+          "id": "w13-3",
+          "detail": {
+            "ipa": "/ˈoʊpənɪŋ/",
+            "pos": "n.",
+            "common": "开放；开始",
+            "context": "开放；opening hours/time 指对外开放的时间。本处 an opening ceremony 表示“开幕仪式”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 11,
+          "end": 19,
+          "surface": "ceremony",
+          "lemma": "ceremony",
+          "id": "w13-11",
+          "detail": {
+            "ipa": "/ˈserəmoʊni/",
+            "pos": "n.",
+            "common": "仪式；典礼",
+            "context": "仪式。本处 an opening ceremony 表示“开幕仪式”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "a Q&A session",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 6,
+          "end": 13,
+          "surface": "session",
+          "lemma": "session",
+          "id": "w14-6",
+          "detail": {
+            "ipa": "/ˈseʃən/",
+            "pos": "n.",
+            "common": "一场；一段活动时间",
+            "context": "环节；活动中具有特定用途的一段时间。本处 a Q&A session 表示“问答环节”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "a dinner party",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 2,
+          "end": 8,
+          "surface": "dinner",
+          "lemma": "dinner",
+          "id": "w15-2",
+          "detail": {
+            "ipa": "/ˈdɪnər/",
+            "pos": "n.",
+            "common": "晚餐；正餐；宴会",
+            "context": "晚餐。本处 a dinner party 表示“晚宴”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 9,
+          "end": 14,
+          "surface": "party",
+          "lemma": "party",
+          "id": "w15-9",
+          "detail": {
+            "ipa": "/ˈpɑːrti/",
+            "pos": "n.",
+            "common": "聚会；宴会；政党",
+            "context": "聚会。本处 a dinner party 表示“晚宴”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": "a banquet",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 2,
+          "end": 9,
+          "surface": "banquet",
+          "lemma": "banquet",
+          "id": "w16-2",
+          "detail": {
+            "ipa": "/ˈbæŋkwɪt/",
+            "pos": "n.",
+            "common": "宴会；正式宴席",
+            "context": "宴会。此处用于“a banquet”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": "an interesting story",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 3,
+          "end": 14,
+          "surface": "interesting",
+          "lemma": "interesting",
+          "id": "w17-3",
+          "detail": {
+            "ipa": "/ˈɪntrəstɪŋ/",
+            "pos": "adj.",
+            "common": "有趣的；引人入胜的",
+            "context": "有趣的。本处 an interesting story 表示“一个有趣的故事”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 15,
+          "end": 20,
+          "surface": "story",
+          "lemma": "story",
+          "id": "w17-15",
+          "detail": {
+            "ipa": "/ˈstɔːri/",
+            "pos": "n.",
+            "common": "故事；情节",
+            "context": "故事。本处 an interesting story 表示“一个有趣的故事”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": "several impressive characters",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 8,
+          "end": 18,
+          "surface": "impressive",
+          "lemma": "impressive",
+          "id": "w18-8",
+          "detail": {
+            "ipa": "/ɪmˈpresɪv/",
+            "pos": "adj.",
+            "common": "令人印象深刻的；令人赞叹的",
+            "context": "令人印象深刻的；用来评价视频、活动或角色。本处 several impressive characters 表示“几个令人印象深刻的角色”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 19,
+          "end": 29,
+          "surface": "characters",
+          "lemma": "character",
+          "id": "w18-19",
+          "detail": {
+            "ipa": "/ˈkærəktərz/",
+            "pos": "n.",
+            "common": "人物；角色；性格；文字",
+            "context": "角色、人物；此处指短剧中的人物，不是汉字或性格。本处 several impressive characters 表示“几个令人印象深刻的角色”。",
+            "form": "character 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "text": "a meaningful message",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 2,
+          "end": 12,
+          "surface": "meaningful",
+          "lemma": "meaningful",
+          "id": "w19-2",
+          "detail": {
+            "ipa": "/ˈmiːnɪŋfəl/",
+            "pos": "adj.",
+            "common": "有意义的；意味深长的",
+            "context": "有意义的。本处 a meaningful message 表示“富有意义的寓意”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 13,
+          "end": 20,
+          "surface": "message",
+          "lemma": "message",
+          "id": "w19-13",
+          "detail": {
+            "ipa": "/ˈmesɪdʒ/",
+            "pos": "n.",
+            "common": "信息；寓意；口信",
+            "context": "寓意；指故事希望传达的含义，不是手机短信。本处 a meaningful message 表示“富有意义的寓意”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "text": "traditional works",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 11,
+          "surface": "traditional",
+          "lemma": "traditional",
+          "id": "w20-0",
+          "detail": {
+            "ipa": "/trəˈdɪʃənəl/",
+            "pos": "adj.",
+            "common": "传统的；习俗的",
+            "context": "传统的。本处 traditional works 表示“传统作品”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 12,
+          "end": 17,
+          "surface": "works",
+          "lemma": "work",
+          "id": "w20-12",
+          "detail": {
+            "ipa": "/wɜːrks/",
+            "pos": "n.",
+            "common": "工作；运转；作品；工作任务",
+            "context": "作品；这里指手工艺或传统文化作品。本处 traditional works 表示“传统作品”。",
+            "form": "work 的 第三人称单数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "text": "modern designs",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "modern",
+          "lemma": "modern",
+          "id": "w21-0",
+          "detail": {
+            "ipa": "/ˈmɑːdərn/",
+            "pos": "adj.",
+            "common": "现代的；当代的",
+            "context": "现代的。本处 modern designs 表示“现代设计作品”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 7,
+          "end": 14,
+          "surface": "designs",
+          "lemma": "design",
+          "id": "w21-7",
+          "detail": {
+            "ipa": "/dɪˈzaɪnz/",
+            "pos": "n.",
+            "common": "设计；设计作品；设计方案",
+            "context": "设计。本处 modern designs 表示“现代设计作品”。",
+            "form": "design 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "text": "live demonstrations",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "live",
+          "lemma": "live",
+          "id": "w22-0",
+          "detail": {
+            "ipa": "/laɪv/",
+            "pos": "adj.",
+            "common": "现场的；直播的；活的",
+            "context": "现场的；live demonstrations 指现场演示。本处 live demonstrations 表示“现场演示”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 5,
+          "end": 19,
+          "surface": "demonstrations",
+          "lemma": "demonstration",
+          "id": "w22-5",
+          "detail": {
+            "ipa": "/ˌdemənˈstreɪʃənz/",
+            "pos": "n.",
+            "common": "演示；示范；证明",
+            "context": "演示。本处 live demonstrations 表示“现场演示”。",
+            "form": "demonstration 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "text": "family memories",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "family",
+          "lemma": "family",
+          "id": "w23-0",
+          "detail": {
+            "ipa": "/ˈfæməli/",
+            "pos": "n.",
+            "common": "家庭；家人；家族",
+            "context": "家庭。本处 family memories 表示“家庭回忆”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 7,
+          "end": 15,
+          "surface": "memories",
+          "lemma": "memory",
+          "id": "w23-7",
+          "detail": {
+            "ipa": "/ˈmeməriz/",
+            "pos": "n.",
+            "common": "记忆；回忆；记忆力",
+            "context": "记忆。本处 family memories 表示“家庭回忆”。",
+            "form": "memory 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "text": "everyday life",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "everyday",
+          "lemma": "everyday",
+          "id": "w24-0",
+          "detail": {
+            "ipa": "/ˈevrideɪ/",
+            "pos": "adj.",
+            "common": "日常的；平常的",
+            "context": "日常的。本处 everyday life 表示“日常生活”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 9,
+          "end": 13,
+          "surface": "life",
+          "lemma": "life",
+          "id": "w24-9",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生活；生命",
+            "context": "生活。本处 everyday life 表示“日常生活”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "text": "important moments",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "important",
+          "lemma": "important",
+          "id": "w25-0",
+          "detail": {
+            "ipa": "/ɪmˈpɔːrtənt/",
+            "pos": "adj.",
+            "common": "重要的；有重大影响的",
+            "context": "重要的。本处 important moments 表示“重要时刻”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 10,
+          "end": 17,
+          "surface": "moments",
+          "lemma": "moment",
+          "id": "w25-10",
+          "detail": {
+            "ipa": "/ˈmoʊmənts/",
+            "pos": "n.",
+            "common": "时刻；片刻",
+            "context": "时刻。本处 important moments 表示“重要时刻”。",
+            "form": "moment 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "text": "X is to be held by our university at 地点 at 7 a.m./p.m. on May 1st.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 11,
+          "end": 15,
+          "surface": "held",
+          "lemma": "hold",
+          "id": "w26-11",
+          "detail": {
+            "ipa": "/held/",
+            "pos": "v.",
+            "common": "举行；举办；拿着",
+            "context": "举行。本处 is to be held 表示“将要举行”。",
+            "form": "hold 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 23,
+          "end": 33,
+          "surface": "university",
+          "lemma": "university",
+          "id": "w26-23",
+          "detail": {
+            "ipa": "/ˌjuːnɪˈvɜːrsəti/",
+            "pos": "n.",
+            "common": "大学",
+            "context": "大学。此处用于“our university at 地点 at”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "text": "X is currently being held at 地点.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 5,
+          "end": 14,
+          "surface": "currently",
+          "lemma": "currently",
+          "id": "w27-5",
+          "detail": {
+            "ipa": "/ˈkɜːrəntli/",
+            "pos": "adv.",
+            "common": "目前；现时",
+            "context": "目前。此处用于“is currently being held”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 21,
+          "end": 25,
+          "surface": "held",
+          "lemma": "hold",
+          "id": "w27-21",
+          "detail": {
+            "ipa": "/held/",
+            "pos": "v.",
+            "common": "举行；举办；拿着",
+            "context": "举行。本处 being held 表示“正在举行”。",
+            "form": "hold 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "text": "in the auditorium",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 7,
+          "end": 17,
+          "surface": "auditorium",
+          "lemma": "auditorium",
+          "id": "w28-7",
+          "detail": {
+            "ipa": "/ˌɑːdəˈtɔːriəm/",
+            "pos": "n.",
+            "common": "礼堂；观众席",
+            "context": "礼堂。本处 in the auditorium 表示“在礼堂里”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "text": "on the playground",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 7,
+          "end": 17,
+          "surface": "playground",
+          "lemma": "playground",
+          "id": "w29-7",
+          "detail": {
+            "ipa": "/ˈpleɪɡraʊnd/",
+            "pos": "n.",
+            "common": "操场；游乐场",
+            "context": "操场。本处 on the playground 表示“在操场上”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "text": "online via DingTalk",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "online",
+          "lemma": "online",
+          "id": "w30-0",
+          "detail": {
+            "ipa": "/ˌɑːnˈlaɪn/",
+            "pos": "adv.",
+            "common": "在线地；通过网络",
+            "context": "在线地。本处 online via DingTalk 表示“通过钉钉在线举行”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "text": "It aims to do A, do B and do C.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 7,
+          "surface": "aims",
+          "lemma": "aim",
+          "id": "w31-3",
+          "detail": {
+            "ipa": "/eɪmz/",
+            "pos": "v.",
+            "common": "旨在；力求",
+            "context": "旨在；aim to 引出活动希望达到的目的。此处用于“It aims to do”这一表达。",
+            "form": "aim 的 第三人称单数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "text": "s—strengthen connections among students",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 2,
+          "end": 12,
+          "surface": "strengthen",
+          "lemma": "strengthen",
+          "id": "w32-2",
+          "detail": {
+            "ipa": "/ˈstreŋθən/",
+            "pos": "v.",
+            "common": "加强；增强",
+            "context": "加强。本处 strengthen connections among students 表示“加强同学们之间的联系”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 13,
+          "end": 24,
+          "surface": "connections",
+          "lemma": "connection",
+          "id": "w32-13",
+          "detail": {
+            "ipa": "/kəˈnekʃənz/",
+            "pos": "n.",
+            "common": "联系；连接；关系",
+            "context": "联系。本处 strengthen connections among students 表示“加强同学们之间的联系”。",
+            "form": "connection 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 31,
+          "end": 39,
+          "surface": "students",
+          "lemma": "student",
+          "id": "w32-31",
+          "detail": {
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生。本处 strengthen connections among students 表示“加强同学们之间的联系”。",
+            "form": "student 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "text": "m—make their campus life more colorful",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 2,
+          "end": 6,
+          "surface": "make",
+          "lemma": "make",
+          "id": "w33-2",
+          "detail": {
+            "ipa": "/meɪk/",
+            "pos": "v.",
+            "common": "制作；使得；作出",
+            "context": "使、让；表示使生活或经历变得更加丰富愉快。本处 make their campus life more colorful 表示“使他们的校园生活更加丰富多彩”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 13,
+          "end": 19,
+          "surface": "campus",
+          "lemma": "campus",
+          "id": "w33-13",
+          "detail": {
+            "ipa": "/ˈkæmpəs/",
+            "pos": "n.",
+            "common": "校园",
+            "context": "校园。本处 make their campus life more colorful 表示“使他们的校园生活更加丰富多彩”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 20,
+          "end": 24,
+          "surface": "life",
+          "lemma": "life",
+          "id": "w33-20",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生活；生命",
+            "context": "生活。本处 make their campus life more colorful 表示“使他们的校园生活更加丰富多彩”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 30,
+          "end": 38,
+          "surface": "colorful",
+          "lemma": "colorful",
+          "id": "w33-30",
+          "detail": {
+            "ipa": "/ˈkʌlərfəl/",
+            "pos": "adj.",
+            "common": "丰富多彩的；色彩鲜艳的",
+            "context": "丰富多彩的。本处 make their campus life more colorful 表示“使他们的校园生活更加丰富多彩”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "text": "i—improve X",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 2,
+          "end": 9,
+          "surface": "improve",
+          "lemma": "improve",
+          "id": "w34-2",
+          "detail": {
+            "ipa": "/ɪmˈpruːv/",
+            "pos": "v.",
+            "common": "提高；改善",
+            "context": "提高。此处用于“i—improve X”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "text": "l—liberate their imagination",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 2,
+          "end": 10,
+          "surface": "liberate",
+          "lemma": "liberate",
+          "id": "w35-2",
+          "detail": {
+            "ipa": "/ˈlɪbəreɪt/",
+            "pos": "v.",
+            "common": "解放；释放",
+            "context": "释放；与 imagination 搭配，表示让想象力得到发挥。本处 liberate their imagination 表示“释放他们的想象力”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 17,
+          "end": 28,
+          "surface": "imagination",
+          "lemma": "imagination",
+          "id": "w35-17",
+          "detail": {
+            "ipa": "/ɪˌmædʒəˈneɪʃən/",
+            "pos": "n.",
+            "common": "想象力；想象",
+            "context": "想象力。本处 liberate their imagination 表示“释放他们的想象力”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "text": "e—enrich their lives",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 2,
+          "end": 8,
+          "surface": "enrich",
+          "lemma": "enrich",
+          "id": "w36-2",
+          "detail": {
+            "ipa": "/ɪnˈrɪtʃ/",
+            "pos": "v.",
+            "common": "丰富；充实",
+            "context": "丰富；使校园生活、个人生活或经历更加充实。本处 enrich their lives 表示“丰富他们的生活”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 15,
+          "end": 20,
+          "surface": "lives",
+          "lemma": "life",
+          "id": "w36-15",
+          "detail": {
+            "ipa": "/laɪvz/",
+            "pos": "n.",
+            "common": "生活；生命",
+            "context": "生活。本处 enrich their lives 表示“丰富他们的生活”。",
+            "form": "life 的复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "text": "b—broaden their horizons",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 2,
+          "end": 9,
+          "surface": "broaden",
+          "lemma": "broaden",
+          "id": "w37-2",
+          "detail": {
+            "ipa": "/ˈbrɔːdən/",
+            "pos": "v.",
+            "common": "拓宽；扩大",
+            "context": "拓宽。本处 broaden their horizons 表示“开阔他们的眼界”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 16,
+          "end": 24,
+          "surface": "horizons",
+          "lemma": "horizon",
+          "id": "w37-16",
+          "detail": {
+            "ipa": "/həˈraɪzənz/",
+            "pos": "n.",
+            "common": "地平线；视野；眼界",
+            "context": "眼界、见识；broaden horizons 是开阔视野，不是拓宽地平线。本处 broaden their horizons 表示“开阔他们的眼界”。",
+            "form": "horizon 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "text": "a—arouse their interest in X",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 2,
+          "end": 8,
+          "surface": "arouse",
+          "lemma": "arouse",
+          "id": "w38-2",
+          "detail": {
+            "ipa": "/əˈraʊz/",
+            "pos": "v.",
+            "common": "激起；唤起",
+            "context": "激发；此处通常与 interest 搭配，表示激发兴趣。本处 arouse their interest 表示“激发他们的兴趣”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 15,
+          "end": 23,
+          "surface": "interest",
+          "lemma": "interest",
+          "id": "w38-15",
+          "detail": {
+            "ipa": "/ˈɪntrəst/",
+            "pos": "n.",
+            "common": "兴趣；利益；利息",
+            "context": "兴趣；指对语言、音乐、阅读或文化产生的兴趣，不是金融利息。本处 arouse their interest 表示“激发他们的兴趣”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "text": "r—relieve their stress",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 2,
+          "end": 9,
+          "surface": "relieve",
+          "lemma": "relieve",
+          "id": "w39-2",
+          "detail": {
+            "ipa": "/rɪˈliːv/",
+            "pos": "v.",
+            "common": "缓解；减轻；解除",
+            "context": "缓解；在 stress 前表示减轻压力。本处 relieve their stress 表示“缓解他们的压力”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 16,
+          "end": 22,
+          "surface": "stress",
+          "lemma": "stress",
+          "id": "w39-16",
+          "detail": {
+            "ipa": "/stres/",
+            "pos": "n.",
+            "common": "压力；紧张；重音；强调",
+            "context": "压力。本处 relieve their stress 表示“缓解他们的压力”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "text": "X 可替换：confidence / the sense of responsibility / physical conditions / creativity / English / traditional culture",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 6,
+          "end": 16,
+          "surface": "confidence",
+          "lemma": "confidence",
+          "id": "w40-6",
+          "detail": {
+            "ipa": "/ˈkɑːnfɪdəns/",
+            "pos": "n.",
+            "common": "信心；自信",
+            "context": "自信心；指参与活动或学习后对自己能力的信心。此处用于“X 可替换：confidence / the sense”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 23,
+          "end": 28,
+          "surface": "sense",
+          "lemma": "sense",
+          "id": "w40-23",
+          "detail": {
+            "ipa": "/sens/",
+            "pos": "n.",
+            "common": "意识；感觉；意义",
+            "context": "意识；sense of responsibility 指责任意识。本处 the sense of responsibility 表示“责任意识”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 32,
+          "end": 46,
+          "surface": "responsibility",
+          "lemma": "responsibility",
+          "id": "w40-32",
+          "detail": {
+            "ipa": "/rɪˌspɑːnsəˈbɪləti/",
+            "pos": "n.",
+            "common": "责任；职责；负责",
+            "context": "责任；根据搭配可表示责任意识或承担过错责任。本处 the sense of responsibility 表示“责任意识”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 49,
+          "end": 57,
+          "surface": "physical",
+          "lemma": "physical",
+          "id": "w40-49",
+          "detail": {
+            "ipa": "/ˈfɪzɪkəl/",
+            "pos": "adj.",
+            "common": "身体的；物质的；物理的",
+            "context": "身体的。本处 physical conditions 表示“身体状况”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 58,
+          "end": 68,
+          "surface": "conditions",
+          "lemma": "condition",
+          "id": "w40-58",
+          "detail": {
+            "ipa": "/kənˈdɪʃənz/",
+            "pos": "n.",
+            "common": "条件；状况；环境",
+            "context": "状况；这里指房屋的现状或某人的身体状况。本处 physical conditions 表示“身体状况”。",
+            "form": "condition 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 71,
+          "end": 81,
+          "surface": "creativity",
+          "lemma": "creativity",
+          "id": "w40-71",
+          "detail": {
+            "ipa": "/ˌkriːeɪˈtɪvəti/",
+            "pos": "n.",
+            "common": "创造力；创意",
+            "context": "创造力；活动希望培养的创新思考能力。此处用于“conditions / creativity / English / traditional”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 84,
+          "end": 91,
+          "surface": "English",
+          "lemma": "english",
+          "id": "w40-84",
+          "detail": {
+            "ipa": "/ˈɪŋɡlɪʃ/",
+            "pos": "n.",
+            "common": "英语",
+            "context": "英语；这里指英语这门语言。此处用于“creativity / English / traditional culture”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 94,
+          "end": 105,
+          "surface": "traditional",
+          "lemma": "traditional",
+          "id": "w40-94",
+          "detail": {
+            "ipa": "/trəˈdɪʃənəl/",
+            "pos": "adj.",
+            "common": "传统的；习俗的",
+            "context": "传统的。本处 traditional culture 表示“传统文化”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 106,
+          "end": 113,
+          "surface": "culture",
+          "lemma": "culture",
+          "id": "w40-106",
+          "detail": {
+            "ipa": "/ˈkʌltʃər/",
+            "pos": "n.",
+            "common": "文化；文明；习俗",
+            "context": "文化。本处 traditional culture 表示“传统文化”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "text": "You are highly respected at our university, so it will be a great honor for us to have you here.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 8,
+          "end": 14,
+          "surface": "highly",
+          "lemma": "highly",
+          "id": "w41-8",
+          "detail": {
+            "ipa": "/ˈhaɪli/",
+            "pos": "adv.",
+            "common": "高度地；非常",
+            "context": "高度地。本处 highly respected 表示“备受尊敬”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 15,
+          "end": 24,
+          "surface": "respected",
+          "lemma": "respect",
+          "id": "w41-15",
+          "detail": {
+            "ipa": "/rɪˈspektɪd/",
+            "pos": "v.",
+            "common": "尊重；敬重；尊敬",
+            "context": "尊重。本处 highly respected 表示“备受尊敬”。",
+            "form": "respect 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 32,
+          "end": 42,
+          "surface": "university",
+          "lemma": "university",
+          "id": "w41-32",
+          "detail": {
+            "ipa": "/ˌjuːnɪˈvɜːrsəti/",
+            "pos": "n.",
+            "common": "大学",
+            "context": "大学。此处用于“our university, so it”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 60,
+          "end": 65,
+          "surface": "great",
+          "lemma": "great",
+          "id": "w41-60",
+          "detail": {
+            "ipa": "/ɡreɪt/",
+            "pos": "adj.",
+            "common": "很大的；出色的",
+            "context": "很大的。本处 a great honor 表示“莫大的荣幸”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 66,
+          "end": 71,
+          "surface": "honor",
+          "lemma": "honor",
+          "id": "w41-66",
+          "detail": {
+            "ipa": "/ˈɑːnər/",
+            "pos": "n.",
+            "common": "荣幸；荣誉",
+            "context": "荣幸；用于礼貌表达对受邀者的尊重。本处 a great honor 表示“莫大的荣幸”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "text": "We would be delighted to have you join us for this event, as your presence will make it even more enjoyable.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 12,
+          "end": 21,
+          "surface": "delighted",
+          "lemma": "delighted",
+          "id": "w42-12",
+          "detail": {
+            "ipa": "/dɪˈlaɪtɪd/",
+            "pos": "adj.",
+            "common": "高兴的；欣喜的",
+            "context": "高兴的。本处 delighted to have you join us 表示“非常高兴你能参加”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 34,
+          "end": 38,
+          "surface": "join",
+          "lemma": "join",
+          "id": "w42-34",
+          "detail": {
+            "ipa": "/dʒɔɪn/",
+            "pos": "v.",
+            "common": "加入；参加",
+            "context": "加入。本处 delighted to have you join us 表示“非常高兴你能参加”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 51,
+          "end": 56,
+          "surface": "event",
+          "lemma": "event",
+          "id": "w42-51",
+          "detail": {
+            "ipa": "/ɪˈvent/",
+            "pos": "n.",
+            "common": "活动；事件；赛事",
+            "context": "活动。此处用于“this event, as your”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 66,
+          "end": 74,
+          "surface": "presence",
+          "lemma": "presence",
+          "id": "w42-66",
+          "detail": {
+            "ipa": "/ˈprezəns/",
+            "pos": "n.",
+            "common": "出席；在场；存在",
+            "context": "出席；邀请信中强调对方到场的重要性。本处 your presence 表示“你的出席”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 80,
+          "end": 84,
+          "surface": "make",
+          "lemma": "make",
+          "id": "w42-80",
+          "detail": {
+            "ipa": "/meɪk/",
+            "pos": "v.",
+            "common": "制作；使得；作出",
+            "context": "使、让；表示使生活或经历变得更加丰富愉快。此处用于“will make it even”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 98,
+          "end": 107,
+          "surface": "enjoyable",
+          "lemma": "enjoyable",
+          "id": "w42-98",
+          "detail": {
+            "ipa": "/ɪnˈdʒɔɪəbəl/",
+            "pos": "adj.",
+            "common": "令人愉快的；有乐趣的",
+            "context": "令人愉快的。本处 more enjoyable 表示“更加愉快”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "text": "Directions: You are supposed to write for the Postgraduates' Association a notice to recruit volunteers for an international conference on globalization. The notice should include the basic qualifications for applicants and other information which you think is relevant.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "Directions",
+          "lemma": "direction",
+          "id": "w43-0",
+          "detail": {
+            "ipa": "/dəˈrekʃənz/",
+            "pos": "n.",
+            "common": "方向；指示；说明",
+            "context": "写作要求；引出题目规定的任务与限制。此处用于“Directions: You are”这一表达。",
+            "form": "direction 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 20,
+          "end": 28,
+          "surface": "supposed",
+          "lemma": "suppose",
+          "id": "w43-20",
+          "detail": {
+            "ipa": "/səˈpoʊzd/",
+            "pos": "adj.",
+            "common": "被要求的；应该的",
+            "context": "应该；be supposed to 在此表示应当完成的任务。本处 are supposed to 表示“应该；按要求应当”。",
+            "form": "be supposed to + 动词原形，表示“应该／应当”"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 32,
+          "end": 37,
+          "surface": "write",
+          "lemma": "write",
+          "id": "w43-32",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。此处用于“to write for the”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 46,
+          "end": 59,
+          "surface": "Postgraduates",
+          "lemma": "postgraduate",
+          "id": "w43-46",
+          "detail": {
+            "ipa": "/ˌpoʊstˈɡrædʒuəts/",
+            "pos": "n.",
+            "common": "研究生",
+            "context": "研究生。本处 Postgraduates' Association 表示“研究生会”。",
+            "form": "postgraduate 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 61,
+          "end": 72,
+          "surface": "Association",
+          "lemma": "association",
+          "id": "w43-61",
+          "detail": {
+            "ipa": "/əˌsoʊsiˈeɪʃən/",
+            "pos": "n.",
+            "common": "协会；社团；联系",
+            "context": "协会。本处 Postgraduates' Association 表示“研究生会”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 75,
+          "end": 81,
+          "surface": "notice",
+          "lemma": "notice",
+          "id": "w43-75",
+          "detail": {
+            "ipa": "/ˈnoʊtɪs/",
+            "pos": "n.",
+            "common": "通知；告示；注意",
+            "context": "通知。此处用于“a notice to recruit”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 85,
+          "end": 92,
+          "surface": "recruit",
+          "lemma": "recruit",
+          "id": "w43-85",
+          "detail": {
+            "ipa": "/rɪˈkruːt/",
+            "pos": "v.",
+            "common": "招募；招聘",
+            "context": "招募。本处 recruit volunteers 表示“招募志愿者”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 93,
+          "end": 103,
+          "surface": "volunteers",
+          "lemma": "volunteer",
+          "id": "w43-93",
+          "detail": {
+            "ipa": "/ˌvɑːlənˈtɪrz/",
+            "pos": "n.",
+            "common": "志愿者；自愿参加者",
+            "context": "志愿者。本处 recruit volunteers 表示“招募志愿者”。",
+            "form": "volunteer 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 111,
+          "end": 124,
+          "surface": "international",
+          "lemma": "international",
+          "id": "w43-111",
+          "detail": {
+            "ipa": "/ˌɪntərˈnæʃənəl/",
+            "pos": "adj.",
+            "common": "国际的",
+            "context": "国际的。本处 international conference on globalization 表示“有关全球化的国际会议”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 125,
+          "end": 135,
+          "surface": "conference",
+          "lemma": "conference",
+          "id": "w43-125",
+          "detail": {
+            "ipa": "/ˈkɑːnfərəns/",
+            "pos": "n.",
+            "common": "会议；研讨会",
+            "context": "会议。本处 international conference on globalization 表示“有关全球化的国际会议”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 139,
+          "end": 152,
+          "surface": "globalization",
+          "lemma": "globalization",
+          "id": "w43-139",
+          "detail": {
+            "ipa": "/ˌɡloʊbələˈzeɪʃən/",
+            "pos": "n.",
+            "common": "全球化",
+            "context": "全球化。本处 international conference on globalization 表示“有关全球化的国际会议”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 158,
+          "end": 164,
+          "surface": "notice",
+          "lemma": "notice",
+          "id": "w43-158",
+          "detail": {
+            "ipa": "/ˈnoʊtɪs/",
+            "pos": "n.",
+            "common": "通知；告示；注意",
+            "context": "通知。此处用于“The notice should include”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 172,
+          "end": 179,
+          "surface": "include",
+          "lemma": "include",
+          "id": "w43-172",
+          "detail": {
+            "ipa": "/ɪnˈkluːd/",
+            "pos": "v.",
+            "common": "包括；包含",
+            "context": "包括；列举活动安排、故事内容或主要职责。此处用于“should include the basic”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 184,
+          "end": 189,
+          "surface": "basic",
+          "lemma": "basic",
+          "id": "w43-184",
+          "detail": {
+            "ipa": "/ˈbeɪsɪk/",
+            "pos": "adj.",
+            "common": "基础的；基本的",
+            "context": "基础的。本处 basic qualifications for applicants 表示“对申请者的基本资格要求”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 190,
+          "end": 204,
+          "surface": "qualifications",
+          "lemma": "qualification",
+          "id": "w43-190",
+          "detail": {
+            "ipa": "/ˌkwɑːlɪfɪˈkeɪʃənz/",
+            "pos": "n.",
+            "common": "资格；资历；合格条件",
+            "context": "资格条件；说明申请者需要具备的能力或资历。本处 basic qualifications for applicants 表示“对申请者的基本资格要求”。",
+            "form": "qualification 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 209,
+          "end": 219,
+          "surface": "applicants",
+          "lemma": "applicant",
+          "id": "w43-209",
+          "detail": {
+            "ipa": "/ˈæplɪkənts/",
+            "pos": "n.",
+            "common": "申请人；应聘者",
+            "context": "申请者；申请参加活动或担任志愿者的人。本处 basic qualifications for applicants 表示“对申请者的基本资格要求”。",
+            "form": "applicant 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 230,
+          "end": 241,
+          "surface": "information",
+          "lemma": "information",
+          "id": "w43-230",
+          "detail": {
+            "ipa": "/ˌɪnfərˈmeɪʃən/",
+            "pos": "n.",
+            "common": "信息；资料",
+            "context": "信息。此处用于“other information which you”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 252,
+          "end": 257,
+          "surface": "think",
+          "lemma": "think",
+          "id": "w43-252",
+          "detail": {
+            "ipa": "/θɪŋk/",
+            "pos": "v.",
+            "common": "认为；思考；觉得",
+            "context": "认为。此处用于“you think is relevant”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 261,
+          "end": 269,
+          "surface": "relevant",
+          "lemma": "relevant",
+          "id": "w43-261",
+          "detail": {
+            "ipa": "/ˈreləvənt/",
+            "pos": "adj.",
+            "common": "相关的；切题的；适用的",
+            "context": "相关的。此处用于“is relevant”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "text": "As for the conference on globalization, it mainly includes expert speeches, live demonstrations and a Q&A session.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 11,
+          "end": 21,
+          "surface": "conference",
+          "lemma": "conference",
+          "id": "w44-11",
+          "detail": {
+            "ipa": "/ˈkɑːnfərəns/",
+            "pos": "n.",
+            "common": "会议；研讨会",
+            "context": "会议。此处用于“the conference on globalization”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 25,
+          "end": 38,
+          "surface": "globalization",
+          "lemma": "globalization",
+          "id": "w44-25",
+          "detail": {
+            "ipa": "/ˌɡloʊbələˈzeɪʃən/",
+            "pos": "n.",
+            "common": "全球化",
+            "context": "全球化。此处用于“on globalization, it mainly”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 43,
+          "end": 49,
+          "surface": "mainly",
+          "lemma": "mainly",
+          "id": "w44-43",
+          "detail": {
+            "ipa": "/ˈmeɪnli/",
+            "pos": "adv.",
+            "common": "主要地；大部分地",
+            "context": "主要地。此处用于“it mainly includes expert”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 50,
+          "end": 58,
+          "surface": "includes",
+          "lemma": "include",
+          "id": "w44-50",
+          "detail": {
+            "ipa": "/ɪnˈkluːdz/",
+            "pos": "v.",
+            "common": "包括；包含",
+            "context": "包括；列举活动安排、故事内容或主要职责。此处用于“mainly includes expert speeches”这一表达。",
+            "form": "include 的 第三人称单数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 59,
+          "end": 65,
+          "surface": "expert",
+          "lemma": "expert",
+          "id": "w44-59",
+          "detail": {
+            "ipa": "/ˈekspɜːrt/",
+            "pos": "n./adj.",
+            "common": "专家；内行；专业的",
+            "context": "专家。本处 expert speeches 表示“专家演讲”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 66,
+          "end": 74,
+          "surface": "speeches",
+          "lemma": "speech",
+          "id": "w44-66",
+          "detail": {
+            "ipa": "/ˈspiːtʃɪz/",
+            "pos": "n.",
+            "common": "演讲；言语",
+            "context": "演讲。本处 expert speeches 表示“专家演讲”。",
+            "form": "speech 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 76,
+          "end": 80,
+          "surface": "live",
+          "lemma": "live",
+          "id": "w44-76",
+          "detail": {
+            "ipa": "/laɪv/",
+            "pos": "adj.",
+            "common": "现场的；直播的；活的",
+            "context": "现场的；live demonstrations 指现场演示。本处 live demonstrations 表示“现场演示”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 81,
+          "end": 95,
+          "surface": "demonstrations",
+          "lemma": "demonstration",
+          "id": "w44-81",
+          "detail": {
+            "ipa": "/ˌdemənˈstreɪʃənz/",
+            "pos": "n.",
+            "common": "演示；示范；证明",
+            "context": "演示。本处 live demonstrations 表示“现场演示”。",
+            "form": "demonstration 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 106,
+          "end": 113,
+          "surface": "session",
+          "lemma": "session",
+          "id": "w44-106",
+          "detail": {
+            "ipa": "/ˈseʃən/",
+            "pos": "n.",
+            "common": "一场；一段活动时间",
+            "context": "环节；活动中具有特定用途的一段时间。本处 a Q&A session 表示“问答环节”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "text": "The conference is to be held by our university in the auditorium at 9 a.m. on May 10th.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 14,
+          "surface": "conference",
+          "lemma": "conference",
+          "id": "w45-4",
+          "detail": {
+            "ipa": "/ˈkɑːnfərəns/",
+            "pos": "n.",
+            "common": "会议；研讨会",
+            "context": "会议。此处用于“The conference is to”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 24,
+          "end": 28,
+          "surface": "held",
+          "lemma": "hold",
+          "id": "w45-24",
+          "detail": {
+            "ipa": "/held/",
+            "pos": "v.",
+            "common": "举行；举办；拿着",
+            "context": "举行。本处 is to be held 表示“将要举行”。",
+            "form": "hold 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 36,
+          "end": 46,
+          "surface": "university",
+          "lemma": "university",
+          "id": "w45-36",
+          "detail": {
+            "ipa": "/ˌjuːnɪˈvɜːrsəti/",
+            "pos": "n.",
+            "common": "大学",
+            "context": "大学。此处用于“our university in the”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 54,
+          "end": 64,
+          "surface": "auditorium",
+          "lemma": "auditorium",
+          "id": "w45-54",
+          "detail": {
+            "ipa": "/ˌɑːdəˈtɔːriəm/",
+            "pos": "n.",
+            "common": "礼堂；观众席",
+            "context": "礼堂。本处 in the auditorium 表示“在礼堂里”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "text": "51. Directions: Write an email to a professor at a British university, inviting him/her to organize a team for the international innovation contest to be held at your university.You should write about 100 words on the ANSWER SHEET.Do not use your own name. Use “Li Ming” instead. (10 points)",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 14,
+          "surface": "Directions",
+          "lemma": "direction",
+          "id": "w46-4",
+          "detail": {
+            "ipa": "/dəˈrekʃənz/",
+            "pos": "n.",
+            "common": "方向；指示；说明",
+            "context": "写作要求；引出题目规定的任务与限制。此处用于“Directions: Write an”这一表达。",
+            "form": "direction 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 16,
+          "end": 21,
+          "surface": "Write",
+          "lemma": "write",
+          "id": "w46-16",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。本处 Write an email 表示“写一封电子邮件”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 25,
+          "end": 30,
+          "surface": "email",
+          "lemma": "email",
+          "id": "w46-25",
+          "detail": {
+            "ipa": "/ˈiːmeɪl/",
+            "pos": "n.",
+            "common": "电子邮件",
+            "context": "电子邮件。本处 Write an email 表示“写一封电子邮件”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 36,
+          "end": 45,
+          "surface": "professor",
+          "lemma": "professor",
+          "id": "w46-36",
+          "detail": {
+            "ipa": "/prəˈfesər/",
+            "pos": "n.",
+            "common": "教授",
+            "context": "教授。此处用于“a professor at a”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 59,
+          "end": 69,
+          "surface": "university",
+          "lemma": "university",
+          "id": "w46-59",
+          "detail": {
+            "ipa": "/ˌjuːnɪˈvɜːrsəti/",
+            "pos": "n.",
+            "common": "大学",
+            "context": "大学。此处用于“British university, inviting him”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 71,
+          "end": 79,
+          "surface": "inviting",
+          "lemma": "invite",
+          "id": "w46-71",
+          "detail": {
+            "ipa": "/ɪnˈvaɪtɪŋ/",
+            "pos": "v.",
+            "common": "邀请",
+            "context": "邀请。此处用于“university, inviting him/her”这一表达。",
+            "form": "invite 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 91,
+          "end": 99,
+          "surface": "organize",
+          "lemma": "organize",
+          "id": "w46-91",
+          "detail": {
+            "ipa": "/ˈɔːrɡənaɪz/",
+            "pos": "v.",
+            "common": "组织；安排；整理",
+            "context": "组织。本处 organize a team 表示“组织一支队伍”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 102,
+          "end": 106,
+          "surface": "team",
+          "lemma": "team",
+          "id": "w46-102",
+          "detail": {
+            "ipa": "/tiːm/",
+            "pos": "n.",
+            "common": "队伍；团队",
+            "context": "队伍。本处 organize a team 表示“组织一支队伍”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 115,
+          "end": 128,
+          "surface": "international",
+          "lemma": "international",
+          "id": "w46-115",
+          "detail": {
+            "ipa": "/ˌɪntərˈnæʃənəl/",
+            "pos": "adj.",
+            "common": "国际的",
+            "context": "国际的。本处 international innovation contest 表示“国际创新大赛”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 129,
+          "end": 139,
+          "surface": "innovation",
+          "lemma": "innovation",
+          "id": "w46-129",
+          "detail": {
+            "ipa": "/ˌɪnəˈveɪʃən/",
+            "pos": "n.",
+            "common": "创新；新方法",
+            "context": "创新。本处 international innovation contest 表示“国际创新大赛”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 140,
+          "end": 147,
+          "surface": "contest",
+          "lemma": "contest",
+          "id": "w46-140",
+          "detail": {
+            "ipa": "/ˈkɑːntest/",
+            "pos": "n.",
+            "common": "比赛；竞赛",
+            "context": "比赛。本处 international innovation contest 表示“国际创新大赛”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 154,
+          "end": 158,
+          "surface": "held",
+          "lemma": "hold",
+          "id": "w46-154",
+          "detail": {
+            "ipa": "/held/",
+            "pos": "v.",
+            "common": "举行；举办；拿着",
+            "context": "举行。此处用于“be held at your”这一表达。",
+            "form": "hold 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 167,
+          "end": 177,
+          "surface": "university",
+          "lemma": "university",
+          "id": "w46-167",
+          "detail": {
+            "ipa": "/ˌjuːnɪˈvɜːrsəti/",
+            "pos": "n.",
+            "common": "大学",
+            "context": "大学。此处用于“your university.You should”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 189,
+          "end": 194,
+          "surface": "write",
+          "lemma": "write",
+          "id": "w46-189",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。此处用于“should write about 100 words”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 205,
+          "end": 210,
+          "surface": "words",
+          "lemma": "word",
+          "id": "w46-205",
+          "detail": {
+            "ipa": "/wɜːrdz/",
+            "pos": "n.",
+            "common": "单词；词；话语",
+            "context": "单词；这里用于计算题目要求的写作长度。本处 about 100 words 表示“大约一百词，规定写作长度”。",
+            "form": "word 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 218,
+          "end": 224,
+          "surface": "ANSWER",
+          "lemma": "answer",
+          "id": "w46-218",
+          "detail": {
+            "ipa": "/ˈænsər/",
+            "pos": "n.",
+            "common": "答案；答复；回答",
+            "context": "答案。本处 the ANSWER SHEET 表示“答题纸，不是普通床单”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 225,
+          "end": 230,
+          "surface": "SHEET",
+          "lemma": "sheet",
+          "id": "w46-225",
+          "detail": {
+            "ipa": "/ʃiːt/",
+            "pos": "n.",
+            "common": "纸张；表单；薄片",
+            "context": "纸张；ANSWER SHEET 指答题纸。本处 the ANSWER SHEET 表示“答题纸，不是普通床单”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 238,
+          "end": 241,
+          "surface": "use",
+          "lemma": "use",
+          "id": "w46-238",
+          "detail": {
+            "ipa": "/juːz/",
+            "pos": "v.",
+            "common": "使用；利用",
+            "context": "使用。此处用于“not use your own”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 251,
+          "end": 255,
+          "surface": "name",
+          "lemma": "name",
+          "id": "w46-251",
+          "detail": {
+            "ipa": "/neɪm/",
+            "pos": "n./v.",
+            "common": "名字；名称；命名",
+            "context": "名字。此处用于“own name. Use “Li”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 257,
+          "end": 260,
+          "surface": "Use",
+          "lemma": "use",
+          "id": "w46-257",
+          "detail": {
+            "ipa": "/juːz/",
+            "pos": "v.",
+            "common": "使用；利用",
+            "context": "使用。本处 Use “Li Ming” instead 表示“用“李明”代替真实姓名”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 271,
+          "end": 278,
+          "surface": "instead",
+          "lemma": "instead",
+          "id": "w46-271",
+          "detail": {
+            "ipa": "/ɪnˈsted/",
+            "pos": "adv.",
+            "common": "代替；反而",
+            "context": "代替。本处 Use “Li Ming” instead 表示“用“李明”代替真实姓名”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 284,
+          "end": 290,
+          "surface": "points",
+          "lemma": "point",
+          "id": "w46-284",
+          "detail": {
+            "ipa": "/pɔɪnts/",
+            "pos": "n.",
+            "common": "分数；要点；观点",
+            "context": "分；这里表示这道题的分值。此处用于“points”这一表达。",
+            "form": "point 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "text": "As for the international innovation contest, it mainly includes project presentations, live demonstrations and a Q&A session.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 11,
+          "end": 24,
+          "surface": "international",
+          "lemma": "international",
+          "id": "w47-11",
+          "detail": {
+            "ipa": "/ˌɪntərˈnæʃənəl/",
+            "pos": "adj.",
+            "common": "国际的",
+            "context": "国际的。本处 international innovation contest 表示“国际创新大赛”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 25,
+          "end": 35,
+          "surface": "innovation",
+          "lemma": "innovation",
+          "id": "w47-25",
+          "detail": {
+            "ipa": "/ˌɪnəˈveɪʃən/",
+            "pos": "n.",
+            "common": "创新；新方法",
+            "context": "创新。本处 international innovation contest 表示“国际创新大赛”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 36,
+          "end": 43,
+          "surface": "contest",
+          "lemma": "contest",
+          "id": "w47-36",
+          "detail": {
+            "ipa": "/ˈkɑːntest/",
+            "pos": "n.",
+            "common": "比赛；竞赛",
+            "context": "比赛。本处 international innovation contest 表示“国际创新大赛”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 48,
+          "end": 54,
+          "surface": "mainly",
+          "lemma": "mainly",
+          "id": "w47-48",
+          "detail": {
+            "ipa": "/ˈmeɪnli/",
+            "pos": "adv.",
+            "common": "主要地；大部分地",
+            "context": "主要地。此处用于“it mainly includes project”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 55,
+          "end": 63,
+          "surface": "includes",
+          "lemma": "include",
+          "id": "w47-55",
+          "detail": {
+            "ipa": "/ɪnˈkluːdz/",
+            "pos": "v.",
+            "common": "包括；包含",
+            "context": "包括；列举活动安排、故事内容或主要职责。此处用于“mainly includes project presentations”这一表达。",
+            "form": "include 的 第三人称单数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 64,
+          "end": 71,
+          "surface": "project",
+          "lemma": "project",
+          "id": "w47-64",
+          "detail": {
+            "ipa": "/ˈprɑːdʒekt/",
+            "pos": "n.",
+            "common": "项目；研究计划",
+            "context": "项目。本处 project presentations 表示“项目展示”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 72,
+          "end": 85,
+          "surface": "presentations",
+          "lemma": "presentation",
+          "id": "w47-72",
+          "detail": {
+            "ipa": "/ˌprezənˈteɪʃənz/",
+            "pos": "n.",
+            "common": "介绍；展示；演示报告",
+            "context": "介绍。本处 project presentations 表示“项目展示”。",
+            "form": "presentation 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 87,
+          "end": 91,
+          "surface": "live",
+          "lemma": "live",
+          "id": "w47-87",
+          "detail": {
+            "ipa": "/laɪv/",
+            "pos": "adj.",
+            "common": "现场的；直播的；活的",
+            "context": "现场的；live demonstrations 指现场演示。本处 live demonstrations 表示“现场演示”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 92,
+          "end": 106,
+          "surface": "demonstrations",
+          "lemma": "demonstration",
+          "id": "w47-92",
+          "detail": {
+            "ipa": "/ˌdemənˈstreɪʃənz/",
+            "pos": "n.",
+            "common": "演示；示范；证明",
+            "context": "演示。本处 live demonstrations 表示“现场演示”。",
+            "form": "demonstration 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 117,
+          "end": 124,
+          "surface": "session",
+          "lemma": "session",
+          "id": "w47-117",
+          "detail": {
+            "ipa": "/ˈseʃən/",
+            "pos": "n.",
+            "common": "一场；一段活动时间",
+            "context": "环节；活动中具有特定用途的一段时间。本处 a Q&A session 表示“问答环节”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "text": "The contest is to be held by our university in the auditorium at 9 a.m. on June 10th.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 11,
+          "surface": "contest",
+          "lemma": "contest",
+          "id": "w48-4",
+          "detail": {
+            "ipa": "/ˈkɑːntest/",
+            "pos": "n.",
+            "common": "比赛；竞赛",
+            "context": "比赛。此处用于“The contest is to”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 21,
+          "end": 25,
+          "surface": "held",
+          "lemma": "hold",
+          "id": "w48-21",
+          "detail": {
+            "ipa": "/held/",
+            "pos": "v.",
+            "common": "举行；举办；拿着",
+            "context": "举行。本处 is to be held 表示“将要举行”。",
+            "form": "hold 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 33,
+          "end": 43,
+          "surface": "university",
+          "lemma": "university",
+          "id": "w48-33",
+          "detail": {
+            "ipa": "/ˌjuːnɪˈvɜːrsəti/",
+            "pos": "n.",
+            "common": "大学",
+            "context": "大学。此处用于“our university in the”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 51,
+          "end": 61,
+          "surface": "auditorium",
+          "lemma": "auditorium",
+          "id": "w48-51",
+          "detail": {
+            "ipa": "/ˌɑːdəˈtɔːriəm/",
+            "pos": "n.",
+            "common": "礼堂；观众席",
+            "context": "礼堂。本处 in the auditorium 表示“在礼堂里”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "text": "It aims to liberate students' imagination, improve their creativity and strengthen connections among students.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 7,
+          "surface": "aims",
+          "lemma": "aim",
+          "id": "w49-3",
+          "detail": {
+            "ipa": "/eɪmz/",
+            "pos": "v.",
+            "common": "旨在；力求",
+            "context": "旨在；aim to 引出活动希望达到的目的。此处用于“It aims to liberate”这一表达。",
+            "form": "aim 的 第三人称单数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 11,
+          "end": 19,
+          "surface": "liberate",
+          "lemma": "liberate",
+          "id": "w49-11",
+          "detail": {
+            "ipa": "/ˈlɪbəreɪt/",
+            "pos": "v.",
+            "common": "解放；释放",
+            "context": "释放；与 imagination 搭配，表示让想象力得到发挥。本处 liberate students' imagination 表示“释放同学们的想象力”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 20,
+          "end": 28,
+          "surface": "students",
+          "lemma": "student",
+          "id": "w49-20",
+          "detail": {
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生。本处 liberate students' imagination 表示“释放同学们的想象力”。",
+            "form": "student 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 30,
+          "end": 41,
+          "surface": "imagination",
+          "lemma": "imagination",
+          "id": "w49-30",
+          "detail": {
+            "ipa": "/ɪˌmædʒəˈneɪʃən/",
+            "pos": "n.",
+            "common": "想象力；想象",
+            "context": "想象力。本处 liberate students' imagination 表示“释放同学们的想象力”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 43,
+          "end": 50,
+          "surface": "improve",
+          "lemma": "improve",
+          "id": "w49-43",
+          "detail": {
+            "ipa": "/ɪmˈpruːv/",
+            "pos": "v.",
+            "common": "提高；改善",
+            "context": "提高。本处 improve their creativity 表示“提升他们的创造力”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 57,
+          "end": 67,
+          "surface": "creativity",
+          "lemma": "creativity",
+          "id": "w49-57",
+          "detail": {
+            "ipa": "/ˌkriːeɪˈtɪvəti/",
+            "pos": "n.",
+            "common": "创造力；创意",
+            "context": "创造力；活动希望培养的创新思考能力。本处 improve their creativity 表示“提升他们的创造力”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 72,
+          "end": 82,
+          "surface": "strengthen",
+          "lemma": "strengthen",
+          "id": "w49-72",
+          "detail": {
+            "ipa": "/ˈstreŋθən/",
+            "pos": "v.",
+            "common": "加强；增强",
+            "context": "加强。本处 strengthen connections among students 表示“加强同学们之间的联系”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 83,
+          "end": 94,
+          "surface": "connections",
+          "lemma": "connection",
+          "id": "w49-83",
+          "detail": {
+            "ipa": "/kəˈnekʃənz/",
+            "pos": "n.",
+            "common": "联系；连接；关系",
+            "context": "联系。本处 strengthen connections among students 表示“加强同学们之间的联系”。",
+            "form": "connection 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 101,
+          "end": 109,
+          "surface": "students",
+          "lemma": "student",
+          "id": "w49-101",
+          "detail": {
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生。本处 strengthen connections among students 表示“加强同学们之间的联系”。",
+            "form": "student 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "text": "51. Directions: Read the following email from your friend Paul and write him a reply.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 14,
+          "surface": "Directions",
+          "lemma": "direction",
+          "id": "w50-4",
+          "detail": {
+            "ipa": "/dəˈrekʃənz/",
+            "pos": "n.",
+            "common": "方向；指示；说明",
+            "context": "写作要求；引出题目规定的任务与限制。此处用于“Directions: Read the”这一表达。",
+            "form": "direction 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 16,
+          "end": 20,
+          "surface": "Read",
+          "lemma": "read",
+          "id": "w50-16",
+          "detail": {
+            "ipa": "/riːd/",
+            "pos": "v.",
+            "common": "阅读；读",
+            "context": "阅读。此处用于“Directions: Read the following”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 25,
+          "end": 34,
+          "surface": "following",
+          "lemma": "follow",
+          "id": "w50-25",
+          "detail": {
+            "ipa": "/ˈfɑːloʊɪŋ/",
+            "pos": "adj.",
+            "common": "接下来的；下面的",
+            "context": "下面的；题干让你阅读接下来给出的电子邮件。本处 the following email 表示“下面这封电子邮件”。",
+            "form": "follow 的 -ing 形式，此处作前置修饰语"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 35,
+          "end": 40,
+          "surface": "email",
+          "lemma": "email",
+          "id": "w50-35",
+          "detail": {
+            "ipa": "/ˈiːmeɪl/",
+            "pos": "n.",
+            "common": "电子邮件",
+            "context": "电子邮件。本处 the following email 表示“下面这封电子邮件”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 51,
+          "end": 57,
+          "surface": "friend",
+          "lemma": "friend",
+          "id": "w50-51",
+          "detail": {
+            "ipa": "/frend/",
+            "pos": "n.",
+            "common": "朋友；友人",
+            "context": "朋友。此处用于“your friend Paul and”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 67,
+          "end": 72,
+          "surface": "write",
+          "lemma": "write",
+          "id": "w50-67",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。此处用于“and write him a”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 79,
+          "end": 84,
+          "surface": "reply",
+          "lemma": "reply",
+          "id": "w50-79",
+          "detail": {
+            "ipa": "/rɪˈplaɪ/",
+            "pos": "n.",
+            "common": "回复；答复",
+            "context": "回复。此处用于“a reply”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "text": "Hi Li Ming, I was really moved by the Chinese families’ handwritten letters you posted yesterday. They are priceless! Could you please tell me a bit more about them? And are they currently on public display somewhere? I’m very keen to see them in person. Thanks. Paul",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 18,
+          "end": 24,
+          "surface": "really",
+          "lemma": "really",
+          "id": "w51-18",
+          "detail": {
+            "ipa": "/ˈriːəli/",
+            "pos": "adv.",
+            "common": "真正地；非常；确实",
+            "context": "真正地。本处 really moved 表示“深受感动”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 25,
+          "end": 30,
+          "surface": "moved",
+          "lemma": "move",
+          "id": "w51-25",
+          "detail": {
+            "ipa": "/muːvd/",
+            "pos": "v.",
+            "common": "使感动；移动；搬家",
+            "context": "使感动。本处 really moved 表示“深受感动”。",
+            "form": "move 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 38,
+          "end": 45,
+          "surface": "Chinese",
+          "lemma": "chinese",
+          "id": "w51-38",
+          "detail": {
+            "ipa": "/tʃaɪˈniːz/",
+            "pos": "adj.",
+            "common": "中国的；汉语的",
+            "context": "中国的或汉语的；这里限定后面的具体名词。此处用于“the Chinese families’ handwritten”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 46,
+          "end": 54,
+          "surface": "families",
+          "lemma": "family",
+          "id": "w51-46",
+          "detail": {
+            "ipa": "/ˈfæməliz/",
+            "pos": "n.",
+            "common": "家庭；家人；家族",
+            "context": "家庭。此处用于“Chinese families’ handwritten letters”这一表达。",
+            "form": "family 的复数形式，指多个家庭"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 56,
+          "end": 67,
+          "surface": "handwritten",
+          "lemma": "handwritten",
+          "id": "w51-56",
+          "detail": {
+            "ipa": "/ˌhændˈrɪtən/",
+            "pos": "adj.",
+            "common": "手写的；手书的",
+            "context": "手写的。本处 handwritten letters 表示“手写家书”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 68,
+          "end": 75,
+          "surface": "letters",
+          "lemma": "letter",
+          "id": "w51-68",
+          "detail": {
+            "ipa": "/ˈletərz/",
+            "pos": "n.",
+            "common": "信；字母",
+            "context": "信。本处 handwritten letters 表示“手写家书”。",
+            "form": "letter 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 80,
+          "end": 86,
+          "surface": "posted",
+          "lemma": "post",
+          "id": "w51-80",
+          "detail": {
+            "ipa": "/poʊstɪd/",
+            "pos": "v.",
+            "common": "发布；张贴；邮寄",
+            "context": "发布。本处 posted yesterday 表示“昨天发布的”。",
+            "form": "post 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 87,
+          "end": 96,
+          "surface": "yesterday",
+          "lemma": "yesterday",
+          "id": "w51-87",
+          "detail": {
+            "ipa": "/ˈjestərdeɪ/",
+            "pos": "adv.",
+            "common": "昨天",
+            "context": "昨天。本处 posted yesterday 表示“昨天发布的”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 107,
+          "end": 116,
+          "surface": "priceless",
+          "lemma": "priceless",
+          "id": "w51-107",
+          "detail": {
+            "ipa": "/ˈpraɪsləs/",
+            "pos": "adj.",
+            "common": "无价的；极珍贵的",
+            "context": "极珍贵的；此处赞叹家书的价值，不能理解为“免费”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 135,
+          "end": 139,
+          "surface": "tell",
+          "lemma": "tell",
+          "id": "w51-135",
+          "detail": {
+            "ipa": "/tel/",
+            "pos": "v.",
+            "common": "告诉；讲述；辨别",
+            "context": "告诉。此处用于“please tell me a”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 145,
+          "end": 148,
+          "surface": "bit",
+          "lemma": "bit",
+          "id": "w51-145",
+          "detail": {
+            "ipa": "/bɪt/",
+            "pos": "n.",
+            "common": "一点；少量；小块",
+            "context": "一点。本处 a bit more 表示“再多一点”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 179,
+          "end": 188,
+          "surface": "currently",
+          "lemma": "currently",
+          "id": "w51-179",
+          "detail": {
+            "ipa": "/ˈkɜːrəntli/",
+            "pos": "adv.",
+            "common": "目前；现时",
+            "context": "目前。本处 currently on public display 表示“目前正在公开展出”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 192,
+          "end": 198,
+          "surface": "public",
+          "lemma": "public",
+          "id": "w51-192",
+          "detail": {
+            "ipa": "/ˈpʌblɪk/",
+            "pos": "adj.",
+            "common": "公众的；公共的；公开的",
+            "context": "公众的。本处 currently on public display 表示“目前正在公开展出”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 199,
+          "end": 206,
+          "surface": "display",
+          "lemma": "display",
+          "id": "w51-199",
+          "detail": {
+            "ipa": "/dɪˈspleɪ/",
+            "pos": "n.",
+            "common": "展览；展示；陈列",
+            "context": "展览。本处 currently on public display 表示“目前正在公开展出”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 222,
+          "end": 226,
+          "surface": "very",
+          "lemma": "very",
+          "id": "w51-222",
+          "detail": {
+            "ipa": "/ˈveri/",
+            "pos": "adv.",
+            "common": "非常；很",
+            "context": "非常。本处 very keen to see 表示“非常渴望看到”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 227,
+          "end": 231,
+          "surface": "keen",
+          "lemma": "keen",
+          "id": "w51-227",
+          "detail": {
+            "ipa": "/kiːn/",
+            "pos": "adj.",
+            "common": "渴望的；热衷的；敏锐的",
+            "context": "渴望的。本处 very keen to see 表示“非常渴望看到”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 235,
+          "end": 238,
+          "surface": "see",
+          "lemma": "see",
+          "id": "w51-235",
+          "detail": {
+            "ipa": "/siː/",
+            "pos": "v.",
+            "common": "看见；看出；理解",
+            "context": "看见。本处 very keen to see 表示“非常渴望看到”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 247,
+          "end": 253,
+          "surface": "person",
+          "lemma": "person",
+          "id": "w51-247",
+          "detail": {
+            "ipa": "/ˈpɜːrsən/",
+            "pos": "n.",
+            "common": "人；个人",
+            "context": "在 in person 中表示“亲自、本人到场”。本处 in person 表示“亲自；本人到场”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 255,
+          "end": 261,
+          "surface": "Thanks",
+          "lemma": "thanks",
+          "id": "w51-255",
+          "detail": {
+            "ipa": "/θæŋks/",
+            "pos": "n.",
+            "common": "感谢；谢意",
+            "context": "感谢。此处用于“Thanks. Paul”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "text": "As for the handwritten letters, they mainly include family memories, everyday life and important moments.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 11,
+          "end": 22,
+          "surface": "handwritten",
+          "lemma": "handwritten",
+          "id": "w52-11",
+          "detail": {
+            "ipa": "/ˌhændˈrɪtən/",
+            "pos": "adj.",
+            "common": "手写的；手书的",
+            "context": "手写的。本处 handwritten letters 表示“手写家书”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 23,
+          "end": 30,
+          "surface": "letters",
+          "lemma": "letter",
+          "id": "w52-23",
+          "detail": {
+            "ipa": "/ˈletərz/",
+            "pos": "n.",
+            "common": "信；字母",
+            "context": "信。本处 handwritten letters 表示“手写家书”。",
+            "form": "letter 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 37,
+          "end": 43,
+          "surface": "mainly",
+          "lemma": "mainly",
+          "id": "w52-37",
+          "detail": {
+            "ipa": "/ˈmeɪnli/",
+            "pos": "adv.",
+            "common": "主要地；大部分地",
+            "context": "主要地。此处用于“they mainly include family”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 44,
+          "end": 51,
+          "surface": "include",
+          "lemma": "include",
+          "id": "w52-44",
+          "detail": {
+            "ipa": "/ɪnˈkluːd/",
+            "pos": "v.",
+            "common": "包括；包含",
+            "context": "包括；列举活动安排、故事内容或主要职责。此处用于“mainly include family memories”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 52,
+          "end": 58,
+          "surface": "family",
+          "lemma": "family",
+          "id": "w52-52",
+          "detail": {
+            "ipa": "/ˈfæməli/",
+            "pos": "n.",
+            "common": "家庭；家人；家族",
+            "context": "家庭。本处 family memories 表示“家庭回忆”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 59,
+          "end": 67,
+          "surface": "memories",
+          "lemma": "memory",
+          "id": "w52-59",
+          "detail": {
+            "ipa": "/ˈmeməriz/",
+            "pos": "n.",
+            "common": "记忆；回忆；记忆力",
+            "context": "记忆。本处 family memories 表示“家庭回忆”。",
+            "form": "memory 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 69,
+          "end": 77,
+          "surface": "everyday",
+          "lemma": "everyday",
+          "id": "w52-69",
+          "detail": {
+            "ipa": "/ˈevrideɪ/",
+            "pos": "adj.",
+            "common": "日常的；平常的",
+            "context": "日常的。本处 everyday life 表示“日常生活”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 78,
+          "end": 82,
+          "surface": "life",
+          "lemma": "life",
+          "id": "w52-78",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生活；生命",
+            "context": "生活。本处 everyday life 表示“日常生活”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 87,
+          "end": 96,
+          "surface": "important",
+          "lemma": "important",
+          "id": "w52-87",
+          "detail": {
+            "ipa": "/ɪmˈpɔːrtənt/",
+            "pos": "adj.",
+            "common": "重要的；有重大影响的",
+            "context": "重要的。本处 important moments 表示“重要时刻”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 97,
+          "end": 104,
+          "surface": "moments",
+          "lemma": "moment",
+          "id": "w52-97",
+          "detail": {
+            "ipa": "/ˈmoʊmənts/",
+            "pos": "n.",
+            "common": "时刻；片刻",
+            "context": "时刻。本处 important moments 表示“重要时刻”。",
+            "form": "moment 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "text": "The exhibition is currently being held in the auditorium",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 14,
+          "surface": "exhibition",
+          "lemma": "exhibition",
+          "id": "w53-4",
+          "detail": {
+            "ipa": "/ˌeksɪˈbɪʃən/",
+            "pos": "n.",
+            "common": "展览；展览会",
+            "context": "展览；此处用于介绍家书的公开展出。此处用于“The exhibition is currently”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 18,
+          "end": 27,
+          "surface": "currently",
+          "lemma": "currently",
+          "id": "w53-18",
+          "detail": {
+            "ipa": "/ˈkɜːrəntli/",
+            "pos": "adv.",
+            "common": "目前；现时",
+            "context": "目前。此处用于“is currently being held”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 34,
+          "end": 38,
+          "surface": "held",
+          "lemma": "hold",
+          "id": "w53-34",
+          "detail": {
+            "ipa": "/held/",
+            "pos": "v.",
+            "common": "举行；举办；拿着",
+            "context": "举行。本处 being held 表示“正在举行”。",
+            "form": "hold 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 46,
+          "end": 56,
+          "surface": "auditorium",
+          "lemma": "auditorium",
+          "id": "w53-46",
+          "detail": {
+            "ipa": "/ˌɑːdəˈtɔːriəm/",
+            "pos": "n.",
+            "common": "礼堂；观众席",
+            "context": "礼堂。本处 in the auditorium 表示“在礼堂里”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "text": "It aims to arouse students' interest in traditional culture, enrich their lives and broaden their horizons.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 7,
+          "surface": "aims",
+          "lemma": "aim",
+          "id": "w54-3",
+          "detail": {
+            "ipa": "/eɪmz/",
+            "pos": "v.",
+            "common": "旨在；力求",
+            "context": "旨在；aim to 引出活动希望达到的目的。此处用于“It aims to arouse”这一表达。",
+            "form": "aim 的 第三人称单数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 11,
+          "end": 17,
+          "surface": "arouse",
+          "lemma": "arouse",
+          "id": "w54-11",
+          "detail": {
+            "ipa": "/əˈraʊz/",
+            "pos": "v.",
+            "common": "激起；唤起",
+            "context": "激发；此处通常与 interest 搭配，表示激发兴趣。此处用于“to arouse students' interest”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 18,
+          "end": 26,
+          "surface": "students",
+          "lemma": "student",
+          "id": "w54-18",
+          "detail": {
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生。此处用于“arouse students' interest in”这一表达。",
+            "form": "student 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 28,
+          "end": 36,
+          "surface": "interest",
+          "lemma": "interest",
+          "id": "w54-28",
+          "detail": {
+            "ipa": "/ˈɪntrəst/",
+            "pos": "n.",
+            "common": "兴趣；利益；利息",
+            "context": "兴趣；指对语言、音乐、阅读或文化产生的兴趣，不是金融利息。此处用于“students' interest in traditional”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 40,
+          "end": 51,
+          "surface": "traditional",
+          "lemma": "traditional",
+          "id": "w54-40",
+          "detail": {
+            "ipa": "/trəˈdɪʃənəl/",
+            "pos": "adj.",
+            "common": "传统的；习俗的",
+            "context": "传统的。本处 traditional culture 表示“传统文化”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 52,
+          "end": 59,
+          "surface": "culture",
+          "lemma": "culture",
+          "id": "w54-52",
+          "detail": {
+            "ipa": "/ˈkʌltʃər/",
+            "pos": "n.",
+            "common": "文化；文明；习俗",
+            "context": "文化。本处 traditional culture 表示“传统文化”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 61,
+          "end": 67,
+          "surface": "enrich",
+          "lemma": "enrich",
+          "id": "w54-61",
+          "detail": {
+            "ipa": "/ɪnˈrɪtʃ/",
+            "pos": "v.",
+            "common": "丰富；充实",
+            "context": "丰富；使校园生活、个人生活或经历更加充实。本处 enrich their lives 表示“丰富他们的生活”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 74,
+          "end": 79,
+          "surface": "lives",
+          "lemma": "life",
+          "id": "w54-74",
+          "detail": {
+            "ipa": "/laɪvz/",
+            "pos": "n.",
+            "common": "生活；生命",
+            "context": "生活。本处 enrich their lives 表示“丰富他们的生活”。",
+            "form": "life 的复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 84,
+          "end": 91,
+          "surface": "broaden",
+          "lemma": "broaden",
+          "id": "w54-84",
+          "detail": {
+            "ipa": "/ˈbrɔːdən/",
+            "pos": "v.",
+            "common": "拓宽；扩大",
+            "context": "拓宽。本处 broaden their horizons 表示“开阔他们的眼界”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 98,
+          "end": 106,
+          "surface": "horizons",
+          "lemma": "horizon",
+          "id": "w54-98",
+          "detail": {
+            "ipa": "/həˈraɪzənz/",
+            "pos": "n.",
+            "common": "地平线；视野；眼界",
+            "context": "眼界、见识；broaden horizons 是开阔视野，不是拓宽地平线。本处 broaden their horizons 表示“开阔他们的眼界”。",
+            "form": "horizon 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "text": "47. Directions:",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 14,
+          "surface": "Directions",
+          "lemma": "direction",
+          "id": "w55-4",
+          "detail": {
+            "ipa": "/dəˈrekʃənz/",
+            "pos": "n.",
+            "common": "方向；指示；说明",
+            "context": "写作要求；引出题目规定的任务与限制。此处用于“Directions”这一表达。",
+            "form": "direction 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "text": "Suppose you are planning a short play based on a classic Chinese novel. Write your friend John an e-mail to",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "Suppose",
+          "lemma": "suppose",
+          "id": "w56-0",
+          "detail": {
+            "ipa": "/səˈpoʊz/",
+            "pos": "v.",
+            "common": "假设；认为；推想",
+            "context": "假设；引出需要根据其写作的情境。此处用于“Suppose you are”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 16,
+          "end": 24,
+          "surface": "planning",
+          "lemma": "plan",
+          "id": "w56-16",
+          "detail": {
+            "ipa": "/plænɪŋ/",
+            "pos": "v.",
+            "common": "计划；安排；打算",
+            "context": "计划。此处用于“are planning a short”这一表达。",
+            "form": "plan 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 27,
+          "end": 32,
+          "surface": "short",
+          "lemma": "short",
+          "id": "w56-27",
+          "detail": {
+            "ipa": "/ʃɔːrt/",
+            "pos": "adj.",
+            "common": "短的；简短的",
+            "context": "短的。本处 a short play 表示“一部短剧”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 33,
+          "end": 37,
+          "surface": "play",
+          "lemma": "play",
+          "id": "w56-33",
+          "detail": {
+            "ipa": "/pleɪ/",
+            "pos": "n.",
+            "common": "戏剧；剧本；演出",
+            "context": "戏剧、短剧；题目要求介绍并邀请朋友参与的剧目。本处 a short play 表示“一部短剧”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 38,
+          "end": 43,
+          "surface": "based",
+          "lemma": "base",
+          "id": "w56-38",
+          "detail": {
+            "ipa": "/beɪst/",
+            "pos": "v.",
+            "common": "以……为基础；基础；基地",
+            "context": "以……为基础。本处 based on a classic Chinese novel 表示“改编自一部中国经典小说”。",
+            "form": "base 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 49,
+          "end": 56,
+          "surface": "classic",
+          "lemma": "classic",
+          "id": "w56-49",
+          "detail": {
+            "ipa": "/ˈklæsɪk/",
+            "pos": "adj.",
+            "common": "经典的；典型的",
+            "context": "经典的。本处 based on a classic Chinese novel 表示“改编自一部中国经典小说”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 57,
+          "end": 64,
+          "surface": "Chinese",
+          "lemma": "chinese",
+          "id": "w56-57",
+          "detail": {
+            "ipa": "/tʃaɪˈniːz/",
+            "pos": "adj.",
+            "common": "中国的；汉语的",
+            "context": "中国的或汉语的；这里限定后面的具体名词。本处 based on a classic Chinese novel 表示“改编自一部中国经典小说”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 65,
+          "end": 70,
+          "surface": "novel",
+          "lemma": "novel",
+          "id": "w56-65",
+          "detail": {
+            "ipa": "/ˈnɑːvəl/",
+            "pos": "n.",
+            "common": "小说；长篇小说",
+            "context": "小说。本处 based on a classic Chinese novel 表示“改编自一部中国经典小说”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 72,
+          "end": 77,
+          "surface": "Write",
+          "lemma": "write",
+          "id": "w56-72",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。此处用于“Write your friend”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 83,
+          "end": 89,
+          "surface": "friend",
+          "lemma": "friend",
+          "id": "w56-83",
+          "detail": {
+            "ipa": "/frend/",
+            "pos": "n.",
+            "common": "朋友；友人",
+            "context": "朋友。此处用于“your friend John an”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 98,
+          "end": 104,
+          "surface": "e-mail",
+          "lemma": "e-mail",
+          "id": "w56-98",
+          "detail": {
+            "ipa": "/ˈiːmeɪl/",
+            "pos": "n./v.",
+            "common": "电子邮件；发电子邮件",
+            "context": "电子邮件。此处用于“an e-mail to”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "text": "1) introduce the play and",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 12,
+          "surface": "introduce",
+          "lemma": "introduce",
+          "id": "w57-3",
+          "detail": {
+            "ipa": "/ˌɪntrəˈduːs/",
+            "pos": "v.",
+            "common": "介绍；引入；推行",
+            "context": "介绍；向收信人说明活动或事物的具体内容。此处用于“introduce the play”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 17,
+          "end": 21,
+          "surface": "play",
+          "lemma": "play",
+          "id": "w57-17",
+          "detail": {
+            "ipa": "/pleɪ/",
+            "pos": "n.",
+            "common": "戏剧；剧本；演出",
+            "context": "戏剧、短剧；题目要求介绍并邀请朋友参与的剧目。此处用于“the play and”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "text": "2) invite him to take part in it.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 9,
+          "surface": "invite",
+          "lemma": "invite",
+          "id": "w58-3",
+          "detail": {
+            "ipa": "/ɪnˈvaɪt/",
+            "pos": "v.",
+            "common": "邀请",
+            "context": "邀请。此处用于“invite him to”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 17,
+          "end": 21,
+          "surface": "take",
+          "lemma": "take",
+          "id": "w58-17",
+          "detail": {
+            "ipa": "/teɪk/",
+            "pos": "v.",
+            "common": "拿；采取；进行；花费",
+            "context": "拿。本处 take part in it 表示“参与其中”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 22,
+          "end": 26,
+          "surface": "part",
+          "lemma": "part",
+          "id": "w58-22",
+          "detail": {
+            "ipa": "/pɑːrt/",
+            "pos": "n.",
+            "common": "部分；角色；参与",
+            "context": "部分。本处 take part in it 表示“参与其中”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "text": "As for the play, it mainly includes an interesting story, several impressive characters and a meaningful message.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 11,
+          "end": 15,
+          "surface": "play",
+          "lemma": "play",
+          "id": "w59-11",
+          "detail": {
+            "ipa": "/pleɪ/",
+            "pos": "n.",
+            "common": "戏剧；剧本；演出",
+            "context": "戏剧、短剧；题目要求介绍并邀请朋友参与的剧目。此处用于“the play, it mainly”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 20,
+          "end": 26,
+          "surface": "mainly",
+          "lemma": "mainly",
+          "id": "w59-20",
+          "detail": {
+            "ipa": "/ˈmeɪnli/",
+            "pos": "adv.",
+            "common": "主要地；大部分地",
+            "context": "主要地。此处用于“it mainly includes an”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 27,
+          "end": 35,
+          "surface": "includes",
+          "lemma": "include",
+          "id": "w59-27",
+          "detail": {
+            "ipa": "/ɪnˈkluːdz/",
+            "pos": "v.",
+            "common": "包括；包含",
+            "context": "包括；列举活动安排、故事内容或主要职责。此处用于“mainly includes an interesting”这一表达。",
+            "form": "include 的 第三人称单数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 39,
+          "end": 50,
+          "surface": "interesting",
+          "lemma": "interesting",
+          "id": "w59-39",
+          "detail": {
+            "ipa": "/ˈɪntrəstɪŋ/",
+            "pos": "adj.",
+            "common": "有趣的；引人入胜的",
+            "context": "有趣的。本处 an interesting story 表示“一个有趣的故事”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 51,
+          "end": 56,
+          "surface": "story",
+          "lemma": "story",
+          "id": "w59-51",
+          "detail": {
+            "ipa": "/ˈstɔːri/",
+            "pos": "n.",
+            "common": "故事；情节",
+            "context": "故事。本处 an interesting story 表示“一个有趣的故事”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 66,
+          "end": 76,
+          "surface": "impressive",
+          "lemma": "impressive",
+          "id": "w59-66",
+          "detail": {
+            "ipa": "/ɪmˈpresɪv/",
+            "pos": "adj.",
+            "common": "令人印象深刻的；令人赞叹的",
+            "context": "令人印象深刻的；用来评价视频、活动或角色。本处 several impressive characters 表示“几个令人印象深刻的角色”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 77,
+          "end": 87,
+          "surface": "characters",
+          "lemma": "character",
+          "id": "w59-77",
+          "detail": {
+            "ipa": "/ˈkærəktərz/",
+            "pos": "n.",
+            "common": "人物；角色；性格；文字",
+            "context": "角色、人物；此处指短剧中的人物，不是汉字或性格。本处 several impressive characters 表示“几个令人印象深刻的角色”。",
+            "form": "character 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 94,
+          "end": 104,
+          "surface": "meaningful",
+          "lemma": "meaningful",
+          "id": "w59-94",
+          "detail": {
+            "ipa": "/ˈmiːnɪŋfəl/",
+            "pos": "adj.",
+            "common": "有意义的；意味深长的",
+            "context": "有意义的。本处 a meaningful message 表示“富有意义的寓意”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 105,
+          "end": 112,
+          "surface": "message",
+          "lemma": "message",
+          "id": "w59-105",
+          "detail": {
+            "ipa": "/ˈmesɪdʒ/",
+            "pos": "n.",
+            "common": "信息；寓意；口信",
+            "context": "寓意；指故事希望传达的含义，不是手机短信。本处 a meaningful message 表示“富有意义的寓意”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "text": "The play is to be held by our university in the auditorium at 7 p.m. on May 10th.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 8,
+          "surface": "play",
+          "lemma": "play",
+          "id": "w60-4",
+          "detail": {
+            "ipa": "/pleɪ/",
+            "pos": "n.",
+            "common": "戏剧；剧本；演出",
+            "context": "戏剧、短剧；题目要求介绍并邀请朋友参与的剧目。此处用于“The play is to”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 18,
+          "end": 22,
+          "surface": "held",
+          "lemma": "hold",
+          "id": "w60-18",
+          "detail": {
+            "ipa": "/held/",
+            "pos": "v.",
+            "common": "举行；举办；拿着",
+            "context": "举行。本处 is to be held 表示“将要举行”。",
+            "form": "hold 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 30,
+          "end": 40,
+          "surface": "university",
+          "lemma": "university",
+          "id": "w60-30",
+          "detail": {
+            "ipa": "/ˌjuːnɪˈvɜːrsəti/",
+            "pos": "n.",
+            "common": "大学",
+            "context": "大学。此处用于“our university in the”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 48,
+          "end": 58,
+          "surface": "auditorium",
+          "lemma": "auditorium",
+          "id": "w60-48",
+          "detail": {
+            "ipa": "/ˌɑːdəˈtɔːriəm/",
+            "pos": "n.",
+            "common": "礼堂；观众席",
+            "context": "礼堂。本处 in the auditorium 表示“在礼堂里”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "text": "It aims to arouse students' interest in traditional culture, enrich their campus life and broaden their horizons.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 7,
+          "surface": "aims",
+          "lemma": "aim",
+          "id": "w61-3",
+          "detail": {
+            "ipa": "/eɪmz/",
+            "pos": "v.",
+            "common": "旨在；力求",
+            "context": "旨在；aim to 引出活动希望达到的目的。此处用于“It aims to arouse”这一表达。",
+            "form": "aim 的 第三人称单数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 11,
+          "end": 17,
+          "surface": "arouse",
+          "lemma": "arouse",
+          "id": "w61-11",
+          "detail": {
+            "ipa": "/əˈraʊz/",
+            "pos": "v.",
+            "common": "激起；唤起",
+            "context": "激发；此处通常与 interest 搭配，表示激发兴趣。此处用于“to arouse students' interest”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 18,
+          "end": 26,
+          "surface": "students",
+          "lemma": "student",
+          "id": "w61-18",
+          "detail": {
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生。此处用于“arouse students' interest in”这一表达。",
+            "form": "student 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 28,
+          "end": 36,
+          "surface": "interest",
+          "lemma": "interest",
+          "id": "w61-28",
+          "detail": {
+            "ipa": "/ˈɪntrəst/",
+            "pos": "n.",
+            "common": "兴趣；利益；利息",
+            "context": "兴趣；指对语言、音乐、阅读或文化产生的兴趣，不是金融利息。此处用于“students' interest in traditional”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 40,
+          "end": 51,
+          "surface": "traditional",
+          "lemma": "traditional",
+          "id": "w61-40",
+          "detail": {
+            "ipa": "/trəˈdɪʃənəl/",
+            "pos": "adj.",
+            "common": "传统的；习俗的",
+            "context": "传统的。本处 traditional culture 表示“传统文化”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 52,
+          "end": 59,
+          "surface": "culture",
+          "lemma": "culture",
+          "id": "w61-52",
+          "detail": {
+            "ipa": "/ˈkʌltʃər/",
+            "pos": "n.",
+            "common": "文化；文明；习俗",
+            "context": "文化。本处 traditional culture 表示“传统文化”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 61,
+          "end": 67,
+          "surface": "enrich",
+          "lemma": "enrich",
+          "id": "w61-61",
+          "detail": {
+            "ipa": "/ɪnˈrɪtʃ/",
+            "pos": "v.",
+            "common": "丰富；充实",
+            "context": "丰富；使校园生活、个人生活或经历更加充实。本处 enrich their campus life 表示“丰富他们的校园生活”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 74,
+          "end": 80,
+          "surface": "campus",
+          "lemma": "campus",
+          "id": "w61-74",
+          "detail": {
+            "ipa": "/ˈkæmpəs/",
+            "pos": "n.",
+            "common": "校园",
+            "context": "校园。本处 enrich their campus life 表示“丰富他们的校园生活”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 81,
+          "end": 85,
+          "surface": "life",
+          "lemma": "life",
+          "id": "w61-81",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生活；生命",
+            "context": "生活。本处 enrich their campus life 表示“丰富他们的校园生活”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 90,
+          "end": 97,
+          "surface": "broaden",
+          "lemma": "broaden",
+          "id": "w61-90",
+          "detail": {
+            "ipa": "/ˈbrɔːdən/",
+            "pos": "v.",
+            "common": "拓宽；扩大",
+            "context": "拓宽。本处 broaden their horizons 表示“开阔他们的眼界”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 104,
+          "end": 112,
+          "surface": "horizons",
+          "lemma": "horizon",
+          "id": "w61-104",
+          "detail": {
+            "ipa": "/həˈraɪzənz/",
+            "pos": "n.",
+            "common": "地平线；视野；眼界",
+            "context": "眼界、见识；broaden horizons 是开阔视野，不是拓宽地平线。本处 broaden their horizons 表示“开阔他们的眼界”。",
+            "form": "horizon 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    }
+  ]
+}

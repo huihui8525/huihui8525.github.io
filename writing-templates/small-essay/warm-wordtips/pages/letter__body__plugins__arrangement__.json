@@ -1,0 +1,1537 @@
+{
+  "version": "20260911-small-warm1",
+  "route": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/arrangement/",
+  "sources": [],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "My plan is as follows. First, we can A. Then, we can B. Finally, we can C.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 7,
+          "surface": "plan",
+          "lemma": "plan",
+          "id": "w0-3",
+          "detail": {
+            "ipa": "/plæn/",
+            "pos": "n.",
+            "common": "计划；安排；打算",
+            "context": "计划。本处 My plan is as follows 表示“我的计划如下”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 14,
+          "end": 21,
+          "surface": "follows",
+          "lemma": "follow",
+          "id": "w0-14",
+          "detail": {
+            "ipa": "/ˈfɑːloʊz/",
+            "pos": "v.",
+            "common": "跟随；接着出现；遵循",
+            "context": "如下；as follows 用于引出具体理由、计划或纪要内容。本处 My plan is as follows 表示“我的计划如下”。",
+            "form": "follow 的 第三人称单数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 56,
+          "end": 63,
+          "surface": "Finally",
+          "lemma": "finally",
+          "id": "w0-56",
+          "detail": {
+            "ipa": "/ˈfaɪnəli/",
+            "pos": "adv.",
+            "common": "最后；终于",
+            "context": "最后。此处用于“Finally, we can”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "主干句, which would be beneficial to you/students.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 20,
+          "end": 30,
+          "surface": "beneficial",
+          "lemma": "beneficial",
+          "id": "w1-20",
+          "detail": {
+            "ipa": "/ˌbenɪˈfɪʃəl/",
+            "pos": "adj.",
+            "common": "有益的；有利的",
+            "context": "有益的。本处 beneficial to you 表示“对你有益”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 38,
+          "end": 46,
+          "surface": "students",
+          "lemma": "student",
+          "id": "w1-38",
+          "detail": {
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生。此处用于“you/students”这一表达。",
+            "form": "student 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "主干句, which would bring convenience to you/students.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 17,
+          "end": 22,
+          "surface": "bring",
+          "lemma": "bring",
+          "id": "w2-17",
+          "detail": {
+            "ipa": "/brɪŋ/",
+            "pos": "v.",
+            "common": "带来；拿来",
+            "context": "带来。本处 bring convenience to you 表示“给你带来便利”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 23,
+          "end": 34,
+          "surface": "convenience",
+          "lemma": "convenience",
+          "id": "w2-23",
+          "detail": {
+            "ipa": "/kənˈviːniəns/",
+            "pos": "n.",
+            "common": "方便；便利",
+            "context": "方便。本处 bring convenience to you 表示“给你带来便利”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 42,
+          "end": 50,
+          "surface": "students",
+          "lemma": "student",
+          "id": "w2-42",
+          "detail": {
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生。此处用于“you/students”这一表达。",
+            "form": "student 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "主干句 so that you/students can do A, do B and do C.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 16,
+          "end": 24,
+          "surface": "students",
+          "lemma": "student",
+          "id": "w3-16",
+          "detail": {
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生。此处用于“you/students can do”这一表达。",
+            "form": "student 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "主干句 because + 原因.",
+      "kind": "sentence",
+      "items": []
+    },
+    {
+      "index": 5,
+      "text": "万能decide on the time and place / prepare the necessary materials / talk with the people involved / confirm the schedule / check the equipment",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 2,
+          "end": 8,
+          "surface": "decide",
+          "lemma": "decide",
+          "id": "w5-2",
+          "detail": {
+            "ipa": "/dɪˈsaɪd/",
+            "pos": "v.",
+            "common": "决定；选定",
+            "context": "决定。本处 decide on the time and place 表示“确定时间和地点”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 16,
+          "end": 20,
+          "surface": "time",
+          "lemma": "time",
+          "id": "w5-16",
+          "detail": {
+            "ipa": "/taɪm/",
+            "pos": "n.",
+            "common": "时间；时刻；次数",
+            "context": "时间。本处 decide on the time and place 表示“确定时间和地点”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 25,
+          "end": 30,
+          "surface": "place",
+          "lemma": "place",
+          "id": "w5-25",
+          "detail": {
+            "ipa": "/pleɪs/",
+            "pos": "n.",
+            "common": "地点；场所；地方",
+            "context": "地点。本处 decide on the time and place 表示“确定时间和地点”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 33,
+          "end": 40,
+          "surface": "prepare",
+          "lemma": "prepare",
+          "id": "w5-33",
+          "detail": {
+            "ipa": "/prɪˈper/",
+            "pos": "v.",
+            "common": "准备；筹备",
+            "context": "准备。本处 prepare the necessary materials 表示“准备必要的材料”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 45,
+          "end": 54,
+          "surface": "necessary",
+          "lemma": "necessary",
+          "id": "w5-45",
+          "detail": {
+            "ipa": "/ˈnesəseri/",
+            "pos": "adj.",
+            "common": "必要的；必需的",
+            "context": "必要的。本处 prepare the necessary materials 表示“准备必要的材料”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 55,
+          "end": 64,
+          "surface": "materials",
+          "lemma": "material",
+          "id": "w5-55",
+          "detail": {
+            "ipa": "/məˈtɪriəlz/",
+            "pos": "n.",
+            "common": "材料；资料；物料",
+            "context": "资料、材料；这里指活动准备所需的文件、用品或展示材料。本处 prepare the necessary materials 表示“准备必要的材料”。",
+            "form": "material 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 67,
+          "end": 71,
+          "surface": "talk",
+          "lemma": "talk",
+          "id": "w5-67",
+          "detail": {
+            "ipa": "/tɔːk/",
+            "pos": "v./n.",
+            "common": "交谈；讨论；谈话",
+            "context": "交谈。本处 talk with the people involved 表示“和相关人员交谈”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 81,
+          "end": 87,
+          "surface": "people",
+          "lemma": "people",
+          "id": "w5-81",
+          "detail": {
+            "ipa": "/ˈpiːpəl/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "context": "人。本处 talk with the people involved 表示“和相关人员交谈”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 88,
+          "end": 96,
+          "surface": "involved",
+          "lemma": "involve",
+          "id": "w5-88",
+          "detail": {
+            "ipa": "/ɪnˈvɑːlvd/",
+            "pos": "adj.",
+            "common": "有关的；参与其中的",
+            "context": "有关的。本处 talk with the people involved 表示“和相关人员交谈”。",
+            "form": "involve 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 99,
+          "end": 106,
+          "surface": "confirm",
+          "lemma": "confirm",
+          "id": "w5-99",
+          "detail": {
+            "ipa": "/kənˈfɜːrm/",
+            "pos": "v.",
+            "common": "确认；证实",
+            "context": "确认。本处 confirm the schedule 表示“确认日程安排”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 111,
+          "end": 119,
+          "surface": "schedule",
+          "lemma": "schedule",
+          "id": "w5-111",
+          "detail": {
+            "ipa": "/ˈskedʒuːl/",
+            "pos": "n.",
+            "common": "时间表；日程安排",
+            "context": "时间表。本处 confirm the schedule 表示“确认日程安排”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 122,
+          "end": 127,
+          "surface": "check",
+          "lemma": "check",
+          "id": "w5-122",
+          "detail": {
+            "ipa": "/tʃek/",
+            "pos": "v.",
+            "common": "检查；核实；检查步骤",
+            "context": "检查。本处 check the equipment 表示“检查设备”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 132,
+          "end": 141,
+          "surface": "equipment",
+          "lemma": "equipment",
+          "id": "w5-132",
+          "detail": {
+            "ipa": "/ɪˈkwɪpmənt/",
+            "pos": "n.",
+            "common": "设备；器材",
+            "context": "设备；活动需要检查的器材，不可数名词。本处 check the equipment 表示“检查设备”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "演讲／报告／展示choose the main content / prepare the slides and materials / practice the presentation",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 8,
+          "end": 14,
+          "surface": "choose",
+          "lemma": "choose",
+          "id": "w6-8",
+          "detail": {
+            "ipa": "/tʃuːz/",
+            "pos": "v.",
+            "common": "选择；挑选；决定",
+            "context": "选择。本处 choose the main content 表示“选定主要内容”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 19,
+          "end": 23,
+          "surface": "main",
+          "lemma": "main",
+          "id": "w6-19",
+          "detail": {
+            "ipa": "/meɪn/",
+            "pos": "adj.",
+            "common": "主要的；最重要的",
+            "context": "主要的。本处 choose the main content 表示“选定主要内容”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 24,
+          "end": 31,
+          "surface": "content",
+          "lemma": "content",
+          "id": "w6-24",
+          "detail": {
+            "ipa": "/ˈkɑːntent/",
+            "pos": "n.",
+            "common": "内容；所包含的材料",
+            "context": "内容。本处 choose the main content 表示“选定主要内容”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 34,
+          "end": 41,
+          "surface": "prepare",
+          "lemma": "prepare",
+          "id": "w6-34",
+          "detail": {
+            "ipa": "/prɪˈper/",
+            "pos": "v.",
+            "common": "准备；筹备",
+            "context": "准备。本处 prepare the slides and materials 表示“准备幻灯片和材料”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 46,
+          "end": 52,
+          "surface": "slides",
+          "lemma": "slide",
+          "id": "w6-46",
+          "detail": {
+            "ipa": "/slaɪdz/",
+            "pos": "n.",
+            "common": "幻灯片；滑梯",
+            "context": "幻灯片；用于活动展示或报告的页面。本处 prepare the slides and materials 表示“准备幻灯片和材料”。",
+            "form": "slide 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 57,
+          "end": 66,
+          "surface": "materials",
+          "lemma": "material",
+          "id": "w6-57",
+          "detail": {
+            "ipa": "/məˈtɪriəlz/",
+            "pos": "n.",
+            "common": "材料；资料；物料",
+            "context": "资料、材料；这里指活动准备所需的文件、用品或展示材料。本处 prepare the slides and materials 表示“准备幻灯片和材料”。",
+            "form": "material 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 69,
+          "end": 77,
+          "surface": "practice",
+          "lemma": "practice",
+          "id": "w6-69",
+          "detail": {
+            "ipa": "/ˈpræktɪs/",
+            "pos": "v.",
+            "common": "练习；实践；实行",
+            "context": "练习。本处 practice the presentation 表示“练习展示或报告”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 82,
+          "end": 94,
+          "surface": "presentation",
+          "lemma": "presentation",
+          "id": "w6-82",
+          "detail": {
+            "ipa": "/ˌprezənˈteɪʃən/",
+            "pos": "n.",
+            "common": "介绍；展示；演示报告",
+            "context": "介绍。本处 practice the presentation 表示“练习展示或报告”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "比赛／辩论choose a suitable topic / invite the participants / make the final preparations",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 5,
+          "end": 11,
+          "surface": "choose",
+          "lemma": "choose",
+          "id": "w7-5",
+          "detail": {
+            "ipa": "/tʃuːz/",
+            "pos": "v.",
+            "common": "选择；挑选；决定",
+            "context": "选择。本处 choose a suitable topic 表示“选择合适的话题”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 14,
+          "end": 22,
+          "surface": "suitable",
+          "lemma": "suitable",
+          "id": "w7-14",
+          "detail": {
+            "ipa": "/ˈsuːtəbəl/",
+            "pos": "adj.",
+            "common": "合适的；适宜的",
+            "context": "合适的。本处 choose a suitable topic 表示“选择合适的话题”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 23,
+          "end": 28,
+          "surface": "topic",
+          "lemma": "topic",
+          "id": "w7-23",
+          "detail": {
+            "ipa": "/ˈtɑːpɪk/",
+            "pos": "n.",
+            "common": "话题；主题；议题",
+            "context": "话题。本处 choose a suitable topic 表示“选择合适的话题”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 31,
+          "end": 37,
+          "surface": "invite",
+          "lemma": "invite",
+          "id": "w7-31",
+          "detail": {
+            "ipa": "/ɪnˈvaɪt/",
+            "pos": "v.",
+            "common": "邀请",
+            "context": "邀请。本处 invite the participants 表示“邀请参与者”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 42,
+          "end": 54,
+          "surface": "participants",
+          "lemma": "participant",
+          "id": "w7-42",
+          "detail": {
+            "ipa": "/pɑːrˈtɪsɪpənts/",
+            "pos": "n.",
+            "common": "参与者；参加者",
+            "context": "参与者。本处 invite the participants 表示“邀请参与者”。",
+            "form": "participant 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 57,
+          "end": 61,
+          "surface": "make",
+          "lemma": "make",
+          "id": "w7-57",
+          "detail": {
+            "ipa": "/meɪk/",
+            "pos": "v.",
+            "common": "制作；使得；作出",
+            "context": "作出、提出；在此搭配中表示作出某种安排或行动。本处 make the final preparations 表示“做好最后的准备”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 66,
+          "end": 71,
+          "surface": "final",
+          "lemma": "final",
+          "id": "w7-66",
+          "detail": {
+            "ipa": "/ˈfaɪnəl/",
+            "pos": "adj.",
+            "common": "最后的；最终的",
+            "context": "最后的。本处 make the final preparations 表示“做好最后的准备”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 72,
+          "end": 84,
+          "surface": "preparations",
+          "lemma": "preparation",
+          "id": "w7-72",
+          "detail": {
+            "ipa": "/ˌprepəˈreɪʃənz/",
+            "pos": "n.",
+            "common": "准备；筹备工作",
+            "context": "准备。本处 make the final preparations 表示“做好最后的准备”。",
+            "form": "preparation 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "47. Directions:",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 14,
+          "surface": "Directions",
+          "lemma": "direction",
+          "id": "w8-4",
+          "detail": {
+            "ipa": "/dəˈrekʃənz/",
+            "pos": "n.",
+            "common": "方向；指示；说明",
+            "context": "写作要求；引出题目规定的任务与限制。此处用于“Directions”这一表达。",
+            "form": "direction 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "Suppose you and Jack are going to do a survey on the protection of old houses in an ancient town. Write him an email to",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "Suppose",
+          "lemma": "suppose",
+          "id": "w9-0",
+          "detail": {
+            "ipa": "/səˈpoʊz/",
+            "pos": "v.",
+            "common": "假设；认为；推想",
+            "context": "假设；引出需要根据其写作的情境。此处用于“Suppose you and”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 25,
+          "end": 30,
+          "surface": "going",
+          "lemma": "go",
+          "id": "w9-25",
+          "detail": {
+            "ipa": "/ɡoʊɪŋ/",
+            "pos": "v.",
+            "common": "去；前往；进行；进展",
+            "context": "去。此处用于“are going to do”这一表达。",
+            "form": "go 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 39,
+          "end": 45,
+          "surface": "survey",
+          "lemma": "survey",
+          "id": "w9-39",
+          "detail": {
+            "ipa": "/ˈsɜːrveɪ/",
+            "pos": "n.",
+            "common": "调查；考察",
+            "context": "调查。本处 do a survey 表示“做一项调查”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 53,
+          "end": 63,
+          "surface": "protection",
+          "lemma": "protection",
+          "id": "w9-53",
+          "detail": {
+            "ipa": "/prəˈtekʃən/",
+            "pos": "n.",
+            "common": "保护；防护；保障",
+            "context": "保护。本处 protection of old houses 表示“保护老房屋”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 67,
+          "end": 70,
+          "surface": "old",
+          "lemma": "old",
+          "id": "w9-67",
+          "detail": {
+            "ipa": "/oʊld/",
+            "pos": "adj.",
+            "common": "年老的；旧的；存在时间长的",
+            "context": "年代较久的；这里用来描述需要调查或保护的老房屋。本处 protection of old houses 表示“保护老房屋”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 71,
+          "end": 77,
+          "surface": "houses",
+          "lemma": "house",
+          "id": "w9-71",
+          "detail": {
+            "ipa": "/ˈhaʊzɪz/",
+            "pos": "n.",
+            "common": "房屋；住宅",
+            "context": "房屋。本处 protection of old houses 表示“保护老房屋”。",
+            "form": "house 的复数形式，词中 /s/ 变为 /z/"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 84,
+          "end": 91,
+          "surface": "ancient",
+          "lemma": "ancient",
+          "id": "w9-84",
+          "detail": {
+            "ipa": "/ˈeɪnʃənt/",
+            "pos": "adj.",
+            "common": "古代的；古老的",
+            "context": "古代的。本处 an ancient town 表示“一座古镇”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 92,
+          "end": 96,
+          "surface": "town",
+          "lemma": "town",
+          "id": "w9-92",
+          "detail": {
+            "ipa": "/taʊn/",
+            "pos": "n.",
+            "common": "城镇；小镇",
+            "context": "城镇。本处 an ancient town 表示“一座古镇”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 98,
+          "end": 103,
+          "surface": "Write",
+          "lemma": "write",
+          "id": "w9-98",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。此处用于“Write him an”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 111,
+          "end": 116,
+          "surface": "email",
+          "lemma": "email",
+          "id": "w9-111",
+          "detail": {
+            "ipa": "/ˈiːmeɪl/",
+            "pos": "n.",
+            "common": "电子邮件",
+            "context": "电子邮件。此处用于“an email to”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "1) put forward your plan, and2) ask for his opinion.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 6,
+          "surface": "put",
+          "lemma": "put",
+          "id": "w10-3",
+          "detail": {
+            "ipa": "/pʊt/",
+            "pos": "v.",
+            "common": "放；提出；表达",
+            "context": "放。本处 put forward your plan 表示“提出你的计划”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 7,
+          "end": 14,
+          "surface": "forward",
+          "lemma": "forward",
+          "id": "w10-7",
+          "detail": {
+            "ipa": "/ˈfɔːrwərd/",
+            "pos": "adv.",
+            "common": "向前；往前",
+            "context": "在 look forward to 中表达期待；不是让对方往前走。本处 put forward your plan 表示“提出你的计划”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 20,
+          "end": 24,
+          "surface": "plan",
+          "lemma": "plan",
+          "id": "w10-20",
+          "detail": {
+            "ipa": "/plæn/",
+            "pos": "n.",
+            "common": "计划；安排；打算",
+            "context": "计划。本处 put forward your plan 表示“提出你的计划”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 32,
+          "end": 35,
+          "surface": "ask",
+          "lemma": "ask",
+          "id": "w10-32",
+          "detail": {
+            "ipa": "/æsk/",
+            "pos": "v.",
+            "common": "询问；请求；要求",
+            "context": "询问。本处 ask for his opinion 表示“征求他的意见”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 44,
+          "end": 51,
+          "surface": "opinion",
+          "lemma": "opinion",
+          "id": "w10-44",
+          "detail": {
+            "ipa": "/əˈpɪnjən/",
+            "pos": "n.",
+            "common": "意见；看法",
+            "context": "意见。本处 ask for his opinion 表示“征求他的意见”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "My plans are as follows. First, we can decide on the time and place. Then, we can prepare the necessary materials and check the equipment, which would bring convenience to us. Finally, we can talk with the people involved and make the final preparations.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 8,
+          "surface": "plans",
+          "lemma": "plan",
+          "id": "w11-3",
+          "detail": {
+            "ipa": "/plænz/",
+            "pos": "n.",
+            "common": "计划；安排；打算",
+            "context": "计划。本处 My plans are as follows 表示“我的安排如下”。",
+            "form": "plan 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 16,
+          "end": 23,
+          "surface": "follows",
+          "lemma": "follow",
+          "id": "w11-16",
+          "detail": {
+            "ipa": "/ˈfɑːloʊz/",
+            "pos": "v.",
+            "common": "跟随；接着出现；遵循",
+            "context": "如下；as follows 用于引出具体理由、计划或纪要内容。本处 My plans are as follows 表示“我的安排如下”。",
+            "form": "follow 的 第三人称单数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 39,
+          "end": 45,
+          "surface": "decide",
+          "lemma": "decide",
+          "id": "w11-39",
+          "detail": {
+            "ipa": "/dɪˈsaɪd/",
+            "pos": "v.",
+            "common": "决定；选定",
+            "context": "决定。本处 decide on the time and place 表示“确定时间和地点”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 53,
+          "end": 57,
+          "surface": "time",
+          "lemma": "time",
+          "id": "w11-53",
+          "detail": {
+            "ipa": "/taɪm/",
+            "pos": "n.",
+            "common": "时间；时刻；次数",
+            "context": "时间。本处 decide on the time and place 表示“确定时间和地点”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 62,
+          "end": 67,
+          "surface": "place",
+          "lemma": "place",
+          "id": "w11-62",
+          "detail": {
+            "ipa": "/pleɪs/",
+            "pos": "n.",
+            "common": "地点；场所；地方",
+            "context": "地点。本处 decide on the time and place 表示“确定时间和地点”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 82,
+          "end": 89,
+          "surface": "prepare",
+          "lemma": "prepare",
+          "id": "w11-82",
+          "detail": {
+            "ipa": "/prɪˈper/",
+            "pos": "v.",
+            "common": "准备；筹备",
+            "context": "准备。本处 prepare the necessary materials 表示“准备必要的材料”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 94,
+          "end": 103,
+          "surface": "necessary",
+          "lemma": "necessary",
+          "id": "w11-94",
+          "detail": {
+            "ipa": "/ˈnesəseri/",
+            "pos": "adj.",
+            "common": "必要的；必需的",
+            "context": "必要的。本处 prepare the necessary materials 表示“准备必要的材料”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 104,
+          "end": 113,
+          "surface": "materials",
+          "lemma": "material",
+          "id": "w11-104",
+          "detail": {
+            "ipa": "/məˈtɪriəlz/",
+            "pos": "n.",
+            "common": "材料；资料；物料",
+            "context": "资料、材料；这里指活动准备所需的文件、用品或展示材料。本处 prepare the necessary materials 表示“准备必要的材料”。",
+            "form": "material 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 118,
+          "end": 123,
+          "surface": "check",
+          "lemma": "check",
+          "id": "w11-118",
+          "detail": {
+            "ipa": "/tʃek/",
+            "pos": "v.",
+            "common": "检查；核实；检查步骤",
+            "context": "检查。本处 check the equipment 表示“检查设备”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 128,
+          "end": 137,
+          "surface": "equipment",
+          "lemma": "equipment",
+          "id": "w11-128",
+          "detail": {
+            "ipa": "/ɪˈkwɪpmənt/",
+            "pos": "n.",
+            "common": "设备；器材",
+            "context": "设备；活动需要检查的器材，不可数名词。本处 check the equipment 表示“检查设备”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 151,
+          "end": 156,
+          "surface": "bring",
+          "lemma": "bring",
+          "id": "w11-151",
+          "detail": {
+            "ipa": "/brɪŋ/",
+            "pos": "v.",
+            "common": "带来；拿来",
+            "context": "带来。本处 bring convenience to us 表示“给我们带来便利”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 157,
+          "end": 168,
+          "surface": "convenience",
+          "lemma": "convenience",
+          "id": "w11-157",
+          "detail": {
+            "ipa": "/kənˈviːniəns/",
+            "pos": "n.",
+            "common": "方便；便利",
+            "context": "方便。本处 bring convenience to us 表示“给我们带来便利”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 176,
+          "end": 183,
+          "surface": "Finally",
+          "lemma": "finally",
+          "id": "w11-176",
+          "detail": {
+            "ipa": "/ˈfaɪnəli/",
+            "pos": "adv.",
+            "common": "最后；终于",
+            "context": "最后。此处用于“Finally, we can”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 192,
+          "end": 196,
+          "surface": "talk",
+          "lemma": "talk",
+          "id": "w11-192",
+          "detail": {
+            "ipa": "/tɔːk/",
+            "pos": "v./n.",
+            "common": "交谈；讨论；谈话",
+            "context": "交谈。本处 talk with the people involved 表示“和相关人员交谈”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 206,
+          "end": 212,
+          "surface": "people",
+          "lemma": "people",
+          "id": "w11-206",
+          "detail": {
+            "ipa": "/ˈpiːpəl/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "context": "人。本处 talk with the people involved 表示“和相关人员交谈”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 213,
+          "end": 221,
+          "surface": "involved",
+          "lemma": "involve",
+          "id": "w11-213",
+          "detail": {
+            "ipa": "/ɪnˈvɑːlvd/",
+            "pos": "adj.",
+            "common": "有关的；参与其中的",
+            "context": "有关的。本处 talk with the people involved 表示“和相关人员交谈”。",
+            "form": "involve 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 226,
+          "end": 230,
+          "surface": "make",
+          "lemma": "make",
+          "id": "w11-226",
+          "detail": {
+            "ipa": "/meɪk/",
+            "pos": "v.",
+            "common": "制作；使得；作出",
+            "context": "作出、提出；在此搭配中表示作出某种安排或行动。本处 make the final preparations 表示“做好最后的准备”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 235,
+          "end": 240,
+          "surface": "final",
+          "lemma": "final",
+          "id": "w11-235",
+          "detail": {
+            "ipa": "/ˈfaɪnəl/",
+            "pos": "adj.",
+            "common": "最后的；最终的",
+            "context": "最后的。本处 make the final preparations 表示“做好最后的准备”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 241,
+          "end": 253,
+          "surface": "preparations",
+          "lemma": "preparation",
+          "id": "w11-241",
+          "detail": {
+            "ipa": "/ˌprepəˈreɪʃənz/",
+            "pos": "n.",
+            "common": "准备；筹备工作",
+            "context": "准备。本处 make the final preparations 表示“做好最后的准备”。",
+            "form": "preparation 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "My plan is as follows.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 7,
+          "surface": "plan",
+          "lemma": "plan",
+          "id": "w12-3",
+          "detail": {
+            "ipa": "/plæn/",
+            "pos": "n.",
+            "common": "计划；安排；打算",
+            "context": "计划。本处 My plan is as follows 表示“我的计划如下”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 14,
+          "end": 21,
+          "surface": "follows",
+          "lemma": "follow",
+          "id": "w12-14",
+          "detail": {
+            "ipa": "/ˈfɑːloʊz/",
+            "pos": "v.",
+            "common": "跟随；接着出现；遵循",
+            "context": "如下；as follows 用于引出具体理由、计划或纪要内容。本处 My plan is as follows 表示“我的计划如下”。",
+            "form": "follow 的 第三人称单数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "First, we can visit the old houses and record their current condition.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 14,
+          "end": 19,
+          "surface": "visit",
+          "lemma": "visit",
+          "id": "w13-14",
+          "detail": {
+            "ipa": "/ˈvɪzɪt/",
+            "pos": "v.",
+            "common": "参观；访问；探访",
+            "context": "参观、走访；根据具体对象，可指参观景点或走访老房屋。本处 visit the old houses 表示“走访老房屋”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 24,
+          "end": 27,
+          "surface": "old",
+          "lemma": "old",
+          "id": "w13-24",
+          "detail": {
+            "ipa": "/oʊld/",
+            "pos": "adj.",
+            "common": "年老的；旧的；存在时间长的",
+            "context": "年代较久的；这里用来描述需要调查或保护的老房屋。本处 visit the old houses 表示“走访老房屋”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 28,
+          "end": 34,
+          "surface": "houses",
+          "lemma": "house",
+          "id": "w13-28",
+          "detail": {
+            "ipa": "/ˈhaʊzɪz/",
+            "pos": "n.",
+            "common": "房屋；住宅",
+            "context": "房屋。本处 visit the old houses 表示“走访老房屋”。",
+            "form": "house 的复数形式，词中 /s/ 变为 /z/"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 39,
+          "end": 45,
+          "surface": "record",
+          "lemma": "record",
+          "id": "w13-39",
+          "detail": {
+            "ipa": "/rɪˈkɔːrd/",
+            "pos": "v.",
+            "common": "记录；记载；录制",
+            "context": "记录；把调查状况或会议内容记下来。本处 record their current condition 表示“记录它们目前的状况”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 52,
+          "end": 59,
+          "surface": "current",
+          "lemma": "current",
+          "id": "w13-52",
+          "detail": {
+            "ipa": "/ˈkɜːrənt/",
+            "pos": "adj.",
+            "common": "当前的；现行的",
+            "context": "当前的。本处 record their current condition 表示“记录它们目前的状况”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 60,
+          "end": 69,
+          "surface": "condition",
+          "lemma": "condition",
+          "id": "w13-60",
+          "detail": {
+            "ipa": "/kənˈdɪʃən/",
+            "pos": "n.",
+            "common": "条件；状况；环境",
+            "context": "状况；这里指房屋的现状或某人的身体状况。本处 record their current condition 表示“记录它们目前的状况”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "Then, we can talk with local residents about the problems they face.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 13,
+          "end": 17,
+          "surface": "talk",
+          "lemma": "talk",
+          "id": "w14-13",
+          "detail": {
+            "ipa": "/tɔːk/",
+            "pos": "v./n.",
+            "common": "交谈；讨论；谈话",
+            "context": "交谈。此处用于“can talk with local”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 23,
+          "end": 28,
+          "surface": "local",
+          "lemma": "local",
+          "id": "w14-23",
+          "detail": {
+            "ipa": "/ˈloʊkəl/",
+            "pos": "adj.",
+            "common": "当地的；本地的",
+            "context": "当地的。本处 local residents 表示“当地居民”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 29,
+          "end": 38,
+          "surface": "residents",
+          "lemma": "resident",
+          "id": "w14-29",
+          "detail": {
+            "ipa": "/ˈrezɪdənts/",
+            "pos": "n.",
+            "common": "居民；住户",
+            "context": "居民。本处 local residents 表示“当地居民”。",
+            "form": "resident 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 49,
+          "end": 57,
+          "surface": "problems",
+          "lemma": "problem",
+          "id": "w14-49",
+          "detail": {
+            "ipa": "/ˈprɑːbləmz/",
+            "pos": "n.",
+            "common": "问题；困难；故障",
+            "context": "问题。本处 the problems they face 表示“他们面临的问题”。",
+            "form": "problem 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 63,
+          "end": 67,
+          "surface": "face",
+          "lemma": "face",
+          "id": "w14-63",
+          "detail": {
+            "ipa": "/feɪs/",
+            "pos": "v./n.",
+            "common": "面对；面临；脸",
+            "context": "面对。本处 the problems they face 表示“他们面临的问题”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "Finally, we can organize the results and suggest practical protection measures.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "Finally",
+          "lemma": "finally",
+          "id": "w15-0",
+          "detail": {
+            "ipa": "/ˈfaɪnəli/",
+            "pos": "adv.",
+            "common": "最后；终于",
+            "context": "最后。此处用于“Finally, we can”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 16,
+          "end": 24,
+          "surface": "organize",
+          "lemma": "organize",
+          "id": "w15-16",
+          "detail": {
+            "ipa": "/ˈɔːrɡənaɪz/",
+            "pos": "v.",
+            "common": "组织；安排；整理",
+            "context": "组织。本处 organize the results 表示“整理调查结果”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 29,
+          "end": 36,
+          "surface": "results",
+          "lemma": "result",
+          "id": "w15-29",
+          "detail": {
+            "ipa": "/rɪˈzʌlts/",
+            "pos": "n.",
+            "common": "结果；成果；导致",
+            "context": "结果；调查后需要整理的发现或信息。本处 organize the results 表示“整理调查结果”。",
+            "form": "result 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 41,
+          "end": 48,
+          "surface": "suggest",
+          "lemma": "suggest",
+          "id": "w15-41",
+          "detail": {
+            "ipa": "/səˈdʒest/",
+            "pos": "v.",
+            "common": "建议；提议；表明",
+            "context": "建议、提出；指提出解决问题的办法或保护措施。此处用于“and suggest practical protection”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 49,
+          "end": 58,
+          "surface": "practical",
+          "lemma": "practical",
+          "id": "w15-49",
+          "detail": {
+            "ipa": "/ˈpræktɪkəl/",
+            "pos": "adj.",
+            "common": "实际的；实践的；实用的",
+            "context": "实际的。本处 practical protection measures 表示“切实可行的保护措施”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 59,
+          "end": 69,
+          "surface": "protection",
+          "lemma": "protection",
+          "id": "w15-59",
+          "detail": {
+            "ipa": "/prəˈtekʃən/",
+            "pos": "n.",
+            "common": "保护；防护；保障",
+            "context": "保护。本处 practical protection measures 表示“切实可行的保护措施”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 70,
+          "end": 78,
+          "surface": "measures",
+          "lemma": "measure",
+          "id": "w15-70",
+          "detail": {
+            "ipa": "/ˈmeʒərz/",
+            "pos": "n.",
+            "common": "措施；办法；计量单位",
+            "context": "措施；此处指针对老房屋保护提出的实际办法。本处 practical protection measures 表示“切实可行的保护措施”。",
+            "form": "measure 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    }
+  ]
+}

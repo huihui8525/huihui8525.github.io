@@ -1,0 +1,446 @@
+{
+  "version": "20260923-homework-combined-latest1",
+  "route": "/baoge/reading-review/writing-templates/homework/combined/exercises/5/",
+  "sources": [],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "Directions:",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "Directions",
+          "lemma": "direction",
+          "id": "w4-0",
+          "detail": {
+            "ipa": "/dəˈrekʃənz/",
+            "pos": "n.",
+            "common": "方向；指示；说明",
+            "context": "写作要求；引出题目规定的任务与限制。此处用于“Directions”这一表达。",
+            "form": "direction 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Suppose you won a translation contest and your friend Jack wrote an email to congratulate you and ask for advice on translation. Write him a reply to1) thank him, and2) give your advice.You should write about 100 words on the ANSWER SHEET.Do not use your own name. Use “Li Ming” instead.Do not write your address. (10 points)",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "Suppose",
+          "lemma": "suppose",
+          "id": "w5-0",
+          "detail": {
+            "ipa": "/səˈpoʊz/",
+            "pos": "v.",
+            "common": "假设；认为；推想",
+            "context": "假设；引出需要根据其写作的情境。本处 Suppose you won a translation contest 表示“假设你在翻译比赛中获胜”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 12,
+          "end": 15,
+          "surface": "won",
+          "lemma": "win",
+          "id": "w5-12",
+          "detail": {
+            "ipa": "/wʌn/",
+            "pos": "v.",
+            "common": "赢得；获胜",
+            "context": "赢得。本处 Suppose you won a translation contest 表示“假设你在翻译比赛中获胜”。",
+            "form": "win 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 18,
+          "end": 29,
+          "surface": "translation",
+          "lemma": "translation",
+          "id": "w5-18",
+          "detail": {
+            "ipa": "/trænzˈleɪʃən/",
+            "pos": "n.",
+            "common": "翻译；译文",
+            "context": "翻译。本处 Suppose you won a translation contest 表示“假设你在翻译比赛中获胜”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 30,
+          "end": 37,
+          "surface": "contest",
+          "lemma": "contest",
+          "id": "w5-30",
+          "detail": {
+            "ipa": "/ˈkɑːntest/",
+            "pos": "n.",
+            "common": "比赛；竞赛",
+            "context": "比赛。本处 Suppose you won a translation contest 表示“假设你在翻译比赛中获胜”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 47,
+          "end": 53,
+          "surface": "friend",
+          "lemma": "friend",
+          "id": "w5-47",
+          "detail": {
+            "ipa": "/frend/",
+            "pos": "n.",
+            "common": "朋友；友人",
+            "context": "朋友。此处用于“your friend Jack wrote”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 59,
+          "end": 64,
+          "surface": "wrote",
+          "lemma": "write",
+          "id": "w5-59",
+          "detail": {
+            "ipa": "/roʊt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。此处用于“Jack wrote an email”这一表达。",
+            "form": "write 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 68,
+          "end": 73,
+          "surface": "email",
+          "lemma": "email",
+          "id": "w5-68",
+          "detail": {
+            "ipa": "/ˈiːmeɪl/",
+            "pos": "n.",
+            "common": "电子邮件",
+            "context": "电子邮件。此处用于“an email to congratulate”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 77,
+          "end": 89,
+          "surface": "congratulate",
+          "lemma": "congratulate",
+          "id": "w5-77",
+          "detail": {
+            "ipa": "/kənˈɡrætʃəleɪt/",
+            "pos": "v.",
+            "common": "祝贺；向……道喜",
+            "context": "祝贺。此处用于“to congratulate you and”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 98,
+          "end": 101,
+          "surface": "ask",
+          "lemma": "ask",
+          "id": "w5-98",
+          "detail": {
+            "ipa": "/æsk/",
+            "pos": "v.",
+            "common": "询问；请求；要求",
+            "context": "询问。此处用于“and ask for advice”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 106,
+          "end": 112,
+          "surface": "advice",
+          "lemma": "advice",
+          "id": "w5-106",
+          "detail": {
+            "ipa": "/ədˈvaɪs/",
+            "pos": "n.",
+            "common": "建议；忠告",
+            "context": "建议。此处用于“for advice on translation”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 116,
+          "end": 127,
+          "surface": "translation",
+          "lemma": "translation",
+          "id": "w5-116",
+          "detail": {
+            "ipa": "/trænzˈleɪʃən/",
+            "pos": "n.",
+            "common": "翻译；译文",
+            "context": "翻译。此处用于“on translation. Write him”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 129,
+          "end": 134,
+          "surface": "Write",
+          "lemma": "write",
+          "id": "w5-129",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。此处用于“Write him a”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 141,
+          "end": 146,
+          "surface": "reply",
+          "lemma": "reply",
+          "id": "w5-141",
+          "detail": {
+            "ipa": "/rɪˈplaɪ/",
+            "pos": "n.",
+            "common": "回复；答复",
+            "context": "回复。此处用于“a reply to1) thank”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 152,
+          "end": 157,
+          "surface": "thank",
+          "lemma": "thank",
+          "id": "w5-152",
+          "detail": {
+            "ipa": "/θæŋk/",
+            "pos": "v.",
+            "common": "感谢；向……道谢",
+            "context": "感谢。本处 thank him 表示“向他表示感谢”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 169,
+          "end": 173,
+          "surface": "give",
+          "lemma": "give",
+          "id": "w5-169",
+          "detail": {
+            "ipa": "/ɡɪv/",
+            "pos": "v.",
+            "common": "给；提供；作出",
+            "context": "给出、提供；此处用于提出建议、理由或信息。本处 give your advice 表示“提出你的建议”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 179,
+          "end": 185,
+          "surface": "advice",
+          "lemma": "advice",
+          "id": "w5-179",
+          "detail": {
+            "ipa": "/ədˈvaɪs/",
+            "pos": "n.",
+            "common": "建议；忠告",
+            "context": "建议。本处 give your advice 表示“提出你的建议”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 197,
+          "end": 202,
+          "surface": "write",
+          "lemma": "write",
+          "id": "w5-197",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。此处用于“should write about 100 words”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 213,
+          "end": 218,
+          "surface": "words",
+          "lemma": "word",
+          "id": "w5-213",
+          "detail": {
+            "ipa": "/wɜːrdz/",
+            "pos": "n.",
+            "common": "单词；词；话语",
+            "context": "单词；这里用于计算题目要求的写作长度。本处 about 100 words 表示“大约一百词，规定写作长度”。",
+            "form": "word 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 226,
+          "end": 232,
+          "surface": "ANSWER",
+          "lemma": "answer",
+          "id": "w5-226",
+          "detail": {
+            "ipa": "/ˈænsər/",
+            "pos": "n.",
+            "common": "答案；答复；回答",
+            "context": "答案。本处 the ANSWER SHEET 表示“答题纸，不是普通床单”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 233,
+          "end": 238,
+          "surface": "SHEET",
+          "lemma": "sheet",
+          "id": "w5-233",
+          "detail": {
+            "ipa": "/ʃiːt/",
+            "pos": "n.",
+            "common": "纸张；表单；薄片",
+            "context": "纸张；ANSWER SHEET 指答题纸。本处 the ANSWER SHEET 表示“答题纸，不是普通床单”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 246,
+          "end": 249,
+          "surface": "use",
+          "lemma": "use",
+          "id": "w5-246",
+          "detail": {
+            "ipa": "/juːz/",
+            "pos": "v.",
+            "common": "使用；利用",
+            "context": "使用。此处用于“not use your own”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 259,
+          "end": 263,
+          "surface": "name",
+          "lemma": "name",
+          "id": "w5-259",
+          "detail": {
+            "ipa": "/neɪm/",
+            "pos": "n./v.",
+            "common": "名字；名称；命名",
+            "context": "名字。此处用于“own name. Use “Li”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 265,
+          "end": 268,
+          "surface": "Use",
+          "lemma": "use",
+          "id": "w5-265",
+          "detail": {
+            "ipa": "/juːz/",
+            "pos": "v.",
+            "common": "使用；利用",
+            "context": "使用。本处 Use “Li Ming” instead 表示“用“李明”代替真实姓名”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 279,
+          "end": 286,
+          "surface": "instead",
+          "lemma": "instead",
+          "id": "w5-279",
+          "detail": {
+            "ipa": "/ɪnˈsted/",
+            "pos": "adv.",
+            "common": "代替；反而",
+            "context": "代替。本处 Use “Li Ming” instead 表示“用“李明”代替真实姓名”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 294,
+          "end": 299,
+          "surface": "write",
+          "lemma": "write",
+          "id": "w5-294",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。此处用于“not write your address”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 305,
+          "end": 312,
+          "surface": "address",
+          "lemma": "address",
+          "id": "w5-305",
+          "detail": {
+            "ipa": "/ˈædres/",
+            "pos": "n.",
+            "common": "地址；通信地址",
+            "context": "地址；题干说明不必写通信地址。此处用于“your address. (10 points”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 318,
+          "end": 324,
+          "surface": "points",
+          "lemma": "point",
+          "id": "w5-318",
+          "detail": {
+            "ipa": "/pɔɪnts/",
+            "pos": "n.",
+            "common": "分数；要点；观点",
+            "context": "分；这里表示这道题的分值。此处用于“points”这一表达。",
+            "form": "point 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    }
+  ]
+}

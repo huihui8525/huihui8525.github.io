@@ -1,0 +1,722 @@
+{
+  "number": 8,
+  "title": "旅游方式与选择因素",
+  "name": "某市居民主要旅游方式与选择因素",
+  "theme": {
+    "text": "residents' travel choices and priorities",
+    "cn": "",
+    "value": "",
+    "label": "",
+    "id": "chart-8-01"
+  },
+  "kind": "动态＋静态双图表",
+  "leftTitle": "主要国内旅游方式占比变化",
+  "rightTitle": "2026年选择旅游方式的主要因素",
+  "leftType": "grouped",
+  "leftLabels": [
+    "自助游",
+    "跟团游",
+    "定制游"
+  ],
+  "leftValues": [
+    [
+      42,
+      38,
+      20
+    ],
+    [
+      58,
+      24,
+      18
+    ]
+  ],
+  "series": [
+    "2022年",
+    "2026年"
+  ],
+  "rightType": "horizontal",
+  "rightLabels": [
+    "行程自由度",
+    "费用水平",
+    "服务质量",
+    "组织便利"
+  ],
+  "rightValues": [
+    36,
+    28,
+    23,
+    13
+  ],
+  "note": "图一两年均调查过去一年有国内旅游经历的成年居民，各选一种主要方式；图二为2026年调查，单选。",
+  "leftRows": [
+    {
+      "text": "independent travel",
+      "cn": "自助游",
+      "value": "42% → 58%",
+      "label": "",
+      "id": "chart-8-02"
+    },
+    {
+      "text": "group tours",
+      "cn": "跟团游",
+      "value": "38% → 24%",
+      "label": "",
+      "id": "chart-8-03"
+    },
+    {
+      "text": "customized tours",
+      "cn": "定制游",
+      "value": "20% → 18%",
+      "label": "",
+      "id": "chart-8-04"
+    }
+  ],
+  "rightRows": [
+    {
+      "text": "Travel flexibility",
+      "cn": "旅游自由度",
+      "value": "36%",
+      "label": "",
+      "id": "chart-8-05"
+    },
+    {
+      "text": "cost",
+      "cn": "费用水平",
+      "value": "28%",
+      "label": "",
+      "id": "chart-8-06"
+    },
+    {
+      "text": "service quality",
+      "cn": "服务质量",
+      "value": "23%",
+      "label": "",
+      "id": "chart-8-07"
+    },
+    {
+      "text": "ease of organization",
+      "cn": "组织便利",
+      "value": "13%",
+      "label": "",
+      "id": "chart-8-08"
+    }
+  ],
+  "benefitTitle": "自助游获益",
+  "benefits": [
+    {
+      "text": "allowing greater flexibility in travel planning",
+      "cn": "灵活安排旅程",
+      "value": "",
+      "label": "",
+      "id": "chart-8-10"
+    },
+    {
+      "text": "broadening horizons",
+      "cn": "开阔视野",
+      "value": "",
+      "label": "",
+      "id": "chart-8-11"
+    },
+    {
+      "text": "relieving stress",
+      "cn": "缓解压力",
+      "value": "",
+      "label": "",
+      "id": "chart-8-12"
+    },
+    {
+      "text": "save money",
+      "cn": "省钱",
+      "value": "",
+      "label": "",
+      "id": "chart-8-13"
+    }
+  ],
+  "reason2Title": "休闲观念",
+  "reason2": {
+    "text": "Equally important, changing attitudes and priorities regarding leisure have led people to place greater emphasis on emotional well-being.",
+    "cn": "同样重要的是，围绕休闲的态度和关注重点发生变化，使人们越来越重视身心福祉。",
+    "value": "",
+    "label": "",
+    "id": "chart-8-14"
+  },
+  "reason3Title": "现实门槛",
+  "reason3": {
+    "text": "From a practical perspective, cost, accessibility, available time and convenience often influence people's final choices.",
+    "cn": "从现实角度来看，成本、可获得性、可支配时间和便利性往往会影响人们最终的选择。",
+    "value": "",
+    "label": "",
+    "id": "chart-8-15"
+  },
+  "lead": {
+    "text": "Several factors may account for this pattern.",
+    "cn": "",
+    "value": "",
+    "label": "",
+    "id": "chart-8-09"
+  },
+  "path": "/baoge/reading-review/writing-templates/topic-predictions/large/chart/8/",
+  "blocks": [
+    {
+      "text": "residents' travel choices and priorities",
+      "cn": "",
+      "value": "",
+      "label": "",
+      "id": "chart-8-01",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "residents",
+          "key": "residents"
+        },
+        {
+          "start": 11,
+          "end": 17,
+          "surface": "travel",
+          "key": "travel"
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "surface": "choices",
+          "key": "choices"
+        },
+        {
+          "start": 26,
+          "end": 29,
+          "surface": "and",
+          "key": "and"
+        },
+        {
+          "start": 30,
+          "end": 40,
+          "surface": "priorities",
+          "key": "priorities"
+        }
+      ]
+    },
+    {
+      "text": "independent travel",
+      "cn": "自助游",
+      "value": "42% → 58%",
+      "label": "",
+      "id": "chart-8-02",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 11,
+          "surface": "independent",
+          "key": "independent"
+        },
+        {
+          "start": 12,
+          "end": 18,
+          "surface": "travel",
+          "key": "travel"
+        }
+      ]
+    },
+    {
+      "text": "group tours",
+      "cn": "跟团游",
+      "value": "38% → 24%",
+      "label": "",
+      "id": "chart-8-03",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "group",
+          "key": "group"
+        },
+        {
+          "start": 6,
+          "end": 11,
+          "surface": "tours",
+          "key": "tours"
+        }
+      ]
+    },
+    {
+      "text": "customized tours",
+      "cn": "定制游",
+      "value": "20% → 18%",
+      "label": "",
+      "id": "chart-8-04",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "customized",
+          "key": "customized"
+        },
+        {
+          "start": 11,
+          "end": 16,
+          "surface": "tours",
+          "key": "tours"
+        }
+      ]
+    },
+    {
+      "text": "Travel flexibility",
+      "cn": "旅游自由度",
+      "value": "36%",
+      "label": "",
+      "id": "chart-8-05",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "Travel",
+          "key": "travel"
+        },
+        {
+          "start": 7,
+          "end": 18,
+          "surface": "flexibility",
+          "key": "flexibility"
+        }
+      ]
+    },
+    {
+      "text": "cost",
+      "cn": "费用水平",
+      "value": "28%",
+      "label": "",
+      "id": "chart-8-06",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "cost",
+          "key": "cost"
+        }
+      ]
+    },
+    {
+      "text": "service quality",
+      "cn": "服务质量",
+      "value": "23%",
+      "label": "",
+      "id": "chart-8-07",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "service",
+          "key": "service"
+        },
+        {
+          "start": 8,
+          "end": 15,
+          "surface": "quality",
+          "key": "quality"
+        }
+      ]
+    },
+    {
+      "text": "ease of organization",
+      "cn": "组织便利",
+      "value": "13%",
+      "label": "",
+      "id": "chart-8-08",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "ease",
+          "key": "ease"
+        },
+        {
+          "start": 5,
+          "end": 7,
+          "surface": "of",
+          "key": "of"
+        },
+        {
+          "start": 8,
+          "end": 20,
+          "surface": "organization",
+          "key": "organization"
+        }
+      ]
+    },
+    {
+      "text": "Several factors may account for this pattern.",
+      "cn": "",
+      "value": "",
+      "label": "",
+      "id": "chart-8-09",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "Several",
+          "key": "several"
+        },
+        {
+          "start": 8,
+          "end": 15,
+          "surface": "factors",
+          "key": "factors"
+        },
+        {
+          "start": 16,
+          "end": 19,
+          "surface": "may",
+          "key": "may"
+        },
+        {
+          "start": 20,
+          "end": 27,
+          "surface": "account",
+          "key": "account"
+        },
+        {
+          "start": 28,
+          "end": 31,
+          "surface": "for",
+          "key": "for"
+        },
+        {
+          "start": 32,
+          "end": 36,
+          "surface": "this",
+          "key": "this"
+        },
+        {
+          "start": 37,
+          "end": 44,
+          "surface": "pattern",
+          "key": "pattern"
+        }
+      ]
+    },
+    {
+      "text": "allowing greater flexibility in travel planning",
+      "cn": "灵活安排旅程",
+      "value": "",
+      "label": "",
+      "id": "chart-8-10",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "allowing",
+          "key": "allowing"
+        },
+        {
+          "start": 9,
+          "end": 16,
+          "surface": "greater",
+          "key": "greater"
+        },
+        {
+          "start": 17,
+          "end": 28,
+          "surface": "flexibility",
+          "key": "flexibility"
+        },
+        {
+          "start": 29,
+          "end": 31,
+          "surface": "in",
+          "key": "in"
+        },
+        {
+          "start": 32,
+          "end": 38,
+          "surface": "travel",
+          "key": "travel"
+        },
+        {
+          "start": 39,
+          "end": 47,
+          "surface": "planning",
+          "key": "planning"
+        }
+      ]
+    },
+    {
+      "text": "broadening horizons",
+      "cn": "开阔视野",
+      "value": "",
+      "label": "",
+      "id": "chart-8-11",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "broadening",
+          "key": "broadening"
+        },
+        {
+          "start": 11,
+          "end": 19,
+          "surface": "horizons",
+          "key": "horizons"
+        }
+      ]
+    },
+    {
+      "text": "relieving stress",
+      "cn": "缓解压力",
+      "value": "",
+      "label": "",
+      "id": "chart-8-12",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "relieving",
+          "key": "relieving"
+        },
+        {
+          "start": 10,
+          "end": 16,
+          "surface": "stress",
+          "key": "stress"
+        }
+      ]
+    },
+    {
+      "text": "save money",
+      "cn": "省钱",
+      "value": "",
+      "label": "",
+      "id": "chart-8-13",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "save",
+          "key": "save"
+        },
+        {
+          "start": 5,
+          "end": 10,
+          "surface": "money",
+          "key": "money"
+        }
+      ]
+    },
+    {
+      "text": "Equally important, changing attitudes and priorities regarding leisure have led people to place greater emphasis on emotional well-being.",
+      "cn": "同样重要的是，围绕休闲的态度和关注重点发生变化，使人们越来越重视身心福祉。",
+      "value": "",
+      "label": "",
+      "id": "chart-8-14",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "Equally",
+          "key": "equally"
+        },
+        {
+          "start": 8,
+          "end": 17,
+          "surface": "important",
+          "key": "important"
+        },
+        {
+          "start": 19,
+          "end": 27,
+          "surface": "changing",
+          "key": "changing"
+        },
+        {
+          "start": 28,
+          "end": 37,
+          "surface": "attitudes",
+          "key": "attitudes"
+        },
+        {
+          "start": 38,
+          "end": 41,
+          "surface": "and",
+          "key": "and"
+        },
+        {
+          "start": 42,
+          "end": 52,
+          "surface": "priorities",
+          "key": "priorities"
+        },
+        {
+          "start": 53,
+          "end": 62,
+          "surface": "regarding",
+          "key": "regarding"
+        },
+        {
+          "start": 63,
+          "end": 70,
+          "surface": "leisure",
+          "key": "leisure"
+        },
+        {
+          "start": 71,
+          "end": 75,
+          "surface": "have",
+          "key": "have"
+        },
+        {
+          "start": 76,
+          "end": 79,
+          "surface": "led",
+          "key": "led"
+        },
+        {
+          "start": 80,
+          "end": 86,
+          "surface": "people",
+          "key": "people"
+        },
+        {
+          "start": 87,
+          "end": 89,
+          "surface": "to",
+          "key": "to"
+        },
+        {
+          "start": 90,
+          "end": 95,
+          "surface": "place",
+          "key": "place"
+        },
+        {
+          "start": 96,
+          "end": 103,
+          "surface": "greater",
+          "key": "greater"
+        },
+        {
+          "start": 104,
+          "end": 112,
+          "surface": "emphasis",
+          "key": "emphasis"
+        },
+        {
+          "start": 113,
+          "end": 115,
+          "surface": "on",
+          "key": "on"
+        },
+        {
+          "start": 116,
+          "end": 125,
+          "surface": "emotional",
+          "key": "emotional"
+        },
+        {
+          "start": 126,
+          "end": 136,
+          "surface": "well-being",
+          "key": "well-being"
+        }
+      ]
+    },
+    {
+      "text": "From a practical perspective, cost, accessibility, available time and convenience often influence people's final choices.",
+      "cn": "从现实角度来看，成本、可获得性、可支配时间和便利性往往会影响人们最终的选择。",
+      "value": "",
+      "label": "",
+      "id": "chart-8-15",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "From",
+          "key": "from"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "surface": "a",
+          "key": "a"
+        },
+        {
+          "start": 7,
+          "end": 16,
+          "surface": "practical",
+          "key": "practical"
+        },
+        {
+          "start": 17,
+          "end": 28,
+          "surface": "perspective",
+          "key": "perspective"
+        },
+        {
+          "start": 30,
+          "end": 34,
+          "surface": "cost",
+          "key": "cost"
+        },
+        {
+          "start": 36,
+          "end": 49,
+          "surface": "accessibility",
+          "key": "accessibility"
+        },
+        {
+          "start": 51,
+          "end": 60,
+          "surface": "available",
+          "key": "available"
+        },
+        {
+          "start": 61,
+          "end": 65,
+          "surface": "time",
+          "key": "time"
+        },
+        {
+          "start": 66,
+          "end": 69,
+          "surface": "and",
+          "key": "and"
+        },
+        {
+          "start": 70,
+          "end": 81,
+          "surface": "convenience",
+          "key": "convenience"
+        },
+        {
+          "start": 82,
+          "end": 87,
+          "surface": "often",
+          "key": "often"
+        },
+        {
+          "start": 88,
+          "end": 97,
+          "surface": "influence",
+          "key": "influence"
+        },
+        {
+          "start": 98,
+          "end": 106,
+          "surface": "people's",
+          "key": "people's"
+        },
+        {
+          "start": 107,
+          "end": 112,
+          "surface": "final",
+          "key": "final"
+        },
+        {
+          "start": 113,
+          "end": 120,
+          "surface": "choices",
+          "key": "choices"
+        }
+      ]
+    }
+  ]
+}

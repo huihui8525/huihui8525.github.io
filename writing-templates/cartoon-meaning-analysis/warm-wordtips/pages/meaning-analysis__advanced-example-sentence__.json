@@ -1,0 +1,4066 @@
+{
+  "version": "20260911-cartoon-warm1",
+  "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/advanced-example-sentence/",
+  "sources": [],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "Steve Jobs",
+      "kind": "phrase",
+      "items": []
+    },
+    {
+      "index": 1,
+      "text": "Furthermore, Steve Jobs offers a telling illustration: by remaining optimistic in the face of adversity, he spent years packaging the magic of computing into elegantly designed and easy-to-use products, helped redefine the cellphone industry, and changed the way people interact with technology.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 11,
+          "surface": "Furthermore",
+          "lemma": "furthermore",
+          "id": "w1-0",
+          "detail": {
+            "ipa": "/ˌfɜːrðərˈmɔːr/",
+            "pos": "adv.",
+            "common": "此外；而且",
+            "context": "此外、而且；引入一个具体事例以进一步支持论点。这里用于“Furthermore, Steve Jobs”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 24,
+          "end": 30,
+          "surface": "offers",
+          "lemma": "offer",
+          "id": "w1-24",
+          "detail": {
+            "ipa": "/ˈɔːfərz/",
+            "pos": "v.",
+            "common": "提供；给予；提出",
+            "context": "提供。本处“offers a telling illustration”表示“提供了一个很有说服力的例证”。",
+            "form": "offer 的第三人称单数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 33,
+          "end": 40,
+          "surface": "telling",
+          "lemma": "tell",
+          "id": "w1-33",
+          "detail": {
+            "ipa": "/ˈtelɪŋ/",
+            "pos": "adj.",
+            "common": "有说服力的；能说明问题的",
+            "context": "有说服力的；telling illustration 中不是“告诉”。本处“offers a telling illustration”表示“提供了一个很有说服力的例证”。",
+            "form": "tell 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 41,
+          "end": 53,
+          "surface": "illustration",
+          "lemma": "illustration",
+          "id": "w1-41",
+          "detail": {
+            "ipa": "/ˌɪləˈstreɪʃən/",
+            "pos": "n.",
+            "common": "例证；说明；插图",
+            "context": "例证；这里是用人物或事例说明道理，不是插图。本处“offers a telling illustration”表示“提供了一个很有说服力的例证”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 58,
+          "end": 67,
+          "surface": "remaining",
+          "lemma": "remain",
+          "id": "w1-58",
+          "detail": {
+            "ipa": "/rɪˈmeɪnɪŋ/",
+            "pos": "v.",
+            "common": "保持；仍然是；剩余",
+            "context": "保持；用于说明持续保持某种态度或状态。这里用于“by remaining optimistic in”。",
+            "form": "remain 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 68,
+          "end": 78,
+          "surface": "optimistic",
+          "lemma": "optimistic",
+          "id": "w1-68",
+          "detail": {
+            "ipa": "/ˌɑːptəˈmɪstɪk/",
+            "pos": "adj.",
+            "common": "乐观的",
+            "context": "乐观的。本处“optimistic”表示“乐观的”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 86,
+          "end": 90,
+          "surface": "face",
+          "lemma": "face",
+          "id": "w1-86",
+          "detail": {
+            "ipa": "/feɪs/",
+            "pos": "n.",
+            "common": "面对；面临；脸",
+            "context": "面对；in the face of 是固定表达，表示面对逆境或挫折。本处“in the face of adversity”表示“面对逆境”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 94,
+          "end": 103,
+          "surface": "adversity",
+          "lemma": "adversity",
+          "id": "w1-94",
+          "detail": {
+            "ipa": "/ədˈvɜːrsəti/",
+            "pos": "n.",
+            "common": "逆境；困境",
+            "context": "逆境；指成长或发展中遇到的不利处境。本处“in the face of adversity”表示“面对逆境”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 108,
+          "end": 113,
+          "surface": "spent",
+          "lemma": "spend",
+          "id": "w1-108",
+          "detail": {
+            "ipa": "/spent/",
+            "pos": "v.",
+            "common": "花费；度过",
+            "context": "花费。本处“spent years”表示“花费多年”。",
+            "form": "spend 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 114,
+          "end": 119,
+          "surface": "years",
+          "lemma": "year",
+          "id": "w1-114",
+          "detail": {
+            "ipa": "/jɪrz/",
+            "pos": "n.",
+            "common": "年；年份",
+            "context": "年。本处“spent years”表示“花费多年”。",
+            "form": "year 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 120,
+          "end": 129,
+          "surface": "packaging",
+          "lemma": "package",
+          "id": "w1-120",
+          "detail": {
+            "ipa": "/ˈpækɪdʒɪŋ/",
+            "pos": "v.",
+            "common": "包装；把……整合；包裹",
+            "context": "整合、呈现；把计算机技术融入易用且设计精巧的产品。这里用于“years packaging the magic”。",
+            "form": "package 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 134,
+          "end": 139,
+          "surface": "magic",
+          "lemma": "magic",
+          "id": "w1-134",
+          "detail": {
+            "ipa": "/ˈmædʒɪk/",
+            "pos": "n.",
+            "common": "魅力；魔力；魔法",
+            "context": "魅力；这里形容计算机技术令人着迷的力量。本处“the magic of computing”表示“计算机技术的魅力”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 143,
+          "end": 152,
+          "surface": "computing",
+          "lemma": "computing",
+          "id": "w1-143",
+          "detail": {
+            "ipa": "/kəmˈpjuːtɪŋ/",
+            "pos": "n.",
+            "common": "计算机技术；计算机应用",
+            "context": "计算机技术。本处“the magic of computing”表示“计算机技术的魅力”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 158,
+          "end": 167,
+          "surface": "elegantly",
+          "lemma": "elegantly",
+          "id": "w1-158",
+          "detail": {
+            "ipa": "/ˈelɪɡəntli/",
+            "pos": "adv.",
+            "common": "优雅地；精巧地",
+            "context": "优雅地。本处“elegantly designed”表示“设计精巧的”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 168,
+          "end": 176,
+          "surface": "designed",
+          "lemma": "design",
+          "id": "w1-168",
+          "detail": {
+            "ipa": "/dɪˈzaɪnd/",
+            "pos": "v.",
+            "common": "设计；设计作品；设计方案",
+            "context": "设计。本处“elegantly designed”表示“设计精巧的”。",
+            "form": "design 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 181,
+          "end": 192,
+          "surface": "easy-to-use",
+          "lemma": "easy-to-use",
+          "id": "w1-181",
+          "detail": {
+            "ipa": "/ˌiːzi tə ˈjuːz/",
+            "pos": "adj.",
+            "common": "易于使用的",
+            "context": "易于使用的。本处“easy-to-use products”表示“易于使用的产品”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 193,
+          "end": 201,
+          "surface": "products",
+          "lemma": "product",
+          "id": "w1-193",
+          "detail": {
+            "ipa": "/ˈprɑːdʌkts/",
+            "pos": "n.",
+            "common": "产品；产物；结果",
+            "context": "产品。本处“easy-to-use products”表示“易于使用的产品”。",
+            "form": "product 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 203,
+          "end": 209,
+          "surface": "helped",
+          "lemma": "help",
+          "id": "w1-203",
+          "detail": {
+            "ipa": "/helpt/",
+            "pos": "v.",
+            "common": "帮助；有助于；援助",
+            "context": "帮助。这里用于“products, helped redefine the”。",
+            "form": "help 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 210,
+          "end": 218,
+          "surface": "redefine",
+          "lemma": "redefine",
+          "id": "w1-210",
+          "detail": {
+            "ipa": "/ˌriːdɪˈfaɪn/",
+            "pos": "v.",
+            "common": "重新定义；重新塑造",
+            "context": "重新定义。本处“redefine the cellphone industry”表示“重新塑造手机行业”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 223,
+          "end": 232,
+          "surface": "cellphone",
+          "lemma": "cellphone",
+          "id": "w1-223",
+          "detail": {
+            "ipa": "/ˈselfoʊn/",
+            "pos": "n.",
+            "common": "手机；移动电话",
+            "context": "手机。本处“redefine the cellphone industry”表示“重新塑造手机行业”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 233,
+          "end": 241,
+          "surface": "industry",
+          "lemma": "industry",
+          "id": "w1-233",
+          "detail": {
+            "ipa": "/ˈɪndəstri/",
+            "pos": "n.",
+            "common": "工业；行业；产业；勤奋",
+            "context": "工业。本处“redefine the cellphone industry”表示“重新塑造手机行业”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 247,
+          "end": 254,
+          "surface": "changed",
+          "lemma": "change",
+          "id": "w1-247",
+          "detail": {
+            "ipa": "/tʃeɪndʒd/",
+            "pos": "v.",
+            "common": "变化；改变；转变",
+            "context": "改变；这里指改变人与科技互动的方式。这里用于“and changed the way”。",
+            "form": "change 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 259,
+          "end": 262,
+          "surface": "way",
+          "lemma": "way",
+          "id": "w1-259",
+          "detail": {
+            "ipa": "/weɪ/",
+            "pos": "n.",
+            "common": "方式；方法；道路；方向",
+            "context": "方式；描述采取行动或使用技术的方式。本处“the way people interact with technology”表示“人们与科技互动的方式”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 263,
+          "end": 269,
+          "surface": "people",
+          "lemma": "people",
+          "id": "w1-263",
+          "detail": {
+            "ipa": "/ˈpiːpəl/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "context": "人。本处“the way people interact with technology”表示“人们与科技互动的方式”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 270,
+          "end": 278,
+          "surface": "interact",
+          "lemma": "interact",
+          "id": "w1-270",
+          "detail": {
+            "ipa": "/ˌɪntərˈækt/",
+            "pos": "v.",
+            "common": "互动；交流；相互作用",
+            "context": "互动。本处“the way people interact with technology”表示“人们与科技互动的方式”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 284,
+          "end": 294,
+          "surface": "technology",
+          "lemma": "technology",
+          "id": "w1-284",
+          "detail": {
+            "ipa": "/tekˈnɑːlədʒi/",
+            "pos": "n.",
+            "common": "技术；科技；工艺",
+            "context": "技术。本处“the way people interact with technology”表示“人们与科技互动的方式”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "remaining optimistic in the face of adversity",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "remaining",
+          "lemma": "remain",
+          "id": "w2-0",
+          "detail": {
+            "ipa": "/rɪˈmeɪnɪŋ/",
+            "pos": "v.",
+            "common": "保持；仍然是；剩余",
+            "context": "保持；用于说明持续保持某种态度或状态。这里用于“remaining optimistic in”。",
+            "form": "remain 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 10,
+          "end": 20,
+          "surface": "optimistic",
+          "lemma": "optimistic",
+          "id": "w2-10",
+          "detail": {
+            "ipa": "/ˌɑːptəˈmɪstɪk/",
+            "pos": "adj.",
+            "common": "乐观的",
+            "context": "乐观的。本处“optimistic”表示“乐观的”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 28,
+          "end": 32,
+          "surface": "face",
+          "lemma": "face",
+          "id": "w2-28",
+          "detail": {
+            "ipa": "/feɪs/",
+            "pos": "n.",
+            "common": "面对；面临；脸",
+            "context": "面对；in the face of 是固定表达，表示面对逆境或挫折。本处“in the face of adversity”表示“面对逆境”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 36,
+          "end": 45,
+          "surface": "adversity",
+          "lemma": "adversity",
+          "id": "w2-36",
+          "detail": {
+            "ipa": "/ədˈvɜːrsəti/",
+            "pos": "n.",
+            "common": "逆境；困境",
+            "context": "逆境；指成长或发展中遇到的不利处境。本处“in the face of adversity”表示“面对逆境”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "making informed choices at major turning points",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "making",
+          "lemma": "make",
+          "id": "w3-0",
+          "detail": {
+            "ipa": "/meɪkɪŋ/",
+            "pos": "v.",
+            "common": "制作；使；让；作出",
+            "context": "作出；用于选择、决定等行为。本处“making informed choices at major turning points”表示“在人生重大转折点作出明智选择”。",
+            "form": "make 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 7,
+          "end": 15,
+          "surface": "informed",
+          "lemma": "informed",
+          "id": "w3-7",
+          "detail": {
+            "ipa": "/ɪnˈfɔːmd/",
+            "pos": "adj.",
+            "common": "了解情况的；有充分信息的；理性的",
+            "context": "了解充分信息的、明智的；用于形容经过了解后作出的选择。本处“making informed choices at major turning points”表示“在人生重大转折点作出明智选择”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 16,
+          "end": 23,
+          "surface": "choices",
+          "lemma": "choice",
+          "id": "w3-16",
+          "detail": {
+            "ipa": "/tʃɔɪsɪz/",
+            "pos": "n.",
+            "common": "选择；选择权；可供选择的事物",
+            "context": "选择；这里强调经过思考后作出合适的决定。本处“making informed choices at major turning points”表示“在人生重大转折点作出明智选择”。",
+            "form": "choice 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 27,
+          "end": 32,
+          "surface": "major",
+          "lemma": "major",
+          "id": "w3-27",
+          "detail": {
+            "ipa": "/ˈmeɪdʒər/",
+            "pos": "adj.",
+            "common": "主要的；重大的",
+            "context": "重大的；形容人生中的重要转折点，不是大学专业。本处“making informed choices at major turning points”表示“在人生重大转折点作出明智选择”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 33,
+          "end": 40,
+          "surface": "turning",
+          "lemma": "turn",
+          "id": "w3-33",
+          "detail": {
+            "ipa": "/tɜːrnɪŋ/",
+            "pos": "adj.",
+            "common": "转变；转向；转动；轮次",
+            "context": "转折的；turning points 指人生中的转折点。本处“making informed choices at major turning points”表示“在人生重大转折点作出明智选择”。",
+            "form": "turn 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 41,
+          "end": 47,
+          "surface": "points",
+          "lemma": "point",
+          "id": "w3-41",
+          "detail": {
+            "ipa": "/pɔɪnts/",
+            "pos": "n.",
+            "common": "点；时刻；要点；观点",
+            "context": "时刻、关口；turning points 指人生转折点。本处“making informed choices at major turning points”表示“在人生重大转折点作出明智选择”。",
+            "form": "point 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "turning knowledge and ideas into action",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "turning",
+          "lemma": "turn",
+          "id": "w4-0",
+          "detail": {
+            "ipa": "/tɜːrnɪŋ/",
+            "pos": "v.",
+            "common": "转变；转向；转动；轮次",
+            "context": "转化；turn ideas into action 指把想法付诸行动。本处“turning knowledge and ideas into action”表示“把知识和想法转化为行动”。",
+            "form": "turn 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 8,
+          "end": 17,
+          "surface": "knowledge",
+          "lemma": "knowledge",
+          "id": "w4-8",
+          "detail": {
+            "ipa": "/ˈnɑːlɪdʒ/",
+            "pos": "n.",
+            "common": "知识；学问；了解",
+            "context": "知识；强调获取新知或把已有知识用于实践。本处“turning knowledge and ideas into action”表示“把知识和想法转化为行动”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 22,
+          "end": 27,
+          "surface": "ideas",
+          "lemma": "idea",
+          "id": "w4-22",
+          "detail": {
+            "ipa": "/aɪˈdiːəz/",
+            "pos": "n.",
+            "common": "想法；主意；观念",
+            "context": "想法。本处“turning knowledge and ideas into action”表示“把知识和想法转化为行动”。",
+            "form": "idea 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 33,
+          "end": 39,
+          "surface": "action",
+          "lemma": "action",
+          "id": "w4-33",
+          "detail": {
+            "ipa": "/ˈækʃən/",
+            "pos": "n.",
+            "common": "行动；行为；措施",
+            "context": "行动；强调把认识或想法真正付诸实践。本处“turning knowledge and ideas into action”表示“把知识和想法转化为行动”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "embracing worthwhile challenges",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "embracing",
+          "lemma": "embrace",
+          "id": "w5-0",
+          "detail": {
+            "ipa": "/ɪmˈbreɪsɪŋ/",
+            "pos": "v.",
+            "common": "拥抱；欣然接受",
+            "context": "欣然接受、迎接；这里指主动面对有价值的挑战。本处“embracing worthwhile challenges”表示“勇于接受有价值的挑战”。",
+            "form": "embrace 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 10,
+          "end": 20,
+          "surface": "worthwhile",
+          "lemma": "worthwhile",
+          "id": "w5-10",
+          "detail": {
+            "ipa": "/ˌwɜːrθˈwaɪl/",
+            "pos": "adj.",
+            "common": "值得做的；有价值的",
+            "context": "值得做的。本处“embracing worthwhile challenges”表示“勇于接受有价值的挑战”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 21,
+          "end": 31,
+          "surface": "challenges",
+          "lemma": "challenge",
+          "id": "w5-21",
+          "detail": {
+            "ipa": "/ˈtʃælɪndʒɪz/",
+            "pos": "n.",
+            "common": "挑战；难题；质疑",
+            "context": "有价值的挑战；强调主动面对困难而非回避。本处“embracing worthwhile challenges”表示“勇于接受有价值的挑战”。",
+            "form": "challenge 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "persevering in the face of setbacks",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 11,
+          "surface": "persevering",
+          "lemma": "persevere",
+          "id": "w6-0",
+          "detail": {
+            "ipa": "/ˌpɜːrsəˈvɪrɪŋ/",
+            "pos": "v.",
+            "common": "坚持不懈；锲而不舍",
+            "context": "坚持；persevering in the face of setbacks 表示面对挫折仍然坚持。本处“persevering”表示“坚持不懈的；持续坚持”。",
+            "form": "persevere 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 19,
+          "end": 23,
+          "surface": "face",
+          "lemma": "face",
+          "id": "w6-19",
+          "detail": {
+            "ipa": "/feɪs/",
+            "pos": "n.",
+            "common": "面对；面临；脸",
+            "context": "面对；in the face of 是固定表达，表示面对逆境或挫折。本处“in the face of setbacks”表示“面对挫折”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 27,
+          "end": 35,
+          "surface": "setbacks",
+          "lemma": "setback",
+          "id": "w6-27",
+          "detail": {
+            "ipa": "/ˈsetbæks/",
+            "pos": "n.",
+            "common": "挫折；阻碍",
+            "context": "挫折。本处“in the face of setbacks”表示“面对挫折”。",
+            "form": "setback 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "focusing on clear priorities and acting instead of delaying important work",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "focusing",
+          "lemma": "focus",
+          "id": "w7-0",
+          "detail": {
+            "ipa": "/ˈfoʊkəsɪŋ/",
+            "pos": "v.",
+            "common": "焦点；重点；关注的中心",
+            "context": "专注；focusing on clear priorities 指专注于明确的优先事项。这里用于“focusing on clear”。",
+            "form": "focus 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 12,
+          "end": 17,
+          "surface": "clear",
+          "lemma": "clear",
+          "id": "w7-12",
+          "detail": {
+            "ipa": "/klɪr/",
+            "pos": "adj.",
+            "common": "清楚的；明确的；清除",
+            "context": "清楚的。本处“clear priorities”表示“明确的优先事项”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 18,
+          "end": 28,
+          "surface": "priorities",
+          "lemma": "priority",
+          "id": "w7-18",
+          "detail": {
+            "ipa": "/praɪˈɔːrətiz/",
+            "pos": "n.",
+            "common": "优先事项；首要任务；优先权",
+            "context": "优先事项；应当首先集中精力完成的事情。本处“clear priorities”表示“明确的优先事项”。",
+            "form": "priority 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 33,
+          "end": 39,
+          "surface": "acting",
+          "lemma": "act",
+          "id": "w7-33",
+          "detail": {
+            "ipa": "/æktɪŋ/",
+            "pos": "v.",
+            "common": "行动；表现；扮演",
+            "context": "行动。这里用于“and acting instead of”。",
+            "form": "act 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 40,
+          "end": 47,
+          "surface": "instead",
+          "lemma": "instead",
+          "id": "w7-40",
+          "detail": {
+            "ipa": "/ɪnˈsted/",
+            "pos": "adv.",
+            "common": "代替；反而",
+            "context": "代替。本处“instead of delaying important work”表示“而不是拖延重要工作”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 51,
+          "end": 59,
+          "surface": "delaying",
+          "lemma": "delay",
+          "id": "w7-51",
+          "detail": {
+            "ipa": "/dɪˈleɪɪŋ/",
+            "pos": "v.",
+            "common": "拖延；推迟；延误",
+            "context": "拖延；把本来应及时完成的事情往后推。本处“instead of delaying important work”表示“而不是拖延重要工作”。",
+            "form": "delay 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 60,
+          "end": 69,
+          "surface": "important",
+          "lemma": "important",
+          "id": "w7-60",
+          "detail": {
+            "ipa": "/ɪmˈpɔːrtənt/",
+            "pos": "adj.",
+            "common": "重要的；有重大影响的",
+            "context": "重要的。本处“instead of delaying important work”表示“而不是拖延重要工作”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 70,
+          "end": 74,
+          "surface": "work",
+          "lemma": "work",
+          "id": "w7-70",
+          "detail": {
+            "ipa": "/wɜːrk/",
+            "pos": "v./n.",
+            "common": "工作；运转；作品；工作任务",
+            "context": "工作、做事；这里讨论做事习惯、学习工作效率或应完成的任务。本处“instead of delaying important work”表示“而不是拖延重要工作”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "staying true to his genuine interests",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "staying",
+          "lemma": "stay",
+          "id": "w8-0",
+          "detail": {
+            "ipa": "/steɪɪŋ/",
+            "pos": "v.",
+            "common": "停留；逗留；保持",
+            "context": "保持；stay true to 表示忠于、不背离。本处“staying true to his genuine interests”表示“忠于自己真正的兴趣”。",
+            "form": "stay 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 8,
+          "end": 12,
+          "surface": "true",
+          "lemma": "true",
+          "id": "w8-8",
+          "detail": {
+            "ipa": "/truː/",
+            "pos": "adj.",
+            "common": "真正的；真实的",
+            "context": "忠于、坚持；stay true to 表示不背离自己真正的兴趣。本处“staying true to his genuine interests”表示“忠于自己真正的兴趣”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 20,
+          "end": 27,
+          "surface": "genuine",
+          "lemma": "genuine",
+          "id": "w8-20",
+          "detail": {
+            "ipa": "/ˈdʒenjuɪn/",
+            "pos": "adj.",
+            "common": "真正的；真诚的",
+            "context": "真正的、发自内心的；指自己真正感兴趣的事。本处“staying true to his genuine interests”表示“忠于自己真正的兴趣”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 28,
+          "end": 37,
+          "surface": "interests",
+          "lemma": "interest",
+          "id": "w8-28",
+          "detail": {
+            "ipa": "/ˈɪntrəsts/",
+            "pos": "n.",
+            "common": "兴趣；利益；利息",
+            "context": "兴趣；这里指发自内心的爱好，不是利息或利益。本处“staying true to his genuine interests”表示“忠于自己真正的兴趣”。",
+            "form": "interest 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "learning beyond a single field and combining art with computing",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "learning",
+          "lemma": "learn",
+          "id": "w9-0",
+          "detail": {
+            "ipa": "/lɜːrnɪŋ/",
+            "pos": "v.",
+            "common": "学习；学会；得知",
+            "context": "学习、吸收；根据对象指学习知识或借鉴文化智慧。本处“learning beyond a single field”表示“超越单一领域进行学习”。",
+            "form": "learn 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 9,
+          "end": 15,
+          "surface": "beyond",
+          "lemma": "beyond",
+          "id": "w9-9",
+          "detail": {
+            "ipa": "/bɪˈjɑːnd/",
+            "pos": "prep.",
+            "common": "超出；在……之外；除了……以外",
+            "context": "超出。本处“learning beyond a single field”表示“超越单一领域进行学习”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 18,
+          "end": 24,
+          "surface": "single",
+          "lemma": "single",
+          "id": "w9-18",
+          "detail": {
+            "ipa": "/ˈsɪŋɡəl/",
+            "pos": "adj.",
+            "common": "单一的；单个的",
+            "context": "单一的。本处“learning beyond a single field”表示“超越单一领域进行学习”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 25,
+          "end": 30,
+          "surface": "field",
+          "lemma": "field",
+          "id": "w9-25",
+          "detail": {
+            "ipa": "/fiːld/",
+            "pos": "n.",
+            "common": "领域；专业；田野",
+            "context": "领域、专业；这里不是田地，而是知识或学习领域。本处“learning beyond a single field”表示“超越单一领域进行学习”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 35,
+          "end": 44,
+          "surface": "combining",
+          "lemma": "combine",
+          "id": "w9-35",
+          "detail": {
+            "ipa": "/kəmˈbaɪnɪŋ/",
+            "pos": "v.",
+            "common": "结合；联合",
+            "context": "结合。本处“combining art with computing”表示“把艺术与计算机技术相结合”。",
+            "form": "combine 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 45,
+          "end": 48,
+          "surface": "art",
+          "lemma": "art",
+          "id": "w9-45",
+          "detail": {
+            "ipa": "/ɑːrt/",
+            "pos": "n.",
+            "common": "艺术；美术；技巧",
+            "context": "艺术。本处“combining art with computing”表示“把艺术与计算机技术相结合”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 54,
+          "end": 63,
+          "surface": "computing",
+          "lemma": "computing",
+          "id": "w9-54",
+          "detail": {
+            "ipa": "/kəmˈpjuːtɪŋ/",
+            "pos": "n.",
+            "common": "计算机技术；计算机应用",
+            "context": "计算机技术。本处“combining art with computing”表示“把艺术与计算机技术相结合”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "Confucianism",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 12,
+          "surface": "Confucianism",
+          "lemma": "confucianism",
+          "id": "w10-0",
+          "detail": {
+            "ipa": "/kənˈfjuːʃənɪzəm/",
+            "pos": "n.",
+            "common": "儒家思想；儒学",
+            "context": "儒家思想。这里用于“Confucianism”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "Furthermore, Confucianism offers a telling illustration: by being preserved, inherited and promoted across generations, it has exerted a lasting influence on Chinese civilization, shaped social values, and continued to enrich cultural life in modern society.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 11,
+          "surface": "Furthermore",
+          "lemma": "furthermore",
+          "id": "w11-0",
+          "detail": {
+            "ipa": "/ˌfɜːrðərˈmɔːr/",
+            "pos": "adv.",
+            "common": "此外；而且",
+            "context": "此外、而且；引入一个具体事例以进一步支持论点。这里用于“Furthermore, Confucianism offers”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 13,
+          "end": 25,
+          "surface": "Confucianism",
+          "lemma": "confucianism",
+          "id": "w11-13",
+          "detail": {
+            "ipa": "/kənˈfjuːʃənɪzəm/",
+            "pos": "n.",
+            "common": "儒家思想；儒学",
+            "context": "儒家思想。这里用于“Furthermore, Confucianism offers a”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 26,
+          "end": 32,
+          "surface": "offers",
+          "lemma": "offer",
+          "id": "w11-26",
+          "detail": {
+            "ipa": "/ˈɔːfərz/",
+            "pos": "v.",
+            "common": "提供；给予；提出",
+            "context": "提供。本处“offers a telling illustration”表示“提供了一个很有说服力的例证”。",
+            "form": "offer 的第三人称单数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 35,
+          "end": 42,
+          "surface": "telling",
+          "lemma": "tell",
+          "id": "w11-35",
+          "detail": {
+            "ipa": "/ˈtelɪŋ/",
+            "pos": "adj.",
+            "common": "有说服力的；能说明问题的",
+            "context": "有说服力的；telling illustration 中不是“告诉”。本处“offers a telling illustration”表示“提供了一个很有说服力的例证”。",
+            "form": "tell 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 43,
+          "end": 55,
+          "surface": "illustration",
+          "lemma": "illustration",
+          "id": "w11-43",
+          "detail": {
+            "ipa": "/ˌɪləˈstreɪʃən/",
+            "pos": "n.",
+            "common": "例证；说明；插图",
+            "context": "例证；这里是用人物或事例说明道理，不是插图。本处“offers a telling illustration”表示“提供了一个很有说服力的例证”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 66,
+          "end": 75,
+          "surface": "preserved",
+          "lemma": "preserve",
+          "id": "w11-66",
+          "detail": {
+            "ipa": "/prɪˈzɜːvd/",
+            "pos": "v.",
+            "common": "保护；保存；传承",
+            "context": "保护、保存、传承；使传统文化不致流失。这里用于“being preserved, inherited and”。",
+            "form": "preserve 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 77,
+          "end": 86,
+          "surface": "inherited",
+          "lemma": "inherit",
+          "id": "w11-77",
+          "detail": {
+            "ipa": "/ɪnˈherɪtɪd/",
+            "pos": "v.",
+            "common": "继承；传承",
+            "context": "传承；使文化与美德得以代代延续。这里用于“preserved, inherited and promoted”。",
+            "form": "inherit 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 91,
+          "end": 99,
+          "surface": "promoted",
+          "lemma": "promote",
+          "id": "w11-91",
+          "detail": {
+            "ipa": "/prəˈməʊtɪd/",
+            "pos": "v.",
+            "common": "促进；推动；推广",
+            "context": "弘扬、推动；这里指推动传统文化传承或文化交流。这里用于“and promoted across generations”。",
+            "form": "promote 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 100,
+          "end": 106,
+          "surface": "across",
+          "lemma": "across",
+          "id": "w11-100",
+          "detail": {
+            "ipa": "/əˈkrɔːs/",
+            "pos": "prep.",
+            "common": "横跨；遍及；跨越",
+            "context": "横跨。本处“across generations”表示“代代相传”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 107,
+          "end": 118,
+          "surface": "generations",
+          "lemma": "generation",
+          "id": "w11-107",
+          "detail": {
+            "ipa": "/ˌdʒenəˈreɪʃənz/",
+            "pos": "n.",
+            "common": "一代；产生",
+            "context": "一代。本处“across generations”表示“代代相传”。",
+            "form": "generation 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 127,
+          "end": 134,
+          "surface": "exerted",
+          "lemma": "exert",
+          "id": "w11-127",
+          "detail": {
+            "ipa": "/ɪɡˈzɜːrtɪd/",
+            "pos": "v.",
+            "common": "施加；发挥；运用",
+            "context": "施加、发挥；与 influence 搭配，表示产生影响。本处“exerted a lasting influence on”表示“对……产生了持久影响”。",
+            "form": "exert 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 137,
+          "end": 144,
+          "surface": "lasting",
+          "lemma": "lasting",
+          "id": "w11-137",
+          "detail": {
+            "ipa": "/ˈlæstɪŋ/",
+            "pos": "adj.",
+            "common": "持久的；持续的",
+            "context": "持久的。本处“exerted a lasting influence on”表示“对……产生了持久影响”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 145,
+          "end": 154,
+          "surface": "influence",
+          "lemma": "influence",
+          "id": "w11-145",
+          "detail": {
+            "ipa": "/ˈɪnfluəns/",
+            "pos": "v.",
+            "common": "影响；对……起作用",
+            "context": "影响；描述行动或文化对后续发展产生的作用。本处“exerted a lasting influence on”表示“对……产生了持久影响”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 158,
+          "end": 165,
+          "surface": "Chinese",
+          "lemma": "chinese",
+          "id": "w11-158",
+          "detail": {
+            "ipa": "/ˌtʃaɪˈniːz/",
+            "pos": "adj./n.",
+            "common": "中国的；汉语的；汉语",
+            "context": "中国的。本处“chinese civilization”表示“中华文明”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 166,
+          "end": 178,
+          "surface": "civilization",
+          "lemma": "civilization",
+          "id": "w11-166",
+          "detail": {
+            "ipa": "/ˌsɪvələˈzeɪʃən/",
+            "pos": "n.",
+            "common": "文明；文明社会",
+            "context": "文明。本处“chinese civilization”表示“中华文明”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 180,
+          "end": 186,
+          "surface": "shaped",
+          "lemma": "shape",
+          "id": "w11-180",
+          "detail": {
+            "ipa": "/ʃeɪpt/",
+            "pos": "v.",
+            "common": "塑造；影响；形状",
+            "context": "塑造、影响；长期行动或文化逐渐影响行为、价值观。这里用于“civilization, shaped social values”。",
+            "form": "shape 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 187,
+          "end": 193,
+          "surface": "social",
+          "lemma": "social",
+          "id": "w11-187",
+          "detail": {
+            "ipa": "/ˈsoʊʃəl/",
+            "pos": "adj.",
+            "common": "社会的；社交的；群体的",
+            "context": "社会的。本处“social values”表示“社会价值观”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 194,
+          "end": 200,
+          "surface": "values",
+          "lemma": "value",
+          "id": "w11-194",
+          "detail": {
+            "ipa": "/ˈvæljuːz/",
+            "pos": "n.",
+            "common": "价值；重要性；数值",
+            "context": "价值观；这里指儒家思想塑造的社会价值观。本处“social values”表示“社会价值观”。",
+            "form": "value 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 206,
+          "end": 215,
+          "surface": "continued",
+          "lemma": "continue",
+          "id": "w11-206",
+          "detail": {
+            "ipa": "/kənˈtɪnjuːd/",
+            "pos": "v.",
+            "common": "继续；持续",
+            "context": "继续。这里用于“and continued to enrich”。",
+            "form": "continue 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 219,
+          "end": 225,
+          "surface": "enrich",
+          "lemma": "enrich",
+          "id": "w11-219",
+          "detail": {
+            "ipa": "/ɪnˈrɪtʃ/",
+            "pos": "v.",
+            "common": "丰富；充实；使更有价值",
+            "context": "丰富；使文化生活、多样性或认识更加充实。这里用于“to enrich cultural life”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 226,
+          "end": 234,
+          "surface": "cultural",
+          "lemma": "cultural",
+          "id": "w11-226",
+          "detail": {
+            "ipa": "/ˈkʌltʃərəl/",
+            "pos": "adj.",
+            "common": "文化的；与文化或艺术有关的",
+            "context": "文化的。本处“cultural life in modern society”表示“现代社会的文化生活”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 235,
+          "end": 239,
+          "surface": "life",
+          "lemma": "life",
+          "id": "w11-235",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生命；生活；人生",
+            "context": "生活、人生；这里不是单纯的生物生命。本处“cultural life in modern society”表示“现代社会的文化生活”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 243,
+          "end": 249,
+          "surface": "modern",
+          "lemma": "modern",
+          "id": "w11-243",
+          "detail": {
+            "ipa": "/ˈmɑːdərn/",
+            "pos": "adj.",
+            "common": "现代的；当代的",
+            "context": "现代的。本处“cultural life in modern society”表示“现代社会的文化生活”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 250,
+          "end": 257,
+          "surface": "society",
+          "lemma": "society",
+          "id": "w11-250",
+          "detail": {
+            "ipa": "/səˈsaɪəti/",
+            "pos": "n.",
+            "common": "社会；团体；协会",
+            "context": "社会。本处“cultural life in modern society”表示“现代社会的文化生活”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "Furthermore, Confucianism offers a telling illustration: by promoting cultural exchange and dialogue across borders, it has deepened mutual understanding, enriched cultural diversity, and exerted a lasting influence on wider cultural development.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 11,
+          "surface": "Furthermore",
+          "lemma": "furthermore",
+          "id": "w12-0",
+          "detail": {
+            "ipa": "/ˌfɜːrðərˈmɔːr/",
+            "pos": "adv.",
+            "common": "此外；而且",
+            "context": "此外、而且；引入一个具体事例以进一步支持论点。这里用于“Furthermore, Confucianism offers”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 13,
+          "end": 25,
+          "surface": "Confucianism",
+          "lemma": "confucianism",
+          "id": "w12-13",
+          "detail": {
+            "ipa": "/kənˈfjuːʃənɪzəm/",
+            "pos": "n.",
+            "common": "儒家思想；儒学",
+            "context": "儒家思想。这里用于“Furthermore, Confucianism offers a”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 26,
+          "end": 32,
+          "surface": "offers",
+          "lemma": "offer",
+          "id": "w12-26",
+          "detail": {
+            "ipa": "/ˈɔːfərz/",
+            "pos": "v.",
+            "common": "提供；给予；提出",
+            "context": "提供。本处“offers a telling illustration”表示“提供了一个很有说服力的例证”。",
+            "form": "offer 的第三人称单数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 35,
+          "end": 42,
+          "surface": "telling",
+          "lemma": "tell",
+          "id": "w12-35",
+          "detail": {
+            "ipa": "/ˈtelɪŋ/",
+            "pos": "adj.",
+            "common": "有说服力的；能说明问题的",
+            "context": "有说服力的；telling illustration 中不是“告诉”。本处“offers a telling illustration”表示“提供了一个很有说服力的例证”。",
+            "form": "tell 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 43,
+          "end": 55,
+          "surface": "illustration",
+          "lemma": "illustration",
+          "id": "w12-43",
+          "detail": {
+            "ipa": "/ˌɪləˈstreɪʃən/",
+            "pos": "n.",
+            "common": "例证；说明；插图",
+            "context": "例证；这里是用人物或事例说明道理，不是插图。本处“offers a telling illustration”表示“提供了一个很有说服力的例证”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 60,
+          "end": 69,
+          "surface": "promoting",
+          "lemma": "promote",
+          "id": "w12-60",
+          "detail": {
+            "ipa": "/prəˈməʊtɪŋ/",
+            "pos": "v.",
+            "common": "促进；推动；推广",
+            "context": "弘扬、推动；这里指推动传统文化传承或文化交流。本处“promoting cultural exchange”表示“促进文化交流”。",
+            "form": "promote 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 70,
+          "end": 78,
+          "surface": "cultural",
+          "lemma": "cultural",
+          "id": "w12-70",
+          "detail": {
+            "ipa": "/ˈkʌltʃərəl/",
+            "pos": "adj.",
+            "common": "文化的；与文化或艺术有关的",
+            "context": "文化的。本处“promoting cultural exchange”表示“促进文化交流”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 79,
+          "end": 87,
+          "surface": "exchange",
+          "lemma": "exchange",
+          "id": "w12-79",
+          "detail": {
+            "ipa": "/ɪksˈtʃeɪndʒ/",
+            "pos": "n.",
+            "common": "交流；交换",
+            "context": "交流。本处“promoting cultural exchange”表示“促进文化交流”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 92,
+          "end": 100,
+          "surface": "dialogue",
+          "lemma": "dialogue",
+          "id": "w12-92",
+          "detail": {
+            "ipa": "/ˈdaɪəlɔːɡ/",
+            "pos": "n.",
+            "common": "对话；交流",
+            "context": "对话。这里用于“and dialogue across borders”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 101,
+          "end": 107,
+          "surface": "across",
+          "lemma": "across",
+          "id": "w12-101",
+          "detail": {
+            "ipa": "/əˈkrɔːs/",
+            "pos": "prep.",
+            "common": "横跨；遍及；跨越",
+            "context": "横跨。本处“across borders”表示“跨越国界”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 108,
+          "end": 115,
+          "surface": "borders",
+          "lemma": "border",
+          "id": "w12-108",
+          "detail": {
+            "ipa": "/ˈbɔːrdərz/",
+            "pos": "n.",
+            "common": "边界；国界；边缘",
+            "context": "边界。本处“across borders”表示“跨越国界”。",
+            "form": "border 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 124,
+          "end": 132,
+          "surface": "deepened",
+          "lemma": "deepen",
+          "id": "w12-124",
+          "detail": {
+            "ipa": "/ˈdiːpənd/",
+            "pos": "v.",
+            "common": "加深；深化",
+            "context": "加深。本处“deepened mutual understanding”表示“加深相互理解”。",
+            "form": "deepen 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 133,
+          "end": 139,
+          "surface": "mutual",
+          "lemma": "mutual",
+          "id": "w12-133",
+          "detail": {
+            "ipa": "/ˈmjuːtʃuəl/",
+            "pos": "adj.",
+            "common": "相互的；共同的",
+            "context": "相互的。本处“deepened mutual understanding”表示“加深相互理解”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 140,
+          "end": 153,
+          "surface": "understanding",
+          "lemma": "understanding",
+          "id": "w12-140",
+          "detail": {
+            "ipa": "/ˌʌndərˈstændɪŋ/",
+            "pos": "n.",
+            "common": "理解；认识；了解",
+            "context": "理解。本处“deepened mutual understanding”表示“加深相互理解”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 155,
+          "end": 163,
+          "surface": "enriched",
+          "lemma": "enrich",
+          "id": "w12-155",
+          "detail": {
+            "ipa": "/ɪnˈrɪtʃt/",
+            "pos": "v.",
+            "common": "丰富；充实；使更有价值",
+            "context": "丰富；使文化生活、多样性或认识更加充实。这里用于“understanding, enriched cultural diversity”。",
+            "form": "enrich 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 164,
+          "end": 172,
+          "surface": "cultural",
+          "lemma": "cultural",
+          "id": "w12-164",
+          "detail": {
+            "ipa": "/ˈkʌltʃərəl/",
+            "pos": "adj.",
+            "common": "文化的；与文化或艺术有关的",
+            "context": "文化的。这里用于“enriched cultural diversity, and”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 173,
+          "end": 182,
+          "surface": "diversity",
+          "lemma": "diversity",
+          "id": "w12-173",
+          "detail": {
+            "ipa": "/daɪˈvɜːsəti/",
+            "pos": "n.",
+            "common": "多样性；多元化",
+            "context": "多样性；强调不同文化形式的丰富共存。这里用于“cultural diversity, and exerted”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 188,
+          "end": 195,
+          "surface": "exerted",
+          "lemma": "exert",
+          "id": "w12-188",
+          "detail": {
+            "ipa": "/ɪɡˈzɜːrtɪd/",
+            "pos": "v.",
+            "common": "施加；发挥；运用",
+            "context": "施加、发挥；与 influence 搭配，表示产生影响。本处“exerted a lasting influence on”表示“对……产生了持久影响”。",
+            "form": "exert 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 198,
+          "end": 205,
+          "surface": "lasting",
+          "lemma": "lasting",
+          "id": "w12-198",
+          "detail": {
+            "ipa": "/ˈlæstɪŋ/",
+            "pos": "adj.",
+            "common": "持久的；持续的",
+            "context": "持久的。本处“exerted a lasting influence on”表示“对……产生了持久影响”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 206,
+          "end": 215,
+          "surface": "influence",
+          "lemma": "influence",
+          "id": "w12-206",
+          "detail": {
+            "ipa": "/ˈɪnfluəns/",
+            "pos": "v.",
+            "common": "影响；对……起作用",
+            "context": "影响；描述行动或文化对后续发展产生的作用。本处“exerted a lasting influence on”表示“对……产生了持久影响”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 219,
+          "end": 224,
+          "surface": "wider",
+          "lemma": "wider",
+          "id": "w12-219",
+          "detail": {
+            "ipa": "/ˈwaɪdər/",
+            "pos": "adj.",
+            "common": "更宽的；更广泛的",
+            "context": "更广泛的；这里指超出个别事例的价值或发展影响。本处“wider cultural development”表示“更广泛的文化发展”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 225,
+          "end": 233,
+          "surface": "cultural",
+          "lemma": "cultural",
+          "id": "w12-225",
+          "detail": {
+            "ipa": "/ˈkʌltʃərəl/",
+            "pos": "adj.",
+            "common": "文化的；与文化或艺术有关的",
+            "context": "文化的。本处“wider cultural development”表示“更广泛的文化发展”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 234,
+          "end": 245,
+          "surface": "development",
+          "lemma": "development",
+          "id": "w12-234",
+          "detail": {
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展；根据所在话题指个人、社会、文化或国家发展。本处“wider cultural development”表示“更广泛的文化发展”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "China’s high-speed rail network",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 8,
+          "end": 18,
+          "surface": "high-speed",
+          "lemma": "high-speed",
+          "id": "w13-8",
+          "detail": {
+            "ipa": "/ˌhaɪ ˈspiːd/",
+            "pos": "adj.",
+            "common": "高速的",
+            "context": "高速的。本处“high-speed rail network”表示“高速铁路网”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 19,
+          "end": 23,
+          "surface": "rail",
+          "lemma": "rail",
+          "id": "w13-19",
+          "detail": {
+            "ipa": "/reɪl/",
+            "pos": "n.",
+            "common": "铁路；轨道；栏杆",
+            "context": "铁路。本处“high-speed rail network”表示“高速铁路网”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 24,
+          "end": 31,
+          "surface": "network",
+          "lemma": "network",
+          "id": "w13-24",
+          "detail": {
+            "ipa": "/ˈnetwɜːrk/",
+            "pos": "n.",
+            "common": "网络；网状系统",
+            "context": "网络。本处“high-speed rail network”表示“高速铁路网”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "Furthermore, China’s high-speed rail network offers a telling illustration: by providing efficient and lower-carbon transportation, it has helped reduce energy consumption and emissions, strengthened national connectivity, supported regional economic integration, and contributed to greener and more sustainable development.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 11,
+          "surface": "Furthermore",
+          "lemma": "furthermore",
+          "id": "w14-0",
+          "detail": {
+            "ipa": "/ˌfɜːrðərˈmɔːr/",
+            "pos": "adv.",
+            "common": "此外；而且",
+            "context": "此外、而且；引入一个具体事例以进一步支持论点。这里用于“Furthermore, China’s high-speed”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 21,
+          "end": 31,
+          "surface": "high-speed",
+          "lemma": "high-speed",
+          "id": "w14-21",
+          "detail": {
+            "ipa": "/ˌhaɪ ˈspiːd/",
+            "pos": "adj.",
+            "common": "高速的",
+            "context": "高速的。本处“high-speed rail network”表示“高速铁路网”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 32,
+          "end": 36,
+          "surface": "rail",
+          "lemma": "rail",
+          "id": "w14-32",
+          "detail": {
+            "ipa": "/reɪl/",
+            "pos": "n.",
+            "common": "铁路；轨道；栏杆",
+            "context": "铁路。本处“high-speed rail network”表示“高速铁路网”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 37,
+          "end": 44,
+          "surface": "network",
+          "lemma": "network",
+          "id": "w14-37",
+          "detail": {
+            "ipa": "/ˈnetwɜːrk/",
+            "pos": "n.",
+            "common": "网络；网状系统",
+            "context": "网络。本处“high-speed rail network”表示“高速铁路网”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 45,
+          "end": 51,
+          "surface": "offers",
+          "lemma": "offer",
+          "id": "w14-45",
+          "detail": {
+            "ipa": "/ˈɔːfərz/",
+            "pos": "v.",
+            "common": "提供；给予；提出",
+            "context": "提供。本处“offers a telling illustration”表示“提供了一个很有说服力的例证”。",
+            "form": "offer 的第三人称单数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 54,
+          "end": 61,
+          "surface": "telling",
+          "lemma": "tell",
+          "id": "w14-54",
+          "detail": {
+            "ipa": "/ˈtelɪŋ/",
+            "pos": "adj.",
+            "common": "有说服力的；能说明问题的",
+            "context": "有说服力的；telling illustration 中不是“告诉”。本处“offers a telling illustration”表示“提供了一个很有说服力的例证”。",
+            "form": "tell 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 62,
+          "end": 74,
+          "surface": "illustration",
+          "lemma": "illustration",
+          "id": "w14-62",
+          "detail": {
+            "ipa": "/ˌɪləˈstreɪʃən/",
+            "pos": "n.",
+            "common": "例证；说明；插图",
+            "context": "例证；这里是用人物或事例说明道理，不是插图。本处“offers a telling illustration”表示“提供了一个很有说服力的例证”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 79,
+          "end": 88,
+          "surface": "providing",
+          "lemma": "provide",
+          "id": "w14-79",
+          "detail": {
+            "ipa": "/prəˈvaɪdɪŋ/",
+            "pos": "v.",
+            "common": "提供；供应；给予",
+            "context": "提供。这里用于“by providing efficient and”。",
+            "form": "provide 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 89,
+          "end": 98,
+          "surface": "efficient",
+          "lemma": "efficient",
+          "id": "w14-89",
+          "detail": {
+            "ipa": "/ɪˈfɪʃənt/",
+            "pos": "adj.",
+            "common": "高效的；有效率的；节约资源的",
+            "context": "高效的。本处“efficient and lower-carbon transportation”表示“高效且碳排放更低的交通运输”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 103,
+          "end": 115,
+          "surface": "lower-carbon",
+          "lemma": "lower-carbon",
+          "id": "w14-103",
+          "detail": {
+            "ipa": "/ˌloʊər ˈkɑːrbən/",
+            "pos": "adj.",
+            "common": "碳排放更低的",
+            "context": "碳排放更低的。本处“efficient and lower-carbon transportation”表示“高效且碳排放更低的交通运输”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 116,
+          "end": 130,
+          "surface": "transportation",
+          "lemma": "transportation",
+          "id": "w14-116",
+          "detail": {
+            "ipa": "/ˌtrænspərˈteɪʃən/",
+            "pos": "n.",
+            "common": "运输；交通；交通工具",
+            "context": "运输。本处“efficient and lower-carbon transportation”表示“高效且碳排放更低的交通运输”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 139,
+          "end": 145,
+          "surface": "helped",
+          "lemma": "help",
+          "id": "w14-139",
+          "detail": {
+            "ipa": "/helpt/",
+            "pos": "v.",
+            "common": "帮助；有助于；援助",
+            "context": "帮助。这里用于“has helped reduce energy”。",
+            "form": "help 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 146,
+          "end": 152,
+          "surface": "reduce",
+          "lemma": "reduce",
+          "id": "w14-146",
+          "detail": {
+            "ipa": "/rɪˈduːs/",
+            "pos": "v.",
+            "common": "减少；降低；减轻",
+            "context": "减少。这里用于“helped reduce energy consumption”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 153,
+          "end": 159,
+          "surface": "energy",
+          "lemma": "energy",
+          "id": "w14-153",
+          "detail": {
+            "ipa": "/ˈenərdʒi/",
+            "pos": "n.",
+            "common": "能源；能量；精力",
+            "context": "能源。本处“energy consumption and emissions”表示“能源消耗与排放”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 160,
+          "end": 171,
+          "surface": "consumption",
+          "lemma": "consumption",
+          "id": "w14-160",
+          "detail": {
+            "ipa": "/kənˈsʌmpʃən/",
+            "pos": "n.",
+            "common": "消费；消费量；消耗",
+            "context": "消耗、消费；根据对象指能源资源消耗或生活消费。本处“energy consumption and emissions”表示“能源消耗与排放”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 176,
+          "end": 185,
+          "surface": "emissions",
+          "lemma": "emission",
+          "id": "w14-176",
+          "detail": {
+            "ipa": "/ɪˈmɪʃənz/",
+            "pos": "n.",
+            "common": "排放；排放物",
+            "context": "排放；这里指碳或其他相关排放。本处“energy consumption and emissions”表示“能源消耗与排放”。",
+            "form": "emission 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 187,
+          "end": 199,
+          "surface": "strengthened",
+          "lemma": "strengthen",
+          "id": "w14-187",
+          "detail": {
+            "ipa": "/ˈstreŋθənd/",
+            "pos": "v.",
+            "common": "加强；增强",
+            "context": "加强。这里用于“emissions, strengthened national connectivity”。",
+            "form": "strengthen 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 200,
+          "end": 208,
+          "surface": "national",
+          "lemma": "national",
+          "id": "w14-200",
+          "detail": {
+            "ipa": "/ˈnæʃənəl/",
+            "pos": "adj.",
+            "common": "国家的；民族的；全国的",
+            "context": "国家的。本处“national connectivity”表示“全国互联互通”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 209,
+          "end": 221,
+          "surface": "connectivity",
+          "lemma": "connectivity",
+          "id": "w14-209",
+          "detail": {
+            "ipa": "/ˌkɑːnekˈtɪvəti/",
+            "pos": "n.",
+            "common": "连通性；互联互通",
+            "context": "互联互通；这里指高铁促进地区之间联通的能力。本处“national connectivity”表示“全国互联互通”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 223,
+          "end": 232,
+          "surface": "supported",
+          "lemma": "support",
+          "id": "w14-223",
+          "detail": {
+            "ipa": "/səˈpɔːrtɪd/",
+            "pos": "v.",
+            "common": "支持；支撑；援助",
+            "context": "支持。这里用于“connectivity, supported regional economic”。",
+            "form": "support 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 233,
+          "end": 241,
+          "surface": "regional",
+          "lemma": "regional",
+          "id": "w14-233",
+          "detail": {
+            "ipa": "/ˈriːdʒənəl/",
+            "pos": "adj.",
+            "common": "地区的；区域的",
+            "context": "地区的。本处“regional economic integration”表示“区域经济一体化”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 242,
+          "end": 250,
+          "surface": "economic",
+          "lemma": "economic",
+          "id": "w14-242",
+          "detail": {
+            "ipa": "/ˌiːkəˈnɑːmɪk/",
+            "pos": "adj.",
+            "common": "经济的；经济上的；有利可图的",
+            "context": "经济的。本处“regional economic integration”表示“区域经济一体化”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 251,
+          "end": 262,
+          "surface": "integration",
+          "lemma": "integration",
+          "id": "w14-251",
+          "detail": {
+            "ipa": "/ˌɪntɪˈɡreɪʃən/",
+            "pos": "n.",
+            "common": "融合；整合；一体化",
+            "context": "融合、整合；这里包括文化融合或区域经济一体化。本处“regional economic integration”表示“区域经济一体化”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 268,
+          "end": 279,
+          "surface": "contributed",
+          "lemma": "contribute",
+          "id": "w14-268",
+          "detail": {
+            "ipa": "/kənˈtrɪbjuːtɪd/",
+            "pos": "v.",
+            "common": "贡献；有助于；促成",
+            "context": "促进、有助于；contribute to 引出预期目标或积极结果。这里用于“and contributed to greener”。",
+            "form": "contribute 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 283,
+          "end": 290,
+          "surface": "greener",
+          "lemma": "green",
+          "id": "w14-283",
+          "detail": {
+            "ipa": "/ˈɡriːnər/",
+            "pos": "adj.",
+            "common": "更绿色的；绿色的；环保的；不成熟的",
+            "context": "绿色的。本处“greener and more sustainable development”表示“更绿色、更可持续的发展”。",
+            "form": "green 的比较级"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 300,
+          "end": 311,
+          "surface": "sustainable",
+          "lemma": "sustainable",
+          "id": "w14-300",
+          "detail": {
+            "ipa": "/səˈsteɪnəbəl/",
+            "pos": "adj.",
+            "common": "可持续的",
+            "context": "可持续的。本处“greener and more sustainable development”表示“更绿色、更可持续的发展”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 312,
+          "end": 323,
+          "surface": "development",
+          "lemma": "development",
+          "id": "w14-312",
+          "detail": {
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展；根据所在话题指个人、社会、文化或国家发展。本处“greener and more sustainable development”表示“更绿色、更可持续的发展”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "Zi Lu",
+      "kind": "phrase",
+      "items": []
+    },
+    {
+      "index": 16,
+      "text": "Furthermore, Zi Lu offers a telling illustration: by traveling a long distance to obtain rice for his parents, he demonstrated deep filial responsibility, provided practical support for his family, and became a lasting symbol of caring for and honoring one’s parents.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 11,
+          "surface": "Furthermore",
+          "lemma": "furthermore",
+          "id": "w16-0",
+          "detail": {
+            "ipa": "/ˌfɜːrðərˈmɔːr/",
+            "pos": "adv.",
+            "common": "此外；而且",
+            "context": "此外、而且；引入一个具体事例以进一步支持论点。这里用于“Furthermore, Zi Lu”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 19,
+          "end": 25,
+          "surface": "offers",
+          "lemma": "offer",
+          "id": "w16-19",
+          "detail": {
+            "ipa": "/ˈɔːfərz/",
+            "pos": "v.",
+            "common": "提供；给予；提出",
+            "context": "提供。本处“offers a telling illustration”表示“提供了一个很有说服力的例证”。",
+            "form": "offer 的第三人称单数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 28,
+          "end": 35,
+          "surface": "telling",
+          "lemma": "tell",
+          "id": "w16-28",
+          "detail": {
+            "ipa": "/ˈtelɪŋ/",
+            "pos": "adj.",
+            "common": "有说服力的；能说明问题的",
+            "context": "有说服力的；telling illustration 中不是“告诉”。本处“offers a telling illustration”表示“提供了一个很有说服力的例证”。",
+            "form": "tell 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 36,
+          "end": 48,
+          "surface": "illustration",
+          "lemma": "illustration",
+          "id": "w16-36",
+          "detail": {
+            "ipa": "/ˌɪləˈstreɪʃən/",
+            "pos": "n.",
+            "common": "例证；说明；插图",
+            "context": "例证；这里是用人物或事例说明道理，不是插图。本处“offers a telling illustration”表示“提供了一个很有说服力的例证”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 53,
+          "end": 62,
+          "surface": "traveling",
+          "lemma": "travel",
+          "id": "w16-53",
+          "detail": {
+            "ipa": "/ˈtrævəlɪŋ/",
+            "pos": "v.",
+            "common": "旅行；出行",
+            "context": "旅行。本处“traveling a long distance”表示“长途跋涉”。",
+            "form": "travel 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 65,
+          "end": 69,
+          "surface": "long",
+          "lemma": "long",
+          "id": "w16-65",
+          "detail": {
+            "ipa": "/lɔːŋ/",
+            "pos": "adj.",
+            "common": "长的；长久地",
+            "context": "长的。本处“traveling a long distance”表示“长途跋涉”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 70,
+          "end": 78,
+          "surface": "distance",
+          "lemma": "distance",
+          "id": "w16-70",
+          "detail": {
+            "ipa": "/ˈdɪstəns/",
+            "pos": "n.",
+            "common": "距离；间距；远方",
+            "context": "距离。本处“traveling a long distance”表示“长途跋涉”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 82,
+          "end": 88,
+          "surface": "obtain",
+          "lemma": "obtain",
+          "id": "w16-82",
+          "detail": {
+            "ipa": "/əbˈteɪn/",
+            "pos": "v.",
+            "common": "获得；得到",
+            "context": "获得。本处“obtain rice for his parents”表示“为父母取得粮米”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 89,
+          "end": 93,
+          "surface": "rice",
+          "lemma": "rice",
+          "id": "w16-89",
+          "detail": {
+            "ipa": "/raɪs/",
+            "pos": "n.",
+            "common": "大米；米饭",
+            "context": "大米。本处“obtain rice for his parents”表示“为父母取得粮米”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 102,
+          "end": 109,
+          "surface": "parents",
+          "lemma": "parent",
+          "id": "w16-102",
+          "detail": {
+            "ipa": "/ˈperənts/",
+            "pos": "n.",
+            "common": "父亲或母亲；家长",
+            "context": "父母；这里指需要子女关爱、尊重或赡养的父亲和母亲。本处“obtain rice for his parents”表示“为父母取得粮米”。",
+            "form": "parent 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 114,
+          "end": 126,
+          "surface": "demonstrated",
+          "lemma": "demonstrate",
+          "id": "w16-114",
+          "detail": {
+            "ipa": "/ˈdemənstreɪtɪd/",
+            "pos": "v.",
+            "common": "展示；演示；证明",
+            "context": "体现、展示；用具体行动表现一种品质或价值。这里用于“he demonstrated deep filial”。",
+            "form": "demonstrate 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 127,
+          "end": 131,
+          "surface": "deep",
+          "lemma": "deep",
+          "id": "w16-127",
+          "detail": {
+            "ipa": "/diːp/",
+            "pos": "adj.",
+            "common": "深的；深层的；深刻的",
+            "context": "深厚的；形容对子女责任的深刻认同。这里用于“demonstrated deep filial responsibility”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 132,
+          "end": 138,
+          "surface": "filial",
+          "lemma": "filial",
+          "id": "w16-132",
+          "detail": {
+            "ipa": "/ˈfɪliəl/",
+            "pos": "adj.",
+            "common": "子女的；孝顺的",
+            "context": "孝亲的；形容作为子女应承担的责任。本处“filial responsibility”表示“孝亲责任”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 139,
+          "end": 153,
+          "surface": "responsibility",
+          "lemma": "responsibility",
+          "id": "w16-139",
+          "detail": {
+            "ipa": "/rɪˌspɑːnsəˈbɪləti/",
+            "pos": "n.",
+            "common": "责任；职责；负责",
+            "context": "责任；指对父母、家庭或社会应承担的责任。本处“filial responsibility”表示“孝亲责任”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 155,
+          "end": 163,
+          "surface": "provided",
+          "lemma": "provide",
+          "id": "w16-155",
+          "detail": {
+            "ipa": "/prəˈvaɪdɪd/",
+            "pos": "v.",
+            "common": "提供；供应；给予",
+            "context": "提供。这里用于“responsibility, provided practical support”。",
+            "form": "provide 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 164,
+          "end": 173,
+          "surface": "practical",
+          "lemma": "practical",
+          "id": "w16-164",
+          "detail": {
+            "ipa": "/ˈpræktɪkəl/",
+            "pos": "adj.",
+            "common": "实际的；实践的；实用的",
+            "context": "切实的、实际的；强调落实到行动而非空谈。本处“practical support for his family”表示“给予家庭实际支持”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 174,
+          "end": 181,
+          "surface": "support",
+          "lemma": "support",
+          "id": "w16-174",
+          "detail": {
+            "ipa": "/səˈpɔːrt/",
+            "pos": "n.",
+            "common": "支持；支撑；援助",
+            "context": "支持。本处“practical support for his family”表示“给予家庭实际支持”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 190,
+          "end": 196,
+          "surface": "family",
+          "lemma": "family",
+          "id": "w16-190",
+          "detail": {
+            "ipa": "/ˈfæməli/",
+            "pos": "n.",
+            "common": "家庭；家人；家族",
+            "context": "家庭。本处“practical support for his family”表示“给予家庭实际支持”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 202,
+          "end": 208,
+          "surface": "became",
+          "lemma": "become",
+          "id": "w16-202",
+          "detail": {
+            "ipa": "/bɪˈkeɪm/",
+            "pos": "v.",
+            "common": "变得；成为",
+            "context": "变得。这里用于“and became a lasting”。",
+            "form": "become 的过去式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 211,
+          "end": 218,
+          "surface": "lasting",
+          "lemma": "lasting",
+          "id": "w16-211",
+          "detail": {
+            "ipa": "/ˈlæstɪŋ/",
+            "pos": "adj.",
+            "common": "持久的；持续的",
+            "context": "持久的。本处“a lasting symbol”表示“持久的象征”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 219,
+          "end": 225,
+          "surface": "symbol",
+          "lemma": "symbol",
+          "id": "w16-219",
+          "detail": {
+            "ipa": "/ˈsɪmbəl/",
+            "pos": "n.",
+            "common": "象征；符号",
+            "context": "象征。本处“a lasting symbol”表示“持久的象征”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 229,
+          "end": 235,
+          "surface": "caring",
+          "lemma": "care",
+          "id": "w16-229",
+          "detail": {
+            "ipa": "/ˈkerɪŋ/",
+            "pos": "v.",
+            "common": "照顾；护理；小心；关心",
+            "context": "关爱、照顾；这里指对父母或家庭成员的关心。这里用于“of caring for and”。",
+            "form": "care 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 244,
+          "end": 252,
+          "surface": "honoring",
+          "lemma": "honor",
+          "id": "w16-244",
+          "detail": {
+            "ipa": "/ˈɑːnərɪŋ/",
+            "pos": "v.",
+            "common": "尊敬；孝敬；荣誉",
+            "context": "尊敬。本处“honoring one's parents”表示“孝敬父母”。",
+            "form": "honor 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 259,
+          "end": 266,
+          "surface": "parents",
+          "lemma": "parent",
+          "id": "w16-259",
+          "detail": {
+            "ipa": "/ˈperənts/",
+            "pos": "n.",
+            "common": "父亲或母亲；家长",
+            "context": "父母；这里指需要子女关爱、尊重或赡养的父亲和母亲。本处“honoring one's parents”表示“孝敬父母”。",
+            "form": "parent 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": "China’s high-speed rail development",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 8,
+          "end": 18,
+          "surface": "high-speed",
+          "lemma": "high-speed",
+          "id": "w17-8",
+          "detail": {
+            "ipa": "/ˌhaɪ ˈspiːd/",
+            "pos": "adj.",
+            "common": "高速的",
+            "context": "高速的。这里用于“China’s high-speed rail development”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 19,
+          "end": 23,
+          "surface": "rail",
+          "lemma": "rail",
+          "id": "w17-19",
+          "detail": {
+            "ipa": "/reɪl/",
+            "pos": "n.",
+            "common": "铁路；轨道；栏杆",
+            "context": "铁路。这里用于“high-speed rail development”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 24,
+          "end": 35,
+          "surface": "development",
+          "lemma": "development",
+          "id": "w17-24",
+          "detail": {
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展；根据所在话题指个人、社会、文化或国家发展。这里用于“rail development”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": "Furthermore, China’s high-speed rail development offers a telling illustration: by relying on sustained technological innovation and large-scale infrastructure construction, it has strengthened national connectivity, supported regional economic integration, improved the efficiency of mobility, and demonstrated the wider value of long-term national development.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 11,
+          "surface": "Furthermore",
+          "lemma": "furthermore",
+          "id": "w18-0",
+          "detail": {
+            "ipa": "/ˌfɜːrðərˈmɔːr/",
+            "pos": "adv.",
+            "common": "此外；而且",
+            "context": "此外、而且；引入一个具体事例以进一步支持论点。这里用于“Furthermore, China’s high-speed”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 21,
+          "end": 31,
+          "surface": "high-speed",
+          "lemma": "high-speed",
+          "id": "w18-21",
+          "detail": {
+            "ipa": "/ˌhaɪ ˈspiːd/",
+            "pos": "adj.",
+            "common": "高速的",
+            "context": "高速的。这里用于“China’s high-speed rail development”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 32,
+          "end": 36,
+          "surface": "rail",
+          "lemma": "rail",
+          "id": "w18-32",
+          "detail": {
+            "ipa": "/reɪl/",
+            "pos": "n.",
+            "common": "铁路；轨道；栏杆",
+            "context": "铁路。这里用于“high-speed rail development offers”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 37,
+          "end": 48,
+          "surface": "development",
+          "lemma": "development",
+          "id": "w18-37",
+          "detail": {
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展；根据所在话题指个人、社会、文化或国家发展。这里用于“rail development offers a”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 49,
+          "end": 55,
+          "surface": "offers",
+          "lemma": "offer",
+          "id": "w18-49",
+          "detail": {
+            "ipa": "/ˈɔːfərz/",
+            "pos": "v.",
+            "common": "提供；给予；提出",
+            "context": "提供。本处“offers a telling illustration”表示“提供了一个很有说服力的例证”。",
+            "form": "offer 的第三人称单数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 58,
+          "end": 65,
+          "surface": "telling",
+          "lemma": "tell",
+          "id": "w18-58",
+          "detail": {
+            "ipa": "/ˈtelɪŋ/",
+            "pos": "adj.",
+            "common": "有说服力的；能说明问题的",
+            "context": "有说服力的；telling illustration 中不是“告诉”。本处“offers a telling illustration”表示“提供了一个很有说服力的例证”。",
+            "form": "tell 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 66,
+          "end": 78,
+          "surface": "illustration",
+          "lemma": "illustration",
+          "id": "w18-66",
+          "detail": {
+            "ipa": "/ˌɪləˈstreɪʃən/",
+            "pos": "n.",
+            "common": "例证；说明；插图",
+            "context": "例证；这里是用人物或事例说明道理，不是插图。本处“offers a telling illustration”表示“提供了一个很有说服力的例证”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 83,
+          "end": 90,
+          "surface": "relying",
+          "lemma": "rely",
+          "id": "w18-83",
+          "detail": {
+            "ipa": "/rɪˈlaɪɪŋ/",
+            "pos": "v.",
+            "common": "依靠；依赖；信赖",
+            "context": "依靠。本处“relying on”表示“依靠”。",
+            "form": "rely 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 94,
+          "end": 103,
+          "surface": "sustained",
+          "lemma": "sustain",
+          "id": "w18-94",
+          "detail": {
+            "ipa": "/səˈsteɪnd/",
+            "pos": "adj.",
+            "common": "持续的；持久的",
+            "context": "持续保持；强调努力、关爱或投入不是暂时的。本处“sustained technological innovation”表示“持续的科技创新”。",
+            "form": "sustain 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 104,
+          "end": 117,
+          "surface": "technological",
+          "lemma": "technological",
+          "id": "w18-104",
+          "detail": {
+            "ipa": "/ˌteknəˈlɒdʒɪkəl/",
+            "pos": "adj.",
+            "common": "科技的；技术的",
+            "context": "科技的。本处“sustained technological innovation”表示“持续的科技创新”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 118,
+          "end": 128,
+          "surface": "innovation",
+          "lemma": "innovation",
+          "id": "w18-118",
+          "detail": {
+            "ipa": "/ˌɪnəˈveɪʃən/",
+            "pos": "n.",
+            "common": "创新；革新",
+            "context": "创新。本处“sustained technological innovation”表示“持续的科技创新”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 133,
+          "end": 144,
+          "surface": "large-scale",
+          "lemma": "large-scale",
+          "id": "w18-133",
+          "detail": {
+            "ipa": "/ˌlɑːrdʒ ˈskeɪl/",
+            "pos": "adj.",
+            "common": "大规模的",
+            "context": "大规模的。本处“large-scale infrastructure construction”表示“大规模基础设施建设”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 145,
+          "end": 159,
+          "surface": "infrastructure",
+          "lemma": "infrastructure",
+          "id": "w18-145",
+          "detail": {
+            "ipa": "/ˈɪnfrəstrʌktʃər/",
+            "pos": "n.",
+            "common": "基础设施；基础建设",
+            "context": "基础设施。本处“large-scale infrastructure construction”表示“大规模基础设施建设”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 160,
+          "end": 172,
+          "surface": "construction",
+          "lemma": "construction",
+          "id": "w18-160",
+          "detail": {
+            "ipa": "/kənˈstrʌkʃən/",
+            "pos": "n.",
+            "common": "建设；建造；结构",
+            "context": "建设。本处“large-scale infrastructure construction”表示“大规模基础设施建设”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 181,
+          "end": 193,
+          "surface": "strengthened",
+          "lemma": "strengthen",
+          "id": "w18-181",
+          "detail": {
+            "ipa": "/ˈstreŋθənd/",
+            "pos": "v.",
+            "common": "加强；增强",
+            "context": "加强。这里用于“has strengthened national connectivity”。",
+            "form": "strengthen 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 194,
+          "end": 202,
+          "surface": "national",
+          "lemma": "national",
+          "id": "w18-194",
+          "detail": {
+            "ipa": "/ˈnæʃənəl/",
+            "pos": "adj.",
+            "common": "国家的；民族的；全国的",
+            "context": "国家的。本处“national connectivity”表示“全国互联互通”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 203,
+          "end": 215,
+          "surface": "connectivity",
+          "lemma": "connectivity",
+          "id": "w18-203",
+          "detail": {
+            "ipa": "/ˌkɑːnekˈtɪvəti/",
+            "pos": "n.",
+            "common": "连通性；互联互通",
+            "context": "互联互通；这里指高铁促进地区之间联通的能力。本处“national connectivity”表示“全国互联互通”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 217,
+          "end": 226,
+          "surface": "supported",
+          "lemma": "support",
+          "id": "w18-217",
+          "detail": {
+            "ipa": "/səˈpɔːrtɪd/",
+            "pos": "v.",
+            "common": "支持；支撑；援助",
+            "context": "支持。这里用于“connectivity, supported regional economic”。",
+            "form": "support 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 227,
+          "end": 235,
+          "surface": "regional",
+          "lemma": "regional",
+          "id": "w18-227",
+          "detail": {
+            "ipa": "/ˈriːdʒənəl/",
+            "pos": "adj.",
+            "common": "地区的；区域的",
+            "context": "地区的。本处“regional economic integration”表示“区域经济一体化”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 236,
+          "end": 244,
+          "surface": "economic",
+          "lemma": "economic",
+          "id": "w18-236",
+          "detail": {
+            "ipa": "/ˌiːkəˈnɑːmɪk/",
+            "pos": "adj.",
+            "common": "经济的；经济上的；有利可图的",
+            "context": "经济的。本处“regional economic integration”表示“区域经济一体化”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 245,
+          "end": 256,
+          "surface": "integration",
+          "lemma": "integration",
+          "id": "w18-245",
+          "detail": {
+            "ipa": "/ˌɪntɪˈɡreɪʃən/",
+            "pos": "n.",
+            "common": "融合；整合；一体化",
+            "context": "融合、整合；这里包括文化融合或区域经济一体化。本处“regional economic integration”表示“区域经济一体化”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 258,
+          "end": 266,
+          "surface": "improved",
+          "lemma": "improve",
+          "id": "w18-258",
+          "detail": {
+            "ipa": "/ɪmˈpruːvd/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "context": "改善。这里用于“integration, improved the efficiency”。",
+            "form": "improve 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 271,
+          "end": 281,
+          "surface": "efficiency",
+          "lemma": "efficiency",
+          "id": "w18-271",
+          "detail": {
+            "ipa": "/ɪˈfɪʃənsi/",
+            "pos": "n.",
+            "common": "效率；效能",
+            "context": "效率。本处“the efficiency of mobility”表示“出行效率”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 285,
+          "end": 293,
+          "surface": "mobility",
+          "lemma": "mobility",
+          "id": "w18-285",
+          "detail": {
+            "ipa": "/moʊˈbɪləti/",
+            "pos": "n.",
+            "common": "流动性；出行能力",
+            "context": "出行、流动；这里讨论交通系统带来的出行效率。本处“the efficiency of mobility”表示“出行效率”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 299,
+          "end": 311,
+          "surface": "demonstrated",
+          "lemma": "demonstrate",
+          "id": "w18-299",
+          "detail": {
+            "ipa": "/ˈdemənstreɪtɪd/",
+            "pos": "v.",
+            "common": "展示；演示；证明",
+            "context": "体现、展示；用具体行动表现一种品质或价值。这里用于“and demonstrated the wider”。",
+            "form": "demonstrate 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 316,
+          "end": 321,
+          "surface": "wider",
+          "lemma": "wider",
+          "id": "w18-316",
+          "detail": {
+            "ipa": "/ˈwaɪdər/",
+            "pos": "adj.",
+            "common": "更宽的；更广泛的",
+            "context": "更广泛的；这里指超出个别事例的价值或发展影响。这里用于“the wider value of”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 322,
+          "end": 327,
+          "surface": "value",
+          "lemma": "value",
+          "id": "w18-322",
+          "detail": {
+            "ipa": "/ˈvæljuː/",
+            "pos": "n.",
+            "common": "价值；重要性；数值",
+            "context": "价值、作用；指主题为什么值得重视。这里用于“wider value of long-term”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 331,
+          "end": 340,
+          "surface": "long-term",
+          "lemma": "long-term",
+          "id": "w18-331",
+          "detail": {
+            "ipa": "/ˌlɔːŋˈtɜːrm/",
+            "pos": "adj.",
+            "common": "长期的；长远的",
+            "context": "长期的；强调持续发展或长远影响。这里用于“of long-term national development”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 341,
+          "end": 349,
+          "surface": "national",
+          "lemma": "national",
+          "id": "w18-341",
+          "detail": {
+            "ipa": "/ˈnæʃənəl/",
+            "pos": "adj.",
+            "common": "国家的；民族的；全国的",
+            "context": "国家的。这里用于“long-term national development”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 350,
+          "end": 361,
+          "surface": "development",
+          "lemma": "development",
+          "id": "w18-350",
+          "detail": {
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展；根据所在话题指个人、社会、文化或国家发展。这里用于“national development”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "text": "Song Lian",
+      "kind": "phrase",
+      "items": []
+    },
+    {
+      "index": 20,
+      "text": "Furthermore, Song Lian offers a telling illustration: by returning borrowed books on time even in harsh winter weather, he demonstrated honesty and responsibility, earned lasting respect, and showed how consistent personal conduct can strengthen social trust.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 11,
+          "surface": "Furthermore",
+          "lemma": "furthermore",
+          "id": "w20-0",
+          "detail": {
+            "ipa": "/ˌfɜːrðərˈmɔːr/",
+            "pos": "adv.",
+            "common": "此外；而且",
+            "context": "此外、而且；引入一个具体事例以进一步支持论点。这里用于“Furthermore, Song Lian”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 23,
+          "end": 29,
+          "surface": "offers",
+          "lemma": "offer",
+          "id": "w20-23",
+          "detail": {
+            "ipa": "/ˈɔːfərz/",
+            "pos": "v.",
+            "common": "提供；给予；提出",
+            "context": "提供。本处“offers a telling illustration”表示“提供了一个很有说服力的例证”。",
+            "form": "offer 的第三人称单数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 32,
+          "end": 39,
+          "surface": "telling",
+          "lemma": "tell",
+          "id": "w20-32",
+          "detail": {
+            "ipa": "/ˈtelɪŋ/",
+            "pos": "adj.",
+            "common": "有说服力的；能说明问题的",
+            "context": "有说服力的；telling illustration 中不是“告诉”。本处“offers a telling illustration”表示“提供了一个很有说服力的例证”。",
+            "form": "tell 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 40,
+          "end": 52,
+          "surface": "illustration",
+          "lemma": "illustration",
+          "id": "w20-40",
+          "detail": {
+            "ipa": "/ˌɪləˈstreɪʃən/",
+            "pos": "n.",
+            "common": "例证；说明；插图",
+            "context": "例证；这里是用人物或事例说明道理，不是插图。本处“offers a telling illustration”表示“提供了一个很有说服力的例证”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 57,
+          "end": 66,
+          "surface": "returning",
+          "lemma": "return",
+          "id": "w20-57",
+          "detail": {
+            "ipa": "/rɪˈtɜːrnɪŋ/",
+            "pos": "v.",
+            "common": "归还；返回；回报",
+            "context": "归还。本处“returning borrowed books”表示“归还借来的书”。",
+            "form": "return 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 67,
+          "end": 75,
+          "surface": "borrowed",
+          "lemma": "borrow",
+          "id": "w20-67",
+          "detail": {
+            "ipa": "/ˈbɑːroʊd/",
+            "pos": "v.",
+            "common": "借入；借用",
+            "context": "借入。本处“returning borrowed books”表示“归还借来的书”。",
+            "form": "borrow 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 76,
+          "end": 81,
+          "surface": "books",
+          "lemma": "book",
+          "id": "w20-76",
+          "detail": {
+            "ipa": "/bʊks/",
+            "pos": "n.",
+            "common": "书；书籍；本子",
+            "context": "书。本处“returning borrowed books”表示“归还借来的书”。",
+            "form": "book 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 85,
+          "end": 89,
+          "surface": "time",
+          "lemma": "time",
+          "id": "w20-85",
+          "detail": {
+            "ipa": "/taɪm/",
+            "pos": "n.",
+            "common": "时间；时候；次数",
+            "context": "时间。本处“on time”表示“按时”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 98,
+          "end": 103,
+          "surface": "harsh",
+          "lemma": "harsh",
+          "id": "w20-98",
+          "detail": {
+            "ipa": "/hɑːrʃ/",
+            "pos": "adj.",
+            "common": "严酷的；恶劣的；严厉的",
+            "context": "严酷的。本处“harsh winter weather”表示“严酷的冬季天气”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 104,
+          "end": 110,
+          "surface": "winter",
+          "lemma": "winter",
+          "id": "w20-104",
+          "detail": {
+            "ipa": "/ˈwɪntər/",
+            "pos": "n.",
+            "common": "冬天；冬季",
+            "context": "冬天。本处“harsh winter weather”表示“严酷的冬季天气”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 111,
+          "end": 118,
+          "surface": "weather",
+          "lemma": "weather",
+          "id": "w20-111",
+          "detail": {
+            "ipa": "/ˈweðər/",
+            "pos": "n.",
+            "common": "天气",
+            "context": "天气。本处“harsh winter weather”表示“严酷的冬季天气”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 123,
+          "end": 135,
+          "surface": "demonstrated",
+          "lemma": "demonstrate",
+          "id": "w20-123",
+          "detail": {
+            "ipa": "/ˈdemənstreɪtɪd/",
+            "pos": "v.",
+            "common": "展示；演示；证明",
+            "context": "体现、展示；用具体行动表现一种品质或价值。这里用于“he demonstrated honesty and”。",
+            "form": "demonstrate 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 136,
+          "end": 143,
+          "surface": "honesty",
+          "lemma": "honesty",
+          "id": "w20-136",
+          "detail": {
+            "ipa": "/ˈɒnəsti/",
+            "pos": "n.",
+            "common": "诚实；诚信",
+            "context": "诚实。本处“honesty and responsibility”表示“诚信与责任”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 148,
+          "end": 162,
+          "surface": "responsibility",
+          "lemma": "responsibility",
+          "id": "w20-148",
+          "detail": {
+            "ipa": "/rɪˌspɑːnsəˈbɪləti/",
+            "pos": "n.",
+            "common": "责任；职责；负责",
+            "context": "责任；指对父母、家庭或社会应承担的责任。本处“honesty and responsibility”表示“诚信与责任”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 164,
+          "end": 170,
+          "surface": "earned",
+          "lemma": "earn",
+          "id": "w20-164",
+          "detail": {
+            "ipa": "/ɜːrnd/",
+            "pos": "v.",
+            "common": "赢得；获得；赚得",
+            "context": "赢得。本处“earned lasting respect”表示“赢得持久尊重”。",
+            "form": "earn 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 171,
+          "end": 178,
+          "surface": "lasting",
+          "lemma": "lasting",
+          "id": "w20-171",
+          "detail": {
+            "ipa": "/ˈlæstɪŋ/",
+            "pos": "adj.",
+            "common": "持久的；持续的",
+            "context": "持久的。本处“earned lasting respect”表示“赢得持久尊重”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 179,
+          "end": 186,
+          "surface": "respect",
+          "lemma": "respect",
+          "id": "w20-179",
+          "detail": {
+            "ipa": "/rɪˈspekt/",
+            "pos": "n.",
+            "common": "尊重；尊敬",
+            "context": "尊重；根据对象指尊重父母、选择、规则或文化多样性。本处“earned lasting respect”表示“赢得持久尊重”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 192,
+          "end": 198,
+          "surface": "showed",
+          "lemma": "show",
+          "id": "w20-192",
+          "detail": {
+            "ipa": "/ʃoʊd/",
+            "pos": "v.",
+            "common": "展示；表现；演出",
+            "context": "展示。这里用于“and showed how consistent”。",
+            "form": "show 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 203,
+          "end": 213,
+          "surface": "consistent",
+          "lemma": "consistent",
+          "id": "w20-203",
+          "detail": {
+            "ipa": "/kənˈsɪstənt/",
+            "pos": "adj.",
+            "common": "一致的；持续的；一贯的",
+            "context": "持续一致的；强调行为稳定、前后一致。本处“consistent personal conduct”表示“一贯的个人行为”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 214,
+          "end": 222,
+          "surface": "personal",
+          "lemma": "personal",
+          "id": "w20-214",
+          "detail": {
+            "ipa": "/ˈpɜːrsənəl/",
+            "pos": "adj.",
+            "common": "个人的；私人的；亲自的",
+            "context": "个人的。本处“consistent personal conduct”表示“一贯的个人行为”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 223,
+          "end": 230,
+          "surface": "conduct",
+          "lemma": "conduct",
+          "id": "w20-223",
+          "detail": {
+            "ipa": "/ˈkɑːndʌkt/",
+            "pos": "n.",
+            "common": "行为；举止",
+            "context": "行为、举止；用于讨论文明的公共行为或一贯的个人行为。本处“consistent personal conduct”表示“一贯的个人行为”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 235,
+          "end": 245,
+          "surface": "strengthen",
+          "lemma": "strengthen",
+          "id": "w20-235",
+          "detail": {
+            "ipa": "/ˈstreŋθən/",
+            "pos": "v.",
+            "common": "加强；增强",
+            "context": "加强。这里用于“can strengthen social trust”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 246,
+          "end": 252,
+          "surface": "social",
+          "lemma": "social",
+          "id": "w20-246",
+          "detail": {
+            "ipa": "/ˈsoʊʃəl/",
+            "pos": "adj.",
+            "common": "社会的；社交的；群体的",
+            "context": "社会的。本处“social trust”表示“社会信任”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 253,
+          "end": 258,
+          "surface": "trust",
+          "lemma": "trust",
+          "id": "w20-253",
+          "detail": {
+            "ipa": "/trʌst/",
+            "pos": "n.",
+            "common": "信任；信赖",
+            "context": "信任；指社会成员或人际交往中相互信赖。本处“social trust”表示“社会信任”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "text": "medical workers supporting Wuhan in 2020",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "medical",
+          "lemma": "medical",
+          "id": "w21-0",
+          "detail": {
+            "ipa": "/ˈmedɪkəl/",
+            "pos": "adj.",
+            "common": "医学的；医疗的",
+            "context": "医学的。本处“medical workers”表示“医务工作者”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 8,
+          "end": 15,
+          "surface": "workers",
+          "lemma": "worker",
+          "id": "w21-8",
+          "detail": {
+            "ipa": "/ˈwɜːrkərz/",
+            "pos": "n.",
+            "common": "工作者；工人",
+            "context": "工作者。本处“medical workers”表示“医务工作者”。",
+            "form": "worker 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 16,
+          "end": 26,
+          "surface": "supporting",
+          "lemma": "support",
+          "id": "w21-16",
+          "detail": {
+            "ipa": "/səˈpɔːrtɪŋ/",
+            "pos": "v.",
+            "common": "支持；支撑；援助",
+            "context": "支持。这里用于“workers supporting Wuhan in”。",
+            "form": "support 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "text": "Furthermore, the medical workers who supported Wuhan in 2020 offer a telling illustration: by answering the call to serve at great personal risk, they provided critical frontline support, protected public health, strengthened social solidarity, and demonstrated the value of public responsibility.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 11,
+          "surface": "Furthermore",
+          "lemma": "furthermore",
+          "id": "w22-0",
+          "detail": {
+            "ipa": "/ˌfɜːrðərˈmɔːr/",
+            "pos": "adv.",
+            "common": "此外；而且",
+            "context": "此外、而且；引入一个具体事例以进一步支持论点。这里用于“Furthermore, the medical”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 17,
+          "end": 24,
+          "surface": "medical",
+          "lemma": "medical",
+          "id": "w22-17",
+          "detail": {
+            "ipa": "/ˈmedɪkəl/",
+            "pos": "adj.",
+            "common": "医学的；医疗的",
+            "context": "医学的。本处“medical workers”表示“医务工作者”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 25,
+          "end": 32,
+          "surface": "workers",
+          "lemma": "worker",
+          "id": "w22-25",
+          "detail": {
+            "ipa": "/ˈwɜːrkərz/",
+            "pos": "n.",
+            "common": "工作者；工人",
+            "context": "工作者。本处“medical workers”表示“医务工作者”。",
+            "form": "worker 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 37,
+          "end": 46,
+          "surface": "supported",
+          "lemma": "support",
+          "id": "w22-37",
+          "detail": {
+            "ipa": "/səˈpɔːrtɪd/",
+            "pos": "v.",
+            "common": "支持；支撑；援助",
+            "context": "支持。这里用于“who supported Wuhan in”。",
+            "form": "support 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 61,
+          "end": 66,
+          "surface": "offer",
+          "lemma": "offer",
+          "id": "w22-61",
+          "detail": {
+            "ipa": "/ˈɔːfər/",
+            "pos": "v.",
+            "common": "提供；给予；提出",
+            "context": "提供。本处“offer a telling illustration”表示“提供了一个很有说服力的例证”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 69,
+          "end": 76,
+          "surface": "telling",
+          "lemma": "tell",
+          "id": "w22-69",
+          "detail": {
+            "ipa": "/ˈtelɪŋ/",
+            "pos": "adj.",
+            "common": "有说服力的；能说明问题的",
+            "context": "有说服力的；telling illustration 中不是“告诉”。本处“offer a telling illustration”表示“提供了一个很有说服力的例证”。",
+            "form": "tell 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 77,
+          "end": 89,
+          "surface": "illustration",
+          "lemma": "illustration",
+          "id": "w22-77",
+          "detail": {
+            "ipa": "/ˌɪləˈstreɪʃən/",
+            "pos": "n.",
+            "common": "例证；说明；插图",
+            "context": "例证；这里是用人物或事例说明道理，不是插图。本处“offer a telling illustration”表示“提供了一个很有说服力的例证”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 94,
+          "end": 103,
+          "surface": "answering",
+          "lemma": "answer",
+          "id": "w22-94",
+          "detail": {
+            "ipa": "/ˈænsərɪŋ/",
+            "pos": "v.",
+            "common": "答案；答复；回答",
+            "context": "答案。本处“answering the call”表示“响应号召”。",
+            "form": "answer 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 108,
+          "end": 112,
+          "surface": "call",
+          "lemma": "call",
+          "id": "w22-108",
+          "detail": {
+            "ipa": "/kɔːl/",
+            "pos": "n.",
+            "common": "呼吁；召唤；电话；叫作",
+            "context": "呼吁。本处“answering the call”表示“响应号召”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 116,
+          "end": 121,
+          "surface": "serve",
+          "lemma": "serve",
+          "id": "w22-116",
+          "detail": {
+            "ipa": "/sɜːrv/",
+            "pos": "v.",
+            "common": "服务；提供帮助；任职",
+            "context": "服务。这里用于“to serve at great”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 125,
+          "end": 130,
+          "surface": "great",
+          "lemma": "great",
+          "id": "w22-125",
+          "detail": {
+            "ipa": "/ɡreɪt/",
+            "pos": "adj.",
+            "common": "大的；程度高的；重要的；出色的",
+            "context": "巨大的；great personal risk 指医务人员承担的巨大个人风险。本处“at great personal risk”表示“冒着巨大个人风险”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 131,
+          "end": 139,
+          "surface": "personal",
+          "lemma": "personal",
+          "id": "w22-131",
+          "detail": {
+            "ipa": "/ˈpɜːrsənəl/",
+            "pos": "adj.",
+            "common": "个人的；私人的；亲自的",
+            "context": "个人的。本处“at great personal risk”表示“冒着巨大个人风险”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 140,
+          "end": 144,
+          "surface": "risk",
+          "lemma": "risk",
+          "id": "w22-140",
+          "detail": {
+            "ipa": "/rɪsk/",
+            "pos": "n.",
+            "common": "风险；危险；隐患",
+            "context": "风险。本处“at great personal risk”表示“冒着巨大个人风险”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 151,
+          "end": 159,
+          "surface": "provided",
+          "lemma": "provide",
+          "id": "w22-151",
+          "detail": {
+            "ipa": "/prəˈvaɪdɪd/",
+            "pos": "v.",
+            "common": "提供；供应；给予",
+            "context": "提供。这里用于“they provided critical frontline”。",
+            "form": "provide 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 160,
+          "end": 168,
+          "surface": "critical",
+          "lemma": "critical",
+          "id": "w22-160",
+          "detail": {
+            "ipa": "/ˈkrɪtɪkəl/",
+            "pos": "adj.",
+            "common": "批判性的；关键的；危急的",
+            "context": "关键的；指医务人员在一线提供的重要支持。本处“critical frontline support”表示“关键的一线支援”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 169,
+          "end": 178,
+          "surface": "frontline",
+          "lemma": "frontline",
+          "id": "w22-169",
+          "detail": {
+            "ipa": "/ˈfrʌntlaɪn/",
+            "pos": "adj./n.",
+            "common": "一线的；前线",
+            "context": "一线的。本处“critical frontline support”表示“关键的一线支援”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 179,
+          "end": 186,
+          "surface": "support",
+          "lemma": "support",
+          "id": "w22-179",
+          "detail": {
+            "ipa": "/səˈpɔːrt/",
+            "pos": "n.",
+            "common": "支持；支撑；援助",
+            "context": "支持。本处“critical frontline support”表示“关键的一线支援”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 188,
+          "end": 197,
+          "surface": "protected",
+          "lemma": "protect",
+          "id": "w22-188",
+          "detail": {
+            "ipa": "/prəˈtektɪd/",
+            "pos": "v.",
+            "common": "保护；防护",
+            "context": "保护。这里用于“support, protected public health”。",
+            "form": "protect 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 198,
+          "end": 204,
+          "surface": "public",
+          "lemma": "public",
+          "id": "w22-198",
+          "detail": {
+            "ipa": "/ˈpʌblɪk/",
+            "pos": "adj.",
+            "common": "公众的；公共的；公开的",
+            "context": "公众的。本处“public health”表示“公众健康”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 205,
+          "end": 211,
+          "surface": "health",
+          "lemma": "health",
+          "id": "w22-205",
+          "detail": {
+            "ipa": "/helθ/",
+            "pos": "n.",
+            "common": "健康；健康状况；健全状态",
+            "context": "健康。本处“public health”表示“公众健康”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 213,
+          "end": 225,
+          "surface": "strengthened",
+          "lemma": "strengthen",
+          "id": "w22-213",
+          "detail": {
+            "ipa": "/ˈstreŋθənd/",
+            "pos": "v.",
+            "common": "加强；增强",
+            "context": "加强。这里用于“health, strengthened social solidarity”。",
+            "form": "strengthen 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 226,
+          "end": 232,
+          "surface": "social",
+          "lemma": "social",
+          "id": "w22-226",
+          "detail": {
+            "ipa": "/ˈsoʊʃəl/",
+            "pos": "adj.",
+            "common": "社会的；社交的；群体的",
+            "context": "社会的。本处“social solidarity”表示“社会团结”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 233,
+          "end": 243,
+          "surface": "solidarity",
+          "lemma": "solidarity",
+          "id": "w22-233",
+          "detail": {
+            "ipa": "/ˌsɑːlɪˈdærəti/",
+            "pos": "n.",
+            "common": "团结；相互支持",
+            "context": "团结；指社会成员相互支持、共同应对困难。本处“social solidarity”表示“社会团结”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 249,
+          "end": 261,
+          "surface": "demonstrated",
+          "lemma": "demonstrate",
+          "id": "w22-249",
+          "detail": {
+            "ipa": "/ˈdemənstreɪtɪd/",
+            "pos": "v.",
+            "common": "展示；演示；证明",
+            "context": "体现、展示；用具体行动表现一种品质或价值。这里用于“and demonstrated the value”。",
+            "form": "demonstrate 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 266,
+          "end": 271,
+          "surface": "value",
+          "lemma": "value",
+          "id": "w22-266",
+          "detail": {
+            "ipa": "/ˈvæljuː/",
+            "pos": "n.",
+            "common": "价值；重要性；数值",
+            "context": "价值、作用；指主题为什么值得重视。本处“the value of”表示“……的价值”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 275,
+          "end": 281,
+          "surface": "public",
+          "lemma": "public",
+          "id": "w22-275",
+          "detail": {
+            "ipa": "/ˈpʌblɪk/",
+            "pos": "adj.",
+            "common": "公众的；公共的；公开的",
+            "context": "公众的。本处“public responsibility”表示“公共责任”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 282,
+          "end": 296,
+          "surface": "responsibility",
+          "lemma": "responsibility",
+          "id": "w22-282",
+          "detail": {
+            "ipa": "/rɪˌspɑːnsəˈbɪləti/",
+            "pos": "n.",
+            "common": "责任；职责；负责",
+            "context": "责任；指对父母、家庭或社会应承担的责任。本处“public responsibility”表示“公共责任”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    }
+  ]
+}

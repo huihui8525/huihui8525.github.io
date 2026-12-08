@@ -1,0 +1,4306 @@
+{
+  "version": "20261112-notice-basic-ending-v2",
+  "route": "/baoge/reading-review/writing-templates/homework/combined/models/predictions/10/",
+  "blocks": [
+    {
+      "id": "prediction-10-wordblock-001",
+      "text": "improve students' first-aid skills and broaden their horizons",
+      "textSha256": "9efb94132b513fbc15b66244acdccb5036c08a7516945a5b07f1cec661883d4d",
+      "items": [
+        {
+          "id": "prediction-10-wordblock-001-w001",
+          "surface": "improve",
+          "start": 0,
+          "end": 7,
+          "detail": {
+            "lemma": "improve",
+            "ipa": "/ɪmˈpruːv/",
+            "pos": "v.",
+            "common": "提高；改善",
+            "context": "提高技能、能力或信心"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-001-w002",
+          "surface": "students'",
+          "start": 8,
+          "end": 17,
+          "detail": {
+            "lemma": "student",
+            "ipa": "/ˈstuːdnts/",
+            "pos": "n. 所有格",
+            "common": "学生们的",
+            "context": "学生的，修饰急救技能或应对突发情况的能力",
+            "form": "原形：student"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-001-w003",
+          "surface": "first-aid",
+          "start": 18,
+          "end": 27,
+          "detail": {
+            "lemma": "first aid",
+            "ipa": "/ˌfɜːrst ˈeɪd/",
+            "pos": "定语",
+            "common": "急救的",
+            "context": "修饰培训、技能或相关能力",
+            "form": "原形：first aid"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-001-w004",
+          "surface": "skills",
+          "start": 28,
+          "end": 34,
+          "detail": {
+            "lemma": "skill",
+            "ipa": "/skɪlz/",
+            "pos": "n. 复数",
+            "common": "技能；技艺",
+            "context": "技能；技艺",
+            "form": "原形：skill"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-001-w005",
+          "surface": "and",
+          "start": 35,
+          "end": 38,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-001-w006",
+          "surface": "broaden",
+          "start": 39,
+          "end": 46,
+          "detail": {
+            "lemma": "broaden",
+            "ipa": "/ˈbrɔːdn/",
+            "pos": "v.",
+            "common": "开阔；拓宽",
+            "context": "开阔；拓宽",
+            "phrase": {
+              "text": "broaden their horizons",
+              "meaning": "拓宽他们的视野"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-001-w007",
+          "surface": "their",
+          "start": 47,
+          "end": 52,
+          "detail": {
+            "lemma": "their",
+            "ipa": "/ðer/",
+            "pos": "det.",
+            "common": "他们的；她们的；它们的",
+            "context": "他们的；她们的；它们的",
+            "phrase": {
+              "text": "broaden their horizons",
+              "meaning": "拓宽他们的视野"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-001-w008",
+          "surface": "horizons",
+          "start": 53,
+          "end": 61,
+          "detail": {
+            "lemma": "horizon",
+            "ipa": "/həˈraɪzənz/",
+            "pos": "n.",
+            "common": "视野；地平线",
+            "context": "视野；地平线",
+            "phrase": {
+              "text": "broaden their horizons",
+              "meaning": "拓宽他们的视野"
+            },
+            "form": "原形：horizon"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-10-wordblock-002",
+      "text": "a short presentation, a group discussion and some interactive activities",
+      "textSha256": "97f632788bbf320f7ded4b1233c637e5283b69fb54c8b1202187f285ff15bb34",
+      "items": [
+        {
+          "id": "prediction-10-wordblock-002-w001",
+          "surface": "a",
+          "start": 0,
+          "end": 1,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个（不定冠词）",
+            "context": "一；一个（不定冠词）",
+            "phrase": {
+              "text": "a short presentation",
+              "meaning": "简短汇报；简短讲解"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-002-w002",
+          "surface": "short",
+          "start": 2,
+          "end": 7,
+          "detail": {
+            "lemma": "short",
+            "ipa": "/ʃɔːrt/",
+            "pos": "adj.",
+            "common": "短的；简短的",
+            "context": "短的；简短的",
+            "phrase": {
+              "text": "a short presentation",
+              "meaning": "简短汇报；简短讲解"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-002-w003",
+          "surface": "presentation",
+          "start": 8,
+          "end": 20,
+          "detail": {
+            "lemma": "presentation",
+            "ipa": "/ˌprezənˈteɪʃən/",
+            "pos": "n.",
+            "common": "报告；展示；讲解",
+            "context": "活动中的简短汇报或讲解",
+            "phrase": {
+              "text": "a short presentation",
+              "meaning": "简短汇报；简短讲解"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-002-w004",
+          "surface": "a",
+          "start": 22,
+          "end": 23,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个（不定冠词）",
+            "context": "一；一个（不定冠词）",
+            "phrase": {
+              "text": "a group discussion",
+              "meaning": "小组讨论"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-002-w005",
+          "surface": "group",
+          "start": 24,
+          "end": 29,
+          "detail": {
+            "lemma": "group",
+            "ipa": "/ɡruːp/",
+            "pos": "n.",
+            "common": "小组；群体",
+            "context": "小组；群体",
+            "phrase": {
+              "text": "a group discussion",
+              "meaning": "小组讨论"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-002-w006",
+          "surface": "discussion",
+          "start": 30,
+          "end": 40,
+          "detail": {
+            "lemma": "discussion",
+            "ipa": "/dɪˈskʌʃən/",
+            "pos": "n.",
+            "common": "讨论；论述",
+            "context": "讨论；论述",
+            "phrase": {
+              "text": "a group discussion",
+              "meaning": "小组讨论"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-002-w007",
+          "surface": "and",
+          "start": 41,
+          "end": 44,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-002-w008",
+          "surface": "some",
+          "start": 45,
+          "end": 49,
+          "detail": {
+            "lemma": "some",
+            "ipa": "/səm; sʌm/",
+            "pos": "限定词",
+            "common": "一些",
+            "context": "一些，限定互动活动"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-002-w009",
+          "surface": "interactive",
+          "start": 50,
+          "end": 61,
+          "detail": {
+            "lemma": "interactive",
+            "ipa": "/ˌɪntərˈæktɪv/",
+            "pos": "adj.",
+            "common": "互动的",
+            "context": "参与者能够交流和参与的活动",
+            "phrase": {
+              "text": "interactive activities",
+              "meaning": "互动活动"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-002-w010",
+          "surface": "activities",
+          "start": 62,
+          "end": 72,
+          "detail": {
+            "lemma": "activity",
+            "ipa": "/ækˈtɪvətiz/",
+            "pos": "n. 复数",
+            "common": "活动",
+            "context": "培训或课程中的互动活动",
+            "phrase": {
+              "text": "interactive activities",
+              "meaning": "互动活动"
+            },
+            "form": "原形：activity"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-10-wordblock-003",
+      "text": "registering participants and preparing training materials",
+      "textSha256": "98f39bfe74c149eb163baa63def3b5374034fe5a14b70dbd76e99d0b4772d84a",
+      "items": [
+        {
+          "id": "prediction-10-wordblock-003-w001",
+          "surface": "registering",
+          "start": 0,
+          "end": 11,
+          "detail": {
+            "lemma": "register",
+            "ipa": "/ˈredʒɪstərɪŋ/",
+            "pos": "v. -ing形式",
+            "common": "登记；注册",
+            "context": "为参加培训的学生登记",
+            "form": "原形：register"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-003-w002",
+          "surface": "participants",
+          "start": 12,
+          "end": 24,
+          "detail": {
+            "lemma": "participant",
+            "ipa": "/pɑːrˈtɪsɪpənts/",
+            "pos": "n.",
+            "common": "参与者",
+            "context": "参加急救培训的学生",
+            "form": "原形：participant"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-003-w003",
+          "surface": "and",
+          "start": 25,
+          "end": 28,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-003-w004",
+          "surface": "preparing",
+          "start": 29,
+          "end": 38,
+          "detail": {
+            "lemma": "prepare",
+            "ipa": "/prɪˈperɪŋ/",
+            "pos": "v. -ing形式",
+            "common": "准备",
+            "context": "准备急救培训材料",
+            "form": "原形：prepare"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-003-w005",
+          "surface": "training",
+          "start": 39,
+          "end": 47,
+          "detail": {
+            "lemma": "training",
+            "ipa": "/ˈtreɪnɪŋ/",
+            "pos": "n.",
+            "common": "培训；训练",
+            "context": "面向学生的急救培训"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-003-w006",
+          "surface": "materials",
+          "start": 48,
+          "end": 57,
+          "detail": {
+            "lemma": "material",
+            "ipa": "/məˈtɪriəlz/",
+            "pos": "n. 复数",
+            "common": "材料；资料",
+            "context": "培训使用的资料",
+            "form": "原形：material"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-10-wordblock-004",
+      "text": "responsible and available for the whole session",
+      "textSha256": "0b1969f65e2cf8679ba5f45a33bc2e5ce93416756569b0201dd088fb62afffd3",
+      "items": [
+        {
+          "id": "prediction-10-wordblock-004-w001",
+          "surface": "responsible",
+          "start": 0,
+          "end": 11,
+          "detail": {
+            "lemma": "responsible",
+            "ipa": "/rɪˈspɑːnsəbəl/",
+            "pos": "adj.",
+            "common": "负责任的；有责任意识的",
+            "context": "负责任的；有责任意识的"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-004-w002",
+          "surface": "and",
+          "start": 12,
+          "end": 15,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-004-w003",
+          "surface": "available",
+          "start": 16,
+          "end": 25,
+          "detail": {
+            "lemma": "available",
+            "ipa": "/əˈveɪləbəl/",
+            "pos": "adj.",
+            "common": "有空的；可用的",
+            "context": "能够全程参加培训",
+            "phrase": {
+              "text": "available for the whole session",
+              "meaning": "能够全程参加培训"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-004-w004",
+          "surface": "for",
+          "start": 26,
+          "end": 29,
+          "detail": {
+            "lemma": "for",
+            "ipa": "/fər; fɔːr/",
+            "pos": "prep.",
+            "common": "对于；为了；对应于",
+            "context": "为了；因；对于，引出对象、原因或活动",
+            "phrase": {
+              "text": "available for the whole session",
+              "meaning": "能够全程参加培训"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-004-w005",
+          "surface": "the",
+          "start": 30,
+          "end": 33,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "这；该（定冠词）",
+            "phrase": {
+              "text": "available for the whole session",
+              "meaning": "能够全程参加培训"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-004-w006",
+          "surface": "whole",
+          "start": 34,
+          "end": 39,
+          "detail": {
+            "lemma": "whole",
+            "ipa": "/hoʊl/",
+            "pos": "adj.",
+            "common": "整个的；全部的",
+            "context": "培训的全程",
+            "phrase": {
+              "text": "available for the whole session",
+              "meaning": "能够全程参加培训"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-004-w007",
+          "surface": "session",
+          "start": 40,
+          "end": 47,
+          "detail": {
+            "lemma": "session",
+            "ipa": "/ˈseʃən/",
+            "pos": "n.",
+            "common": "一场活动；一个环节",
+            "context": "本次急救培训",
+            "phrase": {
+              "text": "available for the whole session",
+              "meaning": "能够全程参加培训"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-10-wordblock-005",
+      "text": "improve students' ability to respond to emergencies",
+      "textSha256": "2b6ce59a6c90ed7db1b15f9f2b8f964039cf67fb550ecfb72fd8a3947285e596",
+      "items": [
+        {
+          "id": "prediction-10-wordblock-005-w001",
+          "surface": "improve",
+          "start": 0,
+          "end": 7,
+          "detail": {
+            "lemma": "improve",
+            "ipa": "/ɪmˈpruːv/",
+            "pos": "v.",
+            "common": "提高；改善",
+            "context": "提高技能、能力或信心"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-005-w002",
+          "surface": "students'",
+          "start": 8,
+          "end": 17,
+          "detail": {
+            "lemma": "student",
+            "ipa": "/ˈstuːdnts/",
+            "pos": "n. 所有格",
+            "common": "学生们的",
+            "context": "学生的，修饰急救技能或应对突发情况的能力",
+            "form": "原形：student"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-005-w003",
+          "surface": "ability",
+          "start": 18,
+          "end": 25,
+          "detail": {
+            "lemma": "ability",
+            "ipa": "/əˈbɪləti/",
+            "pos": "n.",
+            "common": "能力",
+            "context": "学生应对突发情况的能力"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-005-w004",
+          "surface": "to",
+          "start": 26,
+          "end": 28,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "不定式标记或介词，连接动作与其对象"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-005-w005",
+          "surface": "respond",
+          "start": 29,
+          "end": 36,
+          "detail": {
+            "lemma": "respond",
+            "ipa": "/rɪˈspɑːnd/",
+            "pos": "v.",
+            "common": "应对；回应",
+            "context": "应对紧急情况",
+            "phrase": {
+              "text": "respond to emergencies",
+              "meaning": "应对紧急情况"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-005-w006",
+          "surface": "to",
+          "start": 37,
+          "end": 39,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "不定式标记或介词，连接动作与其对象",
+            "phrase": {
+              "text": "respond to emergencies",
+              "meaning": "应对紧急情况"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-005-w007",
+          "surface": "emergencies",
+          "start": 40,
+          "end": 51,
+          "detail": {
+            "lemma": "emergency",
+            "ipa": "/ɪˈmɜːrdʒənsiz/",
+            "pos": "n. 复数",
+            "common": "紧急情况",
+            "context": "需要急救或及时应对的突发情况",
+            "phrase": {
+              "text": "respond to emergencies",
+              "meaning": "应对紧急情况"
+            },
+            "form": "原形：emergency"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-10-wordblock-006",
+      "text": "an introduction to first aid and supervised practice",
+      "textSha256": "7e548b70f6b0dc6c343fcb532bcd6cdec460b6f660bfce28bf4b52af93a0072e",
+      "items": [
+        {
+          "id": "prediction-10-wordblock-006-w001",
+          "surface": "an",
+          "start": 0,
+          "end": 2,
+          "detail": {
+            "lemma": "an",
+            "ipa": "/ən; æn/",
+            "pos": "art.",
+            "common": "一；一个",
+            "context": "一；一个"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-006-w002",
+          "surface": "introduction",
+          "start": 3,
+          "end": 15,
+          "detail": {
+            "lemma": "introduction",
+            "ipa": "/ˌɪntrəˈdʌkʃən/",
+            "pos": "n.",
+            "common": "介绍；引入",
+            "context": "介绍；引入"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-006-w003",
+          "surface": "to",
+          "start": 16,
+          "end": 18,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "不定式标记或介词，连接动作与其对象"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-006-w004",
+          "surface": "first",
+          "start": 19,
+          "end": 24,
+          "detail": {
+            "lemma": "first",
+            "ipa": "/fɜːrst/",
+            "pos": "定语",
+            "common": "首先；第一（的）",
+            "context": "在first aid中表示急救",
+            "phrase": {
+              "text": "first aid",
+              "meaning": "急救"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-006-w005",
+          "surface": "aid",
+          "start": 25,
+          "end": 28,
+          "detail": {
+            "lemma": "aid",
+            "ipa": "/eɪd/",
+            "pos": "n.",
+            "common": "帮助；援助",
+            "context": "在 first aid 中指急救",
+            "phrase": {
+              "text": "first aid",
+              "meaning": "急救"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-006-w006",
+          "surface": "and",
+          "start": 29,
+          "end": 32,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-006-w007",
+          "surface": "supervised",
+          "start": 33,
+          "end": 43,
+          "detail": {
+            "lemma": "supervise",
+            "ipa": "/ˈsuːpərvaɪzd/",
+            "pos": "v. 过去分词",
+            "common": "有人监督或指导的",
+            "context": "在指导下进行的急救练习",
+            "phrase": {
+              "text": "supervised practice",
+              "meaning": "有人指导的练习"
+            },
+            "form": "原形：supervise"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-006-w008",
+          "surface": "practice",
+          "start": 44,
+          "end": 52,
+          "detail": {
+            "lemma": "practice",
+            "ipa": "/ˈpræktɪs/",
+            "pos": "n.",
+            "common": "实践；练习",
+            "context": "实践；练习",
+            "phrase": {
+              "text": "supervised practice",
+              "meaning": "有人指导的练习"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-10-wordblock-007",
+      "text": "handling registration and distributing training materials",
+      "textSha256": "0a11eaecfc0476d0b23edb651568dd334e0b12fa69ad7d83020f9bae14c1f736",
+      "items": [
+        {
+          "id": "prediction-10-wordblock-007-w001",
+          "surface": "handling",
+          "start": 0,
+          "end": 8,
+          "detail": {
+            "lemma": "handle",
+            "ipa": "/ˈhændlɪŋ/",
+            "pos": "v. -ing形式",
+            "common": "办理；处理",
+            "context": "办理培训登记",
+            "phrase": {
+              "text": "handling registration",
+              "meaning": "办理登记"
+            },
+            "form": "原形：handle"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-007-w002",
+          "surface": "registration",
+          "start": 9,
+          "end": 21,
+          "detail": {
+            "lemma": "registration",
+            "ipa": "/ˌredʒɪˈstreɪʃən/",
+            "pos": "n.",
+            "common": "登记；注册",
+            "context": "培训参加者的登记工作",
+            "phrase": {
+              "text": "handling registration",
+              "meaning": "办理登记"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-007-w003",
+          "surface": "and",
+          "start": 22,
+          "end": 25,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-007-w004",
+          "surface": "distributing",
+          "start": 26,
+          "end": 38,
+          "detail": {
+            "lemma": "distribute",
+            "ipa": "/dɪˈstrɪbjuːtɪŋ/",
+            "pos": "v. -ing形式",
+            "common": "分发；分配",
+            "context": "分发急救培训材料",
+            "phrase": {
+              "text": "distributing training materials",
+              "meaning": "分发培训材料"
+            },
+            "form": "原形：distribute"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-007-w005",
+          "surface": "training",
+          "start": 39,
+          "end": 47,
+          "detail": {
+            "lemma": "training",
+            "ipa": "/ˈtreɪnɪŋ/",
+            "pos": "n.",
+            "common": "培训；训练",
+            "context": "面向学生的急救培训",
+            "phrase": {
+              "text": "distributing training materials",
+              "meaning": "分发培训材料"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-007-w006",
+          "surface": "materials",
+          "start": 48,
+          "end": 57,
+          "detail": {
+            "lemma": "material",
+            "ipa": "/məˈtɪriəlz/",
+            "pos": "n. 复数",
+            "common": "材料；资料",
+            "context": "培训使用的资料",
+            "phrase": {
+              "text": "distributing training materials",
+              "meaning": "分发培训材料"
+            },
+            "form": "原形：material"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-10-wordblock-008",
+      "text": "well-organized and willing to assist throughout the session",
+      "textSha256": "be9c8bef40e1e96e8f7629d2d12f4c63a983732da1d76bf04034410f62df1fd2",
+      "items": [
+        {
+          "id": "prediction-10-wordblock-008-w001",
+          "surface": "well-organized",
+          "start": 0,
+          "end": 14,
+          "detail": {
+            "lemma": "well-organized",
+            "ipa": "/ˌwel ˈɔːrɡənaɪzd/",
+            "pos": "adj.",
+            "common": "有条理的",
+            "context": "志愿者应具备的做事有条理的特点"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-008-w002",
+          "surface": "and",
+          "start": 15,
+          "end": 18,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-008-w003",
+          "surface": "willing",
+          "start": 19,
+          "end": 26,
+          "detail": {
+            "lemma": "willing",
+            "ipa": "/ˈwɪlɪŋ/",
+            "pos": "adj.",
+            "common": "愿意的",
+            "context": "愿意全程协助培训",
+            "phrase": {
+              "text": "willing to assist",
+              "meaning": "愿意协助"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-008-w004",
+          "surface": "to",
+          "start": 27,
+          "end": 29,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "不定式标记或介词，连接动作与其对象",
+            "phrase": {
+              "text": "willing to assist",
+              "meaning": "愿意协助"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-008-w005",
+          "surface": "assist",
+          "start": 30,
+          "end": 36,
+          "detail": {
+            "lemma": "assist",
+            "ipa": "/əˈsɪst/",
+            "pos": "v.",
+            "common": "帮助；辅助",
+            "context": "帮助；辅助",
+            "phrase": {
+              "text": "willing to assist",
+              "meaning": "愿意协助"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-008-w006",
+          "surface": "throughout",
+          "start": 37,
+          "end": 47,
+          "detail": {
+            "lemma": "throughout",
+            "ipa": "/θruːˈaʊt/",
+            "pos": "prep.",
+            "common": "在整个……期间",
+            "context": "在培训全程提供协助",
+            "phrase": {
+              "text": "throughout the session",
+              "meaning": "在培训全程"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-008-w007",
+          "surface": "the",
+          "start": 48,
+          "end": 51,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "这；该（定冠词）",
+            "phrase": {
+              "text": "throughout the session",
+              "meaning": "在培训全程"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-008-w008",
+          "surface": "session",
+          "start": 52,
+          "end": 59,
+          "detail": {
+            "lemma": "session",
+            "ipa": "/ˈseʃən/",
+            "pos": "n.",
+            "common": "一场活动；一个环节",
+            "context": "本次急救培训",
+            "phrase": {
+              "text": "throughout the session",
+              "meaning": "在培训全程"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-10-wordblock-009",
+      "text": "Notice",
+      "textSha256": "65659145569b894bd67d06e685509c2decc5b2ac5e18700c085a253506b0fb75",
+      "items": [
+        {
+          "id": "prediction-10-wordblock-009-w001",
+          "surface": "Notice",
+          "start": 0,
+          "end": 6,
+          "detail": {
+            "lemma": "notice",
+            "ipa": "/ˈnoʊtɪs/",
+            "pos": "n.",
+            "common": "告示；通知；注意",
+            "context": "向学生公布培训与招募事项的告示"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-10-wordblock-010",
+      "text": "May 6th, 2027",
+      "textSha256": "4c5cfbda961028cf33badeb02c6e1fb9fe172fc3aa67daa63c3e5e147d632849",
+      "items": [
+        {
+          "id": "prediction-10-wordblock-010-w001",
+          "surface": "May",
+          "start": 0,
+          "end": 3,
+          "detail": {
+            "lemma": "May",
+            "ipa": "/meɪ/",
+            "pos": "n.",
+            "common": "五月",
+            "context": "培训安排或告示发布日期中的月份"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-10-wordblock-011",
+      "text": "The purpose of this notice is to introduce a first-aid training session and recruit volunteers.",
+      "textSha256": "8cdee801ae0caa2debc957cc485c6d427b6a542c4334bbbf0a18dc6f0a001fbf",
+      "items": [
+        {
+          "id": "prediction-10-wordblock-011-w001",
+          "surface": "The",
+          "start": 0,
+          "end": 3,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "这；该（定冠词）",
+            "phrase": {
+              "text": "The purpose of this notice is to",
+              "meaning": "本告示的目的是……"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-011-w002",
+          "surface": "purpose",
+          "start": 4,
+          "end": 11,
+          "detail": {
+            "lemma": "purpose",
+            "ipa": "/ˈpɜːrpəs/",
+            "pos": "n.",
+            "common": "目的",
+            "context": "发布这则告示的目的",
+            "phrase": {
+              "text": "The purpose of this notice is to",
+              "meaning": "本告示的目的是……"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-011-w003",
+          "surface": "of",
+          "start": 12,
+          "end": 14,
+          "detail": {
+            "lemma": "of",
+            "ipa": "/əv; ʌv/",
+            "pos": "prep.",
+            "common": "的；属于；关于",
+            "context": "的；属于；关于",
+            "phrase": {
+              "text": "The purpose of this notice is to",
+              "meaning": "本告示的目的是……"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-011-w004",
+          "surface": "this",
+          "start": 15,
+          "end": 19,
+          "detail": {
+            "lemma": "this",
+            "ipa": "/ðɪs/",
+            "pos": "det.; pron.",
+            "common": "这个；这种",
+            "context": "这个；这种",
+            "phrase": {
+              "text": "The purpose of this notice is to",
+              "meaning": "本告示的目的是……"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-011-w005",
+          "surface": "notice",
+          "start": 20,
+          "end": 26,
+          "detail": {
+            "lemma": "notice",
+            "ipa": "/ˈnoʊtɪs/",
+            "pos": "n.",
+            "common": "告示；通知；注意",
+            "context": "向学生公布培训与招募事项的告示",
+            "phrase": {
+              "text": "The purpose of this notice is to",
+              "meaning": "本告示的目的是……"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-011-w006",
+          "surface": "is",
+          "start": 27,
+          "end": 29,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/ɪz/",
+            "pos": "v.",
+            "common": "是；be的第三人称单数形式",
+            "context": "是；be的第三人称单数形式",
+            "phrase": {
+              "text": "The purpose of this notice is to",
+              "meaning": "本告示的目的是……"
+            },
+            "form": "原形：be"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-011-w007",
+          "surface": "to",
+          "start": 30,
+          "end": 32,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "不定式标记或介词，连接动作与其对象",
+            "phrase": {
+              "text": "The purpose of this notice is to",
+              "meaning": "本告示的目的是……"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-011-w008",
+          "surface": "introduce",
+          "start": 33,
+          "end": 42,
+          "detail": {
+            "lemma": "introduce",
+            "ipa": "/ˌɪntrəˈduːs/",
+            "pos": "v.",
+            "common": "介绍；使初步了解",
+            "context": "介绍；使初步了解"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-011-w009",
+          "surface": "a",
+          "start": 43,
+          "end": 44,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个（不定冠词）",
+            "context": "一；一个（不定冠词）"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-011-w010",
+          "surface": "first-aid",
+          "start": 45,
+          "end": 54,
+          "detail": {
+            "lemma": "first aid",
+            "ipa": "/ˌfɜːrst ˈeɪd/",
+            "pos": "定语",
+            "common": "急救的",
+            "context": "修饰培训、技能或相关能力",
+            "phrase": {
+              "text": "first-aid training session",
+              "meaning": "急救培训"
+            },
+            "form": "原形：first aid"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-011-w011",
+          "surface": "training",
+          "start": 55,
+          "end": 63,
+          "detail": {
+            "lemma": "training",
+            "ipa": "/ˈtreɪnɪŋ/",
+            "pos": "n.",
+            "common": "培训；训练",
+            "context": "面向学生的急救培训",
+            "phrase": {
+              "text": "first-aid training session",
+              "meaning": "急救培训"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-011-w012",
+          "surface": "session",
+          "start": 64,
+          "end": 71,
+          "detail": {
+            "lemma": "session",
+            "ipa": "/ˈseʃən/",
+            "pos": "n.",
+            "common": "一场活动；一个环节",
+            "context": "本次急救培训",
+            "phrase": {
+              "text": "first-aid training session",
+              "meaning": "急救培训"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-011-w013",
+          "surface": "and",
+          "start": 72,
+          "end": 75,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-011-w014",
+          "surface": "recruit",
+          "start": 76,
+          "end": 83,
+          "detail": {
+            "lemma": "recruit",
+            "ipa": "/rɪˈkruːt/",
+            "pos": "v.",
+            "common": "招募",
+            "context": "招募参加服务的志愿者",
+            "phrase": {
+              "text": "recruit volunteers",
+              "meaning": "招募志愿者"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-011-w015",
+          "surface": "volunteers",
+          "start": 84,
+          "end": 94,
+          "detail": {
+            "lemma": "volunteer",
+            "ipa": "/ˌvɑːlənˈtɪrz/",
+            "pos": "n. 复数",
+            "common": "志愿者",
+            "context": "协助培训或开展手机辅导的人",
+            "phrase": {
+              "text": "recruit volunteers",
+              "meaning": "招募志愿者"
+            },
+            "form": "原形：volunteer"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-10-wordblock-012",
+      "text": "As for the session, it mainly includes a short presentation, a group discussion and some interactive activities. It is to be held at the student centre at 2 p.m. on May 17th. It aims to improve students' first-aid skills and broaden their horizons. Several volunteers are needed for this training session. The main duties include registering participants and preparing training materials. Applicants should be responsible and available for the whole session.",
+      "textSha256": "2f1a49c9a55c2a88c2246ed793b00ff2a2ee5a2929ba207adefce0dda089b16e",
+      "items": [
+        {
+          "id": "prediction-10-wordblock-012-w001",
+          "surface": "As",
+          "start": 0,
+          "end": 2,
+          "detail": {
+            "lemma": "as",
+            "ipa": "/əz; æz/",
+            "pos": "conj.; prep.",
+            "common": "如同；作为；当……时",
+            "context": "与for连用，表示“关于；至于”",
+            "phrase": {
+              "text": "As for",
+              "meaning": "关于；至于"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w002",
+          "surface": "for",
+          "start": 3,
+          "end": 6,
+          "detail": {
+            "lemma": "for",
+            "ipa": "/fər; fɔːr/",
+            "pos": "prep.",
+            "common": "对于；为了；对应于",
+            "context": "为了；因；对于，引出对象、原因或活动",
+            "phrase": {
+              "text": "As for",
+              "meaning": "关于；至于"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w003",
+          "surface": "the",
+          "start": 7,
+          "end": 10,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "这；该（定冠词）"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w004",
+          "surface": "session",
+          "start": 11,
+          "end": 18,
+          "detail": {
+            "lemma": "session",
+            "ipa": "/ˈseʃən/",
+            "pos": "n.",
+            "common": "一场活动；一个环节",
+            "context": "本次急救培训"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w005",
+          "surface": "it",
+          "start": 20,
+          "end": 22,
+          "detail": {
+            "lemma": "it",
+            "ipa": "/ɪt/",
+            "pos": "pron.",
+            "common": "它；可作形式主语",
+            "context": "它；这件事，指前文的培训、报告或遗漏"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w006",
+          "surface": "mainly",
+          "start": 23,
+          "end": 29,
+          "detail": {
+            "lemma": "mainly",
+            "ipa": "/ˈmeɪnli/",
+            "pos": "adv.",
+            "common": "主要地",
+            "context": "主要地"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w007",
+          "surface": "includes",
+          "start": 30,
+          "end": 38,
+          "detail": {
+            "lemma": "include",
+            "ipa": "/ɪnˈkluːdz/",
+            "pos": "v. 第三人称单数",
+            "common": "包括",
+            "context": "列举本次活动的具体内容",
+            "form": "原形：include"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w008",
+          "surface": "a",
+          "start": 39,
+          "end": 40,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个（不定冠词）",
+            "context": "一；一个（不定冠词）",
+            "phrase": {
+              "text": "a short presentation",
+              "meaning": "简短汇报；简短讲解"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w009",
+          "surface": "short",
+          "start": 41,
+          "end": 46,
+          "detail": {
+            "lemma": "short",
+            "ipa": "/ʃɔːrt/",
+            "pos": "adj.",
+            "common": "短的；简短的",
+            "context": "短的；简短的",
+            "phrase": {
+              "text": "a short presentation",
+              "meaning": "简短汇报；简短讲解"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w010",
+          "surface": "presentation",
+          "start": 47,
+          "end": 59,
+          "detail": {
+            "lemma": "presentation",
+            "ipa": "/ˌprezənˈteɪʃən/",
+            "pos": "n.",
+            "common": "报告；展示；讲解",
+            "context": "活动中的简短汇报或讲解",
+            "phrase": {
+              "text": "a short presentation",
+              "meaning": "简短汇报；简短讲解"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w011",
+          "surface": "a",
+          "start": 61,
+          "end": 62,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个（不定冠词）",
+            "context": "一；一个（不定冠词）",
+            "phrase": {
+              "text": "a group discussion",
+              "meaning": "小组讨论"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w012",
+          "surface": "group",
+          "start": 63,
+          "end": 68,
+          "detail": {
+            "lemma": "group",
+            "ipa": "/ɡruːp/",
+            "pos": "n.",
+            "common": "小组；群体",
+            "context": "小组；群体",
+            "phrase": {
+              "text": "a group discussion",
+              "meaning": "小组讨论"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w013",
+          "surface": "discussion",
+          "start": 69,
+          "end": 79,
+          "detail": {
+            "lemma": "discussion",
+            "ipa": "/dɪˈskʌʃən/",
+            "pos": "n.",
+            "common": "讨论；论述",
+            "context": "讨论；论述",
+            "phrase": {
+              "text": "a group discussion",
+              "meaning": "小组讨论"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w014",
+          "surface": "and",
+          "start": 80,
+          "end": 83,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w015",
+          "surface": "some",
+          "start": 84,
+          "end": 88,
+          "detail": {
+            "lemma": "some",
+            "ipa": "/səm; sʌm/",
+            "pos": "限定词",
+            "common": "一些",
+            "context": "一些，限定互动活动"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w016",
+          "surface": "interactive",
+          "start": 89,
+          "end": 100,
+          "detail": {
+            "lemma": "interactive",
+            "ipa": "/ˌɪntərˈæktɪv/",
+            "pos": "adj.",
+            "common": "互动的",
+            "context": "参与者能够交流和参与的活动",
+            "phrase": {
+              "text": "interactive activities",
+              "meaning": "互动活动"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w017",
+          "surface": "activities",
+          "start": 101,
+          "end": 111,
+          "detail": {
+            "lemma": "activity",
+            "ipa": "/ækˈtɪvətiz/",
+            "pos": "n. 复数",
+            "common": "活动",
+            "context": "培训或课程中的互动活动",
+            "phrase": {
+              "text": "interactive activities",
+              "meaning": "互动活动"
+            },
+            "form": "原形：activity"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w018",
+          "surface": "It",
+          "start": 113,
+          "end": 115,
+          "detail": {
+            "lemma": "it",
+            "ipa": "/ɪt/",
+            "pos": "pron.",
+            "common": "它；可作形式主语",
+            "context": "它；这件事，指前文的培训、报告或遗漏"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w019",
+          "surface": "is",
+          "start": 116,
+          "end": 118,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/ɪz/",
+            "pos": "v.",
+            "common": "是；be的第三人称单数形式",
+            "context": "是；be的第三人称单数形式",
+            "phrase": {
+              "text": "is to be held",
+              "meaning": "定于……举行"
+            },
+            "form": "原形：be"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w020",
+          "surface": "to",
+          "start": 119,
+          "end": 121,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "不定式标记或介词，连接动作与其对象",
+            "phrase": {
+              "text": "is to be held",
+              "meaning": "定于……举行"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w021",
+          "surface": "be",
+          "start": 122,
+          "end": 124,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动或进行时",
+            "context": "是；成为；构成被动或进行时",
+            "phrase": {
+              "text": "is to be held",
+              "meaning": "定于……举行"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w022",
+          "surface": "held",
+          "start": 125,
+          "end": 129,
+          "detail": {
+            "lemma": "hold",
+            "ipa": "/held/",
+            "pos": "v. 过去分词",
+            "common": "举行；举办",
+            "context": "举行；举办",
+            "phrase": {
+              "text": "is to be held",
+              "meaning": "定于……举行"
+            },
+            "form": "原形：hold"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w023",
+          "surface": "at",
+          "start": 130,
+          "end": 132,
+          "detail": {
+            "lemma": "at",
+            "ipa": "/ət; æt/",
+            "pos": "prep.",
+            "common": "在某时刻或地点",
+            "context": "在某个时间或地点；在good at中表示擅长"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w024",
+          "surface": "the",
+          "start": 133,
+          "end": 136,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "这；该（定冠词）"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w025",
+          "surface": "student",
+          "start": 137,
+          "end": 144,
+          "detail": {
+            "lemma": "student",
+            "ipa": "/ˈstuːdənt/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生",
+            "phrase": {
+              "text": "student centre",
+              "meaning": "学生中心"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w026",
+          "surface": "centre",
+          "start": 145,
+          "end": 151,
+          "detail": {
+            "lemma": "centre",
+            "ipa": "/ˈsentər/",
+            "pos": "n.",
+            "common": "中心",
+            "context": "学生中心或社区中心",
+            "phrase": {
+              "text": "student centre",
+              "meaning": "学生中心"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w027",
+          "surface": "at",
+          "start": 152,
+          "end": 154,
+          "detail": {
+            "lemma": "at",
+            "ipa": "/ət; æt/",
+            "pos": "prep.",
+            "common": "在某时刻或地点",
+            "context": "在某个时间或地点；在good at中表示擅长"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w028",
+          "surface": "p.m.",
+          "start": 157,
+          "end": 161,
+          "detail": {
+            "lemma": "p.m.",
+            "ipa": "/ˌpiː ˈem/",
+            "pos": "缩写",
+            "common": "下午；晚上",
+            "context": "下午，标明急救培训的开始时间"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w029",
+          "surface": "on",
+          "start": 162,
+          "end": 164,
+          "detail": {
+            "lemma": "on",
+            "ipa": "/ɑːn/",
+            "pos": "prep.",
+            "common": "在……上；关于；处于",
+            "context": "在……上；关于；处于"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w030",
+          "surface": "May",
+          "start": 165,
+          "end": 168,
+          "detail": {
+            "lemma": "May",
+            "ipa": "/meɪ/",
+            "pos": "n.",
+            "common": "五月",
+            "context": "培训安排或告示发布日期中的月份"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w031",
+          "surface": "It",
+          "start": 175,
+          "end": 177,
+          "detail": {
+            "lemma": "it",
+            "ipa": "/ɪt/",
+            "pos": "pron.",
+            "common": "它；可作形式主语",
+            "context": "它；这件事，指前文的培训、报告或遗漏"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w032",
+          "surface": "aims",
+          "start": 178,
+          "end": 182,
+          "detail": {
+            "lemma": "aim",
+            "ipa": "/eɪmz/",
+            "pos": "v. 第三人称单数",
+            "common": "旨在；力求",
+            "context": "培训旨在提高学生的能力",
+            "form": "原形：aim"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w033",
+          "surface": "to",
+          "start": 183,
+          "end": 185,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "不定式标记或介词，连接动作与其对象"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w034",
+          "surface": "improve",
+          "start": 186,
+          "end": 193,
+          "detail": {
+            "lemma": "improve",
+            "ipa": "/ɪmˈpruːv/",
+            "pos": "v.",
+            "common": "提高；改善",
+            "context": "提高技能、能力或信心"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w035",
+          "surface": "students'",
+          "start": 194,
+          "end": 203,
+          "detail": {
+            "lemma": "student",
+            "ipa": "/ˈstuːdnts/",
+            "pos": "n. 所有格",
+            "common": "学生们的",
+            "context": "学生的，修饰急救技能或应对突发情况的能力",
+            "form": "原形：student"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w036",
+          "surface": "first-aid",
+          "start": 204,
+          "end": 213,
+          "detail": {
+            "lemma": "first aid",
+            "ipa": "/ˌfɜːrst ˈeɪd/",
+            "pos": "定语",
+            "common": "急救的",
+            "context": "修饰培训、技能或相关能力",
+            "form": "原形：first aid"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w037",
+          "surface": "skills",
+          "start": 214,
+          "end": 220,
+          "detail": {
+            "lemma": "skill",
+            "ipa": "/skɪlz/",
+            "pos": "n. 复数",
+            "common": "技能；技艺",
+            "context": "技能；技艺",
+            "form": "原形：skill"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w038",
+          "surface": "and",
+          "start": 221,
+          "end": 224,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w039",
+          "surface": "broaden",
+          "start": 225,
+          "end": 232,
+          "detail": {
+            "lemma": "broaden",
+            "ipa": "/ˈbrɔːdn/",
+            "pos": "v.",
+            "common": "开阔；拓宽",
+            "context": "开阔；拓宽",
+            "phrase": {
+              "text": "broaden their horizons",
+              "meaning": "拓宽他们的视野"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w040",
+          "surface": "their",
+          "start": 233,
+          "end": 238,
+          "detail": {
+            "lemma": "their",
+            "ipa": "/ðer/",
+            "pos": "det.",
+            "common": "他们的；她们的；它们的",
+            "context": "他们的；她们的；它们的",
+            "phrase": {
+              "text": "broaden their horizons",
+              "meaning": "拓宽他们的视野"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w041",
+          "surface": "horizons",
+          "start": 239,
+          "end": 247,
+          "detail": {
+            "lemma": "horizon",
+            "ipa": "/həˈraɪzənz/",
+            "pos": "n.",
+            "common": "视野；地平线",
+            "context": "视野；地平线",
+            "phrase": {
+              "text": "broaden their horizons",
+              "meaning": "拓宽他们的视野"
+            },
+            "form": "原形：horizon"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w042",
+          "surface": "Several",
+          "start": 249,
+          "end": 256,
+          "detail": {
+            "lemma": "several",
+            "ipa": "/ˈsevrəl/",
+            "pos": "限定词",
+            "common": "几个；数个",
+            "context": "培训需要几名志愿者",
+            "phrase": {
+              "text": "Several volunteers are needed",
+              "meaning": "需要几名志愿者"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w043",
+          "surface": "volunteers",
+          "start": 257,
+          "end": 267,
+          "detail": {
+            "lemma": "volunteer",
+            "ipa": "/ˌvɑːlənˈtɪrz/",
+            "pos": "n. 复数",
+            "common": "志愿者",
+            "context": "协助培训或开展手机辅导的人",
+            "phrase": {
+              "text": "Several volunteers are needed",
+              "meaning": "需要几名志愿者"
+            },
+            "form": "原形：volunteer"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w044",
+          "surface": "are",
+          "start": 268,
+          "end": 271,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/ɑːr; ər/",
+            "pos": "v.",
+            "common": "是；be的复数形式",
+            "context": "是；be的复数形式",
+            "phrase": {
+              "text": "Several volunteers are needed",
+              "meaning": "需要几名志愿者"
+            },
+            "form": "原形：be"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w045",
+          "surface": "needed",
+          "start": 272,
+          "end": 278,
+          "detail": {
+            "lemma": "need",
+            "ipa": "/ˈniːdɪd/",
+            "pos": "v. 过去分词",
+            "common": "被需要",
+            "context": "本次培训需要志愿者",
+            "phrase": {
+              "text": "Several volunteers are needed",
+              "meaning": "需要几名志愿者"
+            },
+            "form": "原形：need"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w046",
+          "surface": "for",
+          "start": 279,
+          "end": 282,
+          "detail": {
+            "lemma": "for",
+            "ipa": "/fər; fɔːr/",
+            "pos": "prep.",
+            "common": "对于；为了；对应于",
+            "context": "为了；因；对于，引出对象、原因或活动"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w047",
+          "surface": "this",
+          "start": 283,
+          "end": 287,
+          "detail": {
+            "lemma": "this",
+            "ipa": "/ðɪs/",
+            "pos": "det.; pron.",
+            "common": "这个；这种",
+            "context": "这个；这种"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w048",
+          "surface": "training",
+          "start": 288,
+          "end": 296,
+          "detail": {
+            "lemma": "training",
+            "ipa": "/ˈtreɪnɪŋ/",
+            "pos": "n.",
+            "common": "培训；训练",
+            "context": "面向学生的急救培训"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w049",
+          "surface": "session",
+          "start": 297,
+          "end": 304,
+          "detail": {
+            "lemma": "session",
+            "ipa": "/ˈseʃən/",
+            "pos": "n.",
+            "common": "一场活动；一个环节",
+            "context": "本次急救培训"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w050",
+          "surface": "The",
+          "start": 306,
+          "end": 309,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "这；该（定冠词）",
+            "phrase": {
+              "text": "The main duties include",
+              "meaning": "主要职责包括……"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w051",
+          "surface": "main",
+          "start": 310,
+          "end": 314,
+          "detail": {
+            "lemma": "main",
+            "ipa": "/meɪn/",
+            "pos": "adj.",
+            "common": "主要的",
+            "context": "主要职责",
+            "phrase": {
+              "text": "The main duties include",
+              "meaning": "主要职责包括……"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w052",
+          "surface": "duties",
+          "start": 315,
+          "end": 321,
+          "detail": {
+            "lemma": "duty",
+            "ipa": "/ˈduːtiz/",
+            "pos": "n. 复数",
+            "common": "职责；任务",
+            "context": "志愿者需要承担的工作",
+            "phrase": {
+              "text": "The main duties include",
+              "meaning": "主要职责包括……"
+            },
+            "form": "原形：duty"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w053",
+          "surface": "include",
+          "start": 322,
+          "end": 329,
+          "detail": {
+            "lemma": "include",
+            "ipa": "/ɪnˈkluːd/",
+            "pos": "v.",
+            "common": "包括",
+            "context": "列举培训内容或志愿者职责",
+            "phrase": {
+              "text": "The main duties include",
+              "meaning": "主要职责包括……"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w054",
+          "surface": "registering",
+          "start": 330,
+          "end": 341,
+          "detail": {
+            "lemma": "register",
+            "ipa": "/ˈredʒɪstərɪŋ/",
+            "pos": "v. -ing形式",
+            "common": "登记；注册",
+            "context": "为参加培训的学生登记",
+            "form": "原形：register"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w055",
+          "surface": "participants",
+          "start": 342,
+          "end": 354,
+          "detail": {
+            "lemma": "participant",
+            "ipa": "/pɑːrˈtɪsɪpənts/",
+            "pos": "n.",
+            "common": "参与者",
+            "context": "参加急救培训的学生",
+            "form": "原形：participant"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w056",
+          "surface": "and",
+          "start": 355,
+          "end": 358,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w057",
+          "surface": "preparing",
+          "start": 359,
+          "end": 368,
+          "detail": {
+            "lemma": "prepare",
+            "ipa": "/prɪˈperɪŋ/",
+            "pos": "v. -ing形式",
+            "common": "准备",
+            "context": "准备急救培训材料",
+            "form": "原形：prepare"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w058",
+          "surface": "training",
+          "start": 369,
+          "end": 377,
+          "detail": {
+            "lemma": "training",
+            "ipa": "/ˈtreɪnɪŋ/",
+            "pos": "n.",
+            "common": "培训；训练",
+            "context": "面向学生的急救培训"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w059",
+          "surface": "materials",
+          "start": 378,
+          "end": 387,
+          "detail": {
+            "lemma": "material",
+            "ipa": "/məˈtɪriəlz/",
+            "pos": "n. 复数",
+            "common": "材料；资料",
+            "context": "培训使用的资料",
+            "form": "原形：material"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w060",
+          "surface": "Applicants",
+          "start": 389,
+          "end": 399,
+          "detail": {
+            "lemma": "applicant",
+            "ipa": "/ˈæplɪkənts/",
+            "pos": "n. 复数",
+            "common": "申请者",
+            "context": "报名担任志愿者的人",
+            "phrase": {
+              "text": "Applicants should be",
+              "meaning": "申请者应当……"
+            },
+            "form": "原形：applicant"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w061",
+          "surface": "should",
+          "start": 400,
+          "end": 406,
+          "detail": {
+            "lemma": "should",
+            "ipa": "/ʃəd; ʃʊd/",
+            "pos": "modal v.",
+            "common": "应该；应当",
+            "context": "应该；应当",
+            "phrase": {
+              "text": "Applicants should be",
+              "meaning": "申请者应当……"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w062",
+          "surface": "be",
+          "start": 407,
+          "end": 409,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动或进行时",
+            "context": "是；成为；构成被动或进行时",
+            "phrase": {
+              "text": "Applicants should be",
+              "meaning": "申请者应当……"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w063",
+          "surface": "responsible",
+          "start": 410,
+          "end": 421,
+          "detail": {
+            "lemma": "responsible",
+            "ipa": "/rɪˈspɑːnsəbəl/",
+            "pos": "adj.",
+            "common": "负责任的；有责任意识的",
+            "context": "负责任的；有责任意识的"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w064",
+          "surface": "and",
+          "start": 422,
+          "end": 425,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w065",
+          "surface": "available",
+          "start": 426,
+          "end": 435,
+          "detail": {
+            "lemma": "available",
+            "ipa": "/əˈveɪləbəl/",
+            "pos": "adj.",
+            "common": "有空的；可用的",
+            "context": "能够全程参加培训",
+            "phrase": {
+              "text": "available for the whole session",
+              "meaning": "能够全程参加培训"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w066",
+          "surface": "for",
+          "start": 436,
+          "end": 439,
+          "detail": {
+            "lemma": "for",
+            "ipa": "/fər; fɔːr/",
+            "pos": "prep.",
+            "common": "对于；为了；对应于",
+            "context": "为了；因；对于，引出对象、原因或活动",
+            "phrase": {
+              "text": "available for the whole session",
+              "meaning": "能够全程参加培训"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w067",
+          "surface": "the",
+          "start": 440,
+          "end": 443,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "这；该（定冠词）",
+            "phrase": {
+              "text": "available for the whole session",
+              "meaning": "能够全程参加培训"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w068",
+          "surface": "whole",
+          "start": 444,
+          "end": 449,
+          "detail": {
+            "lemma": "whole",
+            "ipa": "/hoʊl/",
+            "pos": "adj.",
+            "common": "整个的；全部的",
+            "context": "培训的全程",
+            "phrase": {
+              "text": "available for the whole session",
+              "meaning": "能够全程参加培训"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-012-w069",
+          "surface": "session",
+          "start": 450,
+          "end": 457,
+          "detail": {
+            "lemma": "session",
+            "ipa": "/ˈseʃən/",
+            "pos": "n.",
+            "common": "一场活动；一个环节",
+            "context": "本次急救培训",
+            "phrase": {
+              "text": "available for the whole session",
+              "meaning": "能够全程参加培训"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-10-wordblock-013",
+      "text": "Those who are interested may call 12345678 for further information. We look forward to your participation.",
+      "textSha256": "8cd160f82f65213daada1f68b31e35ce4538c370875170d6f596e3b908e6b103",
+      "items": [
+        {
+          "id": "prediction-10-wordblock-013-w001",
+          "surface": "Those",
+          "start": 0,
+          "end": 5,
+          "detail": {
+            "lemma": "those",
+            "ipa": "/ðoʊz/",
+            "pos": "pron.",
+            "common": "那些；那些人",
+            "context": "有兴趣了解并参加这次培训的同学",
+            "phrase": {
+              "text": "Those who are interested",
+              "meaning": "有兴趣的同学"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-013-w002",
+          "surface": "who",
+          "start": 6,
+          "end": 9,
+          "detail": {
+            "lemma": "who",
+            "ipa": "/huː/",
+            "pos": "关系代词",
+            "common": "谁；引导指人的定语从句",
+            "context": "引导定语从句，说明哪些同学感兴趣",
+            "phrase": {
+              "text": "Those who are interested",
+              "meaning": "有兴趣的同学"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-013-w003",
+          "surface": "are",
+          "start": 10,
+          "end": 13,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/ɑːr; ər/",
+            "pos": "v.",
+            "common": "是；be的复数形式",
+            "context": "是；be的复数形式",
+            "phrase": {
+              "text": "Those who are interested",
+              "meaning": "有兴趣的同学"
+            },
+            "form": "原形：be"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-013-w004",
+          "surface": "interested",
+          "start": 14,
+          "end": 24,
+          "detail": {
+            "lemma": "interested",
+            "ipa": "/ˈɪntrəstɪd/",
+            "pos": "adj.",
+            "common": "感兴趣的",
+            "context": "感兴趣的",
+            "phrase": {
+              "text": "Those who are interested",
+              "meaning": "有兴趣的同学"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-013-w005",
+          "surface": "may",
+          "start": 25,
+          "end": 28,
+          "detail": {
+            "lemma": "may",
+            "ipa": "/meɪ/",
+            "pos": "modal v.",
+            "common": "可以；可能",
+            "context": "可以，礼貌地说明可拨打电话咨询",
+            "phrase": {
+              "text": "may call 12345678",
+              "meaning": "可拨打12345678"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-013-w006",
+          "surface": "call",
+          "start": 29,
+          "end": 33,
+          "detail": {
+            "lemma": "call",
+            "ipa": "/kɔːl/",
+            "pos": "v.",
+            "common": "打电话；呼叫",
+            "context": "拨打后面的电话号码",
+            "phrase": {
+              "text": "may call 12345678",
+              "meaning": "可拨打12345678"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-013-w007",
+          "surface": "for",
+          "start": 43,
+          "end": 46,
+          "detail": {
+            "lemma": "for",
+            "ipa": "/fər; fɔːr/",
+            "pos": "prep.",
+            "common": "对于；为了；对应于",
+            "context": "为了；因；对于，引出对象、原因或活动",
+            "phrase": {
+              "text": "for further information",
+              "meaning": "了解更多信息"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-013-w008",
+          "surface": "further",
+          "start": 47,
+          "end": 54,
+          "detail": {
+            "lemma": "further",
+            "ipa": "/ˈfɜːrðər/",
+            "pos": "adj.",
+            "common": "更多的；进一步的",
+            "context": "更多的，修饰information",
+            "phrase": {
+              "text": "for further information",
+              "meaning": "了解更多信息"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-013-w009",
+          "surface": "information",
+          "start": 55,
+          "end": 66,
+          "detail": {
+            "lemma": "information",
+            "ipa": "/ˌɪnfərˈmeɪʃən/",
+            "pos": "n. 不可数",
+            "common": "信息；资料",
+            "context": "有关本次急救培训及志愿者招募的更多信息",
+            "phrase": {
+              "text": "for further information",
+              "meaning": "了解更多信息"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-013-w010",
+          "surface": "We",
+          "start": 68,
+          "end": 70,
+          "detail": {
+            "lemma": "we",
+            "ipa": "/wiː/",
+            "pos": "pron.",
+            "common": "我们",
+            "context": "发布告示的学生会工作人员"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-013-w011",
+          "surface": "look",
+          "start": 71,
+          "end": 75,
+          "detail": {
+            "lemma": "look",
+            "ipa": "/lʊk/",
+            "pos": "v.",
+            "common": "看；期待",
+            "context": "与forward to连用，表示期待",
+            "phrase": {
+              "text": "look forward to",
+              "meaning": "期待"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-013-w012",
+          "surface": "forward",
+          "start": 76,
+          "end": 83,
+          "detail": {
+            "lemma": "forward",
+            "ipa": "/ˈfɔːrwərd/",
+            "pos": "adv.",
+            "common": "向前",
+            "context": "与look和to连用表示期待",
+            "phrase": {
+              "text": "look forward to",
+              "meaning": "期待"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-013-w013",
+          "surface": "to",
+          "start": 84,
+          "end": 86,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "不定式标记或介词，连接动作与其对象",
+            "phrase": {
+              "text": "look forward to",
+              "meaning": "期待"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-013-w014",
+          "surface": "your",
+          "start": 87,
+          "end": 91,
+          "detail": {
+            "lemma": "your",
+            "ipa": "/jʊr/",
+            "pos": "限定词",
+            "common": "你的；你们的",
+            "context": "你的，指收信人或告示读者的"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-013-w015",
+          "surface": "participation",
+          "start": 92,
+          "end": 105,
+          "detail": {
+            "lemma": "participation",
+            "ipa": "/pɑːrˌtɪsɪˈpeɪʃən/",
+            "pos": "n.",
+            "common": "参与",
+            "context": "参与本次培训与志愿服务"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-10-wordblock-014",
+      "text": "The Student Union",
+      "textSha256": "02747a4d5cdd0caf02eb08f3bc32b0a57c6d8730c03eece4826fb920f8191b25",
+      "items": [
+        {
+          "id": "prediction-10-wordblock-014-w001",
+          "surface": "The",
+          "start": 0,
+          "end": 3,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "这；该（定冠词）"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-014-w002",
+          "surface": "Student",
+          "start": 4,
+          "end": 11,
+          "detail": {
+            "lemma": "student",
+            "ipa": "/ˈstuːdənt/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生",
+            "phrase": {
+              "text": "Student Union",
+              "meaning": "学生会"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-014-w003",
+          "surface": "Union",
+          "start": 12,
+          "end": 17,
+          "detail": {
+            "lemma": "union",
+            "ipa": "/ˈjuːniən/",
+            "pos": "n.",
+            "common": "联合会；协会",
+            "context": "Student Union，学生会",
+            "phrase": {
+              "text": "Student Union",
+              "meaning": "学生会"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-10-wordblock-015",
+      "text": "Notice",
+      "textSha256": "65659145569b894bd67d06e685509c2decc5b2ac5e18700c085a253506b0fb75",
+      "items": [
+        {
+          "id": "prediction-10-wordblock-015-w001",
+          "surface": "Notice",
+          "start": 0,
+          "end": 6,
+          "detail": {
+            "lemma": "notice",
+            "ipa": "/ˈnoʊtɪs/",
+            "pos": "n.",
+            "common": "告示；通知；注意",
+            "context": "向学生公布培训与招募事项的告示"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-10-wordblock-016",
+      "text": "May 6th, 2027",
+      "textSha256": "4c5cfbda961028cf33badeb02c6e1fb9fe172fc3aa67daa63c3e5e147d632849",
+      "items": [
+        {
+          "id": "prediction-10-wordblock-016-w001",
+          "surface": "May",
+          "start": 0,
+          "end": 3,
+          "detail": {
+            "lemma": "May",
+            "ipa": "/meɪ/",
+            "pos": "n.",
+            "common": "五月",
+            "context": "培训安排或告示发布日期中的月份"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-10-wordblock-017",
+      "text": "The purpose of this notice is to introduce a first-aid training session and recruit volunteers.",
+      "textSha256": "8cdee801ae0caa2debc957cc485c6d427b6a542c4334bbbf0a18dc6f0a001fbf",
+      "items": [
+        {
+          "id": "prediction-10-wordblock-017-w001",
+          "surface": "The",
+          "start": 0,
+          "end": 3,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "这；该（定冠词）",
+            "phrase": {
+              "text": "The purpose of this notice is to",
+              "meaning": "本告示的目的是……"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-017-w002",
+          "surface": "purpose",
+          "start": 4,
+          "end": 11,
+          "detail": {
+            "lemma": "purpose",
+            "ipa": "/ˈpɜːrpəs/",
+            "pos": "n.",
+            "common": "目的",
+            "context": "发布这则告示的目的",
+            "phrase": {
+              "text": "The purpose of this notice is to",
+              "meaning": "本告示的目的是……"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-017-w003",
+          "surface": "of",
+          "start": 12,
+          "end": 14,
+          "detail": {
+            "lemma": "of",
+            "ipa": "/əv; ʌv/",
+            "pos": "prep.",
+            "common": "的；属于；关于",
+            "context": "的；属于；关于",
+            "phrase": {
+              "text": "The purpose of this notice is to",
+              "meaning": "本告示的目的是……"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-017-w004",
+          "surface": "this",
+          "start": 15,
+          "end": 19,
+          "detail": {
+            "lemma": "this",
+            "ipa": "/ðɪs/",
+            "pos": "det.; pron.",
+            "common": "这个；这种",
+            "context": "这个；这种",
+            "phrase": {
+              "text": "The purpose of this notice is to",
+              "meaning": "本告示的目的是……"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-017-w005",
+          "surface": "notice",
+          "start": 20,
+          "end": 26,
+          "detail": {
+            "lemma": "notice",
+            "ipa": "/ˈnoʊtɪs/",
+            "pos": "n.",
+            "common": "告示；通知；注意",
+            "context": "向学生公布培训与招募事项的告示",
+            "phrase": {
+              "text": "The purpose of this notice is to",
+              "meaning": "本告示的目的是……"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-017-w006",
+          "surface": "is",
+          "start": 27,
+          "end": 29,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/ɪz/",
+            "pos": "v.",
+            "common": "是；be的第三人称单数形式",
+            "context": "是；be的第三人称单数形式",
+            "phrase": {
+              "text": "The purpose of this notice is to",
+              "meaning": "本告示的目的是……"
+            },
+            "form": "原形：be"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-017-w007",
+          "surface": "to",
+          "start": 30,
+          "end": 32,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "不定式标记或介词，连接动作与其对象",
+            "phrase": {
+              "text": "The purpose of this notice is to",
+              "meaning": "本告示的目的是……"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-017-w008",
+          "surface": "introduce",
+          "start": 33,
+          "end": 42,
+          "detail": {
+            "lemma": "introduce",
+            "ipa": "/ˌɪntrəˈduːs/",
+            "pos": "v.",
+            "common": "介绍；使初步了解",
+            "context": "介绍；使初步了解"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-017-w009",
+          "surface": "a",
+          "start": 43,
+          "end": 44,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个（不定冠词）",
+            "context": "一；一个（不定冠词）"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-017-w010",
+          "surface": "first-aid",
+          "start": 45,
+          "end": 54,
+          "detail": {
+            "lemma": "first aid",
+            "ipa": "/ˌfɜːrst ˈeɪd/",
+            "pos": "定语",
+            "common": "急救的",
+            "context": "修饰培训、技能或相关能力",
+            "phrase": {
+              "text": "first-aid training session",
+              "meaning": "急救培训"
+            },
+            "form": "原形：first aid"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-017-w011",
+          "surface": "training",
+          "start": 55,
+          "end": 63,
+          "detail": {
+            "lemma": "training",
+            "ipa": "/ˈtreɪnɪŋ/",
+            "pos": "n.",
+            "common": "培训；训练",
+            "context": "面向学生的急救培训",
+            "phrase": {
+              "text": "first-aid training session",
+              "meaning": "急救培训"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-017-w012",
+          "surface": "session",
+          "start": 64,
+          "end": 71,
+          "detail": {
+            "lemma": "session",
+            "ipa": "/ˈseʃən/",
+            "pos": "n.",
+            "common": "一场活动；一个环节",
+            "context": "本次急救培训",
+            "phrase": {
+              "text": "first-aid training session",
+              "meaning": "急救培训"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-017-w013",
+          "surface": "and",
+          "start": 72,
+          "end": 75,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-017-w014",
+          "surface": "recruit",
+          "start": 76,
+          "end": 83,
+          "detail": {
+            "lemma": "recruit",
+            "ipa": "/rɪˈkruːt/",
+            "pos": "v.",
+            "common": "招募",
+            "context": "招募参加服务的志愿者",
+            "phrase": {
+              "text": "recruit volunteers",
+              "meaning": "招募志愿者"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-017-w015",
+          "surface": "volunteers",
+          "start": 84,
+          "end": 94,
+          "detail": {
+            "lemma": "volunteer",
+            "ipa": "/ˌvɑːlənˈtɪrz/",
+            "pos": "n. 复数",
+            "common": "志愿者",
+            "context": "协助培训或开展手机辅导的人",
+            "phrase": {
+              "text": "recruit volunteers",
+              "meaning": "招募志愿者"
+            },
+            "form": "原形：volunteer"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-10-wordblock-018",
+      "text": "Scheduled for 2 p.m. on May 17th at the student centre, the session will include an introduction to first aid and supervised practice. It aims to improve students' ability to respond to emergencies. Several volunteers are needed for this training session. The main duties include handling registration and distributing training materials. Applicants should be well-organized and willing to assist throughout the session.",
+      "textSha256": "a75d81c5c3facf074abd6b6b96aeed2a2a0eaa23e3ced44ead3851865a6f8dae",
+      "items": [
+        {
+          "id": "prediction-10-wordblock-018-w001",
+          "surface": "Scheduled",
+          "start": 0,
+          "end": 9,
+          "detail": {
+            "lemma": "schedule",
+            "ipa": "/ˈskedʒuːld/",
+            "pos": "v. 过去分词",
+            "common": "安排；排定",
+            "context": "培训被安排在指定时间举行",
+            "phrase": {
+              "text": "Scheduled for",
+              "meaning": "安排在……"
+            },
+            "form": "原形：schedule"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w002",
+          "surface": "for",
+          "start": 10,
+          "end": 13,
+          "detail": {
+            "lemma": "for",
+            "ipa": "/fər; fɔːr/",
+            "pos": "prep.",
+            "common": "对于；为了；对应于",
+            "context": "为了；因；对于，引出对象、原因或活动",
+            "phrase": {
+              "text": "Scheduled for",
+              "meaning": "安排在……"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w003",
+          "surface": "p.m.",
+          "start": 16,
+          "end": 20,
+          "detail": {
+            "lemma": "p.m.",
+            "ipa": "/ˌpiː ˈem/",
+            "pos": "缩写",
+            "common": "下午；晚上",
+            "context": "下午，标明急救培训的开始时间"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w004",
+          "surface": "on",
+          "start": 21,
+          "end": 23,
+          "detail": {
+            "lemma": "on",
+            "ipa": "/ɑːn/",
+            "pos": "prep.",
+            "common": "在……上；关于；处于",
+            "context": "在……上；关于；处于"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w005",
+          "surface": "May",
+          "start": 24,
+          "end": 27,
+          "detail": {
+            "lemma": "May",
+            "ipa": "/meɪ/",
+            "pos": "n.",
+            "common": "五月",
+            "context": "培训安排或告示发布日期中的月份"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w006",
+          "surface": "at",
+          "start": 33,
+          "end": 35,
+          "detail": {
+            "lemma": "at",
+            "ipa": "/ət; æt/",
+            "pos": "prep.",
+            "common": "在某时刻或地点",
+            "context": "在某个时间或地点；在good at中表示擅长"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w007",
+          "surface": "the",
+          "start": 36,
+          "end": 39,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "这；该（定冠词）"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w008",
+          "surface": "student",
+          "start": 40,
+          "end": 47,
+          "detail": {
+            "lemma": "student",
+            "ipa": "/ˈstuːdənt/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生",
+            "phrase": {
+              "text": "student centre",
+              "meaning": "学生中心"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w009",
+          "surface": "centre",
+          "start": 48,
+          "end": 54,
+          "detail": {
+            "lemma": "centre",
+            "ipa": "/ˈsentər/",
+            "pos": "n.",
+            "common": "中心",
+            "context": "学生中心或社区中心",
+            "phrase": {
+              "text": "student centre",
+              "meaning": "学生中心"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w010",
+          "surface": "the",
+          "start": 56,
+          "end": 59,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "这；该（定冠词）"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w011",
+          "surface": "session",
+          "start": 60,
+          "end": 67,
+          "detail": {
+            "lemma": "session",
+            "ipa": "/ˈseʃən/",
+            "pos": "n.",
+            "common": "一场活动；一个环节",
+            "context": "本次急救培训"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w012",
+          "surface": "will",
+          "start": 68,
+          "end": 72,
+          "detail": {
+            "lemma": "will",
+            "ipa": "/wɪl/",
+            "pos": "modal v.",
+            "common": "将；会",
+            "context": "将；会，说明未来安排或承诺"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w013",
+          "surface": "include",
+          "start": 73,
+          "end": 80,
+          "detail": {
+            "lemma": "include",
+            "ipa": "/ɪnˈkluːd/",
+            "pos": "v.",
+            "common": "包括",
+            "context": "列举培训内容或志愿者职责"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w014",
+          "surface": "an",
+          "start": 81,
+          "end": 83,
+          "detail": {
+            "lemma": "an",
+            "ipa": "/ən; æn/",
+            "pos": "art.",
+            "common": "一；一个",
+            "context": "一；一个"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w015",
+          "surface": "introduction",
+          "start": 84,
+          "end": 96,
+          "detail": {
+            "lemma": "introduction",
+            "ipa": "/ˌɪntrəˈdʌkʃən/",
+            "pos": "n.",
+            "common": "介绍；引入",
+            "context": "介绍；引入"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w016",
+          "surface": "to",
+          "start": 97,
+          "end": 99,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "不定式标记或介词，连接动作与其对象"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w017",
+          "surface": "first",
+          "start": 100,
+          "end": 105,
+          "detail": {
+            "lemma": "first",
+            "ipa": "/fɜːrst/",
+            "pos": "定语",
+            "common": "首先；第一（的）",
+            "context": "在first aid中表示急救",
+            "phrase": {
+              "text": "first aid",
+              "meaning": "急救"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w018",
+          "surface": "aid",
+          "start": 106,
+          "end": 109,
+          "detail": {
+            "lemma": "aid",
+            "ipa": "/eɪd/",
+            "pos": "n.",
+            "common": "帮助；援助",
+            "context": "在 first aid 中指急救",
+            "phrase": {
+              "text": "first aid",
+              "meaning": "急救"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w019",
+          "surface": "and",
+          "start": 110,
+          "end": 113,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w020",
+          "surface": "supervised",
+          "start": 114,
+          "end": 124,
+          "detail": {
+            "lemma": "supervise",
+            "ipa": "/ˈsuːpərvaɪzd/",
+            "pos": "v. 过去分词",
+            "common": "有人监督或指导的",
+            "context": "在指导下进行的急救练习",
+            "phrase": {
+              "text": "supervised practice",
+              "meaning": "有人指导的练习"
+            },
+            "form": "原形：supervise"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w021",
+          "surface": "practice",
+          "start": 125,
+          "end": 133,
+          "detail": {
+            "lemma": "practice",
+            "ipa": "/ˈpræktɪs/",
+            "pos": "n.",
+            "common": "实践；练习",
+            "context": "实践；练习",
+            "phrase": {
+              "text": "supervised practice",
+              "meaning": "有人指导的练习"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w022",
+          "surface": "It",
+          "start": 135,
+          "end": 137,
+          "detail": {
+            "lemma": "it",
+            "ipa": "/ɪt/",
+            "pos": "pron.",
+            "common": "它；可作形式主语",
+            "context": "它；这件事，指前文的培训、报告或遗漏"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w023",
+          "surface": "aims",
+          "start": 138,
+          "end": 142,
+          "detail": {
+            "lemma": "aim",
+            "ipa": "/eɪmz/",
+            "pos": "v. 第三人称单数",
+            "common": "旨在；力求",
+            "context": "培训旨在提高学生的能力",
+            "form": "原形：aim"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w024",
+          "surface": "to",
+          "start": 143,
+          "end": 145,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "不定式标记或介词，连接动作与其对象"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w025",
+          "surface": "improve",
+          "start": 146,
+          "end": 153,
+          "detail": {
+            "lemma": "improve",
+            "ipa": "/ɪmˈpruːv/",
+            "pos": "v.",
+            "common": "提高；改善",
+            "context": "提高技能、能力或信心"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w026",
+          "surface": "students'",
+          "start": 154,
+          "end": 163,
+          "detail": {
+            "lemma": "student",
+            "ipa": "/ˈstuːdnts/",
+            "pos": "n. 所有格",
+            "common": "学生们的",
+            "context": "学生的，修饰急救技能或应对突发情况的能力",
+            "form": "原形：student"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w027",
+          "surface": "ability",
+          "start": 164,
+          "end": 171,
+          "detail": {
+            "lemma": "ability",
+            "ipa": "/əˈbɪləti/",
+            "pos": "n.",
+            "common": "能力",
+            "context": "学生应对突发情况的能力"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w028",
+          "surface": "to",
+          "start": 172,
+          "end": 174,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "不定式标记或介词，连接动作与其对象"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w029",
+          "surface": "respond",
+          "start": 175,
+          "end": 182,
+          "detail": {
+            "lemma": "respond",
+            "ipa": "/rɪˈspɑːnd/",
+            "pos": "v.",
+            "common": "应对；回应",
+            "context": "应对紧急情况",
+            "phrase": {
+              "text": "respond to emergencies",
+              "meaning": "应对紧急情况"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w030",
+          "surface": "to",
+          "start": 183,
+          "end": 185,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "不定式标记或介词，连接动作与其对象",
+            "phrase": {
+              "text": "respond to emergencies",
+              "meaning": "应对紧急情况"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w031",
+          "surface": "emergencies",
+          "start": 186,
+          "end": 197,
+          "detail": {
+            "lemma": "emergency",
+            "ipa": "/ɪˈmɜːrdʒənsiz/",
+            "pos": "n. 复数",
+            "common": "紧急情况",
+            "context": "需要急救或及时应对的突发情况",
+            "phrase": {
+              "text": "respond to emergencies",
+              "meaning": "应对紧急情况"
+            },
+            "form": "原形：emergency"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w032",
+          "surface": "Several",
+          "start": 199,
+          "end": 206,
+          "detail": {
+            "lemma": "several",
+            "ipa": "/ˈsevrəl/",
+            "pos": "限定词",
+            "common": "几个；数个",
+            "context": "培训需要几名志愿者",
+            "phrase": {
+              "text": "Several volunteers are needed",
+              "meaning": "需要几名志愿者"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w033",
+          "surface": "volunteers",
+          "start": 207,
+          "end": 217,
+          "detail": {
+            "lemma": "volunteer",
+            "ipa": "/ˌvɑːlənˈtɪrz/",
+            "pos": "n. 复数",
+            "common": "志愿者",
+            "context": "协助培训或开展手机辅导的人",
+            "phrase": {
+              "text": "Several volunteers are needed",
+              "meaning": "需要几名志愿者"
+            },
+            "form": "原形：volunteer"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w034",
+          "surface": "are",
+          "start": 218,
+          "end": 221,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/ɑːr; ər/",
+            "pos": "v.",
+            "common": "是；be的复数形式",
+            "context": "是；be的复数形式",
+            "phrase": {
+              "text": "Several volunteers are needed",
+              "meaning": "需要几名志愿者"
+            },
+            "form": "原形：be"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w035",
+          "surface": "needed",
+          "start": 222,
+          "end": 228,
+          "detail": {
+            "lemma": "need",
+            "ipa": "/ˈniːdɪd/",
+            "pos": "v. 过去分词",
+            "common": "被需要",
+            "context": "本次培训需要志愿者",
+            "phrase": {
+              "text": "Several volunteers are needed",
+              "meaning": "需要几名志愿者"
+            },
+            "form": "原形：need"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w036",
+          "surface": "for",
+          "start": 229,
+          "end": 232,
+          "detail": {
+            "lemma": "for",
+            "ipa": "/fər; fɔːr/",
+            "pos": "prep.",
+            "common": "对于；为了；对应于",
+            "context": "为了；因；对于，引出对象、原因或活动"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w037",
+          "surface": "this",
+          "start": 233,
+          "end": 237,
+          "detail": {
+            "lemma": "this",
+            "ipa": "/ðɪs/",
+            "pos": "det.; pron.",
+            "common": "这个；这种",
+            "context": "这个；这种"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w038",
+          "surface": "training",
+          "start": 238,
+          "end": 246,
+          "detail": {
+            "lemma": "training",
+            "ipa": "/ˈtreɪnɪŋ/",
+            "pos": "n.",
+            "common": "培训；训练",
+            "context": "面向学生的急救培训"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w039",
+          "surface": "session",
+          "start": 247,
+          "end": 254,
+          "detail": {
+            "lemma": "session",
+            "ipa": "/ˈseʃən/",
+            "pos": "n.",
+            "common": "一场活动；一个环节",
+            "context": "本次急救培训"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w040",
+          "surface": "The",
+          "start": 256,
+          "end": 259,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "这；该（定冠词）",
+            "phrase": {
+              "text": "The main duties include",
+              "meaning": "主要职责包括……"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w041",
+          "surface": "main",
+          "start": 260,
+          "end": 264,
+          "detail": {
+            "lemma": "main",
+            "ipa": "/meɪn/",
+            "pos": "adj.",
+            "common": "主要的",
+            "context": "主要职责",
+            "phrase": {
+              "text": "The main duties include",
+              "meaning": "主要职责包括……"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w042",
+          "surface": "duties",
+          "start": 265,
+          "end": 271,
+          "detail": {
+            "lemma": "duty",
+            "ipa": "/ˈduːtiz/",
+            "pos": "n. 复数",
+            "common": "职责；任务",
+            "context": "志愿者需要承担的工作",
+            "phrase": {
+              "text": "The main duties include",
+              "meaning": "主要职责包括……"
+            },
+            "form": "原形：duty"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w043",
+          "surface": "include",
+          "start": 272,
+          "end": 279,
+          "detail": {
+            "lemma": "include",
+            "ipa": "/ɪnˈkluːd/",
+            "pos": "v.",
+            "common": "包括",
+            "context": "列举培训内容或志愿者职责",
+            "phrase": {
+              "text": "The main duties include",
+              "meaning": "主要职责包括……"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w044",
+          "surface": "handling",
+          "start": 280,
+          "end": 288,
+          "detail": {
+            "lemma": "handle",
+            "ipa": "/ˈhændlɪŋ/",
+            "pos": "v. -ing形式",
+            "common": "办理；处理",
+            "context": "办理培训登记",
+            "phrase": {
+              "text": "handling registration",
+              "meaning": "办理登记"
+            },
+            "form": "原形：handle"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w045",
+          "surface": "registration",
+          "start": 289,
+          "end": 301,
+          "detail": {
+            "lemma": "registration",
+            "ipa": "/ˌredʒɪˈstreɪʃən/",
+            "pos": "n.",
+            "common": "登记；注册",
+            "context": "培训参加者的登记工作",
+            "phrase": {
+              "text": "handling registration",
+              "meaning": "办理登记"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w046",
+          "surface": "and",
+          "start": 302,
+          "end": 305,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w047",
+          "surface": "distributing",
+          "start": 306,
+          "end": 318,
+          "detail": {
+            "lemma": "distribute",
+            "ipa": "/dɪˈstrɪbjuːtɪŋ/",
+            "pos": "v. -ing形式",
+            "common": "分发；分配",
+            "context": "分发急救培训材料",
+            "phrase": {
+              "text": "distributing training materials",
+              "meaning": "分发培训材料"
+            },
+            "form": "原形：distribute"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w048",
+          "surface": "training",
+          "start": 319,
+          "end": 327,
+          "detail": {
+            "lemma": "training",
+            "ipa": "/ˈtreɪnɪŋ/",
+            "pos": "n.",
+            "common": "培训；训练",
+            "context": "面向学生的急救培训",
+            "phrase": {
+              "text": "distributing training materials",
+              "meaning": "分发培训材料"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w049",
+          "surface": "materials",
+          "start": 328,
+          "end": 337,
+          "detail": {
+            "lemma": "material",
+            "ipa": "/məˈtɪriəlz/",
+            "pos": "n. 复数",
+            "common": "材料；资料",
+            "context": "培训使用的资料",
+            "phrase": {
+              "text": "distributing training materials",
+              "meaning": "分发培训材料"
+            },
+            "form": "原形：material"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w050",
+          "surface": "Applicants",
+          "start": 339,
+          "end": 349,
+          "detail": {
+            "lemma": "applicant",
+            "ipa": "/ˈæplɪkənts/",
+            "pos": "n. 复数",
+            "common": "申请者",
+            "context": "报名担任志愿者的人",
+            "phrase": {
+              "text": "Applicants should be",
+              "meaning": "申请者应当……"
+            },
+            "form": "原形：applicant"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w051",
+          "surface": "should",
+          "start": 350,
+          "end": 356,
+          "detail": {
+            "lemma": "should",
+            "ipa": "/ʃəd; ʃʊd/",
+            "pos": "modal v.",
+            "common": "应该；应当",
+            "context": "应该；应当",
+            "phrase": {
+              "text": "Applicants should be",
+              "meaning": "申请者应当……"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w052",
+          "surface": "be",
+          "start": 357,
+          "end": 359,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动或进行时",
+            "context": "是；成为；构成被动或进行时",
+            "phrase": {
+              "text": "Applicants should be",
+              "meaning": "申请者应当……"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w053",
+          "surface": "well-organized",
+          "start": 360,
+          "end": 374,
+          "detail": {
+            "lemma": "well-organized",
+            "ipa": "/ˌwel ˈɔːrɡənaɪzd/",
+            "pos": "adj.",
+            "common": "有条理的",
+            "context": "志愿者应具备的做事有条理的特点"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w054",
+          "surface": "and",
+          "start": 375,
+          "end": 378,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w055",
+          "surface": "willing",
+          "start": 379,
+          "end": 386,
+          "detail": {
+            "lemma": "willing",
+            "ipa": "/ˈwɪlɪŋ/",
+            "pos": "adj.",
+            "common": "愿意的",
+            "context": "愿意全程协助培训",
+            "phrase": {
+              "text": "willing to assist",
+              "meaning": "愿意协助"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w056",
+          "surface": "to",
+          "start": 387,
+          "end": 389,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "不定式标记或介词，连接动作与其对象",
+            "phrase": {
+              "text": "willing to assist",
+              "meaning": "愿意协助"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w057",
+          "surface": "assist",
+          "start": 390,
+          "end": 396,
+          "detail": {
+            "lemma": "assist",
+            "ipa": "/əˈsɪst/",
+            "pos": "v.",
+            "common": "帮助；辅助",
+            "context": "帮助；辅助",
+            "phrase": {
+              "text": "willing to assist",
+              "meaning": "愿意协助"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w058",
+          "surface": "throughout",
+          "start": 397,
+          "end": 407,
+          "detail": {
+            "lemma": "throughout",
+            "ipa": "/θruːˈaʊt/",
+            "pos": "prep.",
+            "common": "在整个……期间",
+            "context": "在培训全程提供协助",
+            "phrase": {
+              "text": "throughout the session",
+              "meaning": "在培训全程"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w059",
+          "surface": "the",
+          "start": 408,
+          "end": 411,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "这；该（定冠词）",
+            "phrase": {
+              "text": "throughout the session",
+              "meaning": "在培训全程"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-018-w060",
+          "surface": "session",
+          "start": 412,
+          "end": 419,
+          "detail": {
+            "lemma": "session",
+            "ipa": "/ˈseʃən/",
+            "pos": "n.",
+            "common": "一场活动；一个环节",
+            "context": "本次急救培训",
+            "phrase": {
+              "text": "throughout the session",
+              "meaning": "在培训全程"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-10-wordblock-019",
+      "text": "If interested, please apply at the Student Union office by May 12th. Your support will help the training run smoothly, and we look forward to welcoming you.",
+      "textSha256": "04cf521e3bdcdb6823b088da0978f7adcfa0a8a9dba3cea7dbbab6dcb8efe0d7",
+      "items": [
+        {
+          "id": "prediction-10-wordblock-019-w001",
+          "surface": "If",
+          "start": 0,
+          "end": 2,
+          "detail": {
+            "lemma": "if",
+            "ipa": "/ɪf/",
+            "pos": "conj.",
+            "common": "如果",
+            "context": "如果"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-019-w002",
+          "surface": "interested",
+          "start": 3,
+          "end": 13,
+          "detail": {
+            "lemma": "interested",
+            "ipa": "/ˈɪntrəstɪd/",
+            "pos": "adj.",
+            "common": "感兴趣的",
+            "context": "感兴趣的"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-019-w003",
+          "surface": "please",
+          "start": 15,
+          "end": 21,
+          "detail": {
+            "lemma": "please",
+            "ipa": "/pliːz/",
+            "pos": "adv.",
+            "common": "请",
+            "context": "礼貌地邀请有意者报名"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-019-w004",
+          "surface": "apply",
+          "start": 22,
+          "end": 27,
+          "detail": {
+            "lemma": "apply",
+            "ipa": "/əˈplaɪ/",
+            "pos": "v.",
+            "common": "申请；应用",
+            "context": "申请担任本次培训的志愿者"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-019-w005",
+          "surface": "at",
+          "start": 28,
+          "end": 30,
+          "detail": {
+            "lemma": "at",
+            "ipa": "/ət; æt/",
+            "pos": "prep.",
+            "common": "在某时刻或地点",
+            "context": "在某个时间或地点；在good at中表示擅长"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-019-w006",
+          "surface": "the",
+          "start": 31,
+          "end": 34,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "这；该（定冠词）"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-019-w007",
+          "surface": "Student",
+          "start": 35,
+          "end": 42,
+          "detail": {
+            "lemma": "student",
+            "ipa": "/ˈstuːdənt/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生",
+            "phrase": {
+              "text": "Student Union",
+              "meaning": "学生会"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-019-w008",
+          "surface": "Union",
+          "start": 43,
+          "end": 48,
+          "detail": {
+            "lemma": "union",
+            "ipa": "/ˈjuːniən/",
+            "pos": "n.",
+            "common": "联合会；协会",
+            "context": "Student Union，学生会",
+            "phrase": {
+              "text": "Student Union",
+              "meaning": "学生会"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-019-w009",
+          "surface": "office",
+          "start": 49,
+          "end": 55,
+          "detail": {
+            "lemma": "office",
+            "ipa": "/ˈɔːfɪs/",
+            "pos": "n.",
+            "common": "办公室",
+            "context": "接收志愿者报名的学生会办公室"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-019-w010",
+          "surface": "by",
+          "start": 56,
+          "end": 58,
+          "detail": {
+            "lemma": "by",
+            "ipa": "/baɪ/",
+            "pos": "prep.",
+            "common": "由；被",
+            "context": "在……之前；由，具体见本句搭配"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-019-w011",
+          "surface": "May",
+          "start": 59,
+          "end": 62,
+          "detail": {
+            "lemma": "May",
+            "ipa": "/meɪ/",
+            "pos": "n.",
+            "common": "五月",
+            "context": "培训安排或告示发布日期中的月份"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-019-w012",
+          "surface": "Your",
+          "start": 69,
+          "end": 73,
+          "detail": {
+            "lemma": "your",
+            "ipa": "/jʊr/",
+            "pos": "限定词",
+            "common": "你的；你们的",
+            "context": "你的，指收信人或告示读者的"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-019-w013",
+          "surface": "support",
+          "start": 74,
+          "end": 81,
+          "detail": {
+            "lemma": "support",
+            "ipa": "/səˈpɔːrt/",
+            "pos": "n.",
+            "common": "支持；帮助",
+            "context": "志愿者提供的支持或一对一帮助"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-019-w014",
+          "surface": "will",
+          "start": 82,
+          "end": 86,
+          "detail": {
+            "lemma": "will",
+            "ipa": "/wɪl/",
+            "pos": "modal v.",
+            "common": "将；会",
+            "context": "将；会，说明未来安排或承诺"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-019-w015",
+          "surface": "help",
+          "start": 87,
+          "end": 91,
+          "detail": {
+            "lemma": "help",
+            "ipa": "/help/",
+            "pos": "v.",
+            "common": "帮助",
+            "context": "帮助"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-019-w016",
+          "surface": "the",
+          "start": 92,
+          "end": 95,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "这；该（定冠词）"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-019-w017",
+          "surface": "training",
+          "start": 96,
+          "end": 104,
+          "detail": {
+            "lemma": "training",
+            "ipa": "/ˈtreɪnɪŋ/",
+            "pos": "n.",
+            "common": "培训；训练",
+            "context": "面向学生的急救培训"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-019-w018",
+          "surface": "run",
+          "start": 105,
+          "end": 108,
+          "detail": {
+            "lemma": "run",
+            "ipa": "/rʌn/",
+            "pos": "v.",
+            "common": "进行；运行",
+            "context": "培训顺利开展",
+            "phrase": {
+              "text": "run smoothly",
+              "meaning": "顺利开展"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-019-w019",
+          "surface": "smoothly",
+          "start": 109,
+          "end": 117,
+          "detail": {
+            "lemma": "smoothly",
+            "ipa": "/ˈsmuːðli/",
+            "pos": "adv.",
+            "common": "顺利地",
+            "context": "使培训顺利开展",
+            "phrase": {
+              "text": "run smoothly",
+              "meaning": "顺利开展"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-019-w020",
+          "surface": "and",
+          "start": 119,
+          "end": 122,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-019-w021",
+          "surface": "we",
+          "start": 123,
+          "end": 125,
+          "detail": {
+            "lemma": "we",
+            "ipa": "/wiː/",
+            "pos": "pron.",
+            "common": "我们",
+            "context": "发布告示的学生会工作人员"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-019-w022",
+          "surface": "look",
+          "start": 126,
+          "end": 130,
+          "detail": {
+            "lemma": "look",
+            "ipa": "/lʊk/",
+            "pos": "v.",
+            "common": "看；期待",
+            "context": "与forward to连用，表示期待",
+            "phrase": {
+              "text": "look forward to",
+              "meaning": "期待"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-019-w023",
+          "surface": "forward",
+          "start": 131,
+          "end": 138,
+          "detail": {
+            "lemma": "forward",
+            "ipa": "/ˈfɔːrwərd/",
+            "pos": "adv.",
+            "common": "向前",
+            "context": "与look和to连用表示期待",
+            "phrase": {
+              "text": "look forward to",
+              "meaning": "期待"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-019-w024",
+          "surface": "to",
+          "start": 139,
+          "end": 141,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "不定式标记或介词，连接动作与其对象",
+            "phrase": {
+              "text": "look forward to",
+              "meaning": "期待"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-019-w025",
+          "surface": "welcoming",
+          "start": 142,
+          "end": 151,
+          "detail": {
+            "lemma": "welcome",
+            "ipa": "/ˈwelkəmɪŋ/",
+            "pos": "v. -ing形式",
+            "common": "欢迎",
+            "context": "欢迎申请者加入志愿服务",
+            "form": "原形：welcome"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-019-w026",
+          "surface": "you",
+          "start": 152,
+          "end": 155,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "你；你们，指邮件收信人或告示读者"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-10-wordblock-020",
+      "text": "The Student Union",
+      "textSha256": "02747a4d5cdd0caf02eb08f3bc32b0a57c6d8730c03eece4826fb920f8191b25",
+      "items": [
+        {
+          "id": "prediction-10-wordblock-020-w001",
+          "surface": "The",
+          "start": 0,
+          "end": 3,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "这；该（定冠词）"
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-020-w002",
+          "surface": "Student",
+          "start": 4,
+          "end": 11,
+          "detail": {
+            "lemma": "student",
+            "ipa": "/ˈstuːdənt/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生",
+            "phrase": {
+              "text": "Student Union",
+              "meaning": "学生会"
+            }
+          }
+        },
+        {
+          "id": "prediction-10-wordblock-020-w003",
+          "surface": "Union",
+          "start": 12,
+          "end": 17,
+          "detail": {
+            "lemma": "union",
+            "ipa": "/ˈjuːniən/",
+            "pos": "n.",
+            "common": "联合会；协会",
+            "context": "Student Union，学生会",
+            "phrase": {
+              "text": "Student Union",
+              "meaning": "学生会"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

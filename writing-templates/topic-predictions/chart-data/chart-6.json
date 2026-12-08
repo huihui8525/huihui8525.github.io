@@ -1,0 +1,742 @@
+{
+  "number": 6,
+  "title": "课外阅读方式与目的",
+  "name": "某高校学生阅读方式和目的",
+  "theme": {
+    "text": "extracurricular reading methods and purposes",
+    "cn": "",
+    "value": "",
+    "label": "",
+    "id": "chart-6-01"
+  },
+  "kind": "动态＋静态双图表",
+  "leftTitle": "主要课外阅读方式占比变化",
+  "rightTitle": "2026年课外阅读的主要目的",
+  "leftType": "grouped",
+  "leftLabels": [
+    "纸质阅读",
+    "电子阅读",
+    "有声阅读"
+  ],
+  "leftValues": [
+    [
+      58,
+      32,
+      10
+    ],
+    [
+      39,
+      46,
+      15
+    ]
+  ],
+  "series": [
+    "2022年",
+    "2026年"
+  ],
+  "rightType": "horizontal",
+  "rightLabels": [
+    "拓宽知识",
+    "兴趣娱乐",
+    "辅助专业学习",
+    "其他目的"
+  ],
+  "rightValues": [
+    36,
+    29,
+    24,
+    11
+  ],
+  "note": "图一两年均调查有课外阅读经历的学生，各选一种主要方式；图二调查2026年受访学生，单选。",
+  "leftRows": [
+    {
+      "text": "Paper reading",
+      "cn": "纸质阅读",
+      "value": "58% → 39%",
+      "label": "",
+      "id": "chart-6-02"
+    },
+    {
+      "text": "digital reading",
+      "cn": "电子阅读",
+      "value": "32% → 46%",
+      "label": "",
+      "id": "chart-6-03"
+    },
+    {
+      "text": "audiobooks",
+      "cn": "有声读物",
+      "value": "10% → 15%",
+      "label": "",
+      "id": "chart-6-04"
+    }
+  ],
+  "rightRows": [
+    {
+      "text": "broadening knowledge",
+      "cn": "拓宽知识",
+      "value": "36%",
+      "label": "",
+      "id": "chart-6-05"
+    },
+    {
+      "text": "personal enjoyment",
+      "cn": "兴趣娱乐",
+      "value": "29%",
+      "label": "",
+      "id": "chart-6-06"
+    },
+    {
+      "text": "academic study",
+      "cn": "辅助专业学习",
+      "value": "24%",
+      "label": "",
+      "id": "chart-6-07"
+    },
+    {
+      "text": "other purposes",
+      "cn": "其他目的",
+      "value": "11%",
+      "label": "",
+      "id": "chart-6-08"
+    }
+  ],
+  "benefitTitle": "阅读获益",
+  "benefits": [
+    {
+      "text": "acquiring new knowledge and perspectives",
+      "cn": "获得新知识和新视角",
+      "value": "",
+      "label": "",
+      "id": "chart-6-10"
+    },
+    {
+      "text": "enriching spiritual lives",
+      "cn": "丰富精神生活",
+      "value": "",
+      "label": "",
+      "id": "chart-6-11"
+    },
+    {
+      "text": "making our study more convenient",
+      "cn": "方便",
+      "value": "",
+      "label": "",
+      "id": "chart-6-12"
+    }
+  ],
+  "reason2Title": "数字服务技术发展",
+  "reason2": {
+    "text": "On the supply side, technological advances have fueled growth and innovation in the digital-service industry, making its products and services more efficient, reliable and affordable.",
+    "cn": "在供给端，技术进步推动了数字服务行业的增长与创新，使其产品和服务更加高效、可靠且价格更可负担。",
+    "value": "",
+    "label": "",
+    "id": "chart-6-13"
+  },
+  "reason3Title": "数字化转型带来的学习需求",
+  "reason3": {
+    "text": "At a deeper level, digital transformation has generated a growing need for online learning.",
+    "cn": "在更深层次上，数字化转型催生了对在线学习日益增长的需求。",
+    "value": "",
+    "label": "",
+    "id": "chart-6-14"
+  },
+  "lead": {
+    "text": "Several factors may account for this pattern.",
+    "cn": "",
+    "value": "",
+    "label": "",
+    "id": "chart-6-09"
+  },
+  "path": "/baoge/reading-review/writing-templates/topic-predictions/large/chart/6/",
+  "blocks": [
+    {
+      "text": "extracurricular reading methods and purposes",
+      "cn": "",
+      "value": "",
+      "label": "",
+      "id": "chart-6-01",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 15,
+          "surface": "extracurricular",
+          "key": "extracurricular"
+        },
+        {
+          "start": 16,
+          "end": 23,
+          "surface": "reading",
+          "key": "reading"
+        },
+        {
+          "start": 24,
+          "end": 31,
+          "surface": "methods",
+          "key": "methods"
+        },
+        {
+          "start": 32,
+          "end": 35,
+          "surface": "and",
+          "key": "and"
+        },
+        {
+          "start": 36,
+          "end": 44,
+          "surface": "purposes",
+          "key": "purposes"
+        }
+      ]
+    },
+    {
+      "text": "Paper reading",
+      "cn": "纸质阅读",
+      "value": "58% → 39%",
+      "label": "",
+      "id": "chart-6-02",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "Paper",
+          "key": "paper"
+        },
+        {
+          "start": 6,
+          "end": 13,
+          "surface": "reading",
+          "key": "reading"
+        }
+      ]
+    },
+    {
+      "text": "digital reading",
+      "cn": "电子阅读",
+      "value": "32% → 46%",
+      "label": "",
+      "id": "chart-6-03",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "digital",
+          "key": "digital"
+        },
+        {
+          "start": 8,
+          "end": 15,
+          "surface": "reading",
+          "key": "reading"
+        }
+      ]
+    },
+    {
+      "text": "audiobooks",
+      "cn": "有声读物",
+      "value": "10% → 15%",
+      "label": "",
+      "id": "chart-6-04",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "audiobooks",
+          "key": "audiobooks"
+        }
+      ]
+    },
+    {
+      "text": "broadening knowledge",
+      "cn": "拓宽知识",
+      "value": "36%",
+      "label": "",
+      "id": "chart-6-05",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "broadening",
+          "key": "broadening"
+        },
+        {
+          "start": 11,
+          "end": 20,
+          "surface": "knowledge",
+          "key": "knowledge"
+        }
+      ]
+    },
+    {
+      "text": "personal enjoyment",
+      "cn": "兴趣娱乐",
+      "value": "29%",
+      "label": "",
+      "id": "chart-6-06",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "personal",
+          "key": "personal"
+        },
+        {
+          "start": 9,
+          "end": 18,
+          "surface": "enjoyment",
+          "key": "enjoyment"
+        }
+      ]
+    },
+    {
+      "text": "academic study",
+      "cn": "辅助专业学习",
+      "value": "24%",
+      "label": "",
+      "id": "chart-6-07",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "academic",
+          "key": "academic"
+        },
+        {
+          "start": 9,
+          "end": 14,
+          "surface": "study",
+          "key": "study"
+        }
+      ]
+    },
+    {
+      "text": "other purposes",
+      "cn": "其他目的",
+      "value": "11%",
+      "label": "",
+      "id": "chart-6-08",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "other",
+          "key": "other"
+        },
+        {
+          "start": 6,
+          "end": 14,
+          "surface": "purposes",
+          "key": "purposes"
+        }
+      ]
+    },
+    {
+      "text": "Several factors may account for this pattern.",
+      "cn": "",
+      "value": "",
+      "label": "",
+      "id": "chart-6-09",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "Several",
+          "key": "several"
+        },
+        {
+          "start": 8,
+          "end": 15,
+          "surface": "factors",
+          "key": "factors"
+        },
+        {
+          "start": 16,
+          "end": 19,
+          "surface": "may",
+          "key": "may"
+        },
+        {
+          "start": 20,
+          "end": 27,
+          "surface": "account",
+          "key": "account"
+        },
+        {
+          "start": 28,
+          "end": 31,
+          "surface": "for",
+          "key": "for"
+        },
+        {
+          "start": 32,
+          "end": 36,
+          "surface": "this",
+          "key": "this"
+        },
+        {
+          "start": 37,
+          "end": 44,
+          "surface": "pattern",
+          "key": "pattern"
+        }
+      ]
+    },
+    {
+      "text": "acquiring new knowledge and perspectives",
+      "cn": "获得新知识和新视角",
+      "value": "",
+      "label": "",
+      "id": "chart-6-10",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "acquiring",
+          "key": "acquiring"
+        },
+        {
+          "start": 10,
+          "end": 13,
+          "surface": "new",
+          "key": "new"
+        },
+        {
+          "start": 14,
+          "end": 23,
+          "surface": "knowledge",
+          "key": "knowledge"
+        },
+        {
+          "start": 24,
+          "end": 27,
+          "surface": "and",
+          "key": "and"
+        },
+        {
+          "start": 28,
+          "end": 40,
+          "surface": "perspectives",
+          "key": "perspectives"
+        }
+      ]
+    },
+    {
+      "text": "enriching spiritual lives",
+      "cn": "丰富精神生活",
+      "value": "",
+      "label": "",
+      "id": "chart-6-11",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "enriching",
+          "key": "enriching"
+        },
+        {
+          "start": 10,
+          "end": 19,
+          "surface": "spiritual",
+          "key": "spiritual"
+        },
+        {
+          "start": 20,
+          "end": 25,
+          "surface": "lives",
+          "key": "lives"
+        }
+      ]
+    },
+    {
+      "text": "making our study more convenient",
+      "cn": "方便",
+      "value": "",
+      "label": "",
+      "id": "chart-6-12",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "making",
+          "key": "making"
+        },
+        {
+          "start": 7,
+          "end": 10,
+          "surface": "our",
+          "key": "our"
+        },
+        {
+          "start": 11,
+          "end": 16,
+          "surface": "study",
+          "key": "study"
+        },
+        {
+          "start": 17,
+          "end": 21,
+          "surface": "more",
+          "key": "more"
+        },
+        {
+          "start": 22,
+          "end": 32,
+          "surface": "convenient",
+          "key": "convenient"
+        }
+      ]
+    },
+    {
+      "text": "On the supply side, technological advances have fueled growth and innovation in the digital-service industry, making its products and services more efficient, reliable and affordable.",
+      "cn": "在供给端，技术进步推动了数字服务行业的增长与创新，使其产品和服务更加高效、可靠且价格更可负担。",
+      "value": "",
+      "label": "",
+      "id": "chart-6-13",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 2,
+          "surface": "On",
+          "key": "on"
+        },
+        {
+          "start": 3,
+          "end": 6,
+          "surface": "the",
+          "key": "the"
+        },
+        {
+          "start": 7,
+          "end": 13,
+          "surface": "supply",
+          "key": "supply"
+        },
+        {
+          "start": 14,
+          "end": 18,
+          "surface": "side",
+          "key": "side"
+        },
+        {
+          "start": 20,
+          "end": 33,
+          "surface": "technological",
+          "key": "technological"
+        },
+        {
+          "start": 34,
+          "end": 42,
+          "surface": "advances",
+          "key": "advances"
+        },
+        {
+          "start": 43,
+          "end": 47,
+          "surface": "have",
+          "key": "have"
+        },
+        {
+          "start": 48,
+          "end": 54,
+          "surface": "fueled",
+          "key": "fueled"
+        },
+        {
+          "start": 55,
+          "end": 61,
+          "surface": "growth",
+          "key": "growth"
+        },
+        {
+          "start": 62,
+          "end": 65,
+          "surface": "and",
+          "key": "and"
+        },
+        {
+          "start": 66,
+          "end": 76,
+          "surface": "innovation",
+          "key": "innovation"
+        },
+        {
+          "start": 77,
+          "end": 79,
+          "surface": "in",
+          "key": "in"
+        },
+        {
+          "start": 80,
+          "end": 83,
+          "surface": "the",
+          "key": "the"
+        },
+        {
+          "start": 84,
+          "end": 99,
+          "surface": "digital-service",
+          "key": "digital-service"
+        },
+        {
+          "start": 100,
+          "end": 108,
+          "surface": "industry",
+          "key": "industry"
+        },
+        {
+          "start": 110,
+          "end": 116,
+          "surface": "making",
+          "key": "making"
+        },
+        {
+          "start": 117,
+          "end": 120,
+          "surface": "its",
+          "key": "its"
+        },
+        {
+          "start": 121,
+          "end": 129,
+          "surface": "products",
+          "key": "products"
+        },
+        {
+          "start": 130,
+          "end": 133,
+          "surface": "and",
+          "key": "and"
+        },
+        {
+          "start": 134,
+          "end": 142,
+          "surface": "services",
+          "key": "services"
+        },
+        {
+          "start": 143,
+          "end": 147,
+          "surface": "more",
+          "key": "more"
+        },
+        {
+          "start": 148,
+          "end": 157,
+          "surface": "efficient",
+          "key": "efficient"
+        },
+        {
+          "start": 159,
+          "end": 167,
+          "surface": "reliable",
+          "key": "reliable"
+        },
+        {
+          "start": 168,
+          "end": 171,
+          "surface": "and",
+          "key": "and"
+        },
+        {
+          "start": 172,
+          "end": 182,
+          "surface": "affordable",
+          "key": "affordable"
+        }
+      ]
+    },
+    {
+      "text": "At a deeper level, digital transformation has generated a growing need for online learning.",
+      "cn": "在更深层次上，数字化转型催生了对在线学习日益增长的需求。",
+      "value": "",
+      "label": "",
+      "id": "chart-6-14",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 2,
+          "surface": "At",
+          "key": "at"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "surface": "a",
+          "key": "a"
+        },
+        {
+          "start": 5,
+          "end": 11,
+          "surface": "deeper",
+          "key": "deeper"
+        },
+        {
+          "start": 12,
+          "end": 17,
+          "surface": "level",
+          "key": "level"
+        },
+        {
+          "start": 19,
+          "end": 26,
+          "surface": "digital",
+          "key": "digital"
+        },
+        {
+          "start": 27,
+          "end": 41,
+          "surface": "transformation",
+          "key": "transformation"
+        },
+        {
+          "start": 42,
+          "end": 45,
+          "surface": "has",
+          "key": "has"
+        },
+        {
+          "start": 46,
+          "end": 55,
+          "surface": "generated",
+          "key": "generated"
+        },
+        {
+          "start": 56,
+          "end": 57,
+          "surface": "a",
+          "key": "a"
+        },
+        {
+          "start": 58,
+          "end": 65,
+          "surface": "growing",
+          "key": "growing"
+        },
+        {
+          "start": 66,
+          "end": 70,
+          "surface": "need",
+          "key": "need"
+        },
+        {
+          "start": 71,
+          "end": 74,
+          "surface": "for",
+          "key": "for"
+        },
+        {
+          "start": 75,
+          "end": 81,
+          "surface": "online",
+          "key": "online"
+        },
+        {
+          "start": 82,
+          "end": 90,
+          "surface": "learning",
+          "key": "learning"
+        }
+      ]
+    }
+  ]
+}

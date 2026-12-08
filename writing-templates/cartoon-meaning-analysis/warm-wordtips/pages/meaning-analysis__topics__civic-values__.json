@@ -1,0 +1,315 @@
+{
+  "version": "20260911-cartoon-warm1",
+  "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/civic-values/",
+  "sources": [
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/civic-values/#word-1",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/civic-values/",
+      "lemma": "honesty",
+      "memory": "honest 诚实的 + -y 名词形式：一个人长期保持 honest，就是有 → 诚实；诚信。",
+      "head": "01 honesty /ˈɒnəsti/ n. 诚实；诚信"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/civic-values/#word-2",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/civic-values/",
+      "lemma": "civic",
+      "memory": "civil 公民的；文明的 → civic 公民的；市民的：两个词都抓住 civ- 公民、城市社会，civic responsibility 就是 → 公民责任。",
+      "head": "02 civic /ˈsɪvɪk/ adj. 公民的；市民的"
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "honesty诚信",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "honesty",
+          "lemma": "honesty",
+          "id": "w0-0",
+          "detail": {
+            "ipa": "/ˈɒnəsti/",
+            "pos": "n.",
+            "common": "诚实；诚信",
+            "context": "诚实。本处“honesty”表示“诚实”。"
+          },
+          "memory": "honest 诚实的 + -y 名词形式：一个人长期保持 honest，就是有 → 诚实；诚信。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/civic-values/#word-1",
+          "memoryHeadword": "honesty"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "responsible public behavior文明、负责任的公共行为",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 11,
+          "surface": "responsible",
+          "lemma": "responsible",
+          "id": "w1-0",
+          "detail": {
+            "ipa": "/rɪˈspɑːnsəbəl/",
+            "pos": "adj.",
+            "common": "负责的；有责任心的",
+            "context": "负责的。本处“responsible public behavior”表示“文明、负责任的公共行为”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 12,
+          "end": 18,
+          "surface": "public",
+          "lemma": "public",
+          "id": "w1-12",
+          "detail": {
+            "ipa": "/ˈpʌblɪk/",
+            "pos": "adj.",
+            "common": "公众的；公共的；公开的",
+            "context": "公众的。本处“responsible public behavior”表示“文明、负责任的公共行为”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 19,
+          "end": 27,
+          "surface": "behavior",
+          "lemma": "behavior",
+          "id": "w1-19",
+          "detail": {
+            "ipa": "/bɪˈheɪvjər/",
+            "pos": "n.",
+            "common": "行为；举止",
+            "context": "行为；指个人在生活或公共场合的做法。本处“responsible public behavior”表示“文明、负责任的公共行为”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "civic responsibility公民责任",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "civic",
+          "lemma": "civic",
+          "id": "w2-0",
+          "detail": {
+            "ipa": "/ˈsɪvɪk/",
+            "pos": "adj.",
+            "common": "公民的；市民的",
+            "context": "公民的。本处“civic responsibility”表示“公民责任”。"
+          },
+          "memory": "civil 公民的；文明的 → civic 公民的；市民的：两个词都抓住 civ- 公民、城市社会，civic responsibility 就是 → 公民责任。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/civic-values/#word-2",
+          "memoryHeadword": "civic"
+        },
+        {
+          "start": 6,
+          "end": 20,
+          "surface": "responsibility",
+          "lemma": "responsibility",
+          "id": "w2-6",
+          "detail": {
+            "ipa": "/rɪˌspɑːnsəˈbɪləti/",
+            "pos": "n.",
+            "common": "责任；职责；负责",
+            "context": "责任；指对父母、家庭或社会应承担的责任。本处“civic responsibility”表示“公民责任”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "respect for rules尊重／遵守规则",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "respect",
+          "lemma": "respect",
+          "id": "w3-0",
+          "detail": {
+            "ipa": "/rɪˈspekt/",
+            "pos": "n.",
+            "common": "尊重；尊敬",
+            "context": "尊重；根据对象指尊重父母、选择、规则或文化多样性。本处“respect for rules”表示“尊重／遵守规则”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 12,
+          "end": 17,
+          "surface": "rules",
+          "lemma": "rule",
+          "id": "w3-12",
+          "detail": {
+            "ipa": "/ruːlz/",
+            "pos": "n.",
+            "common": "规则；规定；统治",
+            "context": "规则。本处“respect for rules”表示“尊重／遵守规则”。",
+            "form": "rule 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "mutual help互帮互助",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "mutual",
+          "lemma": "mutual",
+          "id": "w4-0",
+          "detail": {
+            "ipa": "/ˈmjuːtʃuəl/",
+            "pos": "adj.",
+            "common": "相互的；共同的",
+            "context": "相互的。本处“mutual help”表示“互帮互助”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 7,
+          "end": 11,
+          "surface": "help",
+          "lemma": "help",
+          "id": "w4-7",
+          "detail": {
+            "ipa": "/help/",
+            "pos": "n.",
+            "common": "帮助；有助于；援助",
+            "context": "互助中的帮助；mutual help 指彼此帮助。本处“mutual help”表示“互帮互助”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "social trust社会信任",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "social",
+          "lemma": "social",
+          "id": "w5-0",
+          "detail": {
+            "ipa": "/ˈsoʊʃəl/",
+            "pos": "adj.",
+            "common": "社会的；社交的；群体的",
+            "context": "社会的。本处“social trust”表示“社会信任”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 7,
+          "end": 12,
+          "surface": "trust",
+          "lemma": "trust",
+          "id": "w5-7",
+          "detail": {
+            "ipa": "/trʌst/",
+            "pos": "n.",
+            "common": "信任；信赖",
+            "context": "信任；指社会成员或人际交往中相互信赖。本处“social trust”表示“社会信任”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "01 honesty  n. 诚实；诚信",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 10,
+          "surface": "honesty",
+          "lemma": "honesty",
+          "id": "w6-3",
+          "detail": {
+            "ipa": "/ˈɒnəsti/",
+            "pos": "n.",
+            "common": "诚实；诚信",
+            "context": "诚实。本处“honesty”表示“诚实”。"
+          },
+          "memory": "honest 诚实的 + -y 名词形式：一个人长期保持 honest，就是有 → 诚实；诚信。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/civic-values/#word-1",
+          "memoryHeadword": "honesty"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "02 civic  adj. 公民的；市民的",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 8,
+          "surface": "civic",
+          "lemma": "civic",
+          "id": "w7-3",
+          "detail": {
+            "ipa": "/ˈsɪvɪk/",
+            "pos": "adj.",
+            "common": "公民的；市民的",
+            "context": "公民的；这是本页单词讲解中的主词。"
+          },
+          "memory": "civil 公民的；文明的 → civic 公民的；市民的：两个词都抓住 civ- 公民、城市社会，civic responsibility 就是 → 公民责任。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/civic-values/#word-2",
+          "memoryHeadword": "civic"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "03 mutual  adj. 相互的；彼此的",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 9,
+          "surface": "mutual",
+          "lemma": "mutual",
+          "id": "w8-3",
+          "detail": {
+            "ipa": "/ˈmjuːtʃuəl/",
+            "pos": "adj.",
+            "common": "相互的；共同的",
+            "context": "相互的；这是本页单词讲解中的主词。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    }
+  ]
+}

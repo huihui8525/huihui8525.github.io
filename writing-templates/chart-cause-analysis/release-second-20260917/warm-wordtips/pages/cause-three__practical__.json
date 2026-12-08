@@ -1,0 +1,332 @@
+{
+  "route": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/practical/",
+  "blocks": [
+    {
+      "index": 0,
+      "text": "From a practical perspective, cost, accessibility, available time and convenience often influence people's final choices.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实门槛与选择条件",
+      "items": [
+        {
+          "id": "b0-w0",
+          "start": 7,
+          "end": 16,
+          "surface": "practical",
+          "lemma": "practical",
+          "context": "现实的、实际的；from a practical perspective 表示从现实可行性看问题。",
+          "detail": {
+            "ipa": "/ˈpræktɪkəl/",
+            "pos": "adj.",
+            "common": "实际的；实践的；实用的",
+            "context": "现实的、实际的；from a practical perspective 表示从现实可行性看问题。"
+          }
+        },
+        {
+          "id": "b0-w1",
+          "start": 17,
+          "end": 28,
+          "surface": "perspective",
+          "lemma": "perspective",
+          "context": "角度、视角；引出对成本、时间等条件的考虑。",
+          "sourceId": "cause3-practical-1",
+          "sourceWord": "perspective",
+          "ipa": "/pəˈspektɪv/",
+          "pos": "n.",
+          "meaning": "视角；观点",
+          "memory": "per 每个 + spect 看（词根） + ive：看遍事情每个角度，就是你的 perspective → 视角；观点。"
+        },
+        {
+          "id": "b0-w2",
+          "start": 30,
+          "end": 34,
+          "surface": "cost",
+          "lemma": "cost",
+          "context": "成本、费用；这里指作出选择时需要付出的经济成本。",
+          "detail": {
+            "ipa": "/kɔːst/",
+            "pos": "n.",
+            "common": "费用；成本；代价",
+            "context": "成本、费用；这里指作出选择时需要付出的经济成本。"
+          }
+        },
+        {
+          "id": "b0-w3",
+          "start": 36,
+          "end": 49,
+          "surface": "accessibility",
+          "lemma": "accessibility",
+          "context": "可获得性；这里指相关活动或服务是否容易获得和使用。此处“accessibility”表示“可获得性”。",
+          "sourceId": "cause3-practical-2",
+          "sourceWord": "accessibility",
+          "ipa": "/əkˌsesəˈbɪləti/",
+          "pos": "n.",
+          "meaning": "可及性；可获得程度",
+          "memory": "access 使用权；获取机会 + ibility ……的性质：一个东西越容易 access、越容易获得，它的 accessibility 就越高 → 可及性；可获得程度。"
+        },
+        {
+          "id": "b0-w4",
+          "start": 51,
+          "end": 60,
+          "surface": "available",
+          "lemma": "available",
+          "context": "可支配的、可用的；available time 指可以自由安排的时间。此处“available time”表示“可支配时间”。",
+          "sourceId": "cause3-practical-3",
+          "sourceWord": "available",
+          "ipa": "/əˈveɪləbl/",
+          "pos": "adj.",
+          "meaning": "可获得的；可用的",
+          "memory": "avail 有用；帮助 + able 能够的：能够拿来派上用场，就是 available → 可获得的；可用的。"
+        },
+        {
+          "id": "b0-w5",
+          "start": 61,
+          "end": 65,
+          "surface": "time",
+          "lemma": "time",
+          "context": "时间；这里指可用于活动或作出选择的时间资源。此处“available time”表示“可支配时间”。",
+          "detail": {
+            "ipa": "/taɪm/",
+            "pos": "n.",
+            "common": "时间；时候；次数",
+            "context": "时间；这里指可用于活动或作出选择的时间资源。此处“available time”表示“可支配时间”。"
+          }
+        },
+        {
+          "id": "b0-w6",
+          "start": 70,
+          "end": 81,
+          "surface": "convenience",
+          "lemma": "convenience",
+          "context": "便利性；指是否方便参加、使用或获得。此处“convenience”表示“便利性”。",
+          "sourceId": "cause3-practical-4",
+          "sourceWord": "convenience",
+          "ipa": "/kənˈviːniəns/",
+          "pos": "n.",
+          "meaning": "便利；方便",
+          "memory": "convenient 是“方便的”，对应的名词就是 convenience → 便利；方便。"
+        },
+        {
+          "id": "b0-w7",
+          "start": 82,
+          "end": 87,
+          "surface": "often",
+          "lemma": "often",
+          "context": "往往、经常；说明影响选择的一般规律，而非绝对情况。",
+          "detail": {
+            "ipa": "/ˈɔːfən/",
+            "pos": "adv.",
+            "common": "经常；常常",
+            "context": "往往、经常；说明影响选择的一般规律，而非绝对情况。"
+          }
+        },
+        {
+          "id": "b0-w8",
+          "start": 88,
+          "end": 97,
+          "surface": "influence",
+          "lemma": "influence",
+          "context": "影响；说明现实条件会影响最终选择。",
+          "detail": {
+            "ipa": "/ˈɪnfluəns/",
+            "pos": "v.",
+            "common": "影响；对……起作用",
+            "context": "影响；说明现实条件会影响最终选择。"
+          }
+        },
+        {
+          "id": "b0-w9",
+          "start": 98,
+          "end": 106,
+          "surface": "people's",
+          "lemma": "people",
+          "context": "人们；指作出相关选择或获得收入增长益处的人。",
+          "detail": {
+            "ipa": "/ˈpiːpəlz/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "form": "people 的所有格，表示“人们的”",
+            "context": "人们；指作出相关选择或获得收入增长益处的人。"
+          }
+        },
+        {
+          "id": "b0-w10",
+          "start": 107,
+          "end": 112,
+          "surface": "final",
+          "lemma": "final",
+          "context": "最终的；final choices 指综合考虑之后的选择。",
+          "detail": {
+            "ipa": "/ˈfaɪnəl/",
+            "pos": "adj.",
+            "common": "最后的；最终的；决定性的",
+            "context": "最终的；final choices 指综合考虑之后的选择。"
+          }
+        },
+        {
+          "id": "b0-w11",
+          "start": 113,
+          "end": 120,
+          "surface": "choices",
+          "lemma": "choice",
+          "context": "选择；指人们最终采取哪种活动、服务或行为。",
+          "detail": {
+            "ipa": "/tʃɔɪsɪz/",
+            "pos": "n.",
+            "common": "选择；选择权；可供选择的事物",
+            "form": "choice 的复数形式",
+            "context": "选择；指人们最终采取哪种活动、服务或行为。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": " perspective  n. 视角；观点",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b1-w0",
+          "start": 1,
+          "end": 12,
+          "surface": "perspective",
+          "lemma": "perspective",
+          "context": "视角；观点。",
+          "sourceId": "cause3-practical-1",
+          "sourceWord": "perspective",
+          "ipa": "/pəˈspektɪv/",
+          "pos": "n.",
+          "meaning": "视角；观点",
+          "memory": "per 每个 + spect 看（词根） + ive：看遍事情每个角度，就是你的 perspective → 视角；观点。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": " accessibility  n. 可及性；可获得程度",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b2-w0",
+          "start": 1,
+          "end": 14,
+          "surface": "accessibility",
+          "lemma": "accessibility",
+          "context": "可及性；可获得程度。",
+          "sourceId": "cause3-practical-2",
+          "sourceWord": "accessibility",
+          "ipa": "/əkˌsesəˈbɪləti/",
+          "pos": "n.",
+          "meaning": "可及性；可获得程度",
+          "memory": "access 使用权；获取机会 + ibility ……的性质：一个东西越容易 access、越容易获得，它的 accessibility 就越高 → 可及性；可获得程度。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": " available  adj. 可获得的；可用的",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b3-w0",
+          "start": 1,
+          "end": 10,
+          "surface": "available",
+          "lemma": "available",
+          "context": "可获得的；可用的。",
+          "sourceId": "cause3-practical-3",
+          "sourceWord": "available",
+          "ipa": "/əˈveɪləbl/",
+          "pos": "adj.",
+          "meaning": "可获得的；可用的",
+          "memory": "avail 有用；帮助 + able 能够的：能够拿来派上用场，就是 available → 可获得的；可用的。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": " convenience  n. 便利；方便",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b4-w0",
+          "start": 1,
+          "end": 12,
+          "surface": "convenience",
+          "lemma": "convenience",
+          "context": "便利；方便。",
+          "sourceId": "cause3-practical-4",
+          "sourceWord": "convenience",
+          "ipa": "/kənˈviːniəns/",
+          "pos": "n.",
+          "meaning": "便利；方便",
+          "memory": "convenient 是“方便的”，对应的名词就是 convenience → 便利；方便。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "word": "perspective",
+      "ipa": "/pəˈspektɪv/",
+      "pos": "n.",
+      "meaning": "视角；观点",
+      "memory": "per 每个 + spect 看（词根） + ive：看遍事情每个角度，就是你的 perspective → 视角；观点。",
+      "sourceIndex": 775,
+      "id": "cause3-practical-1",
+      "category": "practical",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/practical/",
+      "cardIndex": 0
+    },
+    {
+      "word": "accessibility",
+      "ipa": "/əkˌsesəˈbɪləti/",
+      "pos": "n.",
+      "meaning": "可及性；可获得程度",
+      "memory": "access 使用权；获取机会 + ibility ……的性质：一个东西越容易 access、越容易获得，它的 accessibility 就越高 → 可及性；可获得程度。",
+      "sourceIndex": 777,
+      "id": "cause3-practical-2",
+      "category": "practical",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/practical/",
+      "cardIndex": 1
+    },
+    {
+      "word": "available",
+      "ipa": "/əˈveɪləbl/",
+      "pos": "adj.",
+      "meaning": "可获得的；可用的",
+      "memory": "avail 有用；帮助 + able 能够的：能够拿来派上用场，就是 available → 可获得的；可用的。",
+      "sourceIndex": 779,
+      "id": "cause3-practical-3",
+      "category": "practical",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/practical/",
+      "cardIndex": 2
+    },
+    {
+      "word": "convenience",
+      "ipa": "/kənˈviːniəns/",
+      "pos": "n.",
+      "meaning": "便利；方便",
+      "memory": "convenient 是“方便的”，对应的名词就是 convenience → 便利；方便。",
+      "sourceIndex": 781,
+      "id": "cause3-practical-4",
+      "category": "practical",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/practical/",
+      "cardIndex": 3
+    }
+  ],
+  "detailVersion": "20260917-cause3-1"
+}

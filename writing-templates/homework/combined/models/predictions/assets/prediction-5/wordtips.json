@@ -1,0 +1,5766 @@
+{
+  "version": "20261029-small-456-text2",
+  "route": "/baoge/reading-review/writing-templates/homework/combined/models/predictions/5/",
+  "blocks": [
+    {
+      "id": "prediction-5-wordblock-01",
+      "text": "the Chinese tea culture workshop",
+      "textSha256": "c8e25a8b1abded6765a70c97599a682b9c29479e1279224360a3b20e1a9552eb",
+      "items": [
+        {
+          "id": "prediction-5-wordblock-01-w001",
+          "surface": "the",
+          "start": 0,
+          "end": 3,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "这；该；定冠词"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-01-w002",
+          "surface": "Chinese",
+          "start": 4,
+          "end": 11,
+          "detail": {
+            "lemma": "Chinese",
+            "ipa": "/ˌtʃaɪˈniːz/",
+            "pos": "adj.",
+            "common": "中国的；汉语的",
+            "context": "中国的，修饰茶文化或经典诗词",
+            "phrase": {
+              "text": "Chinese tea culture workshop",
+              "meaning": "中国茶文化体验活动"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-01-w003",
+          "surface": "tea",
+          "start": 12,
+          "end": 15,
+          "detail": {
+            "lemma": "tea",
+            "ipa": "/tiː/",
+            "pos": "n.",
+            "common": "茶",
+            "context": "茶",
+            "phrase": {
+              "text": "Chinese tea culture workshop",
+              "meaning": "中国茶文化体验活动"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-01-w004",
+          "surface": "culture",
+          "start": 16,
+          "end": 23,
+          "detail": {
+            "lemma": "culture",
+            "ipa": "/ˈkʌltʃər/",
+            "pos": "n.",
+            "common": "文化",
+            "context": "文化；Chinese tea culture 指中国茶文化",
+            "phrase": {
+              "text": "Chinese tea culture workshop",
+              "meaning": "中国茶文化体验活动"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-01-w005",
+          "surface": "workshop",
+          "start": 24,
+          "end": 32,
+          "detail": {
+            "lemma": "workshop",
+            "ipa": "/ˈwɜːrkʃɑːp/",
+            "pos": "n.",
+            "common": "工作坊；体验活动",
+            "context": "中国茶文化体验活动或其中的动手体验环节",
+            "phrase": {
+              "text": "Chinese tea culture workshop",
+              "meaning": "中国茶文化体验活动"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-5-wordblock-02",
+      "text": "enrich students’ lives",
+      "textSha256": "34f257bdbd749c73791f999f5af3622362b662d85f78d1a8c8751ad944461995",
+      "items": [
+        {
+          "id": "prediction-5-wordblock-02-w001",
+          "surface": "enrich",
+          "start": 0,
+          "end": 6,
+          "detail": {
+            "lemma": "enrich",
+            "ipa": "/ɪnˈrɪtʃ/",
+            "pos": "v.",
+            "common": "丰富；充实",
+            "context": "丰富学生的生活",
+            "phrase": {
+              "text": "enrich students’ lives",
+              "meaning": "丰富学生的生活"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-02-w002",
+          "surface": "students’",
+          "start": 7,
+          "end": 16,
+          "detail": {
+            "lemma": "student",
+            "ipa": "/ˈstuːdnts/",
+            "pos": "n. 所有格",
+            "common": "学生们的",
+            "context": "学生们的，是 students 的所有格，修饰 lives",
+            "phrase": {
+              "text": "enrich students’ lives",
+              "meaning": "丰富学生的生活"
+            },
+            "form": "原形：student"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-02-w003",
+          "surface": "lives",
+          "start": 17,
+          "end": 22,
+          "detail": {
+            "lemma": "life",
+            "ipa": "/laɪvz/",
+            "pos": "n.",
+            "common": "生活；生命",
+            "context": "生活，是 life 的复数，读 /laɪvz/",
+            "phrase": {
+              "text": "enrich students’ lives",
+              "meaning": "丰富学生的生活"
+            },
+            "form": "原形：life"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-5-wordblock-03",
+      "text": "broaden their horizons",
+      "textSha256": "ecb6ebaf298091ef726a74a43679c351ec3cd8171f5ed7bcd63306fb824295b6",
+      "items": [
+        {
+          "id": "prediction-5-wordblock-03-w001",
+          "surface": "broaden",
+          "start": 0,
+          "end": 7,
+          "detail": {
+            "lemma": "broaden",
+            "ipa": "/ˈbrɔːdn/",
+            "pos": "v.",
+            "common": "开阔；拓宽",
+            "context": "开阔学生的视野",
+            "phrase": {
+              "text": "broaden their horizons",
+              "meaning": "开阔他们的视野"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-03-w002",
+          "surface": "their",
+          "start": 8,
+          "end": 13,
+          "detail": {
+            "lemma": "their",
+            "ipa": "/ðer/",
+            "pos": "限定词",
+            "common": "他们的；它们的",
+            "context": "他们的，指参与活动的学生",
+            "phrase": {
+              "text": "broaden their horizons",
+              "meaning": "开阔他们的视野"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-03-w003",
+          "surface": "horizons",
+          "start": 14,
+          "end": 22,
+          "detail": {
+            "lemma": "horizon",
+            "ipa": "/həˈraɪzənz/",
+            "pos": "n.",
+            "common": "视野；地平线",
+            "context": "视野，指认识和见识的范围",
+            "phrase": {
+              "text": "broaden their horizons",
+              "meaning": "开阔他们的视野"
+            },
+            "form": "原形：horizon"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-5-wordblock-04",
+      "text": "arouse their interest in Chinese tea culture",
+      "textSha256": "d3e1a3b57e161d5233ed31354796f40874321022e1d06a01ecf999f4d27dd6ee",
+      "items": [
+        {
+          "id": "prediction-5-wordblock-04-w001",
+          "surface": "arouse",
+          "start": 0,
+          "end": 6,
+          "detail": {
+            "lemma": "arouse",
+            "ipa": "/əˈraʊz/",
+            "pos": "v.",
+            "common": "激发；唤起",
+            "context": "激发学生对中国茶文化的兴趣",
+            "phrase": {
+              "text": "arouse their interest in Chinese tea culture",
+              "meaning": "激发他们对中国茶文化的兴趣"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-04-w002",
+          "surface": "their",
+          "start": 7,
+          "end": 12,
+          "detail": {
+            "lemma": "their",
+            "ipa": "/ðer/",
+            "pos": "限定词",
+            "common": "他们的；它们的",
+            "context": "他们的，指参与活动的学生",
+            "phrase": {
+              "text": "arouse their interest in Chinese tea culture",
+              "meaning": "激发他们对中国茶文化的兴趣"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-04-w003",
+          "surface": "interest",
+          "start": 13,
+          "end": 21,
+          "detail": {
+            "lemma": "interest",
+            "ipa": "/ˈɪntrəst/",
+            "pos": "n.",
+            "common": "兴趣；关注",
+            "context": "兴趣，不是“利益”或“利息”",
+            "phrase": {
+              "text": "arouse their interest in Chinese tea culture",
+              "meaning": "激发他们对中国茶文化的兴趣"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-04-w004",
+          "surface": "in",
+          "start": 22,
+          "end": 24,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……中；在……方面",
+            "context": "介词，在某处或某一方面；也用于表示对某事感兴趣",
+            "phrase": {
+              "text": "arouse their interest in Chinese tea culture",
+              "meaning": "激发他们对中国茶文化的兴趣"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-04-w005",
+          "surface": "Chinese",
+          "start": 25,
+          "end": 32,
+          "detail": {
+            "lemma": "Chinese",
+            "ipa": "/ˌtʃaɪˈniːz/",
+            "pos": "adj.",
+            "common": "中国的；汉语的",
+            "context": "中国的，修饰茶文化或经典诗词",
+            "phrase": {
+              "text": "arouse their interest in Chinese tea culture",
+              "meaning": "激发他们对中国茶文化的兴趣"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-04-w006",
+          "surface": "tea",
+          "start": 33,
+          "end": 36,
+          "detail": {
+            "lemma": "tea",
+            "ipa": "/tiː/",
+            "pos": "n.",
+            "common": "茶",
+            "context": "茶",
+            "phrase": {
+              "text": "arouse their interest in Chinese tea culture",
+              "meaning": "激发他们对中国茶文化的兴趣"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-04-w007",
+          "surface": "culture",
+          "start": 37,
+          "end": 44,
+          "detail": {
+            "lemma": "culture",
+            "ipa": "/ˈkʌltʃər/",
+            "pos": "n.",
+            "common": "文化",
+            "context": "文化；Chinese tea culture 指中国茶文化",
+            "phrase": {
+              "text": "arouse their interest in Chinese tea culture",
+              "meaning": "激发他们对中国茶文化的兴趣"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-5-wordblock-05",
+      "text": "a welcome address",
+      "textSha256": "10af5d1c4eb8ec9015a391c9ca5e578e80200e1fc7d892767c3b3bf9830dae43",
+      "items": [
+        {
+          "id": "prediction-5-wordblock-05-w001",
+          "surface": "a",
+          "start": 0,
+          "end": 1,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个",
+            "context": "一；一个",
+            "phrase": {
+              "text": "a welcome address",
+              "meaning": "欢迎致辞"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-05-w002",
+          "surface": "welcome",
+          "start": 2,
+          "end": 9,
+          "detail": {
+            "lemma": "welcome",
+            "ipa": "/ˈwelkəm/",
+            "pos": "adj.",
+            "common": "欢迎的；迎接",
+            "context": "欢迎的，修饰 address，构成“欢迎致辞”",
+            "phrase": {
+              "text": "a welcome address",
+              "meaning": "欢迎致辞"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-05-w003",
+          "surface": "address",
+          "start": 10,
+          "end": 17,
+          "detail": {
+            "lemma": "address",
+            "ipa": "/əˈdres/",
+            "pos": "n.",
+            "common": "致辞；演讲；地址",
+            "context": "欢迎致辞，不是“地址”",
+            "phrase": {
+              "text": "a welcome address",
+              "meaning": "欢迎致辞"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-5-wordblock-06",
+      "text": "a live demonstration",
+      "textSha256": "3c23bcbceae52cc2e66c45b5b813f1107a54877d4742eaa9f9a98488b8a5dca8",
+      "items": [
+        {
+          "id": "prediction-5-wordblock-06-w001",
+          "surface": "a",
+          "start": 0,
+          "end": 1,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个",
+            "context": "一；一个",
+            "phrase": {
+              "text": "a live demonstration",
+              "meaning": "现场示范"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-06-w002",
+          "surface": "live",
+          "start": 2,
+          "end": 6,
+          "detail": {
+            "lemma": "live",
+            "ipa": "/laɪv/",
+            "pos": "adj.",
+            "common": "现场的；实况的",
+            "context": "现场的，读 /laɪv/，修饰 demonstration",
+            "phrase": {
+              "text": "a live demonstration",
+              "meaning": "现场示范"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-06-w003",
+          "surface": "demonstration",
+          "start": 7,
+          "end": 20,
+          "detail": {
+            "lemma": "demonstration",
+            "ipa": "/ˌdemənˈstreɪʃən/",
+            "pos": "n.",
+            "common": "示范；演示",
+            "context": "活动中的现场或泡茶示范",
+            "phrase": {
+              "text": "a live demonstration",
+              "meaning": "现场示范"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-5-wordblock-07",
+      "text": "a hands-on workshop",
+      "textSha256": "e1358dc71f869ea6d614fbeae71e2968e2b56f5c64efeafa5fd9816749809cf4",
+      "items": [
+        {
+          "id": "prediction-5-wordblock-07-w001",
+          "surface": "a",
+          "start": 0,
+          "end": 1,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个",
+            "context": "一；一个",
+            "phrase": {
+              "text": "a hands-on workshop",
+              "meaning": "动手体验"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-07-w002",
+          "surface": "hands-on",
+          "start": 2,
+          "end": 10,
+          "detail": {
+            "lemma": "hands-on",
+            "ipa": "/ˌhændz ˈɑːn/",
+            "pos": "adj.",
+            "common": "动手实践的",
+            "context": "动手实践的，修饰 workshop",
+            "phrase": {
+              "text": "a hands-on workshop",
+              "meaning": "动手体验"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-07-w003",
+          "surface": "workshop",
+          "start": 11,
+          "end": 19,
+          "detail": {
+            "lemma": "workshop",
+            "ipa": "/ˈwɜːrkʃɑːp/",
+            "pos": "n.",
+            "common": "工作坊；体验活动",
+            "context": "中国茶文化体验活动或其中的动手体验环节",
+            "phrase": {
+              "text": "a hands-on workshop",
+              "meaning": "动手体验"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-5-wordblock-08",
+      "text": "at 2 p.m. on May 13th",
+      "textSha256": "c9817cdabe4e9662c5340bd68294b4ad5229da73874bc957bc5c819650de2add",
+      "items": [
+        {
+          "id": "prediction-5-wordblock-08-w001",
+          "surface": "at",
+          "start": 0,
+          "end": 2,
+          "detail": {
+            "lemma": "at",
+            "ipa": "/ət; æt/",
+            "pos": "prep.",
+            "common": "在某时刻或地点",
+            "context": "在某时刻或地点",
+            "phrase": {
+              "text": "at 2 p.m. on May 13th",
+              "meaning": "在5月13日下午2点"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-08-w002",
+          "surface": "2",
+          "start": 3,
+          "end": 4,
+          "detail": {
+            "lemma": "two",
+            "ipa": "/tuː/",
+            "pos": "数词",
+            "common": "二",
+            "context": "两点中的“二”",
+            "phrase": {
+              "text": "at 2 p.m. on May 13th",
+              "meaning": "在5月13日下午2点"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-08-w003",
+          "surface": "p.m.",
+          "start": 5,
+          "end": 9,
+          "detail": {
+            "lemma": "p.m.",
+            "ipa": "/ˌpiː ˈem/",
+            "pos": "时间缩写",
+            "common": "下午；午后",
+            "context": "下午；2 p.m. 表示下午两点",
+            "phrase": {
+              "text": "at 2 p.m. on May 13th",
+              "meaning": "在5月13日下午2点"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-08-w004",
+          "surface": "on",
+          "start": 10,
+          "end": 12,
+          "detail": {
+            "lemma": "on",
+            "ipa": "/ɑːn/",
+            "pos": "prep.",
+            "common": "在；对",
+            "context": "在，后接具体日期 May 13th",
+            "phrase": {
+              "text": "at 2 p.m. on May 13th",
+              "meaning": "在5月13日下午2点"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-08-w005",
+          "surface": "May",
+          "start": 13,
+          "end": 16,
+          "detail": {
+            "lemma": "May",
+            "ipa": "/meɪ/",
+            "pos": "n.",
+            "common": "五月",
+            "context": "五月，表示月份，不是情态动词 may",
+            "phrase": {
+              "text": "at 2 p.m. on May 13th",
+              "meaning": "在5月13日下午2点"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-08-w006",
+          "surface": "13th",
+          "start": 17,
+          "end": 21,
+          "detail": {
+            "lemma": "thirteenth",
+            "ipa": "/ˌθɜːrˈtiːnθ/",
+            "pos": "序数词",
+            "common": "第十三；十三日",
+            "context": "十三日；May 13th 表示5月13日",
+            "phrase": {
+              "text": "at 2 p.m. on May 13th",
+              "meaning": "在5月13日下午2点"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-5-wordblock-09",
+      "text": "in the auditorium",
+      "textSha256": "fb2539318c333a21363e35a619560805bb07599ec409306f3d4c644be8740ca1",
+      "items": [
+        {
+          "id": "prediction-5-wordblock-09-w001",
+          "surface": "in",
+          "start": 0,
+          "end": 2,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……中；在……方面",
+            "context": "介词，在某处或某一方面；也用于表示对某事感兴趣",
+            "phrase": {
+              "text": "in the auditorium",
+              "meaning": "在礼堂"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-09-w002",
+          "surface": "the",
+          "start": 3,
+          "end": 6,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "这；该；定冠词",
+            "phrase": {
+              "text": "in the auditorium",
+              "meaning": "在礼堂"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-09-w003",
+          "surface": "auditorium",
+          "start": 7,
+          "end": 17,
+          "detail": {
+            "lemma": "auditorium",
+            "ipa": "/ˌɔːdɪˈtɔːriəm/",
+            "pos": "n.",
+            "common": "礼堂；观众厅",
+            "context": "礼堂；观众厅",
+            "phrase": {
+              "text": "in the auditorium",
+              "meaning": "在礼堂"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-5-wordblock-10",
+      "text": "It would be great if you could help us prepare the cups and welcome the guests.",
+      "textSha256": "81fc95b1f2eaf122add36b24b422f0101e94476d9ccd9e9686051ebc03ce37b8",
+      "items": [
+        {
+          "id": "prediction-5-wordblock-10-w001",
+          "surface": "It",
+          "start": 0,
+          "end": 2,
+          "detail": {
+            "lemma": "it",
+            "ipa": "/ɪt/",
+            "pos": "pron.",
+            "common": "它；可作形式主语",
+            "context": "形式主语，真正的内容是后面 if 引导的条件",
+            "phrase": {
+              "text": "It would be great if",
+              "meaning": "如果……，那就太好了"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-10-w002",
+          "surface": "would",
+          "start": 3,
+          "end": 8,
+          "detail": {
+            "lemma": "would",
+            "ipa": "/wʊd/",
+            "pos": "modal v.",
+            "common": "将会；愿意",
+            "context": "将会；愿意",
+            "phrase": {
+              "text": "It would be great if",
+              "meaning": "如果……，那就太好了"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-10-w003",
+          "surface": "be",
+          "start": 9,
+          "end": 11,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动语态",
+            "context": "与形容词连用，说明状态",
+            "phrase": {
+              "text": "It would be great if",
+              "meaning": "如果……，那就太好了"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-10-w004",
+          "surface": "great",
+          "start": 12,
+          "end": 17,
+          "detail": {
+            "lemma": "great",
+            "ipa": "/ɡreɪt/",
+            "pos": "adj.",
+            "common": "很好的；伟大的",
+            "context": "很好的；表示对方愿意帮忙就太好了",
+            "phrase": {
+              "text": "It would be great if",
+              "meaning": "如果……，那就太好了"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-10-w005",
+          "surface": "if",
+          "start": 18,
+          "end": 20,
+          "detail": {
+            "lemma": "if",
+            "ipa": "/ɪf/",
+            "pos": "conj.",
+            "common": "如果",
+            "context": "如果",
+            "phrase": {
+              "text": "It would be great if",
+              "meaning": "如果……，那就太好了"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-10-w006",
+          "surface": "you",
+          "start": 21,
+          "end": 24,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "你，指收信人 Paul"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-10-w007",
+          "surface": "could",
+          "start": 25,
+          "end": 30,
+          "detail": {
+            "lemma": "could",
+            "ipa": "/kʊd/",
+            "pos": "modal v.",
+            "common": "能；可以（委婉表达）",
+            "context": "能；可以（委婉表达）"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-10-w008",
+          "surface": "help",
+          "start": 31,
+          "end": 35,
+          "detail": {
+            "lemma": "help",
+            "ipa": "/help/",
+            "pos": "v.",
+            "common": "帮助",
+            "context": "帮助组织者准备茶杯并迎接来宾"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-10-w009",
+          "surface": "us",
+          "start": 36,
+          "end": 38,
+          "detail": {
+            "lemma": "we",
+            "ipa": "/ʌs/",
+            "pos": "pron.",
+            "common": "我们（宾格）",
+            "context": "我们，指活动组织者",
+            "form": "原形：we"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-10-w010",
+          "surface": "prepare",
+          "start": 39,
+          "end": 46,
+          "detail": {
+            "lemma": "prepare",
+            "ipa": "/prɪˈper/",
+            "pos": "v.",
+            "common": "准备",
+            "context": "准备茶杯等活动用品",
+            "phrase": {
+              "text": "prepare the cups",
+              "meaning": "准备茶杯"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-10-w011",
+          "surface": "the",
+          "start": 47,
+          "end": 50,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "这；该；定冠词",
+            "phrase": {
+              "text": "prepare the cups",
+              "meaning": "准备茶杯"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-10-w012",
+          "surface": "cups",
+          "start": 51,
+          "end": 55,
+          "detail": {
+            "lemma": "cup",
+            "ipa": "/kʌps/",
+            "pos": "n.",
+            "common": "杯子",
+            "context": "用于茶文化活动的茶杯",
+            "phrase": {
+              "text": "prepare the cups",
+              "meaning": "准备茶杯"
+            },
+            "form": "原形：cup"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-10-w013",
+          "surface": "and",
+          "start": 56,
+          "end": 59,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-10-w014",
+          "surface": "welcome",
+          "start": 60,
+          "end": 67,
+          "detail": {
+            "lemma": "welcome",
+            "ipa": "/ˈwelkəm/",
+            "pos": "v.",
+            "common": "欢迎的；迎接",
+            "context": "迎接来宾",
+            "phrase": {
+              "text": "welcome the guests",
+              "meaning": "迎接来宾"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-10-w015",
+          "surface": "the",
+          "start": 68,
+          "end": 71,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "这；该；定冠词",
+            "phrase": {
+              "text": "welcome the guests",
+              "meaning": "迎接来宾"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-10-w016",
+          "surface": "guests",
+          "start": 72,
+          "end": 78,
+          "detail": {
+            "lemma": "guest",
+            "ipa": "/ɡests/",
+            "pos": "n.",
+            "common": "来宾；客人",
+            "context": "参加活动的来宾",
+            "phrase": {
+              "text": "welcome the guests",
+              "meaning": "迎接来宾"
+            },
+            "form": "原形：guest"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-5-wordblock-11",
+      "text": "the Chinese tea culture workshop",
+      "textSha256": "c8e25a8b1abded6765a70c97599a682b9c29479e1279224360a3b20e1a9552eb",
+      "items": [
+        {
+          "id": "prediction-5-wordblock-11-w001",
+          "surface": "the",
+          "start": 0,
+          "end": 3,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "这；该；定冠词"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-11-w002",
+          "surface": "Chinese",
+          "start": 4,
+          "end": 11,
+          "detail": {
+            "lemma": "Chinese",
+            "ipa": "/ˌtʃaɪˈniːz/",
+            "pos": "adj.",
+            "common": "中国的；汉语的",
+            "context": "中国的，修饰茶文化或经典诗词",
+            "phrase": {
+              "text": "Chinese tea culture workshop",
+              "meaning": "中国茶文化体验活动"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-11-w003",
+          "surface": "tea",
+          "start": 12,
+          "end": 15,
+          "detail": {
+            "lemma": "tea",
+            "ipa": "/tiː/",
+            "pos": "n.",
+            "common": "茶",
+            "context": "茶",
+            "phrase": {
+              "text": "Chinese tea culture workshop",
+              "meaning": "中国茶文化体验活动"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-11-w004",
+          "surface": "culture",
+          "start": 16,
+          "end": 23,
+          "detail": {
+            "lemma": "culture",
+            "ipa": "/ˈkʌltʃər/",
+            "pos": "n.",
+            "common": "文化",
+            "context": "文化；Chinese tea culture 指中国茶文化",
+            "phrase": {
+              "text": "Chinese tea culture workshop",
+              "meaning": "中国茶文化体验活动"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-11-w005",
+          "surface": "workshop",
+          "start": 24,
+          "end": 32,
+          "detail": {
+            "lemma": "workshop",
+            "ipa": "/ˈwɜːrkʃɑːp/",
+            "pos": "n.",
+            "common": "工作坊；体验活动",
+            "context": "中国茶文化体验活动或其中的动手体验环节",
+            "phrase": {
+              "text": "Chinese tea culture workshop",
+              "meaning": "中国茶文化体验活动"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-5-wordblock-12",
+      "text": "introduce participants to Chinese tea traditions",
+      "textSha256": "047bce65593611cac4d2b0a2d49eedf96ea9b4b8dddc842c199d3fd6d6ce99f0",
+      "items": [
+        {
+          "id": "prediction-5-wordblock-12-w001",
+          "surface": "introduce",
+          "start": 0,
+          "end": 9,
+          "detail": {
+            "lemma": "introduce",
+            "ipa": "/ˌɪntrəˈduːs/",
+            "pos": "v.",
+            "common": "介绍；使初步了解",
+            "context": "使参与者初步了解中国茶传统",
+            "phrase": {
+              "text": "introduce participants to Chinese tea traditions",
+              "meaning": "让参与者了解中国茶传统"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-12-w002",
+          "surface": "participants",
+          "start": 10,
+          "end": 22,
+          "detail": {
+            "lemma": "participant",
+            "ipa": "/pɑːrˈtɪsɪpənts/",
+            "pos": "n.",
+            "common": "参与者",
+            "context": "茶文化活动的参与者",
+            "phrase": {
+              "text": "introduce participants to Chinese tea traditions",
+              "meaning": "让参与者了解中国茶传统"
+            },
+            "form": "原形：participant"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-12-w003",
+          "surface": "to",
+          "start": 23,
+          "end": 25,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tə; tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；对；引出动词不定式",
+            "context": "介词，引出介绍或推荐的对象",
+            "phrase": {
+              "text": "introduce participants to Chinese tea traditions",
+              "meaning": "让参与者了解中国茶传统"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-12-w004",
+          "surface": "Chinese",
+          "start": 26,
+          "end": 33,
+          "detail": {
+            "lemma": "Chinese",
+            "ipa": "/ˌtʃaɪˈniːz/",
+            "pos": "adj.",
+            "common": "中国的；汉语的",
+            "context": "中国的，修饰茶文化或经典诗词",
+            "phrase": {
+              "text": "introduce participants to Chinese tea traditions",
+              "meaning": "让参与者了解中国茶传统"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-12-w005",
+          "surface": "tea",
+          "start": 34,
+          "end": 37,
+          "detail": {
+            "lemma": "tea",
+            "ipa": "/tiː/",
+            "pos": "n.",
+            "common": "茶",
+            "context": "茶",
+            "phrase": {
+              "text": "introduce participants to Chinese tea traditions",
+              "meaning": "让参与者了解中国茶传统"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-12-w006",
+          "surface": "traditions",
+          "start": 38,
+          "end": 48,
+          "detail": {
+            "lemma": "tradition",
+            "ipa": "/trəˈdɪʃənz/",
+            "pos": "n.",
+            "common": "传统；惯例",
+            "context": "与中国茶有关的传统",
+            "phrase": {
+              "text": "introduce participants to Chinese tea traditions",
+              "meaning": "让参与者了解中国茶传统"
+            },
+            "form": "原形：tradition"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-5-wordblock-13",
+      "text": "encourage cultural exchange",
+      "textSha256": "557dfc3e524311b077df38ae6217b54c8f7457643c17dd5203820eef515386f5",
+      "items": [
+        {
+          "id": "prediction-5-wordblock-13-w001",
+          "surface": "encourage",
+          "start": 0,
+          "end": 9,
+          "detail": {
+            "lemma": "encourage",
+            "ipa": "/ɪnˈkɜːrɪdʒ/",
+            "pos": "v.",
+            "common": "鼓励；促进",
+            "context": "促进文化交流",
+            "phrase": {
+              "text": "encourage cultural exchange",
+              "meaning": "促进文化交流"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-13-w002",
+          "surface": "cultural",
+          "start": 10,
+          "end": 18,
+          "detail": {
+            "lemma": "cultural",
+            "ipa": "/ˈkʌltʃərəl/",
+            "pos": "adj.",
+            "common": "文化的",
+            "context": "文化的，修饰 exchange",
+            "phrase": {
+              "text": "encourage cultural exchange",
+              "meaning": "促进文化交流"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-13-w003",
+          "surface": "exchange",
+          "start": 19,
+          "end": 27,
+          "detail": {
+            "lemma": "exchange",
+            "ipa": "/ɪksˈtʃeɪndʒ/",
+            "pos": "n.",
+            "common": "交流；交换",
+            "context": "交流，指文化交流",
+            "phrase": {
+              "text": "encourage cultural exchange",
+              "meaning": "促进文化交流"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-5-wordblock-14",
+      "text": "explain the social role of tea",
+      "textSha256": "4eb9d55c917760ce314af1c7d76f66733ef0ec55a8563a76f23fe972cc9d9976",
+      "items": [
+        {
+          "id": "prediction-5-wordblock-14-w001",
+          "surface": "explain",
+          "start": 0,
+          "end": 7,
+          "detail": {
+            "lemma": "explain",
+            "ipa": "/ɪkˈspleɪn/",
+            "pos": "v.",
+            "common": "解释；说明",
+            "context": "说明茶在社交中的作用",
+            "phrase": {
+              "text": "explain the social role of tea",
+              "meaning": "说明茶在社交中的作用"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-14-w002",
+          "surface": "the",
+          "start": 8,
+          "end": 11,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "这；该；定冠词",
+            "phrase": {
+              "text": "explain the social role of tea",
+              "meaning": "说明茶在社交中的作用"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-14-w003",
+          "surface": "social",
+          "start": 12,
+          "end": 18,
+          "detail": {
+            "lemma": "social",
+            "ipa": "/ˈsoʊʃəl/",
+            "pos": "adj.",
+            "common": "社交的；社会的",
+            "context": "社交的，修饰 role",
+            "phrase": {
+              "text": "explain the social role of tea",
+              "meaning": "说明茶在社交中的作用"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-14-w004",
+          "surface": "role",
+          "start": 19,
+          "end": 23,
+          "detail": {
+            "lemma": "role",
+            "ipa": "/roʊl/",
+            "pos": "n.",
+            "common": "作用；角色",
+            "context": "作用，指茶在社交中的作用",
+            "phrase": {
+              "text": "explain the social role of tea",
+              "meaning": "说明茶在社交中的作用"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-14-w005",
+          "surface": "of",
+          "start": 24,
+          "end": 26,
+          "detail": {
+            "lemma": "of",
+            "ipa": "/əv; ʌv/",
+            "pos": "prep.",
+            "common": "……的；关于",
+            "context": "……的；关于",
+            "phrase": {
+              "text": "explain the social role of tea",
+              "meaning": "说明茶在社交中的作用"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-14-w006",
+          "surface": "tea",
+          "start": 27,
+          "end": 30,
+          "detail": {
+            "lemma": "tea",
+            "ipa": "/tiː/",
+            "pos": "n.",
+            "common": "茶",
+            "context": "茶",
+            "phrase": {
+              "text": "explain the social role of tea",
+              "meaning": "说明茶在社交中的作用"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-5-wordblock-15",
+      "text": "an introduction to Chinese tea",
+      "textSha256": "75d6d99bcfcc54ba0e972bd8694be0cfe50466a0e314cd1471f869edf043e26d",
+      "items": [
+        {
+          "id": "prediction-5-wordblock-15-w001",
+          "surface": "an",
+          "start": 0,
+          "end": 2,
+          "detail": {
+            "lemma": "an",
+            "ipa": "/ən; æn/",
+            "pos": "art.",
+            "common": "一；一个",
+            "context": "一；一个",
+            "phrase": {
+              "text": "an introduction to Chinese tea",
+              "meaning": "中国茶介绍"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-15-w002",
+          "surface": "introduction",
+          "start": 3,
+          "end": 15,
+          "detail": {
+            "lemma": "introduction",
+            "ipa": "/ˌɪntrəˈdʌkʃən/",
+            "pos": "n.",
+            "common": "介绍；引入",
+            "context": "关于中国茶的介绍",
+            "phrase": {
+              "text": "an introduction to Chinese tea",
+              "meaning": "中国茶介绍"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-15-w003",
+          "surface": "to",
+          "start": 16,
+          "end": 18,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tə; tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；对；引出动词不定式",
+            "context": "介词，引出介绍或推荐的对象",
+            "phrase": {
+              "text": "an introduction to Chinese tea",
+              "meaning": "中国茶介绍"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-15-w004",
+          "surface": "Chinese",
+          "start": 19,
+          "end": 26,
+          "detail": {
+            "lemma": "Chinese",
+            "ipa": "/ˌtʃaɪˈniːz/",
+            "pos": "adj.",
+            "common": "中国的；汉语的",
+            "context": "中国的，修饰茶文化或经典诗词",
+            "phrase": {
+              "text": "an introduction to Chinese tea",
+              "meaning": "中国茶介绍"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-15-w005",
+          "surface": "tea",
+          "start": 27,
+          "end": 30,
+          "detail": {
+            "lemma": "tea",
+            "ipa": "/tiː/",
+            "pos": "n.",
+            "common": "茶",
+            "context": "茶",
+            "phrase": {
+              "text": "an introduction to Chinese tea",
+              "meaning": "中国茶介绍"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-5-wordblock-16",
+      "text": "a tea-brewing demonstration",
+      "textSha256": "cd77fa4a8e20fdc09ca48f6fc3e0c33e04eb8a761e3458c17b62f44cde24dfd3",
+      "items": [
+        {
+          "id": "prediction-5-wordblock-16-w001",
+          "surface": "a",
+          "start": 0,
+          "end": 1,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个",
+            "context": "一；一个",
+            "phrase": {
+              "text": "a tea-brewing demonstration",
+              "meaning": "泡茶示范"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-16-w002",
+          "surface": "tea-brewing",
+          "start": 2,
+          "end": 13,
+          "detail": {
+            "lemma": "tea-brewing",
+            "ipa": "/ˈtiː ˌbruːɪŋ/",
+            "pos": "复合修饰语",
+            "common": "泡茶的",
+            "context": "泡茶的，修饰 demonstration",
+            "phrase": {
+              "text": "a tea-brewing demonstration",
+              "meaning": "泡茶示范"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-16-w003",
+          "surface": "demonstration",
+          "start": 14,
+          "end": 27,
+          "detail": {
+            "lemma": "demonstration",
+            "ipa": "/ˌdemənˈstreɪʃən/",
+            "pos": "n.",
+            "common": "示范；演示",
+            "context": "活动中的现场或泡茶示范",
+            "phrase": {
+              "text": "a tea-brewing demonstration",
+              "meaning": "泡茶示范"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-5-wordblock-17",
+      "text": "a guided tea-tasting session",
+      "textSha256": "f8728a597310a5f3b6e49b5ad8f3b3f49613b6f83903217b2aa6fd3d04fd65a5",
+      "items": [
+        {
+          "id": "prediction-5-wordblock-17-w001",
+          "surface": "a",
+          "start": 0,
+          "end": 1,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个",
+            "context": "一；一个",
+            "phrase": {
+              "text": "a guided tea-tasting session",
+              "meaning": "指导下的品茶体验"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-17-w002",
+          "surface": "guided",
+          "start": 2,
+          "end": 8,
+          "detail": {
+            "lemma": "guide",
+            "ipa": "/ˈɡaɪdɪd/",
+            "pos": "adj.",
+            "common": "有指导的；在引导下的",
+            "context": "在指导下进行的，修饰品茶体验",
+            "phrase": {
+              "text": "a guided tea-tasting session",
+              "meaning": "指导下的品茶体验"
+            },
+            "form": "原形：guide"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-17-w003",
+          "surface": "tea-tasting",
+          "start": 9,
+          "end": 20,
+          "detail": {
+            "lemma": "tea-tasting",
+            "ipa": "/ˈtiː ˌteɪstɪŋ/",
+            "pos": "复合修饰语",
+            "common": "品茶的",
+            "context": "品茶的，修饰 session",
+            "phrase": {
+              "text": "a guided tea-tasting session",
+              "meaning": "指导下的品茶体验"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-17-w004",
+          "surface": "session",
+          "start": 21,
+          "end": 28,
+          "detail": {
+            "lemma": "session",
+            "ipa": "/ˈseʃən/",
+            "pos": "n.",
+            "common": "一场活动；一个环节",
+            "context": "一场品茶体验环节",
+            "phrase": {
+              "text": "a guided tea-tasting session",
+              "meaning": "指导下的品茶体验"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-5-wordblock-18",
+      "text": "at 2 p.m. on May 13th",
+      "textSha256": "c9817cdabe4e9662c5340bd68294b4ad5229da73874bc957bc5c819650de2add",
+      "items": [
+        {
+          "id": "prediction-5-wordblock-18-w001",
+          "surface": "at",
+          "start": 0,
+          "end": 2,
+          "detail": {
+            "lemma": "at",
+            "ipa": "/ət; æt/",
+            "pos": "prep.",
+            "common": "在某时刻或地点",
+            "context": "在某时刻或地点",
+            "phrase": {
+              "text": "at 2 p.m. on May 13th",
+              "meaning": "在5月13日下午2点"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-18-w002",
+          "surface": "2",
+          "start": 3,
+          "end": 4,
+          "detail": {
+            "lemma": "two",
+            "ipa": "/tuː/",
+            "pos": "数词",
+            "common": "二",
+            "context": "两点中的“二”",
+            "phrase": {
+              "text": "at 2 p.m. on May 13th",
+              "meaning": "在5月13日下午2点"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-18-w003",
+          "surface": "p.m.",
+          "start": 5,
+          "end": 9,
+          "detail": {
+            "lemma": "p.m.",
+            "ipa": "/ˌpiː ˈem/",
+            "pos": "时间缩写",
+            "common": "下午；午后",
+            "context": "下午；2 p.m. 表示下午两点",
+            "phrase": {
+              "text": "at 2 p.m. on May 13th",
+              "meaning": "在5月13日下午2点"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-18-w004",
+          "surface": "on",
+          "start": 10,
+          "end": 12,
+          "detail": {
+            "lemma": "on",
+            "ipa": "/ɑːn/",
+            "pos": "prep.",
+            "common": "在；对",
+            "context": "在，后接具体日期 May 13th",
+            "phrase": {
+              "text": "at 2 p.m. on May 13th",
+              "meaning": "在5月13日下午2点"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-18-w005",
+          "surface": "May",
+          "start": 13,
+          "end": 16,
+          "detail": {
+            "lemma": "May",
+            "ipa": "/meɪ/",
+            "pos": "n.",
+            "common": "五月",
+            "context": "五月，表示月份，不是情态动词 may",
+            "phrase": {
+              "text": "at 2 p.m. on May 13th",
+              "meaning": "在5月13日下午2点"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-18-w006",
+          "surface": "13th",
+          "start": 17,
+          "end": 21,
+          "detail": {
+            "lemma": "thirteenth",
+            "ipa": "/ˌθɜːrˈtiːnθ/",
+            "pos": "序数词",
+            "common": "第十三；十三日",
+            "context": "十三日；May 13th 表示5月13日",
+            "phrase": {
+              "text": "at 2 p.m. on May 13th",
+              "meaning": "在5月13日下午2点"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-5-wordblock-19",
+      "text": "in the auditorium",
+      "textSha256": "fb2539318c333a21363e35a619560805bb07599ec409306f3d4c644be8740ca1",
+      "items": [
+        {
+          "id": "prediction-5-wordblock-19-w001",
+          "surface": "in",
+          "start": 0,
+          "end": 2,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……中；在……方面",
+            "context": "介词，在某处或某一方面；也用于表示对某事感兴趣",
+            "phrase": {
+              "text": "in the auditorium",
+              "meaning": "在礼堂"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-19-w002",
+          "surface": "the",
+          "start": 3,
+          "end": 6,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "这；该；定冠词",
+            "phrase": {
+              "text": "in the auditorium",
+              "meaning": "在礼堂"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-19-w003",
+          "surface": "auditorium",
+          "start": 7,
+          "end": 17,
+          "detail": {
+            "lemma": "auditorium",
+            "ipa": "/ˌɔːdɪˈtɔːriəm/",
+            "pos": "n.",
+            "common": "礼堂；观众厅",
+            "context": "礼堂；观众厅",
+            "phrase": {
+              "text": "in the auditorium",
+              "meaning": "在礼堂"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-5-wordblock-20",
+      "text": "It would be great if you could help us prepare the cups and welcome the guests.",
+      "textSha256": "81fc95b1f2eaf122add36b24b422f0101e94476d9ccd9e9686051ebc03ce37b8",
+      "items": [
+        {
+          "id": "prediction-5-wordblock-20-w001",
+          "surface": "It",
+          "start": 0,
+          "end": 2,
+          "detail": {
+            "lemma": "it",
+            "ipa": "/ɪt/",
+            "pos": "pron.",
+            "common": "它；可作形式主语",
+            "context": "形式主语，真正的内容是后面 if 引导的条件",
+            "phrase": {
+              "text": "It would be great if",
+              "meaning": "如果……，那就太好了"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-20-w002",
+          "surface": "would",
+          "start": 3,
+          "end": 8,
+          "detail": {
+            "lemma": "would",
+            "ipa": "/wʊd/",
+            "pos": "modal v.",
+            "common": "将会；愿意",
+            "context": "将会；愿意",
+            "phrase": {
+              "text": "It would be great if",
+              "meaning": "如果……，那就太好了"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-20-w003",
+          "surface": "be",
+          "start": 9,
+          "end": 11,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动语态",
+            "context": "与形容词连用，说明状态",
+            "phrase": {
+              "text": "It would be great if",
+              "meaning": "如果……，那就太好了"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-20-w004",
+          "surface": "great",
+          "start": 12,
+          "end": 17,
+          "detail": {
+            "lemma": "great",
+            "ipa": "/ɡreɪt/",
+            "pos": "adj.",
+            "common": "很好的；伟大的",
+            "context": "很好的；表示对方愿意帮忙就太好了",
+            "phrase": {
+              "text": "It would be great if",
+              "meaning": "如果……，那就太好了"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-20-w005",
+          "surface": "if",
+          "start": 18,
+          "end": 20,
+          "detail": {
+            "lemma": "if",
+            "ipa": "/ɪf/",
+            "pos": "conj.",
+            "common": "如果",
+            "context": "如果",
+            "phrase": {
+              "text": "It would be great if",
+              "meaning": "如果……，那就太好了"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-20-w006",
+          "surface": "you",
+          "start": 21,
+          "end": 24,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "你，指收信人 Paul"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-20-w007",
+          "surface": "could",
+          "start": 25,
+          "end": 30,
+          "detail": {
+            "lemma": "could",
+            "ipa": "/kʊd/",
+            "pos": "modal v.",
+            "common": "能；可以（委婉表达）",
+            "context": "能；可以（委婉表达）"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-20-w008",
+          "surface": "help",
+          "start": 31,
+          "end": 35,
+          "detail": {
+            "lemma": "help",
+            "ipa": "/help/",
+            "pos": "v.",
+            "common": "帮助",
+            "context": "帮助组织者准备茶杯并迎接来宾"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-20-w009",
+          "surface": "us",
+          "start": 36,
+          "end": 38,
+          "detail": {
+            "lemma": "we",
+            "ipa": "/ʌs/",
+            "pos": "pron.",
+            "common": "我们（宾格）",
+            "context": "我们，指活动组织者",
+            "form": "原形：we"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-20-w010",
+          "surface": "prepare",
+          "start": 39,
+          "end": 46,
+          "detail": {
+            "lemma": "prepare",
+            "ipa": "/prɪˈper/",
+            "pos": "v.",
+            "common": "准备",
+            "context": "准备茶杯等活动用品",
+            "phrase": {
+              "text": "prepare the cups",
+              "meaning": "准备茶杯"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-20-w011",
+          "surface": "the",
+          "start": 47,
+          "end": 50,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "这；该；定冠词",
+            "phrase": {
+              "text": "prepare the cups",
+              "meaning": "准备茶杯"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-20-w012",
+          "surface": "cups",
+          "start": 51,
+          "end": 55,
+          "detail": {
+            "lemma": "cup",
+            "ipa": "/kʌps/",
+            "pos": "n.",
+            "common": "杯子",
+            "context": "用于茶文化活动的茶杯",
+            "phrase": {
+              "text": "prepare the cups",
+              "meaning": "准备茶杯"
+            },
+            "form": "原形：cup"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-20-w013",
+          "surface": "and",
+          "start": 56,
+          "end": 59,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-20-w014",
+          "surface": "welcome",
+          "start": 60,
+          "end": 67,
+          "detail": {
+            "lemma": "welcome",
+            "ipa": "/ˈwelkəm/",
+            "pos": "v.",
+            "common": "欢迎的；迎接",
+            "context": "迎接来宾",
+            "phrase": {
+              "text": "welcome the guests",
+              "meaning": "迎接来宾"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-20-w015",
+          "surface": "the",
+          "start": 68,
+          "end": 71,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "这；该；定冠词",
+            "phrase": {
+              "text": "welcome the guests",
+              "meaning": "迎接来宾"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-20-w016",
+          "surface": "guests",
+          "start": 72,
+          "end": 78,
+          "detail": {
+            "lemma": "guest",
+            "ipa": "/ɡests/",
+            "pos": "n.",
+            "common": "来宾；客人",
+            "context": "参加活动的来宾",
+            "phrase": {
+              "text": "welcome the guests",
+              "meaning": "迎接来宾"
+            },
+            "form": "原形：guest"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-5-wordblock-21",
+      "text": "Dear Paul,",
+      "textSha256": "a0f51a963e566aaeea4c16ef363c42f8ffda490ea11f5fea881b5840a86f3e50",
+      "items": [
+        {
+          "id": "prediction-5-wordblock-21-w001",
+          "surface": "Dear",
+          "start": 0,
+          "end": 4,
+          "detail": {
+            "lemma": "dear",
+            "ipa": "/dɪr/",
+            "pos": "adj.",
+            "common": "亲爱的",
+            "context": "邮件开头对收信人的称呼"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-21-w002",
+          "surface": "Paul",
+          "start": 5,
+          "end": 9,
+          "detail": {
+            "lemma": "Paul",
+            "ipa": "/pɔːl/",
+            "pos": "专有名词",
+            "common": "保罗",
+            "context": "保罗，是回复邮件的收信人"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-5-wordblock-22",
+      "text": "Thanks for your email. I am glad you are interested in the workshop. I would be happy to share some details with you.",
+      "textSha256": "8e9493f3b933283a93bf57753c3c94d1f43ba31c892f571559998380dd54fa26",
+      "items": [
+        {
+          "id": "prediction-5-wordblock-22-w001",
+          "surface": "Thanks",
+          "start": 0,
+          "end": 6,
+          "detail": {
+            "lemma": "thanks",
+            "ipa": "/θæŋks/",
+            "pos": "n.",
+            "common": "感谢；谢意",
+            "context": "感谢对方发来的邮件",
+            "phrase": {
+              "text": "Thanks for your email",
+              "meaning": "谢谢你的邮件"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-22-w002",
+          "surface": "for",
+          "start": 7,
+          "end": 10,
+          "detail": {
+            "lemma": "for",
+            "ipa": "/fər; fɔːr/",
+            "pos": "prep.",
+            "common": "对于；为了；因",
+            "context": "引出推荐的理由或感谢的原因",
+            "phrase": {
+              "text": "Thanks for your email",
+              "meaning": "谢谢你的邮件"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-22-w003",
+          "surface": "your",
+          "start": 11,
+          "end": 15,
+          "detail": {
+            "lemma": "your",
+            "ipa": "/jʊr/",
+            "pos": "限定词",
+            "common": "你的；你们的",
+            "context": "你的，指收信人 Paul 的",
+            "phrase": {
+              "text": "Thanks for your email",
+              "meaning": "谢谢你的邮件"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-22-w004",
+          "surface": "email",
+          "start": 16,
+          "end": 21,
+          "detail": {
+            "lemma": "email",
+            "ipa": "/ˈiːmeɪl/",
+            "pos": "n.",
+            "common": "电子邮件",
+            "context": "邮件，指来信或正在写的回复",
+            "phrase": {
+              "text": "Thanks for your email",
+              "meaning": "谢谢你的邮件"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-22-w005",
+          "surface": "I",
+          "start": 23,
+          "end": 24,
+          "detail": {
+            "lemma": "I",
+            "ipa": "/aɪ/",
+            "pos": "pron.",
+            "common": "我",
+            "context": "我，指写信人李明"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-22-w006",
+          "surface": "am",
+          "start": 25,
+          "end": 27,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/æm/",
+            "pos": "v.; aux.",
+            "common": "是；be 与 I 搭配的现在时形式",
+            "context": "与 glad 连用，表示“我很高兴”",
+            "form": "原形：be"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-22-w007",
+          "surface": "glad",
+          "start": 28,
+          "end": 32,
+          "detail": {
+            "lemma": "glad",
+            "ipa": "/ɡlæd/",
+            "pos": "adj.",
+            "common": "高兴的",
+            "context": "高兴的，得知对方对茶文化活动感兴趣"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-22-w008",
+          "surface": "you",
+          "start": 33,
+          "end": 36,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "你，指收信人 Paul"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-22-w009",
+          "surface": "are",
+          "start": 37,
+          "end": 40,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/ɑːr/",
+            "pos": "v.; aux.",
+            "common": "是；be 的现在时形式",
+            "context": "与 interested 连用，表示“感兴趣”",
+            "form": "原形：be"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-22-w010",
+          "surface": "interested",
+          "start": 41,
+          "end": 51,
+          "detail": {
+            "lemma": "interested",
+            "ipa": "/ˈɪntrəstɪd/",
+            "pos": "adj.",
+            "common": "感兴趣的",
+            "context": "感兴趣的，指对茶文化体验活动感兴趣"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-22-w011",
+          "surface": "in",
+          "start": 52,
+          "end": 54,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……中；在……方面",
+            "context": "介词，在某处或某一方面；也用于表示对某事感兴趣"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-22-w012",
+          "surface": "the",
+          "start": 55,
+          "end": 58,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "这；该；定冠词"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-22-w013",
+          "surface": "workshop",
+          "start": 59,
+          "end": 67,
+          "detail": {
+            "lemma": "workshop",
+            "ipa": "/ˈwɜːrkʃɑːp/",
+            "pos": "n.",
+            "common": "工作坊；体验活动",
+            "context": "中国茶文化体验活动或其中的动手体验环节"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-22-w014",
+          "surface": "I",
+          "start": 69,
+          "end": 70,
+          "detail": {
+            "lemma": "I",
+            "ipa": "/aɪ/",
+            "pos": "pron.",
+            "common": "我",
+            "context": "我，指写信人李明"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-22-w015",
+          "surface": "would",
+          "start": 71,
+          "end": 76,
+          "detail": {
+            "lemma": "would",
+            "ipa": "/wʊd/",
+            "pos": "modal v.",
+            "common": "将会；愿意",
+            "context": "将会；愿意",
+            "phrase": {
+              "text": "would be happy to",
+              "meaning": "很乐意做……"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-22-w016",
+          "surface": "be",
+          "start": 77,
+          "end": 79,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动语态",
+            "context": "与形容词连用，说明状态",
+            "phrase": {
+              "text": "would be happy to",
+              "meaning": "很乐意做……"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-22-w017",
+          "surface": "happy",
+          "start": 80,
+          "end": 85,
+          "detail": {
+            "lemma": "happy",
+            "ipa": "/ˈhæpi/",
+            "pos": "adj.",
+            "common": "高兴的；乐意的",
+            "context": "乐意的，表示愿意分享具体信息",
+            "phrase": {
+              "text": "would be happy to",
+              "meaning": "很乐意做……"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-22-w018",
+          "surface": "to",
+          "start": 86,
+          "end": 88,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tə; tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；对；引出动词不定式",
+            "context": "不定式标记，后接动词原形",
+            "phrase": {
+              "text": "would be happy to",
+              "meaning": "很乐意做……"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-22-w019",
+          "surface": "share",
+          "start": 89,
+          "end": 94,
+          "detail": {
+            "lemma": "share",
+            "ipa": "/ʃer/",
+            "pos": "v.",
+            "common": "分享；共同使用",
+            "context": "分享活动的具体信息"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-22-w020",
+          "surface": "some",
+          "start": 95,
+          "end": 99,
+          "detail": {
+            "lemma": "some",
+            "ipa": "/səm; sʌm/",
+            "pos": "限定词",
+            "common": "一些",
+            "context": "一些"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-22-w021",
+          "surface": "details",
+          "start": 100,
+          "end": 107,
+          "detail": {
+            "lemma": "detail",
+            "ipa": "/ˈdiːteɪlz/",
+            "pos": "n.",
+            "common": "细节；具体信息",
+            "context": "有关茶文化体验活动的具体信息",
+            "form": "原形：detail"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-22-w022",
+          "surface": "with",
+          "start": 108,
+          "end": 112,
+          "detail": {
+            "lemma": "with",
+            "ipa": "/wɪð/",
+            "pos": "prep.",
+            "common": "和；与",
+            "context": "与，说明与收信人分享活动信息"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-22-w023",
+          "surface": "you",
+          "start": 113,
+          "end": 116,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "你，指收信人 Paul"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-5-wordblock-23",
+      "text": "As for the Chinese tea culture workshop, it mainly includes a welcome address, a live demonstration and a hands-on workshop. The workshop is to be held by our university in the auditorium at 2 p.m. on May 13th. It aims to enrich students’ lives, broaden their horizons and arouse their interest in Chinese tea culture. It would be great if you could help us prepare the cups and welcome the guests.",
+      "textSha256": "e1e4cfbffd073f1c0bd9e331c7ad08c33a63511052cf9f88e4e743723a45d841",
+      "items": [
+        {
+          "id": "prediction-5-wordblock-23-w001",
+          "surface": "As",
+          "start": 0,
+          "end": 2,
+          "detail": {
+            "lemma": "as",
+            "ipa": "/əz; æz/",
+            "pos": "prep.; conj.",
+            "common": "作为；如同；用于固定搭配",
+            "context": "与 for 连用，表示“关于；至于”",
+            "phrase": {
+              "text": "As for",
+              "meaning": "关于；至于"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w002",
+          "surface": "for",
+          "start": 3,
+          "end": 6,
+          "detail": {
+            "lemma": "for",
+            "ipa": "/fər; fɔːr/",
+            "pos": "prep.",
+            "common": "对于；为了；因",
+            "context": "用于 as for，表示“关于；至于”",
+            "phrase": {
+              "text": "As for",
+              "meaning": "关于；至于"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w003",
+          "surface": "the",
+          "start": 7,
+          "end": 10,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "这；该；定冠词"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w004",
+          "surface": "Chinese",
+          "start": 11,
+          "end": 18,
+          "detail": {
+            "lemma": "Chinese",
+            "ipa": "/ˌtʃaɪˈniːz/",
+            "pos": "adj.",
+            "common": "中国的；汉语的",
+            "context": "中国的，修饰茶文化或经典诗词",
+            "phrase": {
+              "text": "Chinese tea culture workshop",
+              "meaning": "中国茶文化体验活动"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w005",
+          "surface": "tea",
+          "start": 19,
+          "end": 22,
+          "detail": {
+            "lemma": "tea",
+            "ipa": "/tiː/",
+            "pos": "n.",
+            "common": "茶",
+            "context": "茶",
+            "phrase": {
+              "text": "Chinese tea culture workshop",
+              "meaning": "中国茶文化体验活动"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w006",
+          "surface": "culture",
+          "start": 23,
+          "end": 30,
+          "detail": {
+            "lemma": "culture",
+            "ipa": "/ˈkʌltʃər/",
+            "pos": "n.",
+            "common": "文化",
+            "context": "文化；Chinese tea culture 指中国茶文化",
+            "phrase": {
+              "text": "Chinese tea culture workshop",
+              "meaning": "中国茶文化体验活动"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w007",
+          "surface": "workshop",
+          "start": 31,
+          "end": 39,
+          "detail": {
+            "lemma": "workshop",
+            "ipa": "/ˈwɜːrkʃɑːp/",
+            "pos": "n.",
+            "common": "工作坊；体验活动",
+            "context": "中国茶文化体验活动或其中的动手体验环节",
+            "phrase": {
+              "text": "Chinese tea culture workshop",
+              "meaning": "中国茶文化体验活动"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w008",
+          "surface": "it",
+          "start": 41,
+          "end": 43,
+          "detail": {
+            "lemma": "it",
+            "ipa": "/ɪt/",
+            "pos": "pron.",
+            "common": "它；可作形式主语",
+            "context": "指茶文化体验活动"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w009",
+          "surface": "mainly",
+          "start": 44,
+          "end": 50,
+          "detail": {
+            "lemma": "mainly",
+            "ipa": "/ˈmeɪnli/",
+            "pos": "adv.",
+            "common": "主要地",
+            "context": "主要地，修饰 includes"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w010",
+          "surface": "includes",
+          "start": 51,
+          "end": 59,
+          "detail": {
+            "lemma": "include",
+            "ipa": "/ɪnˈkluːdz/",
+            "pos": "v.",
+            "common": "包括",
+            "context": "包括，后面列出活动内容",
+            "form": "原形：include"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w011",
+          "surface": "a",
+          "start": 60,
+          "end": 61,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个",
+            "context": "一；一个",
+            "phrase": {
+              "text": "a welcome address",
+              "meaning": "欢迎致辞"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w012",
+          "surface": "welcome",
+          "start": 62,
+          "end": 69,
+          "detail": {
+            "lemma": "welcome",
+            "ipa": "/ˈwelkəm/",
+            "pos": "adj.",
+            "common": "欢迎的；迎接",
+            "context": "欢迎的，修饰 address，构成“欢迎致辞”",
+            "phrase": {
+              "text": "a welcome address",
+              "meaning": "欢迎致辞"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w013",
+          "surface": "address",
+          "start": 70,
+          "end": 77,
+          "detail": {
+            "lemma": "address",
+            "ipa": "/əˈdres/",
+            "pos": "n.",
+            "common": "致辞；演讲；地址",
+            "context": "欢迎致辞，不是“地址”",
+            "phrase": {
+              "text": "a welcome address",
+              "meaning": "欢迎致辞"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w014",
+          "surface": "a",
+          "start": 79,
+          "end": 80,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个",
+            "context": "一；一个",
+            "phrase": {
+              "text": "a live demonstration",
+              "meaning": "现场示范"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w015",
+          "surface": "live",
+          "start": 81,
+          "end": 85,
+          "detail": {
+            "lemma": "live",
+            "ipa": "/laɪv/",
+            "pos": "adj.",
+            "common": "现场的；实况的",
+            "context": "现场的，读 /laɪv/，修饰 demonstration",
+            "phrase": {
+              "text": "a live demonstration",
+              "meaning": "现场示范"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w016",
+          "surface": "demonstration",
+          "start": 86,
+          "end": 99,
+          "detail": {
+            "lemma": "demonstration",
+            "ipa": "/ˌdemənˈstreɪʃən/",
+            "pos": "n.",
+            "common": "示范；演示",
+            "context": "活动中的现场或泡茶示范",
+            "phrase": {
+              "text": "a live demonstration",
+              "meaning": "现场示范"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w017",
+          "surface": "and",
+          "start": 100,
+          "end": 103,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w018",
+          "surface": "a",
+          "start": 104,
+          "end": 105,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个",
+            "context": "一；一个",
+            "phrase": {
+              "text": "a hands-on workshop",
+              "meaning": "动手体验"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w019",
+          "surface": "hands-on",
+          "start": 106,
+          "end": 114,
+          "detail": {
+            "lemma": "hands-on",
+            "ipa": "/ˌhændz ˈɑːn/",
+            "pos": "adj.",
+            "common": "动手实践的",
+            "context": "动手实践的，修饰 workshop",
+            "phrase": {
+              "text": "a hands-on workshop",
+              "meaning": "动手体验"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w020",
+          "surface": "workshop",
+          "start": 115,
+          "end": 123,
+          "detail": {
+            "lemma": "workshop",
+            "ipa": "/ˈwɜːrkʃɑːp/",
+            "pos": "n.",
+            "common": "工作坊；体验活动",
+            "context": "中国茶文化体验活动或其中的动手体验环节",
+            "phrase": {
+              "text": "a hands-on workshop",
+              "meaning": "动手体验"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w021",
+          "surface": "The",
+          "start": 125,
+          "end": 128,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "这；该；定冠词"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w022",
+          "surface": "workshop",
+          "start": 129,
+          "end": 137,
+          "detail": {
+            "lemma": "workshop",
+            "ipa": "/ˈwɜːrkʃɑːp/",
+            "pos": "n.",
+            "common": "工作坊；体验活动",
+            "context": "中国茶文化体验活动或其中的动手体验环节"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w023",
+          "surface": "is",
+          "start": 138,
+          "end": 140,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/ɪz/",
+            "pos": "v.",
+            "common": "是；be 的现在时第三人称单数形式",
+            "context": "用于 is to be held，说明活动安排",
+            "phrase": {
+              "text": "is to be held",
+              "meaning": "计划举行；将举行"
+            },
+            "form": "原形：be"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w024",
+          "surface": "to",
+          "start": 141,
+          "end": 143,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tə; tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；对；引出动词不定式",
+            "context": "不定式标记，后接动词原形",
+            "phrase": {
+              "text": "is to be held",
+              "meaning": "计划举行；将举行"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w025",
+          "surface": "be",
+          "start": 144,
+          "end": 146,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动语态",
+            "context": "与 held 构成被动，表示活动被举办",
+            "phrase": {
+              "text": "is to be held",
+              "meaning": "计划举行；将举行"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w026",
+          "surface": "held",
+          "start": 147,
+          "end": 151,
+          "detail": {
+            "lemma": "hold",
+            "ipa": "/held/",
+            "pos": "v. 过去分词",
+            "common": "举行；举办",
+            "context": "与 be 连用表示“被举办”，说明活动的安排",
+            "phrase": {
+              "text": "is to be held",
+              "meaning": "计划举行；将举行"
+            },
+            "form": "原形：hold"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w027",
+          "surface": "by",
+          "start": 152,
+          "end": 154,
+          "detail": {
+            "lemma": "by",
+            "ipa": "/baɪ/",
+            "pos": "prep.",
+            "common": "由；被",
+            "context": "由，说明活动由我校举办"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w028",
+          "surface": "our",
+          "start": 155,
+          "end": 158,
+          "detail": {
+            "lemma": "our",
+            "ipa": "/aʊr/",
+            "pos": "限定词",
+            "common": "我们的",
+            "context": "我们的，指写信人所在的大学"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w029",
+          "surface": "university",
+          "start": 159,
+          "end": 169,
+          "detail": {
+            "lemma": "university",
+            "ipa": "/ˌjuːnɪˈvɜːrsəti/",
+            "pos": "n.",
+            "common": "大学",
+            "context": "举办活动的大学"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w030",
+          "surface": "in",
+          "start": 170,
+          "end": 172,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……中；在……方面",
+            "context": "介词，在某处或某一方面；也用于表示对某事感兴趣",
+            "phrase": {
+              "text": "in the auditorium",
+              "meaning": "在礼堂"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w031",
+          "surface": "the",
+          "start": 173,
+          "end": 176,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "这；该；定冠词",
+            "phrase": {
+              "text": "in the auditorium",
+              "meaning": "在礼堂"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w032",
+          "surface": "auditorium",
+          "start": 177,
+          "end": 187,
+          "detail": {
+            "lemma": "auditorium",
+            "ipa": "/ˌɔːdɪˈtɔːriəm/",
+            "pos": "n.",
+            "common": "礼堂；观众厅",
+            "context": "礼堂；观众厅",
+            "phrase": {
+              "text": "in the auditorium",
+              "meaning": "在礼堂"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w033",
+          "surface": "at",
+          "start": 188,
+          "end": 190,
+          "detail": {
+            "lemma": "at",
+            "ipa": "/ət; æt/",
+            "pos": "prep.",
+            "common": "在某时刻或地点",
+            "context": "在某时刻或地点",
+            "phrase": {
+              "text": "at 2 p.m. on May 13th",
+              "meaning": "在5月13日下午2点"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w034",
+          "surface": "2",
+          "start": 191,
+          "end": 192,
+          "detail": {
+            "lemma": "two",
+            "ipa": "/tuː/",
+            "pos": "数词",
+            "common": "二",
+            "context": "两点中的“二”",
+            "phrase": {
+              "text": "at 2 p.m. on May 13th",
+              "meaning": "在5月13日下午2点"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w035",
+          "surface": "p.m.",
+          "start": 193,
+          "end": 197,
+          "detail": {
+            "lemma": "p.m.",
+            "ipa": "/ˌpiː ˈem/",
+            "pos": "时间缩写",
+            "common": "下午；午后",
+            "context": "下午；2 p.m. 表示下午两点",
+            "phrase": {
+              "text": "at 2 p.m. on May 13th",
+              "meaning": "在5月13日下午2点"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w036",
+          "surface": "on",
+          "start": 198,
+          "end": 200,
+          "detail": {
+            "lemma": "on",
+            "ipa": "/ɑːn/",
+            "pos": "prep.",
+            "common": "在；对",
+            "context": "在，后接具体日期 May 13th",
+            "phrase": {
+              "text": "at 2 p.m. on May 13th",
+              "meaning": "在5月13日下午2点"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w037",
+          "surface": "May",
+          "start": 201,
+          "end": 204,
+          "detail": {
+            "lemma": "May",
+            "ipa": "/meɪ/",
+            "pos": "n.",
+            "common": "五月",
+            "context": "五月，表示月份，不是情态动词 may",
+            "phrase": {
+              "text": "at 2 p.m. on May 13th",
+              "meaning": "在5月13日下午2点"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w038",
+          "surface": "13th",
+          "start": 205,
+          "end": 209,
+          "detail": {
+            "lemma": "thirteenth",
+            "ipa": "/ˌθɜːrˈtiːnθ/",
+            "pos": "序数词",
+            "common": "第十三；十三日",
+            "context": "十三日；May 13th 表示5月13日",
+            "phrase": {
+              "text": "at 2 p.m. on May 13th",
+              "meaning": "在5月13日下午2点"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w039",
+          "surface": "It",
+          "start": 211,
+          "end": 213,
+          "detail": {
+            "lemma": "it",
+            "ipa": "/ɪt/",
+            "pos": "pron.",
+            "common": "它；可作形式主语",
+            "context": "指茶文化体验活动"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w040",
+          "surface": "aims",
+          "start": 214,
+          "end": 218,
+          "detail": {
+            "lemma": "aim",
+            "ipa": "/eɪmz/",
+            "pos": "v.",
+            "common": "旨在；力求",
+            "context": "旨在，后接 to do 引出活动目的",
+            "form": "原形：aim"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w041",
+          "surface": "to",
+          "start": 219,
+          "end": 221,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tə; tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；对；引出动词不定式",
+            "context": "不定式标记，后接动词原形"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w042",
+          "surface": "enrich",
+          "start": 222,
+          "end": 228,
+          "detail": {
+            "lemma": "enrich",
+            "ipa": "/ɪnˈrɪtʃ/",
+            "pos": "v.",
+            "common": "丰富；充实",
+            "context": "丰富学生的生活",
+            "phrase": {
+              "text": "enrich students’ lives",
+              "meaning": "丰富学生的生活"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w043",
+          "surface": "students’",
+          "start": 229,
+          "end": 238,
+          "detail": {
+            "lemma": "student",
+            "ipa": "/ˈstuːdnts/",
+            "pos": "n. 所有格",
+            "common": "学生们的",
+            "context": "学生们的，是 students 的所有格，修饰 lives",
+            "phrase": {
+              "text": "enrich students’ lives",
+              "meaning": "丰富学生的生活"
+            },
+            "form": "原形：student"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w044",
+          "surface": "lives",
+          "start": 239,
+          "end": 244,
+          "detail": {
+            "lemma": "life",
+            "ipa": "/laɪvz/",
+            "pos": "n.",
+            "common": "生活；生命",
+            "context": "生活，是 life 的复数，读 /laɪvz/",
+            "phrase": {
+              "text": "enrich students’ lives",
+              "meaning": "丰富学生的生活"
+            },
+            "form": "原形：life"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w045",
+          "surface": "broaden",
+          "start": 246,
+          "end": 253,
+          "detail": {
+            "lemma": "broaden",
+            "ipa": "/ˈbrɔːdn/",
+            "pos": "v.",
+            "common": "开阔；拓宽",
+            "context": "开阔学生的视野",
+            "phrase": {
+              "text": "broaden their horizons",
+              "meaning": "开阔他们的视野"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w046",
+          "surface": "their",
+          "start": 254,
+          "end": 259,
+          "detail": {
+            "lemma": "their",
+            "ipa": "/ðer/",
+            "pos": "限定词",
+            "common": "他们的；它们的",
+            "context": "他们的，指参与活动的学生",
+            "phrase": {
+              "text": "broaden their horizons",
+              "meaning": "开阔他们的视野"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w047",
+          "surface": "horizons",
+          "start": 260,
+          "end": 268,
+          "detail": {
+            "lemma": "horizon",
+            "ipa": "/həˈraɪzənz/",
+            "pos": "n.",
+            "common": "视野；地平线",
+            "context": "视野，指认识和见识的范围",
+            "phrase": {
+              "text": "broaden their horizons",
+              "meaning": "开阔他们的视野"
+            },
+            "form": "原形：horizon"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w048",
+          "surface": "and",
+          "start": 269,
+          "end": 272,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w049",
+          "surface": "arouse",
+          "start": 273,
+          "end": 279,
+          "detail": {
+            "lemma": "arouse",
+            "ipa": "/əˈraʊz/",
+            "pos": "v.",
+            "common": "激发；唤起",
+            "context": "激发学生对中国茶文化的兴趣",
+            "phrase": {
+              "text": "arouse their interest in Chinese tea culture",
+              "meaning": "激发他们对中国茶文化的兴趣"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w050",
+          "surface": "their",
+          "start": 280,
+          "end": 285,
+          "detail": {
+            "lemma": "their",
+            "ipa": "/ðer/",
+            "pos": "限定词",
+            "common": "他们的；它们的",
+            "context": "他们的，指参与活动的学生",
+            "phrase": {
+              "text": "arouse their interest in Chinese tea culture",
+              "meaning": "激发他们对中国茶文化的兴趣"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w051",
+          "surface": "interest",
+          "start": 286,
+          "end": 294,
+          "detail": {
+            "lemma": "interest",
+            "ipa": "/ˈɪntrəst/",
+            "pos": "n.",
+            "common": "兴趣；关注",
+            "context": "兴趣，不是“利益”或“利息”",
+            "phrase": {
+              "text": "arouse their interest in Chinese tea culture",
+              "meaning": "激发他们对中国茶文化的兴趣"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w052",
+          "surface": "in",
+          "start": 295,
+          "end": 297,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……中；在……方面",
+            "context": "介词，在某处或某一方面；也用于表示对某事感兴趣",
+            "phrase": {
+              "text": "arouse their interest in Chinese tea culture",
+              "meaning": "激发他们对中国茶文化的兴趣"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w053",
+          "surface": "Chinese",
+          "start": 298,
+          "end": 305,
+          "detail": {
+            "lemma": "Chinese",
+            "ipa": "/ˌtʃaɪˈniːz/",
+            "pos": "adj.",
+            "common": "中国的；汉语的",
+            "context": "中国的，修饰茶文化或经典诗词",
+            "phrase": {
+              "text": "arouse their interest in Chinese tea culture",
+              "meaning": "激发他们对中国茶文化的兴趣"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w054",
+          "surface": "tea",
+          "start": 306,
+          "end": 309,
+          "detail": {
+            "lemma": "tea",
+            "ipa": "/tiː/",
+            "pos": "n.",
+            "common": "茶",
+            "context": "茶",
+            "phrase": {
+              "text": "arouse their interest in Chinese tea culture",
+              "meaning": "激发他们对中国茶文化的兴趣"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w055",
+          "surface": "culture",
+          "start": 310,
+          "end": 317,
+          "detail": {
+            "lemma": "culture",
+            "ipa": "/ˈkʌltʃər/",
+            "pos": "n.",
+            "common": "文化",
+            "context": "文化；Chinese tea culture 指中国茶文化",
+            "phrase": {
+              "text": "arouse their interest in Chinese tea culture",
+              "meaning": "激发他们对中国茶文化的兴趣"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w056",
+          "surface": "It",
+          "start": 319,
+          "end": 321,
+          "detail": {
+            "lemma": "it",
+            "ipa": "/ɪt/",
+            "pos": "pron.",
+            "common": "它；可作形式主语",
+            "context": "形式主语，真正的内容是后面 if 引导的条件",
+            "phrase": {
+              "text": "It would be great if",
+              "meaning": "如果……，那就太好了"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w057",
+          "surface": "would",
+          "start": 322,
+          "end": 327,
+          "detail": {
+            "lemma": "would",
+            "ipa": "/wʊd/",
+            "pos": "modal v.",
+            "common": "将会；愿意",
+            "context": "将会；愿意",
+            "phrase": {
+              "text": "It would be great if",
+              "meaning": "如果……，那就太好了"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w058",
+          "surface": "be",
+          "start": 328,
+          "end": 330,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动语态",
+            "context": "与形容词连用，说明状态",
+            "phrase": {
+              "text": "It would be great if",
+              "meaning": "如果……，那就太好了"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w059",
+          "surface": "great",
+          "start": 331,
+          "end": 336,
+          "detail": {
+            "lemma": "great",
+            "ipa": "/ɡreɪt/",
+            "pos": "adj.",
+            "common": "很好的；伟大的",
+            "context": "很好的；表示对方愿意帮忙就太好了",
+            "phrase": {
+              "text": "It would be great if",
+              "meaning": "如果……，那就太好了"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w060",
+          "surface": "if",
+          "start": 337,
+          "end": 339,
+          "detail": {
+            "lemma": "if",
+            "ipa": "/ɪf/",
+            "pos": "conj.",
+            "common": "如果",
+            "context": "如果",
+            "phrase": {
+              "text": "It would be great if",
+              "meaning": "如果……，那就太好了"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w061",
+          "surface": "you",
+          "start": 340,
+          "end": 343,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "你，指收信人 Paul"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w062",
+          "surface": "could",
+          "start": 344,
+          "end": 349,
+          "detail": {
+            "lemma": "could",
+            "ipa": "/kʊd/",
+            "pos": "modal v.",
+            "common": "能；可以（委婉表达）",
+            "context": "能；可以（委婉表达）"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w063",
+          "surface": "help",
+          "start": 350,
+          "end": 354,
+          "detail": {
+            "lemma": "help",
+            "ipa": "/help/",
+            "pos": "v.",
+            "common": "帮助",
+            "context": "帮助组织者准备茶杯并迎接来宾"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w064",
+          "surface": "us",
+          "start": 355,
+          "end": 357,
+          "detail": {
+            "lemma": "we",
+            "ipa": "/ʌs/",
+            "pos": "pron.",
+            "common": "我们（宾格）",
+            "context": "我们，指活动组织者",
+            "form": "原形：we"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w065",
+          "surface": "prepare",
+          "start": 358,
+          "end": 365,
+          "detail": {
+            "lemma": "prepare",
+            "ipa": "/prɪˈper/",
+            "pos": "v.",
+            "common": "准备",
+            "context": "准备茶杯等活动用品",
+            "phrase": {
+              "text": "prepare the cups",
+              "meaning": "准备茶杯"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w066",
+          "surface": "the",
+          "start": 366,
+          "end": 369,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "这；该；定冠词",
+            "phrase": {
+              "text": "prepare the cups",
+              "meaning": "准备茶杯"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w067",
+          "surface": "cups",
+          "start": 370,
+          "end": 374,
+          "detail": {
+            "lemma": "cup",
+            "ipa": "/kʌps/",
+            "pos": "n.",
+            "common": "杯子",
+            "context": "用于茶文化活动的茶杯",
+            "phrase": {
+              "text": "prepare the cups",
+              "meaning": "准备茶杯"
+            },
+            "form": "原形：cup"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w068",
+          "surface": "and",
+          "start": 375,
+          "end": 378,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w069",
+          "surface": "welcome",
+          "start": 379,
+          "end": 386,
+          "detail": {
+            "lemma": "welcome",
+            "ipa": "/ˈwelkəm/",
+            "pos": "v.",
+            "common": "欢迎的；迎接",
+            "context": "迎接来宾",
+            "phrase": {
+              "text": "welcome the guests",
+              "meaning": "迎接来宾"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w070",
+          "surface": "the",
+          "start": 387,
+          "end": 390,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "这；该；定冠词",
+            "phrase": {
+              "text": "welcome the guests",
+              "meaning": "迎接来宾"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-23-w071",
+          "surface": "guests",
+          "start": 391,
+          "end": 397,
+          "detail": {
+            "lemma": "guest",
+            "ipa": "/ɡests/",
+            "pos": "n.",
+            "common": "来宾；客人",
+            "context": "参加活动的来宾",
+            "phrase": {
+              "text": "welcome the guests",
+              "meaning": "迎接来宾"
+            },
+            "form": "原形：guest"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-5-wordblock-24",
+      "text": "I hope the information above will be helpful to you. I'm looking forward to hearing from you.",
+      "textSha256": "6058e35e3f2cf5b8d730c06dd62bf6ea4266d12e28a8f2ed3db75b90fab2564a",
+      "items": [
+        {
+          "id": "prediction-5-wordblock-24-w001",
+          "surface": "I",
+          "start": 0,
+          "end": 1,
+          "detail": {
+            "lemma": "I",
+            "ipa": "/aɪ/",
+            "pos": "pron.",
+            "common": "我",
+            "context": "我，指写信人李明"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-24-w002",
+          "surface": "hope",
+          "start": 2,
+          "end": 6,
+          "detail": {
+            "lemma": "hope",
+            "ipa": "/hoʊp/",
+            "pos": "v.",
+            "common": "希望",
+            "context": "希望"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-24-w003",
+          "surface": "the",
+          "start": 7,
+          "end": 10,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "这；该；定冠词"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-24-w004",
+          "surface": "information",
+          "start": 11,
+          "end": 22,
+          "detail": {
+            "lemma": "information",
+            "ipa": "/ˌɪnfərˈmeɪʃən/",
+            "pos": "n.",
+            "common": "信息；资料",
+            "context": "关于茶文化活动的具体信息"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-24-w005",
+          "surface": "above",
+          "start": 23,
+          "end": 28,
+          "detail": {
+            "lemma": "above",
+            "ipa": "/əˈbʌv/",
+            "pos": "adv.",
+            "common": "在上面；前文提到的",
+            "context": "前文提到的，修饰 information"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-24-w006",
+          "surface": "will",
+          "start": 29,
+          "end": 33,
+          "detail": {
+            "lemma": "will",
+            "ipa": "/wɪl/",
+            "pos": "modal v.",
+            "common": "将；会",
+            "context": "将；会"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-24-w007",
+          "surface": "be",
+          "start": 34,
+          "end": 36,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动语态",
+            "context": "与形容词连用，说明状态"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-24-w008",
+          "surface": "helpful",
+          "start": 37,
+          "end": 44,
+          "detail": {
+            "lemma": "helpful",
+            "ipa": "/ˈhelpfəl/",
+            "pos": "adj.",
+            "common": "有帮助的；有用的",
+            "context": "有帮助的，形容上文信息对收信人的作用"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-24-w009",
+          "surface": "to",
+          "start": 45,
+          "end": 47,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tə; tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；对；引出动词不定式",
+            "context": "介词，引出介绍或推荐的对象"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-24-w010",
+          "surface": "you",
+          "start": 48,
+          "end": 51,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "你，指收信人 Paul"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-24-w011",
+          "surface": "I'm",
+          "start": 53,
+          "end": 56,
+          "detail": {
+            "lemma": "I am",
+            "ipa": "/aɪm/",
+            "pos": "缩略形式",
+            "common": "我是；我正在",
+            "context": "我是；我正在",
+            "form": "完整形式：I am"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-24-w012",
+          "surface": "looking",
+          "start": 57,
+          "end": 64,
+          "detail": {
+            "lemma": "look",
+            "ipa": "/ˈlʊkɪŋ/",
+            "pos": "v. -ing 形式",
+            "common": "看；期待",
+            "context": "用于 looking forward to，表示“期待”",
+            "phrase": {
+              "text": "looking forward to",
+              "meaning": "期待；其中 to 是介词，后接名词或动名词"
+            },
+            "form": "原形：look"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-24-w013",
+          "surface": "forward",
+          "start": 65,
+          "end": 72,
+          "detail": {
+            "lemma": "forward",
+            "ipa": "/ˈfɔːrwərd/",
+            "pos": "adv.",
+            "common": "向前",
+            "context": "用于 look forward to，整体表示“期待”",
+            "phrase": {
+              "text": "looking forward to",
+              "meaning": "期待；其中 to 是介词，后接名词或动名词"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-24-w014",
+          "surface": "to",
+          "start": 73,
+          "end": 75,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tə; tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；对；引出动词不定式",
+            "context": "介词，look forward to 后接动名词 hearing",
+            "phrase": {
+              "text": "looking forward to",
+              "meaning": "期待；其中 to 是介词，后接名词或动名词"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-24-w015",
+          "surface": "hearing",
+          "start": 76,
+          "end": 83,
+          "detail": {
+            "lemma": "hear",
+            "ipa": "/ˈhɪrɪŋ/",
+            "pos": "v. -ing 形式",
+            "common": "听见；收到来信",
+            "context": "用于 hearing from you，表示“收到你的来信或回复”",
+            "phrase": {
+              "text": "hearing from you",
+              "meaning": "收到你的来信或回复"
+            },
+            "form": "原形：hear"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-24-w016",
+          "surface": "from",
+          "start": 84,
+          "end": 88,
+          "detail": {
+            "lemma": "from",
+            "ipa": "/frəm; frʌm/",
+            "pos": "prep.",
+            "common": "从；来自",
+            "context": "用于 hearing from you，表示收到对方来信或回复",
+            "phrase": {
+              "text": "hearing from you",
+              "meaning": "收到你的来信或回复"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-24-w017",
+          "surface": "you",
+          "start": 89,
+          "end": 92,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "你，指收信人 Paul",
+            "phrase": {
+              "text": "hearing from you",
+              "meaning": "收到你的来信或回复"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-5-wordblock-25",
+      "text": "Yours sincerely,",
+      "textSha256": "ec47918100778e596fe5b4b5f1fc52b53f8826173582032212432267ea16102c",
+      "items": [
+        {
+          "id": "prediction-5-wordblock-25-w001",
+          "surface": "Yours",
+          "start": 0,
+          "end": 5,
+          "detail": {
+            "lemma": "yours",
+            "ipa": "/jʊrz/",
+            "pos": "pron.",
+            "common": "你的；你们的",
+            "context": "用于 Yours sincerely，是邮件的礼貌结束语",
+            "phrase": {
+              "text": "Yours sincerely",
+              "meaning": "谨上；此致（邮件结束语）"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-25-w002",
+          "surface": "sincerely",
+          "start": 6,
+          "end": 15,
+          "detail": {
+            "lemma": "sincerely",
+            "ipa": "/sɪnˈsɪrli/",
+            "pos": "adv.",
+            "common": "真诚地；诚挚地",
+            "context": "用于 Yours sincerely，是礼貌结束语",
+            "phrase": {
+              "text": "Yours sincerely",
+              "meaning": "谨上；此致（邮件结束语）"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-5-wordblock-26",
+      "text": "Li Ming",
+      "textSha256": "87c0d2953bfea6614440a837adc83086d5b497241e16157c30d14ff21d3830e0",
+      "items": [
+        {
+          "id": "prediction-5-wordblock-26-w001",
+          "surface": "Li",
+          "start": 0,
+          "end": 2,
+          "detail": {
+            "lemma": "Li",
+            "ipa": "/liː/",
+            "pos": "专有名词",
+            "common": "李",
+            "context": "题目规定署名 Li Ming 的姓",
+            "phrase": {
+              "text": "Li Ming",
+              "meaning": "李明"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-26-w002",
+          "surface": "Ming",
+          "start": 3,
+          "end": 7,
+          "detail": {
+            "lemma": "Ming",
+            "ipa": "/mɪŋ/",
+            "pos": "专有名词",
+            "common": "明",
+            "context": "题目规定的署名 Li Ming 中的“明”",
+            "phrase": {
+              "text": "Li Ming",
+              "meaning": "李明"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-5-wordblock-27",
+      "text": "Dear Paul,",
+      "textSha256": "a0f51a963e566aaeea4c16ef363c42f8ffda490ea11f5fea881b5840a86f3e50",
+      "items": [
+        {
+          "id": "prediction-5-wordblock-27-w001",
+          "surface": "Dear",
+          "start": 0,
+          "end": 4,
+          "detail": {
+            "lemma": "dear",
+            "ipa": "/dɪr/",
+            "pos": "adj.",
+            "common": "亲爱的",
+            "context": "邮件开头对收信人的称呼"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-27-w002",
+          "surface": "Paul",
+          "start": 5,
+          "end": 9,
+          "detail": {
+            "lemma": "Paul",
+            "ipa": "/pɔːl/",
+            "pos": "专有名词",
+            "common": "保罗",
+            "context": "保罗，是回复邮件的收信人"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-5-wordblock-28",
+      "text": "Thanks for your email. I am glad you are interested in the workshop. I would be happy to share some details with you.",
+      "textSha256": "8e9493f3b933283a93bf57753c3c94d1f43ba31c892f571559998380dd54fa26",
+      "items": [
+        {
+          "id": "prediction-5-wordblock-28-w001",
+          "surface": "Thanks",
+          "start": 0,
+          "end": 6,
+          "detail": {
+            "lemma": "thanks",
+            "ipa": "/θæŋks/",
+            "pos": "n.",
+            "common": "感谢；谢意",
+            "context": "感谢对方发来的邮件",
+            "phrase": {
+              "text": "Thanks for your email",
+              "meaning": "谢谢你的邮件"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-28-w002",
+          "surface": "for",
+          "start": 7,
+          "end": 10,
+          "detail": {
+            "lemma": "for",
+            "ipa": "/fər; fɔːr/",
+            "pos": "prep.",
+            "common": "对于；为了；因",
+            "context": "引出推荐的理由或感谢的原因",
+            "phrase": {
+              "text": "Thanks for your email",
+              "meaning": "谢谢你的邮件"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-28-w003",
+          "surface": "your",
+          "start": 11,
+          "end": 15,
+          "detail": {
+            "lemma": "your",
+            "ipa": "/jʊr/",
+            "pos": "限定词",
+            "common": "你的；你们的",
+            "context": "你的，指收信人 Paul 的",
+            "phrase": {
+              "text": "Thanks for your email",
+              "meaning": "谢谢你的邮件"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-28-w004",
+          "surface": "email",
+          "start": 16,
+          "end": 21,
+          "detail": {
+            "lemma": "email",
+            "ipa": "/ˈiːmeɪl/",
+            "pos": "n.",
+            "common": "电子邮件",
+            "context": "邮件，指来信或正在写的回复",
+            "phrase": {
+              "text": "Thanks for your email",
+              "meaning": "谢谢你的邮件"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-28-w005",
+          "surface": "I",
+          "start": 23,
+          "end": 24,
+          "detail": {
+            "lemma": "I",
+            "ipa": "/aɪ/",
+            "pos": "pron.",
+            "common": "我",
+            "context": "我，指写信人李明"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-28-w006",
+          "surface": "am",
+          "start": 25,
+          "end": 27,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/æm/",
+            "pos": "v.; aux.",
+            "common": "是；be 与 I 搭配的现在时形式",
+            "context": "与 glad 连用，表示“我很高兴”",
+            "form": "原形：be"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-28-w007",
+          "surface": "glad",
+          "start": 28,
+          "end": 32,
+          "detail": {
+            "lemma": "glad",
+            "ipa": "/ɡlæd/",
+            "pos": "adj.",
+            "common": "高兴的",
+            "context": "高兴的，得知对方对茶文化活动感兴趣"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-28-w008",
+          "surface": "you",
+          "start": 33,
+          "end": 36,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "你，指收信人 Paul"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-28-w009",
+          "surface": "are",
+          "start": 37,
+          "end": 40,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/ɑːr/",
+            "pos": "v.; aux.",
+            "common": "是；be 的现在时形式",
+            "context": "与 interested 连用，表示“感兴趣”",
+            "form": "原形：be"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-28-w010",
+          "surface": "interested",
+          "start": 41,
+          "end": 51,
+          "detail": {
+            "lemma": "interested",
+            "ipa": "/ˈɪntrəstɪd/",
+            "pos": "adj.",
+            "common": "感兴趣的",
+            "context": "感兴趣的，指对茶文化体验活动感兴趣"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-28-w011",
+          "surface": "in",
+          "start": 52,
+          "end": 54,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……中；在……方面",
+            "context": "介词，在某处或某一方面；也用于表示对某事感兴趣"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-28-w012",
+          "surface": "the",
+          "start": 55,
+          "end": 58,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "这；该；定冠词"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-28-w013",
+          "surface": "workshop",
+          "start": 59,
+          "end": 67,
+          "detail": {
+            "lemma": "workshop",
+            "ipa": "/ˈwɜːrkʃɑːp/",
+            "pos": "n.",
+            "common": "工作坊；体验活动",
+            "context": "中国茶文化体验活动或其中的动手体验环节"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-28-w014",
+          "surface": "I",
+          "start": 69,
+          "end": 70,
+          "detail": {
+            "lemma": "I",
+            "ipa": "/aɪ/",
+            "pos": "pron.",
+            "common": "我",
+            "context": "我，指写信人李明"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-28-w015",
+          "surface": "would",
+          "start": 71,
+          "end": 76,
+          "detail": {
+            "lemma": "would",
+            "ipa": "/wʊd/",
+            "pos": "modal v.",
+            "common": "将会；愿意",
+            "context": "将会；愿意",
+            "phrase": {
+              "text": "would be happy to",
+              "meaning": "很乐意做……"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-28-w016",
+          "surface": "be",
+          "start": 77,
+          "end": 79,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动语态",
+            "context": "与形容词连用，说明状态",
+            "phrase": {
+              "text": "would be happy to",
+              "meaning": "很乐意做……"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-28-w017",
+          "surface": "happy",
+          "start": 80,
+          "end": 85,
+          "detail": {
+            "lemma": "happy",
+            "ipa": "/ˈhæpi/",
+            "pos": "adj.",
+            "common": "高兴的；乐意的",
+            "context": "乐意的，表示愿意分享具体信息",
+            "phrase": {
+              "text": "would be happy to",
+              "meaning": "很乐意做……"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-28-w018",
+          "surface": "to",
+          "start": 86,
+          "end": 88,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tə; tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；对；引出动词不定式",
+            "context": "不定式标记，后接动词原形",
+            "phrase": {
+              "text": "would be happy to",
+              "meaning": "很乐意做……"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-28-w019",
+          "surface": "share",
+          "start": 89,
+          "end": 94,
+          "detail": {
+            "lemma": "share",
+            "ipa": "/ʃer/",
+            "pos": "v.",
+            "common": "分享；共同使用",
+            "context": "分享活动的具体信息"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-28-w020",
+          "surface": "some",
+          "start": 95,
+          "end": 99,
+          "detail": {
+            "lemma": "some",
+            "ipa": "/səm; sʌm/",
+            "pos": "限定词",
+            "common": "一些",
+            "context": "一些"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-28-w021",
+          "surface": "details",
+          "start": 100,
+          "end": 107,
+          "detail": {
+            "lemma": "detail",
+            "ipa": "/ˈdiːteɪlz/",
+            "pos": "n.",
+            "common": "细节；具体信息",
+            "context": "有关茶文化体验活动的具体信息",
+            "form": "原形：detail"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-28-w022",
+          "surface": "with",
+          "start": 108,
+          "end": 112,
+          "detail": {
+            "lemma": "with",
+            "ipa": "/wɪð/",
+            "pos": "prep.",
+            "common": "和；与",
+            "context": "与，说明与收信人分享活动信息"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-28-w023",
+          "surface": "you",
+          "start": 113,
+          "end": 116,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "你，指收信人 Paul"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-5-wordblock-29",
+      "text": "As for the Chinese tea culture workshop, it mainly includes an introduction to Chinese tea, a tea-brewing demonstration and a guided tea-tasting session. The workshop is to be held by our university in the auditorium at 2 p.m. on May 13th. It aims to introduce participants to Chinese tea traditions, encourage cultural exchange and explain the social role of tea. It would be great if you could help us prepare the cups and welcome the guests.",
+      "textSha256": "c626cb97388635c81aade22c76944609f690f74abe274191c4cb6cc882cf2df0",
+      "items": [
+        {
+          "id": "prediction-5-wordblock-29-w001",
+          "surface": "As",
+          "start": 0,
+          "end": 2,
+          "detail": {
+            "lemma": "as",
+            "ipa": "/əz; æz/",
+            "pos": "prep.; conj.",
+            "common": "作为；如同；用于固定搭配",
+            "context": "与 for 连用，表示“关于；至于”",
+            "phrase": {
+              "text": "As for",
+              "meaning": "关于；至于"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w002",
+          "surface": "for",
+          "start": 3,
+          "end": 6,
+          "detail": {
+            "lemma": "for",
+            "ipa": "/fər; fɔːr/",
+            "pos": "prep.",
+            "common": "对于；为了；因",
+            "context": "用于 as for，表示“关于；至于”",
+            "phrase": {
+              "text": "As for",
+              "meaning": "关于；至于"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w003",
+          "surface": "the",
+          "start": 7,
+          "end": 10,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "这；该；定冠词"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w004",
+          "surface": "Chinese",
+          "start": 11,
+          "end": 18,
+          "detail": {
+            "lemma": "Chinese",
+            "ipa": "/ˌtʃaɪˈniːz/",
+            "pos": "adj.",
+            "common": "中国的；汉语的",
+            "context": "中国的，修饰茶文化或经典诗词",
+            "phrase": {
+              "text": "Chinese tea culture workshop",
+              "meaning": "中国茶文化体验活动"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w005",
+          "surface": "tea",
+          "start": 19,
+          "end": 22,
+          "detail": {
+            "lemma": "tea",
+            "ipa": "/tiː/",
+            "pos": "n.",
+            "common": "茶",
+            "context": "茶",
+            "phrase": {
+              "text": "Chinese tea culture workshop",
+              "meaning": "中国茶文化体验活动"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w006",
+          "surface": "culture",
+          "start": 23,
+          "end": 30,
+          "detail": {
+            "lemma": "culture",
+            "ipa": "/ˈkʌltʃər/",
+            "pos": "n.",
+            "common": "文化",
+            "context": "文化；Chinese tea culture 指中国茶文化",
+            "phrase": {
+              "text": "Chinese tea culture workshop",
+              "meaning": "中国茶文化体验活动"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w007",
+          "surface": "workshop",
+          "start": 31,
+          "end": 39,
+          "detail": {
+            "lemma": "workshop",
+            "ipa": "/ˈwɜːrkʃɑːp/",
+            "pos": "n.",
+            "common": "工作坊；体验活动",
+            "context": "中国茶文化体验活动或其中的动手体验环节",
+            "phrase": {
+              "text": "Chinese tea culture workshop",
+              "meaning": "中国茶文化体验活动"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w008",
+          "surface": "it",
+          "start": 41,
+          "end": 43,
+          "detail": {
+            "lemma": "it",
+            "ipa": "/ɪt/",
+            "pos": "pron.",
+            "common": "它；可作形式主语",
+            "context": "指茶文化体验活动"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w009",
+          "surface": "mainly",
+          "start": 44,
+          "end": 50,
+          "detail": {
+            "lemma": "mainly",
+            "ipa": "/ˈmeɪnli/",
+            "pos": "adv.",
+            "common": "主要地",
+            "context": "主要地，修饰 includes"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w010",
+          "surface": "includes",
+          "start": 51,
+          "end": 59,
+          "detail": {
+            "lemma": "include",
+            "ipa": "/ɪnˈkluːdz/",
+            "pos": "v.",
+            "common": "包括",
+            "context": "包括，后面列出活动内容",
+            "form": "原形：include"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w011",
+          "surface": "an",
+          "start": 60,
+          "end": 62,
+          "detail": {
+            "lemma": "an",
+            "ipa": "/ən; æn/",
+            "pos": "art.",
+            "common": "一；一个",
+            "context": "一；一个",
+            "phrase": {
+              "text": "an introduction to Chinese tea",
+              "meaning": "中国茶介绍"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w012",
+          "surface": "introduction",
+          "start": 63,
+          "end": 75,
+          "detail": {
+            "lemma": "introduction",
+            "ipa": "/ˌɪntrəˈdʌkʃən/",
+            "pos": "n.",
+            "common": "介绍；引入",
+            "context": "关于中国茶的介绍",
+            "phrase": {
+              "text": "an introduction to Chinese tea",
+              "meaning": "中国茶介绍"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w013",
+          "surface": "to",
+          "start": 76,
+          "end": 78,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tə; tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；对；引出动词不定式",
+            "context": "介词，引出介绍或推荐的对象",
+            "phrase": {
+              "text": "an introduction to Chinese tea",
+              "meaning": "中国茶介绍"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w014",
+          "surface": "Chinese",
+          "start": 79,
+          "end": 86,
+          "detail": {
+            "lemma": "Chinese",
+            "ipa": "/ˌtʃaɪˈniːz/",
+            "pos": "adj.",
+            "common": "中国的；汉语的",
+            "context": "中国的，修饰茶文化或经典诗词",
+            "phrase": {
+              "text": "an introduction to Chinese tea",
+              "meaning": "中国茶介绍"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w015",
+          "surface": "tea",
+          "start": 87,
+          "end": 90,
+          "detail": {
+            "lemma": "tea",
+            "ipa": "/tiː/",
+            "pos": "n.",
+            "common": "茶",
+            "context": "茶",
+            "phrase": {
+              "text": "an introduction to Chinese tea",
+              "meaning": "中国茶介绍"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w016",
+          "surface": "a",
+          "start": 92,
+          "end": 93,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个",
+            "context": "一；一个",
+            "phrase": {
+              "text": "a tea-brewing demonstration",
+              "meaning": "泡茶示范"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w017",
+          "surface": "tea-brewing",
+          "start": 94,
+          "end": 105,
+          "detail": {
+            "lemma": "tea-brewing",
+            "ipa": "/ˈtiː ˌbruːɪŋ/",
+            "pos": "复合修饰语",
+            "common": "泡茶的",
+            "context": "泡茶的，修饰 demonstration",
+            "phrase": {
+              "text": "a tea-brewing demonstration",
+              "meaning": "泡茶示范"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w018",
+          "surface": "demonstration",
+          "start": 106,
+          "end": 119,
+          "detail": {
+            "lemma": "demonstration",
+            "ipa": "/ˌdemənˈstreɪʃən/",
+            "pos": "n.",
+            "common": "示范；演示",
+            "context": "活动中的现场或泡茶示范",
+            "phrase": {
+              "text": "a tea-brewing demonstration",
+              "meaning": "泡茶示范"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w019",
+          "surface": "and",
+          "start": 120,
+          "end": 123,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w020",
+          "surface": "a",
+          "start": 124,
+          "end": 125,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个",
+            "context": "一；一个",
+            "phrase": {
+              "text": "a guided tea-tasting session",
+              "meaning": "指导下的品茶体验"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w021",
+          "surface": "guided",
+          "start": 126,
+          "end": 132,
+          "detail": {
+            "lemma": "guide",
+            "ipa": "/ˈɡaɪdɪd/",
+            "pos": "adj.",
+            "common": "有指导的；在引导下的",
+            "context": "在指导下进行的，修饰品茶体验",
+            "phrase": {
+              "text": "a guided tea-tasting session",
+              "meaning": "指导下的品茶体验"
+            },
+            "form": "原形：guide"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w022",
+          "surface": "tea-tasting",
+          "start": 133,
+          "end": 144,
+          "detail": {
+            "lemma": "tea-tasting",
+            "ipa": "/ˈtiː ˌteɪstɪŋ/",
+            "pos": "复合修饰语",
+            "common": "品茶的",
+            "context": "品茶的，修饰 session",
+            "phrase": {
+              "text": "a guided tea-tasting session",
+              "meaning": "指导下的品茶体验"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w023",
+          "surface": "session",
+          "start": 145,
+          "end": 152,
+          "detail": {
+            "lemma": "session",
+            "ipa": "/ˈseʃən/",
+            "pos": "n.",
+            "common": "一场活动；一个环节",
+            "context": "一场品茶体验环节",
+            "phrase": {
+              "text": "a guided tea-tasting session",
+              "meaning": "指导下的品茶体验"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w024",
+          "surface": "The",
+          "start": 154,
+          "end": 157,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "这；该；定冠词"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w025",
+          "surface": "workshop",
+          "start": 158,
+          "end": 166,
+          "detail": {
+            "lemma": "workshop",
+            "ipa": "/ˈwɜːrkʃɑːp/",
+            "pos": "n.",
+            "common": "工作坊；体验活动",
+            "context": "中国茶文化体验活动或其中的动手体验环节"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w026",
+          "surface": "is",
+          "start": 167,
+          "end": 169,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/ɪz/",
+            "pos": "v.",
+            "common": "是；be 的现在时第三人称单数形式",
+            "context": "用于 is to be held，说明活动安排",
+            "phrase": {
+              "text": "is to be held",
+              "meaning": "计划举行；将举行"
+            },
+            "form": "原形：be"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w027",
+          "surface": "to",
+          "start": 170,
+          "end": 172,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tə; tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；对；引出动词不定式",
+            "context": "不定式标记，后接动词原形",
+            "phrase": {
+              "text": "is to be held",
+              "meaning": "计划举行；将举行"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w028",
+          "surface": "be",
+          "start": 173,
+          "end": 175,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动语态",
+            "context": "与 held 构成被动，表示活动被举办",
+            "phrase": {
+              "text": "is to be held",
+              "meaning": "计划举行；将举行"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w029",
+          "surface": "held",
+          "start": 176,
+          "end": 180,
+          "detail": {
+            "lemma": "hold",
+            "ipa": "/held/",
+            "pos": "v. 过去分词",
+            "common": "举行；举办",
+            "context": "与 be 连用表示“被举办”，说明活动的安排",
+            "phrase": {
+              "text": "is to be held",
+              "meaning": "计划举行；将举行"
+            },
+            "form": "原形：hold"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w030",
+          "surface": "by",
+          "start": 181,
+          "end": 183,
+          "detail": {
+            "lemma": "by",
+            "ipa": "/baɪ/",
+            "pos": "prep.",
+            "common": "由；被",
+            "context": "由，说明活动由我校举办"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w031",
+          "surface": "our",
+          "start": 184,
+          "end": 187,
+          "detail": {
+            "lemma": "our",
+            "ipa": "/aʊr/",
+            "pos": "限定词",
+            "common": "我们的",
+            "context": "我们的，指写信人所在的大学"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w032",
+          "surface": "university",
+          "start": 188,
+          "end": 198,
+          "detail": {
+            "lemma": "university",
+            "ipa": "/ˌjuːnɪˈvɜːrsəti/",
+            "pos": "n.",
+            "common": "大学",
+            "context": "举办活动的大学"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w033",
+          "surface": "in",
+          "start": 199,
+          "end": 201,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……中；在……方面",
+            "context": "介词，在某处或某一方面；也用于表示对某事感兴趣",
+            "phrase": {
+              "text": "in the auditorium",
+              "meaning": "在礼堂"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w034",
+          "surface": "the",
+          "start": 202,
+          "end": 205,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "这；该；定冠词",
+            "phrase": {
+              "text": "in the auditorium",
+              "meaning": "在礼堂"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w035",
+          "surface": "auditorium",
+          "start": 206,
+          "end": 216,
+          "detail": {
+            "lemma": "auditorium",
+            "ipa": "/ˌɔːdɪˈtɔːriəm/",
+            "pos": "n.",
+            "common": "礼堂；观众厅",
+            "context": "礼堂；观众厅",
+            "phrase": {
+              "text": "in the auditorium",
+              "meaning": "在礼堂"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w036",
+          "surface": "at",
+          "start": 217,
+          "end": 219,
+          "detail": {
+            "lemma": "at",
+            "ipa": "/ət; æt/",
+            "pos": "prep.",
+            "common": "在某时刻或地点",
+            "context": "在某时刻或地点",
+            "phrase": {
+              "text": "at 2 p.m. on May 13th",
+              "meaning": "在5月13日下午2点"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w037",
+          "surface": "2",
+          "start": 220,
+          "end": 221,
+          "detail": {
+            "lemma": "two",
+            "ipa": "/tuː/",
+            "pos": "数词",
+            "common": "二",
+            "context": "两点中的“二”",
+            "phrase": {
+              "text": "at 2 p.m. on May 13th",
+              "meaning": "在5月13日下午2点"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w038",
+          "surface": "p.m.",
+          "start": 222,
+          "end": 226,
+          "detail": {
+            "lemma": "p.m.",
+            "ipa": "/ˌpiː ˈem/",
+            "pos": "时间缩写",
+            "common": "下午；午后",
+            "context": "下午；2 p.m. 表示下午两点",
+            "phrase": {
+              "text": "at 2 p.m. on May 13th",
+              "meaning": "在5月13日下午2点"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w039",
+          "surface": "on",
+          "start": 227,
+          "end": 229,
+          "detail": {
+            "lemma": "on",
+            "ipa": "/ɑːn/",
+            "pos": "prep.",
+            "common": "在；对",
+            "context": "在，后接具体日期 May 13th",
+            "phrase": {
+              "text": "at 2 p.m. on May 13th",
+              "meaning": "在5月13日下午2点"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w040",
+          "surface": "May",
+          "start": 230,
+          "end": 233,
+          "detail": {
+            "lemma": "May",
+            "ipa": "/meɪ/",
+            "pos": "n.",
+            "common": "五月",
+            "context": "五月，表示月份，不是情态动词 may",
+            "phrase": {
+              "text": "at 2 p.m. on May 13th",
+              "meaning": "在5月13日下午2点"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w041",
+          "surface": "13th",
+          "start": 234,
+          "end": 238,
+          "detail": {
+            "lemma": "thirteenth",
+            "ipa": "/ˌθɜːrˈtiːnθ/",
+            "pos": "序数词",
+            "common": "第十三；十三日",
+            "context": "十三日；May 13th 表示5月13日",
+            "phrase": {
+              "text": "at 2 p.m. on May 13th",
+              "meaning": "在5月13日下午2点"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w042",
+          "surface": "It",
+          "start": 240,
+          "end": 242,
+          "detail": {
+            "lemma": "it",
+            "ipa": "/ɪt/",
+            "pos": "pron.",
+            "common": "它；可作形式主语",
+            "context": "指茶文化体验活动"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w043",
+          "surface": "aims",
+          "start": 243,
+          "end": 247,
+          "detail": {
+            "lemma": "aim",
+            "ipa": "/eɪmz/",
+            "pos": "v.",
+            "common": "旨在；力求",
+            "context": "旨在，后接 to do 引出活动目的",
+            "form": "原形：aim"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w044",
+          "surface": "to",
+          "start": 248,
+          "end": 250,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tə; tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；对；引出动词不定式",
+            "context": "不定式标记，后接动词原形"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w045",
+          "surface": "introduce",
+          "start": 251,
+          "end": 260,
+          "detail": {
+            "lemma": "introduce",
+            "ipa": "/ˌɪntrəˈduːs/",
+            "pos": "v.",
+            "common": "介绍；使初步了解",
+            "context": "使参与者初步了解中国茶传统",
+            "phrase": {
+              "text": "introduce participants to Chinese tea traditions",
+              "meaning": "让参与者了解中国茶传统"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w046",
+          "surface": "participants",
+          "start": 261,
+          "end": 273,
+          "detail": {
+            "lemma": "participant",
+            "ipa": "/pɑːrˈtɪsɪpənts/",
+            "pos": "n.",
+            "common": "参与者",
+            "context": "茶文化活动的参与者",
+            "phrase": {
+              "text": "introduce participants to Chinese tea traditions",
+              "meaning": "让参与者了解中国茶传统"
+            },
+            "form": "原形：participant"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w047",
+          "surface": "to",
+          "start": 274,
+          "end": 276,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tə; tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；对；引出动词不定式",
+            "context": "介词，引出介绍或推荐的对象",
+            "phrase": {
+              "text": "introduce participants to Chinese tea traditions",
+              "meaning": "让参与者了解中国茶传统"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w048",
+          "surface": "Chinese",
+          "start": 277,
+          "end": 284,
+          "detail": {
+            "lemma": "Chinese",
+            "ipa": "/ˌtʃaɪˈniːz/",
+            "pos": "adj.",
+            "common": "中国的；汉语的",
+            "context": "中国的，修饰茶文化或经典诗词",
+            "phrase": {
+              "text": "introduce participants to Chinese tea traditions",
+              "meaning": "让参与者了解中国茶传统"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w049",
+          "surface": "tea",
+          "start": 285,
+          "end": 288,
+          "detail": {
+            "lemma": "tea",
+            "ipa": "/tiː/",
+            "pos": "n.",
+            "common": "茶",
+            "context": "茶",
+            "phrase": {
+              "text": "introduce participants to Chinese tea traditions",
+              "meaning": "让参与者了解中国茶传统"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w050",
+          "surface": "traditions",
+          "start": 289,
+          "end": 299,
+          "detail": {
+            "lemma": "tradition",
+            "ipa": "/trəˈdɪʃənz/",
+            "pos": "n.",
+            "common": "传统；惯例",
+            "context": "与中国茶有关的传统",
+            "phrase": {
+              "text": "introduce participants to Chinese tea traditions",
+              "meaning": "让参与者了解中国茶传统"
+            },
+            "form": "原形：tradition"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w051",
+          "surface": "encourage",
+          "start": 301,
+          "end": 310,
+          "detail": {
+            "lemma": "encourage",
+            "ipa": "/ɪnˈkɜːrɪdʒ/",
+            "pos": "v.",
+            "common": "鼓励；促进",
+            "context": "促进文化交流",
+            "phrase": {
+              "text": "encourage cultural exchange",
+              "meaning": "促进文化交流"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w052",
+          "surface": "cultural",
+          "start": 311,
+          "end": 319,
+          "detail": {
+            "lemma": "cultural",
+            "ipa": "/ˈkʌltʃərəl/",
+            "pos": "adj.",
+            "common": "文化的",
+            "context": "文化的，修饰 exchange",
+            "phrase": {
+              "text": "encourage cultural exchange",
+              "meaning": "促进文化交流"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w053",
+          "surface": "exchange",
+          "start": 320,
+          "end": 328,
+          "detail": {
+            "lemma": "exchange",
+            "ipa": "/ɪksˈtʃeɪndʒ/",
+            "pos": "n.",
+            "common": "交流；交换",
+            "context": "交流，指文化交流",
+            "phrase": {
+              "text": "encourage cultural exchange",
+              "meaning": "促进文化交流"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w054",
+          "surface": "and",
+          "start": 329,
+          "end": 332,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w055",
+          "surface": "explain",
+          "start": 333,
+          "end": 340,
+          "detail": {
+            "lemma": "explain",
+            "ipa": "/ɪkˈspleɪn/",
+            "pos": "v.",
+            "common": "解释；说明",
+            "context": "说明茶在社交中的作用",
+            "phrase": {
+              "text": "explain the social role of tea",
+              "meaning": "说明茶在社交中的作用"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w056",
+          "surface": "the",
+          "start": 341,
+          "end": 344,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "这；该；定冠词",
+            "phrase": {
+              "text": "explain the social role of tea",
+              "meaning": "说明茶在社交中的作用"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w057",
+          "surface": "social",
+          "start": 345,
+          "end": 351,
+          "detail": {
+            "lemma": "social",
+            "ipa": "/ˈsoʊʃəl/",
+            "pos": "adj.",
+            "common": "社交的；社会的",
+            "context": "社交的，修饰 role",
+            "phrase": {
+              "text": "explain the social role of tea",
+              "meaning": "说明茶在社交中的作用"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w058",
+          "surface": "role",
+          "start": 352,
+          "end": 356,
+          "detail": {
+            "lemma": "role",
+            "ipa": "/roʊl/",
+            "pos": "n.",
+            "common": "作用；角色",
+            "context": "作用，指茶在社交中的作用",
+            "phrase": {
+              "text": "explain the social role of tea",
+              "meaning": "说明茶在社交中的作用"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w059",
+          "surface": "of",
+          "start": 357,
+          "end": 359,
+          "detail": {
+            "lemma": "of",
+            "ipa": "/əv; ʌv/",
+            "pos": "prep.",
+            "common": "……的；关于",
+            "context": "……的；关于",
+            "phrase": {
+              "text": "explain the social role of tea",
+              "meaning": "说明茶在社交中的作用"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w060",
+          "surface": "tea",
+          "start": 360,
+          "end": 363,
+          "detail": {
+            "lemma": "tea",
+            "ipa": "/tiː/",
+            "pos": "n.",
+            "common": "茶",
+            "context": "茶",
+            "phrase": {
+              "text": "explain the social role of tea",
+              "meaning": "说明茶在社交中的作用"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w061",
+          "surface": "It",
+          "start": 365,
+          "end": 367,
+          "detail": {
+            "lemma": "it",
+            "ipa": "/ɪt/",
+            "pos": "pron.",
+            "common": "它；可作形式主语",
+            "context": "形式主语，真正的内容是后面 if 引导的条件",
+            "phrase": {
+              "text": "It would be great if",
+              "meaning": "如果……，那就太好了"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w062",
+          "surface": "would",
+          "start": 368,
+          "end": 373,
+          "detail": {
+            "lemma": "would",
+            "ipa": "/wʊd/",
+            "pos": "modal v.",
+            "common": "将会；愿意",
+            "context": "将会；愿意",
+            "phrase": {
+              "text": "It would be great if",
+              "meaning": "如果……，那就太好了"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w063",
+          "surface": "be",
+          "start": 374,
+          "end": 376,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动语态",
+            "context": "与形容词连用，说明状态",
+            "phrase": {
+              "text": "It would be great if",
+              "meaning": "如果……，那就太好了"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w064",
+          "surface": "great",
+          "start": 377,
+          "end": 382,
+          "detail": {
+            "lemma": "great",
+            "ipa": "/ɡreɪt/",
+            "pos": "adj.",
+            "common": "很好的；伟大的",
+            "context": "很好的；表示对方愿意帮忙就太好了",
+            "phrase": {
+              "text": "It would be great if",
+              "meaning": "如果……，那就太好了"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w065",
+          "surface": "if",
+          "start": 383,
+          "end": 385,
+          "detail": {
+            "lemma": "if",
+            "ipa": "/ɪf/",
+            "pos": "conj.",
+            "common": "如果",
+            "context": "如果",
+            "phrase": {
+              "text": "It would be great if",
+              "meaning": "如果……，那就太好了"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w066",
+          "surface": "you",
+          "start": 386,
+          "end": 389,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "你，指收信人 Paul"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w067",
+          "surface": "could",
+          "start": 390,
+          "end": 395,
+          "detail": {
+            "lemma": "could",
+            "ipa": "/kʊd/",
+            "pos": "modal v.",
+            "common": "能；可以（委婉表达）",
+            "context": "能；可以（委婉表达）"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w068",
+          "surface": "help",
+          "start": 396,
+          "end": 400,
+          "detail": {
+            "lemma": "help",
+            "ipa": "/help/",
+            "pos": "v.",
+            "common": "帮助",
+            "context": "帮助组织者准备茶杯并迎接来宾"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w069",
+          "surface": "us",
+          "start": 401,
+          "end": 403,
+          "detail": {
+            "lemma": "we",
+            "ipa": "/ʌs/",
+            "pos": "pron.",
+            "common": "我们（宾格）",
+            "context": "我们，指活动组织者",
+            "form": "原形：we"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w070",
+          "surface": "prepare",
+          "start": 404,
+          "end": 411,
+          "detail": {
+            "lemma": "prepare",
+            "ipa": "/prɪˈper/",
+            "pos": "v.",
+            "common": "准备",
+            "context": "准备茶杯等活动用品",
+            "phrase": {
+              "text": "prepare the cups",
+              "meaning": "准备茶杯"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w071",
+          "surface": "the",
+          "start": 412,
+          "end": 415,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "这；该；定冠词",
+            "phrase": {
+              "text": "prepare the cups",
+              "meaning": "准备茶杯"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w072",
+          "surface": "cups",
+          "start": 416,
+          "end": 420,
+          "detail": {
+            "lemma": "cup",
+            "ipa": "/kʌps/",
+            "pos": "n.",
+            "common": "杯子",
+            "context": "用于茶文化活动的茶杯",
+            "phrase": {
+              "text": "prepare the cups",
+              "meaning": "准备茶杯"
+            },
+            "form": "原形：cup"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w073",
+          "surface": "and",
+          "start": 421,
+          "end": 424,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w074",
+          "surface": "welcome",
+          "start": 425,
+          "end": 432,
+          "detail": {
+            "lemma": "welcome",
+            "ipa": "/ˈwelkəm/",
+            "pos": "v.",
+            "common": "欢迎的；迎接",
+            "context": "迎接来宾",
+            "phrase": {
+              "text": "welcome the guests",
+              "meaning": "迎接来宾"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w075",
+          "surface": "the",
+          "start": 433,
+          "end": 436,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "这；该；定冠词",
+            "phrase": {
+              "text": "welcome the guests",
+              "meaning": "迎接来宾"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-29-w076",
+          "surface": "guests",
+          "start": 437,
+          "end": 443,
+          "detail": {
+            "lemma": "guest",
+            "ipa": "/ɡests/",
+            "pos": "n.",
+            "common": "来宾；客人",
+            "context": "参加活动的来宾",
+            "phrase": {
+              "text": "welcome the guests",
+              "meaning": "迎接来宾"
+            },
+            "form": "原形：guest"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-5-wordblock-30",
+      "text": "I hope the information above will be helpful to you. I'm looking forward to hearing from you.",
+      "textSha256": "6058e35e3f2cf5b8d730c06dd62bf6ea4266d12e28a8f2ed3db75b90fab2564a",
+      "items": [
+        {
+          "id": "prediction-5-wordblock-30-w001",
+          "surface": "I",
+          "start": 0,
+          "end": 1,
+          "detail": {
+            "lemma": "I",
+            "ipa": "/aɪ/",
+            "pos": "pron.",
+            "common": "我",
+            "context": "我，指写信人李明"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-30-w002",
+          "surface": "hope",
+          "start": 2,
+          "end": 6,
+          "detail": {
+            "lemma": "hope",
+            "ipa": "/hoʊp/",
+            "pos": "v.",
+            "common": "希望",
+            "context": "希望"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-30-w003",
+          "surface": "the",
+          "start": 7,
+          "end": 10,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "这；该；定冠词"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-30-w004",
+          "surface": "information",
+          "start": 11,
+          "end": 22,
+          "detail": {
+            "lemma": "information",
+            "ipa": "/ˌɪnfərˈmeɪʃən/",
+            "pos": "n.",
+            "common": "信息；资料",
+            "context": "关于茶文化活动的具体信息"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-30-w005",
+          "surface": "above",
+          "start": 23,
+          "end": 28,
+          "detail": {
+            "lemma": "above",
+            "ipa": "/əˈbʌv/",
+            "pos": "adv.",
+            "common": "在上面；前文提到的",
+            "context": "前文提到的，修饰 information"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-30-w006",
+          "surface": "will",
+          "start": 29,
+          "end": 33,
+          "detail": {
+            "lemma": "will",
+            "ipa": "/wɪl/",
+            "pos": "modal v.",
+            "common": "将；会",
+            "context": "将；会"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-30-w007",
+          "surface": "be",
+          "start": 34,
+          "end": 36,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动语态",
+            "context": "与形容词连用，说明状态"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-30-w008",
+          "surface": "helpful",
+          "start": 37,
+          "end": 44,
+          "detail": {
+            "lemma": "helpful",
+            "ipa": "/ˈhelpfəl/",
+            "pos": "adj.",
+            "common": "有帮助的；有用的",
+            "context": "有帮助的，形容上文信息对收信人的作用"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-30-w009",
+          "surface": "to",
+          "start": 45,
+          "end": 47,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tə; tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；对；引出动词不定式",
+            "context": "介词，引出介绍或推荐的对象"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-30-w010",
+          "surface": "you",
+          "start": 48,
+          "end": 51,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "你，指收信人 Paul"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-30-w011",
+          "surface": "I'm",
+          "start": 53,
+          "end": 56,
+          "detail": {
+            "lemma": "I am",
+            "ipa": "/aɪm/",
+            "pos": "缩略形式",
+            "common": "我是；我正在",
+            "context": "我是；我正在",
+            "form": "完整形式：I am"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-30-w012",
+          "surface": "looking",
+          "start": 57,
+          "end": 64,
+          "detail": {
+            "lemma": "look",
+            "ipa": "/ˈlʊkɪŋ/",
+            "pos": "v. -ing 形式",
+            "common": "看；期待",
+            "context": "用于 looking forward to，表示“期待”",
+            "phrase": {
+              "text": "looking forward to",
+              "meaning": "期待；其中 to 是介词，后接名词或动名词"
+            },
+            "form": "原形：look"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-30-w013",
+          "surface": "forward",
+          "start": 65,
+          "end": 72,
+          "detail": {
+            "lemma": "forward",
+            "ipa": "/ˈfɔːrwərd/",
+            "pos": "adv.",
+            "common": "向前",
+            "context": "用于 look forward to，整体表示“期待”",
+            "phrase": {
+              "text": "looking forward to",
+              "meaning": "期待；其中 to 是介词，后接名词或动名词"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-30-w014",
+          "surface": "to",
+          "start": 73,
+          "end": 75,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tə; tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；对；引出动词不定式",
+            "context": "介词，look forward to 后接动名词 hearing",
+            "phrase": {
+              "text": "looking forward to",
+              "meaning": "期待；其中 to 是介词，后接名词或动名词"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-30-w015",
+          "surface": "hearing",
+          "start": 76,
+          "end": 83,
+          "detail": {
+            "lemma": "hear",
+            "ipa": "/ˈhɪrɪŋ/",
+            "pos": "v. -ing 形式",
+            "common": "听见；收到来信",
+            "context": "用于 hearing from you，表示“收到你的来信或回复”",
+            "phrase": {
+              "text": "hearing from you",
+              "meaning": "收到你的来信或回复"
+            },
+            "form": "原形：hear"
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-30-w016",
+          "surface": "from",
+          "start": 84,
+          "end": 88,
+          "detail": {
+            "lemma": "from",
+            "ipa": "/frəm; frʌm/",
+            "pos": "prep.",
+            "common": "从；来自",
+            "context": "用于 hearing from you，表示收到对方来信或回复",
+            "phrase": {
+              "text": "hearing from you",
+              "meaning": "收到你的来信或回复"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-30-w017",
+          "surface": "you",
+          "start": 89,
+          "end": 92,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "你，指收信人 Paul",
+            "phrase": {
+              "text": "hearing from you",
+              "meaning": "收到你的来信或回复"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-5-wordblock-31",
+      "text": "Yours sincerely,",
+      "textSha256": "ec47918100778e596fe5b4b5f1fc52b53f8826173582032212432267ea16102c",
+      "items": [
+        {
+          "id": "prediction-5-wordblock-31-w001",
+          "surface": "Yours",
+          "start": 0,
+          "end": 5,
+          "detail": {
+            "lemma": "yours",
+            "ipa": "/jʊrz/",
+            "pos": "pron.",
+            "common": "你的；你们的",
+            "context": "用于 Yours sincerely，是邮件的礼貌结束语",
+            "phrase": {
+              "text": "Yours sincerely",
+              "meaning": "谨上；此致（邮件结束语）"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-31-w002",
+          "surface": "sincerely",
+          "start": 6,
+          "end": 15,
+          "detail": {
+            "lemma": "sincerely",
+            "ipa": "/sɪnˈsɪrli/",
+            "pos": "adv.",
+            "common": "真诚地；诚挚地",
+            "context": "用于 Yours sincerely，是礼貌结束语",
+            "phrase": {
+              "text": "Yours sincerely",
+              "meaning": "谨上；此致（邮件结束语）"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-5-wordblock-32",
+      "text": "Li Ming",
+      "textSha256": "87c0d2953bfea6614440a837adc83086d5b497241e16157c30d14ff21d3830e0",
+      "items": [
+        {
+          "id": "prediction-5-wordblock-32-w001",
+          "surface": "Li",
+          "start": 0,
+          "end": 2,
+          "detail": {
+            "lemma": "Li",
+            "ipa": "/liː/",
+            "pos": "专有名词",
+            "common": "李",
+            "context": "题目规定署名 Li Ming 的姓",
+            "phrase": {
+              "text": "Li Ming",
+              "meaning": "李明"
+            }
+          }
+        },
+        {
+          "id": "prediction-5-wordblock-32-w002",
+          "surface": "Ming",
+          "start": 3,
+          "end": 7,
+          "detail": {
+            "lemma": "Ming",
+            "ipa": "/mɪŋ/",
+            "pos": "专有名词",
+            "common": "明",
+            "context": "题目规定的署名 Li Ming 中的“明”",
+            "phrase": {
+              "text": "Li Ming",
+              "meaning": "李明"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
