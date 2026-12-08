@@ -1,0 +1,5090 @@
+{
+  "version": "20261029-opera-text1",
+  "route": "/baoge/reading-review/writing-templates/homework/combined/models/predictions/4/",
+  "blocks": [
+    {
+      "id": "prediction-4-wordblock-01",
+      "text": "taking part in the Chinese opera workshop",
+      "textSha256": "120993f890ce5767315274b7faf466146a4b01911ab5b99a093b6c1022df7ad1",
+      "items": [
+        {
+          "id": "prediction-4-wordblock-01-w001",
+          "surface": "taking",
+          "start": 0,
+          "end": 6,
+          "detail": {
+            "lemma": "take",
+            "ipa": "/ˈteɪkɪŋ/",
+            "pos": "v. -ing 形式",
+            "common": "参加；采取",
+            "context": "用于 taking part in，表示“参加”",
+            "phrase": {
+              "text": "taking part in",
+              "meaning": "参加"
+            },
+            "form": "原形：take"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-01-w002",
+          "surface": "part",
+          "start": 7,
+          "end": 11,
+          "detail": {
+            "lemma": "part",
+            "ipa": "/pɑːrt/",
+            "pos": "n.",
+            "common": "部分；参与",
+            "context": "用于 take part in，表示“参加”",
+            "phrase": {
+              "text": "taking part in",
+              "meaning": "参加"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-01-w003",
+          "surface": "in",
+          "start": 12,
+          "end": 14,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……中；在……方面",
+            "context": "连接兴趣对象，或用于固定搭配",
+            "phrase": {
+              "text": "taking part in",
+              "meaning": "参加"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-01-w004",
+          "surface": "the",
+          "start": 15,
+          "end": 18,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "限定具体所指，通常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-01-w005",
+          "surface": "Chinese",
+          "start": 19,
+          "end": 26,
+          "detail": {
+            "lemma": "Chinese",
+            "ipa": "/ˌtʃaɪˈniːz/",
+            "pos": "adj.",
+            "common": "中国的；汉语的",
+            "context": "中国的，修饰 opera",
+            "phrase": {
+              "text": "Chinese opera workshop",
+              "meaning": "中国戏曲体验活动"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-01-w006",
+          "surface": "opera",
+          "start": 27,
+          "end": 32,
+          "detail": {
+            "lemma": "opera",
+            "ipa": "/ˈɑːpərə/",
+            "pos": "n.",
+            "common": "歌剧；戏曲",
+            "context": "在 Chinese opera 中指中国传统戏曲",
+            "phrase": {
+              "text": "Chinese opera workshop",
+              "meaning": "中国戏曲体验活动"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-01-w007",
+          "surface": "workshop",
+          "start": 33,
+          "end": 41,
+          "detail": {
+            "lemma": "workshop",
+            "ipa": "/ˈwɜːrkʃɑːp/",
+            "pos": "n.",
+            "common": "工作坊；体验活动",
+            "context": "中国戏曲体验活动",
+            "phrase": {
+              "text": "Chinese opera workshop",
+              "meaning": "中国戏曲体验活动"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-4-wordblock-02",
+      "text": "make preparations in advance",
+      "textSha256": "f80b5004fe4f97953323f14f9ee9da48f35ace9e6080cfb94c527f90c0d78dec",
+      "items": [
+        {
+          "id": "prediction-4-wordblock-02-w001",
+          "surface": "make",
+          "start": 0,
+          "end": 4,
+          "detail": {
+            "lemma": "make",
+            "ipa": "/meɪk/",
+            "pos": "v.",
+            "common": "制作；作出",
+            "context": "与 preparations 搭配，表示“做好准备”",
+            "phrase": {
+              "text": "make preparations in advance",
+              "meaning": "提前做好准备"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-02-w002",
+          "surface": "preparations",
+          "start": 5,
+          "end": 17,
+          "detail": {
+            "lemma": "preparation",
+            "ipa": "/ˌprepəˈreɪʃənz/",
+            "pos": "n.",
+            "common": "准备；筹备工作",
+            "context": "参加戏曲体验活动前的准备",
+            "phrase": {
+              "text": "make preparations in advance",
+              "meaning": "提前做好准备"
+            },
+            "form": "原形：preparation"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-02-w003",
+          "surface": "in",
+          "start": 18,
+          "end": 20,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……中；在……方面",
+            "context": "连接兴趣对象，或用于固定搭配",
+            "phrase": {
+              "text": "make preparations in advance",
+              "meaning": "提前做好准备"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-02-w004",
+          "surface": "advance",
+          "start": 21,
+          "end": 28,
+          "detail": {
+            "lemma": "advance",
+            "ipa": "/ədˈvæns/",
+            "pos": "n.",
+            "common": "提前；前进",
+            "context": "用于 in advance，表示“提前”",
+            "phrase": {
+              "text": "make preparations in advance",
+              "meaning": "提前做好准备"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-4-wordblock-03",
+      "text": "actively seek help from others",
+      "textSha256": "d32677dbaffa95276d141f5e5bc7a6ba262f143fc5fe46d1d668dcc869bd471e",
+      "items": [
+        {
+          "id": "prediction-4-wordblock-03-w001",
+          "surface": "actively",
+          "start": 0,
+          "end": 8,
+          "detail": {
+            "lemma": "actively",
+            "ipa": "/ˈæktɪvli/",
+            "pos": "adv.",
+            "common": "积极地；主动地",
+            "context": "主动地，修饰 seek help",
+            "phrase": {
+              "text": "actively seek help from others",
+              "meaning": "主动向他人寻求帮助"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-03-w002",
+          "surface": "seek",
+          "start": 9,
+          "end": 13,
+          "detail": {
+            "lemma": "seek",
+            "ipa": "/siːk/",
+            "pos": "v.",
+            "common": "寻求；寻找",
+            "context": "寻求他人的帮助",
+            "phrase": {
+              "text": "actively seek help from others",
+              "meaning": "主动向他人寻求帮助"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-03-w003",
+          "surface": "help",
+          "start": 14,
+          "end": 18,
+          "detail": {
+            "lemma": "help",
+            "ipa": "/help/",
+            "pos": "n.",
+            "common": "帮助",
+            "context": "向他人寻求的帮助",
+            "phrase": {
+              "text": "actively seek help from others",
+              "meaning": "主动向他人寻求帮助"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-03-w004",
+          "surface": "from",
+          "start": 19,
+          "end": 23,
+          "detail": {
+            "lemma": "from",
+            "ipa": "/frəm; frʌm/",
+            "pos": "prep.",
+            "common": "从；来自",
+            "context": "从……那里，引出帮助的来源",
+            "phrase": {
+              "text": "actively seek help from others",
+              "meaning": "主动向他人寻求帮助"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-03-w005",
+          "surface": "others",
+          "start": 24,
+          "end": 30,
+          "detail": {
+            "lemma": "other",
+            "ipa": "/ˈʌðərz/",
+            "pos": "pron.",
+            "common": "其他人",
+            "context": "可以向其请教的其他人",
+            "phrase": {
+              "text": "actively seek help from others",
+              "meaning": "主动向他人寻求帮助"
+            },
+            "form": "原形：other"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-4-wordblock-04",
+      "text": "follow the instructions",
+      "textSha256": "8fea83888ea15ac16c1ac0c7c06157d775e789027805d6f5ad2ee5e62428fbe8",
+      "items": [
+        {
+          "id": "prediction-4-wordblock-04-w001",
+          "surface": "follow",
+          "start": 0,
+          "end": 6,
+          "detail": {
+            "lemma": "follow",
+            "ipa": "/ˈfɑːloʊ/",
+            "pos": "v.",
+            "common": "遵循；跟随",
+            "context": "遵循活动指导",
+            "phrase": {
+              "text": "follow the instructions",
+              "meaning": "遵循指导"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-04-w002",
+          "surface": "the",
+          "start": 7,
+          "end": 10,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "限定具体所指，通常不单独翻译",
+            "phrase": {
+              "text": "follow the instructions",
+              "meaning": "遵循指导"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-04-w003",
+          "surface": "instructions",
+          "start": 11,
+          "end": 23,
+          "detail": {
+            "lemma": "instruction",
+            "ipa": "/ɪnˈstrʌkʃənz/",
+            "pos": "n.",
+            "common": "指示；指导；说明",
+            "context": "戏曲体验活动中的指导",
+            "phrase": {
+              "text": "follow the instructions",
+              "meaning": "遵循指导"
+            },
+            "form": "原形：instruction"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-4-wordblock-05",
+      "text": "which would be beneficial to you",
+      "textSha256": "bd08a1256b5809baecdf7b61b3d1ecb44eb05abfb29aaa74a76267fd8d230d77",
+      "items": [
+        {
+          "id": "prediction-4-wordblock-05-w001",
+          "surface": "which",
+          "start": 0,
+          "end": 5,
+          "detail": {
+            "lemma": "which",
+            "ipa": "/wɪtʃ/",
+            "pos": "关系代词",
+            "common": "哪一个；引导定语从句",
+            "context": "指代前面所提的做法，引出其益处"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-05-w002",
+          "surface": "would",
+          "start": 6,
+          "end": 11,
+          "detail": {
+            "lemma": "would",
+            "ipa": "/wʊd/",
+            "pos": "modal v.",
+            "common": "将会；愿意",
+            "context": "表达委婉意愿，或说明某种做法可能带来的益处",
+            "phrase": {
+              "text": "would be beneficial to you",
+              "meaning": "会对你有益"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-05-w003",
+          "surface": "be",
+          "start": 12,
+          "end": 14,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动语态",
+            "context": "与后面的形容词连用，表示状态",
+            "phrase": {
+              "text": "would be beneficial to you",
+              "meaning": "会对你有益"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-05-w004",
+          "surface": "beneficial",
+          "start": 15,
+          "end": 25,
+          "detail": {
+            "lemma": "beneficial",
+            "ipa": "/ˌbenɪˈfɪʃəl/",
+            "pos": "adj.",
+            "common": "有益的；有利的",
+            "context": "有帮助的，说明准备工作或观看戏曲片段的作用",
+            "phrase": {
+              "text": "would be beneficial to you",
+              "meaning": "会对你有益"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-05-w005",
+          "surface": "to",
+          "start": 26,
+          "end": 28,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tə; tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；对；引出动词不定式",
+            "context": "对，连接建议或信息所帮助的对象",
+            "phrase": {
+              "text": "would be beneficial to you",
+              "meaning": "会对你有益"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-05-w006",
+          "surface": "you",
+          "start": 29,
+          "end": 32,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "收信人 Paul",
+            "phrase": {
+              "text": "would be beneficial to you",
+              "meaning": "会对你有益"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-4-wordblock-06",
+      "text": "so that you can solve problems and learn more",
+      "textSha256": "73d4397d4aca6bc78036b8b8a7081dfed659b3831a5adec1c34507d75e5e41ab",
+      "items": [
+        {
+          "id": "prediction-4-wordblock-06-w001",
+          "surface": "so",
+          "start": 0,
+          "end": 2,
+          "detail": {
+            "lemma": "so",
+            "ipa": "/soʊ/",
+            "pos": "conj.",
+            "common": "因此；以便",
+            "context": "与 that 连用，引出目的或结果",
+            "phrase": {
+              "text": "so that",
+              "meaning": "以便；从而"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-06-w002",
+          "surface": "that",
+          "start": 3,
+          "end": 7,
+          "detail": {
+            "lemma": "that",
+            "ipa": "/ðæt/",
+            "pos": "conj.",
+            "common": "引导从句；与 so 构成 so that",
+            "context": "与 so 连用，引出目的或结果",
+            "phrase": {
+              "text": "so that",
+              "meaning": "以便；从而"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-06-w003",
+          "surface": "you",
+          "start": 8,
+          "end": 11,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "收信人 Paul"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-06-w004",
+          "surface": "can",
+          "start": 12,
+          "end": 15,
+          "detail": {
+            "lemma": "can",
+            "ipa": "/kən; kæn/",
+            "pos": "modal v.",
+            "common": "能；可以",
+            "context": "能够，表示能力或可能性"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-06-w005",
+          "surface": "solve",
+          "start": 16,
+          "end": 21,
+          "detail": {
+            "lemma": "solve",
+            "ipa": "/sɑːlv/",
+            "pos": "v.",
+            "common": "解决",
+            "context": "解决遇到的问题",
+            "phrase": {
+              "text": "solve problems and learn more",
+              "meaning": "解决问题并学到更多"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-06-w006",
+          "surface": "problems",
+          "start": 22,
+          "end": 30,
+          "detail": {
+            "lemma": "problem",
+            "ipa": "/ˈprɑːbləmz/",
+            "pos": "n.",
+            "common": "问题；困难",
+            "context": "参加或学习过程中遇到的问题",
+            "phrase": {
+              "text": "solve problems and learn more",
+              "meaning": "解决问题并学到更多"
+            },
+            "form": "原形：problem"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-06-w007",
+          "surface": "and",
+          "start": 31,
+          "end": 34,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "连接并列的词语或动作",
+            "phrase": {
+              "text": "solve problems and learn more",
+              "meaning": "解决问题并学到更多"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-06-w008",
+          "surface": "learn",
+          "start": 35,
+          "end": 40,
+          "detail": {
+            "lemma": "learn",
+            "ipa": "/lɜːrn/",
+            "pos": "v.",
+            "common": "学习；学会",
+            "context": "学习知识或戏曲术语",
+            "phrase": {
+              "text": "solve problems and learn more",
+              "meaning": "解决问题并学到更多"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-06-w009",
+          "surface": "more",
+          "start": 41,
+          "end": 45,
+          "detail": {
+            "lemma": "more",
+            "ipa": "/mɔːr/",
+            "pos": "pron.",
+            "common": "更多",
+            "context": "更多知识，用于 learn more",
+            "phrase": {
+              "text": "solve problems and learn more",
+              "meaning": "解决问题并学到更多"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-4-wordblock-07",
+      "text": "which will bring convenience to you",
+      "textSha256": "933b3ae19547bf574addf8b06e9e12f1820b21bc57434edff8e60357211e5e99",
+      "items": [
+        {
+          "id": "prediction-4-wordblock-07-w001",
+          "surface": "which",
+          "start": 0,
+          "end": 5,
+          "detail": {
+            "lemma": "which",
+            "ipa": "/wɪtʃ/",
+            "pos": "关系代词",
+            "common": "哪一个；引导定语从句",
+            "context": "指代前面所提的做法，引出其益处"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-07-w002",
+          "surface": "will",
+          "start": 6,
+          "end": 10,
+          "detail": {
+            "lemma": "will",
+            "ipa": "/wɪl/",
+            "pos": "modal v.",
+            "common": "将；会",
+            "context": "说明遵循指导将带来的便利"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-07-w003",
+          "surface": "bring",
+          "start": 11,
+          "end": 16,
+          "detail": {
+            "lemma": "bring",
+            "ipa": "/brɪŋ/",
+            "pos": "v.",
+            "common": "带来",
+            "context": "带来便利",
+            "phrase": {
+              "text": "bring convenience to you",
+              "meaning": "给你带来便利"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-07-w004",
+          "surface": "convenience",
+          "start": 17,
+          "end": 28,
+          "detail": {
+            "lemma": "convenience",
+            "ipa": "/kənˈviːniəns/",
+            "pos": "n.",
+            "common": "方便；便利",
+            "context": "遵循活动指导所带来的便利",
+            "phrase": {
+              "text": "bring convenience to you",
+              "meaning": "给你带来便利"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-07-w005",
+          "surface": "to",
+          "start": 29,
+          "end": 31,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tə; tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；对；引出动词不定式",
+            "context": "对，连接建议或信息所帮助的对象",
+            "phrase": {
+              "text": "bring convenience to you",
+              "meaning": "给你带来便利"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-07-w006",
+          "surface": "you",
+          "start": 32,
+          "end": 35,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "收信人 Paul",
+            "phrase": {
+              "text": "bring convenience to you",
+              "meaning": "给你带来便利"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-4-wordblock-08",
+      "text": "taking part in the Chinese opera workshop",
+      "textSha256": "120993f890ce5767315274b7faf466146a4b01911ab5b99a093b6c1022df7ad1",
+      "items": [
+        {
+          "id": "prediction-4-wordblock-08-w001",
+          "surface": "taking",
+          "start": 0,
+          "end": 6,
+          "detail": {
+            "lemma": "take",
+            "ipa": "/ˈteɪkɪŋ/",
+            "pos": "v. -ing 形式",
+            "common": "参加；采取",
+            "context": "用于 taking part in，表示“参加”",
+            "phrase": {
+              "text": "taking part in",
+              "meaning": "参加"
+            },
+            "form": "原形：take"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-08-w002",
+          "surface": "part",
+          "start": 7,
+          "end": 11,
+          "detail": {
+            "lemma": "part",
+            "ipa": "/pɑːrt/",
+            "pos": "n.",
+            "common": "部分；参与",
+            "context": "用于 take part in，表示“参加”",
+            "phrase": {
+              "text": "taking part in",
+              "meaning": "参加"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-08-w003",
+          "surface": "in",
+          "start": 12,
+          "end": 14,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……中；在……方面",
+            "context": "连接兴趣对象，或用于固定搭配",
+            "phrase": {
+              "text": "taking part in",
+              "meaning": "参加"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-08-w004",
+          "surface": "the",
+          "start": 15,
+          "end": 18,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "限定具体所指，通常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-08-w005",
+          "surface": "Chinese",
+          "start": 19,
+          "end": 26,
+          "detail": {
+            "lemma": "Chinese",
+            "ipa": "/ˌtʃaɪˈniːz/",
+            "pos": "adj.",
+            "common": "中国的；汉语的",
+            "context": "中国的，修饰 opera",
+            "phrase": {
+              "text": "Chinese opera workshop",
+              "meaning": "中国戏曲体验活动"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-08-w006",
+          "surface": "opera",
+          "start": 27,
+          "end": 32,
+          "detail": {
+            "lemma": "opera",
+            "ipa": "/ˈɑːpərə/",
+            "pos": "n.",
+            "common": "歌剧；戏曲",
+            "context": "在 Chinese opera 中指中国传统戏曲",
+            "phrase": {
+              "text": "Chinese opera workshop",
+              "meaning": "中国戏曲体验活动"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-08-w007",
+          "surface": "workshop",
+          "start": 33,
+          "end": 41,
+          "detail": {
+            "lemma": "workshop",
+            "ipa": "/ˈwɜːrkʃɑːp/",
+            "pos": "n.",
+            "common": "工作坊；体验活动",
+            "context": "中国戏曲体验活动",
+            "phrase": {
+              "text": "Chinese opera workshop",
+              "meaning": "中国戏曲体验活动"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-4-wordblock-09",
+      "text": "watch an opera clip",
+      "textSha256": "c6b64bb616218d3b38e56d355b8f6f8534feca46af6382285b40f05b07fee97b",
+      "items": [
+        {
+          "id": "prediction-4-wordblock-09-w001",
+          "surface": "watch",
+          "start": 0,
+          "end": 5,
+          "detail": {
+            "lemma": "watch",
+            "ipa": "/wɑːtʃ/",
+            "pos": "v.",
+            "common": "观看；注视",
+            "context": "观看一段戏曲视频",
+            "phrase": {
+              "text": "watch an opera clip",
+              "meaning": "观看一段戏曲片段"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-09-w002",
+          "surface": "an",
+          "start": 6,
+          "end": 8,
+          "detail": {
+            "lemma": "an",
+            "ipa": "/ən; æn/",
+            "pos": "art.",
+            "common": "一；一个",
+            "context": "一段，修饰 opera clip",
+            "phrase": {
+              "text": "watch an opera clip",
+              "meaning": "观看一段戏曲片段"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-09-w003",
+          "surface": "opera",
+          "start": 9,
+          "end": 14,
+          "detail": {
+            "lemma": "opera",
+            "ipa": "/ˈɑːpərə/",
+            "pos": "n.",
+            "common": "歌剧；戏曲",
+            "context": "在 Chinese opera 中指中国传统戏曲",
+            "phrase": {
+              "text": "watch an opera clip",
+              "meaning": "观看一段戏曲片段"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-09-w004",
+          "surface": "clip",
+          "start": 15,
+          "end": 19,
+          "detail": {
+            "lemma": "clip",
+            "ipa": "/klɪp/",
+            "pos": "n.",
+            "common": "片段；短视频",
+            "context": "一段戏曲视频",
+            "phrase": {
+              "text": "watch an opera clip",
+              "meaning": "观看一段戏曲片段"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-4-wordblock-10",
+      "text": "observe facial expressions",
+      "textSha256": "7e781c6fc7610590de74a6799503d9070ada23ed3095af327db31408ddbde022",
+      "items": [
+        {
+          "id": "prediction-4-wordblock-10-w001",
+          "surface": "observe",
+          "start": 0,
+          "end": 7,
+          "detail": {
+            "lemma": "observe",
+            "ipa": "/əbˈzɜːrv/",
+            "pos": "v.",
+            "common": "观察；遵守",
+            "context": "观察演员的面部表情",
+            "phrase": {
+              "text": "observe facial expressions",
+              "meaning": "观察面部表情"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-10-w002",
+          "surface": "facial",
+          "start": 8,
+          "end": 14,
+          "detail": {
+            "lemma": "facial",
+            "ipa": "/ˈfeɪʃəl/",
+            "pos": "adj.",
+            "common": "面部的",
+            "context": "面部的，修饰 expressions",
+            "phrase": {
+              "text": "observe facial expressions",
+              "meaning": "观察面部表情"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-10-w003",
+          "surface": "expressions",
+          "start": 15,
+          "end": 26,
+          "detail": {
+            "lemma": "expression",
+            "ipa": "/ɪkˈspreʃənz/",
+            "pos": "n.",
+            "common": "表情；表达",
+            "context": "面部表情",
+            "phrase": {
+              "text": "observe facial expressions",
+              "meaning": "观察面部表情"
+            },
+            "form": "原形：expression"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-4-wordblock-11",
+      "text": "learn common opera terms",
+      "textSha256": "22d528be44301a6b33f03257849168268e75c727cafb1d29b45aaf097f41f27e",
+      "items": [
+        {
+          "id": "prediction-4-wordblock-11-w001",
+          "surface": "learn",
+          "start": 0,
+          "end": 5,
+          "detail": {
+            "lemma": "learn",
+            "ipa": "/lɜːrn/",
+            "pos": "v.",
+            "common": "学习；学会",
+            "context": "学习知识或戏曲术语",
+            "phrase": {
+              "text": "learn common opera terms",
+              "meaning": "学习常见戏曲术语"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-11-w002",
+          "surface": "common",
+          "start": 6,
+          "end": 12,
+          "detail": {
+            "lemma": "common",
+            "ipa": "/ˈkɑːmən/",
+            "pos": "adj.",
+            "common": "常见的；共同的",
+            "context": "常见的，修饰 opera terms",
+            "phrase": {
+              "text": "learn common opera terms",
+              "meaning": "学习常见戏曲术语"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-11-w003",
+          "surface": "opera",
+          "start": 13,
+          "end": 18,
+          "detail": {
+            "lemma": "opera",
+            "ipa": "/ˈɑːpərə/",
+            "pos": "n.",
+            "common": "歌剧；戏曲",
+            "context": "在 Chinese opera 中指中国传统戏曲",
+            "phrase": {
+              "text": "learn common opera terms",
+              "meaning": "学习常见戏曲术语"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-11-w004",
+          "surface": "terms",
+          "start": 19,
+          "end": 24,
+          "detail": {
+            "lemma": "term",
+            "ipa": "/tɜːrmz/",
+            "pos": "n.",
+            "common": "术语；学期；条款",
+            "context": "戏曲术语",
+            "phrase": {
+              "text": "learn common opera terms",
+              "meaning": "学习常见戏曲术语"
+            },
+            "form": "原形：term"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-4-wordblock-12",
+      "text": "before the workshop",
+      "textSha256": "c34dcf87384436d0984f0aae391faa9b02309573ed89c77dabe9c2c47511541b",
+      "items": [
+        {
+          "id": "prediction-4-wordblock-12-w001",
+          "surface": "before",
+          "start": 0,
+          "end": 6,
+          "detail": {
+            "lemma": "before",
+            "ipa": "/bɪˈfɔːr/",
+            "pos": "prep.",
+            "common": "在……之前",
+            "context": "在戏曲体验活动开始之前",
+            "phrase": {
+              "text": "before the workshop",
+              "meaning": "在体验活动开始之前"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-12-w002",
+          "surface": "the",
+          "start": 7,
+          "end": 10,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "限定具体所指，通常不单独翻译",
+            "phrase": {
+              "text": "before the workshop",
+              "meaning": "在体验活动开始之前"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-12-w003",
+          "surface": "workshop",
+          "start": 11,
+          "end": 19,
+          "detail": {
+            "lemma": "workshop",
+            "ipa": "/ˈwɜːrkʃɑːp/",
+            "pos": "n.",
+            "common": "工作坊；体验活动",
+            "context": "中国戏曲体验活动",
+            "phrase": {
+              "text": "before the workshop",
+              "meaning": "在体验活动开始之前"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-4-wordblock-13",
+      "text": "which would be beneficial to you",
+      "textSha256": "bd08a1256b5809baecdf7b61b3d1ecb44eb05abfb29aaa74a76267fd8d230d77",
+      "items": [
+        {
+          "id": "prediction-4-wordblock-13-w001",
+          "surface": "which",
+          "start": 0,
+          "end": 5,
+          "detail": {
+            "lemma": "which",
+            "ipa": "/wɪtʃ/",
+            "pos": "关系代词",
+            "common": "哪一个；引导定语从句",
+            "context": "指代前面所提的做法，引出其益处"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-13-w002",
+          "surface": "would",
+          "start": 6,
+          "end": 11,
+          "detail": {
+            "lemma": "would",
+            "ipa": "/wʊd/",
+            "pos": "modal v.",
+            "common": "将会；愿意",
+            "context": "表达委婉意愿，或说明某种做法可能带来的益处",
+            "phrase": {
+              "text": "would be beneficial to you",
+              "meaning": "会对你有益"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-13-w003",
+          "surface": "be",
+          "start": 12,
+          "end": 14,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动语态",
+            "context": "与后面的形容词连用，表示状态",
+            "phrase": {
+              "text": "would be beneficial to you",
+              "meaning": "会对你有益"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-13-w004",
+          "surface": "beneficial",
+          "start": 15,
+          "end": 25,
+          "detail": {
+            "lemma": "beneficial",
+            "ipa": "/ˌbenɪˈfɪʃəl/",
+            "pos": "adj.",
+            "common": "有益的；有利的",
+            "context": "有帮助的，说明准备工作或观看戏曲片段的作用",
+            "phrase": {
+              "text": "would be beneficial to you",
+              "meaning": "会对你有益"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-13-w005",
+          "surface": "to",
+          "start": 26,
+          "end": 28,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tə; tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；对；引出动词不定式",
+            "context": "对，连接建议或信息所帮助的对象",
+            "phrase": {
+              "text": "would be beneficial to you",
+              "meaning": "会对你有益"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-13-w006",
+          "surface": "you",
+          "start": 29,
+          "end": 32,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "收信人 Paul",
+            "phrase": {
+              "text": "would be beneficial to you",
+              "meaning": "会对你有益"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-4-wordblock-14",
+      "text": "during the workshop",
+      "textSha256": "65a6612af76dfb2d750f529643c51a1206726bebdc2283ece06efea77433e518",
+      "items": [
+        {
+          "id": "prediction-4-wordblock-14-w001",
+          "surface": "during",
+          "start": 0,
+          "end": 6,
+          "detail": {
+            "lemma": "during",
+            "ipa": "/ˈdʊrɪŋ/",
+            "pos": "prep.",
+            "common": "在……期间",
+            "context": "在戏曲体验活动进行期间",
+            "phrase": {
+              "text": "during the workshop",
+              "meaning": "在体验活动进行期间"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-14-w002",
+          "surface": "the",
+          "start": 7,
+          "end": 10,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "限定具体所指，通常不单独翻译",
+            "phrase": {
+              "text": "during the workshop",
+              "meaning": "在体验活动进行期间"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-14-w003",
+          "surface": "workshop",
+          "start": 11,
+          "end": 19,
+          "detail": {
+            "lemma": "workshop",
+            "ipa": "/ˈwɜːrkʃɑːp/",
+            "pos": "n.",
+            "common": "工作坊；体验活动",
+            "context": "中国戏曲体验活动",
+            "phrase": {
+              "text": "during the workshop",
+              "meaning": "在体验活动进行期间"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-4-wordblock-15",
+      "text": "so that you can understand the characters’ feelings",
+      "textSha256": "673ef9b3c111a6ebdce40ac1887e05b50d2c9f7bb66c1d5b872e7f21496870f2",
+      "items": [
+        {
+          "id": "prediction-4-wordblock-15-w001",
+          "surface": "so",
+          "start": 0,
+          "end": 2,
+          "detail": {
+            "lemma": "so",
+            "ipa": "/soʊ/",
+            "pos": "conj.",
+            "common": "因此；以便",
+            "context": "与 that 连用，引出目的或结果",
+            "phrase": {
+              "text": "so that",
+              "meaning": "以便；从而"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-15-w002",
+          "surface": "that",
+          "start": 3,
+          "end": 7,
+          "detail": {
+            "lemma": "that",
+            "ipa": "/ðæt/",
+            "pos": "conj.",
+            "common": "引导从句；与 so 构成 so that",
+            "context": "与 so 连用，引出目的或结果",
+            "phrase": {
+              "text": "so that",
+              "meaning": "以便；从而"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-15-w003",
+          "surface": "you",
+          "start": 8,
+          "end": 11,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "收信人 Paul"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-15-w004",
+          "surface": "can",
+          "start": 12,
+          "end": 15,
+          "detail": {
+            "lemma": "can",
+            "ipa": "/kən; kæn/",
+            "pos": "modal v.",
+            "common": "能；可以",
+            "context": "能够，表示能力或可能性"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-15-w005",
+          "surface": "understand",
+          "start": 16,
+          "end": 26,
+          "detail": {
+            "lemma": "understand",
+            "ipa": "/ˌʌndərˈstænd/",
+            "pos": "v.",
+            "common": "理解；明白",
+            "context": "理解戏曲人物的情感",
+            "phrase": {
+              "text": "understand the characters’ feelings",
+              "meaning": "理解人物的情感"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-15-w006",
+          "surface": "the",
+          "start": 27,
+          "end": 30,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "限定具体所指，通常不单独翻译",
+            "phrase": {
+              "text": "understand the characters’ feelings",
+              "meaning": "理解人物的情感"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-15-w007",
+          "surface": "characters’",
+          "start": 31,
+          "end": 42,
+          "detail": {
+            "lemma": "character",
+            "ipa": "/ˈkærəktərz/",
+            "pos": "n. 所有格",
+            "common": "人物的；角色的",
+            "context": "戏曲中人物的，修饰 feelings",
+            "phrase": {
+              "text": "understand the characters’ feelings",
+              "meaning": "理解人物的情感"
+            },
+            "form": "原形：character"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-15-w008",
+          "surface": "feelings",
+          "start": 43,
+          "end": 51,
+          "detail": {
+            "lemma": "feeling",
+            "ipa": "/ˈfiːlɪŋz/",
+            "pos": "n.",
+            "common": "感受；情感",
+            "context": "戏曲人物的情感",
+            "phrase": {
+              "text": "understand the characters’ feelings",
+              "meaning": "理解人物的情感"
+            },
+            "form": "原形：feeling"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-4-wordblock-16",
+      "text": "in advance",
+      "textSha256": "f410628ade69df5713ce97db3ce66fd1ea7058ce0521dc6d5498d355744c0f2a",
+      "items": [
+        {
+          "id": "prediction-4-wordblock-16-w001",
+          "surface": "in",
+          "start": 0,
+          "end": 2,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……中；在……方面",
+            "context": "连接兴趣对象，或用于固定搭配",
+            "phrase": {
+              "text": "in advance",
+              "meaning": "提前"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-16-w002",
+          "surface": "advance",
+          "start": 3,
+          "end": 10,
+          "detail": {
+            "lemma": "advance",
+            "ipa": "/ədˈvæns/",
+            "pos": "n.",
+            "common": "提前；前进",
+            "context": "用于 in advance，表示“提前”",
+            "phrase": {
+              "text": "in advance",
+              "meaning": "提前"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-4-wordblock-17",
+      "text": "Dear Paul,",
+      "textSha256": "a0f51a963e566aaeea4c16ef363c42f8ffda490ea11f5fea881b5840a86f3e50",
+      "items": [
+        {
+          "id": "prediction-4-wordblock-17-w001",
+          "surface": "Dear",
+          "start": 0,
+          "end": 4,
+          "detail": {
+            "lemma": "dear",
+            "ipa": "/dɪr/",
+            "pos": "adj.",
+            "common": "亲爱的",
+            "context": "邮件开头对收信人的称呼"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-17-w002",
+          "surface": "Paul",
+          "start": 5,
+          "end": 9,
+          "detail": {
+            "lemma": "Paul",
+            "ipa": "/pɔːl/",
+            "pos": "专有名词",
+            "common": "保罗",
+            "context": "邮件的收信人"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-4-wordblock-18",
+      "text": "Thanks for your email. I am very glad to hear that you are interested in Chinese opera. I would be happy to share some suggestions about taking part in the Chinese opera workshop with you.",
+      "textSha256": "ba6a8e4703055f9be0fc4006ad0d2e502d2eb76d3a581d92c59f030efba0a660",
+      "items": [
+        {
+          "id": "prediction-4-wordblock-18-w001",
+          "surface": "Thanks",
+          "start": 0,
+          "end": 6,
+          "detail": {
+            "lemma": "thanks",
+            "ipa": "/θæŋks/",
+            "pos": "n.",
+            "common": "感谢；谢意",
+            "context": "用于 Thanks for your email，表示“谢谢你的邮件”",
+            "phrase": {
+              "text": "Thanks for your email",
+              "meaning": "谢谢你的邮件"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-18-w002",
+          "surface": "for",
+          "start": 7,
+          "end": 10,
+          "detail": {
+            "lemma": "for",
+            "ipa": "/fər; fɔːr/",
+            "pos": "prep.",
+            "common": "对于；为了；因",
+            "context": "因，用于感谢对方发来邮件",
+            "phrase": {
+              "text": "Thanks for your email",
+              "meaning": "谢谢你的邮件"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-18-w003",
+          "surface": "your",
+          "start": 11,
+          "end": 15,
+          "detail": {
+            "lemma": "your",
+            "ipa": "/jʊr/",
+            "pos": "限定词",
+            "common": "你的；你们的",
+            "context": "收信人 Paul 的",
+            "phrase": {
+              "text": "Thanks for your email",
+              "meaning": "谢谢你的邮件"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-18-w004",
+          "surface": "email",
+          "start": 16,
+          "end": 21,
+          "detail": {
+            "lemma": "email",
+            "ipa": "/ˈiːmeɪl/",
+            "pos": "n.",
+            "common": "电子邮件",
+            "context": "Paul 发来的邮件",
+            "phrase": {
+              "text": "Thanks for your email",
+              "meaning": "谢谢你的邮件"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-18-w005",
+          "surface": "I",
+          "start": 23,
+          "end": 24,
+          "detail": {
+            "lemma": "I",
+            "ipa": "/aɪ/",
+            "pos": "pron.",
+            "common": "我",
+            "context": "写信人李明"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-18-w006",
+          "surface": "am",
+          "start": 25,
+          "end": 27,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/æm/",
+            "pos": "v.; aux.",
+            "common": "是；be 与 I 搭配的现在时形式",
+            "context": "与 glad 连用，表示“我很高兴”",
+            "form": "原形：be"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-18-w007",
+          "surface": "very",
+          "start": 28,
+          "end": 32,
+          "detail": {
+            "lemma": "very",
+            "ipa": "/ˈveri/",
+            "pos": "adv.",
+            "common": "非常；很",
+            "context": "很，修饰 glad"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-18-w008",
+          "surface": "glad",
+          "start": 33,
+          "end": 37,
+          "detail": {
+            "lemma": "glad",
+            "ipa": "/ɡlæd/",
+            "pos": "adj.",
+            "common": "高兴的",
+            "context": "得知对方对戏曲感兴趣而感到高兴"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-18-w009",
+          "surface": "to",
+          "start": 38,
+          "end": 40,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tə; tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；对；引出动词不定式",
+            "context": "动词不定式标记，后接动词原形"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-18-w010",
+          "surface": "hear",
+          "start": 41,
+          "end": 45,
+          "detail": {
+            "lemma": "hear",
+            "ipa": "/hɪr/",
+            "pos": "v.",
+            "common": "听见；得知",
+            "context": "得知对方对中国戏曲感兴趣"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-18-w011",
+          "surface": "that",
+          "start": 46,
+          "end": 50,
+          "detail": {
+            "lemma": "that",
+            "ipa": "/ðæt/",
+            "pos": "conj.",
+            "common": "引导从句；与 so 构成 so that",
+            "context": "引导宾语从句，说明得知或希望的内容，本身通常不翻译"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-18-w012",
+          "surface": "you",
+          "start": 51,
+          "end": 54,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "收信人 Paul"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-18-w013",
+          "surface": "are",
+          "start": 55,
+          "end": 58,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/ɑːr/",
+            "pos": "v.; aux.",
+            "common": "是；be 的现在时形式",
+            "context": "与 interested 连用，表示“你对……感兴趣”",
+            "phrase": {
+              "text": "are interested in",
+              "meaning": "对……感兴趣"
+            },
+            "form": "原形：be"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-18-w014",
+          "surface": "interested",
+          "start": 59,
+          "end": 69,
+          "detail": {
+            "lemma": "interested",
+            "ipa": "/ˈɪntrəstɪd/",
+            "pos": "adj.",
+            "common": "感兴趣的",
+            "context": "对中国戏曲感兴趣",
+            "phrase": {
+              "text": "are interested in",
+              "meaning": "对……感兴趣"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-18-w015",
+          "surface": "in",
+          "start": 70,
+          "end": 72,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……中；在……方面",
+            "context": "连接兴趣对象，或用于固定搭配",
+            "phrase": {
+              "text": "are interested in",
+              "meaning": "对……感兴趣"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-18-w016",
+          "surface": "Chinese",
+          "start": 73,
+          "end": 80,
+          "detail": {
+            "lemma": "Chinese",
+            "ipa": "/ˌtʃaɪˈniːz/",
+            "pos": "adj.",
+            "common": "中国的；汉语的",
+            "context": "中国的，修饰 opera",
+            "phrase": {
+              "text": "Chinese opera",
+              "meaning": "中国传统戏曲"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-18-w017",
+          "surface": "opera",
+          "start": 81,
+          "end": 86,
+          "detail": {
+            "lemma": "opera",
+            "ipa": "/ˈɑːpərə/",
+            "pos": "n.",
+            "common": "歌剧；戏曲",
+            "context": "在 Chinese opera 中指中国传统戏曲",
+            "phrase": {
+              "text": "Chinese opera",
+              "meaning": "中国传统戏曲"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-18-w018",
+          "surface": "I",
+          "start": 88,
+          "end": 89,
+          "detail": {
+            "lemma": "I",
+            "ipa": "/aɪ/",
+            "pos": "pron.",
+            "common": "我",
+            "context": "写信人李明"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-18-w019",
+          "surface": "would",
+          "start": 90,
+          "end": 95,
+          "detail": {
+            "lemma": "would",
+            "ipa": "/wʊd/",
+            "pos": "modal v.",
+            "common": "将会；愿意",
+            "context": "表达委婉意愿，或说明某种做法可能带来的益处",
+            "phrase": {
+              "text": "would be happy to",
+              "meaning": "很乐意做……"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-18-w020",
+          "surface": "be",
+          "start": 96,
+          "end": 98,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动语态",
+            "context": "与后面的形容词连用，表示状态",
+            "phrase": {
+              "text": "would be happy to",
+              "meaning": "很乐意做……"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-18-w021",
+          "surface": "happy",
+          "start": 99,
+          "end": 104,
+          "detail": {
+            "lemma": "happy",
+            "ipa": "/ˈhæpi/",
+            "pos": "adj.",
+            "common": "高兴的；乐意的",
+            "context": "乐意的，表示愿意分享建议",
+            "phrase": {
+              "text": "would be happy to",
+              "meaning": "很乐意做……"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-18-w022",
+          "surface": "to",
+          "start": 105,
+          "end": 107,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tə; tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；对；引出动词不定式",
+            "context": "动词不定式标记，后接动词原形",
+            "phrase": {
+              "text": "would be happy to",
+              "meaning": "很乐意做……"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-18-w023",
+          "surface": "share",
+          "start": 108,
+          "end": 113,
+          "detail": {
+            "lemma": "share",
+            "ipa": "/ʃer/",
+            "pos": "v.",
+            "common": "分享；共同使用",
+            "context": "与 Paul 分享建议"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-18-w024",
+          "surface": "some",
+          "start": 114,
+          "end": 118,
+          "detail": {
+            "lemma": "some",
+            "ipa": "/səm; sʌm/",
+            "pos": "限定词",
+            "common": "一些",
+            "context": "一些建议"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-18-w025",
+          "surface": "suggestions",
+          "start": 119,
+          "end": 130,
+          "detail": {
+            "lemma": "suggestion",
+            "ipa": "/səˈdʒestʃənz/",
+            "pos": "n.",
+            "common": "建议",
+            "context": "关于参加戏曲体验活动的建议",
+            "form": "原形：suggestion"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-18-w026",
+          "surface": "about",
+          "start": 131,
+          "end": 136,
+          "detail": {
+            "lemma": "about",
+            "ipa": "/əˈbaʊt/",
+            "pos": "prep.",
+            "common": "关于",
+            "context": "关于参加中国戏曲体验活动"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-18-w027",
+          "surface": "taking",
+          "start": 137,
+          "end": 143,
+          "detail": {
+            "lemma": "take",
+            "ipa": "/ˈteɪkɪŋ/",
+            "pos": "v. -ing 形式",
+            "common": "参加；采取",
+            "context": "用于 taking part in，表示“参加”",
+            "phrase": {
+              "text": "taking part in",
+              "meaning": "参加"
+            },
+            "form": "原形：take"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-18-w028",
+          "surface": "part",
+          "start": 144,
+          "end": 148,
+          "detail": {
+            "lemma": "part",
+            "ipa": "/pɑːrt/",
+            "pos": "n.",
+            "common": "部分；参与",
+            "context": "用于 take part in，表示“参加”",
+            "phrase": {
+              "text": "taking part in",
+              "meaning": "参加"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-18-w029",
+          "surface": "in",
+          "start": 149,
+          "end": 151,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……中；在……方面",
+            "context": "连接兴趣对象，或用于固定搭配",
+            "phrase": {
+              "text": "taking part in",
+              "meaning": "参加"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-18-w030",
+          "surface": "the",
+          "start": 152,
+          "end": 155,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "限定具体所指，通常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-18-w031",
+          "surface": "Chinese",
+          "start": 156,
+          "end": 163,
+          "detail": {
+            "lemma": "Chinese",
+            "ipa": "/ˌtʃaɪˈniːz/",
+            "pos": "adj.",
+            "common": "中国的；汉语的",
+            "context": "中国的，修饰 opera",
+            "phrase": {
+              "text": "Chinese opera workshop",
+              "meaning": "中国戏曲体验活动"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-18-w032",
+          "surface": "opera",
+          "start": 164,
+          "end": 169,
+          "detail": {
+            "lemma": "opera",
+            "ipa": "/ˈɑːpərə/",
+            "pos": "n.",
+            "common": "歌剧；戏曲",
+            "context": "在 Chinese opera 中指中国传统戏曲",
+            "phrase": {
+              "text": "Chinese opera workshop",
+              "meaning": "中国戏曲体验活动"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-18-w033",
+          "surface": "workshop",
+          "start": 170,
+          "end": 178,
+          "detail": {
+            "lemma": "workshop",
+            "ipa": "/ˈwɜːrkʃɑːp/",
+            "pos": "n.",
+            "common": "工作坊；体验活动",
+            "context": "中国戏曲体验活动",
+            "phrase": {
+              "text": "Chinese opera workshop",
+              "meaning": "中国戏曲体验活动"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-18-w034",
+          "surface": "with",
+          "start": 179,
+          "end": 183,
+          "detail": {
+            "lemma": "with",
+            "ipa": "/wɪð/",
+            "pos": "prep.",
+            "common": "和；与",
+            "context": "与……一起；在 share…with you 中引出分享对象"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-18-w035",
+          "surface": "you",
+          "start": 184,
+          "end": 187,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "收信人 Paul"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-4-wordblock-19",
+      "text": "First and foremost, it is necessary for you to make preparations in advance, which would be beneficial to you. In addition, you are supposed to actively seek help from others so that you can solve problems and learn more. Last but not least, the instructions should be followed during the activity, which will bring convenience to you.",
+      "textSha256": "aa645af1e9e915d0cf6f729c5a3a061cd964e9206c61292306d1b27f4265d5be",
+      "items": [
+        {
+          "id": "prediction-4-wordblock-19-w001",
+          "surface": "First",
+          "start": 0,
+          "end": 5,
+          "detail": {
+            "lemma": "first",
+            "ipa": "/fɜːrst/",
+            "pos": "adv.",
+            "common": "首先；第一",
+            "context": "用于 first and foremost，表示“首先”",
+            "phrase": {
+              "text": "First and foremost",
+              "meaning": "首先"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w002",
+          "surface": "and",
+          "start": 6,
+          "end": 9,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "连接并列的词语或动作",
+            "phrase": {
+              "text": "First and foremost",
+              "meaning": "首先"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w003",
+          "surface": "foremost",
+          "start": 10,
+          "end": 18,
+          "detail": {
+            "lemma": "foremost",
+            "ipa": "/ˈfɔːrmoʊst/",
+            "pos": "adv.",
+            "common": "最重要地；首先",
+            "context": "用于 first and foremost，强调第一条建议",
+            "phrase": {
+              "text": "First and foremost",
+              "meaning": "首先"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w004",
+          "surface": "it",
+          "start": 20,
+          "end": 22,
+          "detail": {
+            "lemma": "it",
+            "ipa": "/ɪt/",
+            "pos": "pron.",
+            "common": "它；可作形式主语",
+            "context": "在 it is necessary for you to… 中作形式主语，真正内容是后面的不定式"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w005",
+          "surface": "is",
+          "start": 23,
+          "end": 25,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/ɪz/",
+            "pos": "v.",
+            "common": "是；be 的现在时第三人称单数形式",
+            "context": "用于 it is necessary，表示“……是必要的”",
+            "form": "原形：be"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w006",
+          "surface": "necessary",
+          "start": 26,
+          "end": 35,
+          "detail": {
+            "lemma": "necessary",
+            "ipa": "/ˈnesəseri/",
+            "pos": "adj.",
+            "common": "必要的",
+            "context": "说明准备或观看戏曲片段有必要"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w007",
+          "surface": "for",
+          "start": 36,
+          "end": 39,
+          "detail": {
+            "lemma": "for",
+            "ipa": "/fər; fɔːr/",
+            "pos": "prep.",
+            "common": "对于；为了；因",
+            "context": "对于，引出建议所针对的人"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w008",
+          "surface": "you",
+          "start": 40,
+          "end": 43,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "收信人 Paul"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w009",
+          "surface": "to",
+          "start": 44,
+          "end": 46,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tə; tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；对；引出动词不定式",
+            "context": "动词不定式标记，后接动词原形"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w010",
+          "surface": "make",
+          "start": 47,
+          "end": 51,
+          "detail": {
+            "lemma": "make",
+            "ipa": "/meɪk/",
+            "pos": "v.",
+            "common": "制作；作出",
+            "context": "与 preparations 搭配，表示“做好准备”",
+            "phrase": {
+              "text": "make preparations in advance",
+              "meaning": "提前做好准备"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w011",
+          "surface": "preparations",
+          "start": 52,
+          "end": 64,
+          "detail": {
+            "lemma": "preparation",
+            "ipa": "/ˌprepəˈreɪʃənz/",
+            "pos": "n.",
+            "common": "准备；筹备工作",
+            "context": "参加戏曲体验活动前的准备",
+            "phrase": {
+              "text": "make preparations in advance",
+              "meaning": "提前做好准备"
+            },
+            "form": "原形：preparation"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w012",
+          "surface": "in",
+          "start": 65,
+          "end": 67,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……中；在……方面",
+            "context": "连接兴趣对象，或用于固定搭配",
+            "phrase": {
+              "text": "make preparations in advance",
+              "meaning": "提前做好准备"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w013",
+          "surface": "advance",
+          "start": 68,
+          "end": 75,
+          "detail": {
+            "lemma": "advance",
+            "ipa": "/ədˈvæns/",
+            "pos": "n.",
+            "common": "提前；前进",
+            "context": "用于 in advance，表示“提前”",
+            "phrase": {
+              "text": "make preparations in advance",
+              "meaning": "提前做好准备"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w014",
+          "surface": "which",
+          "start": 77,
+          "end": 82,
+          "detail": {
+            "lemma": "which",
+            "ipa": "/wɪtʃ/",
+            "pos": "关系代词",
+            "common": "哪一个；引导定语从句",
+            "context": "指代前面所提的做法，引出其益处"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w015",
+          "surface": "would",
+          "start": 83,
+          "end": 88,
+          "detail": {
+            "lemma": "would",
+            "ipa": "/wʊd/",
+            "pos": "modal v.",
+            "common": "将会；愿意",
+            "context": "表达委婉意愿，或说明某种做法可能带来的益处",
+            "phrase": {
+              "text": "would be beneficial to you",
+              "meaning": "会对你有益"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w016",
+          "surface": "be",
+          "start": 89,
+          "end": 91,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动语态",
+            "context": "与后面的形容词连用，表示状态",
+            "phrase": {
+              "text": "would be beneficial to you",
+              "meaning": "会对你有益"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w017",
+          "surface": "beneficial",
+          "start": 92,
+          "end": 102,
+          "detail": {
+            "lemma": "beneficial",
+            "ipa": "/ˌbenɪˈfɪʃəl/",
+            "pos": "adj.",
+            "common": "有益的；有利的",
+            "context": "有帮助的，说明准备工作或观看戏曲片段的作用",
+            "phrase": {
+              "text": "would be beneficial to you",
+              "meaning": "会对你有益"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w018",
+          "surface": "to",
+          "start": 103,
+          "end": 105,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tə; tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；对；引出动词不定式",
+            "context": "对，连接建议或信息所帮助的对象",
+            "phrase": {
+              "text": "would be beneficial to you",
+              "meaning": "会对你有益"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w019",
+          "surface": "you",
+          "start": 106,
+          "end": 109,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "收信人 Paul",
+            "phrase": {
+              "text": "would be beneficial to you",
+              "meaning": "会对你有益"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w020",
+          "surface": "In",
+          "start": 111,
+          "end": 113,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……中；在……方面",
+            "context": "连接兴趣对象，或用于固定搭配",
+            "phrase": {
+              "text": "In addition",
+              "meaning": "此外"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w021",
+          "surface": "addition",
+          "start": 114,
+          "end": 122,
+          "detail": {
+            "lemma": "addition",
+            "ipa": "/əˈdɪʃən/",
+            "pos": "n.",
+            "common": "增加；添加",
+            "context": "用于 in addition，表示“此外”",
+            "phrase": {
+              "text": "In addition",
+              "meaning": "此外"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w022",
+          "surface": "you",
+          "start": 124,
+          "end": 127,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "收信人 Paul"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w023",
+          "surface": "are",
+          "start": 128,
+          "end": 131,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/ɑːr/",
+            "pos": "v.; aux.",
+            "common": "是；be 的现在时形式",
+            "context": "用于 are supposed to，表示“你应该……”",
+            "phrase": {
+              "text": "are supposed to",
+              "meaning": "应该做……"
+            },
+            "form": "原形：be"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w024",
+          "surface": "supposed",
+          "start": 132,
+          "end": 140,
+          "detail": {
+            "lemma": "suppose",
+            "ipa": "/səˈpoʊzd/",
+            "pos": "v. 过去分词",
+            "common": "被认为；应当",
+            "context": "用于 be supposed to，表示“应该”",
+            "phrase": {
+              "text": "are supposed to",
+              "meaning": "应该做……"
+            },
+            "form": "原形：suppose"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w025",
+          "surface": "to",
+          "start": 141,
+          "end": 143,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tə; tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；对；引出动词不定式",
+            "context": "动词不定式标记，后接动词原形",
+            "phrase": {
+              "text": "are supposed to",
+              "meaning": "应该做……"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w026",
+          "surface": "actively",
+          "start": 144,
+          "end": 152,
+          "detail": {
+            "lemma": "actively",
+            "ipa": "/ˈæktɪvli/",
+            "pos": "adv.",
+            "common": "积极地；主动地",
+            "context": "主动地，修饰 seek help",
+            "phrase": {
+              "text": "actively seek help from others",
+              "meaning": "主动向他人寻求帮助"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w027",
+          "surface": "seek",
+          "start": 153,
+          "end": 157,
+          "detail": {
+            "lemma": "seek",
+            "ipa": "/siːk/",
+            "pos": "v.",
+            "common": "寻求；寻找",
+            "context": "寻求他人的帮助",
+            "phrase": {
+              "text": "actively seek help from others",
+              "meaning": "主动向他人寻求帮助"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w028",
+          "surface": "help",
+          "start": 158,
+          "end": 162,
+          "detail": {
+            "lemma": "help",
+            "ipa": "/help/",
+            "pos": "n.",
+            "common": "帮助",
+            "context": "向他人寻求的帮助",
+            "phrase": {
+              "text": "actively seek help from others",
+              "meaning": "主动向他人寻求帮助"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w029",
+          "surface": "from",
+          "start": 163,
+          "end": 167,
+          "detail": {
+            "lemma": "from",
+            "ipa": "/frəm; frʌm/",
+            "pos": "prep.",
+            "common": "从；来自",
+            "context": "从……那里，引出帮助的来源",
+            "phrase": {
+              "text": "actively seek help from others",
+              "meaning": "主动向他人寻求帮助"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w030",
+          "surface": "others",
+          "start": 168,
+          "end": 174,
+          "detail": {
+            "lemma": "other",
+            "ipa": "/ˈʌðərz/",
+            "pos": "pron.",
+            "common": "其他人",
+            "context": "可以向其请教的其他人",
+            "phrase": {
+              "text": "actively seek help from others",
+              "meaning": "主动向他人寻求帮助"
+            },
+            "form": "原形：other"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w031",
+          "surface": "so",
+          "start": 175,
+          "end": 177,
+          "detail": {
+            "lemma": "so",
+            "ipa": "/soʊ/",
+            "pos": "conj.",
+            "common": "因此；以便",
+            "context": "与 that 连用，引出目的或结果",
+            "phrase": {
+              "text": "so that",
+              "meaning": "以便；从而"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w032",
+          "surface": "that",
+          "start": 178,
+          "end": 182,
+          "detail": {
+            "lemma": "that",
+            "ipa": "/ðæt/",
+            "pos": "conj.",
+            "common": "引导从句；与 so 构成 so that",
+            "context": "与 so 连用，引出目的或结果",
+            "phrase": {
+              "text": "so that",
+              "meaning": "以便；从而"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w033",
+          "surface": "you",
+          "start": 183,
+          "end": 186,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "收信人 Paul"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w034",
+          "surface": "can",
+          "start": 187,
+          "end": 190,
+          "detail": {
+            "lemma": "can",
+            "ipa": "/kən; kæn/",
+            "pos": "modal v.",
+            "common": "能；可以",
+            "context": "能够，表示能力或可能性"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w035",
+          "surface": "solve",
+          "start": 191,
+          "end": 196,
+          "detail": {
+            "lemma": "solve",
+            "ipa": "/sɑːlv/",
+            "pos": "v.",
+            "common": "解决",
+            "context": "解决遇到的问题",
+            "phrase": {
+              "text": "solve problems and learn more",
+              "meaning": "解决问题并学到更多"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w036",
+          "surface": "problems",
+          "start": 197,
+          "end": 205,
+          "detail": {
+            "lemma": "problem",
+            "ipa": "/ˈprɑːbləmz/",
+            "pos": "n.",
+            "common": "问题；困难",
+            "context": "参加或学习过程中遇到的问题",
+            "phrase": {
+              "text": "solve problems and learn more",
+              "meaning": "解决问题并学到更多"
+            },
+            "form": "原形：problem"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w037",
+          "surface": "and",
+          "start": 206,
+          "end": 209,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "连接并列的词语或动作",
+            "phrase": {
+              "text": "solve problems and learn more",
+              "meaning": "解决问题并学到更多"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w038",
+          "surface": "learn",
+          "start": 210,
+          "end": 215,
+          "detail": {
+            "lemma": "learn",
+            "ipa": "/lɜːrn/",
+            "pos": "v.",
+            "common": "学习；学会",
+            "context": "学习知识或戏曲术语",
+            "phrase": {
+              "text": "solve problems and learn more",
+              "meaning": "解决问题并学到更多"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w039",
+          "surface": "more",
+          "start": 216,
+          "end": 220,
+          "detail": {
+            "lemma": "more",
+            "ipa": "/mɔːr/",
+            "pos": "pron.",
+            "common": "更多",
+            "context": "更多知识，用于 learn more",
+            "phrase": {
+              "text": "solve problems and learn more",
+              "meaning": "解决问题并学到更多"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w040",
+          "surface": "Last",
+          "start": 222,
+          "end": 226,
+          "detail": {
+            "lemma": "last",
+            "ipa": "/læst/",
+            "pos": "adv.",
+            "common": "最后",
+            "context": "用于 last but not least，引出最后一条同样重要的建议",
+            "phrase": {
+              "text": "Last but not least",
+              "meaning": "最后但同样重要的是"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w041",
+          "surface": "but",
+          "start": 227,
+          "end": 230,
+          "detail": {
+            "lemma": "but",
+            "ipa": "/bət; bʌt/",
+            "pos": "conj.",
+            "common": "但是；然而",
+            "context": "用于 last but not least，整体表示“最后但同样重要的是”",
+            "phrase": {
+              "text": "Last but not least",
+              "meaning": "最后但同样重要的是"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w042",
+          "surface": "not",
+          "start": 231,
+          "end": 234,
+          "detail": {
+            "lemma": "not",
+            "ipa": "/nɑːt/",
+            "pos": "adv.",
+            "common": "不；并非",
+            "context": "用于 last but not least，表示最后一条也很重要",
+            "phrase": {
+              "text": "Last but not least",
+              "meaning": "最后但同样重要的是"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w043",
+          "surface": "least",
+          "start": 235,
+          "end": 240,
+          "detail": {
+            "lemma": "least",
+            "ipa": "/liːst/",
+            "pos": "adv.",
+            "common": "最少；最不",
+            "context": "用于 not least，表示“并非最不重要”",
+            "phrase": {
+              "text": "Last but not least",
+              "meaning": "最后但同样重要的是"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w044",
+          "surface": "the",
+          "start": 242,
+          "end": 245,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "限定具体所指，通常不单独翻译",
+            "phrase": {
+              "text": "the instructions should be followed",
+              "meaning": "应当遵循指导"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w045",
+          "surface": "instructions",
+          "start": 246,
+          "end": 258,
+          "detail": {
+            "lemma": "instruction",
+            "ipa": "/ɪnˈstrʌkʃənz/",
+            "pos": "n.",
+            "common": "指示；指导；说明",
+            "context": "戏曲体验活动中的指导",
+            "phrase": {
+              "text": "the instructions should be followed",
+              "meaning": "应当遵循指导"
+            },
+            "form": "原形：instruction"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w046",
+          "surface": "should",
+          "start": 259,
+          "end": 265,
+          "detail": {
+            "lemma": "should",
+            "ipa": "/ʃʊd/",
+            "pos": "modal v.",
+            "common": "应当；应该",
+            "context": "提出建议，后接 be 构成被动表达",
+            "phrase": {
+              "text": "the instructions should be followed",
+              "meaning": "应当遵循指导"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w047",
+          "surface": "be",
+          "start": 266,
+          "end": 268,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动语态",
+            "context": "与过去分词构成被动语态，表示“应被遵循或学习”",
+            "phrase": {
+              "text": "the instructions should be followed",
+              "meaning": "应当遵循指导"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w048",
+          "surface": "followed",
+          "start": 269,
+          "end": 277,
+          "detail": {
+            "lemma": "follow",
+            "ipa": "/ˈfɑːloʊd/",
+            "pos": "v. 过去分词",
+            "common": "被遵循；被跟随",
+            "context": "与 should be 构成被动语态，表示“指导应当得到遵循”",
+            "phrase": {
+              "text": "the instructions should be followed",
+              "meaning": "应当遵循指导"
+            },
+            "form": "原形：follow"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w049",
+          "surface": "during",
+          "start": 278,
+          "end": 284,
+          "detail": {
+            "lemma": "during",
+            "ipa": "/ˈdʊrɪŋ/",
+            "pos": "prep.",
+            "common": "在……期间",
+            "context": "在戏曲体验活动进行期间",
+            "phrase": {
+              "text": "during the activity",
+              "meaning": "在活动过程中"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w050",
+          "surface": "the",
+          "start": 285,
+          "end": 288,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "限定具体所指，通常不单独翻译",
+            "phrase": {
+              "text": "during the activity",
+              "meaning": "在活动过程中"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w051",
+          "surface": "activity",
+          "start": 289,
+          "end": 297,
+          "detail": {
+            "lemma": "activity",
+            "ipa": "/ækˈtɪvəti/",
+            "pos": "n.",
+            "common": "活动",
+            "context": "本次中国戏曲体验活动",
+            "phrase": {
+              "text": "during the activity",
+              "meaning": "在活动过程中"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w052",
+          "surface": "which",
+          "start": 299,
+          "end": 304,
+          "detail": {
+            "lemma": "which",
+            "ipa": "/wɪtʃ/",
+            "pos": "关系代词",
+            "common": "哪一个；引导定语从句",
+            "context": "指代前面所提的做法，引出其益处"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w053",
+          "surface": "will",
+          "start": 305,
+          "end": 309,
+          "detail": {
+            "lemma": "will",
+            "ipa": "/wɪl/",
+            "pos": "modal v.",
+            "common": "将；会",
+            "context": "说明遵循指导将带来的便利"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w054",
+          "surface": "bring",
+          "start": 310,
+          "end": 315,
+          "detail": {
+            "lemma": "bring",
+            "ipa": "/brɪŋ/",
+            "pos": "v.",
+            "common": "带来",
+            "context": "带来便利",
+            "phrase": {
+              "text": "bring convenience to you",
+              "meaning": "给你带来便利"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w055",
+          "surface": "convenience",
+          "start": 316,
+          "end": 327,
+          "detail": {
+            "lemma": "convenience",
+            "ipa": "/kənˈviːniəns/",
+            "pos": "n.",
+            "common": "方便；便利",
+            "context": "遵循活动指导所带来的便利",
+            "phrase": {
+              "text": "bring convenience to you",
+              "meaning": "给你带来便利"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w056",
+          "surface": "to",
+          "start": 328,
+          "end": 330,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tə; tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；对；引出动词不定式",
+            "context": "对，连接建议或信息所帮助的对象",
+            "phrase": {
+              "text": "bring convenience to you",
+              "meaning": "给你带来便利"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-19-w057",
+          "surface": "you",
+          "start": 331,
+          "end": 334,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "收信人 Paul",
+            "phrase": {
+              "text": "bring convenience to you",
+              "meaning": "给你带来便利"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-4-wordblock-20",
+      "text": "I sincerely hope that you can accept my suggestions. I'm looking forward to hearing from you soon.",
+      "textSha256": "b8da395e9e908db95cc34b2bd21b2d71b9779789717cdab35f15e1df6727e07d",
+      "items": [
+        {
+          "id": "prediction-4-wordblock-20-w001",
+          "surface": "I",
+          "start": 0,
+          "end": 1,
+          "detail": {
+            "lemma": "I",
+            "ipa": "/aɪ/",
+            "pos": "pron.",
+            "common": "我",
+            "context": "写信人李明"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-20-w002",
+          "surface": "sincerely",
+          "start": 2,
+          "end": 11,
+          "detail": {
+            "lemma": "sincerely",
+            "ipa": "/sɪnˈsɪrli/",
+            "pos": "adv.",
+            "common": "真诚地；诚挚地",
+            "context": "真诚地；用于邮件结尾时表达礼貌"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-20-w003",
+          "surface": "hope",
+          "start": 12,
+          "end": 16,
+          "detail": {
+            "lemma": "hope",
+            "ipa": "/hoʊp/",
+            "pos": "v.",
+            "common": "希望",
+            "context": "表达写信人对建议有用或被接受的期望"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-20-w004",
+          "surface": "that",
+          "start": 17,
+          "end": 21,
+          "detail": {
+            "lemma": "that",
+            "ipa": "/ðæt/",
+            "pos": "conj.",
+            "common": "引导从句；与 so 构成 so that",
+            "context": "引导宾语从句，说明得知或希望的内容，本身通常不翻译"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-20-w005",
+          "surface": "you",
+          "start": 22,
+          "end": 25,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "收信人 Paul"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-20-w006",
+          "surface": "can",
+          "start": 26,
+          "end": 29,
+          "detail": {
+            "lemma": "can",
+            "ipa": "/kən; kæn/",
+            "pos": "modal v.",
+            "common": "能；可以",
+            "context": "能够，表示能力或可能性"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-20-w007",
+          "surface": "accept",
+          "start": 30,
+          "end": 36,
+          "detail": {
+            "lemma": "accept",
+            "ipa": "/əkˈsept/",
+            "pos": "v.",
+            "common": "接受",
+            "context": "接受写信人提出的建议"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-20-w008",
+          "surface": "my",
+          "start": 37,
+          "end": 39,
+          "detail": {
+            "lemma": "my",
+            "ipa": "/maɪ/",
+            "pos": "限定词",
+            "common": "我的",
+            "context": "写信人李明的，修饰 suggestions"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-20-w009",
+          "surface": "suggestions",
+          "start": 40,
+          "end": 51,
+          "detail": {
+            "lemma": "suggestion",
+            "ipa": "/səˈdʒestʃənz/",
+            "pos": "n.",
+            "common": "建议",
+            "context": "关于参加戏曲体验活动的建议",
+            "form": "原形：suggestion"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-20-w010",
+          "surface": "I'm",
+          "start": 53,
+          "end": 56,
+          "detail": {
+            "lemma": "I am",
+            "ipa": "/aɪm/",
+            "pos": "缩略形式",
+            "common": "我是；我正在",
+            "context": "I am 的缩写，与 looking 构成进行时",
+            "form": "完整形式：I am"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-20-w011",
+          "surface": "looking",
+          "start": 57,
+          "end": 64,
+          "detail": {
+            "lemma": "look",
+            "ipa": "/ˈlʊkɪŋ/",
+            "pos": "v. -ing 形式",
+            "common": "看；期待",
+            "context": "用于 looking forward to，表示“期待”",
+            "phrase": {
+              "text": "looking forward to",
+              "meaning": "期待；其中 to 是介词，后接名词或动名词"
+            },
+            "form": "原形：look"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-20-w012",
+          "surface": "forward",
+          "start": 65,
+          "end": 72,
+          "detail": {
+            "lemma": "forward",
+            "ipa": "/ˈfɔːrwərd/",
+            "pos": "adv.",
+            "common": "向前",
+            "context": "用于 look forward to，整体表示“期待”",
+            "phrase": {
+              "text": "looking forward to",
+              "meaning": "期待；其中 to 是介词，后接名词或动名词"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-20-w013",
+          "surface": "to",
+          "start": 73,
+          "end": 75,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tə; tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；对；引出动词不定式",
+            "context": "介词；在 look forward to 中表示“期待”，后接 hearing 这一动名词形式",
+            "phrase": {
+              "text": "looking forward to",
+              "meaning": "期待；其中 to 是介词，后接名词或动名词"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-20-w014",
+          "surface": "hearing",
+          "start": 76,
+          "end": 83,
+          "detail": {
+            "lemma": "hear",
+            "ipa": "/ˈhɪrɪŋ/",
+            "pos": "v. -ing 形式",
+            "common": "听见；收到来信",
+            "context": "用于 hearing from you，表示“收到你的回复”",
+            "phrase": {
+              "text": "hearing from you",
+              "meaning": "收到你的来信或回复"
+            },
+            "form": "原形：hear"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-20-w015",
+          "surface": "from",
+          "start": 84,
+          "end": 88,
+          "detail": {
+            "lemma": "from",
+            "ipa": "/frəm; frʌm/",
+            "pos": "prep.",
+            "common": "从；来自",
+            "context": "用于 hear from，表示收到对方的来信或回复",
+            "phrase": {
+              "text": "hearing from you",
+              "meaning": "收到你的来信或回复"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-20-w016",
+          "surface": "you",
+          "start": 89,
+          "end": 92,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "收信人 Paul",
+            "phrase": {
+              "text": "hearing from you",
+              "meaning": "收到你的来信或回复"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-20-w017",
+          "surface": "soon",
+          "start": 93,
+          "end": 97,
+          "detail": {
+            "lemma": "soon",
+            "ipa": "/suːn/",
+            "pos": "adv.",
+            "common": "很快；不久",
+            "context": "希望尽快收到对方回复"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-4-wordblock-21",
+      "text": "Yours sincerely,",
+      "textSha256": "ec47918100778e596fe5b4b5f1fc52b53f8826173582032212432267ea16102c",
+      "items": [
+        {
+          "id": "prediction-4-wordblock-21-w001",
+          "surface": "Yours",
+          "start": 0,
+          "end": 5,
+          "detail": {
+            "lemma": "yours",
+            "ipa": "/jʊrz/",
+            "pos": "pron.",
+            "common": "你的；你们的",
+            "context": "用于 Yours sincerely，是邮件的礼貌结束语",
+            "phrase": {
+              "text": "Yours sincerely",
+              "meaning": "谨上；此致（邮件结束语）"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-21-w002",
+          "surface": "sincerely",
+          "start": 6,
+          "end": 15,
+          "detail": {
+            "lemma": "sincerely",
+            "ipa": "/sɪnˈsɪrli/",
+            "pos": "adv.",
+            "common": "真诚地；诚挚地",
+            "context": "与 Yours 连用，构成邮件的礼貌结束语",
+            "phrase": {
+              "text": "Yours sincerely",
+              "meaning": "谨上；此致（邮件结束语）"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-4-wordblock-22",
+      "text": "Li Ming",
+      "textSha256": "87c0d2953bfea6614440a837adc83086d5b497241e16157c30d14ff21d3830e0",
+      "items": [
+        {
+          "id": "prediction-4-wordblock-22-w001",
+          "surface": "Li",
+          "start": 0,
+          "end": 2,
+          "detail": {
+            "lemma": "Li",
+            "ipa": "/liː/",
+            "pos": "专有名词",
+            "common": "李",
+            "context": "题目规定的署名 Li Ming 的姓",
+            "phrase": {
+              "text": "Li Ming",
+              "meaning": "李明"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-22-w002",
+          "surface": "Ming",
+          "start": 3,
+          "end": 7,
+          "detail": {
+            "lemma": "Ming",
+            "ipa": "/mɪŋ/",
+            "pos": "专有名词",
+            "common": "明",
+            "context": "题目规定的署名 Li Ming 的名",
+            "phrase": {
+              "text": "Li Ming",
+              "meaning": "李明"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-4-wordblock-23",
+      "text": "Dear Paul,",
+      "textSha256": "a0f51a963e566aaeea4c16ef363c42f8ffda490ea11f5fea881b5840a86f3e50",
+      "items": [
+        {
+          "id": "prediction-4-wordblock-23-w001",
+          "surface": "Dear",
+          "start": 0,
+          "end": 4,
+          "detail": {
+            "lemma": "dear",
+            "ipa": "/dɪr/",
+            "pos": "adj.",
+            "common": "亲爱的",
+            "context": "邮件开头对收信人的称呼"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-23-w002",
+          "surface": "Paul",
+          "start": 5,
+          "end": 9,
+          "detail": {
+            "lemma": "Paul",
+            "ipa": "/pɔːl/",
+            "pos": "专有名词",
+            "common": "保罗",
+            "context": "邮件的收信人"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-4-wordblock-24",
+      "text": "Thanks for your email. I am very glad to hear that you are interested in Chinese opera. I would be happy to share some suggestions about taking part in the Chinese opera workshop with you.",
+      "textSha256": "ba6a8e4703055f9be0fc4006ad0d2e502d2eb76d3a581d92c59f030efba0a660",
+      "items": [
+        {
+          "id": "prediction-4-wordblock-24-w001",
+          "surface": "Thanks",
+          "start": 0,
+          "end": 6,
+          "detail": {
+            "lemma": "thanks",
+            "ipa": "/θæŋks/",
+            "pos": "n.",
+            "common": "感谢；谢意",
+            "context": "用于 Thanks for your email，表示“谢谢你的邮件”",
+            "phrase": {
+              "text": "Thanks for your email",
+              "meaning": "谢谢你的邮件"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-24-w002",
+          "surface": "for",
+          "start": 7,
+          "end": 10,
+          "detail": {
+            "lemma": "for",
+            "ipa": "/fər; fɔːr/",
+            "pos": "prep.",
+            "common": "对于；为了；因",
+            "context": "因，用于感谢对方发来邮件",
+            "phrase": {
+              "text": "Thanks for your email",
+              "meaning": "谢谢你的邮件"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-24-w003",
+          "surface": "your",
+          "start": 11,
+          "end": 15,
+          "detail": {
+            "lemma": "your",
+            "ipa": "/jʊr/",
+            "pos": "限定词",
+            "common": "你的；你们的",
+            "context": "收信人 Paul 的",
+            "phrase": {
+              "text": "Thanks for your email",
+              "meaning": "谢谢你的邮件"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-24-w004",
+          "surface": "email",
+          "start": 16,
+          "end": 21,
+          "detail": {
+            "lemma": "email",
+            "ipa": "/ˈiːmeɪl/",
+            "pos": "n.",
+            "common": "电子邮件",
+            "context": "Paul 发来的邮件",
+            "phrase": {
+              "text": "Thanks for your email",
+              "meaning": "谢谢你的邮件"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-24-w005",
+          "surface": "I",
+          "start": 23,
+          "end": 24,
+          "detail": {
+            "lemma": "I",
+            "ipa": "/aɪ/",
+            "pos": "pron.",
+            "common": "我",
+            "context": "写信人李明"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-24-w006",
+          "surface": "am",
+          "start": 25,
+          "end": 27,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/æm/",
+            "pos": "v.; aux.",
+            "common": "是；be 与 I 搭配的现在时形式",
+            "context": "与 glad 连用，表示“我很高兴”",
+            "form": "原形：be"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-24-w007",
+          "surface": "very",
+          "start": 28,
+          "end": 32,
+          "detail": {
+            "lemma": "very",
+            "ipa": "/ˈveri/",
+            "pos": "adv.",
+            "common": "非常；很",
+            "context": "很，修饰 glad"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-24-w008",
+          "surface": "glad",
+          "start": 33,
+          "end": 37,
+          "detail": {
+            "lemma": "glad",
+            "ipa": "/ɡlæd/",
+            "pos": "adj.",
+            "common": "高兴的",
+            "context": "得知对方对戏曲感兴趣而感到高兴"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-24-w009",
+          "surface": "to",
+          "start": 38,
+          "end": 40,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tə; tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；对；引出动词不定式",
+            "context": "动词不定式标记，后接动词原形"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-24-w010",
+          "surface": "hear",
+          "start": 41,
+          "end": 45,
+          "detail": {
+            "lemma": "hear",
+            "ipa": "/hɪr/",
+            "pos": "v.",
+            "common": "听见；得知",
+            "context": "得知对方对中国戏曲感兴趣"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-24-w011",
+          "surface": "that",
+          "start": 46,
+          "end": 50,
+          "detail": {
+            "lemma": "that",
+            "ipa": "/ðæt/",
+            "pos": "conj.",
+            "common": "引导从句；与 so 构成 so that",
+            "context": "引导宾语从句，说明得知或希望的内容，本身通常不翻译"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-24-w012",
+          "surface": "you",
+          "start": 51,
+          "end": 54,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "收信人 Paul"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-24-w013",
+          "surface": "are",
+          "start": 55,
+          "end": 58,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/ɑːr/",
+            "pos": "v.; aux.",
+            "common": "是；be 的现在时形式",
+            "context": "与 interested 连用，表示“你对……感兴趣”",
+            "phrase": {
+              "text": "are interested in",
+              "meaning": "对……感兴趣"
+            },
+            "form": "原形：be"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-24-w014",
+          "surface": "interested",
+          "start": 59,
+          "end": 69,
+          "detail": {
+            "lemma": "interested",
+            "ipa": "/ˈɪntrəstɪd/",
+            "pos": "adj.",
+            "common": "感兴趣的",
+            "context": "对中国戏曲感兴趣",
+            "phrase": {
+              "text": "are interested in",
+              "meaning": "对……感兴趣"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-24-w015",
+          "surface": "in",
+          "start": 70,
+          "end": 72,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……中；在……方面",
+            "context": "连接兴趣对象，或用于固定搭配",
+            "phrase": {
+              "text": "are interested in",
+              "meaning": "对……感兴趣"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-24-w016",
+          "surface": "Chinese",
+          "start": 73,
+          "end": 80,
+          "detail": {
+            "lemma": "Chinese",
+            "ipa": "/ˌtʃaɪˈniːz/",
+            "pos": "adj.",
+            "common": "中国的；汉语的",
+            "context": "中国的，修饰 opera",
+            "phrase": {
+              "text": "Chinese opera",
+              "meaning": "中国传统戏曲"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-24-w017",
+          "surface": "opera",
+          "start": 81,
+          "end": 86,
+          "detail": {
+            "lemma": "opera",
+            "ipa": "/ˈɑːpərə/",
+            "pos": "n.",
+            "common": "歌剧；戏曲",
+            "context": "在 Chinese opera 中指中国传统戏曲",
+            "phrase": {
+              "text": "Chinese opera",
+              "meaning": "中国传统戏曲"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-24-w018",
+          "surface": "I",
+          "start": 88,
+          "end": 89,
+          "detail": {
+            "lemma": "I",
+            "ipa": "/aɪ/",
+            "pos": "pron.",
+            "common": "我",
+            "context": "写信人李明"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-24-w019",
+          "surface": "would",
+          "start": 90,
+          "end": 95,
+          "detail": {
+            "lemma": "would",
+            "ipa": "/wʊd/",
+            "pos": "modal v.",
+            "common": "将会；愿意",
+            "context": "表达委婉意愿，或说明某种做法可能带来的益处",
+            "phrase": {
+              "text": "would be happy to",
+              "meaning": "很乐意做……"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-24-w020",
+          "surface": "be",
+          "start": 96,
+          "end": 98,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动语态",
+            "context": "与后面的形容词连用，表示状态",
+            "phrase": {
+              "text": "would be happy to",
+              "meaning": "很乐意做……"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-24-w021",
+          "surface": "happy",
+          "start": 99,
+          "end": 104,
+          "detail": {
+            "lemma": "happy",
+            "ipa": "/ˈhæpi/",
+            "pos": "adj.",
+            "common": "高兴的；乐意的",
+            "context": "乐意的，表示愿意分享建议",
+            "phrase": {
+              "text": "would be happy to",
+              "meaning": "很乐意做……"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-24-w022",
+          "surface": "to",
+          "start": 105,
+          "end": 107,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tə; tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；对；引出动词不定式",
+            "context": "动词不定式标记，后接动词原形",
+            "phrase": {
+              "text": "would be happy to",
+              "meaning": "很乐意做……"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-24-w023",
+          "surface": "share",
+          "start": 108,
+          "end": 113,
+          "detail": {
+            "lemma": "share",
+            "ipa": "/ʃer/",
+            "pos": "v.",
+            "common": "分享；共同使用",
+            "context": "与 Paul 分享建议"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-24-w024",
+          "surface": "some",
+          "start": 114,
+          "end": 118,
+          "detail": {
+            "lemma": "some",
+            "ipa": "/səm; sʌm/",
+            "pos": "限定词",
+            "common": "一些",
+            "context": "一些建议"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-24-w025",
+          "surface": "suggestions",
+          "start": 119,
+          "end": 130,
+          "detail": {
+            "lemma": "suggestion",
+            "ipa": "/səˈdʒestʃənz/",
+            "pos": "n.",
+            "common": "建议",
+            "context": "关于参加戏曲体验活动的建议",
+            "form": "原形：suggestion"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-24-w026",
+          "surface": "about",
+          "start": 131,
+          "end": 136,
+          "detail": {
+            "lemma": "about",
+            "ipa": "/əˈbaʊt/",
+            "pos": "prep.",
+            "common": "关于",
+            "context": "关于参加中国戏曲体验活动"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-24-w027",
+          "surface": "taking",
+          "start": 137,
+          "end": 143,
+          "detail": {
+            "lemma": "take",
+            "ipa": "/ˈteɪkɪŋ/",
+            "pos": "v. -ing 形式",
+            "common": "参加；采取",
+            "context": "用于 taking part in，表示“参加”",
+            "phrase": {
+              "text": "taking part in",
+              "meaning": "参加"
+            },
+            "form": "原形：take"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-24-w028",
+          "surface": "part",
+          "start": 144,
+          "end": 148,
+          "detail": {
+            "lemma": "part",
+            "ipa": "/pɑːrt/",
+            "pos": "n.",
+            "common": "部分；参与",
+            "context": "用于 take part in，表示“参加”",
+            "phrase": {
+              "text": "taking part in",
+              "meaning": "参加"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-24-w029",
+          "surface": "in",
+          "start": 149,
+          "end": 151,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……中；在……方面",
+            "context": "连接兴趣对象，或用于固定搭配",
+            "phrase": {
+              "text": "taking part in",
+              "meaning": "参加"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-24-w030",
+          "surface": "the",
+          "start": 152,
+          "end": 155,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "限定具体所指，通常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-24-w031",
+          "surface": "Chinese",
+          "start": 156,
+          "end": 163,
+          "detail": {
+            "lemma": "Chinese",
+            "ipa": "/ˌtʃaɪˈniːz/",
+            "pos": "adj.",
+            "common": "中国的；汉语的",
+            "context": "中国的，修饰 opera",
+            "phrase": {
+              "text": "Chinese opera workshop",
+              "meaning": "中国戏曲体验活动"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-24-w032",
+          "surface": "opera",
+          "start": 164,
+          "end": 169,
+          "detail": {
+            "lemma": "opera",
+            "ipa": "/ˈɑːpərə/",
+            "pos": "n.",
+            "common": "歌剧；戏曲",
+            "context": "在 Chinese opera 中指中国传统戏曲",
+            "phrase": {
+              "text": "Chinese opera workshop",
+              "meaning": "中国戏曲体验活动"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-24-w033",
+          "surface": "workshop",
+          "start": 170,
+          "end": 178,
+          "detail": {
+            "lemma": "workshop",
+            "ipa": "/ˈwɜːrkʃɑːp/",
+            "pos": "n.",
+            "common": "工作坊；体验活动",
+            "context": "中国戏曲体验活动",
+            "phrase": {
+              "text": "Chinese opera workshop",
+              "meaning": "中国戏曲体验活动"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-24-w034",
+          "surface": "with",
+          "start": 179,
+          "end": 183,
+          "detail": {
+            "lemma": "with",
+            "ipa": "/wɪð/",
+            "pos": "prep.",
+            "common": "和；与",
+            "context": "与……一起；在 share…with you 中引出分享对象"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-24-w035",
+          "surface": "you",
+          "start": 184,
+          "end": 187,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "收信人 Paul"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-4-wordblock-25",
+      "text": "First and foremost, it is necessary for you to watch an opera clip before the workshop, which would be beneficial to you. In addition, you are supposed to observe facial expressions during the workshop so that you can understand the characters’ feelings. Last but not least, common opera terms should be learnt in advance.",
+      "textSha256": "58cf2cb40a7f4595e7c6905146a22ffacafea3ec59e127b5a245504ec7a3c99d",
+      "items": [
+        {
+          "id": "prediction-4-wordblock-25-w001",
+          "surface": "First",
+          "start": 0,
+          "end": 5,
+          "detail": {
+            "lemma": "first",
+            "ipa": "/fɜːrst/",
+            "pos": "adv.",
+            "common": "首先；第一",
+            "context": "用于 first and foremost，表示“首先”",
+            "phrase": {
+              "text": "First and foremost",
+              "meaning": "首先"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w002",
+          "surface": "and",
+          "start": 6,
+          "end": 9,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "连接并列的词语或动作",
+            "phrase": {
+              "text": "First and foremost",
+              "meaning": "首先"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w003",
+          "surface": "foremost",
+          "start": 10,
+          "end": 18,
+          "detail": {
+            "lemma": "foremost",
+            "ipa": "/ˈfɔːrmoʊst/",
+            "pos": "adv.",
+            "common": "最重要地；首先",
+            "context": "用于 first and foremost，强调第一条建议",
+            "phrase": {
+              "text": "First and foremost",
+              "meaning": "首先"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w004",
+          "surface": "it",
+          "start": 20,
+          "end": 22,
+          "detail": {
+            "lemma": "it",
+            "ipa": "/ɪt/",
+            "pos": "pron.",
+            "common": "它；可作形式主语",
+            "context": "在 it is necessary for you to… 中作形式主语，真正内容是后面的不定式"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w005",
+          "surface": "is",
+          "start": 23,
+          "end": 25,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/ɪz/",
+            "pos": "v.",
+            "common": "是；be 的现在时第三人称单数形式",
+            "context": "用于 it is necessary，表示“……是必要的”",
+            "form": "原形：be"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w006",
+          "surface": "necessary",
+          "start": 26,
+          "end": 35,
+          "detail": {
+            "lemma": "necessary",
+            "ipa": "/ˈnesəseri/",
+            "pos": "adj.",
+            "common": "必要的",
+            "context": "说明准备或观看戏曲片段有必要"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w007",
+          "surface": "for",
+          "start": 36,
+          "end": 39,
+          "detail": {
+            "lemma": "for",
+            "ipa": "/fər; fɔːr/",
+            "pos": "prep.",
+            "common": "对于；为了；因",
+            "context": "对于，引出建议所针对的人"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w008",
+          "surface": "you",
+          "start": 40,
+          "end": 43,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "收信人 Paul"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w009",
+          "surface": "to",
+          "start": 44,
+          "end": 46,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tə; tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；对；引出动词不定式",
+            "context": "动词不定式标记，后接动词原形"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w010",
+          "surface": "watch",
+          "start": 47,
+          "end": 52,
+          "detail": {
+            "lemma": "watch",
+            "ipa": "/wɑːtʃ/",
+            "pos": "v.",
+            "common": "观看；注视",
+            "context": "观看一段戏曲视频",
+            "phrase": {
+              "text": "watch an opera clip",
+              "meaning": "观看一段戏曲片段"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w011",
+          "surface": "an",
+          "start": 53,
+          "end": 55,
+          "detail": {
+            "lemma": "an",
+            "ipa": "/ən; æn/",
+            "pos": "art.",
+            "common": "一；一个",
+            "context": "一段，修饰 opera clip",
+            "phrase": {
+              "text": "watch an opera clip",
+              "meaning": "观看一段戏曲片段"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w012",
+          "surface": "opera",
+          "start": 56,
+          "end": 61,
+          "detail": {
+            "lemma": "opera",
+            "ipa": "/ˈɑːpərə/",
+            "pos": "n.",
+            "common": "歌剧；戏曲",
+            "context": "在 Chinese opera 中指中国传统戏曲",
+            "phrase": {
+              "text": "watch an opera clip",
+              "meaning": "观看一段戏曲片段"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w013",
+          "surface": "clip",
+          "start": 62,
+          "end": 66,
+          "detail": {
+            "lemma": "clip",
+            "ipa": "/klɪp/",
+            "pos": "n.",
+            "common": "片段；短视频",
+            "context": "一段戏曲视频",
+            "phrase": {
+              "text": "watch an opera clip",
+              "meaning": "观看一段戏曲片段"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w014",
+          "surface": "before",
+          "start": 67,
+          "end": 73,
+          "detail": {
+            "lemma": "before",
+            "ipa": "/bɪˈfɔːr/",
+            "pos": "prep.",
+            "common": "在……之前",
+            "context": "在戏曲体验活动开始之前",
+            "phrase": {
+              "text": "before the workshop",
+              "meaning": "在体验活动开始之前"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w015",
+          "surface": "the",
+          "start": 74,
+          "end": 77,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "限定具体所指，通常不单独翻译",
+            "phrase": {
+              "text": "before the workshop",
+              "meaning": "在体验活动开始之前"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w016",
+          "surface": "workshop",
+          "start": 78,
+          "end": 86,
+          "detail": {
+            "lemma": "workshop",
+            "ipa": "/ˈwɜːrkʃɑːp/",
+            "pos": "n.",
+            "common": "工作坊；体验活动",
+            "context": "中国戏曲体验活动",
+            "phrase": {
+              "text": "before the workshop",
+              "meaning": "在体验活动开始之前"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w017",
+          "surface": "which",
+          "start": 88,
+          "end": 93,
+          "detail": {
+            "lemma": "which",
+            "ipa": "/wɪtʃ/",
+            "pos": "关系代词",
+            "common": "哪一个；引导定语从句",
+            "context": "指代前面所提的做法，引出其益处"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w018",
+          "surface": "would",
+          "start": 94,
+          "end": 99,
+          "detail": {
+            "lemma": "would",
+            "ipa": "/wʊd/",
+            "pos": "modal v.",
+            "common": "将会；愿意",
+            "context": "表达委婉意愿，或说明某种做法可能带来的益处",
+            "phrase": {
+              "text": "would be beneficial to you",
+              "meaning": "会对你有益"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w019",
+          "surface": "be",
+          "start": 100,
+          "end": 102,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动语态",
+            "context": "与后面的形容词连用，表示状态",
+            "phrase": {
+              "text": "would be beneficial to you",
+              "meaning": "会对你有益"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w020",
+          "surface": "beneficial",
+          "start": 103,
+          "end": 113,
+          "detail": {
+            "lemma": "beneficial",
+            "ipa": "/ˌbenɪˈfɪʃəl/",
+            "pos": "adj.",
+            "common": "有益的；有利的",
+            "context": "有帮助的，说明准备工作或观看戏曲片段的作用",
+            "phrase": {
+              "text": "would be beneficial to you",
+              "meaning": "会对你有益"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w021",
+          "surface": "to",
+          "start": 114,
+          "end": 116,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tə; tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；对；引出动词不定式",
+            "context": "对，连接建议或信息所帮助的对象",
+            "phrase": {
+              "text": "would be beneficial to you",
+              "meaning": "会对你有益"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w022",
+          "surface": "you",
+          "start": 117,
+          "end": 120,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "收信人 Paul",
+            "phrase": {
+              "text": "would be beneficial to you",
+              "meaning": "会对你有益"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w023",
+          "surface": "In",
+          "start": 122,
+          "end": 124,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……中；在……方面",
+            "context": "连接兴趣对象，或用于固定搭配",
+            "phrase": {
+              "text": "In addition",
+              "meaning": "此外"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w024",
+          "surface": "addition",
+          "start": 125,
+          "end": 133,
+          "detail": {
+            "lemma": "addition",
+            "ipa": "/əˈdɪʃən/",
+            "pos": "n.",
+            "common": "增加；添加",
+            "context": "用于 in addition，表示“此外”",
+            "phrase": {
+              "text": "In addition",
+              "meaning": "此外"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w025",
+          "surface": "you",
+          "start": 135,
+          "end": 138,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "收信人 Paul"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w026",
+          "surface": "are",
+          "start": 139,
+          "end": 142,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/ɑːr/",
+            "pos": "v.; aux.",
+            "common": "是；be 的现在时形式",
+            "context": "用于 are supposed to，表示“你应该……”",
+            "phrase": {
+              "text": "are supposed to",
+              "meaning": "应该做……"
+            },
+            "form": "原形：be"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w027",
+          "surface": "supposed",
+          "start": 143,
+          "end": 151,
+          "detail": {
+            "lemma": "suppose",
+            "ipa": "/səˈpoʊzd/",
+            "pos": "v. 过去分词",
+            "common": "被认为；应当",
+            "context": "用于 be supposed to，表示“应该”",
+            "phrase": {
+              "text": "are supposed to",
+              "meaning": "应该做……"
+            },
+            "form": "原形：suppose"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w028",
+          "surface": "to",
+          "start": 152,
+          "end": 154,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tə; tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；对；引出动词不定式",
+            "context": "动词不定式标记，后接动词原形",
+            "phrase": {
+              "text": "are supposed to",
+              "meaning": "应该做……"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w029",
+          "surface": "observe",
+          "start": 155,
+          "end": 162,
+          "detail": {
+            "lemma": "observe",
+            "ipa": "/əbˈzɜːrv/",
+            "pos": "v.",
+            "common": "观察；遵守",
+            "context": "观察演员的面部表情",
+            "phrase": {
+              "text": "observe facial expressions",
+              "meaning": "观察面部表情"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w030",
+          "surface": "facial",
+          "start": 163,
+          "end": 169,
+          "detail": {
+            "lemma": "facial",
+            "ipa": "/ˈfeɪʃəl/",
+            "pos": "adj.",
+            "common": "面部的",
+            "context": "面部的，修饰 expressions",
+            "phrase": {
+              "text": "observe facial expressions",
+              "meaning": "观察面部表情"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w031",
+          "surface": "expressions",
+          "start": 170,
+          "end": 181,
+          "detail": {
+            "lemma": "expression",
+            "ipa": "/ɪkˈspreʃənz/",
+            "pos": "n.",
+            "common": "表情；表达",
+            "context": "面部表情",
+            "phrase": {
+              "text": "observe facial expressions",
+              "meaning": "观察面部表情"
+            },
+            "form": "原形：expression"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w032",
+          "surface": "during",
+          "start": 182,
+          "end": 188,
+          "detail": {
+            "lemma": "during",
+            "ipa": "/ˈdʊrɪŋ/",
+            "pos": "prep.",
+            "common": "在……期间",
+            "context": "在戏曲体验活动进行期间",
+            "phrase": {
+              "text": "during the workshop",
+              "meaning": "在体验活动进行期间"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w033",
+          "surface": "the",
+          "start": 189,
+          "end": 192,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "限定具体所指，通常不单独翻译",
+            "phrase": {
+              "text": "during the workshop",
+              "meaning": "在体验活动进行期间"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w034",
+          "surface": "workshop",
+          "start": 193,
+          "end": 201,
+          "detail": {
+            "lemma": "workshop",
+            "ipa": "/ˈwɜːrkʃɑːp/",
+            "pos": "n.",
+            "common": "工作坊；体验活动",
+            "context": "中国戏曲体验活动",
+            "phrase": {
+              "text": "during the workshop",
+              "meaning": "在体验活动进行期间"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w035",
+          "surface": "so",
+          "start": 202,
+          "end": 204,
+          "detail": {
+            "lemma": "so",
+            "ipa": "/soʊ/",
+            "pos": "conj.",
+            "common": "因此；以便",
+            "context": "与 that 连用，引出目的或结果",
+            "phrase": {
+              "text": "so that",
+              "meaning": "以便；从而"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w036",
+          "surface": "that",
+          "start": 205,
+          "end": 209,
+          "detail": {
+            "lemma": "that",
+            "ipa": "/ðæt/",
+            "pos": "conj.",
+            "common": "引导从句；与 so 构成 so that",
+            "context": "与 so 连用，引出目的或结果",
+            "phrase": {
+              "text": "so that",
+              "meaning": "以便；从而"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w037",
+          "surface": "you",
+          "start": 210,
+          "end": 213,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "收信人 Paul"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w038",
+          "surface": "can",
+          "start": 214,
+          "end": 217,
+          "detail": {
+            "lemma": "can",
+            "ipa": "/kən; kæn/",
+            "pos": "modal v.",
+            "common": "能；可以",
+            "context": "能够，表示能力或可能性"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w039",
+          "surface": "understand",
+          "start": 218,
+          "end": 228,
+          "detail": {
+            "lemma": "understand",
+            "ipa": "/ˌʌndərˈstænd/",
+            "pos": "v.",
+            "common": "理解；明白",
+            "context": "理解戏曲人物的情感",
+            "phrase": {
+              "text": "understand the characters’ feelings",
+              "meaning": "理解人物的情感"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w040",
+          "surface": "the",
+          "start": 229,
+          "end": 232,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "限定具体所指，通常不单独翻译",
+            "phrase": {
+              "text": "understand the characters’ feelings",
+              "meaning": "理解人物的情感"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w041",
+          "surface": "characters’",
+          "start": 233,
+          "end": 244,
+          "detail": {
+            "lemma": "character",
+            "ipa": "/ˈkærəktərz/",
+            "pos": "n. 所有格",
+            "common": "人物的；角色的",
+            "context": "戏曲中人物的，修饰 feelings",
+            "phrase": {
+              "text": "understand the characters’ feelings",
+              "meaning": "理解人物的情感"
+            },
+            "form": "原形：character"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w042",
+          "surface": "feelings",
+          "start": 245,
+          "end": 253,
+          "detail": {
+            "lemma": "feeling",
+            "ipa": "/ˈfiːlɪŋz/",
+            "pos": "n.",
+            "common": "感受；情感",
+            "context": "戏曲人物的情感",
+            "phrase": {
+              "text": "understand the characters’ feelings",
+              "meaning": "理解人物的情感"
+            },
+            "form": "原形：feeling"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w043",
+          "surface": "Last",
+          "start": 255,
+          "end": 259,
+          "detail": {
+            "lemma": "last",
+            "ipa": "/læst/",
+            "pos": "adv.",
+            "common": "最后",
+            "context": "用于 last but not least，引出最后一条同样重要的建议",
+            "phrase": {
+              "text": "Last but not least",
+              "meaning": "最后但同样重要的是"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w044",
+          "surface": "but",
+          "start": 260,
+          "end": 263,
+          "detail": {
+            "lemma": "but",
+            "ipa": "/bət; bʌt/",
+            "pos": "conj.",
+            "common": "但是；然而",
+            "context": "用于 last but not least，整体表示“最后但同样重要的是”",
+            "phrase": {
+              "text": "Last but not least",
+              "meaning": "最后但同样重要的是"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w045",
+          "surface": "not",
+          "start": 264,
+          "end": 267,
+          "detail": {
+            "lemma": "not",
+            "ipa": "/nɑːt/",
+            "pos": "adv.",
+            "common": "不；并非",
+            "context": "用于 last but not least，表示最后一条也很重要",
+            "phrase": {
+              "text": "Last but not least",
+              "meaning": "最后但同样重要的是"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w046",
+          "surface": "least",
+          "start": 268,
+          "end": 273,
+          "detail": {
+            "lemma": "least",
+            "ipa": "/liːst/",
+            "pos": "adv.",
+            "common": "最少；最不",
+            "context": "用于 not least，表示“并非最不重要”",
+            "phrase": {
+              "text": "Last but not least",
+              "meaning": "最后但同样重要的是"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w047",
+          "surface": "common",
+          "start": 275,
+          "end": 281,
+          "detail": {
+            "lemma": "common",
+            "ipa": "/ˈkɑːmən/",
+            "pos": "adj.",
+            "common": "常见的；共同的",
+            "context": "常见的，修饰 opera terms",
+            "phrase": {
+              "text": "common opera terms",
+              "meaning": "常见戏曲术语"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w048",
+          "surface": "opera",
+          "start": 282,
+          "end": 287,
+          "detail": {
+            "lemma": "opera",
+            "ipa": "/ˈɑːpərə/",
+            "pos": "n.",
+            "common": "歌剧；戏曲",
+            "context": "在 Chinese opera 中指中国传统戏曲",
+            "phrase": {
+              "text": "common opera terms",
+              "meaning": "常见戏曲术语"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w049",
+          "surface": "terms",
+          "start": 288,
+          "end": 293,
+          "detail": {
+            "lemma": "term",
+            "ipa": "/tɜːrmz/",
+            "pos": "n.",
+            "common": "术语；学期；条款",
+            "context": "戏曲术语",
+            "phrase": {
+              "text": "common opera terms",
+              "meaning": "常见戏曲术语"
+            },
+            "form": "原形：term"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w050",
+          "surface": "should",
+          "start": 294,
+          "end": 300,
+          "detail": {
+            "lemma": "should",
+            "ipa": "/ʃʊd/",
+            "pos": "modal v.",
+            "common": "应当；应该",
+            "context": "提出建议，后接 be 构成被动表达"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w051",
+          "surface": "be",
+          "start": 301,
+          "end": 303,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动语态",
+            "context": "与过去分词构成被动语态，表示“应被遵循或学习”"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w052",
+          "surface": "learnt",
+          "start": 304,
+          "end": 310,
+          "detail": {
+            "lemma": "learn",
+            "ipa": "/lɜːnt/",
+            "pos": "v. 过去分词",
+            "common": "学会；学习",
+            "context": "learn 的过去分词；与 should be 连用表示“应当学习”",
+            "form": "原形：learn"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w053",
+          "surface": "in",
+          "start": 311,
+          "end": 313,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……中；在……方面",
+            "context": "连接兴趣对象，或用于固定搭配",
+            "phrase": {
+              "text": "in advance",
+              "meaning": "提前"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-25-w054",
+          "surface": "advance",
+          "start": 314,
+          "end": 321,
+          "detail": {
+            "lemma": "advance",
+            "ipa": "/ədˈvæns/",
+            "pos": "n.",
+            "common": "提前；前进",
+            "context": "用于 in advance，表示“提前”",
+            "phrase": {
+              "text": "in advance",
+              "meaning": "提前"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-4-wordblock-26",
+      "text": "I hope the information above will be helpful to you. I'm looking forward to hearing from you.",
+      "textSha256": "6058e35e3f2cf5b8d730c06dd62bf6ea4266d12e28a8f2ed3db75b90fab2564a",
+      "items": [
+        {
+          "id": "prediction-4-wordblock-26-w001",
+          "surface": "I",
+          "start": 0,
+          "end": 1,
+          "detail": {
+            "lemma": "I",
+            "ipa": "/aɪ/",
+            "pos": "pron.",
+            "common": "我",
+            "context": "写信人李明"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-26-w002",
+          "surface": "hope",
+          "start": 2,
+          "end": 6,
+          "detail": {
+            "lemma": "hope",
+            "ipa": "/hoʊp/",
+            "pos": "v.",
+            "common": "希望",
+            "context": "表达写信人对建议有用或被接受的期望"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-26-w003",
+          "surface": "the",
+          "start": 7,
+          "end": 10,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该；定冠词",
+            "context": "限定具体所指，通常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-26-w004",
+          "surface": "information",
+          "start": 11,
+          "end": 22,
+          "detail": {
+            "lemma": "information",
+            "ipa": "/ˌɪnfərˈmeɪʃən/",
+            "pos": "n.",
+            "common": "信息；资料",
+            "context": "前文提供的建议和信息"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-26-w005",
+          "surface": "above",
+          "start": 23,
+          "end": 28,
+          "detail": {
+            "lemma": "above",
+            "ipa": "/əˈbʌv/",
+            "pos": "adv.",
+            "common": "在上面；前文提到的",
+            "context": "前面提到的，修饰 information"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-26-w006",
+          "surface": "will",
+          "start": 29,
+          "end": 33,
+          "detail": {
+            "lemma": "will",
+            "ipa": "/wɪl/",
+            "pos": "modal v.",
+            "common": "将；会",
+            "context": "说明遵循指导将带来的便利"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-26-w007",
+          "surface": "be",
+          "start": 34,
+          "end": 36,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动语态",
+            "context": "与后面的形容词连用，表示状态"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-26-w008",
+          "surface": "helpful",
+          "start": 37,
+          "end": 44,
+          "detail": {
+            "lemma": "helpful",
+            "ipa": "/ˈhelpfəl/",
+            "pos": "adj.",
+            "common": "有帮助的；有用的",
+            "context": "说明上面的信息对收信人有帮助"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-26-w009",
+          "surface": "to",
+          "start": 45,
+          "end": 47,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tə; tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；对；引出动词不定式",
+            "context": "对，连接建议或信息所帮助的对象"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-26-w010",
+          "surface": "you",
+          "start": 48,
+          "end": 51,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "收信人 Paul"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-26-w011",
+          "surface": "I'm",
+          "start": 53,
+          "end": 56,
+          "detail": {
+            "lemma": "I am",
+            "ipa": "/aɪm/",
+            "pos": "缩略形式",
+            "common": "我是；我正在",
+            "context": "I am 的缩写，与 looking 构成进行时",
+            "form": "完整形式：I am"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-26-w012",
+          "surface": "looking",
+          "start": 57,
+          "end": 64,
+          "detail": {
+            "lemma": "look",
+            "ipa": "/ˈlʊkɪŋ/",
+            "pos": "v. -ing 形式",
+            "common": "看；期待",
+            "context": "用于 looking forward to，表示“期待”",
+            "phrase": {
+              "text": "looking forward to",
+              "meaning": "期待；其中 to 是介词，后接名词或动名词"
+            },
+            "form": "原形：look"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-26-w013",
+          "surface": "forward",
+          "start": 65,
+          "end": 72,
+          "detail": {
+            "lemma": "forward",
+            "ipa": "/ˈfɔːrwərd/",
+            "pos": "adv.",
+            "common": "向前",
+            "context": "用于 look forward to，整体表示“期待”",
+            "phrase": {
+              "text": "looking forward to",
+              "meaning": "期待；其中 to 是介词，后接名词或动名词"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-26-w014",
+          "surface": "to",
+          "start": 73,
+          "end": 75,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tə; tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；对；引出动词不定式",
+            "context": "介词；在 look forward to 中表示“期待”，后接 hearing 这一动名词形式",
+            "phrase": {
+              "text": "looking forward to",
+              "meaning": "期待；其中 to 是介词，后接名词或动名词"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-26-w015",
+          "surface": "hearing",
+          "start": 76,
+          "end": 83,
+          "detail": {
+            "lemma": "hear",
+            "ipa": "/ˈhɪrɪŋ/",
+            "pos": "v. -ing 形式",
+            "common": "听见；收到来信",
+            "context": "用于 hearing from you，表示“收到你的回复”",
+            "phrase": {
+              "text": "hearing from you",
+              "meaning": "收到你的来信或回复"
+            },
+            "form": "原形：hear"
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-26-w016",
+          "surface": "from",
+          "start": 84,
+          "end": 88,
+          "detail": {
+            "lemma": "from",
+            "ipa": "/frəm; frʌm/",
+            "pos": "prep.",
+            "common": "从；来自",
+            "context": "用于 hear from，表示收到对方的来信或回复",
+            "phrase": {
+              "text": "hearing from you",
+              "meaning": "收到你的来信或回复"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-26-w017",
+          "surface": "you",
+          "start": 89,
+          "end": 92,
+          "detail": {
+            "lemma": "you",
+            "ipa": "/juː/",
+            "pos": "pron.",
+            "common": "你；你们",
+            "context": "收信人 Paul",
+            "phrase": {
+              "text": "hearing from you",
+              "meaning": "收到你的来信或回复"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-4-wordblock-27",
+      "text": "Yours sincerely,",
+      "textSha256": "ec47918100778e596fe5b4b5f1fc52b53f8826173582032212432267ea16102c",
+      "items": [
+        {
+          "id": "prediction-4-wordblock-27-w001",
+          "surface": "Yours",
+          "start": 0,
+          "end": 5,
+          "detail": {
+            "lemma": "yours",
+            "ipa": "/jʊrz/",
+            "pos": "pron.",
+            "common": "你的；你们的",
+            "context": "用于 Yours sincerely，是邮件的礼貌结束语",
+            "phrase": {
+              "text": "Yours sincerely",
+              "meaning": "谨上；此致（邮件结束语）"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-27-w002",
+          "surface": "sincerely",
+          "start": 6,
+          "end": 15,
+          "detail": {
+            "lemma": "sincerely",
+            "ipa": "/sɪnˈsɪrli/",
+            "pos": "adv.",
+            "common": "真诚地；诚挚地",
+            "context": "与 Yours 连用，构成邮件的礼貌结束语",
+            "phrase": {
+              "text": "Yours sincerely",
+              "meaning": "谨上；此致（邮件结束语）"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-4-wordblock-28",
+      "text": "Li Ming",
+      "textSha256": "87c0d2953bfea6614440a837adc83086d5b497241e16157c30d14ff21d3830e0",
+      "items": [
+        {
+          "id": "prediction-4-wordblock-28-w001",
+          "surface": "Li",
+          "start": 0,
+          "end": 2,
+          "detail": {
+            "lemma": "Li",
+            "ipa": "/liː/",
+            "pos": "专有名词",
+            "common": "李",
+            "context": "题目规定的署名 Li Ming 的姓",
+            "phrase": {
+              "text": "Li Ming",
+              "meaning": "李明"
+            }
+          }
+        },
+        {
+          "id": "prediction-4-wordblock-28-w002",
+          "surface": "Ming",
+          "start": 3,
+          "end": 7,
+          "detail": {
+            "lemma": "Ming",
+            "ipa": "/mɪŋ/",
+            "pos": "专有名词",
+            "common": "明",
+            "context": "题目规定的署名 Li Ming 的名",
+            "phrase": {
+              "text": "Li Ming",
+              "meaning": "李明"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

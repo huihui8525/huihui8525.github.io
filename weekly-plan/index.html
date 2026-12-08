@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN"><head><!--bf-offline--><script>window.__BG="../../..";</script><script src="../../../_offline-data.js"></script><script src="../../../_offline-api.js"></script><!--/bf-offline--><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每周学习计划｜27考研英语</title><link rel="icon" href="data:,">
+<link rel="stylesheet" href="../portal.css"><link rel="stylesheet" href="./plan.css?v=20261025-1"></head>
+<body class="plan-page"><main>
+<a class="back" href="../index.html">返回27考研英语</a>
+<section class="hero"><span class="kicker">04 每周学习计划</span><h1>每周学习计划</h1><p>按周安排学习，坚持完成每周任务。</p></section>
+<section class="grid" aria-label="选择学习计划"><a class="entry wide" href="returning-student/index.html"><span>老生</span><strong>老生学习计划</strong><small>九至十月规划 · 十一月至考前的规划</small></a></section></main><script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body></html>

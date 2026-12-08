@@ -1,0 +1,4878 @@
+{
+  "route": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/exams/",
+  "blocks": [
+    {
+      "index": 0,
+      "text": "Beyond these immediate benefits, rising household incomes have enabled more people to afford X that once seemed optional or beyond their reach.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "收入提升",
+      "items": [
+        {
+          "id": "b0-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "Beyond",
+          "lemma": "beyond",
+          "context": "除……之外；这里在前面的直接益处之外补充另一个原因。",
+          "detail": {
+            "ipa": "/bɪˈjɑːnd/",
+            "pos": "prep.",
+            "common": "超出；在……之外；除了……以外",
+            "context": "除……之外；这里在前面的直接益处之外补充另一个原因。"
+          }
+        },
+        {
+          "id": "b0-w1",
+          "start": 13,
+          "end": 22,
+          "surface": "immediate",
+          "lemma": "immediate",
+          "context": "直接的；指前面已经提到、可以直接获得的益处。",
+          "sourceId": "cause3-income-1",
+          "sourceWord": "immediate",
+          "ipa": "/ɪˈmiːdiət/",
+          "pos": "adj.",
+          "meaning": "立即的；直接的；眼前的",
+          "memory": "Im没有+media媒体/媒介，中间没有媒介的，立即的直接的"
+        },
+        {
+          "id": "b0-w2",
+          "start": 23,
+          "end": 31,
+          "surface": "benefits",
+          "lemma": "benefit",
+          "context": "益处、好处；指前文所说的从活动、产品或服务中获得的收获。",
+          "detail": {
+            "ipa": "/ˈbenɪfɪts/",
+            "pos": "n.",
+            "common": "好处；益处；利益",
+            "form": "benefit 的复数形式",
+            "context": "益处、好处；指前文所说的从活动、产品或服务中获得的收获。"
+          }
+        },
+        {
+          "id": "b0-w3",
+          "start": 33,
+          "end": 39,
+          "surface": "rising",
+          "lemma": "rise",
+          "context": "不断提高的；修饰 household incomes，说明家庭收入增长。此处“rising household incomes”表示“不断增长的家庭收入”。",
+          "detail": {
+            "ipa": "/ˈraɪzɪŋ/",
+            "pos": "adj.",
+            "common": "上升的；增长的",
+            "form": "rise 的现在分词在此修饰 household incomes",
+            "context": "不断提高的；修饰 household incomes，说明家庭收入增长。此处“rising household incomes”表示“不断增长的家庭收入”。"
+          }
+        },
+        {
+          "id": "b0-w4",
+          "start": 40,
+          "end": 49,
+          "surface": "household",
+          "lemma": "household",
+          "context": "家庭的；修饰 incomes，表示家庭获得的收入。此处“rising household incomes”表示“不断增长的家庭收入”。",
+          "sourceId": "cause3-income-2",
+          "sourceWord": "household",
+          "ipa": "/ˈhaʊshəʊld/",
+          "pos": "n./adj.",
+          "meaning": "家庭；家庭的",
+          "memory": "house 房子 + hold 容纳；装着：一所 house 里 hold 着一家人 → 家庭；家庭的。"
+        },
+        {
+          "id": "b0-w5",
+          "start": 50,
+          "end": 57,
+          "surface": "incomes",
+          "lemma": "income",
+          "context": "收入；这里是支撑购买、获得服务或参与活动的经济条件。此处“rising household incomes”表示“不断增长的家庭收入”。",
+          "sourceId": "cause3-income-3",
+          "sourceWord": "income",
+          "ipa": "/ˈɪnkʌm/",
+          "pos": "n.",
+          "meaning": "收入",
+          "memory": "in 进来 + come 来：钱 come in，进到你口袋里 → 收入。"
+        },
+        {
+          "id": "b0-w6",
+          "start": 63,
+          "end": 70,
+          "surface": "enabled",
+          "lemma": "enable",
+          "context": "使能够；have enabled somebody to do 表示使某人有能力做某事。",
+          "detail": {
+            "ipa": "/ɪˈneɪbəld/",
+            "pos": "v.",
+            "common": "使能够；使有机会；使成为可能",
+            "form": "enable 的过去式／过去分词",
+            "context": "使能够；have enabled somebody to do 表示使某人有能力做某事。"
+          }
+        },
+        {
+          "id": "b0-w7",
+          "start": 76,
+          "end": 82,
+          "surface": "people",
+          "lemma": "people",
+          "context": "人们；指作出相关选择或获得收入增长益处的人。",
+          "detail": {
+            "ipa": "/ˈpiːpəl/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "context": "人们；指作出相关选择或获得收入增长益处的人。"
+          }
+        },
+        {
+          "id": "b0-w8",
+          "start": 86,
+          "end": 92,
+          "surface": "afford",
+          "lemma": "afford",
+          "context": "买得起、负担得起；这里是有能力购买 X。",
+          "sourceId": "cause3-income-4",
+          "sourceWord": "afford",
+          "ipa": "/əˈfɔːd/",
+          "pos": "v.",
+          "meaning": "买得起；承担得起",
+          "memory": "Ford 福特汽车：有钱能买得起 Ford，你就能 afford 它 → 买得起；承担得起。"
+        },
+        {
+          "id": "b0-w9",
+          "start": 100,
+          "end": 104,
+          "surface": "once",
+          "lemma": "once",
+          "context": "曾经；说明过去与现在的购买能力不同。",
+          "detail": {
+            "ipa": "/wʌns/",
+            "pos": "adv.",
+            "common": "曾经；一度；一次",
+            "context": "曾经；说明过去与现在的购买能力不同。"
+          }
+        },
+        {
+          "id": "b0-w10",
+          "start": 105,
+          "end": 111,
+          "surface": "seemed",
+          "lemma": "seem",
+          "context": "看似、似乎；这里描述过去认为某物可有可无或难以负担。",
+          "detail": {
+            "ipa": "/siːmd/",
+            "pos": "v.",
+            "common": "似乎；好像；看来",
+            "form": "seem 的过去式／过去分词",
+            "context": "看似、似乎；这里描述过去认为某物可有可无或难以负担。"
+          }
+        },
+        {
+          "id": "b0-w11",
+          "start": 112,
+          "end": 120,
+          "surface": "optional",
+          "lemma": "optional",
+          "context": "可选择的、非必需的；这里指过去看似可有可无的产品。",
+          "sourceId": "cause3-income-5",
+          "sourceWord": "optional",
+          "ipa": "/ˈɒpʃənl/",
+          "pos": "adj.",
+          "meaning": "可选择的；非强制的",
+          "memory": "option 选择 + al 形容词尾巴：有 option、可以自己选，就不是强制的 → 可选择的；非强制的。"
+        },
+        {
+          "id": "b0-w12",
+          "start": 124,
+          "end": 130,
+          "surface": "beyond",
+          "lemma": "beyond",
+          "context": "超出……的范围；beyond their reach 在这里表示超出购买能力、难以负担。",
+          "detail": {
+            "ipa": "/bɪˈjɑːnd/",
+            "pos": "prep.",
+            "common": "超出；在……之外；除了……以外",
+            "context": "超出……的范围；beyond their reach 在这里表示超出购买能力、难以负担。"
+          }
+        },
+        {
+          "id": "b0-w13",
+          "start": 137,
+          "end": 142,
+          "surface": "reach",
+          "lemma": "reach",
+          "context": "可及范围；beyond their reach 在此指超出购买能力、难以负担。",
+          "detail": {
+            "ipa": "/riːtʃ/",
+            "pos": "n.",
+            "common": "可及范围；能力范围；影响范围",
+            "context": "可及范围；beyond their reach 在此指超出购买能力、难以负担。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "household appliances / these products / these",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "收入提升",
+      "items": [
+        {
+          "id": "b1-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "household",
+          "lemma": "household",
+          "context": "家庭的；修饰 incomes，表示家庭获得的收入。此处“household appliances / these products / these”表示“家用电器／这些产品／这些”。",
+          "sourceId": "cause3-income-2",
+          "sourceWord": "household",
+          "ipa": "/ˈhaʊshəʊld/",
+          "pos": "n./adj.",
+          "meaning": "家庭；家庭的",
+          "memory": "house 房子 + hold 容纳；装着：一所 house 里 hold 着一家人 → 家庭；家庭的。"
+        },
+        {
+          "id": "b1-w1",
+          "start": 10,
+          "end": 20,
+          "surface": "appliances",
+          "lemma": "appliance",
+          "context": "家用电器。此处“household appliances / these products / these”表示“家用电器／这些产品／这些”。",
+          "detail": {
+            "ipa": "/əˈplaɪənsɪz/",
+            "pos": "n.",
+            "common": "家用电器；器具；设备",
+            "form": "appliance 的复数形式",
+            "context": "家用电器。此处“household appliances / these products / these”表示“家用电器／这些产品／这些”。"
+          }
+        },
+        {
+          "id": "b1-w2",
+          "start": 29,
+          "end": 37,
+          "surface": "products",
+          "lemma": "product",
+          "context": "产品。此处“household appliances / these products / these”表示“家用电器／这些产品／这些”。",
+          "detail": {
+            "ipa": "/ˈprɑːdʌkts/",
+            "pos": "n.",
+            "common": "产品；产物；结果",
+            "form": "product 的复数形式",
+            "context": "产品。此处“household appliances / these products / these”表示“家用电器／这些产品／这些”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Beyond these immediate benefits, rising household incomes have enabled more families to afford household appliances that once seemed optional or beyond their reach.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "收入提升",
+      "items": [
+        {
+          "id": "b2-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "Beyond",
+          "lemma": "beyond",
+          "context": "除……之外；这里在前面的直接益处之外补充另一个原因。",
+          "detail": {
+            "ipa": "/bɪˈjɑːnd/",
+            "pos": "prep.",
+            "common": "超出；在……之外；除了……以外",
+            "context": "除……之外；这里在前面的直接益处之外补充另一个原因。"
+          }
+        },
+        {
+          "id": "b2-w1",
+          "start": 13,
+          "end": 22,
+          "surface": "immediate",
+          "lemma": "immediate",
+          "context": "直接的；指前面已经提到、可以直接获得的益处。",
+          "sourceId": "cause3-income-1",
+          "sourceWord": "immediate",
+          "ipa": "/ɪˈmiːdiət/",
+          "pos": "adj.",
+          "meaning": "立即的；直接的；眼前的",
+          "memory": "Im没有+media媒体/媒介，中间没有媒介的，立即的直接的"
+        },
+        {
+          "id": "b2-w2",
+          "start": 23,
+          "end": 31,
+          "surface": "benefits",
+          "lemma": "benefit",
+          "context": "益处、好处；指前文所说的从活动、产品或服务中获得的收获。",
+          "detail": {
+            "ipa": "/ˈbenɪfɪts/",
+            "pos": "n.",
+            "common": "好处；益处；利益",
+            "form": "benefit 的复数形式",
+            "context": "益处、好处；指前文所说的从活动、产品或服务中获得的收获。"
+          }
+        },
+        {
+          "id": "b2-w3",
+          "start": 33,
+          "end": 39,
+          "surface": "rising",
+          "lemma": "rise",
+          "context": "不断提高的；修饰 household incomes，说明家庭收入增长。此处“rising household incomes”表示“不断增长的家庭收入”。",
+          "detail": {
+            "ipa": "/ˈraɪzɪŋ/",
+            "pos": "adj.",
+            "common": "上升的；增长的",
+            "form": "rise 的现在分词在此修饰 household incomes",
+            "context": "不断提高的；修饰 household incomes，说明家庭收入增长。此处“rising household incomes”表示“不断增长的家庭收入”。"
+          }
+        },
+        {
+          "id": "b2-w4",
+          "start": 40,
+          "end": 49,
+          "surface": "household",
+          "lemma": "household",
+          "context": "家庭的；修饰 incomes，表示家庭获得的收入。此处“rising household incomes”表示“不断增长的家庭收入”。",
+          "sourceId": "cause3-income-2",
+          "sourceWord": "household",
+          "ipa": "/ˈhaʊshəʊld/",
+          "pos": "n./adj.",
+          "meaning": "家庭；家庭的",
+          "memory": "house 房子 + hold 容纳；装着：一所 house 里 hold 着一家人 → 家庭；家庭的。"
+        },
+        {
+          "id": "b2-w5",
+          "start": 50,
+          "end": 57,
+          "surface": "incomes",
+          "lemma": "income",
+          "context": "收入；这里是支撑购买、获得服务或参与活动的经济条件。此处“rising household incomes”表示“不断增长的家庭收入”。",
+          "sourceId": "cause3-income-3",
+          "sourceWord": "income",
+          "ipa": "/ˈɪnkʌm/",
+          "pos": "n.",
+          "meaning": "收入",
+          "memory": "in 进来 + come 来：钱 come in，进到你口袋里 → 收入。"
+        },
+        {
+          "id": "b2-w6",
+          "start": 63,
+          "end": 70,
+          "surface": "enabled",
+          "lemma": "enable",
+          "context": "使能够；have enabled somebody to do 表示使某人有能力做某事。",
+          "detail": {
+            "ipa": "/ɪˈneɪbəld/",
+            "pos": "v.",
+            "common": "使能够；使有机会；使成为可能",
+            "form": "enable 的过去式／过去分词",
+            "context": "使能够；have enabled somebody to do 表示使某人有能力做某事。"
+          }
+        },
+        {
+          "id": "b2-w7",
+          "start": 76,
+          "end": 84,
+          "surface": "families",
+          "lemma": "family",
+          "context": "家庭；这里指购买家电的家庭。",
+          "detail": {
+            "ipa": "/ˈfæməliz/",
+            "pos": "n.",
+            "common": "家庭；家人；家族",
+            "form": "family 的复数形式",
+            "context": "家庭；这里指购买家电的家庭。"
+          }
+        },
+        {
+          "id": "b2-w8",
+          "start": 88,
+          "end": 94,
+          "surface": "afford",
+          "lemma": "afford",
+          "context": "买得起、负担得起；这里是有能力购买 X。",
+          "sourceId": "cause3-income-4",
+          "sourceWord": "afford",
+          "ipa": "/əˈfɔːd/",
+          "pos": "v.",
+          "meaning": "买得起；承担得起",
+          "memory": "Ford 福特汽车：有钱能买得起 Ford，你就能 afford 它 → 买得起；承担得起。"
+        },
+        {
+          "id": "b2-w9",
+          "start": 95,
+          "end": 104,
+          "surface": "household",
+          "lemma": "household",
+          "context": "家庭的；修饰 incomes，表示家庭获得的收入。此处“household appliances”表示“家用电器”。",
+          "sourceId": "cause3-income-2",
+          "sourceWord": "household",
+          "ipa": "/ˈhaʊshəʊld/",
+          "pos": "n./adj.",
+          "meaning": "家庭；家庭的",
+          "memory": "house 房子 + hold 容纳；装着：一所 house 里 hold 着一家人 → 家庭；家庭的。"
+        },
+        {
+          "id": "b2-w10",
+          "start": 105,
+          "end": 115,
+          "surface": "appliances",
+          "lemma": "appliance",
+          "context": "家用电器。此处“household appliances”表示“家用电器”。",
+          "detail": {
+            "ipa": "/əˈplaɪənsɪz/",
+            "pos": "n.",
+            "common": "家用电器；器具；设备",
+            "form": "appliance 的复数形式",
+            "context": "家用电器。此处“household appliances”表示“家用电器”。"
+          }
+        },
+        {
+          "id": "b2-w11",
+          "start": 121,
+          "end": 125,
+          "surface": "once",
+          "lemma": "once",
+          "context": "曾经；说明过去与现在的购买能力不同。",
+          "detail": {
+            "ipa": "/wʌns/",
+            "pos": "adv.",
+            "common": "曾经；一度；一次",
+            "context": "曾经；说明过去与现在的购买能力不同。"
+          }
+        },
+        {
+          "id": "b2-w12",
+          "start": 126,
+          "end": 132,
+          "surface": "seemed",
+          "lemma": "seem",
+          "context": "看似、似乎；这里描述过去认为某物可有可无或难以负担。",
+          "detail": {
+            "ipa": "/siːmd/",
+            "pos": "v.",
+            "common": "似乎；好像；看来",
+            "form": "seem 的过去式／过去分词",
+            "context": "看似、似乎；这里描述过去认为某物可有可无或难以负担。"
+          }
+        },
+        {
+          "id": "b2-w13",
+          "start": 133,
+          "end": 141,
+          "surface": "optional",
+          "lemma": "optional",
+          "context": "可选择的、非必需的；这里指过去看似可有可无的产品。",
+          "sourceId": "cause3-income-5",
+          "sourceWord": "optional",
+          "ipa": "/ˈɒpʃənl/",
+          "pos": "adj.",
+          "meaning": "可选择的；非强制的",
+          "memory": "option 选择 + al 形容词尾巴：有 option、可以自己选，就不是强制的 → 可选择的；非强制的。"
+        },
+        {
+          "id": "b2-w14",
+          "start": 145,
+          "end": 151,
+          "surface": "beyond",
+          "lemma": "beyond",
+          "context": "超出……的范围；beyond their reach 在这里表示超出购买能力、难以负担。",
+          "detail": {
+            "ipa": "/bɪˈjɑːnd/",
+            "pos": "prep.",
+            "common": "超出；在……之外；除了……以外",
+            "context": "超出……的范围；beyond their reach 在这里表示超出购买能力、难以负担。"
+          }
+        },
+        {
+          "id": "b2-w15",
+          "start": 158,
+          "end": 163,
+          "surface": "reach",
+          "lemma": "reach",
+          "context": "可及范围；beyond their reach 在此指超出购买能力、难以负担。",
+          "detail": {
+            "ipa": "/riːtʃ/",
+            "pos": "n.",
+            "common": "可及范围；能力范围；影响范围",
+            "context": "可及范围；beyond their reach 在此指超出购买能力、难以负担。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Beyond these immediate benefits, rising household incomes have enabled more people to devote more time and resources to X.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "收入提升",
+      "items": [
+        {
+          "id": "b3-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "Beyond",
+          "lemma": "beyond",
+          "context": "除……之外；这里在前面的直接益处之外补充另一个原因。",
+          "detail": {
+            "ipa": "/bɪˈjɑːnd/",
+            "pos": "prep.",
+            "common": "超出；在……之外；除了……以外",
+            "context": "除……之外；这里在前面的直接益处之外补充另一个原因。"
+          }
+        },
+        {
+          "id": "b3-w1",
+          "start": 13,
+          "end": 22,
+          "surface": "immediate",
+          "lemma": "immediate",
+          "context": "直接的；指前面已经提到、可以直接获得的益处。",
+          "sourceId": "cause3-income-1",
+          "sourceWord": "immediate",
+          "ipa": "/ɪˈmiːdiət/",
+          "pos": "adj.",
+          "meaning": "立即的；直接的；眼前的",
+          "memory": "Im没有+media媒体/媒介，中间没有媒介的，立即的直接的"
+        },
+        {
+          "id": "b3-w2",
+          "start": 23,
+          "end": 31,
+          "surface": "benefits",
+          "lemma": "benefit",
+          "context": "益处、好处；指前文所说的从活动、产品或服务中获得的收获。",
+          "detail": {
+            "ipa": "/ˈbenɪfɪts/",
+            "pos": "n.",
+            "common": "好处；益处；利益",
+            "form": "benefit 的复数形式",
+            "context": "益处、好处；指前文所说的从活动、产品或服务中获得的收获。"
+          }
+        },
+        {
+          "id": "b3-w3",
+          "start": 33,
+          "end": 39,
+          "surface": "rising",
+          "lemma": "rise",
+          "context": "不断提高的；修饰 household incomes，说明家庭收入增长。此处“rising household incomes”表示“不断增长的家庭收入”。",
+          "detail": {
+            "ipa": "/ˈraɪzɪŋ/",
+            "pos": "adj.",
+            "common": "上升的；增长的",
+            "form": "rise 的现在分词在此修饰 household incomes",
+            "context": "不断提高的；修饰 household incomes，说明家庭收入增长。此处“rising household incomes”表示“不断增长的家庭收入”。"
+          }
+        },
+        {
+          "id": "b3-w4",
+          "start": 40,
+          "end": 49,
+          "surface": "household",
+          "lemma": "household",
+          "context": "家庭的；修饰 incomes，表示家庭获得的收入。此处“rising household incomes”表示“不断增长的家庭收入”。",
+          "sourceId": "cause3-income-2",
+          "sourceWord": "household",
+          "ipa": "/ˈhaʊshəʊld/",
+          "pos": "n./adj.",
+          "meaning": "家庭；家庭的",
+          "memory": "house 房子 + hold 容纳；装着：一所 house 里 hold 着一家人 → 家庭；家庭的。"
+        },
+        {
+          "id": "b3-w5",
+          "start": 50,
+          "end": 57,
+          "surface": "incomes",
+          "lemma": "income",
+          "context": "收入；这里是支撑购买、获得服务或参与活动的经济条件。此处“rising household incomes”表示“不断增长的家庭收入”。",
+          "sourceId": "cause3-income-3",
+          "sourceWord": "income",
+          "ipa": "/ˈɪnkʌm/",
+          "pos": "n.",
+          "meaning": "收入",
+          "memory": "in 进来 + come 来：钱 come in，进到你口袋里 → 收入。"
+        },
+        {
+          "id": "b3-w6",
+          "start": 63,
+          "end": 70,
+          "surface": "enabled",
+          "lemma": "enable",
+          "context": "使能够；have enabled somebody to do 表示使某人有能力做某事。",
+          "detail": {
+            "ipa": "/ɪˈneɪbəld/",
+            "pos": "v.",
+            "common": "使能够；使有机会；使成为可能",
+            "form": "enable 的过去式／过去分词",
+            "context": "使能够；have enabled somebody to do 表示使某人有能力做某事。"
+          }
+        },
+        {
+          "id": "b3-w7",
+          "start": 76,
+          "end": 82,
+          "surface": "people",
+          "lemma": "people",
+          "context": "人们；指作出相关选择或获得收入增长益处的人。",
+          "detail": {
+            "ipa": "/ˈpiːpəl/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "context": "人们；指作出相关选择或获得收入增长益处的人。"
+          }
+        },
+        {
+          "id": "b3-w8",
+          "start": 86,
+          "end": 92,
+          "surface": "devote",
+          "lemma": "devote",
+          "context": "投入；devote time and resources to X 表示把时间和资源用于 X。",
+          "sourceId": "cause3-income-7",
+          "sourceWord": "devote",
+          "ipa": "/dɪˈvəʊt/",
+          "pos": "v.",
+          "meaning": "投入；奉献",
+          "memory": "vote 投票：把自己这一票 vote 给某件事，也把时间和精力全部投给它 → 投入；奉献。"
+        },
+        {
+          "id": "b3-w9",
+          "start": 98,
+          "end": 102,
+          "surface": "time",
+          "lemma": "time",
+          "context": "时间；这里指可用于活动或作出选择的时间资源。",
+          "detail": {
+            "ipa": "/taɪm/",
+            "pos": "n.",
+            "common": "时间；时候；次数",
+            "context": "时间；这里指可用于活动或作出选择的时间资源。"
+          }
+        },
+        {
+          "id": "b3-w10",
+          "start": 107,
+          "end": 116,
+          "surface": "resources",
+          "lemma": "resource",
+          "context": "资源；在这里包括可投入的钱、时间、物力等条件。",
+          "sourceId": "cause3-income-8",
+          "sourceWord": "resource",
+          "ipa": "/rɪˈzɔːs/",
+          "pos": "n.",
+          "meaning": "资源",
+          "memory": "re 再 + source 来源；源头：可以不断从 source 源头拿来使用的东西，就是 resource → 资源。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "travel",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "收入提升",
+      "items": [
+        {
+          "id": "b4-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "travel",
+          "lemma": "travel",
+          "context": "旅行。此处“travel”表示“旅游”。",
+          "detail": {
+            "ipa": "/ˈtrævəl/",
+            "pos": "n.",
+            "common": "旅行；出行；旅游",
+            "context": "旅行。此处“travel”表示“旅游”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Beyond these immediate benefits, rising household incomes have enabled more students to devote more time and resources to travel.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "收入提升",
+      "items": [
+        {
+          "id": "b5-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "Beyond",
+          "lemma": "beyond",
+          "context": "除……之外；这里在前面的直接益处之外补充另一个原因。",
+          "detail": {
+            "ipa": "/bɪˈjɑːnd/",
+            "pos": "prep.",
+            "common": "超出；在……之外；除了……以外",
+            "context": "除……之外；这里在前面的直接益处之外补充另一个原因。"
+          }
+        },
+        {
+          "id": "b5-w1",
+          "start": 13,
+          "end": 22,
+          "surface": "immediate",
+          "lemma": "immediate",
+          "context": "直接的；指前面已经提到、可以直接获得的益处。",
+          "sourceId": "cause3-income-1",
+          "sourceWord": "immediate",
+          "ipa": "/ɪˈmiːdiət/",
+          "pos": "adj.",
+          "meaning": "立即的；直接的；眼前的",
+          "memory": "Im没有+media媒体/媒介，中间没有媒介的，立即的直接的"
+        },
+        {
+          "id": "b5-w2",
+          "start": 23,
+          "end": 31,
+          "surface": "benefits",
+          "lemma": "benefit",
+          "context": "益处、好处；指前文所说的从活动、产品或服务中获得的收获。",
+          "detail": {
+            "ipa": "/ˈbenɪfɪts/",
+            "pos": "n.",
+            "common": "好处；益处；利益",
+            "form": "benefit 的复数形式",
+            "context": "益处、好处；指前文所说的从活动、产品或服务中获得的收获。"
+          }
+        },
+        {
+          "id": "b5-w3",
+          "start": 33,
+          "end": 39,
+          "surface": "rising",
+          "lemma": "rise",
+          "context": "不断提高的；修饰 household incomes，说明家庭收入增长。此处“rising household incomes”表示“不断增长的家庭收入”。",
+          "detail": {
+            "ipa": "/ˈraɪzɪŋ/",
+            "pos": "adj.",
+            "common": "上升的；增长的",
+            "form": "rise 的现在分词在此修饰 household incomes",
+            "context": "不断提高的；修饰 household incomes，说明家庭收入增长。此处“rising household incomes”表示“不断增长的家庭收入”。"
+          }
+        },
+        {
+          "id": "b5-w4",
+          "start": 40,
+          "end": 49,
+          "surface": "household",
+          "lemma": "household",
+          "context": "家庭的；修饰 incomes，表示家庭获得的收入。此处“rising household incomes”表示“不断增长的家庭收入”。",
+          "sourceId": "cause3-income-2",
+          "sourceWord": "household",
+          "ipa": "/ˈhaʊshəʊld/",
+          "pos": "n./adj.",
+          "meaning": "家庭；家庭的",
+          "memory": "house 房子 + hold 容纳；装着：一所 house 里 hold 着一家人 → 家庭；家庭的。"
+        },
+        {
+          "id": "b5-w5",
+          "start": 50,
+          "end": 57,
+          "surface": "incomes",
+          "lemma": "income",
+          "context": "收入；这里是支撑购买、获得服务或参与活动的经济条件。此处“rising household incomes”表示“不断增长的家庭收入”。",
+          "sourceId": "cause3-income-3",
+          "sourceWord": "income",
+          "ipa": "/ˈɪnkʌm/",
+          "pos": "n.",
+          "meaning": "收入",
+          "memory": "in 进来 + come 来：钱 come in，进到你口袋里 → 收入。"
+        },
+        {
+          "id": "b5-w6",
+          "start": 63,
+          "end": 70,
+          "surface": "enabled",
+          "lemma": "enable",
+          "context": "使能够；have enabled somebody to do 表示使某人有能力做某事。",
+          "detail": {
+            "ipa": "/ɪˈneɪbəld/",
+            "pos": "v.",
+            "common": "使能够；使有机会；使成为可能",
+            "form": "enable 的过去式／过去分词",
+            "context": "使能够；have enabled somebody to do 表示使某人有能力做某事。"
+          }
+        },
+        {
+          "id": "b5-w7",
+          "start": 76,
+          "end": 84,
+          "surface": "students",
+          "lemma": "student",
+          "context": "学生；本题指参加旅游活动的高校学生。",
+          "detail": {
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生；学习者",
+            "form": "student 的复数形式",
+            "context": "学生；本题指参加旅游活动的高校学生。"
+          }
+        },
+        {
+          "id": "b5-w8",
+          "start": 88,
+          "end": 94,
+          "surface": "devote",
+          "lemma": "devote",
+          "context": "投入；devote time and resources to X 表示把时间和资源用于 X。",
+          "sourceId": "cause3-income-7",
+          "sourceWord": "devote",
+          "ipa": "/dɪˈvəʊt/",
+          "pos": "v.",
+          "meaning": "投入；奉献",
+          "memory": "vote 投票：把自己这一票 vote 给某件事，也把时间和精力全部投给它 → 投入；奉献。"
+        },
+        {
+          "id": "b5-w9",
+          "start": 100,
+          "end": 104,
+          "surface": "time",
+          "lemma": "time",
+          "context": "时间；这里指可用于活动或作出选择的时间资源。",
+          "detail": {
+            "ipa": "/taɪm/",
+            "pos": "n.",
+            "common": "时间；时候；次数",
+            "context": "时间；这里指可用于活动或作出选择的时间资源。"
+          }
+        },
+        {
+          "id": "b5-w10",
+          "start": 109,
+          "end": 118,
+          "surface": "resources",
+          "lemma": "resource",
+          "context": "资源；在这里包括可投入的钱、时间、物力等条件。",
+          "sourceId": "cause3-income-8",
+          "sourceWord": "resource",
+          "ipa": "/rɪˈzɔːs/",
+          "pos": "n.",
+          "meaning": "资源",
+          "memory": "re 再 + source 来源；源头：可以不断从 source 源头拿来使用的东西，就是 resource → 资源。"
+        },
+        {
+          "id": "b5-w11",
+          "start": 122,
+          "end": 128,
+          "surface": "travel",
+          "lemma": "travel",
+          "context": "旅行。此处“travel”表示“旅游”。",
+          "detail": {
+            "ipa": "/ˈtrævəl/",
+            "pos": "n.",
+            "common": "旅行；出行；旅游",
+            "context": "旅行。此处“travel”表示“旅游”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "At a deeper level, 【social change】 has/have generated a growing need for X.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求",
+      "items": [
+        {
+          "id": "b6-w0",
+          "start": 5,
+          "end": 11,
+          "surface": "deeper",
+          "lemma": "deep",
+          "context": "更深层次的；引出益处背后的社会背景原因。",
+          "detail": {
+            "ipa": "/ˈdiːpər/",
+            "pos": "adj.",
+            "common": "更深的；更深层的；更深刻的",
+            "form": "deep 的比较级，表示“更深层的”",
+            "context": "更深层次的；引出益处背后的社会背景原因。"
+          }
+        },
+        {
+          "id": "b6-w1",
+          "start": 12,
+          "end": 17,
+          "surface": "level",
+          "lemma": "level",
+          "context": "层次、层面；at a deeper level 表示从更深层次分析。",
+          "detail": {
+            "ipa": "/ˈlevəl/",
+            "pos": "n.",
+            "common": "水平；层次；程度",
+            "context": "层次、层面；at a deeper level 表示从更深层次分析。"
+          }
+        },
+        {
+          "id": "b6-w2",
+          "start": 44,
+          "end": 53,
+          "surface": "generated",
+          "lemma": "generate",
+          "context": "产生、催生；说明社会变化带来新的需求。",
+          "detail": {
+            "ipa": "/ˈdʒenəreɪtɪd/",
+            "pos": "v.",
+            "common": "产生；引起；创造",
+            "form": "generate 的过去式／过去分词",
+            "context": "产生、催生；说明社会变化带来新的需求。"
+          }
+        },
+        {
+          "id": "b6-w3",
+          "start": 56,
+          "end": 63,
+          "surface": "growing",
+          "lemma": "grow",
+          "context": "不断增长的；用于 need 时指需求越来越大。",
+          "detail": {
+            "ipa": "/ɡroʊɪŋ/",
+            "pos": "v.",
+            "common": "增长；成长；种植",
+            "form": "grow 的 -ing 形式，这里表示“不断增长的”",
+            "context": "不断增长的；用于 need 时指需求越来越大。"
+          }
+        },
+        {
+          "id": "b6-w4",
+          "start": 64,
+          "end": 68,
+          "surface": "need",
+          "lemma": "need",
+          "context": "需求；a growing need for X 指对 X 日益增长的需求。",
+          "detail": {
+            "ipa": "/niːd/",
+            "pos": "n.",
+            "common": "需要；需求",
+            "context": "需求；a growing need for X 指对 X 日益增长的需求。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "population aging",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求",
+      "items": [
+        {
+          "id": "b7-w0",
+          "start": 0,
+          "end": 10,
+          "surface": "population",
+          "lemma": "population",
+          "context": "人口；population aging 指人口结构逐渐老龄化。此处“population aging”表示“人口老龄化”。",
+          "detail": {
+            "ipa": "/ˌpɑːpjuˈleɪʃən/",
+            "pos": "n.",
+            "common": "人口；全体居民；特定群体",
+            "context": "人口；population aging 指人口结构逐渐老龄化。此处“population aging”表示“人口老龄化”。"
+          }
+        },
+        {
+          "id": "b7-w1",
+          "start": 11,
+          "end": 16,
+          "surface": "aging",
+          "lemma": "aging",
+          "context": "老龄化；在这里描述人口年龄结构的变化。此处“population aging”表示“人口老龄化”。",
+          "detail": {
+            "ipa": "/ˈeɪdʒɪŋ/",
+            "pos": "n.",
+            "common": "衰老；老化；人口老龄化",
+            "context": "老龄化；在这里描述人口年龄结构的变化。此处“population aging”表示“人口老龄化”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "elderly-care services and assistive technologies / such robots / such services",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求",
+      "items": [
+        {
+          "id": "b8-w0",
+          "start": 0,
+          "end": 12,
+          "surface": "elderly-care",
+          "lemma": "elderly-care",
+          "context": "养老的。此处“elderly-care services and assistive technologies / such robots / such services”表示“养老服务和辅助技术／此类机器人／此类服务”。",
+          "detail": {
+            "ipa": "/ˌeldərliˈker/",
+            "pos": "adj.",
+            "common": "养老的；老年照护的（复合修饰语）",
+            "context": "养老的。此处“elderly-care services and assistive technologies / such robots / such services”表示“养老服务和辅助技术／此类机器人／此类服务”。"
+          }
+        },
+        {
+          "id": "b8-w1",
+          "start": 13,
+          "end": 21,
+          "surface": "services",
+          "lemma": "service",
+          "context": "服务。此处“elderly-care services and assistive technologies / such robots / such services”表示“养老服务和辅助技术／此类机器人／此类服务”。",
+          "detail": {
+            "ipa": "/ˈsɜːrvɪsɪz/",
+            "pos": "n.",
+            "common": "服务；服务业；公共事业",
+            "form": "service 的复数形式",
+            "context": "服务。此处“elderly-care services and assistive technologies / such robots / such services”表示“养老服务和辅助技术／此类机器人／此类服务”。"
+          }
+        },
+        {
+          "id": "b8-w2",
+          "start": 26,
+          "end": 35,
+          "surface": "assistive",
+          "lemma": "assistive",
+          "context": "辅助性的。此处“elderly-care services and assistive technologies / such robots / such services”表示“养老服务和辅助技术／此类机器人／此类服务”。",
+          "detail": {
+            "ipa": "/əˈsɪstɪv/",
+            "pos": "adj.",
+            "common": "辅助性的；起辅助作用的",
+            "context": "辅助性的。此处“elderly-care services and assistive technologies / such robots / such services”表示“养老服务和辅助技术／此类机器人／此类服务”。"
+          }
+        },
+        {
+          "id": "b8-w3",
+          "start": 36,
+          "end": 48,
+          "surface": "technologies",
+          "lemma": "technology",
+          "context": "技术。此处“elderly-care services and assistive technologies / such robots / such services”表示“养老服务和辅助技术／此类机器人／此类服务”。",
+          "detail": {
+            "ipa": "/tekˈnɑːlədʒiz/",
+            "pos": "n.",
+            "common": "技术；科技；工艺",
+            "form": "technology 的复数形式",
+            "context": "技术。此处“elderly-care services and assistive technologies / such robots / such services”表示“养老服务和辅助技术／此类机器人／此类服务”。"
+          }
+        },
+        {
+          "id": "b8-w4",
+          "start": 56,
+          "end": 62,
+          "surface": "robots",
+          "lemma": "robot",
+          "context": "机器人。此处“elderly-care services and assistive technologies / such robots / such services”表示“养老服务和辅助技术／此类机器人／此类服务”。",
+          "detail": {
+            "ipa": "/ˈroʊbɑːts/",
+            "pos": "n.",
+            "common": "机器人；自动装置",
+            "form": "robot 的复数形式",
+            "context": "机器人。此处“elderly-care services and assistive technologies / such robots / such services”表示“养老服务和辅助技术／此类机器人／此类服务”。"
+          }
+        },
+        {
+          "id": "b8-w5",
+          "start": 70,
+          "end": 78,
+          "surface": "services",
+          "lemma": "service",
+          "context": "服务。此处“elderly-care services and assistive technologies / such robots / such services”表示“养老服务和辅助技术／此类机器人／此类服务”。",
+          "detail": {
+            "ipa": "/ˈsɜːrvɪsɪz/",
+            "pos": "n.",
+            "common": "服务；服务业；公共事业",
+            "form": "service 的复数形式",
+            "context": "服务。此处“elderly-care services and assistive technologies / such robots / such services”表示“养老服务和辅助技术／此类机器人／此类服务”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "At a deeper level, population aging has generated a growing need for elderly-care services and assistive technologies.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求",
+      "items": [
+        {
+          "id": "b9-w0",
+          "start": 5,
+          "end": 11,
+          "surface": "deeper",
+          "lemma": "deep",
+          "context": "更深层次的；引出益处背后的社会背景原因。",
+          "detail": {
+            "ipa": "/ˈdiːpər/",
+            "pos": "adj.",
+            "common": "更深的；更深层的；更深刻的",
+            "form": "deep 的比较级，表示“更深层的”",
+            "context": "更深层次的；引出益处背后的社会背景原因。"
+          }
+        },
+        {
+          "id": "b9-w1",
+          "start": 12,
+          "end": 17,
+          "surface": "level",
+          "lemma": "level",
+          "context": "层次、层面；at a deeper level 表示从更深层次分析。",
+          "detail": {
+            "ipa": "/ˈlevəl/",
+            "pos": "n.",
+            "common": "水平；层次；程度",
+            "context": "层次、层面；at a deeper level 表示从更深层次分析。"
+          }
+        },
+        {
+          "id": "b9-w2",
+          "start": 19,
+          "end": 29,
+          "surface": "population",
+          "lemma": "population",
+          "context": "人口；population aging 指人口结构逐渐老龄化。此处“population aging”表示“人口老龄化”。",
+          "detail": {
+            "ipa": "/ˌpɑːpjuˈleɪʃən/",
+            "pos": "n.",
+            "common": "人口；全体居民；特定群体",
+            "context": "人口；population aging 指人口结构逐渐老龄化。此处“population aging”表示“人口老龄化”。"
+          }
+        },
+        {
+          "id": "b9-w3",
+          "start": 30,
+          "end": 35,
+          "surface": "aging",
+          "lemma": "aging",
+          "context": "老龄化；在这里描述人口年龄结构的变化。此处“population aging”表示“人口老龄化”。",
+          "detail": {
+            "ipa": "/ˈeɪdʒɪŋ/",
+            "pos": "n.",
+            "common": "衰老；老化；人口老龄化",
+            "context": "老龄化；在这里描述人口年龄结构的变化。此处“population aging”表示“人口老龄化”。"
+          }
+        },
+        {
+          "id": "b9-w4",
+          "start": 40,
+          "end": 49,
+          "surface": "generated",
+          "lemma": "generate",
+          "context": "产生、催生；说明社会变化带来新的需求。",
+          "detail": {
+            "ipa": "/ˈdʒenəreɪtɪd/",
+            "pos": "v.",
+            "common": "产生；引起；创造",
+            "form": "generate 的过去式／过去分词",
+            "context": "产生、催生；说明社会变化带来新的需求。"
+          }
+        },
+        {
+          "id": "b9-w5",
+          "start": 52,
+          "end": 59,
+          "surface": "growing",
+          "lemma": "grow",
+          "context": "不断增长的；用于 need 时指需求越来越大。",
+          "detail": {
+            "ipa": "/ɡroʊɪŋ/",
+            "pos": "v.",
+            "common": "增长；成长；种植",
+            "form": "grow 的 -ing 形式，这里表示“不断增长的”",
+            "context": "不断增长的；用于 need 时指需求越来越大。"
+          }
+        },
+        {
+          "id": "b9-w6",
+          "start": 60,
+          "end": 64,
+          "surface": "need",
+          "lemma": "need",
+          "context": "需求；a growing need for X 指对 X 日益增长的需求。",
+          "detail": {
+            "ipa": "/niːd/",
+            "pos": "n.",
+            "common": "需要；需求",
+            "context": "需求；a growing need for X 指对 X 日益增长的需求。"
+          }
+        },
+        {
+          "id": "b9-w7",
+          "start": 69,
+          "end": 81,
+          "surface": "elderly-care",
+          "lemma": "elderly-care",
+          "context": "养老的。此处“elderly-care services and assistive technologies”表示“养老服务和辅助技术”。",
+          "detail": {
+            "ipa": "/ˌeldərliˈker/",
+            "pos": "adj.",
+            "common": "养老的；老年照护的（复合修饰语）",
+            "context": "养老的。此处“elderly-care services and assistive technologies”表示“养老服务和辅助技术”。"
+          }
+        },
+        {
+          "id": "b9-w8",
+          "start": 82,
+          "end": 90,
+          "surface": "services",
+          "lemma": "service",
+          "context": "服务。此处“elderly-care services and assistive technologies”表示“养老服务和辅助技术”。",
+          "detail": {
+            "ipa": "/ˈsɜːrvɪsɪz/",
+            "pos": "n.",
+            "common": "服务；服务业；公共事业",
+            "form": "service 的复数形式",
+            "context": "服务。此处“elderly-care services and assistive technologies”表示“养老服务和辅助技术”。"
+          }
+        },
+        {
+          "id": "b9-w9",
+          "start": 95,
+          "end": 104,
+          "surface": "assistive",
+          "lemma": "assistive",
+          "context": "辅助性的。此处“elderly-care services and assistive technologies”表示“养老服务和辅助技术”。",
+          "detail": {
+            "ipa": "/əˈsɪstɪv/",
+            "pos": "adj.",
+            "common": "辅助性的；起辅助作用的",
+            "context": "辅助性的。此处“elderly-care services and assistive technologies”表示“养老服务和辅助技术”。"
+          }
+        },
+        {
+          "id": "b9-w10",
+          "start": 105,
+          "end": 117,
+          "surface": "technologies",
+          "lemma": "technology",
+          "context": "技术。此处“elderly-care services and assistive technologies”表示“养老服务和辅助技术”。",
+          "detail": {
+            "ipa": "/tekˈnɑːlədʒiz/",
+            "pos": "n.",
+            "common": "技术；科技；工艺",
+            "form": "technology 的复数形式",
+            "context": "技术。此处“elderly-care services and assistive technologies”表示“养老服务和辅助技术”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "At a deeper level, 【social change】 has/have generated a growing need for X.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求",
+      "items": [
+        {
+          "id": "b10-w0",
+          "start": 5,
+          "end": 11,
+          "surface": "deeper",
+          "lemma": "deep",
+          "context": "更深层次的；引出益处背后的社会背景原因。",
+          "detail": {
+            "ipa": "/ˈdiːpər/",
+            "pos": "adj.",
+            "common": "更深的；更深层的；更深刻的",
+            "form": "deep 的比较级，表示“更深层的”",
+            "context": "更深层次的；引出益处背后的社会背景原因。"
+          }
+        },
+        {
+          "id": "b10-w1",
+          "start": 12,
+          "end": 17,
+          "surface": "level",
+          "lemma": "level",
+          "context": "层次、层面；at a deeper level 表示从更深层次分析。",
+          "detail": {
+            "ipa": "/ˈlevəl/",
+            "pos": "n.",
+            "common": "水平；层次；程度",
+            "context": "层次、层面；at a deeper level 表示从更深层次分析。"
+          }
+        },
+        {
+          "id": "b10-w2",
+          "start": 44,
+          "end": 53,
+          "surface": "generated",
+          "lemma": "generate",
+          "context": "产生、催生；说明社会变化带来新的需求。",
+          "detail": {
+            "ipa": "/ˈdʒenəreɪtɪd/",
+            "pos": "v.",
+            "common": "产生；引起；创造",
+            "form": "generate 的过去式／过去分词",
+            "context": "产生、催生；说明社会变化带来新的需求。"
+          }
+        },
+        {
+          "id": "b10-w3",
+          "start": 56,
+          "end": 63,
+          "surface": "growing",
+          "lemma": "grow",
+          "context": "不断增长的；用于 need 时指需求越来越大。",
+          "detail": {
+            "ipa": "/ɡroʊɪŋ/",
+            "pos": "v.",
+            "common": "增长；成长；种植",
+            "form": "grow 的 -ing 形式，这里表示“不断增长的”",
+            "context": "不断增长的；用于 need 时指需求越来越大。"
+          }
+        },
+        {
+          "id": "b10-w4",
+          "start": 64,
+          "end": 68,
+          "surface": "need",
+          "lemma": "need",
+          "context": "需求；a growing need for X 指对 X 日益增长的需求。",
+          "detail": {
+            "ipa": "/niːd/",
+            "pos": "n.",
+            "common": "需要；需求",
+            "context": "需求；a growing need for X 指对 X 日益增长的需求。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "rising health awareness",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求",
+      "items": [
+        {
+          "id": "b11-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "rising",
+          "lemma": "rise",
+          "context": "不断增强的；这里修饰 awareness，指健康或文化意识逐渐增强。此处“rising health awareness”表示“不断增强的健康意识”。",
+          "detail": {
+            "ipa": "/ˈraɪzɪŋ/",
+            "pos": "adj.",
+            "common": "上升的；增长的",
+            "form": "rise 的现在分词在此修饰 awareness",
+            "context": "不断增强的；这里修饰 awareness，指健康或文化意识逐渐增强。此处“rising health awareness”表示“不断增强的健康意识”。"
+          }
+        },
+        {
+          "id": "b11-w1",
+          "start": 7,
+          "end": 13,
+          "surface": "health",
+          "lemma": "health",
+          "context": "健康。此处“rising health awareness”表示“不断增强的健康意识”。",
+          "detail": {
+            "ipa": "/helθ/",
+            "pos": "n.",
+            "common": "健康；健康状况；健全状态",
+            "context": "健康。此处“rising health awareness”表示“不断增强的健康意识”。"
+          }
+        },
+        {
+          "id": "b11-w2",
+          "start": 14,
+          "end": 23,
+          "surface": "awareness",
+          "lemma": "awareness",
+          "context": "意识；指人们对健康或文化的重视和认识。此处“rising health awareness”表示“不断增强的健康意识”。",
+          "detail": {
+            "ipa": "/əˈwernəs/",
+            "pos": "n.",
+            "common": "意识；认识；知晓程度",
+            "context": "意识；指人们对健康或文化的重视和认识。此处“rising health awareness”表示“不断增强的健康意识”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "fitness facilities / parks",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求",
+      "items": [
+        {
+          "id": "b12-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "fitness",
+          "lemma": "fitness",
+          "context": "身体健康。此处“fitness facilities / parks”表示“健身设施／公园”。",
+          "detail": {
+            "ipa": "/ˈfɪtnəs/",
+            "pos": "n.",
+            "common": "身体健康；体能；适合程度",
+            "context": "身体健康。此处“fitness facilities / parks”表示“健身设施／公园”。"
+          }
+        },
+        {
+          "id": "b12-w1",
+          "start": 8,
+          "end": 18,
+          "surface": "facilities",
+          "lemma": "facility",
+          "context": "设施。此处“fitness facilities / parks”表示“健身设施／公园”。",
+          "detail": {
+            "ipa": "/fəˈsɪlətiz/",
+            "pos": "n.",
+            "common": "设施；设备；场所",
+            "form": "facility 的复数形式",
+            "context": "设施。此处“fitness facilities / parks”表示“健身设施／公园”。"
+          }
+        },
+        {
+          "id": "b12-w2",
+          "start": 21,
+          "end": 26,
+          "surface": "parks",
+          "lemma": "park",
+          "context": "公园。此处“fitness facilities / parks”表示“健身设施／公园”。",
+          "detail": {
+            "ipa": "/pɑːrks/",
+            "pos": "n.",
+            "common": "公园；园区",
+            "form": "park 的复数形式",
+            "context": "公园。此处“fitness facilities / parks”表示“健身设施／公园”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "At a deeper level, rising health awareness has generated a growing need for fitness facilities.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求",
+      "items": [
+        {
+          "id": "b13-w0",
+          "start": 5,
+          "end": 11,
+          "surface": "deeper",
+          "lemma": "deep",
+          "context": "更深层次的；引出益处背后的社会背景原因。",
+          "detail": {
+            "ipa": "/ˈdiːpər/",
+            "pos": "adj.",
+            "common": "更深的；更深层的；更深刻的",
+            "form": "deep 的比较级，表示“更深层的”",
+            "context": "更深层次的；引出益处背后的社会背景原因。"
+          }
+        },
+        {
+          "id": "b13-w1",
+          "start": 12,
+          "end": 17,
+          "surface": "level",
+          "lemma": "level",
+          "context": "层次、层面；at a deeper level 表示从更深层次分析。",
+          "detail": {
+            "ipa": "/ˈlevəl/",
+            "pos": "n.",
+            "common": "水平；层次；程度",
+            "context": "层次、层面；at a deeper level 表示从更深层次分析。"
+          }
+        },
+        {
+          "id": "b13-w2",
+          "start": 19,
+          "end": 25,
+          "surface": "rising",
+          "lemma": "rise",
+          "context": "不断增强的；这里修饰 awareness，指健康或文化意识逐渐增强。此处“rising health awareness”表示“不断增强的健康意识”。",
+          "detail": {
+            "ipa": "/ˈraɪzɪŋ/",
+            "pos": "adj.",
+            "common": "上升的；增长的",
+            "form": "rise 的现在分词在此修饰 awareness",
+            "context": "不断增强的；这里修饰 awareness，指健康或文化意识逐渐增强。此处“rising health awareness”表示“不断增强的健康意识”。"
+          }
+        },
+        {
+          "id": "b13-w3",
+          "start": 26,
+          "end": 32,
+          "surface": "health",
+          "lemma": "health",
+          "context": "健康。此处“rising health awareness”表示“不断增强的健康意识”。",
+          "detail": {
+            "ipa": "/helθ/",
+            "pos": "n.",
+            "common": "健康；健康状况；健全状态",
+            "context": "健康。此处“rising health awareness”表示“不断增强的健康意识”。"
+          }
+        },
+        {
+          "id": "b13-w4",
+          "start": 33,
+          "end": 42,
+          "surface": "awareness",
+          "lemma": "awareness",
+          "context": "意识；指人们对健康或文化的重视和认识。此处“rising health awareness”表示“不断增强的健康意识”。",
+          "detail": {
+            "ipa": "/əˈwernəs/",
+            "pos": "n.",
+            "common": "意识；认识；知晓程度",
+            "context": "意识；指人们对健康或文化的重视和认识。此处“rising health awareness”表示“不断增强的健康意识”。"
+          }
+        },
+        {
+          "id": "b13-w5",
+          "start": 47,
+          "end": 56,
+          "surface": "generated",
+          "lemma": "generate",
+          "context": "产生、催生；说明社会变化带来新的需求。",
+          "detail": {
+            "ipa": "/ˈdʒenəreɪtɪd/",
+            "pos": "v.",
+            "common": "产生；引起；创造",
+            "form": "generate 的过去式／过去分词",
+            "context": "产生、催生；说明社会变化带来新的需求。"
+          }
+        },
+        {
+          "id": "b13-w6",
+          "start": 59,
+          "end": 66,
+          "surface": "growing",
+          "lemma": "grow",
+          "context": "不断增长的；用于 need 时指需求越来越大。",
+          "detail": {
+            "ipa": "/ɡroʊɪŋ/",
+            "pos": "v.",
+            "common": "增长；成长；种植",
+            "form": "grow 的 -ing 形式，这里表示“不断增长的”",
+            "context": "不断增长的；用于 need 时指需求越来越大。"
+          }
+        },
+        {
+          "id": "b13-w7",
+          "start": 67,
+          "end": 71,
+          "surface": "need",
+          "lemma": "need",
+          "context": "需求；a growing need for X 指对 X 日益增长的需求。",
+          "detail": {
+            "ipa": "/niːd/",
+            "pos": "n.",
+            "common": "需要；需求",
+            "context": "需求；a growing need for X 指对 X 日益增长的需求。"
+          }
+        },
+        {
+          "id": "b13-w8",
+          "start": 76,
+          "end": 83,
+          "surface": "fitness",
+          "lemma": "fitness",
+          "context": "身体健康。此处“fitness facilities”表示“健身设施”。",
+          "detail": {
+            "ipa": "/ˈfɪtnəs/",
+            "pos": "n.",
+            "common": "身体健康；体能；适合程度",
+            "context": "身体健康。此处“fitness facilities”表示“健身设施”。"
+          }
+        },
+        {
+          "id": "b13-w9",
+          "start": 84,
+          "end": 94,
+          "surface": "facilities",
+          "lemma": "facility",
+          "context": "设施。此处“fitness facilities”表示“健身设施”。",
+          "detail": {
+            "ipa": "/fəˈsɪlətiz/",
+            "pos": "n.",
+            "common": "设施；设备；场所",
+            "form": "facility 的复数形式",
+            "context": "设施。此处“fitness facilities”表示“健身设施”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "At a deeper level, 【social change】 has/have generated a growing need for X.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求",
+      "items": [
+        {
+          "id": "b14-w0",
+          "start": 5,
+          "end": 11,
+          "surface": "deeper",
+          "lemma": "deep",
+          "context": "更深层次的；引出益处背后的社会背景原因。",
+          "detail": {
+            "ipa": "/ˈdiːpər/",
+            "pos": "adj.",
+            "common": "更深的；更深层的；更深刻的",
+            "form": "deep 的比较级，表示“更深层的”",
+            "context": "更深层次的；引出益处背后的社会背景原因。"
+          }
+        },
+        {
+          "id": "b14-w1",
+          "start": 12,
+          "end": 17,
+          "surface": "level",
+          "lemma": "level",
+          "context": "层次、层面；at a deeper level 表示从更深层次分析。",
+          "detail": {
+            "ipa": "/ˈlevəl/",
+            "pos": "n.",
+            "common": "水平；层次；程度",
+            "context": "层次、层面；at a deeper level 表示从更深层次分析。"
+          }
+        },
+        {
+          "id": "b14-w2",
+          "start": 44,
+          "end": 53,
+          "surface": "generated",
+          "lemma": "generate",
+          "context": "产生、催生；说明社会变化带来新的需求。",
+          "detail": {
+            "ipa": "/ˈdʒenəreɪtɪd/",
+            "pos": "v.",
+            "common": "产生；引起；创造",
+            "form": "generate 的过去式／过去分词",
+            "context": "产生、催生；说明社会变化带来新的需求。"
+          }
+        },
+        {
+          "id": "b14-w3",
+          "start": 56,
+          "end": 63,
+          "surface": "growing",
+          "lemma": "grow",
+          "context": "不断增长的；用于 need 时指需求越来越大。",
+          "detail": {
+            "ipa": "/ɡroʊɪŋ/",
+            "pos": "v.",
+            "common": "增长；成长；种植",
+            "form": "grow 的 -ing 形式，这里表示“不断增长的”",
+            "context": "不断增长的；用于 need 时指需求越来越大。"
+          }
+        },
+        {
+          "id": "b14-w4",
+          "start": 64,
+          "end": 68,
+          "surface": "need",
+          "lemma": "need",
+          "context": "需求；a growing need for X 指对 X 日益增长的需求。",
+          "detail": {
+            "ipa": "/niːd/",
+            "pos": "n.",
+            "common": "需要；需求",
+            "context": "需求；a growing need for X 指对 X 日益增长的需求。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "employment pressure",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求",
+      "items": [
+        {
+          "id": "b15-w0",
+          "start": 0,
+          "end": 10,
+          "surface": "employment",
+          "lemma": "employment",
+          "context": "就业。此处“employment pressure”表示“就业压力”。",
+          "detail": {
+            "ipa": "/ɪmˈplɔɪmənt/",
+            "pos": "n.",
+            "common": "就业；工作；雇用",
+            "context": "就业。此处“employment pressure”表示“就业压力”。"
+          }
+        },
+        {
+          "id": "b15-w1",
+          "start": 11,
+          "end": 19,
+          "surface": "pressure",
+          "lemma": "pressure",
+          "context": "压力；这里包括环境压力、就业压力等现实背景。此处“employment pressure”表示“就业压力”。",
+          "detail": {
+            "ipa": "/ˈpreʃər/",
+            "pos": "n.",
+            "common": "压力；压强；紧迫感",
+            "context": "压力；这里包括环境压力、就业压力等现实背景。此处“employment pressure”表示“就业压力”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": "practical education and skills training",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求",
+      "items": [
+        {
+          "id": "b16-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "practical",
+          "lemma": "practical",
+          "context": "实践的、实用的；这里形容教育或技能，强调能够在实际工作生活中运用。此处“practical education and skills training”表示“实践教育和技能培训”。",
+          "detail": {
+            "ipa": "/ˈpræktɪkəl/",
+            "pos": "adj.",
+            "common": "实际的；实践的；实用的",
+            "context": "实践的、实用的；这里形容教育或技能，强调能够在实际工作生活中运用。此处“practical education and skills training”表示“实践教育和技能培训”。"
+          }
+        },
+        {
+          "id": "b16-w1",
+          "start": 10,
+          "end": 19,
+          "surface": "education",
+          "lemma": "education",
+          "context": "教育。此处“practical education and skills training”表示“实践教育和技能培训”。",
+          "detail": {
+            "ipa": "/ˌedʒuˈkeɪʃən/",
+            "pos": "n.",
+            "common": "教育；培养；教育程度",
+            "context": "教育。此处“practical education and skills training”表示“实践教育和技能培训”。"
+          }
+        },
+        {
+          "id": "b16-w2",
+          "start": 24,
+          "end": 30,
+          "surface": "skills",
+          "lemma": "skill",
+          "context": "技能。此处“practical education and skills training”表示“实践教育和技能培训”。",
+          "detail": {
+            "ipa": "/skɪlz/",
+            "pos": "n.",
+            "common": "技能；技巧；能力",
+            "form": "skill 的复数形式",
+            "context": "技能。此处“practical education and skills training”表示“实践教育和技能培训”。"
+          }
+        },
+        {
+          "id": "b16-w3",
+          "start": 31,
+          "end": 39,
+          "surface": "training",
+          "lemma": "training",
+          "context": "训练。此处“practical education and skills training”表示“实践教育和技能培训”。",
+          "detail": {
+            "ipa": "/ˈtreɪnɪŋ/",
+            "pos": "n.",
+            "common": "训练；培训；培养",
+            "context": "训练。此处“practical education and skills training”表示“实践教育和技能培训”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": "At a deeper level, employment pressure has generated a growing need for practical education and skills training.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实需求",
+      "items": [
+        {
+          "id": "b17-w0",
+          "start": 5,
+          "end": 11,
+          "surface": "deeper",
+          "lemma": "deep",
+          "context": "更深层次的；引出益处背后的社会背景原因。",
+          "detail": {
+            "ipa": "/ˈdiːpər/",
+            "pos": "adj.",
+            "common": "更深的；更深层的；更深刻的",
+            "form": "deep 的比较级，表示“更深层的”",
+            "context": "更深层次的；引出益处背后的社会背景原因。"
+          }
+        },
+        {
+          "id": "b17-w1",
+          "start": 12,
+          "end": 17,
+          "surface": "level",
+          "lemma": "level",
+          "context": "层次、层面；at a deeper level 表示从更深层次分析。",
+          "detail": {
+            "ipa": "/ˈlevəl/",
+            "pos": "n.",
+            "common": "水平；层次；程度",
+            "context": "层次、层面；at a deeper level 表示从更深层次分析。"
+          }
+        },
+        {
+          "id": "b17-w2",
+          "start": 19,
+          "end": 29,
+          "surface": "employment",
+          "lemma": "employment",
+          "context": "就业。此处“employment pressure”表示“就业压力”。",
+          "detail": {
+            "ipa": "/ɪmˈplɔɪmənt/",
+            "pos": "n.",
+            "common": "就业；工作；雇用",
+            "context": "就业。此处“employment pressure”表示“就业压力”。"
+          }
+        },
+        {
+          "id": "b17-w3",
+          "start": 30,
+          "end": 38,
+          "surface": "pressure",
+          "lemma": "pressure",
+          "context": "压力；这里包括环境压力、就业压力等现实背景。此处“employment pressure”表示“就业压力”。",
+          "detail": {
+            "ipa": "/ˈpreʃər/",
+            "pos": "n.",
+            "common": "压力；压强；紧迫感",
+            "context": "压力；这里包括环境压力、就业压力等现实背景。此处“employment pressure”表示“就业压力”。"
+          }
+        },
+        {
+          "id": "b17-w4",
+          "start": 43,
+          "end": 52,
+          "surface": "generated",
+          "lemma": "generate",
+          "context": "产生、催生；说明社会变化带来新的需求。",
+          "detail": {
+            "ipa": "/ˈdʒenəreɪtɪd/",
+            "pos": "v.",
+            "common": "产生；引起；创造",
+            "form": "generate 的过去式／过去分词",
+            "context": "产生、催生；说明社会变化带来新的需求。"
+          }
+        },
+        {
+          "id": "b17-w5",
+          "start": 55,
+          "end": 62,
+          "surface": "growing",
+          "lemma": "grow",
+          "context": "不断增长的；用于 need 时指需求越来越大。",
+          "detail": {
+            "ipa": "/ɡroʊɪŋ/",
+            "pos": "v.",
+            "common": "增长；成长；种植",
+            "form": "grow 的 -ing 形式，这里表示“不断增长的”",
+            "context": "不断增长的；用于 need 时指需求越来越大。"
+          }
+        },
+        {
+          "id": "b17-w6",
+          "start": 63,
+          "end": 67,
+          "surface": "need",
+          "lemma": "need",
+          "context": "需求；a growing need for X 指对 X 日益增长的需求。",
+          "detail": {
+            "ipa": "/niːd/",
+            "pos": "n.",
+            "common": "需要；需求",
+            "context": "需求；a growing need for X 指对 X 日益增长的需求。"
+          }
+        },
+        {
+          "id": "b17-w7",
+          "start": 72,
+          "end": 81,
+          "surface": "practical",
+          "lemma": "practical",
+          "context": "实践的、实用的；这里形容教育或技能，强调能够在实际工作生活中运用。此处“practical education and skills training”表示“实践教育和技能培训”。",
+          "detail": {
+            "ipa": "/ˈpræktɪkəl/",
+            "pos": "adj.",
+            "common": "实际的；实践的；实用的",
+            "context": "实践的、实用的；这里形容教育或技能，强调能够在实际工作生活中运用。此处“practical education and skills training”表示“实践教育和技能培训”。"
+          }
+        },
+        {
+          "id": "b17-w8",
+          "start": 82,
+          "end": 91,
+          "surface": "education",
+          "lemma": "education",
+          "context": "教育。此处“practical education and skills training”表示“实践教育和技能培训”。",
+          "detail": {
+            "ipa": "/ˌedʒuˈkeɪʃən/",
+            "pos": "n.",
+            "common": "教育；培养；教育程度",
+            "context": "教育。此处“practical education and skills training”表示“实践教育和技能培训”。"
+          }
+        },
+        {
+          "id": "b17-w9",
+          "start": 96,
+          "end": 102,
+          "surface": "skills",
+          "lemma": "skill",
+          "context": "技能。此处“practical education and skills training”表示“实践教育和技能培训”。",
+          "detail": {
+            "ipa": "/skɪlz/",
+            "pos": "n.",
+            "common": "技能；技巧；能力",
+            "form": "skill 的复数形式",
+            "context": "技能。此处“practical education and skills training”表示“实践教育和技能培训”。"
+          }
+        },
+        {
+          "id": "b17-w10",
+          "start": 103,
+          "end": 111,
+          "surface": "training",
+          "lemma": "training",
+          "context": "训练。此处“practical education and skills training”表示“实践教育和技能培训”。",
+          "detail": {
+            "ipa": "/ˈtreɪnɪŋ/",
+            "pos": "n.",
+            "common": "训练；培训；培养",
+            "context": "训练。此处“practical education and skills training”表示“实践教育和技能培训”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": "More broadly, this pattern reflects a shift from a model of development measured mainly by economic output to one evaluated increasingly in terms of X.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "发展模式",
+      "items": [
+        {
+          "id": "b18-w0",
+          "start": 5,
+          "end": 12,
+          "surface": "broadly",
+          "lemma": "broadly",
+          "context": "从更广泛的角度；把某一现象上升到发展模式层面来分析。",
+          "sourceId": "cause3-development-1",
+          "sourceWord": "broadly",
+          "ipa": "/ˈbrɔːdli/",
+          "pos": "adv.",
+          "meaning": "广泛地；总体上",
+          "memory": "b 八条 + road 路：八条 road 一起铺开，范围特别广 → 广泛地；总体上。"
+        },
+        {
+          "id": "b18-w1",
+          "start": 19,
+          "end": 26,
+          "surface": "pattern",
+          "lemma": "pattern",
+          "context": "数据格局；在通用模板中概括图表呈现的整体情况。",
+          "detail": {
+            "ipa": "/ˈpætərn/",
+            "pos": "n.",
+            "common": "模式；规律；图案；分布格局",
+            "context": "数据格局；在通用模板中概括图表呈现的整体情况。"
+          }
+        },
+        {
+          "id": "b18-w2",
+          "start": 27,
+          "end": 35,
+          "surface": "reflects",
+          "lemma": "reflect",
+          "context": "反映、体现；说明图表变化体现出发展评价标准的转变。",
+          "sourceId": "cause3-development-2",
+          "sourceWord": "reflect",
+          "ipa": "/rɪˈflekt/",
+          "pos": "v.",
+          "meaning": "反映；体现；反射",
+          "memory": "re 回 + flect 弯（词根）：光线弯回来是“反射”，信息映回来就是“反映” → 反映；体现；反射。"
+        },
+        {
+          "id": "b18-w3",
+          "start": 38,
+          "end": 43,
+          "surface": "shift",
+          "lemma": "shift",
+          "context": "转变；a shift from ... to ... 表示从一种模式转向另一种模式。",
+          "sourceId": "cause3-development-3",
+          "sourceWord": "shift",
+          "ipa": "/ʃɪft/",
+          "pos": "n./v.",
+          "meaning": "转变；转换；转移",
+          "memory": "Shift 切换键：键盘按一下 Shift，输入状态马上发生变化 → 转变；转换；转移。"
+        },
+        {
+          "id": "b18-w4",
+          "start": 51,
+          "end": 56,
+          "surface": "model",
+          "lemma": "model",
+          "context": "模式；这里指发展模式，而不是模特。",
+          "sourceId": "cause3-development-4",
+          "sourceWord": "model",
+          "ipa": "/ˈmɒdl/",
+          "pos": "n.",
+          "meaning": "模式；模型",
+          "memory": "model 模特；样板：模特就是一个展示“样板”，样板进一步就是一种 model → 模式；模型。"
+        },
+        {
+          "id": "b18-w5",
+          "start": 60,
+          "end": 71,
+          "surface": "development",
+          "lemma": "development",
+          "context": "发展；这里讨论社会或经济发展及其评价标准。",
+          "detail": {
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展；这里讨论社会或经济发展及其评价标准。"
+          }
+        },
+        {
+          "id": "b18-w6",
+          "start": 72,
+          "end": 80,
+          "surface": "measured",
+          "lemma": "measure",
+          "context": "衡量；这里指以经济产出来衡量发展。",
+          "detail": {
+            "ipa": "/ˈmeʒərd/",
+            "pos": "v.",
+            "common": "测量；衡量；评估",
+            "form": "measure 的过去式／过去分词",
+            "context": "衡量；这里指以经济产出来衡量发展。"
+          }
+        },
+        {
+          "id": "b18-w7",
+          "start": 81,
+          "end": 87,
+          "surface": "mainly",
+          "lemma": "mainly",
+          "context": "主要地；说明旧的发展评价更重视经济产出。",
+          "detail": {
+            "ipa": "/ˈmeɪnli/",
+            "pos": "adv.",
+            "common": "主要地；大部分地",
+            "context": "主要地；说明旧的发展评价更重视经济产出。"
+          }
+        },
+        {
+          "id": "b18-w8",
+          "start": 91,
+          "end": 99,
+          "surface": "economic",
+          "lemma": "economic",
+          "context": "经济的；economic output 表示经济产出。",
+          "detail": {
+            "ipa": "/ˌiːkəˈnɑːmɪk/",
+            "pos": "adj.",
+            "common": "经济的；经济上的；有利可图的",
+            "context": "经济的；economic output 表示经济产出。"
+          }
+        },
+        {
+          "id": "b18-w9",
+          "start": 100,
+          "end": 106,
+          "surface": "output",
+          "lemma": "output",
+          "context": "产出；这里指经济活动所产生的成果。",
+          "sourceId": "cause3-development-5",
+          "sourceWord": "output",
+          "ipa": "/ˈaʊtpʊt/",
+          "pos": "n.",
+          "meaning": "产出；输出",
+          "memory": "out 出去 + put 放：把东西 put out、放出去，出来的成果就是 output → 产出；输出。"
+        },
+        {
+          "id": "b18-w10",
+          "start": 114,
+          "end": 123,
+          "surface": "evaluated",
+          "lemma": "evaluate",
+          "context": "评价、评估；这里指评价发展成效。",
+          "sourceId": "cause3-development-6",
+          "sourceWord": "evaluate",
+          "ipa": "/ɪˈvæljueɪt/",
+          "pos": "v.",
+          "meaning": "评估；评价",
+          "memory": "e “出” + valu 价值 + ate：把一个东西的 value 价值“评出来” → 评估；评价。"
+        },
+        {
+          "id": "b18-w11",
+          "start": 124,
+          "end": 136,
+          "surface": "increasingly",
+          "lemma": "increasingly",
+          "context": "越来越；说明评价发展时越来越重视 X。",
+          "detail": {
+            "ipa": "/ɪnˈkriːsɪŋli/",
+            "pos": "adv.",
+            "common": "越来越……；日益",
+            "context": "越来越；说明评价发展时越来越重视 X。"
+          }
+        },
+        {
+          "id": "b18-w12",
+          "start": 137,
+          "end": 148,
+          "surface": "in terms of",
+          "lemma": "in terms of",
+          "context": "在……方面；这里引出评价发展成效所重视的标准 X。",
+          "detail": {
+            "ipa": "/ɪn ˈtɜːmz əv/",
+            "pos": "phr.",
+            "common": "就……而言；在……方面",
+            "context": "在……方面；这里引出评价发展成效所重视的标准 X。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "text": "trend",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "发展模式",
+      "items": [
+        {
+          "id": "b19-w0",
+          "start": 0,
+          "end": 5,
+          "surface": "trend",
+          "lemma": "trend",
+          "context": "趋势；本题指健康素养水平随时间上升的变化。此处“trend”表示“趋势（有时间变化）”。",
+          "detail": {
+            "ipa": "/trend/",
+            "pos": "n.",
+            "common": "趋势；倾向；动向",
+            "context": "趋势；本题指健康素养水平随时间上升的变化。此处“trend”表示“趋势（有时间变化）”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "text": "health and well-being",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "发展模式",
+      "items": [
+        {
+          "id": "b20-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "health",
+          "lemma": "health",
+          "context": "健康。此处“health and well-being”表示“健康和福祉”。",
+          "detail": {
+            "ipa": "/helθ/",
+            "pos": "n.",
+            "common": "健康；健康状况；健全状态",
+            "context": "健康。此处“health and well-being”表示“健康和福祉”。"
+          }
+        },
+        {
+          "id": "b20-w1",
+          "start": 11,
+          "end": 21,
+          "surface": "well-being",
+          "lemma": "well-being",
+          "context": "身心健康。此处“health and well-being”表示“健康和福祉”。",
+          "detail": {
+            "ipa": "/ˌwelˈbiːɪŋ/",
+            "pos": "n.",
+            "common": "身心健康；幸福；安康",
+            "context": "身心健康。此处“health and well-being”表示“健康和福祉”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "text": "More broadly, this trend reflects a shift from a model of development measured mainly by economic output to one evaluated increasingly in terms of health and well-being.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "发展模式",
+      "items": [
+        {
+          "id": "b21-w0",
+          "start": 5,
+          "end": 12,
+          "surface": "broadly",
+          "lemma": "broadly",
+          "context": "从更广泛的角度；把某一现象上升到发展模式层面来分析。",
+          "sourceId": "cause3-development-1",
+          "sourceWord": "broadly",
+          "ipa": "/ˈbrɔːdli/",
+          "pos": "adv.",
+          "meaning": "广泛地；总体上",
+          "memory": "b 八条 + road 路：八条 road 一起铺开，范围特别广 → 广泛地；总体上。"
+        },
+        {
+          "id": "b21-w1",
+          "start": 19,
+          "end": 24,
+          "surface": "trend",
+          "lemma": "trend",
+          "context": "趋势；本题指健康素养水平随时间上升的变化。此处“trend”表示“趋势（有时间变化）”。",
+          "detail": {
+            "ipa": "/trend/",
+            "pos": "n.",
+            "common": "趋势；倾向；动向",
+            "context": "趋势；本题指健康素养水平随时间上升的变化。此处“trend”表示“趋势（有时间变化）”。"
+          }
+        },
+        {
+          "id": "b21-w2",
+          "start": 25,
+          "end": 33,
+          "surface": "reflects",
+          "lemma": "reflect",
+          "context": "反映、体现；说明图表变化体现出发展评价标准的转变。",
+          "sourceId": "cause3-development-2",
+          "sourceWord": "reflect",
+          "ipa": "/rɪˈflekt/",
+          "pos": "v.",
+          "meaning": "反映；体现；反射",
+          "memory": "re 回 + flect 弯（词根）：光线弯回来是“反射”，信息映回来就是“反映” → 反映；体现；反射。"
+        },
+        {
+          "id": "b21-w3",
+          "start": 36,
+          "end": 41,
+          "surface": "shift",
+          "lemma": "shift",
+          "context": "转变；a shift from ... to ... 表示从一种模式转向另一种模式。",
+          "sourceId": "cause3-development-3",
+          "sourceWord": "shift",
+          "ipa": "/ʃɪft/",
+          "pos": "n./v.",
+          "meaning": "转变；转换；转移",
+          "memory": "Shift 切换键：键盘按一下 Shift，输入状态马上发生变化 → 转变；转换；转移。"
+        },
+        {
+          "id": "b21-w4",
+          "start": 49,
+          "end": 54,
+          "surface": "model",
+          "lemma": "model",
+          "context": "模式；这里指发展模式，而不是模特。",
+          "sourceId": "cause3-development-4",
+          "sourceWord": "model",
+          "ipa": "/ˈmɒdl/",
+          "pos": "n.",
+          "meaning": "模式；模型",
+          "memory": "model 模特；样板：模特就是一个展示“样板”，样板进一步就是一种 model → 模式；模型。"
+        },
+        {
+          "id": "b21-w5",
+          "start": 58,
+          "end": 69,
+          "surface": "development",
+          "lemma": "development",
+          "context": "发展；这里讨论社会或经济发展及其评价标准。",
+          "detail": {
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展；这里讨论社会或经济发展及其评价标准。"
+          }
+        },
+        {
+          "id": "b21-w6",
+          "start": 70,
+          "end": 78,
+          "surface": "measured",
+          "lemma": "measure",
+          "context": "衡量；这里指以经济产出来衡量发展。",
+          "detail": {
+            "ipa": "/ˈmeʒərd/",
+            "pos": "v.",
+            "common": "测量；衡量；评估",
+            "form": "measure 的过去式／过去分词",
+            "context": "衡量；这里指以经济产出来衡量发展。"
+          }
+        },
+        {
+          "id": "b21-w7",
+          "start": 79,
+          "end": 85,
+          "surface": "mainly",
+          "lemma": "mainly",
+          "context": "主要地；说明旧的发展评价更重视经济产出。",
+          "detail": {
+            "ipa": "/ˈmeɪnli/",
+            "pos": "adv.",
+            "common": "主要地；大部分地",
+            "context": "主要地；说明旧的发展评价更重视经济产出。"
+          }
+        },
+        {
+          "id": "b21-w8",
+          "start": 89,
+          "end": 97,
+          "surface": "economic",
+          "lemma": "economic",
+          "context": "经济的；economic output 表示经济产出。",
+          "detail": {
+            "ipa": "/ˌiːkəˈnɑːmɪk/",
+            "pos": "adj.",
+            "common": "经济的；经济上的；有利可图的",
+            "context": "经济的；economic output 表示经济产出。"
+          }
+        },
+        {
+          "id": "b21-w9",
+          "start": 98,
+          "end": 104,
+          "surface": "output",
+          "lemma": "output",
+          "context": "产出；这里指经济活动所产生的成果。",
+          "sourceId": "cause3-development-5",
+          "sourceWord": "output",
+          "ipa": "/ˈaʊtpʊt/",
+          "pos": "n.",
+          "meaning": "产出；输出",
+          "memory": "out 出去 + put 放：把东西 put out、放出去，出来的成果就是 output → 产出；输出。"
+        },
+        {
+          "id": "b21-w10",
+          "start": 112,
+          "end": 121,
+          "surface": "evaluated",
+          "lemma": "evaluate",
+          "context": "评价、评估；这里指评价发展成效。",
+          "sourceId": "cause3-development-6",
+          "sourceWord": "evaluate",
+          "ipa": "/ɪˈvæljueɪt/",
+          "pos": "v.",
+          "meaning": "评估；评价",
+          "memory": "e “出” + valu 价值 + ate：把一个东西的 value 价值“评出来” → 评估；评价。"
+        },
+        {
+          "id": "b21-w11",
+          "start": 122,
+          "end": 134,
+          "surface": "increasingly",
+          "lemma": "increasingly",
+          "context": "越来越；说明评价发展时越来越重视 X。",
+          "detail": {
+            "ipa": "/ɪnˈkriːsɪŋli/",
+            "pos": "adv.",
+            "common": "越来越……；日益",
+            "context": "越来越；说明评价发展时越来越重视 X。"
+          }
+        },
+        {
+          "id": "b21-w12",
+          "start": 135,
+          "end": 146,
+          "surface": "in terms of",
+          "lemma": "in terms of",
+          "context": "在……方面；这里引出评价发展成效所重视的标准 X。",
+          "detail": {
+            "ipa": "/ɪn ˈtɜːmz əv/",
+            "pos": "phr.",
+            "common": "就……而言；在……方面",
+            "context": "在……方面；这里引出评价发展成效所重视的标准 X。"
+          }
+        },
+        {
+          "id": "b21-w13",
+          "start": 147,
+          "end": 153,
+          "surface": "health",
+          "lemma": "health",
+          "context": "健康。此处“health and well-being”表示“健康和福祉”。",
+          "detail": {
+            "ipa": "/helθ/",
+            "pos": "n.",
+            "common": "健康；健康状况；健全状态",
+            "context": "健康。此处“health and well-being”表示“健康和福祉”。"
+          }
+        },
+        {
+          "id": "b21-w14",
+          "start": 158,
+          "end": 168,
+          "surface": "well-being",
+          "lemma": "well-being",
+          "context": "身心健康。此处“health and well-being”表示“健康和福祉”。",
+          "detail": {
+            "ipa": "/ˌwelˈbiːɪŋ/",
+            "pos": "n.",
+            "common": "身心健康；幸福；安康",
+            "context": "身心健康。此处“health and well-being”表示“健康和福祉”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "text": "Nevertheless, unresolved concerns about A, B and C may discourage people from embracing X and thereby limit its wider adoption.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "负面原因",
+      "items": [
+        {
+          "id": "b22-w0",
+          "start": 0,
+          "end": 12,
+          "surface": "Nevertheless",
+          "lemma": "nevertheless",
+          "context": "不过、然而；转折引出仍存在的担忧和限制。",
+          "sourceId": "cause3-negative-1",
+          "sourceWord": "nevertheless",
+          "ipa": "/ˌnevəðəˈles/",
+          "pos": "adv.",
+          "meaning": "然而；尽管如此",
+          "memory": "never 从不 + the + less 更少：前面即使有困难，也绝不能因此少做，后面继续说另一面 → 然而；尽管如此。"
+        },
+        {
+          "id": "b22-w1",
+          "start": 14,
+          "end": 24,
+          "surface": "unresolved",
+          "lemma": "unresolved",
+          "context": "尚未解决的；修饰 concerns，指仍然存在的担忧。",
+          "sourceId": "cause3-negative-5",
+          "sourceWord": "unresolved",
+          "ipa": "/ˌʌnrɪˈzɒlvd/",
+          "pos": "adj.",
+          "meaning": "未解决的；悬而未决的",
+          "memory": "resolve 解决 + un 不 + ed：还没有被 resolve、没有解决 → 未解决的；悬而未决的。"
+        },
+        {
+          "id": "b22-w2",
+          "start": 25,
+          "end": 33,
+          "surface": "concerns",
+          "lemma": "concern",
+          "context": "担忧；这里指安全、价格、便利性等顾虑。",
+          "detail": {
+            "ipa": "/kənˈsɜːrnz/",
+            "pos": "n.",
+            "common": "担忧；关切；关注的事",
+            "form": "concern 的复数形式",
+            "context": "担忧；这里指安全、价格、便利性等顾虑。"
+          }
+        },
+        {
+          "id": "b22-w3",
+          "start": 34,
+          "end": 39,
+          "surface": "about",
+          "lemma": "about",
+          "context": "关于。",
+          "detail": {
+            "ipa": "/əˈbaʊt/",
+            "pos": "prep.",
+            "common": "关于；涉及；围绕",
+            "context": "关于。"
+          }
+        },
+        {
+          "id": "b22-w4",
+          "start": 55,
+          "end": 65,
+          "surface": "discourage",
+          "lemma": "discourage",
+          "context": "使不愿意、阻碍；discourage people from doing 表示降低人们做某事的意愿。",
+          "sourceId": "cause3-negative-6",
+          "sourceWord": "discourage",
+          "ipa": "/dɪsˈkʌrɪdʒ/",
+          "pos": "v.",
+          "meaning": "阻止；使泄气",
+          "memory": "courage 勇气 + dis 去掉；相反：把一个人的 courage 打掉了，他就不想继续做了 → 阻止；使泄气。"
+        },
+        {
+          "id": "b22-w5",
+          "start": 66,
+          "end": 72,
+          "surface": "people",
+          "lemma": "people",
+          "context": "人们；指作出相关选择或获得收入增长益处的人。",
+          "detail": {
+            "ipa": "/ˈpiːpəl/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "context": "人们；指作出相关选择或获得收入增长益处的人。"
+          }
+        },
+        {
+          "id": "b22-w6",
+          "start": 78,
+          "end": 87,
+          "surface": "embracing",
+          "lemma": "embrace",
+          "context": "接受、愿意采用；这里不是身体上的拥抱。",
+          "sourceId": "cause3-negative-7",
+          "sourceWord": "embrace",
+          "ipa": "/ɪmˈbreɪs/",
+          "pos": "v.",
+          "meaning": "拥抱；接受；欣然接受",
+          "memory": "brace 支撑；箍住：两只手臂像 brace 一样把人环住是拥抱；进一步就是主动接受 → 拥抱；接受；欣然接受。"
+        },
+        {
+          "id": "b22-w7",
+          "start": 94,
+          "end": 101,
+          "surface": "thereby",
+          "lemma": "thereby",
+          "context": "从而；引出前述顾虑造成的结果。",
+          "sourceId": "cause3-negative-8",
+          "sourceWord": "thereby",
+          "ipa": "/ˌðeəˈbaɪ/",
+          "pos": "adv.",
+          "meaning": "从而；因此",
+          "memory": "there 那里 + by 通过；凭借：通过前面那件事，由此产生后面的结果 → 从而；因此。"
+        },
+        {
+          "id": "b22-w8",
+          "start": 102,
+          "end": 107,
+          "surface": "limit",
+          "lemma": "limit",
+          "context": "限制；指阻碍产品或技术进一步普及。",
+          "detail": {
+            "ipa": "/ˈlɪmɪt/",
+            "pos": "v.",
+            "common": "限制；限定",
+            "context": "限制；指阻碍产品或技术进一步普及。"
+          }
+        },
+        {
+          "id": "b22-w9",
+          "start": 112,
+          "end": 117,
+          "surface": "wider",
+          "lemma": "wide",
+          "context": "更广泛的；wider adoption 指更广泛地被采用和普及。",
+          "detail": {
+            "ipa": "/ˈwaɪdər/",
+            "pos": "adj.",
+            "common": "更宽的；更广泛的；范围更大的",
+            "form": "wide 的比较级，表示“范围更广的”",
+            "context": "更广泛的；wider adoption 指更广泛地被采用和普及。"
+          }
+        },
+        {
+          "id": "b22-w10",
+          "start": 118,
+          "end": 126,
+          "surface": "adoption",
+          "lemma": "adoption",
+          "context": "采用、接受；这里指产品或技术被更多人使用，不是收养。",
+          "sourceId": "cause3-negative-3",
+          "sourceWord": "adoption",
+          "ipa": "/əˈdɒpʃn/",
+          "pos": "n.",
+          "meaning": "采用；采纳",
+          "memory": "adopt 采用；采纳 + ion 名词后缀：把一种技术 adopt 了，就是完成了 adoption → 采用；采纳。"
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "text": "safety",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "负面原因",
+      "items": [
+        {
+          "id": "b23-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "safety",
+          "lemma": "safety",
+          "context": "安全。此处“safety”表示“安全”。",
+          "detail": {
+            "ipa": "/ˈseɪfti/",
+            "pos": "n.",
+            "common": "安全；安全性；平安",
+            "context": "安全。此处“safety”表示“安全”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "text": "price",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "负面原因",
+      "items": [
+        {
+          "id": "b24-w0",
+          "start": 0,
+          "end": 5,
+          "surface": "price",
+          "lemma": "price",
+          "context": "价格。此处“price”表示“价格”。",
+          "detail": {
+            "ipa": "/praɪs/",
+            "pos": "n.",
+            "common": "价格；价钱；代价",
+            "context": "价格。此处“price”表示“价格”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "text": "convenience",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "负面原因",
+      "items": [
+        {
+          "id": "b25-w0",
+          "start": 0,
+          "end": 11,
+          "surface": "convenience",
+          "lemma": "convenience",
+          "context": "便利性；指是否方便参加、使用或获得。此处“convenience”表示“便利性”。",
+          "detail": {
+            "ipa": "/kənˈviːniəns/",
+            "pos": "n.",
+            "common": "便利；方便；便利设施",
+            "context": "便利性；指是否方便参加、使用或获得。此处“convenience”表示“便利性”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "text": "elderly-care robots",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "负面原因",
+      "items": [
+        {
+          "id": "b26-w0",
+          "start": 0,
+          "end": 12,
+          "surface": "elderly-care",
+          "lemma": "elderly-care",
+          "context": "养老的。此处“elderly-care robots”表示“养老机器人”。",
+          "detail": {
+            "ipa": "/ˌeldərliˈker/",
+            "pos": "adj.",
+            "common": "养老的；老年照护的（复合修饰语）",
+            "context": "养老的。此处“elderly-care robots”表示“养老机器人”。"
+          }
+        },
+        {
+          "id": "b26-w1",
+          "start": 13,
+          "end": 19,
+          "surface": "robots",
+          "lemma": "robot",
+          "context": "机器人。此处“elderly-care robots”表示“养老机器人”。",
+          "detail": {
+            "ipa": "/ˈroʊbɑːts/",
+            "pos": "n.",
+            "common": "机器人；自动装置",
+            "form": "robot 的复数形式",
+            "context": "机器人。此处“elderly-care robots”表示“养老机器人”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "text": "Nevertheless, unresolved concerns about safety, price and convenience may discourage people from embracing elderly-care robots and thereby limit their wider adoption.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "负面原因",
+      "items": [
+        {
+          "id": "b27-w0",
+          "start": 0,
+          "end": 12,
+          "surface": "Nevertheless",
+          "lemma": "nevertheless",
+          "context": "不过、然而；转折引出仍存在的担忧和限制。",
+          "sourceId": "cause3-negative-1",
+          "sourceWord": "nevertheless",
+          "ipa": "/ˌnevəðəˈles/",
+          "pos": "adv.",
+          "meaning": "然而；尽管如此",
+          "memory": "never 从不 + the + less 更少：前面即使有困难，也绝不能因此少做，后面继续说另一面 → 然而；尽管如此。"
+        },
+        {
+          "id": "b27-w1",
+          "start": 14,
+          "end": 24,
+          "surface": "unresolved",
+          "lemma": "unresolved",
+          "context": "尚未解决的；修饰 concerns，指仍然存在的担忧。",
+          "sourceId": "cause3-negative-5",
+          "sourceWord": "unresolved",
+          "ipa": "/ˌʌnrɪˈzɒlvd/",
+          "pos": "adj.",
+          "meaning": "未解决的；悬而未决的",
+          "memory": "resolve 解决 + un 不 + ed：还没有被 resolve、没有解决 → 未解决的；悬而未决的。"
+        },
+        {
+          "id": "b27-w2",
+          "start": 25,
+          "end": 33,
+          "surface": "concerns",
+          "lemma": "concern",
+          "context": "担忧；这里指安全、价格、便利性等顾虑。",
+          "detail": {
+            "ipa": "/kənˈsɜːrnz/",
+            "pos": "n.",
+            "common": "担忧；关切；关注的事",
+            "form": "concern 的复数形式",
+            "context": "担忧；这里指安全、价格、便利性等顾虑。"
+          }
+        },
+        {
+          "id": "b27-w3",
+          "start": 34,
+          "end": 39,
+          "surface": "about",
+          "lemma": "about",
+          "context": "关于。",
+          "detail": {
+            "ipa": "/əˈbaʊt/",
+            "pos": "prep.",
+            "common": "关于；涉及；围绕",
+            "context": "关于。"
+          }
+        },
+        {
+          "id": "b27-w4",
+          "start": 40,
+          "end": 46,
+          "surface": "safety",
+          "lemma": "safety",
+          "context": "安全。此处“safety”表示“安全”。",
+          "detail": {
+            "ipa": "/ˈseɪfti/",
+            "pos": "n.",
+            "common": "安全；安全性；平安",
+            "context": "安全。此处“safety”表示“安全”。"
+          }
+        },
+        {
+          "id": "b27-w5",
+          "start": 48,
+          "end": 53,
+          "surface": "price",
+          "lemma": "price",
+          "context": "价格。此处“price”表示“价格”。",
+          "detail": {
+            "ipa": "/praɪs/",
+            "pos": "n.",
+            "common": "价格；价钱；代价",
+            "context": "价格。此处“price”表示“价格”。"
+          }
+        },
+        {
+          "id": "b27-w6",
+          "start": 58,
+          "end": 69,
+          "surface": "convenience",
+          "lemma": "convenience",
+          "context": "便利性；指是否方便参加、使用或获得。此处“convenience”表示“便利性”。",
+          "detail": {
+            "ipa": "/kənˈviːniəns/",
+            "pos": "n.",
+            "common": "便利；方便；便利设施",
+            "context": "便利性；指是否方便参加、使用或获得。此处“convenience”表示“便利性”。"
+          }
+        },
+        {
+          "id": "b27-w7",
+          "start": 74,
+          "end": 84,
+          "surface": "discourage",
+          "lemma": "discourage",
+          "context": "使不愿意、阻碍；discourage people from doing 表示降低人们做某事的意愿。",
+          "sourceId": "cause3-negative-6",
+          "sourceWord": "discourage",
+          "ipa": "/dɪsˈkʌrɪdʒ/",
+          "pos": "v.",
+          "meaning": "阻止；使泄气",
+          "memory": "courage 勇气 + dis 去掉；相反：把一个人的 courage 打掉了，他就不想继续做了 → 阻止；使泄气。"
+        },
+        {
+          "id": "b27-w8",
+          "start": 85,
+          "end": 91,
+          "surface": "people",
+          "lemma": "people",
+          "context": "人们；指作出相关选择或获得收入增长益处的人。",
+          "detail": {
+            "ipa": "/ˈpiːpəl/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "context": "人们；指作出相关选择或获得收入增长益处的人。"
+          }
+        },
+        {
+          "id": "b27-w9",
+          "start": 97,
+          "end": 106,
+          "surface": "embracing",
+          "lemma": "embrace",
+          "context": "接受、愿意采用；这里不是身体上的拥抱。",
+          "sourceId": "cause3-negative-7",
+          "sourceWord": "embrace",
+          "ipa": "/ɪmˈbreɪs/",
+          "pos": "v.",
+          "meaning": "拥抱；接受；欣然接受",
+          "memory": "brace 支撑；箍住：两只手臂像 brace 一样把人环住是拥抱；进一步就是主动接受 → 拥抱；接受；欣然接受。"
+        },
+        {
+          "id": "b27-w10",
+          "start": 107,
+          "end": 119,
+          "surface": "elderly-care",
+          "lemma": "elderly-care",
+          "context": "养老的。此处“elderly-care robots”表示“养老机器人”。",
+          "detail": {
+            "ipa": "/ˌeldərliˈker/",
+            "pos": "adj.",
+            "common": "养老的；老年照护的（复合修饰语）",
+            "context": "养老的。此处“elderly-care robots”表示“养老机器人”。"
+          }
+        },
+        {
+          "id": "b27-w11",
+          "start": 120,
+          "end": 126,
+          "surface": "robots",
+          "lemma": "robot",
+          "context": "机器人。此处“elderly-care robots”表示“养老机器人”。",
+          "detail": {
+            "ipa": "/ˈroʊbɑːts/",
+            "pos": "n.",
+            "common": "机器人；自动装置",
+            "form": "robot 的复数形式",
+            "context": "机器人。此处“elderly-care robots”表示“养老机器人”。"
+          }
+        },
+        {
+          "id": "b27-w12",
+          "start": 131,
+          "end": 138,
+          "surface": "thereby",
+          "lemma": "thereby",
+          "context": "从而；引出前述顾虑造成的结果。",
+          "sourceId": "cause3-negative-8",
+          "sourceWord": "thereby",
+          "ipa": "/ˌðeəˈbaɪ/",
+          "pos": "adv.",
+          "meaning": "从而；因此",
+          "memory": "there 那里 + by 通过；凭借：通过前面那件事，由此产生后面的结果 → 从而；因此。"
+        },
+        {
+          "id": "b27-w13",
+          "start": 139,
+          "end": 144,
+          "surface": "limit",
+          "lemma": "limit",
+          "context": "限制；指阻碍产品或技术进一步普及。",
+          "detail": {
+            "ipa": "/ˈlɪmɪt/",
+            "pos": "v.",
+            "common": "限制；限定",
+            "context": "限制；指阻碍产品或技术进一步普及。"
+          }
+        },
+        {
+          "id": "b27-w14",
+          "start": 151,
+          "end": 156,
+          "surface": "wider",
+          "lemma": "wide",
+          "context": "更广泛的；wider adoption 指更广泛地被采用和普及。",
+          "detail": {
+            "ipa": "/ˈwaɪdər/",
+            "pos": "adj.",
+            "common": "更宽的；更广泛的；范围更大的",
+            "form": "wide 的比较级，表示“范围更广的”",
+            "context": "更广泛的；wider adoption 指更广泛地被采用和普及。"
+          }
+        },
+        {
+          "id": "b27-w15",
+          "start": 157,
+          "end": 165,
+          "surface": "adoption",
+          "lemma": "adoption",
+          "context": "采用、接受；这里指产品或技术被更多人使用，不是收养。",
+          "sourceId": "cause3-negative-3",
+          "sourceWord": "adoption",
+          "ipa": "/əˈdɒpʃn/",
+          "pos": "n.",
+          "meaning": "采用；采纳",
+          "memory": "adopt 采用；采纳 + ion 名词后缀：把一种技术 adopt 了，就是完成了 adoption → 采用；采纳。"
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "text": "At the individual level, personal characteristics and life stage often shape people's needs, priorities and choices.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "群体特征",
+      "items": [
+        {
+          "id": "b28-w0",
+          "start": 7,
+          "end": 17,
+          "surface": "individual",
+          "lemma": "individual",
+          "context": "个人的；at the individual level 表示从个人层面分析。",
+          "detail": {
+            "ipa": "/ˌɪndɪˈvɪdʒuəl/",
+            "pos": "adj.",
+            "common": "个人的；个体的；个别的",
+            "context": "个人的；at the individual level 表示从个人层面分析。"
+          }
+        },
+        {
+          "id": "b28-w1",
+          "start": 18,
+          "end": 23,
+          "surface": "level",
+          "lemma": "level",
+          "context": "层次、层面；at a deeper level 表示从更深层次分析。",
+          "detail": {
+            "ipa": "/ˈlevəl/",
+            "pos": "n.",
+            "common": "水平；层次；程度",
+            "context": "层次、层面；at a deeper level 表示从更深层次分析。"
+          }
+        },
+        {
+          "id": "b28-w2",
+          "start": 25,
+          "end": 33,
+          "surface": "personal",
+          "lemma": "personal",
+          "context": "个人的；指与个人有关的特征。",
+          "detail": {
+            "ipa": "/ˈpɜːrsənəl/",
+            "pos": "adj.",
+            "common": "个人的；私人的；亲自的",
+            "context": "个人的；指与个人有关的特征。"
+          }
+        },
+        {
+          "id": "b28-w3",
+          "start": 34,
+          "end": 49,
+          "surface": "characteristics",
+          "lemma": "characteristics",
+          "context": "特征；这里指年龄、性格等影响个人需求和选择的特点。",
+          "sourceId": "cause3-groups-1",
+          "sourceWord": "characteristics",
+          "ipa": "/ˌkærəktəˈrɪstɪks/",
+          "pos": "n.",
+          "meaning": "特征；特点",
+          "memory": "character 人物；性格 + i + stick 棍子：不同 character 拿着不同 stick，一眼就能看出各自特点 → 特征；特点。"
+        },
+        {
+          "id": "b28-w4",
+          "start": 54,
+          "end": 58,
+          "surface": "life",
+          "lemma": "life",
+          "context": "生活；也可在 life stage 中指人生阶段。",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生命；生活；人生",
+            "context": "生活；也可在 life stage 中指人生阶段。"
+          }
+        },
+        {
+          "id": "b28-w5",
+          "start": 59,
+          "end": 64,
+          "surface": "stage",
+          "lemma": "stage",
+          "context": "阶段；life stage 指一个人所处的人生阶段。",
+          "detail": {
+            "ipa": "/steɪdʒ/",
+            "pos": "n.",
+            "common": "阶段；时期；舞台",
+            "context": "阶段；life stage 指一个人所处的人生阶段。"
+          }
+        },
+        {
+          "id": "b28-w6",
+          "start": 65,
+          "end": 70,
+          "surface": "often",
+          "lemma": "often",
+          "context": "往往、经常；说明影响选择的一般规律，而非绝对情况。",
+          "detail": {
+            "ipa": "/ˈɔːfən/",
+            "pos": "adv.",
+            "common": "经常；常常",
+            "context": "往往、经常；说明影响选择的一般规律，而非绝对情况。"
+          }
+        },
+        {
+          "id": "b28-w7",
+          "start": 71,
+          "end": 76,
+          "surface": "shape",
+          "lemma": "shape",
+          "context": "影响、塑造；指个人特征和人生阶段塑造需求与选择。",
+          "sourceId": "cause3-groups-2",
+          "sourceWord": "shape",
+          "ipa": "/ʃeɪp/",
+          "pos": "v.",
+          "meaning": "塑造；影响",
+          "memory": "shape 形状：把一团东西做成某种 shape，就是在塑造它；因素也可以塑造人的选择 → 塑造；影响。"
+        },
+        {
+          "id": "b28-w8",
+          "start": 77,
+          "end": 85,
+          "surface": "people's",
+          "lemma": "people",
+          "context": "人们；指作出相关选择或获得收入增长益处的人。",
+          "detail": {
+            "ipa": "/ˈpiːpəlz/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "form": "people 的所有格，表示“人们的”",
+            "context": "人们；指作出相关选择或获得收入增长益处的人。"
+          }
+        },
+        {
+          "id": "b28-w9",
+          "start": 86,
+          "end": 91,
+          "surface": "needs",
+          "lemma": "need",
+          "context": "需求；这里指不同群体在生活与个人发展方面的需要。",
+          "detail": {
+            "ipa": "/niːdz/",
+            "pos": "n.",
+            "common": "需要；需求；必要",
+            "form": "need 的复数形式",
+            "context": "需求；这里指不同群体在生活与个人发展方面的需要。"
+          }
+        },
+        {
+          "id": "b28-w10",
+          "start": 93,
+          "end": 103,
+          "surface": "priorities",
+          "lemma": "priority",
+          "context": "优先事项、最看重的事；这里指个人选择时优先考虑的因素。",
+          "sourceId": "cause3-groups-3",
+          "sourceWord": "priority",
+          "ipa": "/praɪˈɒrəti/",
+          "pos": "n.",
+          "meaning": "优先事项；优先级",
+          "memory": "prior 在先的；优先的 + ity 名词后缀：必须 prior、优先处理的，就是 priority → 优先事项；优先级。"
+        },
+        {
+          "id": "b28-w11",
+          "start": 108,
+          "end": 115,
+          "surface": "choices",
+          "lemma": "choice",
+          "context": "选择；指人们最终采取哪种活动、服务或行为。",
+          "detail": {
+            "ipa": "/tʃɔɪsɪz/",
+            "pos": "n.",
+            "common": "选择；选择权；可供选择的事物",
+            "form": "choice 的复数形式",
+            "context": "选择；指人们最终采取哪种活动、服务或行为。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "text": "older people",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "群体特征",
+      "items": [
+        {
+          "id": "b29-w0",
+          "start": 0,
+          "end": 5,
+          "surface": "older",
+          "lemma": "old",
+          "context": "年长的；older people 在本题中指老年人。此处“older people”表示“老年人”。",
+          "detail": {
+            "ipa": "/ˈoʊldər/",
+            "pos": "adj.",
+            "common": "年纪更大的；较年长的；年代更久的",
+            "form": "old 的比较级，指年龄更大或较年长",
+            "context": "年长的；older people 在本题中指老年人。此处“older people”表示“老年人”。"
+          }
+        },
+        {
+          "id": "b29-w1",
+          "start": 6,
+          "end": 12,
+          "surface": "people",
+          "lemma": "people",
+          "context": "人们；指作出相关选择或获得收入增长益处的人。此处“older people”表示“老年人”。",
+          "detail": {
+            "ipa": "/ˈpiːpəl/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "context": "人们；指作出相关选择或获得收入增长益处的人。此处“older people”表示“老年人”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "text": "At the individual level, personal characteristics and life stage often shape older people's needs, priorities and choices.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "群体特征",
+      "items": [
+        {
+          "id": "b30-w0",
+          "start": 7,
+          "end": 17,
+          "surface": "individual",
+          "lemma": "individual",
+          "context": "个人的；at the individual level 表示从个人层面分析。",
+          "detail": {
+            "ipa": "/ˌɪndɪˈvɪdʒuəl/",
+            "pos": "adj.",
+            "common": "个人的；个体的；个别的",
+            "context": "个人的；at the individual level 表示从个人层面分析。"
+          }
+        },
+        {
+          "id": "b30-w1",
+          "start": 18,
+          "end": 23,
+          "surface": "level",
+          "lemma": "level",
+          "context": "层次、层面；at a deeper level 表示从更深层次分析。",
+          "detail": {
+            "ipa": "/ˈlevəl/",
+            "pos": "n.",
+            "common": "水平；层次；程度",
+            "context": "层次、层面；at a deeper level 表示从更深层次分析。"
+          }
+        },
+        {
+          "id": "b30-w2",
+          "start": 25,
+          "end": 33,
+          "surface": "personal",
+          "lemma": "personal",
+          "context": "个人的；指与个人有关的特征。",
+          "detail": {
+            "ipa": "/ˈpɜːrsənəl/",
+            "pos": "adj.",
+            "common": "个人的；私人的；亲自的",
+            "context": "个人的；指与个人有关的特征。"
+          }
+        },
+        {
+          "id": "b30-w3",
+          "start": 34,
+          "end": 49,
+          "surface": "characteristics",
+          "lemma": "characteristics",
+          "context": "特征；这里指年龄、性格等影响个人需求和选择的特点。",
+          "sourceId": "cause3-groups-1",
+          "sourceWord": "characteristics",
+          "ipa": "/ˌkærəktəˈrɪstɪks/",
+          "pos": "n.",
+          "meaning": "特征；特点",
+          "memory": "character 人物；性格 + i + stick 棍子：不同 character 拿着不同 stick，一眼就能看出各自特点 → 特征；特点。"
+        },
+        {
+          "id": "b30-w4",
+          "start": 54,
+          "end": 58,
+          "surface": "life",
+          "lemma": "life",
+          "context": "生活；也可在 life stage 中指人生阶段。",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生命；生活；人生",
+            "context": "生活；也可在 life stage 中指人生阶段。"
+          }
+        },
+        {
+          "id": "b30-w5",
+          "start": 59,
+          "end": 64,
+          "surface": "stage",
+          "lemma": "stage",
+          "context": "阶段；life stage 指一个人所处的人生阶段。",
+          "detail": {
+            "ipa": "/steɪdʒ/",
+            "pos": "n.",
+            "common": "阶段；时期；舞台",
+            "context": "阶段；life stage 指一个人所处的人生阶段。"
+          }
+        },
+        {
+          "id": "b30-w6",
+          "start": 65,
+          "end": 70,
+          "surface": "often",
+          "lemma": "often",
+          "context": "往往、经常；说明影响选择的一般规律，而非绝对情况。",
+          "detail": {
+            "ipa": "/ˈɔːfən/",
+            "pos": "adv.",
+            "common": "经常；常常",
+            "context": "往往、经常；说明影响选择的一般规律，而非绝对情况。"
+          }
+        },
+        {
+          "id": "b30-w7",
+          "start": 71,
+          "end": 76,
+          "surface": "shape",
+          "lemma": "shape",
+          "context": "影响、塑造；指个人特征和人生阶段塑造需求与选择。",
+          "sourceId": "cause3-groups-2",
+          "sourceWord": "shape",
+          "ipa": "/ʃeɪp/",
+          "pos": "v.",
+          "meaning": "塑造；影响",
+          "memory": "shape 形状：把一团东西做成某种 shape，就是在塑造它；因素也可以塑造人的选择 → 塑造；影响。"
+        },
+        {
+          "id": "b30-w8",
+          "start": 77,
+          "end": 82,
+          "surface": "older",
+          "lemma": "old",
+          "context": "年长的；older people 在本题中指老年人。此处“older people”表示“老年人”。",
+          "detail": {
+            "ipa": "/ˈoʊldər/",
+            "pos": "adj.",
+            "common": "年纪更大的；较年长的；年代更久的",
+            "form": "old 的比较级，指年龄更大或较年长",
+            "context": "年长的；older people 在本题中指老年人。此处“older people”表示“老年人”。"
+          }
+        },
+        {
+          "id": "b30-w9",
+          "start": 83,
+          "end": 91,
+          "surface": "people's",
+          "lemma": "people",
+          "context": "人们；指作出相关选择或获得收入增长益处的人。",
+          "detail": {
+            "ipa": "/ˈpiːpəlz/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "form": "people 的所有格，表示“人们的”",
+            "context": "人们；指作出相关选择或获得收入增长益处的人。"
+          }
+        },
+        {
+          "id": "b30-w10",
+          "start": 92,
+          "end": 97,
+          "surface": "needs",
+          "lemma": "need",
+          "context": "需求；这里指不同群体在生活与个人发展方面的需要。",
+          "detail": {
+            "ipa": "/niːdz/",
+            "pos": "n.",
+            "common": "需要；需求；必要",
+            "form": "need 的复数形式",
+            "context": "需求；这里指不同群体在生活与个人发展方面的需要。"
+          }
+        },
+        {
+          "id": "b30-w11",
+          "start": 99,
+          "end": 109,
+          "surface": "priorities",
+          "lemma": "priority",
+          "context": "优先事项、最看重的事；这里指个人选择时优先考虑的因素。",
+          "sourceId": "cause3-groups-3",
+          "sourceWord": "priority",
+          "ipa": "/praɪˈɒrəti/",
+          "pos": "n.",
+          "meaning": "优先事项；优先级",
+          "memory": "prior 在先的；优先的 + ity 名词后缀：必须 prior、优先处理的，就是 priority → 优先事项；优先级。"
+        },
+        {
+          "id": "b30-w12",
+          "start": 114,
+          "end": 121,
+          "surface": "choices",
+          "lemma": "choice",
+          "context": "选择；指人们最终采取哪种活动、服务或行为。",
+          "detail": {
+            "ipa": "/tʃɔɪsɪz/",
+            "pos": "n.",
+            "common": "选择；选择权；可供选择的事物",
+            "form": "choice 的复数形式",
+            "context": "选择；指人们最终采取哪种活动、服务或行为。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "text": "At the individual level, personal characteristics and life stage often shape people's needs, priorities and choices.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "群体特征",
+      "items": [
+        {
+          "id": "b31-w0",
+          "start": 7,
+          "end": 17,
+          "surface": "individual",
+          "lemma": "individual",
+          "context": "个人的；at the individual level 表示从个人层面分析。",
+          "detail": {
+            "ipa": "/ˌɪndɪˈvɪdʒuəl/",
+            "pos": "adj.",
+            "common": "个人的；个体的；个别的",
+            "context": "个人的；at the individual level 表示从个人层面分析。"
+          }
+        },
+        {
+          "id": "b31-w1",
+          "start": 18,
+          "end": 23,
+          "surface": "level",
+          "lemma": "level",
+          "context": "层次、层面；at a deeper level 表示从更深层次分析。",
+          "detail": {
+            "ipa": "/ˈlevəl/",
+            "pos": "n.",
+            "common": "水平；层次；程度",
+            "context": "层次、层面；at a deeper level 表示从更深层次分析。"
+          }
+        },
+        {
+          "id": "b31-w2",
+          "start": 25,
+          "end": 33,
+          "surface": "personal",
+          "lemma": "personal",
+          "context": "个人的；指与个人有关的特征。",
+          "detail": {
+            "ipa": "/ˈpɜːrsənəl/",
+            "pos": "adj.",
+            "common": "个人的；私人的；亲自的",
+            "context": "个人的；指与个人有关的特征。"
+          }
+        },
+        {
+          "id": "b31-w3",
+          "start": 34,
+          "end": 49,
+          "surface": "characteristics",
+          "lemma": "characteristics",
+          "context": "特征；这里指年龄、性格等影响个人需求和选择的特点。",
+          "sourceId": "cause3-groups-1",
+          "sourceWord": "characteristics",
+          "ipa": "/ˌkærəktəˈrɪstɪks/",
+          "pos": "n.",
+          "meaning": "特征；特点",
+          "memory": "character 人物；性格 + i + stick 棍子：不同 character 拿着不同 stick，一眼就能看出各自特点 → 特征；特点。"
+        },
+        {
+          "id": "b31-w4",
+          "start": 54,
+          "end": 58,
+          "surface": "life",
+          "lemma": "life",
+          "context": "生活；也可在 life stage 中指人生阶段。",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生命；生活；人生",
+            "context": "生活；也可在 life stage 中指人生阶段。"
+          }
+        },
+        {
+          "id": "b31-w5",
+          "start": 59,
+          "end": 64,
+          "surface": "stage",
+          "lemma": "stage",
+          "context": "阶段；life stage 指一个人所处的人生阶段。",
+          "detail": {
+            "ipa": "/steɪdʒ/",
+            "pos": "n.",
+            "common": "阶段；时期；舞台",
+            "context": "阶段；life stage 指一个人所处的人生阶段。"
+          }
+        },
+        {
+          "id": "b31-w6",
+          "start": 65,
+          "end": 70,
+          "surface": "often",
+          "lemma": "often",
+          "context": "往往、经常；说明影响选择的一般规律，而非绝对情况。",
+          "detail": {
+            "ipa": "/ˈɔːfən/",
+            "pos": "adv.",
+            "common": "经常；常常",
+            "context": "往往、经常；说明影响选择的一般规律，而非绝对情况。"
+          }
+        },
+        {
+          "id": "b31-w7",
+          "start": 71,
+          "end": 76,
+          "surface": "shape",
+          "lemma": "shape",
+          "context": "影响、塑造；指个人特征和人生阶段塑造需求与选择。",
+          "sourceId": "cause3-groups-2",
+          "sourceWord": "shape",
+          "ipa": "/ʃeɪp/",
+          "pos": "v.",
+          "meaning": "塑造；影响",
+          "memory": "shape 形状：把一团东西做成某种 shape，就是在塑造它；因素也可以塑造人的选择 → 塑造；影响。"
+        },
+        {
+          "id": "b31-w8",
+          "start": 77,
+          "end": 85,
+          "surface": "people's",
+          "lemma": "people",
+          "context": "人们；指作出相关选择或获得收入增长益处的人。",
+          "detail": {
+            "ipa": "/ˈpiːpəlz/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "form": "people 的所有格，表示“人们的”",
+            "context": "人们；指作出相关选择或获得收入增长益处的人。"
+          }
+        },
+        {
+          "id": "b31-w9",
+          "start": 86,
+          "end": 91,
+          "surface": "needs",
+          "lemma": "need",
+          "context": "需求；这里指不同群体在生活与个人发展方面的需要。",
+          "detail": {
+            "ipa": "/niːdz/",
+            "pos": "n.",
+            "common": "需要；需求；必要",
+            "form": "need 的复数形式",
+            "context": "需求；这里指不同群体在生活与个人发展方面的需要。"
+          }
+        },
+        {
+          "id": "b31-w10",
+          "start": 93,
+          "end": 103,
+          "surface": "priorities",
+          "lemma": "priority",
+          "context": "优先事项、最看重的事；这里指个人选择时优先考虑的因素。",
+          "sourceId": "cause3-groups-3",
+          "sourceWord": "priority",
+          "ipa": "/praɪˈɒrəti/",
+          "pos": "n.",
+          "meaning": "优先事项；优先级",
+          "memory": "prior 在先的；优先的 + ity 名词后缀：必须 prior、优先处理的，就是 priority → 优先事项；优先级。"
+        },
+        {
+          "id": "b31-w11",
+          "start": 108,
+          "end": 115,
+          "surface": "choices",
+          "lemma": "choice",
+          "context": "选择；指人们最终采取哪种活动、服务或行为。",
+          "detail": {
+            "ipa": "/tʃɔɪsɪz/",
+            "pos": "n.",
+            "common": "选择；选择权；可供选择的事物",
+            "form": "choice 的复数形式",
+            "context": "选择；指人们最终采取哪种活动、服务或行为。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "text": "graduates",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "群体特征",
+      "items": [
+        {
+          "id": "b32-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "graduates",
+          "lemma": "graduate",
+          "context": "毕业生；这里指完成本科学业、选择下一步去向的人。此处“graduates”表示“毕业生”。",
+          "detail": {
+            "ipa": "/ˈɡrædʒuəts/",
+            "pos": "n.",
+            "common": "毕业生；大学毕业生",
+            "form": "graduate 的复数形式",
+            "context": "毕业生；这里指完成本科学业、选择下一步去向的人。此处“graduates”表示“毕业生”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "text": "At the individual level, personal characteristics and life stage often shape graduates' needs, priorities and choices.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "群体特征",
+      "items": [
+        {
+          "id": "b33-w0",
+          "start": 7,
+          "end": 17,
+          "surface": "individual",
+          "lemma": "individual",
+          "context": "个人的；at the individual level 表示从个人层面分析。",
+          "detail": {
+            "ipa": "/ˌɪndɪˈvɪdʒuəl/",
+            "pos": "adj.",
+            "common": "个人的；个体的；个别的",
+            "context": "个人的；at the individual level 表示从个人层面分析。"
+          }
+        },
+        {
+          "id": "b33-w1",
+          "start": 18,
+          "end": 23,
+          "surface": "level",
+          "lemma": "level",
+          "context": "层次、层面；at a deeper level 表示从更深层次分析。",
+          "detail": {
+            "ipa": "/ˈlevəl/",
+            "pos": "n.",
+            "common": "水平；层次；程度",
+            "context": "层次、层面；at a deeper level 表示从更深层次分析。"
+          }
+        },
+        {
+          "id": "b33-w2",
+          "start": 25,
+          "end": 33,
+          "surface": "personal",
+          "lemma": "personal",
+          "context": "个人的；指与个人有关的特征。",
+          "detail": {
+            "ipa": "/ˈpɜːrsənəl/",
+            "pos": "adj.",
+            "common": "个人的；私人的；亲自的",
+            "context": "个人的；指与个人有关的特征。"
+          }
+        },
+        {
+          "id": "b33-w3",
+          "start": 34,
+          "end": 49,
+          "surface": "characteristics",
+          "lemma": "characteristics",
+          "context": "特征；这里指年龄、性格等影响个人需求和选择的特点。",
+          "sourceId": "cause3-groups-1",
+          "sourceWord": "characteristics",
+          "ipa": "/ˌkærəktəˈrɪstɪks/",
+          "pos": "n.",
+          "meaning": "特征；特点",
+          "memory": "character 人物；性格 + i + stick 棍子：不同 character 拿着不同 stick，一眼就能看出各自特点 → 特征；特点。"
+        },
+        {
+          "id": "b33-w4",
+          "start": 54,
+          "end": 58,
+          "surface": "life",
+          "lemma": "life",
+          "context": "生活；也可在 life stage 中指人生阶段。",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生命；生活；人生",
+            "context": "生活；也可在 life stage 中指人生阶段。"
+          }
+        },
+        {
+          "id": "b33-w5",
+          "start": 59,
+          "end": 64,
+          "surface": "stage",
+          "lemma": "stage",
+          "context": "阶段；life stage 指一个人所处的人生阶段。",
+          "detail": {
+            "ipa": "/steɪdʒ/",
+            "pos": "n.",
+            "common": "阶段；时期；舞台",
+            "context": "阶段；life stage 指一个人所处的人生阶段。"
+          }
+        },
+        {
+          "id": "b33-w6",
+          "start": 65,
+          "end": 70,
+          "surface": "often",
+          "lemma": "often",
+          "context": "往往、经常；说明影响选择的一般规律，而非绝对情况。",
+          "detail": {
+            "ipa": "/ˈɔːfən/",
+            "pos": "adv.",
+            "common": "经常；常常",
+            "context": "往往、经常；说明影响选择的一般规律，而非绝对情况。"
+          }
+        },
+        {
+          "id": "b33-w7",
+          "start": 71,
+          "end": 76,
+          "surface": "shape",
+          "lemma": "shape",
+          "context": "影响、塑造；指个人特征和人生阶段塑造需求与选择。",
+          "sourceId": "cause3-groups-2",
+          "sourceWord": "shape",
+          "ipa": "/ʃeɪp/",
+          "pos": "v.",
+          "meaning": "塑造；影响",
+          "memory": "shape 形状：把一团东西做成某种 shape，就是在塑造它；因素也可以塑造人的选择 → 塑造；影响。"
+        },
+        {
+          "id": "b33-w8",
+          "start": 77,
+          "end": 86,
+          "surface": "graduates",
+          "lemma": "graduate",
+          "context": "毕业生；这里指完成本科学业、选择下一步去向的人。此处“graduates”表示“毕业生”。",
+          "detail": {
+            "ipa": "/ˈɡrædʒuəts/",
+            "pos": "n.",
+            "common": "毕业生；大学毕业生",
+            "form": "graduate 的复数形式",
+            "context": "毕业生；这里指完成本科学业、选择下一步去向的人。此处“graduates”表示“毕业生”。"
+          }
+        },
+        {
+          "id": "b33-w9",
+          "start": 88,
+          "end": 93,
+          "surface": "needs",
+          "lemma": "need",
+          "context": "需求；这里指不同群体在生活与个人发展方面的需要。",
+          "detail": {
+            "ipa": "/niːdz/",
+            "pos": "n.",
+            "common": "需要；需求；必要",
+            "form": "need 的复数形式",
+            "context": "需求；这里指不同群体在生活与个人发展方面的需要。"
+          }
+        },
+        {
+          "id": "b33-w10",
+          "start": 95,
+          "end": 105,
+          "surface": "priorities",
+          "lemma": "priority",
+          "context": "优先事项、最看重的事；这里指个人选择时优先考虑的因素。",
+          "sourceId": "cause3-groups-3",
+          "sourceWord": "priority",
+          "ipa": "/praɪˈɒrəti/",
+          "pos": "n.",
+          "meaning": "优先事项；优先级",
+          "memory": "prior 在先的；优先的 + ity 名词后缀：必须 prior、优先处理的，就是 priority → 优先事项；优先级。"
+        },
+        {
+          "id": "b33-w11",
+          "start": 110,
+          "end": 117,
+          "surface": "choices",
+          "lemma": "choice",
+          "context": "选择；指人们最终采取哪种活动、服务或行为。",
+          "detail": {
+            "ipa": "/tʃɔɪsɪz/",
+            "pos": "n.",
+            "common": "选择；选择权；可供选择的事物",
+            "form": "choice 的复数形式",
+            "context": "选择；指人们最终采取哪种活动、服务或行为。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "text": "From a practical perspective, cost, accessibility, available time and convenience often influence people's final choices.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实门槛",
+      "items": [
+        {
+          "id": "b34-w0",
+          "start": 7,
+          "end": 16,
+          "surface": "practical",
+          "lemma": "practical",
+          "context": "现实的、实际的；from a practical perspective 表示从现实可行性看问题。",
+          "detail": {
+            "ipa": "/ˈpræktɪkəl/",
+            "pos": "adj.",
+            "common": "实际的；实践的；实用的",
+            "context": "现实的、实际的；from a practical perspective 表示从现实可行性看问题。"
+          }
+        },
+        {
+          "id": "b34-w1",
+          "start": 17,
+          "end": 28,
+          "surface": "perspective",
+          "lemma": "perspective",
+          "context": "角度、视角；引出对成本、时间等条件的考虑。",
+          "sourceId": "cause3-practical-1",
+          "sourceWord": "perspective",
+          "ipa": "/pəˈspektɪv/",
+          "pos": "n.",
+          "meaning": "视角；观点",
+          "memory": "per 每个 + spect 看（词根） + ive：看遍事情每个角度，就是你的 perspective → 视角；观点。"
+        },
+        {
+          "id": "b34-w2",
+          "start": 30,
+          "end": 34,
+          "surface": "cost",
+          "lemma": "cost",
+          "context": "成本、费用；这里指作出选择时需要付出的经济成本。",
+          "detail": {
+            "ipa": "/kɔːst/",
+            "pos": "n.",
+            "common": "费用；成本；代价",
+            "context": "成本、费用；这里指作出选择时需要付出的经济成本。"
+          }
+        },
+        {
+          "id": "b34-w3",
+          "start": 36,
+          "end": 49,
+          "surface": "accessibility",
+          "lemma": "accessibility",
+          "context": "可获得性；这里指相关活动或服务是否容易获得和使用。此处“accessibility”表示“可获得性”。",
+          "sourceId": "cause3-practical-2",
+          "sourceWord": "accessibility",
+          "ipa": "/əkˌsesəˈbɪləti/",
+          "pos": "n.",
+          "meaning": "可及性；可获得程度",
+          "memory": "access 使用权；获取机会 + ibility ……的性质：一个东西越容易 access、越容易获得，它的 accessibility 就越高 → 可及性；可获得程度。"
+        },
+        {
+          "id": "b34-w4",
+          "start": 51,
+          "end": 60,
+          "surface": "available",
+          "lemma": "available",
+          "context": "可支配的、可用的；available time 指可以自由安排的时间。此处“available time”表示“可支配时间”。",
+          "sourceId": "cause3-practical-3",
+          "sourceWord": "available",
+          "ipa": "/əˈveɪləbl/",
+          "pos": "adj.",
+          "meaning": "可获得的；可用的",
+          "memory": "avail 有用；帮助 + able 能够的：能够拿来派上用场，就是 available → 可获得的；可用的。"
+        },
+        {
+          "id": "b34-w5",
+          "start": 61,
+          "end": 65,
+          "surface": "time",
+          "lemma": "time",
+          "context": "时间；这里指可用于活动或作出选择的时间资源。此处“available time”表示“可支配时间”。",
+          "detail": {
+            "ipa": "/taɪm/",
+            "pos": "n.",
+            "common": "时间；时候；次数",
+            "context": "时间；这里指可用于活动或作出选择的时间资源。此处“available time”表示“可支配时间”。"
+          }
+        },
+        {
+          "id": "b34-w6",
+          "start": 70,
+          "end": 81,
+          "surface": "convenience",
+          "lemma": "convenience",
+          "context": "便利性；指是否方便参加、使用或获得。此处“convenience”表示“便利性”。",
+          "sourceId": "cause3-practical-4",
+          "sourceWord": "convenience",
+          "ipa": "/kənˈviːniəns/",
+          "pos": "n.",
+          "meaning": "便利；方便",
+          "memory": "convenient 是“方便的”，对应的名词就是 convenience → 便利；方便。"
+        },
+        {
+          "id": "b34-w7",
+          "start": 82,
+          "end": 87,
+          "surface": "often",
+          "lemma": "often",
+          "context": "往往、经常；说明影响选择的一般规律，而非绝对情况。",
+          "detail": {
+            "ipa": "/ˈɔːfən/",
+            "pos": "adv.",
+            "common": "经常；常常",
+            "context": "往往、经常；说明影响选择的一般规律，而非绝对情况。"
+          }
+        },
+        {
+          "id": "b34-w8",
+          "start": 88,
+          "end": 97,
+          "surface": "influence",
+          "lemma": "influence",
+          "context": "影响；说明现实条件会影响最终选择。",
+          "detail": {
+            "ipa": "/ˈɪnfluəns/",
+            "pos": "v.",
+            "common": "影响；对……起作用",
+            "context": "影响；说明现实条件会影响最终选择。"
+          }
+        },
+        {
+          "id": "b34-w9",
+          "start": 98,
+          "end": 106,
+          "surface": "people's",
+          "lemma": "people",
+          "context": "人们；指作出相关选择或获得收入增长益处的人。",
+          "detail": {
+            "ipa": "/ˈpiːpəlz/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "form": "people 的所有格，表示“人们的”",
+            "context": "人们；指作出相关选择或获得收入增长益处的人。"
+          }
+        },
+        {
+          "id": "b34-w10",
+          "start": 107,
+          "end": 112,
+          "surface": "final",
+          "lemma": "final",
+          "context": "最终的；final choices 指综合考虑之后的选择。",
+          "detail": {
+            "ipa": "/ˈfaɪnəl/",
+            "pos": "adj.",
+            "common": "最后的；最终的；决定性的",
+            "context": "最终的；final choices 指综合考虑之后的选择。"
+          }
+        },
+        {
+          "id": "b34-w11",
+          "start": 113,
+          "end": 120,
+          "surface": "choices",
+          "lemma": "choice",
+          "context": "选择；指人们最终采取哪种活动、服务或行为。",
+          "detail": {
+            "ipa": "/tʃɔɪsɪz/",
+            "pos": "n.",
+            "common": "选择；选择权；可供选择的事物",
+            "form": "choice 的复数形式",
+            "context": "选择；指人们最终采取哪种活动、服务或行为。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "text": "older people",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实门槛",
+      "items": [
+        {
+          "id": "b35-w0",
+          "start": 0,
+          "end": 5,
+          "surface": "older",
+          "lemma": "old",
+          "context": "年长的；older people 在本题中指老年人。此处“older people”表示“老年人”。",
+          "detail": {
+            "ipa": "/ˈoʊldər/",
+            "pos": "adj.",
+            "common": "年纪更大的；较年长的；年代更久的",
+            "form": "old 的比较级，指年龄更大或较年长",
+            "context": "年长的；older people 在本题中指老年人。此处“older people”表示“老年人”。"
+          }
+        },
+        {
+          "id": "b35-w1",
+          "start": 6,
+          "end": 12,
+          "surface": "people",
+          "lemma": "people",
+          "context": "人们；指作出相关选择或获得收入增长益处的人。此处“older people”表示“老年人”。",
+          "detail": {
+            "ipa": "/ˈpiːpəl/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "context": "人们；指作出相关选择或获得收入增长益处的人。此处“older people”表示“老年人”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "text": "From a practical perspective, cost, accessibility, available time and convenience often influence older people's final choices.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实门槛",
+      "items": [
+        {
+          "id": "b36-w0",
+          "start": 7,
+          "end": 16,
+          "surface": "practical",
+          "lemma": "practical",
+          "context": "现实的、实际的；from a practical perspective 表示从现实可行性看问题。",
+          "detail": {
+            "ipa": "/ˈpræktɪkəl/",
+            "pos": "adj.",
+            "common": "实际的；实践的；实用的",
+            "context": "现实的、实际的；from a practical perspective 表示从现实可行性看问题。"
+          }
+        },
+        {
+          "id": "b36-w1",
+          "start": 17,
+          "end": 28,
+          "surface": "perspective",
+          "lemma": "perspective",
+          "context": "角度、视角；引出对成本、时间等条件的考虑。",
+          "sourceId": "cause3-practical-1",
+          "sourceWord": "perspective",
+          "ipa": "/pəˈspektɪv/",
+          "pos": "n.",
+          "meaning": "视角；观点",
+          "memory": "per 每个 + spect 看（词根） + ive：看遍事情每个角度，就是你的 perspective → 视角；观点。"
+        },
+        {
+          "id": "b36-w2",
+          "start": 30,
+          "end": 34,
+          "surface": "cost",
+          "lemma": "cost",
+          "context": "成本、费用；这里指作出选择时需要付出的经济成本。",
+          "detail": {
+            "ipa": "/kɔːst/",
+            "pos": "n.",
+            "common": "费用；成本；代价",
+            "context": "成本、费用；这里指作出选择时需要付出的经济成本。"
+          }
+        },
+        {
+          "id": "b36-w3",
+          "start": 36,
+          "end": 49,
+          "surface": "accessibility",
+          "lemma": "accessibility",
+          "context": "可获得性；这里指相关活动或服务是否容易获得和使用。此处“accessibility”表示“可获得性”。",
+          "sourceId": "cause3-practical-2",
+          "sourceWord": "accessibility",
+          "ipa": "/əkˌsesəˈbɪləti/",
+          "pos": "n.",
+          "meaning": "可及性；可获得程度",
+          "memory": "access 使用权；获取机会 + ibility ……的性质：一个东西越容易 access、越容易获得，它的 accessibility 就越高 → 可及性；可获得程度。"
+        },
+        {
+          "id": "b36-w4",
+          "start": 51,
+          "end": 60,
+          "surface": "available",
+          "lemma": "available",
+          "context": "可支配的、可用的；available time 指可以自由安排的时间。此处“available time”表示“可支配时间”。",
+          "sourceId": "cause3-practical-3",
+          "sourceWord": "available",
+          "ipa": "/əˈveɪləbl/",
+          "pos": "adj.",
+          "meaning": "可获得的；可用的",
+          "memory": "avail 有用；帮助 + able 能够的：能够拿来派上用场，就是 available → 可获得的；可用的。"
+        },
+        {
+          "id": "b36-w5",
+          "start": 61,
+          "end": 65,
+          "surface": "time",
+          "lemma": "time",
+          "context": "时间；这里指可用于活动或作出选择的时间资源。此处“available time”表示“可支配时间”。",
+          "detail": {
+            "ipa": "/taɪm/",
+            "pos": "n.",
+            "common": "时间；时候；次数",
+            "context": "时间；这里指可用于活动或作出选择的时间资源。此处“available time”表示“可支配时间”。"
+          }
+        },
+        {
+          "id": "b36-w6",
+          "start": 70,
+          "end": 81,
+          "surface": "convenience",
+          "lemma": "convenience",
+          "context": "便利性；指是否方便参加、使用或获得。此处“convenience”表示“便利性”。",
+          "sourceId": "cause3-practical-4",
+          "sourceWord": "convenience",
+          "ipa": "/kənˈviːniəns/",
+          "pos": "n.",
+          "meaning": "便利；方便",
+          "memory": "convenient 是“方便的”，对应的名词就是 convenience → 便利；方便。"
+        },
+        {
+          "id": "b36-w7",
+          "start": 82,
+          "end": 87,
+          "surface": "often",
+          "lemma": "often",
+          "context": "往往、经常；说明影响选择的一般规律，而非绝对情况。",
+          "detail": {
+            "ipa": "/ˈɔːfən/",
+            "pos": "adv.",
+            "common": "经常；常常",
+            "context": "往往、经常；说明影响选择的一般规律，而非绝对情况。"
+          }
+        },
+        {
+          "id": "b36-w8",
+          "start": 88,
+          "end": 97,
+          "surface": "influence",
+          "lemma": "influence",
+          "context": "影响；说明现实条件会影响最终选择。",
+          "detail": {
+            "ipa": "/ˈɪnfluəns/",
+            "pos": "v.",
+            "common": "影响；对……起作用",
+            "context": "影响；说明现实条件会影响最终选择。"
+          }
+        },
+        {
+          "id": "b36-w9",
+          "start": 98,
+          "end": 103,
+          "surface": "older",
+          "lemma": "old",
+          "context": "年长的；older people 在本题中指老年人。此处“older people”表示“老年人”。",
+          "detail": {
+            "ipa": "/ˈoʊldər/",
+            "pos": "adj.",
+            "common": "年纪更大的；较年长的；年代更久的",
+            "form": "old 的比较级，指年龄更大或较年长",
+            "context": "年长的；older people 在本题中指老年人。此处“older people”表示“老年人”。"
+          }
+        },
+        {
+          "id": "b36-w10",
+          "start": 104,
+          "end": 112,
+          "surface": "people's",
+          "lemma": "people",
+          "context": "人们；指作出相关选择或获得收入增长益处的人。",
+          "detail": {
+            "ipa": "/ˈpiːpəlz/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "form": "people 的所有格，表示“人们的”",
+            "context": "人们；指作出相关选择或获得收入增长益处的人。"
+          }
+        },
+        {
+          "id": "b36-w11",
+          "start": 113,
+          "end": 118,
+          "surface": "final",
+          "lemma": "final",
+          "context": "最终的；final choices 指综合考虑之后的选择。",
+          "detail": {
+            "ipa": "/ˈfaɪnəl/",
+            "pos": "adj.",
+            "common": "最后的；最终的；决定性的",
+            "context": "最终的；final choices 指综合考虑之后的选择。"
+          }
+        },
+        {
+          "id": "b36-w12",
+          "start": 119,
+          "end": 126,
+          "surface": "choices",
+          "lemma": "choice",
+          "context": "选择；指人们最终采取哪种活动、服务或行为。",
+          "detail": {
+            "ipa": "/tʃɔɪsɪz/",
+            "pos": "n.",
+            "common": "选择；选择权；可供选择的事物",
+            "form": "choice 的复数形式",
+            "context": "选择；指人们最终采取哪种活动、服务或行为。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "text": "From a practical perspective, cost, accessibility, available time and convenience often influence people's final choices.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实门槛",
+      "items": [
+        {
+          "id": "b37-w0",
+          "start": 7,
+          "end": 16,
+          "surface": "practical",
+          "lemma": "practical",
+          "context": "现实的、实际的；from a practical perspective 表示从现实可行性看问题。",
+          "detail": {
+            "ipa": "/ˈpræktɪkəl/",
+            "pos": "adj.",
+            "common": "实际的；实践的；实用的",
+            "context": "现实的、实际的；from a practical perspective 表示从现实可行性看问题。"
+          }
+        },
+        {
+          "id": "b37-w1",
+          "start": 17,
+          "end": 28,
+          "surface": "perspective",
+          "lemma": "perspective",
+          "context": "角度、视角；引出对成本、时间等条件的考虑。",
+          "sourceId": "cause3-practical-1",
+          "sourceWord": "perspective",
+          "ipa": "/pəˈspektɪv/",
+          "pos": "n.",
+          "meaning": "视角；观点",
+          "memory": "per 每个 + spect 看（词根） + ive：看遍事情每个角度，就是你的 perspective → 视角；观点。"
+        },
+        {
+          "id": "b37-w2",
+          "start": 30,
+          "end": 34,
+          "surface": "cost",
+          "lemma": "cost",
+          "context": "成本、费用；这里指作出选择时需要付出的经济成本。",
+          "detail": {
+            "ipa": "/kɔːst/",
+            "pos": "n.",
+            "common": "费用；成本；代价",
+            "context": "成本、费用；这里指作出选择时需要付出的经济成本。"
+          }
+        },
+        {
+          "id": "b37-w3",
+          "start": 36,
+          "end": 49,
+          "surface": "accessibility",
+          "lemma": "accessibility",
+          "context": "可获得性；这里指相关活动或服务是否容易获得和使用。此处“accessibility”表示“可获得性”。",
+          "sourceId": "cause3-practical-2",
+          "sourceWord": "accessibility",
+          "ipa": "/əkˌsesəˈbɪləti/",
+          "pos": "n.",
+          "meaning": "可及性；可获得程度",
+          "memory": "access 使用权；获取机会 + ibility ……的性质：一个东西越容易 access、越容易获得，它的 accessibility 就越高 → 可及性；可获得程度。"
+        },
+        {
+          "id": "b37-w4",
+          "start": 51,
+          "end": 60,
+          "surface": "available",
+          "lemma": "available",
+          "context": "可支配的、可用的；available time 指可以自由安排的时间。此处“available time”表示“可支配时间”。",
+          "sourceId": "cause3-practical-3",
+          "sourceWord": "available",
+          "ipa": "/əˈveɪləbl/",
+          "pos": "adj.",
+          "meaning": "可获得的；可用的",
+          "memory": "avail 有用；帮助 + able 能够的：能够拿来派上用场，就是 available → 可获得的；可用的。"
+        },
+        {
+          "id": "b37-w5",
+          "start": 61,
+          "end": 65,
+          "surface": "time",
+          "lemma": "time",
+          "context": "时间；这里指可用于活动或作出选择的时间资源。此处“available time”表示“可支配时间”。",
+          "detail": {
+            "ipa": "/taɪm/",
+            "pos": "n.",
+            "common": "时间；时候；次数",
+            "context": "时间；这里指可用于活动或作出选择的时间资源。此处“available time”表示“可支配时间”。"
+          }
+        },
+        {
+          "id": "b37-w6",
+          "start": 70,
+          "end": 81,
+          "surface": "convenience",
+          "lemma": "convenience",
+          "context": "便利性；指是否方便参加、使用或获得。此处“convenience”表示“便利性”。",
+          "sourceId": "cause3-practical-4",
+          "sourceWord": "convenience",
+          "ipa": "/kənˈviːniəns/",
+          "pos": "n.",
+          "meaning": "便利；方便",
+          "memory": "convenient 是“方便的”，对应的名词就是 convenience → 便利；方便。"
+        },
+        {
+          "id": "b37-w7",
+          "start": 82,
+          "end": 87,
+          "surface": "often",
+          "lemma": "often",
+          "context": "往往、经常；说明影响选择的一般规律，而非绝对情况。",
+          "detail": {
+            "ipa": "/ˈɔːfən/",
+            "pos": "adv.",
+            "common": "经常；常常",
+            "context": "往往、经常；说明影响选择的一般规律，而非绝对情况。"
+          }
+        },
+        {
+          "id": "b37-w8",
+          "start": 88,
+          "end": 97,
+          "surface": "influence",
+          "lemma": "influence",
+          "context": "影响；说明现实条件会影响最终选择。",
+          "detail": {
+            "ipa": "/ˈɪnfluəns/",
+            "pos": "v.",
+            "common": "影响；对……起作用",
+            "context": "影响；说明现实条件会影响最终选择。"
+          }
+        },
+        {
+          "id": "b37-w9",
+          "start": 98,
+          "end": 106,
+          "surface": "people's",
+          "lemma": "people",
+          "context": "人们；指作出相关选择或获得收入增长益处的人。",
+          "detail": {
+            "ipa": "/ˈpiːpəlz/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "form": "people 的所有格，表示“人们的”",
+            "context": "人们；指作出相关选择或获得收入增长益处的人。"
+          }
+        },
+        {
+          "id": "b37-w10",
+          "start": 107,
+          "end": 112,
+          "surface": "final",
+          "lemma": "final",
+          "context": "最终的；final choices 指综合考虑之后的选择。",
+          "detail": {
+            "ipa": "/ˈfaɪnəl/",
+            "pos": "adj.",
+            "common": "最后的；最终的；决定性的",
+            "context": "最终的；final choices 指综合考虑之后的选择。"
+          }
+        },
+        {
+          "id": "b37-w11",
+          "start": 113,
+          "end": 120,
+          "surface": "choices",
+          "lemma": "choice",
+          "context": "选择；指人们最终采取哪种活动、服务或行为。",
+          "detail": {
+            "ipa": "/tʃɔɪsɪz/",
+            "pos": "n.",
+            "common": "选择；选择权；可供选择的事物",
+            "form": "choice 的复数形式",
+            "context": "选择；指人们最终采取哪种活动、服务或行为。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "text": "residents",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实门槛",
+      "items": [
+        {
+          "id": "b38-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "residents",
+          "lemma": "resident",
+          "context": "居民；本题指选择锻炼方式的居民。此处“residents”表示“居民”。",
+          "detail": {
+            "ipa": "/ˈrezɪdənts/",
+            "pos": "n.",
+            "common": "居民；住户；居住者",
+            "form": "resident 的复数形式",
+            "context": "居民；本题指选择锻炼方式的居民。此处“residents”表示“居民”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "text": "From a practical perspective, cost, accessibility, available time and convenience often influence residents' final choices.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "现实门槛",
+      "items": [
+        {
+          "id": "b39-w0",
+          "start": 7,
+          "end": 16,
+          "surface": "practical",
+          "lemma": "practical",
+          "context": "现实的、实际的；from a practical perspective 表示从现实可行性看问题。",
+          "detail": {
+            "ipa": "/ˈpræktɪkəl/",
+            "pos": "adj.",
+            "common": "实际的；实践的；实用的",
+            "context": "现实的、实际的；from a practical perspective 表示从现实可行性看问题。"
+          }
+        },
+        {
+          "id": "b39-w1",
+          "start": 17,
+          "end": 28,
+          "surface": "perspective",
+          "lemma": "perspective",
+          "context": "角度、视角；引出对成本、时间等条件的考虑。",
+          "sourceId": "cause3-practical-1",
+          "sourceWord": "perspective",
+          "ipa": "/pəˈspektɪv/",
+          "pos": "n.",
+          "meaning": "视角；观点",
+          "memory": "per 每个 + spect 看（词根） + ive：看遍事情每个角度，就是你的 perspective → 视角；观点。"
+        },
+        {
+          "id": "b39-w2",
+          "start": 30,
+          "end": 34,
+          "surface": "cost",
+          "lemma": "cost",
+          "context": "成本、费用；这里指作出选择时需要付出的经济成本。",
+          "detail": {
+            "ipa": "/kɔːst/",
+            "pos": "n.",
+            "common": "费用；成本；代价",
+            "context": "成本、费用；这里指作出选择时需要付出的经济成本。"
+          }
+        },
+        {
+          "id": "b39-w3",
+          "start": 36,
+          "end": 49,
+          "surface": "accessibility",
+          "lemma": "accessibility",
+          "context": "可获得性；这里指相关活动或服务是否容易获得和使用。此处“accessibility”表示“可获得性”。",
+          "sourceId": "cause3-practical-2",
+          "sourceWord": "accessibility",
+          "ipa": "/əkˌsesəˈbɪləti/",
+          "pos": "n.",
+          "meaning": "可及性；可获得程度",
+          "memory": "access 使用权；获取机会 + ibility ……的性质：一个东西越容易 access、越容易获得，它的 accessibility 就越高 → 可及性；可获得程度。"
+        },
+        {
+          "id": "b39-w4",
+          "start": 51,
+          "end": 60,
+          "surface": "available",
+          "lemma": "available",
+          "context": "可支配的、可用的；available time 指可以自由安排的时间。此处“available time”表示“可支配时间”。",
+          "sourceId": "cause3-practical-3",
+          "sourceWord": "available",
+          "ipa": "/əˈveɪləbl/",
+          "pos": "adj.",
+          "meaning": "可获得的；可用的",
+          "memory": "avail 有用；帮助 + able 能够的：能够拿来派上用场，就是 available → 可获得的；可用的。"
+        },
+        {
+          "id": "b39-w5",
+          "start": 61,
+          "end": 65,
+          "surface": "time",
+          "lemma": "time",
+          "context": "时间；这里指可用于活动或作出选择的时间资源。此处“available time”表示“可支配时间”。",
+          "detail": {
+            "ipa": "/taɪm/",
+            "pos": "n.",
+            "common": "时间；时候；次数",
+            "context": "时间；这里指可用于活动或作出选择的时间资源。此处“available time”表示“可支配时间”。"
+          }
+        },
+        {
+          "id": "b39-w6",
+          "start": 70,
+          "end": 81,
+          "surface": "convenience",
+          "lemma": "convenience",
+          "context": "便利性；指是否方便参加、使用或获得。此处“convenience”表示“便利性”。",
+          "sourceId": "cause3-practical-4",
+          "sourceWord": "convenience",
+          "ipa": "/kənˈviːniəns/",
+          "pos": "n.",
+          "meaning": "便利；方便",
+          "memory": "convenient 是“方便的”，对应的名词就是 convenience → 便利；方便。"
+        },
+        {
+          "id": "b39-w7",
+          "start": 82,
+          "end": 87,
+          "surface": "often",
+          "lemma": "often",
+          "context": "往往、经常；说明影响选择的一般规律，而非绝对情况。",
+          "detail": {
+            "ipa": "/ˈɔːfən/",
+            "pos": "adv.",
+            "common": "经常；常常",
+            "context": "往往、经常；说明影响选择的一般规律，而非绝对情况。"
+          }
+        },
+        {
+          "id": "b39-w8",
+          "start": 88,
+          "end": 97,
+          "surface": "influence",
+          "lemma": "influence",
+          "context": "影响；说明现实条件会影响最终选择。",
+          "detail": {
+            "ipa": "/ˈɪnfluəns/",
+            "pos": "v.",
+            "common": "影响；对……起作用",
+            "context": "影响；说明现实条件会影响最终选择。"
+          }
+        },
+        {
+          "id": "b39-w9",
+          "start": 98,
+          "end": 107,
+          "surface": "residents",
+          "lemma": "resident",
+          "context": "居民；本题指选择锻炼方式的居民。此处“residents”表示“居民”。",
+          "detail": {
+            "ipa": "/ˈrezɪdənts/",
+            "pos": "n.",
+            "common": "居民；住户；居住者",
+            "form": "resident 的复数形式",
+            "context": "居民；本题指选择锻炼方式的居民。此处“residents”表示“居民”。"
+          }
+        },
+        {
+          "id": "b39-w10",
+          "start": 109,
+          "end": 114,
+          "surface": "final",
+          "lemma": "final",
+          "context": "最终的；final choices 指综合考虑之后的选择。",
+          "detail": {
+            "ipa": "/ˈfaɪnəl/",
+            "pos": "adj.",
+            "common": "最后的；最终的；决定性的",
+            "context": "最终的；final choices 指综合考虑之后的选择。"
+          }
+        },
+        {
+          "id": "b39-w11",
+          "start": 115,
+          "end": 122,
+          "surface": "choices",
+          "lemma": "choice",
+          "context": "选择；指人们最终采取哪种活动、服务或行为。",
+          "detail": {
+            "ipa": "/tʃɔɪsɪz/",
+            "pos": "n.",
+            "common": "选择；选择权；可供选择的事物",
+            "form": "choice 的复数形式",
+            "context": "选择；指人们最终采取哪种活动、服务或行为。"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "word": "immediate",
+      "ipa": "/ɪˈmiːdiət/",
+      "pos": "adj.",
+      "meaning": "立即的；直接的；眼前的",
+      "memory": "Im没有+media媒体/媒介，中间没有媒介的，立即的直接的",
+      "sourceIndex": 581,
+      "id": "cause3-income-1",
+      "category": "income",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/income/",
+      "cardIndex": 0
+    },
+    {
+      "word": "household",
+      "ipa": "/ˈhaʊshəʊld/",
+      "pos": "n./adj.",
+      "meaning": "家庭；家庭的",
+      "memory": "house 房子 + hold 容纳；装着：一所 house 里 hold 着一家人 → 家庭；家庭的。",
+      "sourceIndex": 584,
+      "id": "cause3-income-2",
+      "category": "income",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/income/",
+      "cardIndex": 1
+    },
+    {
+      "word": "income",
+      "ipa": "/ˈɪnkʌm/",
+      "pos": "n.",
+      "meaning": "收入",
+      "memory": "in 进来 + come 来：钱 come in，进到你口袋里 → 收入。",
+      "sourceIndex": 586,
+      "id": "cause3-income-3",
+      "category": "income",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/income/",
+      "cardIndex": 2
+    },
+    {
+      "word": "afford",
+      "ipa": "/əˈfɔːd/",
+      "pos": "v.",
+      "meaning": "买得起；承担得起",
+      "memory": "Ford 福特汽车：有钱能买得起 Ford，你就能 afford 它 → 买得起；承担得起。",
+      "sourceIndex": 588,
+      "id": "cause3-income-4",
+      "category": "income",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/income/",
+      "cardIndex": 3
+    },
+    {
+      "word": "optional",
+      "ipa": "/ˈɒpʃənl/",
+      "pos": "adj.",
+      "meaning": "可选择的；非强制的",
+      "memory": "option 选择 + al 形容词尾巴：有 option、可以自己选，就不是强制的 → 可选择的；非强制的。",
+      "sourceIndex": 590,
+      "id": "cause3-income-5",
+      "category": "income",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/income/",
+      "cardIndex": 4
+    },
+    {
+      "word": "devote",
+      "ipa": "/dɪˈvəʊt/",
+      "pos": "v.",
+      "meaning": "投入；奉献",
+      "memory": "vote 投票：把自己这一票 vote 给某件事，也把时间和精力全部投给它 → 投入；奉献。",
+      "sourceIndex": 593,
+      "id": "cause3-income-7",
+      "category": "income",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/income/",
+      "cardIndex": 6
+    },
+    {
+      "word": "resource",
+      "ipa": "/rɪˈzɔːs/",
+      "pos": "n.",
+      "meaning": "资源",
+      "memory": "re 再 + source 来源；源头：可以不断从 source 源头拿来使用的东西，就是 resource → 资源。",
+      "sourceIndex": 595,
+      "id": "cause3-income-8",
+      "category": "income",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/income/",
+      "cardIndex": 7
+    },
+    {
+      "word": "broadly",
+      "ipa": "/ˈbrɔːdli/",
+      "pos": "adv.",
+      "meaning": "广泛地；总体上",
+      "memory": "b 八条 + road 路：八条 road 一起铺开，范围特别广 → 广泛地；总体上。",
+      "sourceIndex": 655,
+      "id": "cause3-development-1",
+      "category": "development",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/development/",
+      "cardIndex": 0
+    },
+    {
+      "word": "reflect",
+      "ipa": "/rɪˈflekt/",
+      "pos": "v.",
+      "meaning": "反映；体现；反射",
+      "memory": "re 回 + flect 弯（词根）：光线弯回来是“反射”，信息映回来就是“反映” → 反映；体现；反射。",
+      "sourceIndex": 657,
+      "id": "cause3-development-2",
+      "category": "development",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/development/",
+      "cardIndex": 1
+    },
+    {
+      "word": "shift",
+      "ipa": "/ʃɪft/",
+      "pos": "n./v.",
+      "meaning": "转变；转换；转移",
+      "memory": "Shift 切换键：键盘按一下 Shift，输入状态马上发生变化 → 转变；转换；转移。",
+      "sourceIndex": 659,
+      "id": "cause3-development-3",
+      "category": "development",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/development/",
+      "cardIndex": 2
+    },
+    {
+      "word": "model",
+      "ipa": "/ˈmɒdl/",
+      "pos": "n.",
+      "meaning": "模式；模型",
+      "memory": "model 模特；样板：模特就是一个展示“样板”，样板进一步就是一种 model → 模式；模型。",
+      "sourceIndex": 661,
+      "id": "cause3-development-4",
+      "category": "development",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/development/",
+      "cardIndex": 3
+    },
+    {
+      "word": "output",
+      "ipa": "/ˈaʊtpʊt/",
+      "pos": "n.",
+      "meaning": "产出；输出",
+      "memory": "out 出去 + put 放：把东西 put out、放出去，出来的成果就是 output → 产出；输出。",
+      "sourceIndex": 663,
+      "id": "cause3-development-5",
+      "category": "development",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/development/",
+      "cardIndex": 4
+    },
+    {
+      "word": "evaluate",
+      "ipa": "/ɪˈvæljueɪt/",
+      "pos": "v.",
+      "meaning": "评估；评价",
+      "memory": "e “出” + valu 价值 + ate：把一个东西的 value 价值“评出来” → 评估；评价。",
+      "sourceIndex": 665,
+      "id": "cause3-development-6",
+      "category": "development",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/development/",
+      "cardIndex": 5
+    },
+    {
+      "word": "nevertheless",
+      "ipa": "/ˌnevəðəˈles/",
+      "pos": "adv.",
+      "meaning": "然而；尽管如此",
+      "memory": "never 从不 + the + less 更少：前面即使有困难，也绝不能因此少做，后面继续说另一面 → 然而；尽管如此。",
+      "sourceIndex": 715,
+      "id": "cause3-negative-1",
+      "category": "negative",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/negative/",
+      "cardIndex": 0
+    },
+    {
+      "word": "unresolved",
+      "ipa": "/ˌʌnrɪˈzɒlvd/",
+      "pos": "adj.",
+      "meaning": "未解决的；悬而未决的",
+      "memory": "resolve 解决 + un 不 + ed：还没有被 resolve、没有解决 → 未解决的；悬而未决的。",
+      "sourceIndex": 723,
+      "id": "cause3-negative-5",
+      "category": "negative",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/negative/",
+      "cardIndex": 4
+    },
+    {
+      "word": "discourage",
+      "ipa": "/dɪsˈkʌrɪdʒ/",
+      "pos": "v.",
+      "meaning": "阻止；使泄气",
+      "memory": "courage 勇气 + dis 去掉；相反：把一个人的 courage 打掉了，他就不想继续做了 → 阻止；使泄气。",
+      "sourceIndex": 725,
+      "id": "cause3-negative-6",
+      "category": "negative",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/negative/",
+      "cardIndex": 5
+    },
+    {
+      "word": "embrace",
+      "ipa": "/ɪmˈbreɪs/",
+      "pos": "v.",
+      "meaning": "拥抱；接受；欣然接受",
+      "memory": "brace 支撑；箍住：两只手臂像 brace 一样把人环住是拥抱；进一步就是主动接受 → 拥抱；接受；欣然接受。",
+      "sourceIndex": 727,
+      "id": "cause3-negative-7",
+      "category": "negative",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/negative/",
+      "cardIndex": 6
+    },
+    {
+      "word": "thereby",
+      "ipa": "/ˌðeəˈbaɪ/",
+      "pos": "adv.",
+      "meaning": "从而；因此",
+      "memory": "there 那里 + by 通过；凭借：通过前面那件事，由此产生后面的结果 → 从而；因此。",
+      "sourceIndex": 729,
+      "id": "cause3-negative-8",
+      "category": "negative",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/negative/",
+      "cardIndex": 7
+    },
+    {
+      "word": "adoption",
+      "ipa": "/əˈdɒpʃn/",
+      "pos": "n.",
+      "meaning": "采用；采纳",
+      "memory": "adopt 采用；采纳 + ion 名词后缀：把一种技术 adopt 了，就是完成了 adoption → 采用；采纳。",
+      "sourceIndex": 719,
+      "id": "cause3-negative-3",
+      "category": "negative",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/negative/",
+      "cardIndex": 2
+    },
+    {
+      "word": "characteristics",
+      "ipa": "/ˌkærəktəˈrɪstɪks/",
+      "pos": "n.",
+      "meaning": "特征；特点",
+      "memory": "character 人物；性格 + i + stick 棍子：不同 character 拿着不同 stick，一眼就能看出各自特点 → 特征；特点。",
+      "sourceIndex": 742,
+      "id": "cause3-groups-1",
+      "category": "groups",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/groups/",
+      "cardIndex": 0
+    },
+    {
+      "word": "shape",
+      "ipa": "/ʃeɪp/",
+      "pos": "v.",
+      "meaning": "塑造；影响",
+      "memory": "shape 形状：把一团东西做成某种 shape，就是在塑造它；因素也可以塑造人的选择 → 塑造；影响。",
+      "sourceIndex": 744,
+      "id": "cause3-groups-2",
+      "category": "groups",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/groups/",
+      "cardIndex": 1
+    },
+    {
+      "word": "priority",
+      "ipa": "/praɪˈɒrəti/",
+      "pos": "n.",
+      "meaning": "优先事项；优先级",
+      "memory": "prior 在先的；优先的 + ity 名词后缀：必须 prior、优先处理的，就是 priority → 优先事项；优先级。",
+      "sourceIndex": 746,
+      "id": "cause3-groups-3",
+      "category": "groups",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/groups/",
+      "cardIndex": 2
+    },
+    {
+      "word": "perspective",
+      "ipa": "/pəˈspektɪv/",
+      "pos": "n.",
+      "meaning": "视角；观点",
+      "memory": "per 每个 + spect 看（词根） + ive：看遍事情每个角度，就是你的 perspective → 视角；观点。",
+      "sourceIndex": 775,
+      "id": "cause3-practical-1",
+      "category": "practical",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/practical/",
+      "cardIndex": 0
+    },
+    {
+      "word": "accessibility",
+      "ipa": "/əkˌsesəˈbɪləti/",
+      "pos": "n.",
+      "meaning": "可及性；可获得程度",
+      "memory": "access 使用权；获取机会 + ibility ……的性质：一个东西越容易 access、越容易获得，它的 accessibility 就越高 → 可及性；可获得程度。",
+      "sourceIndex": 777,
+      "id": "cause3-practical-2",
+      "category": "practical",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/practical/",
+      "cardIndex": 1
+    },
+    {
+      "word": "available",
+      "ipa": "/əˈveɪləbl/",
+      "pos": "adj.",
+      "meaning": "可获得的；可用的",
+      "memory": "avail 有用；帮助 + able 能够的：能够拿来派上用场，就是 available → 可获得的；可用的。",
+      "sourceIndex": 779,
+      "id": "cause3-practical-3",
+      "category": "practical",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/practical/",
+      "cardIndex": 2
+    },
+    {
+      "word": "convenience",
+      "ipa": "/kənˈviːniəns/",
+      "pos": "n.",
+      "meaning": "便利；方便",
+      "memory": "convenient 是“方便的”，对应的名词就是 convenience → 便利；方便。",
+      "sourceIndex": 781,
+      "id": "cause3-practical-4",
+      "category": "practical",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/practical/",
+      "cardIndex": 3
+    }
+  ],
+  "detailVersion": "20260917-cause3-1"
+}

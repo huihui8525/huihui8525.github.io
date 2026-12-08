@@ -1,0 +1,1276 @@
+{
+  "route": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/applications/english2-2024/",
+  "blocks": [
+    {
+      "index": 0,
+      "text": "this pattern",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "数据特征",
+      "items": [
+        {
+          "id": "b0-w0",
+          "start": 5,
+          "end": 12,
+          "surface": "pattern",
+          "lemma": "pattern",
+          "context": "上述图表呈现的数据格局；用来概括前文描述的数据特征。此处“this pattern”表示“上述数据格局”。",
+          "detail": {
+            "ipa": "/ˈpætərn/",
+            "pos": "n.",
+            "common": "模式；规律；图案；分布格局",
+            "context": "上述图表呈现的数据格局；用来概括前文描述的数据特征。此处“this pattern”表示“上述数据格局”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "respondents' generally positive views",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "数据特征",
+      "items": [
+        {
+          "id": "b1-w0",
+          "start": 0,
+          "end": 11,
+          "surface": "respondents",
+          "lemma": "respondent",
+          "context": "受访者；指参加调查并作出回答的人。此处“respondents' generally positive views”表示“受访者总体积极的看法”。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-9",
+          "ipa": "/rɪˈspɒndənt/",
+          "pos": "n.",
+          "meaning": "受访者；回答者",
+          "memory": "respond 回答；回应 + ent 人：负责 respond、作出回答的那个人，就是 respondent → 受访者；回答者。",
+          "sourceWord": "respondent"
+        },
+        {
+          "id": "b1-w1",
+          "start": 13,
+          "end": 22,
+          "surface": "generally",
+          "lemma": "generally",
+          "context": "总体上、普遍地；修饰 positive，概括受访者整体的评价倾向。此处“respondents' generally positive views”表示“受访者总体积极的看法”。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-10",
+          "ipa": "/ˈdʒenrəli/",
+          "pos": "adv.",
+          "meaning": "总体上；通常",
+          "memory": "gene 基因 + rally 集会：把各种 gene 都 rally 聚到一起，从整体来看 → 总体上；通常。",
+          "sourceWord": "generally"
+        },
+        {
+          "id": "b1-w2",
+          "start": 23,
+          "end": 31,
+          "surface": "positive",
+          "lemma": "positive",
+          "context": "积极的、正面的；这里形容受访者对主题的评价。此处“respondents' generally positive views”表示“受访者总体积极的看法”。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-11",
+          "ipa": "/ˈpɒzətɪv/",
+          "pos": "adj.",
+          "meaning": "积极的；正面的",
+          "memory": "po + sit 坐 + ive：sit 坐得端正，心态也摆正，给出正面的评价 → 积极的；正面的。",
+          "sourceWord": "positive"
+        },
+        {
+          "id": "b1-w3",
+          "start": 32,
+          "end": 37,
+          "surface": "views",
+          "lemma": "view",
+          "context": "看法、评价；这里指受访者对图表主题的意见，不是景色。此处“respondents' generally positive views”表示“受访者总体积极的看法”。",
+          "detail": {
+            "ipa": "/vjuːz/",
+            "pos": "n.",
+            "common": "看法；观点；视野；景色",
+            "form": "view 的复数形式",
+            "context": "看法、评价；这里指受访者对图表主题的意见，不是景色。此处“respondents' generally positive views”表示“受访者总体积极的看法”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "respondents' generally positive views of labor-practice courses",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "数据特征",
+      "items": [
+        {
+          "id": "b2-w0",
+          "start": 0,
+          "end": 11,
+          "surface": "respondents",
+          "lemma": "respondent",
+          "context": "受访者；指参加调查并作出回答的人。此处“respondents' generally positive views of labor-practice courses”表示“受访者对劳动实践课程总体积极的看法”。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-9",
+          "ipa": "/rɪˈspɒndənt/",
+          "pos": "n.",
+          "meaning": "受访者；回答者",
+          "memory": "respond 回答；回应 + ent 人：负责 respond、作出回答的那个人，就是 respondent → 受访者；回答者。",
+          "sourceWord": "respondent"
+        },
+        {
+          "id": "b2-w1",
+          "start": 13,
+          "end": 22,
+          "surface": "generally",
+          "lemma": "generally",
+          "context": "总体上、普遍地；修饰 positive，概括受访者整体的评价倾向。此处“respondents' generally positive views of labor-practice courses”表示“受访者对劳动实践课程总体积极的看法”。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-10",
+          "ipa": "/ˈdʒenrəli/",
+          "pos": "adv.",
+          "meaning": "总体上；通常",
+          "memory": "gene 基因 + rally 集会：把各种 gene 都 rally 聚到一起，从整体来看 → 总体上；通常。",
+          "sourceWord": "generally"
+        },
+        {
+          "id": "b2-w2",
+          "start": 23,
+          "end": 31,
+          "surface": "positive",
+          "lemma": "positive",
+          "context": "积极的、正面的；这里形容受访者对主题的评价。此处“respondents' generally positive views of labor-practice courses”表示“受访者对劳动实践课程总体积极的看法”。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-11",
+          "ipa": "/ˈpɒzətɪv/",
+          "pos": "adj.",
+          "meaning": "积极的；正面的",
+          "memory": "po + sit 坐 + ive：sit 坐得端正，心态也摆正，给出正面的评价 → 积极的；正面的。",
+          "sourceWord": "positive"
+        },
+        {
+          "id": "b2-w3",
+          "start": 32,
+          "end": 37,
+          "surface": "views",
+          "lemma": "view",
+          "context": "看法、评价；这里指受访者对图表主题的意见，不是景色。此处“respondents' generally positive views of labor-practice courses”表示“受访者对劳动实践课程总体积极的看法”。",
+          "detail": {
+            "ipa": "/vjuːz/",
+            "pos": "n.",
+            "common": "看法；观点；视野；景色",
+            "form": "view 的复数形式",
+            "context": "看法、评价；这里指受访者对图表主题的意见，不是景色。此处“respondents' generally positive views of labor-practice courses”表示“受访者对劳动实践课程总体积极的看法”。"
+          }
+        },
+        {
+          "id": "b2-w4",
+          "start": 41,
+          "end": 55,
+          "surface": "labor-practice",
+          "lemma": "labor-practice",
+          "context": "劳动实践的（复合修饰语）。此处“respondents' generally positive views of labor-practice courses”表示“受访者对劳动实践课程总体积极的看法”。",
+          "detail": {
+            "ipa": "/ˌleɪbərˈpræktɪs/",
+            "pos": "adj.",
+            "common": "劳动实践的（复合修饰语）",
+            "context": "劳动实践的（复合修饰语）。此处“respondents' generally positive views of labor-practice courses”表示“受访者对劳动实践课程总体积极的看法”。"
+          }
+        },
+        {
+          "id": "b2-w5",
+          "start": 56,
+          "end": 63,
+          "surface": "courses",
+          "lemma": "course",
+          "context": "课程。此处“respondents' generally positive views of labor-practice courses”表示“受访者对劳动实践课程总体积极的看法”。",
+          "detail": {
+            "ipa": "/kɔːrsɪz/",
+            "pos": "n.",
+            "common": "课程；过程；路线",
+            "form": "course 的复数形式",
+            "context": "课程。此处“respondents' generally positive views of labor-practice courses”表示“受访者对劳动实践课程总体积极的看法”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "improving students' practical skills",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "ABC 短语 · 三档共用",
+      "items": [
+        {
+          "id": "b3-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "improving",
+          "lemma": "improve",
+          "context": "改善。此处“improving students' practical skills”表示“提升学生的实践能力”。",
+          "detail": {
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "form": "improve 的 -ing 形式，表示相应动作或持续状态",
+            "context": "改善。此处“improving students' practical skills”表示“提升学生的实践能力”。"
+          }
+        },
+        {
+          "id": "b3-w1",
+          "start": 10,
+          "end": 18,
+          "surface": "students",
+          "lemma": "student",
+          "context": "学生。此处“improving students' practical skills”表示“提升学生的实践能力”。",
+          "detail": {
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生；学习者",
+            "form": "student 的复数形式",
+            "context": "学生。此处“improving students' practical skills”表示“提升学生的实践能力”。"
+          }
+        },
+        {
+          "id": "b3-w2",
+          "start": 20,
+          "end": 29,
+          "surface": "practical",
+          "lemma": "practical",
+          "context": "实践的、实用的；说明技能、知识或经验能够在实际生活和工作中运用。此处“improving students' practical skills”表示“提升学生的实践能力”。",
+          "detail": {
+            "ipa": "/ˈpræktɪkəl/",
+            "pos": "adj.",
+            "common": "实际的；实践的；实用的",
+            "context": "实践的、实用的；说明技能、知识或经验能够在实际生活和工作中运用。此处“improving students' practical skills”表示“提升学生的实践能力”。"
+          }
+        },
+        {
+          "id": "b3-w3",
+          "start": 30,
+          "end": 36,
+          "surface": "skills",
+          "lemma": "skill",
+          "context": "技能。此处“improving students' practical skills”表示“提升学生的实践能力”。",
+          "detail": {
+            "ipa": "/skɪlz/",
+            "pos": "n.",
+            "common": "技能；技巧；能力",
+            "form": "skill 的复数形式",
+            "context": "技能。此处“improving students' practical skills”表示“提升学生的实践能力”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "broadening their horizons",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "ABC 短语 · 三档共用",
+      "items": [
+        {
+          "id": "b4-w0",
+          "start": 0,
+          "end": 10,
+          "surface": "broadening",
+          "lemma": "broaden",
+          "context": "拓宽。此处“broadening their horizons”表示“开阔他们的视野”。",
+          "detail": {
+            "ipa": "/ˈbrɔːdənɪŋ/",
+            "pos": "v.",
+            "common": "拓宽；扩大；增长（知识、阅历等）",
+            "form": "broaden 的 -ing 形式，表示相应动作或持续状态",
+            "context": "拓宽。此处“broadening their horizons”表示“开阔他们的视野”。"
+          }
+        },
+        {
+          "id": "b4-w1",
+          "start": 17,
+          "end": 25,
+          "surface": "horizons",
+          "lemma": "horizon",
+          "context": "视野、眼界；broadening horizons 是比喻表达，不是拓宽实际地平线。此处“broadening their horizons”表示“开阔他们的视野”。",
+          "detail": {
+            "ipa": "/həˈraɪzənz/",
+            "pos": "n.",
+            "common": "地平线；视野；眼界",
+            "form": "horizon 的复数形式",
+            "context": "视野、眼界；broadening horizons 是比喻表达，不是拓宽实际地平线。此处“broadening their horizons”表示“开阔他们的视野”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "enriching their campus life",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "ABC 短语 · 三档共用",
+      "items": [
+        {
+          "id": "b5-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "enriching",
+          "lemma": "enrich",
+          "context": "丰富。此处“enriching their campus life”表示“丰富他们的校园生活”。",
+          "detail": {
+            "ipa": "/ɪnˈrɪtʃɪŋ/",
+            "pos": "v.",
+            "common": "丰富；充实；使更有价值",
+            "form": "enrich 的 -ing 形式，表示相应动作或持续状态",
+            "context": "丰富。此处“enriching their campus life”表示“丰富他们的校园生活”。"
+          }
+        },
+        {
+          "id": "b5-w1",
+          "start": 16,
+          "end": 22,
+          "surface": "campus",
+          "lemma": "campus",
+          "context": "校园。此处“enriching their campus life”表示“丰富他们的校园生活”。",
+          "detail": {
+            "ipa": "/ˈkæmpəs/",
+            "pos": "n.",
+            "common": "校园；校区",
+            "context": "校园。此处“enriching their campus life”表示“丰富他们的校园生活”。"
+          }
+        },
+        {
+          "id": "b5-w2",
+          "start": 23,
+          "end": 27,
+          "surface": "life",
+          "lemma": "life",
+          "context": "生命。此处“enriching their campus life”表示“丰富他们的校园生活”。",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生命；生活；人生",
+            "context": "生命。此处“enriching their campus life”表示“丰富他们的校园生活”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "First and foremost, this pattern can partly be explained by the tangible benefits, including improving students' practical skills, broadening their horizons and enriching their campus life.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "reason-english-block",
+      "section": "三档完整句",
+      "items": [
+        {
+          "id": "b6-w0",
+          "start": 10,
+          "end": 18,
+          "surface": "foremost",
+          "lemma": "foremost",
+          "context": "与 first and 构成“首先／首要的是”，用来引出第一个原因。",
+          "detail": {
+            "ipa": "/ˈfɔːrmoʊst/",
+            "pos": "adv.",
+            "common": "首先；首要地",
+            "context": "与 first and 构成“首先／首要的是”，用来引出第一个原因。"
+          }
+        },
+        {
+          "id": "b6-w1",
+          "start": 25,
+          "end": 32,
+          "surface": "pattern",
+          "lemma": "pattern",
+          "context": "上述图表呈现的数据格局；用来概括前文描述的数据特征。此处“this pattern”表示“上述数据格局”。",
+          "detail": {
+            "ipa": "/ˈpætərn/",
+            "pos": "n.",
+            "common": "模式；规律；图案；分布格局",
+            "context": "上述图表呈现的数据格局；用来概括前文描述的数据特征。此处“this pattern”表示“上述数据格局”。"
+          }
+        },
+        {
+          "id": "b6-w2",
+          "start": 37,
+          "end": 43,
+          "surface": "partly",
+          "lemma": "partly",
+          "context": "在一定程度上；说明益处可以解释这一现象的一部分原因，并不是唯一原因。",
+          "detail": {
+            "ipa": "/ˈpɑːrtli/",
+            "pos": "adv.",
+            "common": "部分地；在一定程度上",
+            "context": "在一定程度上；说明益处可以解释这一现象的一部分原因，并不是唯一原因。"
+          }
+        },
+        {
+          "id": "b6-w3",
+          "start": 47,
+          "end": 56,
+          "surface": "explained",
+          "lemma": "explain",
+          "context": "解释；此处为被动表达 explained by，表示数据特征可以用后面的益处来解释。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-0",
+          "ipa": "/ɪkˈspleɪn/",
+          "pos": "v.",
+          "meaning": "解释；说明",
+          "memory": "plain 清楚的；明白的：把一件事情说得 plain、说清楚，就是 explain → 解释；说明。",
+          "sourceWord": "explain"
+        },
+        {
+          "id": "b6-w4",
+          "start": 64,
+          "end": 72,
+          "surface": "tangible",
+          "lemma": "tangible",
+          "context": "切实的、实际可感受到的；修饰 benefits，强调实际好处。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-1",
+          "ipa": "/ˈtændʒəbl/",
+          "pos": "adj.",
+          "meaning": "切实的；有形的",
+          "memory": "tang “烫” + ible 能……的：能“烫”到手、能真切感受到，说明不是虚的 → 切实的；有形的。",
+          "sourceWord": "tangible"
+        },
+        {
+          "id": "b6-w5",
+          "start": 73,
+          "end": 81,
+          "surface": "benefits",
+          "lemma": "benefit",
+          "context": "益处、好处；这里指人们从产品、服务或活动中获得的实际好处。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-2",
+          "ipa": "/ˈbenɪfɪt/",
+          "pos": "n.",
+          "meaning": "益处；好处",
+          "memory": "Be 变 + ne 能 + fit，重点抓 fit 健康的；合适的：能让你变得更 fit，就是一种 benefit → 益处；好处。",
+          "sourceWord": "benefit"
+        },
+        {
+          "id": "b6-w6",
+          "start": 83,
+          "end": 92,
+          "surface": "including",
+          "lemma": "including",
+          "context": "包括；引出三项具体益处 A、B 和 C。",
+          "detail": {
+            "ipa": "/ɪnˈkluːdɪŋ/",
+            "pos": "prep.",
+            "common": "包括；包含在内",
+            "context": "包括；引出三项具体益处 A、B 和 C。"
+          }
+        },
+        {
+          "id": "b6-w7",
+          "start": 93,
+          "end": 102,
+          "surface": "improving",
+          "lemma": "improve",
+          "context": "改善。此处“improving students' practical skills”表示“提升学生的实践能力”。",
+          "detail": {
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "form": "improve 的 -ing 形式，表示相应动作或持续状态",
+            "context": "改善。此处“improving students' practical skills”表示“提升学生的实践能力”。"
+          }
+        },
+        {
+          "id": "b6-w8",
+          "start": 103,
+          "end": 111,
+          "surface": "students",
+          "lemma": "student",
+          "context": "学生。此处“improving students' practical skills”表示“提升学生的实践能力”。",
+          "detail": {
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生；学习者",
+            "form": "student 的复数形式",
+            "context": "学生。此处“improving students' practical skills”表示“提升学生的实践能力”。"
+          }
+        },
+        {
+          "id": "b6-w9",
+          "start": 113,
+          "end": 122,
+          "surface": "practical",
+          "lemma": "practical",
+          "context": "实践的、实用的；说明技能、知识或经验能够在实际生活和工作中运用。此处“improving students' practical skills”表示“提升学生的实践能力”。",
+          "detail": {
+            "ipa": "/ˈpræktɪkəl/",
+            "pos": "adj.",
+            "common": "实际的；实践的；实用的",
+            "context": "实践的、实用的；说明技能、知识或经验能够在实际生活和工作中运用。此处“improving students' practical skills”表示“提升学生的实践能力”。"
+          }
+        },
+        {
+          "id": "b6-w10",
+          "start": 123,
+          "end": 129,
+          "surface": "skills",
+          "lemma": "skill",
+          "context": "技能。此处“improving students' practical skills”表示“提升学生的实践能力”。",
+          "detail": {
+            "ipa": "/skɪlz/",
+            "pos": "n.",
+            "common": "技能；技巧；能力",
+            "form": "skill 的复数形式",
+            "context": "技能。此处“improving students' practical skills”表示“提升学生的实践能力”。"
+          }
+        },
+        {
+          "id": "b6-w11",
+          "start": 131,
+          "end": 141,
+          "surface": "broadening",
+          "lemma": "broaden",
+          "context": "拓宽。此处“broadening their horizons”表示“开阔他们的视野”。",
+          "detail": {
+            "ipa": "/ˈbrɔːdənɪŋ/",
+            "pos": "v.",
+            "common": "拓宽；扩大；增长（知识、阅历等）",
+            "form": "broaden 的 -ing 形式，表示相应动作或持续状态",
+            "context": "拓宽。此处“broadening their horizons”表示“开阔他们的视野”。"
+          }
+        },
+        {
+          "id": "b6-w12",
+          "start": 148,
+          "end": 156,
+          "surface": "horizons",
+          "lemma": "horizon",
+          "context": "视野、眼界；broadening horizons 是比喻表达，不是拓宽实际地平线。此处“broadening their horizons”表示“开阔他们的视野”。",
+          "detail": {
+            "ipa": "/həˈraɪzənz/",
+            "pos": "n.",
+            "common": "地平线；视野；眼界",
+            "form": "horizon 的复数形式",
+            "context": "视野、眼界；broadening horizons 是比喻表达，不是拓宽实际地平线。此处“broadening their horizons”表示“开阔他们的视野”。"
+          }
+        },
+        {
+          "id": "b6-w13",
+          "start": 161,
+          "end": 170,
+          "surface": "enriching",
+          "lemma": "enrich",
+          "context": "丰富。此处“enriching their campus life”表示“丰富他们的校园生活”。",
+          "detail": {
+            "ipa": "/ɪnˈrɪtʃɪŋ/",
+            "pos": "v.",
+            "common": "丰富；充实；使更有价值",
+            "form": "enrich 的 -ing 形式，表示相应动作或持续状态",
+            "context": "丰富。此处“enriching their campus life”表示“丰富他们的校园生活”。"
+          }
+        },
+        {
+          "id": "b6-w14",
+          "start": 177,
+          "end": 183,
+          "surface": "campus",
+          "lemma": "campus",
+          "context": "校园。此处“enriching their campus life”表示“丰富他们的校园生活”。",
+          "detail": {
+            "ipa": "/ˈkæmpəs/",
+            "pos": "n.",
+            "common": "校园；校区",
+            "context": "校园。此处“enriching their campus life”表示“丰富他们的校园生活”。"
+          }
+        },
+        {
+          "id": "b6-w15",
+          "start": 184,
+          "end": 188,
+          "surface": "life",
+          "lemma": "life",
+          "context": "生命。此处“enriching their campus life”表示“丰富他们的校园生活”。",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生命；生活；人生",
+            "context": "生命。此处“enriching their campus life”表示“丰富他们的校园生活”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "First and foremost, respondents' generally positive views can partly be explained by the tangible benefits, including improving students' practical skills, broadening their horizons and enriching their campus life.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "reason-english-block",
+      "section": "三档完整句",
+      "items": [
+        {
+          "id": "b7-w0",
+          "start": 10,
+          "end": 18,
+          "surface": "foremost",
+          "lemma": "foremost",
+          "context": "与 first and 构成“首先／首要的是”，用来引出第一个原因。",
+          "detail": {
+            "ipa": "/ˈfɔːrmoʊst/",
+            "pos": "adv.",
+            "common": "首先；首要地",
+            "context": "与 first and 构成“首先／首要的是”，用来引出第一个原因。"
+          }
+        },
+        {
+          "id": "b7-w1",
+          "start": 20,
+          "end": 31,
+          "surface": "respondents",
+          "lemma": "respondent",
+          "context": "受访者；指参加调查并作出回答的人。此处“respondents' generally positive views”表示“受访者总体积极的看法”。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-9",
+          "ipa": "/rɪˈspɒndənt/",
+          "pos": "n.",
+          "meaning": "受访者；回答者",
+          "memory": "respond 回答；回应 + ent 人：负责 respond、作出回答的那个人，就是 respondent → 受访者；回答者。",
+          "sourceWord": "respondent"
+        },
+        {
+          "id": "b7-w2",
+          "start": 33,
+          "end": 42,
+          "surface": "generally",
+          "lemma": "generally",
+          "context": "总体上、普遍地；修饰 positive，概括受访者整体的评价倾向。此处“respondents' generally positive views”表示“受访者总体积极的看法”。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-10",
+          "ipa": "/ˈdʒenrəli/",
+          "pos": "adv.",
+          "meaning": "总体上；通常",
+          "memory": "gene 基因 + rally 集会：把各种 gene 都 rally 聚到一起，从整体来看 → 总体上；通常。",
+          "sourceWord": "generally"
+        },
+        {
+          "id": "b7-w3",
+          "start": 43,
+          "end": 51,
+          "surface": "positive",
+          "lemma": "positive",
+          "context": "积极的、正面的；这里形容受访者对主题的评价。此处“respondents' generally positive views”表示“受访者总体积极的看法”。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-11",
+          "ipa": "/ˈpɒzətɪv/",
+          "pos": "adj.",
+          "meaning": "积极的；正面的",
+          "memory": "po + sit 坐 + ive：sit 坐得端正，心态也摆正，给出正面的评价 → 积极的；正面的。",
+          "sourceWord": "positive"
+        },
+        {
+          "id": "b7-w4",
+          "start": 52,
+          "end": 57,
+          "surface": "views",
+          "lemma": "view",
+          "context": "看法、评价；这里指受访者对图表主题的意见，不是景色。此处“respondents' generally positive views”表示“受访者总体积极的看法”。",
+          "detail": {
+            "ipa": "/vjuːz/",
+            "pos": "n.",
+            "common": "看法；观点；视野；景色",
+            "form": "view 的复数形式",
+            "context": "看法、评价；这里指受访者对图表主题的意见，不是景色。此处“respondents' generally positive views”表示“受访者总体积极的看法”。"
+          }
+        },
+        {
+          "id": "b7-w5",
+          "start": 62,
+          "end": 68,
+          "surface": "partly",
+          "lemma": "partly",
+          "context": "在一定程度上；说明益处可以解释这一现象的一部分原因，并不是唯一原因。",
+          "detail": {
+            "ipa": "/ˈpɑːrtli/",
+            "pos": "adv.",
+            "common": "部分地；在一定程度上",
+            "context": "在一定程度上；说明益处可以解释这一现象的一部分原因，并不是唯一原因。"
+          }
+        },
+        {
+          "id": "b7-w6",
+          "start": 72,
+          "end": 81,
+          "surface": "explained",
+          "lemma": "explain",
+          "context": "解释；此处为被动表达 explained by，表示数据特征可以用后面的益处来解释。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-0",
+          "ipa": "/ɪkˈspleɪn/",
+          "pos": "v.",
+          "meaning": "解释；说明",
+          "memory": "plain 清楚的；明白的：把一件事情说得 plain、说清楚，就是 explain → 解释；说明。",
+          "sourceWord": "explain"
+        },
+        {
+          "id": "b7-w7",
+          "start": 89,
+          "end": 97,
+          "surface": "tangible",
+          "lemma": "tangible",
+          "context": "切实的、实际可感受到的；修饰 benefits，强调实际好处。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-1",
+          "ipa": "/ˈtændʒəbl/",
+          "pos": "adj.",
+          "meaning": "切实的；有形的",
+          "memory": "tang “烫” + ible 能……的：能“烫”到手、能真切感受到，说明不是虚的 → 切实的；有形的。",
+          "sourceWord": "tangible"
+        },
+        {
+          "id": "b7-w8",
+          "start": 98,
+          "end": 106,
+          "surface": "benefits",
+          "lemma": "benefit",
+          "context": "益处、好处；这里指人们从产品、服务或活动中获得的实际好处。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-2",
+          "ipa": "/ˈbenɪfɪt/",
+          "pos": "n.",
+          "meaning": "益处；好处",
+          "memory": "Be 变 + ne 能 + fit，重点抓 fit 健康的；合适的：能让你变得更 fit，就是一种 benefit → 益处；好处。",
+          "sourceWord": "benefit"
+        },
+        {
+          "id": "b7-w9",
+          "start": 108,
+          "end": 117,
+          "surface": "including",
+          "lemma": "including",
+          "context": "包括；引出三项具体益处 A、B 和 C。",
+          "detail": {
+            "ipa": "/ɪnˈkluːdɪŋ/",
+            "pos": "prep.",
+            "common": "包括；包含在内",
+            "context": "包括；引出三项具体益处 A、B 和 C。"
+          }
+        },
+        {
+          "id": "b7-w10",
+          "start": 118,
+          "end": 127,
+          "surface": "improving",
+          "lemma": "improve",
+          "context": "改善。此处“improving students' practical skills”表示“提升学生的实践能力”。",
+          "detail": {
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "form": "improve 的 -ing 形式，表示相应动作或持续状态",
+            "context": "改善。此处“improving students' practical skills”表示“提升学生的实践能力”。"
+          }
+        },
+        {
+          "id": "b7-w11",
+          "start": 128,
+          "end": 136,
+          "surface": "students",
+          "lemma": "student",
+          "context": "学生。此处“improving students' practical skills”表示“提升学生的实践能力”。",
+          "detail": {
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生；学习者",
+            "form": "student 的复数形式",
+            "context": "学生。此处“improving students' practical skills”表示“提升学生的实践能力”。"
+          }
+        },
+        {
+          "id": "b7-w12",
+          "start": 138,
+          "end": 147,
+          "surface": "practical",
+          "lemma": "practical",
+          "context": "实践的、实用的；说明技能、知识或经验能够在实际生活和工作中运用。此处“improving students' practical skills”表示“提升学生的实践能力”。",
+          "detail": {
+            "ipa": "/ˈpræktɪkəl/",
+            "pos": "adj.",
+            "common": "实际的；实践的；实用的",
+            "context": "实践的、实用的；说明技能、知识或经验能够在实际生活和工作中运用。此处“improving students' practical skills”表示“提升学生的实践能力”。"
+          }
+        },
+        {
+          "id": "b7-w13",
+          "start": 148,
+          "end": 154,
+          "surface": "skills",
+          "lemma": "skill",
+          "context": "技能。此处“improving students' practical skills”表示“提升学生的实践能力”。",
+          "detail": {
+            "ipa": "/skɪlz/",
+            "pos": "n.",
+            "common": "技能；技巧；能力",
+            "form": "skill 的复数形式",
+            "context": "技能。此处“improving students' practical skills”表示“提升学生的实践能力”。"
+          }
+        },
+        {
+          "id": "b7-w14",
+          "start": 156,
+          "end": 166,
+          "surface": "broadening",
+          "lemma": "broaden",
+          "context": "拓宽。此处“broadening their horizons”表示“开阔他们的视野”。",
+          "detail": {
+            "ipa": "/ˈbrɔːdənɪŋ/",
+            "pos": "v.",
+            "common": "拓宽；扩大；增长（知识、阅历等）",
+            "form": "broaden 的 -ing 形式，表示相应动作或持续状态",
+            "context": "拓宽。此处“broadening their horizons”表示“开阔他们的视野”。"
+          }
+        },
+        {
+          "id": "b7-w15",
+          "start": 173,
+          "end": 181,
+          "surface": "horizons",
+          "lemma": "horizon",
+          "context": "视野、眼界；broadening horizons 是比喻表达，不是拓宽实际地平线。此处“broadening their horizons”表示“开阔他们的视野”。",
+          "detail": {
+            "ipa": "/həˈraɪzənz/",
+            "pos": "n.",
+            "common": "地平线；视野；眼界",
+            "form": "horizon 的复数形式",
+            "context": "视野、眼界；broadening horizons 是比喻表达，不是拓宽实际地平线。此处“broadening their horizons”表示“开阔他们的视野”。"
+          }
+        },
+        {
+          "id": "b7-w16",
+          "start": 186,
+          "end": 195,
+          "surface": "enriching",
+          "lemma": "enrich",
+          "context": "丰富。此处“enriching their campus life”表示“丰富他们的校园生活”。",
+          "detail": {
+            "ipa": "/ɪnˈrɪtʃɪŋ/",
+            "pos": "v.",
+            "common": "丰富；充实；使更有价值",
+            "form": "enrich 的 -ing 形式，表示相应动作或持续状态",
+            "context": "丰富。此处“enriching their campus life”表示“丰富他们的校园生活”。"
+          }
+        },
+        {
+          "id": "b7-w17",
+          "start": 202,
+          "end": 208,
+          "surface": "campus",
+          "lemma": "campus",
+          "context": "校园。此处“enriching their campus life”表示“丰富他们的校园生活”。",
+          "detail": {
+            "ipa": "/ˈkæmpəs/",
+            "pos": "n.",
+            "common": "校园；校区",
+            "context": "校园。此处“enriching their campus life”表示“丰富他们的校园生活”。"
+          }
+        },
+        {
+          "id": "b7-w18",
+          "start": 209,
+          "end": 213,
+          "surface": "life",
+          "lemma": "life",
+          "context": "生命。此处“enriching their campus life”表示“丰富他们的校园生活”。",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生命；生活；人生",
+            "context": "生命。此处“enriching their campus life”表示“丰富他们的校园生活”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "First and foremost, respondents' generally positive views of labor-practice courses can partly be explained by the tangible benefits, including improving students' practical skills, broadening their horizons and enriching their campus life.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "reason-english-block",
+      "section": "三档完整句",
+      "items": [
+        {
+          "id": "b8-w0",
+          "start": 10,
+          "end": 18,
+          "surface": "foremost",
+          "lemma": "foremost",
+          "context": "与 first and 构成“首先／首要的是”，用来引出第一个原因。",
+          "detail": {
+            "ipa": "/ˈfɔːrmoʊst/",
+            "pos": "adv.",
+            "common": "首先；首要地",
+            "context": "与 first and 构成“首先／首要的是”，用来引出第一个原因。"
+          }
+        },
+        {
+          "id": "b8-w1",
+          "start": 20,
+          "end": 31,
+          "surface": "respondents",
+          "lemma": "respondent",
+          "context": "受访者；指参加调查并作出回答的人。此处“respondents' generally positive views of labor-practice courses”表示“受访者对劳动实践课程总体积极的看法”。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-9",
+          "ipa": "/rɪˈspɒndənt/",
+          "pos": "n.",
+          "meaning": "受访者；回答者",
+          "memory": "respond 回答；回应 + ent 人：负责 respond、作出回答的那个人，就是 respondent → 受访者；回答者。",
+          "sourceWord": "respondent"
+        },
+        {
+          "id": "b8-w2",
+          "start": 33,
+          "end": 42,
+          "surface": "generally",
+          "lemma": "generally",
+          "context": "总体上、普遍地；修饰 positive，概括受访者整体的评价倾向。此处“respondents' generally positive views of labor-practice courses”表示“受访者对劳动实践课程总体积极的看法”。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-10",
+          "ipa": "/ˈdʒenrəli/",
+          "pos": "adv.",
+          "meaning": "总体上；通常",
+          "memory": "gene 基因 + rally 集会：把各种 gene 都 rally 聚到一起，从整体来看 → 总体上；通常。",
+          "sourceWord": "generally"
+        },
+        {
+          "id": "b8-w3",
+          "start": 43,
+          "end": 51,
+          "surface": "positive",
+          "lemma": "positive",
+          "context": "积极的、正面的；这里形容受访者对主题的评价。此处“respondents' generally positive views of labor-practice courses”表示“受访者对劳动实践课程总体积极的看法”。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-11",
+          "ipa": "/ˈpɒzətɪv/",
+          "pos": "adj.",
+          "meaning": "积极的；正面的",
+          "memory": "po + sit 坐 + ive：sit 坐得端正，心态也摆正，给出正面的评价 → 积极的；正面的。",
+          "sourceWord": "positive"
+        },
+        {
+          "id": "b8-w4",
+          "start": 52,
+          "end": 57,
+          "surface": "views",
+          "lemma": "view",
+          "context": "看法、评价；这里指受访者对图表主题的意见，不是景色。此处“respondents' generally positive views of labor-practice courses”表示“受访者对劳动实践课程总体积极的看法”。",
+          "detail": {
+            "ipa": "/vjuːz/",
+            "pos": "n.",
+            "common": "看法；观点；视野；景色",
+            "form": "view 的复数形式",
+            "context": "看法、评价；这里指受访者对图表主题的意见，不是景色。此处“respondents' generally positive views of labor-practice courses”表示“受访者对劳动实践课程总体积极的看法”。"
+          }
+        },
+        {
+          "id": "b8-w5",
+          "start": 61,
+          "end": 75,
+          "surface": "labor-practice",
+          "lemma": "labor-practice",
+          "context": "劳动实践的（复合修饰语）。此处“respondents' generally positive views of labor-practice courses”表示“受访者对劳动实践课程总体积极的看法”。",
+          "detail": {
+            "ipa": "/ˌleɪbərˈpræktɪs/",
+            "pos": "adj.",
+            "common": "劳动实践的（复合修饰语）",
+            "context": "劳动实践的（复合修饰语）。此处“respondents' generally positive views of labor-practice courses”表示“受访者对劳动实践课程总体积极的看法”。"
+          }
+        },
+        {
+          "id": "b8-w6",
+          "start": 76,
+          "end": 83,
+          "surface": "courses",
+          "lemma": "course",
+          "context": "课程。此处“respondents' generally positive views of labor-practice courses”表示“受访者对劳动实践课程总体积极的看法”。",
+          "detail": {
+            "ipa": "/kɔːrsɪz/",
+            "pos": "n.",
+            "common": "课程；过程；路线",
+            "form": "course 的复数形式",
+            "context": "课程。此处“respondents' generally positive views of labor-practice courses”表示“受访者对劳动实践课程总体积极的看法”。"
+          }
+        },
+        {
+          "id": "b8-w7",
+          "start": 88,
+          "end": 94,
+          "surface": "partly",
+          "lemma": "partly",
+          "context": "在一定程度上；说明益处可以解释这一现象的一部分原因，并不是唯一原因。",
+          "detail": {
+            "ipa": "/ˈpɑːrtli/",
+            "pos": "adv.",
+            "common": "部分地；在一定程度上",
+            "context": "在一定程度上；说明益处可以解释这一现象的一部分原因，并不是唯一原因。"
+          }
+        },
+        {
+          "id": "b8-w8",
+          "start": 98,
+          "end": 107,
+          "surface": "explained",
+          "lemma": "explain",
+          "context": "解释；此处为被动表达 explained by，表示数据特征可以用后面的益处来解释。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-0",
+          "ipa": "/ɪkˈspleɪn/",
+          "pos": "v.",
+          "meaning": "解释；说明",
+          "memory": "plain 清楚的；明白的：把一件事情说得 plain、说清楚，就是 explain → 解释；说明。",
+          "sourceWord": "explain"
+        },
+        {
+          "id": "b8-w9",
+          "start": 115,
+          "end": 123,
+          "surface": "tangible",
+          "lemma": "tangible",
+          "context": "切实的、实际可感受到的；修饰 benefits，强调实际好处。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-1",
+          "ipa": "/ˈtændʒəbl/",
+          "pos": "adj.",
+          "meaning": "切实的；有形的",
+          "memory": "tang “烫” + ible 能……的：能“烫”到手、能真切感受到，说明不是虚的 → 切实的；有形的。",
+          "sourceWord": "tangible"
+        },
+        {
+          "id": "b8-w10",
+          "start": 124,
+          "end": 132,
+          "surface": "benefits",
+          "lemma": "benefit",
+          "context": "益处、好处；这里指人们从产品、服务或活动中获得的实际好处。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-2",
+          "ipa": "/ˈbenɪfɪt/",
+          "pos": "n.",
+          "meaning": "益处；好处",
+          "memory": "Be 变 + ne 能 + fit，重点抓 fit 健康的；合适的：能让你变得更 fit，就是一种 benefit → 益处；好处。",
+          "sourceWord": "benefit"
+        },
+        {
+          "id": "b8-w11",
+          "start": 134,
+          "end": 143,
+          "surface": "including",
+          "lemma": "including",
+          "context": "包括；引出三项具体益处 A、B 和 C。",
+          "detail": {
+            "ipa": "/ɪnˈkluːdɪŋ/",
+            "pos": "prep.",
+            "common": "包括；包含在内",
+            "context": "包括；引出三项具体益处 A、B 和 C。"
+          }
+        },
+        {
+          "id": "b8-w12",
+          "start": 144,
+          "end": 153,
+          "surface": "improving",
+          "lemma": "improve",
+          "context": "改善。此处“improving students' practical skills”表示“提升学生的实践能力”。",
+          "detail": {
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "form": "improve 的 -ing 形式，表示相应动作或持续状态",
+            "context": "改善。此处“improving students' practical skills”表示“提升学生的实践能力”。"
+          }
+        },
+        {
+          "id": "b8-w13",
+          "start": 154,
+          "end": 162,
+          "surface": "students",
+          "lemma": "student",
+          "context": "学生。此处“improving students' practical skills”表示“提升学生的实践能力”。",
+          "detail": {
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生；学习者",
+            "form": "student 的复数形式",
+            "context": "学生。此处“improving students' practical skills”表示“提升学生的实践能力”。"
+          }
+        },
+        {
+          "id": "b8-w14",
+          "start": 164,
+          "end": 173,
+          "surface": "practical",
+          "lemma": "practical",
+          "context": "实践的、实用的；说明技能、知识或经验能够在实际生活和工作中运用。此处“improving students' practical skills”表示“提升学生的实践能力”。",
+          "detail": {
+            "ipa": "/ˈpræktɪkəl/",
+            "pos": "adj.",
+            "common": "实际的；实践的；实用的",
+            "context": "实践的、实用的；说明技能、知识或经验能够在实际生活和工作中运用。此处“improving students' practical skills”表示“提升学生的实践能力”。"
+          }
+        },
+        {
+          "id": "b8-w15",
+          "start": 174,
+          "end": 180,
+          "surface": "skills",
+          "lemma": "skill",
+          "context": "技能。此处“improving students' practical skills”表示“提升学生的实践能力”。",
+          "detail": {
+            "ipa": "/skɪlz/",
+            "pos": "n.",
+            "common": "技能；技巧；能力",
+            "form": "skill 的复数形式",
+            "context": "技能。此处“improving students' practical skills”表示“提升学生的实践能力”。"
+          }
+        },
+        {
+          "id": "b8-w16",
+          "start": 182,
+          "end": 192,
+          "surface": "broadening",
+          "lemma": "broaden",
+          "context": "拓宽。此处“broadening their horizons”表示“开阔他们的视野”。",
+          "detail": {
+            "ipa": "/ˈbrɔːdənɪŋ/",
+            "pos": "v.",
+            "common": "拓宽；扩大；增长（知识、阅历等）",
+            "form": "broaden 的 -ing 形式，表示相应动作或持续状态",
+            "context": "拓宽。此处“broadening their horizons”表示“开阔他们的视野”。"
+          }
+        },
+        {
+          "id": "b8-w17",
+          "start": 199,
+          "end": 207,
+          "surface": "horizons",
+          "lemma": "horizon",
+          "context": "视野、眼界；broadening horizons 是比喻表达，不是拓宽实际地平线。此处“broadening their horizons”表示“开阔他们的视野”。",
+          "detail": {
+            "ipa": "/həˈraɪzənz/",
+            "pos": "n.",
+            "common": "地平线；视野；眼界",
+            "form": "horizon 的复数形式",
+            "context": "视野、眼界；broadening horizons 是比喻表达，不是拓宽实际地平线。此处“broadening their horizons”表示“开阔他们的视野”。"
+          }
+        },
+        {
+          "id": "b8-w18",
+          "start": 212,
+          "end": 221,
+          "surface": "enriching",
+          "lemma": "enrich",
+          "context": "丰富。此处“enriching their campus life”表示“丰富他们的校园生活”。",
+          "detail": {
+            "ipa": "/ɪnˈrɪtʃɪŋ/",
+            "pos": "v.",
+            "common": "丰富；充实；使更有价值",
+            "form": "enrich 的 -ing 形式，表示相应动作或持续状态",
+            "context": "丰富。此处“enriching their campus life”表示“丰富他们的校园生活”。"
+          }
+        },
+        {
+          "id": "b8-w19",
+          "start": 228,
+          "end": 234,
+          "surface": "campus",
+          "lemma": "campus",
+          "context": "校园。此处“enriching their campus life”表示“丰富他们的校园生活”。",
+          "detail": {
+            "ipa": "/ˈkæmpəs/",
+            "pos": "n.",
+            "common": "校园；校区",
+            "context": "校园。此处“enriching their campus life”表示“丰富他们的校园生活”。"
+          }
+        },
+        {
+          "id": "b8-w20",
+          "start": 235,
+          "end": 239,
+          "surface": "life",
+          "lemma": "life",
+          "context": "生命。此处“enriching their campus life”表示“丰富他们的校园生活”。",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生命；生活；人生",
+            "context": "生命。此处“enriching their campus life”表示“丰富他们的校园生活”。"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-9",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 9,
+      "heading": "respondent  n. 受访者；回答者",
+      "word": "respondent",
+      "lemmas": [
+        "respondent"
+      ],
+      "ipa": "/rɪˈspɒndənt/",
+      "pos": "n.",
+      "meaning": "受访者；回答者",
+      "memory": "respond 回答；回应 + ent 人：负责 respond、作出回答的那个人，就是 respondent → 受访者；回答者。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-10",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 10,
+      "heading": "generally  adv. 总体上；通常",
+      "word": "generally",
+      "lemmas": [
+        "generally"
+      ],
+      "ipa": "/ˈdʒenrəli/",
+      "pos": "adv.",
+      "meaning": "总体上；通常",
+      "memory": "gene 基因 + rally 集会：把各种 gene 都 rally 聚到一起，从整体来看 → 总体上；通常。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-11",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 11,
+      "heading": "positive  adj. 积极的；正面的",
+      "word": "positive",
+      "lemmas": [
+        "positive"
+      ],
+      "ipa": "/ˈpɒzətɪv/",
+      "pos": "adj.",
+      "meaning": "积极的；正面的",
+      "memory": "po + sit 坐 + ive：sit 坐得端正，心态也摆正，给出正面的评价 → 积极的；正面的。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-0",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 0,
+      "heading": "explain  v. 解释；说明",
+      "word": "explain",
+      "lemmas": [
+        "explain"
+      ],
+      "ipa": "/ɪkˈspleɪn/",
+      "pos": "v.",
+      "meaning": "解释；说明",
+      "memory": "plain 清楚的；明白的：把一件事情说得 plain、说清楚，就是 explain → 解释；说明。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-1",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 1,
+      "heading": "tangible  adj. 切实的；有形的",
+      "word": "tangible",
+      "lemmas": [
+        "tangible"
+      ],
+      "ipa": "/ˈtændʒəbl/",
+      "pos": "adj.",
+      "meaning": "切实的；有形的",
+      "memory": "tang “烫” + ible 能……的：能“烫”到手、能真切感受到，说明不是虚的 → 切实的；有形的。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-2",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 2,
+      "heading": "benefit  n. 益处；好处",
+      "word": "benefit",
+      "lemmas": [
+        "benefit"
+      ],
+      "ipa": "/ˈbenɪfɪt/",
+      "pos": "n.",
+      "meaning": "益处；好处",
+      "memory": "Be 变 + ne 能 + fit，重点抓 fit 健康的；合适的：能让你变得更 fit，就是一种 benefit → 益处；好处。"
+    }
+  ],
+  "detailVersion": "20260917-benefit1"
+}

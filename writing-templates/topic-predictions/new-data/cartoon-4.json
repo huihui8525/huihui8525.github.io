@@ -1,0 +1,1904 @@
+{
+  "id": "cartoon-4",
+  "kind": "cartoon",
+  "number": 4,
+  "title": "让公共文化服务触手可及",
+  "pagePath": "/baoge/reading-review/writing-templates/topic-predictions/large/cartoon/4/",
+  "sections": [
+    {
+      "id": "section-1",
+      "title": "题干与漫画",
+      "style": "",
+      "blocks": [
+        "cartoon-4-b001"
+      ]
+    },
+    {
+      "id": "section-2",
+      "title": "主题词",
+      "style": "theme-block",
+      "blocks": [
+        "cartoon-4-b002"
+      ]
+    },
+    {
+      "id": "section-3",
+      "title": "漫画描述要素",
+      "style": "",
+      "blocks": [
+        "cartoon-4-b003",
+        "cartoon-4-b004",
+        "cartoon-4-b005",
+        "cartoon-4-b006",
+        "cartoon-4-b007",
+        "cartoon-4-b008",
+        "cartoon-4-b009",
+        "cartoon-4-b010"
+      ]
+    },
+    {
+      "id": "section-4",
+      "title": "第一段调用",
+      "style": "",
+      "blocks": [
+        "cartoon-4-b011"
+      ]
+    },
+    {
+      "id": "section-5",
+      "title": "SmileBar记忆密码",
+      "style": "cause-block",
+      "blocks": [
+        "cartoon-4-b012",
+        "cartoon-4-b013",
+        "cartoon-4-b014"
+      ]
+    },
+    {
+      "id": "section-6",
+      "title": "主题词的不同表达",
+      "style": "theme-block",
+      "blocks": [
+        "cartoon-4-b015",
+        "cartoon-4-b016",
+        "cartoon-4-b017",
+        "cartoon-4-b018"
+      ]
+    },
+    {
+      "id": "section-7",
+      "title": "研究句",
+      "style": "",
+      "blocks": [
+        "cartoon-4-b019",
+        "cartoon-4-b020"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "id": "cartoon-4-b001",
+      "text": "Write an essay of 160–200 words based on the following cartoon. In your essay, you should\n1) describe the cartoon briefly,\n2) interpret its intended meaning, and\n3) give your comments.\nWrite your answer on the ANSWER SHEET. (20 points)",
+      "cn": "",
+      "label": "写作要求",
+      "mode": "prompt",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "Write",
+          "key": "write",
+          "audioId": "n0001"
+        },
+        {
+          "start": 6,
+          "end": 8,
+          "surface": "an",
+          "key": "an",
+          "audioId": "n0002"
+        },
+        {
+          "start": 9,
+          "end": 14,
+          "surface": "essay",
+          "key": "essay",
+          "audioId": "n0003"
+        },
+        {
+          "start": 15,
+          "end": 17,
+          "surface": "of",
+          "key": "of",
+          "audioId": "n0004"
+        },
+        {
+          "start": 26,
+          "end": 31,
+          "surface": "words",
+          "key": "words",
+          "audioId": "n0005"
+        },
+        {
+          "start": 32,
+          "end": 37,
+          "surface": "based",
+          "key": "based",
+          "audioId": "n0006"
+        },
+        {
+          "start": 38,
+          "end": 40,
+          "surface": "on",
+          "key": "on",
+          "audioId": "n0007"
+        },
+        {
+          "start": 41,
+          "end": 44,
+          "surface": "the",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 45,
+          "end": 54,
+          "surface": "following",
+          "key": "following",
+          "audioId": "n0009"
+        },
+        {
+          "start": 55,
+          "end": 62,
+          "surface": "cartoon",
+          "key": "cartoon",
+          "audioId": "n0010"
+        },
+        {
+          "start": 64,
+          "end": 66,
+          "surface": "In",
+          "key": "in",
+          "audioId": "n0011"
+        },
+        {
+          "start": 67,
+          "end": 71,
+          "surface": "your",
+          "key": "your",
+          "audioId": "n0012"
+        },
+        {
+          "start": 72,
+          "end": 77,
+          "surface": "essay",
+          "key": "essay",
+          "audioId": "n0003"
+        },
+        {
+          "start": 79,
+          "end": 82,
+          "surface": "you",
+          "key": "you",
+          "audioId": "n0013"
+        },
+        {
+          "start": 83,
+          "end": 89,
+          "surface": "should",
+          "key": "should",
+          "audioId": "n0014"
+        },
+        {
+          "start": 93,
+          "end": 101,
+          "surface": "describe",
+          "key": "describe",
+          "audioId": "n0015"
+        },
+        {
+          "start": 102,
+          "end": 105,
+          "surface": "the",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 106,
+          "end": 113,
+          "surface": "cartoon",
+          "key": "cartoon",
+          "audioId": "n0010"
+        },
+        {
+          "start": 114,
+          "end": 121,
+          "surface": "briefly",
+          "key": "briefly",
+          "audioId": "n0016"
+        },
+        {
+          "start": 126,
+          "end": 135,
+          "surface": "interpret",
+          "key": "interpret",
+          "audioId": "n0017"
+        },
+        {
+          "start": 136,
+          "end": 139,
+          "surface": "its",
+          "key": "its",
+          "audioId": "n0018"
+        },
+        {
+          "start": 140,
+          "end": 148,
+          "surface": "intended",
+          "key": "intended",
+          "audioId": "n0019"
+        },
+        {
+          "start": 149,
+          "end": 156,
+          "surface": "meaning",
+          "key": "meaning",
+          "audioId": "n0020"
+        },
+        {
+          "start": 158,
+          "end": 161,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 165,
+          "end": 169,
+          "surface": "give",
+          "key": "give",
+          "audioId": "n0022"
+        },
+        {
+          "start": 170,
+          "end": 174,
+          "surface": "your",
+          "key": "your",
+          "audioId": "n0012"
+        },
+        {
+          "start": 175,
+          "end": 183,
+          "surface": "comments",
+          "key": "comments",
+          "audioId": "n0023"
+        },
+        {
+          "start": 185,
+          "end": 190,
+          "surface": "Write",
+          "key": "write",
+          "audioId": "n0001"
+        },
+        {
+          "start": 191,
+          "end": 195,
+          "surface": "your",
+          "key": "your",
+          "audioId": "n0012"
+        },
+        {
+          "start": 196,
+          "end": 202,
+          "surface": "answer",
+          "key": "answer",
+          "audioId": "n0024"
+        },
+        {
+          "start": 203,
+          "end": 205,
+          "surface": "on",
+          "key": "on",
+          "audioId": "n0007"
+        },
+        {
+          "start": 206,
+          "end": 209,
+          "surface": "the",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 210,
+          "end": 216,
+          "surface": "ANSWER",
+          "key": "answer",
+          "audioId": "n0024"
+        },
+        {
+          "start": 217,
+          "end": 222,
+          "surface": "SHEET",
+          "key": "sheet",
+          "audioId": "n0025"
+        },
+        {
+          "start": 228,
+          "end": 234,
+          "surface": "points",
+          "key": "points",
+          "audioId": "n0026"
+        }
+      ]
+    },
+    {
+      "id": "cartoon-4-b002",
+      "text": "accessible public cultural services",
+      "cn": "便利可及的公共文化服务",
+      "label": "",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "accessible",
+          "key": "accessible",
+          "audioId": "n0232"
+        },
+        {
+          "start": 11,
+          "end": 17,
+          "surface": "public",
+          "key": "public",
+          "audioId": "n0233"
+        },
+        {
+          "start": 18,
+          "end": 26,
+          "surface": "cultural",
+          "key": "cultural",
+          "audioId": "n0203"
+        },
+        {
+          "start": 27,
+          "end": 35,
+          "surface": "services",
+          "key": "services",
+          "audioId": "n0234"
+        }
+      ],
+      "audioId": "n0235"
+    },
+    {
+      "id": "cartoon-4-b003",
+      "text": "beside a bookcase",
+      "cn": "在书架旁",
+      "label": "位置",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "beside",
+          "key": "beside",
+          "audioId": "n0236"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "surface": "a",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 9,
+          "end": 17,
+          "surface": "bookcase",
+          "key": "bookcase",
+          "audioId": "n0237"
+        }
+      ],
+      "audioId": "n0238"
+    },
+    {
+      "id": "cartoon-4-b004",
+      "text": "an elderly resident",
+      "cn": "一位老年居民",
+      "label": "对象1",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 2,
+          "surface": "an",
+          "key": "an",
+          "audioId": "n0002"
+        },
+        {
+          "start": 3,
+          "end": 10,
+          "surface": "elderly",
+          "key": "elderly",
+          "audioId": "n0176"
+        },
+        {
+          "start": 11,
+          "end": 19,
+          "surface": "resident",
+          "key": "resident",
+          "audioId": "n0239"
+        }
+      ],
+      "audioId": "n0240"
+    },
+    {
+      "id": "cartoon-4-b005",
+      "text": "holding a book",
+      "cn": "拿着一本书",
+      "label": "动作1",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "holding",
+          "key": "holding",
+          "audioId": "n0037"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "surface": "a",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "book",
+          "key": "book",
+          "audioId": "n0043"
+        }
+      ],
+      "audioId": "n0241"
+    },
+    {
+      "id": "cartoon-4-b006",
+      "text": "Now I can read right near home.",
+      "cn": "家门口就能看书了。",
+      "label": "文字1",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 3,
+          "surface": "Now",
+          "key": "now",
+          "audioId": "n0242"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "surface": "I",
+          "key": "i",
+          "audioId": "n0040"
+        },
+        {
+          "start": 6,
+          "end": 9,
+          "surface": "can",
+          "key": "can",
+          "audioId": "n0182"
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "read",
+          "key": "read",
+          "audioId": "n0243"
+        },
+        {
+          "start": 15,
+          "end": 20,
+          "surface": "right",
+          "key": "right",
+          "audioId": "n0133"
+        },
+        {
+          "start": 21,
+          "end": 25,
+          "surface": "near",
+          "key": "near",
+          "audioId": "n0244"
+        },
+        {
+          "start": 26,
+          "end": 30,
+          "surface": "home",
+          "key": "home",
+          "audioId": "n0245"
+        }
+      ],
+      "audioId": "n0246"
+    },
+    {
+      "id": "cartoon-4-b007",
+      "text": "a volunteer",
+      "cn": "一位志愿者",
+      "label": "对象2",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "surface": "a",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 2,
+          "end": 11,
+          "surface": "volunteer",
+          "key": "volunteer",
+          "audioId": "n0247"
+        }
+      ],
+      "audioId": "n0248"
+    },
+    {
+      "id": "cartoon-4-b008",
+      "text": "arranging books",
+      "cn": "整理书籍",
+      "label": "动作2",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "arranging",
+          "key": "arranging",
+          "audioId": "n0249"
+        },
+        {
+          "start": 10,
+          "end": 15,
+          "surface": "books",
+          "key": "books",
+          "audioId": "n0250"
+        }
+      ],
+      "audioId": "n0251"
+    },
+    {
+      "id": "cartoon-4-b009",
+      "text": "Good services should be there for everyone.",
+      "cn": "好服务，要让大家用得上。",
+      "label": "文字2",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "Good",
+          "key": "good",
+          "audioId": "n0252"
+        },
+        {
+          "start": 5,
+          "end": 13,
+          "surface": "services",
+          "key": "services",
+          "audioId": "n0234"
+        },
+        {
+          "start": 14,
+          "end": 20,
+          "surface": "should",
+          "key": "should",
+          "audioId": "n0014"
+        },
+        {
+          "start": 21,
+          "end": 23,
+          "surface": "be",
+          "key": "be",
+          "audioId": "n0253"
+        },
+        {
+          "start": 24,
+          "end": 29,
+          "surface": "there",
+          "key": "there",
+          "audioId": "n0254"
+        },
+        {
+          "start": 30,
+          "end": 33,
+          "surface": "for",
+          "key": "for",
+          "audioId": "n0255"
+        },
+        {
+          "start": 34,
+          "end": 42,
+          "surface": "everyone",
+          "key": "everyone",
+          "audioId": "n0256"
+        }
+      ],
+      "audioId": "n0257"
+    },
+    {
+      "id": "cartoon-4-b010",
+      "text": "Public services close to home",
+      "cn": "公共服务就在身边",
+      "label": "图注",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "Public",
+          "key": "public",
+          "audioId": "n0233"
+        },
+        {
+          "start": 7,
+          "end": 15,
+          "surface": "services",
+          "key": "services",
+          "audioId": "n0234"
+        },
+        {
+          "start": 16,
+          "end": 21,
+          "surface": "close",
+          "key": "close",
+          "audioId": "n0258"
+        },
+        {
+          "start": 22,
+          "end": 24,
+          "surface": "to",
+          "key": "to",
+          "audioId": "n0084"
+        },
+        {
+          "start": 25,
+          "end": 29,
+          "surface": "home",
+          "key": "home",
+          "audioId": "n0245"
+        }
+      ],
+      "audioId": "n0259"
+    },
+    {
+      "id": "cartoon-4-b011",
+      "text": "As is vividly depicted, beside a bookcase, an elderly resident is holding a book and saying, “Now I can read right near home.” Meanwhile, a volunteer is arranging books and replying, “Good services should be there for everyone.” The caption reads, “Public services close to home”.",
+      "cn": "",
+      "label": "",
+      "mode": "sentence",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 2,
+          "surface": "As",
+          "key": "as",
+          "audioId": "n0058"
+        },
+        {
+          "start": 3,
+          "end": 5,
+          "surface": "is",
+          "key": "is",
+          "audioId": "n0059"
+        },
+        {
+          "start": 6,
+          "end": 13,
+          "surface": "vividly",
+          "key": "vividly",
+          "audioId": "n0060"
+        },
+        {
+          "start": 14,
+          "end": 22,
+          "surface": "depicted",
+          "key": "depicted",
+          "audioId": "n0061"
+        },
+        {
+          "start": 24,
+          "end": 30,
+          "surface": "beside",
+          "key": "beside",
+          "audioId": "n0236"
+        },
+        {
+          "start": 31,
+          "end": 32,
+          "surface": "a",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 33,
+          "end": 41,
+          "surface": "bookcase",
+          "key": "bookcase",
+          "audioId": "n0237"
+        },
+        {
+          "start": 43,
+          "end": 45,
+          "surface": "an",
+          "key": "an",
+          "audioId": "n0002"
+        },
+        {
+          "start": 46,
+          "end": 53,
+          "surface": "elderly",
+          "key": "elderly",
+          "audioId": "n0176"
+        },
+        {
+          "start": 54,
+          "end": 62,
+          "surface": "resident",
+          "key": "resident",
+          "audioId": "n0239"
+        },
+        {
+          "start": 63,
+          "end": 65,
+          "surface": "is",
+          "key": "is",
+          "audioId": "n0059"
+        },
+        {
+          "start": 66,
+          "end": 73,
+          "surface": "holding",
+          "key": "holding",
+          "audioId": "n0037"
+        },
+        {
+          "start": 74,
+          "end": 75,
+          "surface": "a",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 76,
+          "end": 80,
+          "surface": "book",
+          "key": "book",
+          "audioId": "n0043"
+        },
+        {
+          "start": 81,
+          "end": 84,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 85,
+          "end": 91,
+          "surface": "saying",
+          "key": "saying",
+          "audioId": "n0062"
+        },
+        {
+          "start": 94,
+          "end": 97,
+          "surface": "Now",
+          "key": "now",
+          "audioId": "n0242"
+        },
+        {
+          "start": 98,
+          "end": 99,
+          "surface": "I",
+          "key": "i",
+          "audioId": "n0040"
+        },
+        {
+          "start": 100,
+          "end": 103,
+          "surface": "can",
+          "key": "can",
+          "audioId": "n0182"
+        },
+        {
+          "start": 104,
+          "end": 108,
+          "surface": "read",
+          "key": "read",
+          "audioId": "n0243"
+        },
+        {
+          "start": 109,
+          "end": 114,
+          "surface": "right",
+          "key": "right",
+          "audioId": "n0133"
+        },
+        {
+          "start": 115,
+          "end": 119,
+          "surface": "near",
+          "key": "near",
+          "audioId": "n0244"
+        },
+        {
+          "start": 120,
+          "end": 124,
+          "surface": "home",
+          "key": "home",
+          "audioId": "n0245"
+        },
+        {
+          "start": 127,
+          "end": 136,
+          "surface": "Meanwhile",
+          "key": "meanwhile",
+          "audioId": "n0063"
+        },
+        {
+          "start": 138,
+          "end": 139,
+          "surface": "a",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 140,
+          "end": 149,
+          "surface": "volunteer",
+          "key": "volunteer",
+          "audioId": "n0247"
+        },
+        {
+          "start": 150,
+          "end": 152,
+          "surface": "is",
+          "key": "is",
+          "audioId": "n0059"
+        },
+        {
+          "start": 153,
+          "end": 162,
+          "surface": "arranging",
+          "key": "arranging",
+          "audioId": "n0249"
+        },
+        {
+          "start": 163,
+          "end": 168,
+          "surface": "books",
+          "key": "books",
+          "audioId": "n0250"
+        },
+        {
+          "start": 169,
+          "end": 172,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 173,
+          "end": 181,
+          "surface": "replying",
+          "key": "replying",
+          "audioId": "n0064"
+        },
+        {
+          "start": 184,
+          "end": 188,
+          "surface": "Good",
+          "key": "good",
+          "audioId": "n0252"
+        },
+        {
+          "start": 189,
+          "end": 197,
+          "surface": "services",
+          "key": "services",
+          "audioId": "n0234"
+        },
+        {
+          "start": 198,
+          "end": 204,
+          "surface": "should",
+          "key": "should",
+          "audioId": "n0014"
+        },
+        {
+          "start": 205,
+          "end": 207,
+          "surface": "be",
+          "key": "be",
+          "audioId": "n0253"
+        },
+        {
+          "start": 208,
+          "end": 213,
+          "surface": "there",
+          "key": "there",
+          "audioId": "n0254"
+        },
+        {
+          "start": 214,
+          "end": 217,
+          "surface": "for",
+          "key": "for",
+          "audioId": "n0255"
+        },
+        {
+          "start": 218,
+          "end": 226,
+          "surface": "everyone",
+          "key": "everyone",
+          "audioId": "n0256"
+        },
+        {
+          "start": 229,
+          "end": 232,
+          "surface": "The",
+          "key": "the",
+          "audioId": "n0008"
+        },
+        {
+          "start": 233,
+          "end": 240,
+          "surface": "caption",
+          "key": "caption",
+          "audioId": "n0065"
+        },
+        {
+          "start": 241,
+          "end": 246,
+          "surface": "reads",
+          "key": "reads",
+          "audioId": "n0066"
+        },
+        {
+          "start": 249,
+          "end": 255,
+          "surface": "Public",
+          "key": "public",
+          "audioId": "n0233"
+        },
+        {
+          "start": 256,
+          "end": 264,
+          "surface": "services",
+          "key": "services",
+          "audioId": "n0234"
+        },
+        {
+          "start": 265,
+          "end": 270,
+          "surface": "close",
+          "key": "close",
+          "audioId": "n0258"
+        },
+        {
+          "start": 271,
+          "end": 273,
+          "surface": "to",
+          "key": "to",
+          "audioId": "n0084"
+        },
+        {
+          "start": 274,
+          "end": 278,
+          "surface": "home",
+          "key": "home",
+          "audioId": "n0245"
+        }
+      ],
+      "audioId": "n0260"
+    },
+    {
+      "id": "cartoon-4-b012",
+      "text": "offering easier access to high-quality educational resources",
+      "cn": "使优质教育资源更易获取",
+      "label": "A",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "offering",
+          "key": "offering",
+          "audioId": "n0261"
+        },
+        {
+          "start": 9,
+          "end": 15,
+          "surface": "easier",
+          "key": "easier",
+          "audioId": "n0262"
+        },
+        {
+          "start": 16,
+          "end": 22,
+          "surface": "access",
+          "key": "access",
+          "audioId": "n0263"
+        },
+        {
+          "start": 23,
+          "end": 25,
+          "surface": "to",
+          "key": "to",
+          "audioId": "n0084"
+        },
+        {
+          "start": 26,
+          "end": 30,
+          "surface": "high",
+          "key": "high",
+          "audioId": "n0264"
+        },
+        {
+          "start": 31,
+          "end": 38,
+          "surface": "quality",
+          "key": "quality",
+          "audioId": "n0111"
+        },
+        {
+          "start": 39,
+          "end": 50,
+          "surface": "educational",
+          "key": "educational",
+          "audioId": "n0265"
+        },
+        {
+          "start": 51,
+          "end": 60,
+          "surface": "resources",
+          "key": "resources",
+          "audioId": "n0266"
+        }
+      ],
+      "audioId": "n0267"
+    },
+    {
+      "id": "cartoon-4-b013",
+      "text": "enriching spiritual lives",
+      "cn": "丰富精神生活",
+      "label": "B",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "enriching",
+          "key": "enriching",
+          "audioId": "n0206"
+        },
+        {
+          "start": 10,
+          "end": 19,
+          "surface": "spiritual",
+          "key": "spiritual",
+          "audioId": "n0207"
+        },
+        {
+          "start": 20,
+          "end": 25,
+          "surface": "lives",
+          "key": "lives",
+          "audioId": "n0208"
+        }
+      ],
+      "audioId": "n0209"
+    },
+    {
+      "id": "cartoon-4-b014",
+      "text": "strengthening social ties",
+      "cn": "加强社会联系",
+      "label": "C",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 13,
+          "surface": "strengthening",
+          "key": "strengthening",
+          "audioId": "n0202"
+        },
+        {
+          "start": 14,
+          "end": 20,
+          "surface": "social",
+          "key": "social",
+          "audioId": "n0224"
+        },
+        {
+          "start": 21,
+          "end": 25,
+          "surface": "ties",
+          "key": "ties",
+          "audioId": "n0268"
+        }
+      ],
+      "audioId": "n0269"
+    },
+    {
+      "id": "cartoon-4-b015",
+      "text": "accessible public cultural services",
+      "cn": "便利可及的公共文化服务",
+      "label": "1",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "accessible",
+          "key": "accessible",
+          "audioId": "n0232"
+        },
+        {
+          "start": 11,
+          "end": 17,
+          "surface": "public",
+          "key": "public",
+          "audioId": "n0233"
+        },
+        {
+          "start": 18,
+          "end": 26,
+          "surface": "cultural",
+          "key": "cultural",
+          "audioId": "n0203"
+        },
+        {
+          "start": 27,
+          "end": 35,
+          "surface": "services",
+          "key": "services",
+          "audioId": "n0234"
+        }
+      ],
+      "audioId": "n0235"
+    },
+    {
+      "id": "cartoon-4-b016",
+      "text": "bringing cultural services closer to residents",
+      "cn": "让文化服务更贴近居民",
+      "label": "2",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "bringing",
+          "key": "bringing",
+          "audioId": "n0270"
+        },
+        {
+          "start": 9,
+          "end": 17,
+          "surface": "cultural",
+          "key": "cultural",
+          "audioId": "n0203"
+        },
+        {
+          "start": 18,
+          "end": 26,
+          "surface": "services",
+          "key": "services",
+          "audioId": "n0234"
+        },
+        {
+          "start": 27,
+          "end": 33,
+          "surface": "closer",
+          "key": "closer",
+          "audioId": "n0271"
+        },
+        {
+          "start": 34,
+          "end": 36,
+          "surface": "to",
+          "key": "to",
+          "audioId": "n0084"
+        },
+        {
+          "start": 37,
+          "end": 46,
+          "surface": "residents",
+          "key": "residents",
+          "audioId": "n0272"
+        }
+      ],
+      "audioId": "n0273"
+    },
+    {
+      "id": "cartoon-4-b017",
+      "text": "making public cultural resources accessible to all",
+      "cn": "让所有人都能获得公共文化资源",
+      "label": "3",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "making",
+          "key": "making",
+          "audioId": "n0190"
+        },
+        {
+          "start": 7,
+          "end": 13,
+          "surface": "public",
+          "key": "public",
+          "audioId": "n0233"
+        },
+        {
+          "start": 14,
+          "end": 22,
+          "surface": "cultural",
+          "key": "cultural",
+          "audioId": "n0203"
+        },
+        {
+          "start": 23,
+          "end": 32,
+          "surface": "resources",
+          "key": "resources",
+          "audioId": "n0266"
+        },
+        {
+          "start": 33,
+          "end": 43,
+          "surface": "accessible",
+          "key": "accessible",
+          "audioId": "n0232"
+        },
+        {
+          "start": 44,
+          "end": 46,
+          "surface": "to",
+          "key": "to",
+          "audioId": "n0084"
+        },
+        {
+          "start": 47,
+          "end": 50,
+          "surface": "all",
+          "key": "all",
+          "audioId": "n0274"
+        }
+      ],
+      "audioId": "n0275"
+    },
+    {
+      "id": "cartoon-4-b018",
+      "text": "providing community reading spaces that residents can actually use",
+      "cn": "提供居民真正用得上的社区阅读空间",
+      "label": "4",
+      "mode": "phrase",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "providing",
+          "key": "providing",
+          "audioId": "n0276"
+        },
+        {
+          "start": 10,
+          "end": 19,
+          "surface": "community",
+          "key": "community",
+          "audioId": "n0277"
+        },
+        {
+          "start": 20,
+          "end": 27,
+          "surface": "reading",
+          "key": "reading",
+          "audioId": "n0278"
+        },
+        {
+          "start": 28,
+          "end": 34,
+          "surface": "spaces",
+          "key": "spaces",
+          "audioId": "n0279"
+        },
+        {
+          "start": 35,
+          "end": 39,
+          "surface": "that",
+          "key": "that",
+          "audioId": "n0096"
+        },
+        {
+          "start": 40,
+          "end": 49,
+          "surface": "residents",
+          "key": "residents",
+          "audioId": "n0272"
+        },
+        {
+          "start": 50,
+          "end": 53,
+          "surface": "can",
+          "key": "can",
+          "audioId": "n0182"
+        },
+        {
+          "start": 54,
+          "end": 62,
+          "surface": "actually",
+          "key": "actually",
+          "audioId": "n0280"
+        },
+        {
+          "start": 63,
+          "end": 66,
+          "surface": "use",
+          "key": "use",
+          "audioId": "n0121"
+        }
+      ],
+      "audioId": "n0281"
+    },
+    {
+      "id": "cartoon-4-b019",
+      "text": "A growing body of research suggests that societies and countries that place greater emphasis on accessible public cultural services often perform better than others in terms of social cohesion, sustainable development and people's quality of life.",
+      "cn": "",
+      "label": "基础版",
+      "mode": "sentence",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "surface": "A",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 2,
+          "end": 9,
+          "surface": "growing",
+          "key": "growing",
+          "audioId": "n0092"
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "body",
+          "key": "body",
+          "audioId": "n0093"
+        },
+        {
+          "start": 15,
+          "end": 17,
+          "surface": "of",
+          "key": "of",
+          "audioId": "n0004"
+        },
+        {
+          "start": 18,
+          "end": 26,
+          "surface": "research",
+          "key": "research",
+          "audioId": "n0094"
+        },
+        {
+          "start": 27,
+          "end": 35,
+          "surface": "suggests",
+          "key": "suggests",
+          "audioId": "n0095"
+        },
+        {
+          "start": 36,
+          "end": 40,
+          "surface": "that",
+          "key": "that",
+          "audioId": "n0096"
+        },
+        {
+          "start": 41,
+          "end": 50,
+          "surface": "societies",
+          "key": "societies",
+          "audioId": "n0222"
+        },
+        {
+          "start": 51,
+          "end": 54,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 55,
+          "end": 64,
+          "surface": "countries",
+          "key": "countries",
+          "audioId": "n0223"
+        },
+        {
+          "start": 65,
+          "end": 69,
+          "surface": "that",
+          "key": "that",
+          "audioId": "n0096"
+        },
+        {
+          "start": 70,
+          "end": 75,
+          "surface": "place",
+          "key": "place",
+          "audioId": "n0099"
+        },
+        {
+          "start": 76,
+          "end": 83,
+          "surface": "greater",
+          "key": "greater",
+          "audioId": "n0100"
+        },
+        {
+          "start": 84,
+          "end": 92,
+          "surface": "emphasis",
+          "key": "emphasis",
+          "audioId": "n0101"
+        },
+        {
+          "start": 93,
+          "end": 95,
+          "surface": "on",
+          "key": "on",
+          "audioId": "n0007"
+        },
+        {
+          "start": 96,
+          "end": 106,
+          "surface": "accessible",
+          "key": "accessible",
+          "audioId": "n0232"
+        },
+        {
+          "start": 107,
+          "end": 113,
+          "surface": "public",
+          "key": "public",
+          "audioId": "n0233"
+        },
+        {
+          "start": 114,
+          "end": 122,
+          "surface": "cultural",
+          "key": "cultural",
+          "audioId": "n0203"
+        },
+        {
+          "start": 123,
+          "end": 131,
+          "surface": "services",
+          "key": "services",
+          "audioId": "n0234"
+        },
+        {
+          "start": 132,
+          "end": 137,
+          "surface": "often",
+          "key": "often",
+          "audioId": "n0102"
+        },
+        {
+          "start": 138,
+          "end": 145,
+          "surface": "perform",
+          "key": "perform",
+          "audioId": "n0103"
+        },
+        {
+          "start": 146,
+          "end": 152,
+          "surface": "better",
+          "key": "better",
+          "audioId": "n0104"
+        },
+        {
+          "start": 153,
+          "end": 157,
+          "surface": "than",
+          "key": "than",
+          "audioId": "n0105"
+        },
+        {
+          "start": 158,
+          "end": 164,
+          "surface": "others",
+          "key": "others",
+          "audioId": "n0106"
+        },
+        {
+          "start": 165,
+          "end": 167,
+          "surface": "in",
+          "key": "in",
+          "audioId": "n0011"
+        },
+        {
+          "start": 168,
+          "end": 173,
+          "surface": "terms",
+          "key": "terms",
+          "audioId": "n0107"
+        },
+        {
+          "start": 174,
+          "end": 176,
+          "surface": "of",
+          "key": "of",
+          "audioId": "n0004"
+        },
+        {
+          "start": 177,
+          "end": 183,
+          "surface": "social",
+          "key": "social",
+          "audioId": "n0224"
+        },
+        {
+          "start": 184,
+          "end": 192,
+          "surface": "cohesion",
+          "key": "cohesion",
+          "audioId": "n0225"
+        },
+        {
+          "start": 194,
+          "end": 205,
+          "surface": "sustainable",
+          "key": "sustainable",
+          "audioId": "n0226"
+        },
+        {
+          "start": 206,
+          "end": 217,
+          "surface": "development",
+          "key": "development",
+          "audioId": "n0110"
+        },
+        {
+          "start": 218,
+          "end": 221,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 222,
+          "end": 230,
+          "surface": "people's",
+          "key": "people's",
+          "audioId": "n0227"
+        },
+        {
+          "start": 231,
+          "end": 238,
+          "surface": "quality",
+          "key": "quality",
+          "audioId": "n0111"
+        },
+        {
+          "start": 239,
+          "end": 241,
+          "surface": "of",
+          "key": "of",
+          "audioId": "n0004"
+        },
+        {
+          "start": 242,
+          "end": 246,
+          "surface": "life",
+          "key": "life",
+          "audioId": "n0112"
+        }
+      ],
+      "audioId": "n0282"
+    },
+    {
+      "id": "cartoon-4-b020",
+      "text": "A growing body of research suggests that societies and countries that place greater emphasis on making public cultural resources accessible to all often perform better than others in terms of access to cultural resources, cultural participation and educational equity.",
+      "cn": "",
+      "label": "高阶版",
+      "mode": "sentence",
+      "tokens": [
+        {
+          "start": 0,
+          "end": 1,
+          "surface": "A",
+          "key": "a",
+          "audioId": "n0032"
+        },
+        {
+          "start": 2,
+          "end": 9,
+          "surface": "growing",
+          "key": "growing",
+          "audioId": "n0092"
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "body",
+          "key": "body",
+          "audioId": "n0093"
+        },
+        {
+          "start": 15,
+          "end": 17,
+          "surface": "of",
+          "key": "of",
+          "audioId": "n0004"
+        },
+        {
+          "start": 18,
+          "end": 26,
+          "surface": "research",
+          "key": "research",
+          "audioId": "n0094"
+        },
+        {
+          "start": 27,
+          "end": 35,
+          "surface": "suggests",
+          "key": "suggests",
+          "audioId": "n0095"
+        },
+        {
+          "start": 36,
+          "end": 40,
+          "surface": "that",
+          "key": "that",
+          "audioId": "n0096"
+        },
+        {
+          "start": 41,
+          "end": 50,
+          "surface": "societies",
+          "key": "societies",
+          "audioId": "n0222"
+        },
+        {
+          "start": 51,
+          "end": 54,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 55,
+          "end": 64,
+          "surface": "countries",
+          "key": "countries",
+          "audioId": "n0223"
+        },
+        {
+          "start": 65,
+          "end": 69,
+          "surface": "that",
+          "key": "that",
+          "audioId": "n0096"
+        },
+        {
+          "start": 70,
+          "end": 75,
+          "surface": "place",
+          "key": "place",
+          "audioId": "n0099"
+        },
+        {
+          "start": 76,
+          "end": 83,
+          "surface": "greater",
+          "key": "greater",
+          "audioId": "n0100"
+        },
+        {
+          "start": 84,
+          "end": 92,
+          "surface": "emphasis",
+          "key": "emphasis",
+          "audioId": "n0101"
+        },
+        {
+          "start": 93,
+          "end": 95,
+          "surface": "on",
+          "key": "on",
+          "audioId": "n0007"
+        },
+        {
+          "start": 96,
+          "end": 102,
+          "surface": "making",
+          "key": "making",
+          "audioId": "n0190"
+        },
+        {
+          "start": 103,
+          "end": 109,
+          "surface": "public",
+          "key": "public",
+          "audioId": "n0233"
+        },
+        {
+          "start": 110,
+          "end": 118,
+          "surface": "cultural",
+          "key": "cultural",
+          "audioId": "n0203"
+        },
+        {
+          "start": 119,
+          "end": 128,
+          "surface": "resources",
+          "key": "resources",
+          "audioId": "n0266"
+        },
+        {
+          "start": 129,
+          "end": 139,
+          "surface": "accessible",
+          "key": "accessible",
+          "audioId": "n0232"
+        },
+        {
+          "start": 140,
+          "end": 142,
+          "surface": "to",
+          "key": "to",
+          "audioId": "n0084"
+        },
+        {
+          "start": 143,
+          "end": 146,
+          "surface": "all",
+          "key": "all",
+          "audioId": "n0274"
+        },
+        {
+          "start": 147,
+          "end": 152,
+          "surface": "often",
+          "key": "often",
+          "audioId": "n0102"
+        },
+        {
+          "start": 153,
+          "end": 160,
+          "surface": "perform",
+          "key": "perform",
+          "audioId": "n0103"
+        },
+        {
+          "start": 161,
+          "end": 167,
+          "surface": "better",
+          "key": "better",
+          "audioId": "n0104"
+        },
+        {
+          "start": 168,
+          "end": 172,
+          "surface": "than",
+          "key": "than",
+          "audioId": "n0105"
+        },
+        {
+          "start": 173,
+          "end": 179,
+          "surface": "others",
+          "key": "others",
+          "audioId": "n0106"
+        },
+        {
+          "start": 180,
+          "end": 182,
+          "surface": "in",
+          "key": "in",
+          "audioId": "n0011"
+        },
+        {
+          "start": 183,
+          "end": 188,
+          "surface": "terms",
+          "key": "terms",
+          "audioId": "n0107"
+        },
+        {
+          "start": 189,
+          "end": 191,
+          "surface": "of",
+          "key": "of",
+          "audioId": "n0004"
+        },
+        {
+          "start": 192,
+          "end": 198,
+          "surface": "access",
+          "key": "access",
+          "audioId": "n0263"
+        },
+        {
+          "start": 199,
+          "end": 201,
+          "surface": "to",
+          "key": "to",
+          "audioId": "n0084"
+        },
+        {
+          "start": 202,
+          "end": 210,
+          "surface": "cultural",
+          "key": "cultural",
+          "audioId": "n0203"
+        },
+        {
+          "start": 211,
+          "end": 220,
+          "surface": "resources",
+          "key": "resources",
+          "audioId": "n0266"
+        },
+        {
+          "start": 222,
+          "end": 230,
+          "surface": "cultural",
+          "key": "cultural",
+          "audioId": "n0203"
+        },
+        {
+          "start": 231,
+          "end": 244,
+          "surface": "participation",
+          "key": "participation",
+          "audioId": "n0283"
+        },
+        {
+          "start": 245,
+          "end": 248,
+          "surface": "and",
+          "key": "and",
+          "audioId": "n0021"
+        },
+        {
+          "start": 249,
+          "end": 260,
+          "surface": "educational",
+          "key": "educational",
+          "audioId": "n0265"
+        },
+        {
+          "start": 261,
+          "end": 267,
+          "surface": "equity",
+          "key": "equity",
+          "audioId": "n0284"
+        }
+      ],
+      "audioId": "n0285"
+    }
+  ],
+  "image": "/baoge/reading-review/writing-templates/topic-predictions/new-assets/cartoon-4.png"
+}

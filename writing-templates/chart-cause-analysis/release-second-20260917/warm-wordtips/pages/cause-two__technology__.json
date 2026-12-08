@@ -1,0 +1,1315 @@
+{
+  "route": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/technology/",
+  "blocks": [
+    {
+      "index": 0,
+      "text": "On the supply side, technological advances have fueled growth and innovation in the X industry / sector, making its products and services more efficient, reliable and affordable.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "技术进步与行业发展",
+      "items": [
+        {
+          "id": "b0-w0",
+          "start": 7,
+          "end": 13,
+          "surface": "supply",
+          "lemma": "supply",
+          "context": "供给；on the supply side 表示从生产者、服务提供者一方来分析。",
+          "sourceId": "cause2-technology-1",
+          "ipa": "/səˈplaɪ/",
+          "pos": "n./v.",
+          "meaning": "供应；供给",
+          "memory": "su “输” + ply “铺”：把货物输出来，再铺到市场上给大家使用 → 供应；供给。",
+          "sourceWord": "supply"
+        },
+        {
+          "id": "b0-w1",
+          "start": 14,
+          "end": 18,
+          "surface": "side",
+          "lemma": "side",
+          "context": "一方、方面；supply side 表示供给端。",
+          "detail": {
+            "ipa": "/saɪd/",
+            "pos": "n.",
+            "common": "一边；一面；方面",
+            "context": "一方、方面；supply side 表示供给端。"
+          }
+        },
+        {
+          "id": "b0-w2",
+          "start": 20,
+          "end": 33,
+          "surface": "technological",
+          "lemma": "technological",
+          "context": "技术的；technological advances 表示技术进步。",
+          "sourceId": "cause2-technology-2",
+          "ipa": "/ˌteknəˈlɒdʒɪkl/",
+          "pos": "adj.",
+          "meaning": "技术的；科技的",
+          "memory": "tech 技术 + no + log 日志 + ical 形容词尾巴：技术人员天天写 tech log，里面全是技术内容 → 技术的；科技的。",
+          "sourceWord": "technological"
+        },
+        {
+          "id": "b0-w3",
+          "start": 34,
+          "end": 42,
+          "surface": "advances",
+          "lemma": "advance",
+          "context": "进步；这里是名词，指技术取得的进展。",
+          "detail": {
+            "ipa": "/ədˈvænsɪz/",
+            "pos": "n.",
+            "common": "进步；进展；前进",
+            "form": "advance 的复数形式",
+            "context": "进步；这里是名词，指技术取得的进展。"
+          }
+        },
+        {
+          "id": "b0-w4",
+          "start": 48,
+          "end": 54,
+          "surface": "fueled",
+          "lemma": "fuel",
+          "context": "推动、促进；比喻技术进步为行业的增长和创新提供动力。",
+          "sourceId": "cause2-technology-4",
+          "ipa": "/ˈfjuːəl/",
+          "pos": "v.",
+          "meaning": "推动；刺激；促进",
+          "memory": "fuel 燃料：给机器加燃料，机器才能继续向前；给行业“加燃料”就是推动它发展",
+          "sourceWord": "fuel"
+        },
+        {
+          "id": "b0-w5",
+          "start": 55,
+          "end": 61,
+          "surface": "growth",
+          "lemma": "growth",
+          "context": "增长、发展；这里指相关行业的发展。",
+          "detail": {
+            "ipa": "/ɡroʊθ/",
+            "pos": "n.",
+            "common": "增长；成长；发展",
+            "context": "增长、发展；这里指相关行业的发展。"
+          }
+        },
+        {
+          "id": "b0-w6",
+          "start": 66,
+          "end": 76,
+          "surface": "innovation",
+          "lemma": "innovation",
+          "context": "创新；这里指行业在技术、产品或服务方面的创新。",
+          "sourceId": "cause2-technology-5",
+          "ipa": "/ˌɪnəˈveɪʃn/",
+          "pos": "n.",
+          "meaning": "创新",
+          "memory": "nov = new 新 + ation 名词后缀：核心就是出现 new 新东西 → 创新。",
+          "sourceWord": "innovation"
+        },
+        {
+          "id": "b0-w7",
+          "start": 86,
+          "end": 94,
+          "surface": "industry",
+          "lemma": "industry",
+          "context": "行业、产业；这里是所分析的产品或服务所属的领域。",
+          "detail": {
+            "ipa": "/ˈɪndəstri/",
+            "pos": "n.",
+            "common": "工业；行业；产业；勤奋",
+            "context": "行业、产业；这里是所分析的产品或服务所属的领域。"
+          }
+        },
+        {
+          "id": "b0-w8",
+          "start": 97,
+          "end": 103,
+          "surface": "sector",
+          "lemma": "sector",
+          "context": "领域、行业；与 industry 构成可替换的行业表达。",
+          "sourceId": "cause2-technology-6",
+          "ipa": "/ˈsektə/",
+          "pos": "n.",
+          "meaning": "行业；部门",
+          "memory": "sect 分开；切分（词根） + or：把整个经济切分成不同部分，每一部分就是一个 sector → 行业；部门。",
+          "sourceWord": "sector"
+        },
+        {
+          "id": "b0-w9",
+          "start": 105,
+          "end": 111,
+          "surface": "making",
+          "lemma": "make",
+          "context": "使、让；making 引出技术进步带来的结果。",
+          "detail": {
+            "ipa": "/meɪkɪŋ/",
+            "pos": "v.",
+            "common": "制作；使；让；作出",
+            "form": "make 的 -ing 形式，表示相应动作或持续状态",
+            "context": "使、让；making 引出技术进步带来的结果。"
+          }
+        },
+        {
+          "id": "b0-w10",
+          "start": 116,
+          "end": 124,
+          "surface": "products",
+          "lemma": "product",
+          "context": "产品；这里指相关行业生产和提供的产品。此处“its products”表示“其产品”。",
+          "detail": {
+            "ipa": "/ˈprɑːdʌkts/",
+            "pos": "n.",
+            "common": "产品；产物；结果",
+            "form": "product 的复数形式",
+            "context": "产品；这里指相关行业生产和提供的产品。此处“its products”表示“其产品”。"
+          }
+        },
+        {
+          "id": "b0-w11",
+          "start": 129,
+          "end": 137,
+          "surface": "services",
+          "lemma": "service",
+          "context": "服务；这里指面向公众或消费者提供的服务。",
+          "detail": {
+            "ipa": "/ˈsɜːrvɪsɪz/",
+            "pos": "n.",
+            "common": "服务；服务业；公共事业",
+            "form": "service 的复数形式",
+            "context": "服务；这里指面向公众或消费者提供的服务。"
+          }
+        },
+        {
+          "id": "b0-w12",
+          "start": 143,
+          "end": 152,
+          "surface": "efficient",
+          "lemma": "efficient",
+          "context": "高效的；表示产品或服务能更有效地完成工作、节省时间和资源。",
+          "detail": {
+            "ipa": "/ɪˈfɪʃnt/",
+            "pos": "adj.",
+            "common": "高效的；效率高的",
+            "context": "高效的；表示产品或服务能更有效地完成工作、节省时间和资源。"
+          }
+        },
+        {
+          "id": "b0-w13",
+          "start": 154,
+          "end": 162,
+          "surface": "reliable",
+          "lemma": "reliable",
+          "context": "可靠的；用于信息时指可信，用于产品和服务时指性能稳定、值得信赖。此处“reliable”表示“可靠的”。",
+          "sourceId": "cause2-technology-8",
+          "ipa": "/rɪˈlaɪəbl/",
+          "pos": "adj.",
+          "meaning": "可靠的；可信赖的",
+          "memory": "rely 依赖；信赖 → reliable 可靠的",
+          "sourceWord": "reliable"
+        },
+        {
+          "id": "b0-w14",
+          "start": 167,
+          "end": 177,
+          "surface": "affordable",
+          "lemma": "affordable",
+          "context": "价格可负担的；说明消费者更有能力购买或使用产品与服务。此处“affordable”表示“可负担的”。",
+          "sourceId": "cause2-technology-9",
+          "ipa": "/əˈfɔːdəbl/",
+          "pos": "adj.",
+          "meaning": "买得起的；价格可承受的",
+          "memory": "Ford 福特汽车 + able 能够的：价格低到你能够买得起 Ford ",
+          "sourceWord": "affordable"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "home-appliance industry",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "技术进步与行业发展",
+      "items": [
+        {
+          "id": "b1-w0",
+          "start": 0,
+          "end": 14,
+          "surface": "home-appliance",
+          "lemma": "home-appliance",
+          "context": "家用电器的（复合修饰语）。此处“home-appliance industry”表示“家电”。",
+          "detail": {
+            "ipa": "/ˌhoʊməˈplaɪəns/",
+            "pos": "adj.",
+            "common": "家用电器的（复合修饰语）",
+            "context": "家用电器的（复合修饰语）。此处“home-appliance industry”表示“家电”。"
+          }
+        },
+        {
+          "id": "b1-w1",
+          "start": 15,
+          "end": 23,
+          "surface": "industry",
+          "lemma": "industry",
+          "context": "行业、产业；这里是所分析的产品或服务所属的领域。此处“home-appliance industry”表示“家电”。",
+          "detail": {
+            "ipa": "/ˈɪndəstri/",
+            "pos": "n.",
+            "common": "工业；行业；产业；勤奋",
+            "context": "行业、产业；这里是所分析的产品或服务所属的领域。此处“home-appliance industry”表示“家电”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "AI sector",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "技术进步与行业发展",
+      "items": [
+        {
+          "id": "b2-w0",
+          "start": 0,
+          "end": 2,
+          "surface": "AI",
+          "lemma": "AI",
+          "context": "人工智能（artificial intelligence 的缩写）。此处“AI sector”表示“人工智能”。",
+          "detail": {
+            "ipa": "/ˌeɪˈaɪ/",
+            "pos": "n.",
+            "common": "人工智能（artificial intelligence 的缩写）",
+            "context": "人工智能（artificial intelligence 的缩写）。此处“AI sector”表示“人工智能”。"
+          }
+        },
+        {
+          "id": "b2-w1",
+          "start": 3,
+          "end": 9,
+          "surface": "sector",
+          "lemma": "sector",
+          "context": "领域、行业；与 industry 构成可替换的行业表达。此处“AI sector”表示“人工智能”。",
+          "sourceId": "cause2-technology-6",
+          "ipa": "/ˈsektə/",
+          "pos": "n.",
+          "meaning": "行业；部门",
+          "memory": "sect 分开；切分（词根） + or：把整个经济切分成不同部分，每一部分就是一个 sector → 行业；部门。",
+          "sourceWord": "sector"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "robotics industry",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "技术进步与行业发展",
+      "items": [
+        {
+          "id": "b3-w0",
+          "start": 0,
+          "end": 8,
+          "surface": "robotics",
+          "lemma": "robotics",
+          "context": "机器人技术。此处“robotics industry”表示“养老机器人”。",
+          "detail": {
+            "ipa": "/roʊˈbɑːtɪks/",
+            "pos": "n.",
+            "common": "机器人技术；机器人学",
+            "context": "机器人技术。此处“robotics industry”表示“养老机器人”。"
+          }
+        },
+        {
+          "id": "b3-w1",
+          "start": 9,
+          "end": 17,
+          "surface": "industry",
+          "lemma": "industry",
+          "context": "行业、产业；这里是所分析的产品或服务所属的领域。此处“robotics industry”表示“养老机器人”。",
+          "detail": {
+            "ipa": "/ˈɪndəstri/",
+            "pos": "n.",
+            "common": "工业；行业；产业；勤奋",
+            "context": "行业、产业；这里是所分析的产品或服务所属的领域。此处“robotics industry”表示“养老机器人”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "digital-service industry",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "技术进步与行业发展",
+      "items": [
+        {
+          "id": "b4-w0",
+          "start": 0,
+          "end": 15,
+          "surface": "digital-service",
+          "lemma": "digital-service",
+          "context": "数字服务的（复合修饰语）。此处“digital-service industry”表示“数字服务”。",
+          "detail": {
+            "ipa": "/ˌdɪdʒɪtəlˈsɜːrvɪs/",
+            "pos": "adj.",
+            "common": "数字服务的（复合修饰语）",
+            "context": "数字服务的（复合修饰语）。此处“digital-service industry”表示“数字服务”。"
+          }
+        },
+        {
+          "id": "b4-w1",
+          "start": 16,
+          "end": 24,
+          "surface": "industry",
+          "lemma": "industry",
+          "context": "行业、产业；这里是所分析的产品或服务所属的领域。此处“digital-service industry”表示“数字服务”。",
+          "detail": {
+            "ipa": "/ˈɪndəstri/",
+            "pos": "n.",
+            "common": "工业；行业；产业；勤奋",
+            "context": "行业、产业；这里是所分析的产品或服务所属的领域。此处“digital-service industry”表示“数字服务”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "medical-technology sector",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "技术进步与行业发展",
+      "items": [
+        {
+          "id": "b5-w0",
+          "start": 0,
+          "end": 18,
+          "surface": "medical-technology",
+          "lemma": "medical-technology",
+          "context": "医疗技术的（复合修饰语）。此处“medical-technology sector”表示“医疗科技”。",
+          "detail": {
+            "ipa": "/ˌmedɪkəl tekˈnɑːlədʒi/",
+            "pos": "adj.",
+            "common": "医疗技术的（复合修饰语）",
+            "context": "医疗技术的（复合修饰语）。此处“medical-technology sector”表示“医疗科技”。"
+          }
+        },
+        {
+          "id": "b5-w1",
+          "start": 19,
+          "end": 25,
+          "surface": "sector",
+          "lemma": "sector",
+          "context": "领域、行业；与 industry 构成可替换的行业表达。此处“medical-technology sector”表示“医疗科技”。",
+          "sourceId": "cause2-technology-6",
+          "ipa": "/ˈsektə/",
+          "pos": "n.",
+          "meaning": "行业；部门",
+          "memory": "sect 分开；切分（词根） + or：把整个经济切分成不同部分，每一部分就是一个 sector → 行业；部门。",
+          "sourceWord": "sector"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "new-energy vehicle industry",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "技术进步与行业发展",
+      "items": [
+        {
+          "id": "b6-w0",
+          "start": 0,
+          "end": 10,
+          "surface": "new-energy",
+          "lemma": "new-energy",
+          "context": "新能源的（复合修饰语）。此处“new-energy vehicle industry”表示“新能源车”。",
+          "detail": {
+            "ipa": "/ˌnuːˈenərdʒi/",
+            "pos": "adj.",
+            "common": "新能源的（复合修饰语）",
+            "context": "新能源的（复合修饰语）。此处“new-energy vehicle industry”表示“新能源车”。"
+          }
+        },
+        {
+          "id": "b6-w1",
+          "start": 11,
+          "end": 18,
+          "surface": "vehicle",
+          "lemma": "vehicle",
+          "context": "车辆。此处“new-energy vehicle industry”表示“新能源车”。",
+          "detail": {
+            "ipa": "/ˈviːəkəl/",
+            "pos": "n.",
+            "common": "车辆；交通工具；传播媒介",
+            "context": "车辆。此处“new-energy vehicle industry”表示“新能源车”。"
+          }
+        },
+        {
+          "id": "b6-w2",
+          "start": 19,
+          "end": 27,
+          "surface": "industry",
+          "lemma": "industry",
+          "context": "行业、产业；这里是所分析的产品或服务所属的领域。此处“new-energy vehicle industry”表示“新能源车”。",
+          "detail": {
+            "ipa": "/ˈɪndəstri/",
+            "pos": "n.",
+            "common": "工业；行业；产业；勤奋",
+            "context": "行业、产业；这里是所分析的产品或服务所属的领域。此处“new-energy vehicle industry”表示“新能源车”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "green-energy sector",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "技术进步与行业发展",
+      "items": [
+        {
+          "id": "b7-w0",
+          "start": 0,
+          "end": 12,
+          "surface": "green-energy",
+          "lemma": "green-energy",
+          "context": "绿色能源的。此处“green-energy sector”表示“绿色能源”。",
+          "detail": {
+            "ipa": "/ˌɡriːnˈenərdʒi/",
+            "pos": "adj.",
+            "common": "绿色能源的；清洁能源的（复合修饰语）",
+            "context": "绿色能源的。此处“green-energy sector”表示“绿色能源”。"
+          }
+        },
+        {
+          "id": "b7-w1",
+          "start": 13,
+          "end": 19,
+          "surface": "sector",
+          "lemma": "sector",
+          "context": "领域、行业；与 industry 构成可替换的行业表达。此处“green-energy sector”表示“绿色能源”。",
+          "sourceId": "cause2-technology-6",
+          "ipa": "/ˈsektə/",
+          "pos": "n.",
+          "meaning": "行业；部门",
+          "memory": "sect 分开；切分（词根） + or：把整个经济切分成不同部分，每一部分就是一个 sector → 行业；部门。",
+          "sourceWord": "sector"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "education-technology sector",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "技术进步与行业发展",
+      "items": [
+        {
+          "id": "b8-w0",
+          "start": 0,
+          "end": 20,
+          "surface": "education-technology",
+          "lemma": "education-technology",
+          "context": "教育技术的（复合修饰语）。此处“education-technology sector”表示“教育科技”。",
+          "detail": {
+            "ipa": "/ˌedʒuˈkeɪʃən tekˈnɑːlədʒi/",
+            "pos": "adj.",
+            "common": "教育技术的（复合修饰语）",
+            "context": "教育技术的（复合修饰语）。此处“education-technology sector”表示“教育科技”。"
+          }
+        },
+        {
+          "id": "b8-w1",
+          "start": 21,
+          "end": 27,
+          "surface": "sector",
+          "lemma": "sector",
+          "context": "领域、行业；与 industry 构成可替换的行业表达。此处“education-technology sector”表示“教育科技”。",
+          "sourceId": "cause2-technology-6",
+          "ipa": "/ˈsektə/",
+          "pos": "n.",
+          "meaning": "行业；部门",
+          "memory": "sect 分开；切分（词根） + or：把整个经济切分成不同部分，每一部分就是一个 sector → 行业；部门。",
+          "sourceWord": "sector"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "cultural & tourism industry",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "技术进步与行业发展",
+      "items": [
+        {
+          "id": "b9-w0",
+          "start": 0,
+          "end": 8,
+          "surface": "cultural",
+          "lemma": "cultural",
+          "context": "文化的。此处“cultural & tourism industry”表示“旅游文化”。",
+          "detail": {
+            "ipa": "/ˈkʌltʃərəl/",
+            "pos": "adj.",
+            "common": "文化的；与文化或艺术有关的",
+            "context": "文化的。此处“cultural & tourism industry”表示“旅游文化”。"
+          }
+        },
+        {
+          "id": "b9-w1",
+          "start": 11,
+          "end": 18,
+          "surface": "tourism",
+          "lemma": "tourism",
+          "context": "旅游业。此处“cultural & tourism industry”表示“旅游文化”。",
+          "detail": {
+            "ipa": "/ˈtʊrɪzəm/",
+            "pos": "n.",
+            "common": "旅游业；旅游",
+            "context": "旅游业。此处“cultural & tourism industry”表示“旅游文化”。"
+          }
+        },
+        {
+          "id": "b9-w2",
+          "start": 19,
+          "end": 27,
+          "surface": "industry",
+          "lemma": "industry",
+          "context": "行业、产业；这里是所分析的产品或服务所属的领域。此处“cultural & tourism industry”表示“旅游文化”。",
+          "detail": {
+            "ipa": "/ˈɪndəstri/",
+            "pos": "n.",
+            "common": "工业；行业；产业；勤奋",
+            "context": "行业、产业；这里是所分析的产品或服务所属的领域。此处“cultural & tourism industry”表示“旅游文化”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "reliable",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "技术进步与行业发展",
+      "items": [
+        {
+          "id": "b10-w0",
+          "start": 0,
+          "end": 8,
+          "surface": "reliable",
+          "lemma": "reliable",
+          "context": "可靠的；用于信息时指可信，用于产品和服务时指性能稳定、值得信赖。此处“reliable”表示“可靠的”。",
+          "sourceId": "cause2-technology-8",
+          "ipa": "/rɪˈlaɪəbl/",
+          "pos": "adj.",
+          "meaning": "可靠的；可信赖的",
+          "memory": "rely 依赖；信赖 → reliable 可靠的",
+          "sourceWord": "reliable"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "practical",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "技术进步与行业发展",
+      "items": [
+        {
+          "id": "b11-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "practical",
+          "lemma": "practical",
+          "context": "实践的、实用的；practical skills 指可实际运用的技能。此处“practical”表示“实用的”。",
+          "detail": {
+            "ipa": "/ˈpræktɪkəl/",
+            "pos": "adj.",
+            "common": "实际的；实践的；实用的",
+            "context": "实践的、实用的；practical skills 指可实际运用的技能。此处“practical”表示“实用的”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "durable",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "技术进步与行业发展",
+      "items": [
+        {
+          "id": "b12-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "durable",
+          "lemma": "durable",
+          "context": "耐用的。此处“durable”表示“耐用的”。",
+          "detail": {
+            "ipa": "/ˈdʊrəbəl/",
+            "pos": "adj.",
+            "common": "耐用的；持久的",
+            "context": "耐用的。此处“durable”表示“耐用的”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "convenient",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "技术进步与行业发展",
+      "items": [
+        {
+          "id": "b13-w0",
+          "start": 0,
+          "end": 10,
+          "surface": "convenient",
+          "lemma": "convenient",
+          "context": "方便的。此处“convenient”表示“方便的”。",
+          "detail": {
+            "ipa": "/kənˈviːniənt/",
+            "pos": "adj.",
+            "common": "方便的；便利的；合适的",
+            "context": "方便的。此处“convenient”表示“方便的”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "user-friendly",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "技术进步与行业发展",
+      "items": [
+        {
+          "id": "b14-w0",
+          "start": 0,
+          "end": 13,
+          "surface": "user-friendly",
+          "lemma": "user-friendly",
+          "context": "用户友好的。此处“user-friendly”表示“用户友好的”。",
+          "detail": {
+            "ipa": "/ˌjuːzərˈfrendli/",
+            "pos": "adj.",
+            "common": "用户友好的；易于使用的",
+            "context": "用户友好的。此处“user-friendly”表示“用户友好的”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "widely available",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "技术进步与行业发展",
+      "items": [
+        {
+          "id": "b15-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "widely",
+          "lemma": "widely",
+          "context": "广泛地。此处“widely available”表示“可获得的”。",
+          "detail": {
+            "ipa": "/ˈwaɪdli/",
+            "pos": "adv.",
+            "common": "广泛地；普遍地；在很大范围内",
+            "context": "广泛地。此处“widely available”表示“可获得的”。"
+          }
+        },
+        {
+          "id": "b15-w1",
+          "start": 7,
+          "end": 16,
+          "surface": "available",
+          "lemma": "available",
+          "context": "可获得的。此处“widely available”表示“可获得的”。",
+          "detail": {
+            "ipa": "/əˈveɪləbəl/",
+            "pos": "adj.",
+            "common": "可获得的；可使用的；有空的",
+            "context": "可获得的。此处“widely available”表示“可获得的”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": "affordable",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "技术进步与行业发展",
+      "items": [
+        {
+          "id": "b16-w0",
+          "start": 0,
+          "end": 10,
+          "surface": "affordable",
+          "lemma": "affordable",
+          "context": "价格可负担的；说明消费者更有能力购买或使用产品与服务。此处“affordable”表示“可负担的”。",
+          "sourceId": "cause2-technology-9",
+          "ipa": "/əˈfɔːdəbl/",
+          "pos": "adj.",
+          "meaning": "买得起的；价格可承受的",
+          "memory": "Ford 福特汽车 + able 能够的：价格低到你能够买得起 Ford ",
+          "sourceWord": "affordable"
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": "safer",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "技术进步与行业发展",
+      "items": [
+        {
+          "id": "b17-w0",
+          "start": 0,
+          "end": 5,
+          "surface": "safer",
+          "lemma": "safe",
+          "context": "更安全的。此处“safer”表示“更安全的”。",
+          "detail": {
+            "ipa": "/ˈseɪfər/",
+            "pos": "adj.",
+            "common": "更安全的；更稳妥的",
+            "form": "safe 的比较级，表示“更安全的”",
+            "context": "更安全的。此处“safer”表示“更安全的”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": "environmentally friendly",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "技术进步与行业发展",
+      "items": [
+        {
+          "id": "b18-w0",
+          "start": 0,
+          "end": 15,
+          "surface": "environmentally",
+          "lemma": "environmentally",
+          "context": "在环境方面。此处“environmentally friendly”表示“环保的”。",
+          "detail": {
+            "ipa": "/ɪnˌvaɪrənˈmentəli/",
+            "pos": "adv.",
+            "common": "在环境方面；从环保角度",
+            "context": "在环境方面。此处“environmentally friendly”表示“环保的”。"
+          }
+        },
+        {
+          "id": "b18-w1",
+          "start": 16,
+          "end": 24,
+          "surface": "friendly",
+          "lemma": "friendly",
+          "context": "友好的。此处“environmentally friendly”表示“环保的”。",
+          "detail": {
+            "ipa": "/ˈfrendli/",
+            "pos": "adj.",
+            "common": "友好的；友善的；无害的",
+            "context": "友好的。此处“environmentally friendly”表示“环保的”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "text": " supply  n./v. 供应；供给",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b19-w0",
+          "start": 1,
+          "end": 7,
+          "surface": "supply",
+          "lemma": "supply",
+          "context": "供应；供给。",
+          "sourceId": "cause2-technology-1",
+          "ipa": "/səˈplaɪ/",
+          "pos": "n./v.",
+          "meaning": "供应；供给",
+          "memory": "su “输” + ply “铺”：把货物输出来，再铺到市场上给大家使用 → 供应；供给。",
+          "sourceWord": "supply"
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "text": " technological  adj. 技术的；科技的",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b20-w0",
+          "start": 1,
+          "end": 14,
+          "surface": "technological",
+          "lemma": "technological",
+          "context": "技术的；科技的。",
+          "sourceId": "cause2-technology-2",
+          "ipa": "/ˌteknəˈlɒdʒɪkl/",
+          "pos": "adj.",
+          "meaning": "技术的；科技的",
+          "memory": "tech 技术 + no + log 日志 + ical 形容词尾巴：技术人员天天写 tech log，里面全是技术内容 → 技术的；科技的。",
+          "sourceWord": "technological"
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "text": " advance  n./v. 进步；进展；推进",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b21-w0",
+          "start": 1,
+          "end": 8,
+          "surface": "advance",
+          "lemma": "advance",
+          "context": "进步；进展；推进。",
+          "detail": {
+            "ipa": "/ədˈvɑːns/",
+            "pos": "n./v.",
+            "common": "进步；进展；推进",
+            "context": "进步；进展；推进。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "text": " fuel  v. 推动；刺激；促进",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b22-w0",
+          "start": 1,
+          "end": 5,
+          "surface": "fuel",
+          "lemma": "fuel",
+          "context": "推动；刺激；促进。",
+          "sourceId": "cause2-technology-4",
+          "ipa": "/ˈfjuːəl/",
+          "pos": "v.",
+          "meaning": "推动；刺激；促进",
+          "memory": "fuel 燃料：给机器加燃料，机器才能继续向前；给行业“加燃料”就是推动它发展",
+          "sourceWord": "fuel"
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "text": " innovation  n. 创新",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b23-w0",
+          "start": 1,
+          "end": 11,
+          "surface": "innovation",
+          "lemma": "innovation",
+          "context": "创新。",
+          "sourceId": "cause2-technology-5",
+          "ipa": "/ˌɪnəˈveɪʃn/",
+          "pos": "n.",
+          "meaning": "创新",
+          "memory": "nov = new 新 + ation 名词后缀：核心就是出现 new 新东西 → 创新。",
+          "sourceWord": "innovation"
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "text": " sector  n. 行业；部门",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b24-w0",
+          "start": 1,
+          "end": 7,
+          "surface": "sector",
+          "lemma": "sector",
+          "context": "行业；部门。",
+          "sourceId": "cause2-technology-6",
+          "ipa": "/ˈsektə/",
+          "pos": "n.",
+          "meaning": "行业；部门",
+          "memory": "sect 分开；切分（词根） + or：把整个经济切分成不同部分，每一部分就是一个 sector → 行业；部门。",
+          "sourceWord": "sector"
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "text": " efficient  adj. 高效的；效率高的",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b25-w0",
+          "start": 1,
+          "end": 10,
+          "surface": "efficient",
+          "lemma": "efficient",
+          "context": "高效的；效率高的。",
+          "detail": {
+            "ipa": "/ɪˈfɪʃnt/",
+            "pos": "adj.",
+            "common": "高效的；效率高的",
+            "context": "高效的；效率高的。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "text": " reliable  adj. 可靠的；可信赖的",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b26-w0",
+          "start": 1,
+          "end": 9,
+          "surface": "reliable",
+          "lemma": "reliable",
+          "context": "可靠的；可信赖的。",
+          "sourceId": "cause2-technology-8",
+          "ipa": "/rɪˈlaɪəbl/",
+          "pos": "adj.",
+          "meaning": "可靠的；可信赖的",
+          "memory": "rely 依赖；信赖 → reliable 可靠的",
+          "sourceWord": "reliable"
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "text": " affordable  adj. 买得起的；价格可承受的",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b27-w0",
+          "start": 1,
+          "end": 11,
+          "surface": "affordable",
+          "lemma": "affordable",
+          "context": "买得起的；价格可承受的。",
+          "sourceId": "cause2-technology-9",
+          "ipa": "/əˈfɔːdəbl/",
+          "pos": "adj.",
+          "meaning": "买得起的；价格可承受的",
+          "memory": "Ford 福特汽车 + able 能够的：价格低到你能够买得起 Ford ",
+          "sourceWord": "affordable"
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "text": " intensified  adj./v. 加剧的；加强了的",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b28-w0",
+          "start": 1,
+          "end": 12,
+          "surface": "intensified",
+          "lemma": "intensified",
+          "context": "加剧的；加强了的。",
+          "sourceId": "cause2-technology-10",
+          "ipa": "/ɪnˈtensɪfaɪd/",
+          "pos": "adj./v.",
+          "meaning": "加剧的；加强了的",
+          "memory": "intense 强烈的 → intensify 加剧；加强 ",
+          "sourceWord": "intensified"
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "text": " competition  n. 竞争",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b29-w0",
+          "start": 1,
+          "end": 12,
+          "surface": "competition",
+          "lemma": "competition",
+          "context": "竞争。",
+          "sourceId": "cause2-technology-11",
+          "ipa": "/ˌkɒmpəˈtɪʃn/",
+          "pos": "n.",
+          "meaning": "竞争",
+          "memory": "compete 竞争 → competition 竞争",
+          "sourceWord": "competition"
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "text": " encourage  v. 鼓励；促进",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b30-w0",
+          "start": 1,
+          "end": 10,
+          "surface": "encourage",
+          "lemma": "encourage",
+          "context": "鼓励；促进。",
+          "sourceId": "cause2-technology-12",
+          "ipa": "/ɪnˈkʌrɪdʒ/",
+          "pos": "v.",
+          "meaning": "鼓励；促进",
+          "memory": "courage 勇气：给别人 courage、让他有勇气继续做 → 鼓励；促进。",
+          "sourceWord": "encourage"
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "text": " respond  v. 回应；作出反应",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b31-w0",
+          "start": 1,
+          "end": 8,
+          "surface": "respond",
+          "lemma": "respond",
+          "context": "回应；作出反应。",
+          "detail": {
+            "ipa": "/rɪˈspɒnd/",
+            "pos": "v.",
+            "common": "回应；作出反应",
+            "context": "回应；作出反应。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "text": " diverse  adj. 多样的；不同的",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b32-w0",
+          "start": 1,
+          "end": 8,
+          "surface": "diverse",
+          "lemma": "diverse",
+          "context": "多样的；不同的。",
+          "sourceId": "cause2-technology-14",
+          "ipa": "/daɪˈvɜːs/",
+          "pos": "adj.",
+          "meaning": "多样的；不同的",
+          "memory": "di 联想 different 不同 + verse 诗句：不同的 verse 诗句放在一起，内容各不相同 → 多样的；不同的。",
+          "sourceWord": "diverse"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "word": "supply",
+      "ipa": "/səˈplaɪ/",
+      "meaning": "供应；供给",
+      "memory": "su “输” + ply “铺”：把货物输出来，再铺到市场上给大家使用 → 供应；供给。",
+      "sourceIndex": 481,
+      "id": "cause2-technology-1",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/technology/",
+      "category": "technology",
+      "cardIndex": 0,
+      "pos": "n./v."
+    },
+    {
+      "word": "technological",
+      "ipa": "/ˌteknəˈlɒdʒɪkl/",
+      "meaning": "技术的；科技的",
+      "memory": "tech 技术 + no + log 日志 + ical 形容词尾巴：技术人员天天写 tech log，里面全是技术内容 → 技术的；科技的。",
+      "sourceIndex": 483,
+      "id": "cause2-technology-2",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/technology/",
+      "category": "technology",
+      "cardIndex": 1,
+      "pos": "adj."
+    },
+    {
+      "word": "fuel",
+      "ipa": "/ˈfjuːəl/",
+      "meaning": "推动；刺激；促进",
+      "memory": "fuel 燃料：给机器加燃料，机器才能继续向前；给行业“加燃料”就是推动它发展",
+      "sourceIndex": 486,
+      "id": "cause2-technology-4",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/technology/",
+      "category": "technology",
+      "cardIndex": 3,
+      "pos": "v."
+    },
+    {
+      "word": "innovation",
+      "ipa": "/ˌɪnəˈveɪʃn/",
+      "meaning": "创新",
+      "memory": "nov = new 新 + ation 名词后缀：核心就是出现 new 新东西 → 创新。",
+      "sourceIndex": 488,
+      "id": "cause2-technology-5",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/technology/",
+      "category": "technology",
+      "cardIndex": 4,
+      "pos": "n."
+    },
+    {
+      "word": "sector",
+      "ipa": "/ˈsektə/",
+      "meaning": "行业；部门",
+      "memory": "sect 分开；切分（词根） + or：把整个经济切分成不同部分，每一部分就是一个 sector → 行业；部门。",
+      "sourceIndex": 490,
+      "id": "cause2-technology-6",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/technology/",
+      "category": "technology",
+      "cardIndex": 5,
+      "pos": "n."
+    },
+    {
+      "word": "reliable",
+      "ipa": "/rɪˈlaɪəbl/",
+      "meaning": "可靠的；可信赖的",
+      "memory": "rely 依赖；信赖 → reliable 可靠的",
+      "sourceIndex": 493,
+      "id": "cause2-technology-8",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/technology/",
+      "category": "technology",
+      "cardIndex": 7,
+      "pos": "adj."
+    },
+    {
+      "word": "affordable",
+      "ipa": "/əˈfɔːdəbl/",
+      "meaning": "买得起的；价格可承受的",
+      "memory": "Ford 福特汽车 + able 能够的：价格低到你能够买得起 Ford ",
+      "sourceIndex": 495,
+      "id": "cause2-technology-9",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/technology/",
+      "category": "technology",
+      "cardIndex": 8,
+      "pos": "adj."
+    },
+    {
+      "word": "intensified",
+      "ipa": "/ɪnˈtensɪfaɪd/",
+      "meaning": "加剧的；加强了的",
+      "memory": "intense 强烈的 → intensify 加剧；加强 ",
+      "sourceIndex": 497,
+      "id": "cause2-technology-10",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/technology/",
+      "category": "technology",
+      "cardIndex": 9,
+      "pos": "adj./v."
+    },
+    {
+      "word": "competition",
+      "ipa": "/ˌkɒmpəˈtɪʃn/",
+      "meaning": "竞争",
+      "memory": "compete 竞争 → competition 竞争",
+      "sourceIndex": 499,
+      "id": "cause2-technology-11",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/technology/",
+      "category": "technology",
+      "cardIndex": 10,
+      "pos": "n."
+    },
+    {
+      "word": "encourage",
+      "ipa": "/ɪnˈkʌrɪdʒ/",
+      "meaning": "鼓励；促进",
+      "memory": "courage 勇气：给别人 courage、让他有勇气继续做 → 鼓励；促进。",
+      "sourceIndex": 501,
+      "id": "cause2-technology-12",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/technology/",
+      "category": "technology",
+      "cardIndex": 11,
+      "pos": "v."
+    },
+    {
+      "word": "diverse",
+      "ipa": "/daɪˈvɜːs/",
+      "meaning": "多样的；不同的",
+      "memory": "di 联想 different 不同 + verse 诗句：不同的 verse 诗句放在一起，内容各不相同 → 多样的；不同的。",
+      "sourceIndex": 504,
+      "id": "cause2-technology-14",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/technology/",
+      "category": "technology",
+      "cardIndex": 13,
+      "pos": "adj."
+    }
+  ],
+  "detailVersion": "20260917-cause2-1"
+}

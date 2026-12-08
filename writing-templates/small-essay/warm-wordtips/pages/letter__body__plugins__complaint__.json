@@ -1,0 +1,1874 @@
+{
+  "version": "20260911-small-warm1",
+  "route": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/complaint/",
+  "sources": [],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "The reasons for my dissatisfaction are as follows.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 11,
+          "surface": "reasons",
+          "lemma": "reason",
+          "id": "w0-4",
+          "detail": {
+            "ipa": "/ˈriːzənz/",
+            "pos": "n.",
+            "common": "原因；理由",
+            "context": "原因。本处 reasons for my dissatisfaction 表示“我感到不满意的原因”。",
+            "form": "reason 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 19,
+          "end": 34,
+          "surface": "dissatisfaction",
+          "lemma": "dissatisfaction",
+          "id": "w0-19",
+          "detail": {
+            "ipa": "/dɪsˌsætɪsˈfækʃən/",
+            "pos": "n.",
+            "common": "不满意；不满",
+            "context": "不满；投诉信中要说明不满意的原因。本处 reasons for my dissatisfaction 表示“我感到不满意的原因”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 42,
+          "end": 49,
+          "surface": "follows",
+          "lemma": "follow",
+          "id": "w0-42",
+          "detail": {
+            "ipa": "/ˈfɑːloʊz/",
+            "pos": "v.",
+            "common": "跟随；接着出现；遵循",
+            "context": "如下；as follows 用于引出具体理由、计划或纪要内容。本处 as follows 表示“如下，用来引出后续内容”。",
+            "form": "follow 的 第三人称单数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "First, X worked properly at first, but soon developed several obvious problems.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 9,
+          "end": 15,
+          "surface": "worked",
+          "lemma": "work",
+          "id": "w1-9",
+          "detail": {
+            "ipa": "/wɜːrkt/",
+            "pos": "v.",
+            "common": "工作；运转；作品；工作任务",
+            "context": "运转、工作；这里描述电子词典或按键能否正常使用。本处 worked properly 表示“正常运转”。",
+            "form": "work 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 16,
+          "end": 24,
+          "surface": "properly",
+          "lemma": "properly",
+          "id": "w1-16",
+          "detail": {
+            "ipa": "/ˈprɑːpərli/",
+            "pos": "adv.",
+            "common": "正常地；适当地；正确地",
+            "context": "正常地。本处 worked properly 表示“正常运转”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 39,
+          "end": 43,
+          "surface": "soon",
+          "lemma": "soon",
+          "id": "w1-39",
+          "detail": {
+            "ipa": "/suːn/",
+            "pos": "adv.",
+            "common": "很快；不久",
+            "context": "很快。此处用于“but soon developed several”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 44,
+          "end": 53,
+          "surface": "developed",
+          "lemma": "develop",
+          "id": "w1-44",
+          "detail": {
+            "ipa": "/dɪˈveləpt/",
+            "pos": "v.",
+            "common": "发展；培养；逐渐出现",
+            "context": "出现；设备逐渐发生故障或问题。本处 developed several obvious problems 表示“逐渐出现了几个明显的故障”。",
+            "form": "develop 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 62,
+          "end": 69,
+          "surface": "obvious",
+          "lemma": "obvious",
+          "id": "w1-62",
+          "detail": {
+            "ipa": "/ˈɑːbviəs/",
+            "pos": "adj.",
+            "common": "明显的；显然的",
+            "context": "明显的。本处 developed several obvious problems 表示“逐渐出现了几个明显的故障”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 70,
+          "end": 78,
+          "surface": "problems",
+          "lemma": "problem",
+          "id": "w1-70",
+          "detail": {
+            "ipa": "/ˈprɑːbləmz/",
+            "pos": "n.",
+            "common": "问题；困难；故障",
+            "context": "问题。本处 developed several obvious problems 表示“逐渐出现了几个明显的故障”。",
+            "form": "problem 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Moreover, I was disappointed with the after-sales service, as my request was not handled promptly.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "Moreover",
+          "lemma": "moreover",
+          "id": "w2-0",
+          "detail": {
+            "ipa": "/mɔːrˈoʊvər/",
+            "pos": "adv.",
+            "common": "此外；而且",
+            "context": "此外。此处用于“Moreover, I was”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 16,
+          "end": 28,
+          "surface": "disappointed",
+          "lemma": "disappointed",
+          "id": "w2-16",
+          "detail": {
+            "ipa": "/ˌdɪsəˈpɔɪntɪd/",
+            "pos": "adj.",
+            "common": "失望的；沮丧的",
+            "context": "失望的。本处 disappointed with 表示“对……感到失望”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 38,
+          "end": 49,
+          "surface": "after-sales",
+          "lemma": "after-sales",
+          "id": "w2-38",
+          "detail": {
+            "ipa": "/ˈæftərˌseɪlz/",
+            "pos": "adj.",
+            "common": "售后的",
+            "context": "售后的。本处 after-sales service 表示“售后服务”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 50,
+          "end": 57,
+          "surface": "service",
+          "lemma": "service",
+          "id": "w2-50",
+          "detail": {
+            "ipa": "/ˈsɜːrvɪs/",
+            "pos": "n.",
+            "common": "服务",
+            "context": "服务；此处讨论机构或商店向使用者提供的服务。本处 after-sales service 表示“售后服务”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 65,
+          "end": 72,
+          "surface": "request",
+          "lemma": "request",
+          "id": "w2-65",
+          "detail": {
+            "ipa": "/rɪˈkwest/",
+            "pos": "n.",
+            "common": "请求；要求",
+            "context": "请求。本处 my request was not handled promptly 表示“我的请求未得到及时处理”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 81,
+          "end": 88,
+          "surface": "handled",
+          "lemma": "handle",
+          "id": "w2-81",
+          "detail": {
+            "ipa": "/ˈhændəld/",
+            "pos": "v.",
+            "common": "处理；办理；应对",
+            "context": "处理；售后人员处理顾客提出的请求。本处 my request was not handled promptly 表示“我的请求未得到及时处理”。",
+            "form": "handle 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 89,
+          "end": 97,
+          "surface": "promptly",
+          "lemma": "promptly",
+          "id": "w2-89",
+          "detail": {
+            "ipa": "/ˈprɑːmptli/",
+            "pos": "adv.",
+            "common": "及时地；迅速地",
+            "context": "及时地。本处 my request was not handled promptly 表示“我的请求未得到及时处理”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "I therefore request that you provide a prompt and appropriate solution, such as repairing or replacing X.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 11,
+          "surface": "therefore",
+          "lemma": "therefore",
+          "id": "w3-2",
+          "detail": {
+            "ipa": "/ˈðerfɔːr/",
+            "pos": "adv.",
+            "common": "因此；所以",
+            "context": "因此。此处用于“I therefore request that”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 12,
+          "end": 19,
+          "surface": "request",
+          "lemma": "request",
+          "id": "w3-12",
+          "detail": {
+            "ipa": "/rɪˈkwest/",
+            "pos": "v.",
+            "common": "请求；要求",
+            "context": "请求。此处用于“therefore request that you”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 29,
+          "end": 36,
+          "surface": "provide",
+          "lemma": "provide",
+          "id": "w3-29",
+          "detail": {
+            "ipa": "/prəˈvaɪd/",
+            "pos": "v.",
+            "common": "提供；供应",
+            "context": "提供。本处 provide a prompt and appropriate solution 表示“提供及时且妥当的解决办法”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 39,
+          "end": 45,
+          "surface": "prompt",
+          "lemma": "prompt",
+          "id": "w3-39",
+          "detail": {
+            "ipa": "/prɑːmpt/",
+            "pos": "adj.",
+            "common": "及时的；迅速的",
+            "context": "及时的；要求对方尽快关注问题并提供解决方案。本处 provide a prompt and appropriate solution 表示“提供及时且妥当的解决办法”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 50,
+          "end": 61,
+          "surface": "appropriate",
+          "lemma": "appropriate",
+          "id": "w3-50",
+          "detail": {
+            "ipa": "/əˈproʊpriət/",
+            "pos": "adj.",
+            "common": "适当的；合适的；恰当的",
+            "context": "适当的。本处 provide a prompt and appropriate solution 表示“提供及时且妥当的解决办法”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 62,
+          "end": 70,
+          "surface": "solution",
+          "lemma": "solution",
+          "id": "w3-62",
+          "detail": {
+            "ipa": "/səˈluːʃən/",
+            "pos": "n.",
+            "common": "解决办法；解决方案",
+            "context": "解决办法。本处 provide a prompt and appropriate solution 表示“提供及时且妥当的解决办法”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 80,
+          "end": 89,
+          "surface": "repairing",
+          "lemma": "repair",
+          "id": "w3-80",
+          "detail": {
+            "ipa": "/rɪˈperɪŋ/",
+            "pos": "v.",
+            "common": "修理；修复",
+            "context": "修理。本处 repairing or replacing 表示“修理或更换”。",
+            "form": "repair 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 93,
+          "end": 102,
+          "surface": "replacing",
+          "lemma": "replace",
+          "id": "w3-93",
+          "detail": {
+            "ipa": "/rɪˈpleɪsɪŋ/",
+            "pos": "v.",
+            "common": "更换；替换；取代",
+            "context": "更换。本处 repairing or replacing 表示“修理或更换”。",
+            "form": "replace 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "I would also appreciate reasonable compensation for any resulting loss.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 13,
+          "end": 23,
+          "surface": "appreciate",
+          "lemma": "appreciate",
+          "id": "w4-13",
+          "detail": {
+            "ipa": "/əˈpriːʃieɪt/",
+            "pos": "v.",
+            "common": "感激；欣赏；理解",
+            "context": "感激。此处用于“also appreciate reasonable compensation”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 24,
+          "end": 34,
+          "surface": "reasonable",
+          "lemma": "reasonable",
+          "id": "w4-24",
+          "detail": {
+            "ipa": "/ˈriːzənəbəl/",
+            "pos": "adj.",
+            "common": "合理的；合情理的；公道的",
+            "context": "合理的。本处 reasonable compensation 表示“合理的赔偿”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 35,
+          "end": 47,
+          "surface": "compensation",
+          "lemma": "compensation",
+          "id": "w4-35",
+          "detail": {
+            "ipa": "/ˌkɑːmpenˈseɪʃən/",
+            "pos": "n.",
+            "common": "补偿；赔偿；报酬",
+            "context": "赔偿；为商品问题造成的损失提供弥补。本处 reasonable compensation 表示“合理的赔偿”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 56,
+          "end": 65,
+          "surface": "resulting",
+          "lemma": "result",
+          "id": "w4-56",
+          "detail": {
+            "ipa": "/rɪˈzʌltɪŋ/",
+            "pos": "v.",
+            "common": "结果；成果；导致",
+            "context": "结果；调查后需要整理的发现或信息。本处 resulting loss 表示“由此造成的损失”。",
+            "form": "result 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 66,
+          "end": 70,
+          "surface": "loss",
+          "lemma": "loss",
+          "id": "w4-66",
+          "detail": {
+            "ipa": "/lɔːs/",
+            "pos": "n.",
+            "common": "损失；失去",
+            "context": "损失；投诉中由设备或服务问题造成的损失。本处 resulting loss 表示“由此造成的损失”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "47. Directions:",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 14,
+          "surface": "Directions",
+          "lemma": "direction",
+          "id": "w5-4",
+          "detail": {
+            "ipa": "/dəˈrekʃənz/",
+            "pos": "n.",
+            "common": "方向；指示；说明",
+            "context": "写作要求；引出题目规定的任务与限制。此处用于“Directions”这一表达。",
+            "form": "direction 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Suppose you have found something wrong with the electronic dictionary that you bought from an online store the other day. Write an email to the customer service center to",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "Suppose",
+          "lemma": "suppose",
+          "id": "w6-0",
+          "detail": {
+            "ipa": "/səˈpoʊz/",
+            "pos": "v.",
+            "common": "假设；认为；推想",
+            "context": "假设；引出需要根据其写作的情境。此处用于“Suppose you have”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 17,
+          "end": 22,
+          "surface": "found",
+          "lemma": "find",
+          "id": "w6-17",
+          "detail": {
+            "ipa": "/faʊnd/",
+            "pos": "v.",
+            "common": "找到；发现",
+            "context": "发现、觉得；find + 对象 + 形容词用于表达评价。此处用于“have found something wrong”这一表达。",
+            "form": "find 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 33,
+          "end": 38,
+          "surface": "wrong",
+          "lemma": "wrong",
+          "id": "w6-33",
+          "detail": {
+            "ipa": "/rɔːŋ/",
+            "pos": "adj.",
+            "common": "不对的；出故障的；错误的",
+            "context": "不对的。此处用于“something wrong with the”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 48,
+          "end": 58,
+          "surface": "electronic",
+          "lemma": "electronic",
+          "id": "w6-48",
+          "detail": {
+            "ipa": "/ɪˌlekˈtrɑːnɪk/",
+            "pos": "adj.",
+            "common": "电子的；电子设备的",
+            "context": "电子的。本处 electronic dictionary 表示“电子词典”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 59,
+          "end": 69,
+          "surface": "dictionary",
+          "lemma": "dictionary",
+          "id": "w6-59",
+          "detail": {
+            "ipa": "/ˈdɪkʃəneri/",
+            "pos": "n.",
+            "common": "词典；字典",
+            "context": "词典。本处 electronic dictionary 表示“电子词典”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 79,
+          "end": 85,
+          "surface": "bought",
+          "lemma": "buy",
+          "id": "w6-79",
+          "detail": {
+            "ipa": "/bɔːt/",
+            "pos": "v.",
+            "common": "购买；买",
+            "context": "购买。此处用于“you bought from an”这一表达。",
+            "form": "buy 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 94,
+          "end": 100,
+          "surface": "online",
+          "lemma": "online",
+          "id": "w6-94",
+          "detail": {
+            "ipa": "/ˌɑːnˈlaɪn/",
+            "pos": "adj.",
+            "common": "在线的；联网的",
+            "context": "在线的。本处 online store 表示“网店”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 101,
+          "end": 106,
+          "surface": "store",
+          "lemma": "store",
+          "id": "w6-101",
+          "detail": {
+            "ipa": "/stɔːr/",
+            "pos": "n.",
+            "common": "商店；店铺",
+            "context": "商店。本处 online store 表示“网店”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 117,
+          "end": 120,
+          "surface": "day",
+          "lemma": "day",
+          "id": "w6-117",
+          "detail": {
+            "ipa": "/deɪ/",
+            "pos": "n.",
+            "common": "一天；白天",
+            "context": "一天。本处 the other day 表示“前几天”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 122,
+          "end": 127,
+          "surface": "Write",
+          "lemma": "write",
+          "id": "w6-122",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。本处 Write an email 表示“写一封电子邮件”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 131,
+          "end": 136,
+          "surface": "email",
+          "lemma": "email",
+          "id": "w6-131",
+          "detail": {
+            "ipa": "/ˈiːmeɪl/",
+            "pos": "n.",
+            "common": "电子邮件",
+            "context": "电子邮件。本处 Write an email 表示“写一封电子邮件”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 144,
+          "end": 152,
+          "surface": "customer",
+          "lemma": "customer",
+          "id": "w6-144",
+          "detail": {
+            "ipa": "/ˈkʌstəmər/",
+            "pos": "n.",
+            "common": "顾客；客户",
+            "context": "顾客。本处 customer service center 表示“客服中心”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 153,
+          "end": 160,
+          "surface": "service",
+          "lemma": "service",
+          "id": "w6-153",
+          "detail": {
+            "ipa": "/ˈsɜːrvɪs/",
+            "pos": "n.",
+            "common": "服务",
+            "context": "服务；此处讨论机构或商店向使用者提供的服务。本处 customer service center 表示“客服中心”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 161,
+          "end": 167,
+          "surface": "center",
+          "lemma": "center",
+          "id": "w6-161",
+          "detail": {
+            "ipa": "/ˈsentər/",
+            "pos": "n.",
+            "common": "中心；服务中心",
+            "context": "中心。本处 customer service center 表示“客服中心”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "1) make a complaint, and2) demand a prompt solution.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 7,
+          "surface": "make",
+          "lemma": "make",
+          "id": "w7-3",
+          "detail": {
+            "ipa": "/meɪk/",
+            "pos": "v.",
+            "common": "制作；使得；作出",
+            "context": "作出、提出；在此搭配中表示作出某种安排或行动。本处 make a complaint 表示“提出投诉”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 10,
+          "end": 19,
+          "surface": "complaint",
+          "lemma": "complaint",
+          "id": "w7-10",
+          "detail": {
+            "ipa": "/kəmˈpleɪnt/",
+            "pos": "n.",
+            "common": "投诉；抱怨；不满",
+            "context": "投诉。本处 make a complaint 表示“提出投诉”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 27,
+          "end": 33,
+          "surface": "demand",
+          "lemma": "demand",
+          "id": "w7-27",
+          "detail": {
+            "ipa": "/dɪˈmænd/",
+            "pos": "v.",
+            "common": "要求；需求",
+            "context": "要求。本处 demand a prompt solution 表示“要求尽快解决问题”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "surface": "prompt",
+          "lemma": "prompt",
+          "id": "w7-36",
+          "detail": {
+            "ipa": "/prɑːmpt/",
+            "pos": "adj.",
+            "common": "及时的；迅速的",
+            "context": "及时的；要求对方尽快关注问题并提供解决方案。本处 demand a prompt solution 表示“要求尽快解决问题”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 43,
+          "end": 51,
+          "surface": "solution",
+          "lemma": "solution",
+          "id": "w7-43",
+          "detail": {
+            "ipa": "/səˈluːʃən/",
+            "pos": "n.",
+            "common": "解决办法；解决方案",
+            "context": "解决办法。本处 demand a prompt solution 表示“要求尽快解决问题”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "You should write about 100 words on ANSWER SHEET 2.Do not sign your own name at the end of the letter. Use “Zhang Wei” instead.Do not write the address. (10 points)",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 11,
+          "end": 16,
+          "surface": "write",
+          "lemma": "write",
+          "id": "w8-11",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。此处用于“should write about 100 words”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 27,
+          "end": 32,
+          "surface": "words",
+          "lemma": "word",
+          "id": "w8-27",
+          "detail": {
+            "ipa": "/wɜːrdz/",
+            "pos": "n.",
+            "common": "单词；词；话语",
+            "context": "单词；这里用于计算题目要求的写作长度。本处 about 100 words 表示“大约一百词，规定写作长度”。",
+            "form": "word 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "surface": "ANSWER",
+          "lemma": "answer",
+          "id": "w8-36",
+          "detail": {
+            "ipa": "/ˈænsər/",
+            "pos": "n.",
+            "common": "答案；答复；回答",
+            "context": "答案。此处用于“on ANSWER SHEET 2.Do”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 43,
+          "end": 48,
+          "surface": "SHEET",
+          "lemma": "sheet",
+          "id": "w8-43",
+          "detail": {
+            "ipa": "/ʃiːt/",
+            "pos": "n.",
+            "common": "纸张；表单；薄片",
+            "context": "纸张；ANSWER SHEET 指答题纸。此处用于“ANSWER SHEET 2.Do not”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 58,
+          "end": 62,
+          "surface": "sign",
+          "lemma": "sign",
+          "id": "w8-58",
+          "detail": {
+            "ipa": "/saɪn/",
+            "pos": "v.",
+            "common": "签名；署名；签署",
+            "context": "署名；题干要求不要写自己的真实姓名。本处 sign your own name 表示“署上你自己的姓名”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 72,
+          "end": 76,
+          "surface": "name",
+          "lemma": "name",
+          "id": "w8-72",
+          "detail": {
+            "ipa": "/neɪm/",
+            "pos": "n./v.",
+            "common": "名字；名称；命名",
+            "context": "名字。本处 sign your own name 表示“署上你自己的姓名”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 84,
+          "end": 87,
+          "surface": "end",
+          "lemma": "end",
+          "id": "w8-84",
+          "detail": {
+            "ipa": "/end/",
+            "pos": "n./v.",
+            "common": "结尾；结束；末端",
+            "context": "结尾。本处 the end of the letter 表示“书信的结尾”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 95,
+          "end": 101,
+          "surface": "letter",
+          "lemma": "letter",
+          "id": "w8-95",
+          "detail": {
+            "ipa": "/ˈletər/",
+            "pos": "n.",
+            "common": "信；字母",
+            "context": "信。本处 the end of the letter 表示“书信的结尾”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 103,
+          "end": 106,
+          "surface": "Use",
+          "lemma": "use",
+          "id": "w8-103",
+          "detail": {
+            "ipa": "/juːz/",
+            "pos": "v.",
+            "common": "使用；利用",
+            "context": "使用。本处 Use “Zhang Wei” instead 表示“用“张伟”代替真实姓名”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 119,
+          "end": 126,
+          "surface": "instead",
+          "lemma": "instead",
+          "id": "w8-119",
+          "detail": {
+            "ipa": "/ɪnˈsted/",
+            "pos": "adv.",
+            "common": "代替；反而",
+            "context": "代替。本处 Use “Zhang Wei” instead 表示“用“张伟”代替真实姓名”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 134,
+          "end": 139,
+          "surface": "write",
+          "lemma": "write",
+          "id": "w8-134",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。本处 write the address 表示“写出地址”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 144,
+          "end": 151,
+          "surface": "address",
+          "lemma": "address",
+          "id": "w8-144",
+          "detail": {
+            "ipa": "/ˈædres/",
+            "pos": "n.",
+            "common": "地址；通信地址",
+            "context": "地址；题干说明不必写通信地址。本处 write the address 表示“写出地址”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 157,
+          "end": 163,
+          "surface": "points",
+          "lemma": "point",
+          "id": "w8-157",
+          "detail": {
+            "ipa": "/pɔɪnts/",
+            "pos": "n.",
+            "common": "分数；要点；观点",
+            "context": "分；这里表示这道题的分值。此处用于“points”这一表达。",
+            "form": "point 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "Dear Sir or Madam,",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "Dear",
+          "lemma": "dear",
+          "id": "w9-0",
+          "detail": {
+            "ipa": "/dɪr/",
+            "pos": "adj.",
+            "common": "亲爱的；珍贵的",
+            "context": "亲爱的、尊敬的；用于信件开头的礼貌称呼。本处 Dear Sir or Madam 表示“在不知道收信人姓名时使用的正式称呼：尊敬的先生或女士”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 5,
+          "end": 8,
+          "surface": "Sir",
+          "lemma": "sir",
+          "id": "w9-5",
+          "detail": {
+            "ipa": "/sɜːr/",
+            "pos": "n.",
+            "common": "先生",
+            "context": "先生。本处 Dear Sir or Madam 表示“在不知道收信人姓名时使用的正式称呼：尊敬的先生或女士”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 12,
+          "end": 17,
+          "surface": "Madam",
+          "lemma": "madam",
+          "id": "w9-12",
+          "detail": {
+            "ipa": "/ˈmædəm/",
+            "pos": "n.",
+            "common": "女士；夫人",
+            "context": "女士。本处 Dear Sir or Madam 表示“在不知道收信人姓名时使用的正式称呼：尊敬的先生或女士”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "I am Zhang Wei, a customer who bought an electronic dictionary from your online store two days ago, and I am writing this email to make a complaint about it.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 18,
+          "end": 26,
+          "surface": "customer",
+          "lemma": "customer",
+          "id": "w10-18",
+          "detail": {
+            "ipa": "/ˈkʌstəmər/",
+            "pos": "n.",
+            "common": "顾客；客户",
+            "context": "顾客。此处用于“a customer who bought”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 31,
+          "end": 37,
+          "surface": "bought",
+          "lemma": "buy",
+          "id": "w10-31",
+          "detail": {
+            "ipa": "/bɔːt/",
+            "pos": "v.",
+            "common": "购买；买",
+            "context": "购买。此处用于“who bought an electronic”这一表达。",
+            "form": "buy 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 41,
+          "end": 51,
+          "surface": "electronic",
+          "lemma": "electronic",
+          "id": "w10-41",
+          "detail": {
+            "ipa": "/ɪˌlekˈtrɑːnɪk/",
+            "pos": "adj.",
+            "common": "电子的；电子设备的",
+            "context": "电子的。本处 electronic dictionary 表示“电子词典”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 52,
+          "end": 62,
+          "surface": "dictionary",
+          "lemma": "dictionary",
+          "id": "w10-52",
+          "detail": {
+            "ipa": "/ˈdɪkʃəneri/",
+            "pos": "n.",
+            "common": "词典；字典",
+            "context": "词典。本处 electronic dictionary 表示“电子词典”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 73,
+          "end": 79,
+          "surface": "online",
+          "lemma": "online",
+          "id": "w10-73",
+          "detail": {
+            "ipa": "/ˌɑːnˈlaɪn/",
+            "pos": "adj.",
+            "common": "在线的；联网的",
+            "context": "在线的。本处 online store 表示“网店”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 80,
+          "end": 85,
+          "surface": "store",
+          "lemma": "store",
+          "id": "w10-80",
+          "detail": {
+            "ipa": "/stɔːr/",
+            "pos": "n.",
+            "common": "商店；店铺",
+            "context": "商店。本处 online store 表示“网店”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 90,
+          "end": 94,
+          "surface": "days",
+          "lemma": "day",
+          "id": "w10-90",
+          "detail": {
+            "ipa": "/deɪz/",
+            "pos": "n.",
+            "common": "一天；白天",
+            "context": "一天。本处 two days ago 表示“两天前”。",
+            "form": "day 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 95,
+          "end": 98,
+          "surface": "ago",
+          "lemma": "ago",
+          "id": "w10-95",
+          "detail": {
+            "ipa": "/əˈɡoʊ/",
+            "pos": "adv.",
+            "common": "以前",
+            "context": "以前。本处 two days ago 表示“两天前”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 109,
+          "end": 116,
+          "surface": "writing",
+          "lemma": "write",
+          "id": "w10-109",
+          "detail": {
+            "ipa": "/ˈraɪtɪŋ/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。本处 am writing this email 表示“写这封电子邮件，接下来说明写信目的”。",
+            "form": "write 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 122,
+          "end": 127,
+          "surface": "email",
+          "lemma": "email",
+          "id": "w10-122",
+          "detail": {
+            "ipa": "/ˈiːmeɪl/",
+            "pos": "n.",
+            "common": "电子邮件",
+            "context": "电子邮件。本处 am writing this email 表示“写这封电子邮件，接下来说明写信目的”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 131,
+          "end": 135,
+          "surface": "make",
+          "lemma": "make",
+          "id": "w10-131",
+          "detail": {
+            "ipa": "/meɪk/",
+            "pos": "v.",
+            "common": "制作；使得；作出",
+            "context": "作出、提出；在此搭配中表示作出某种安排或行动。本处 make a complaint 表示“提出投诉”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 138,
+          "end": 147,
+          "surface": "complaint",
+          "lemma": "complaint",
+          "id": "w10-138",
+          "detail": {
+            "ipa": "/kəmˈpleɪnt/",
+            "pos": "n.",
+            "common": "投诉；抱怨；不满",
+            "context": "投诉。本处 make a complaint 表示“提出投诉”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "The reasons for my dissatisfaction are as follows. First, the dictionary worked properly at first, but soon developed several obvious problems: the screen often went blank and several keys stopped working. Moreover, I was disappointed with the after-sales service, as my request was not handled promptly. I therefore request that you repair or replace the dictionary as soon as possible.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 11,
+          "surface": "reasons",
+          "lemma": "reason",
+          "id": "w11-4",
+          "detail": {
+            "ipa": "/ˈriːzənz/",
+            "pos": "n.",
+            "common": "原因；理由",
+            "context": "原因。本处 reasons for my dissatisfaction 表示“我感到不满意的原因”。",
+            "form": "reason 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 19,
+          "end": 34,
+          "surface": "dissatisfaction",
+          "lemma": "dissatisfaction",
+          "id": "w11-19",
+          "detail": {
+            "ipa": "/dɪsˌsætɪsˈfækʃən/",
+            "pos": "n.",
+            "common": "不满意；不满",
+            "context": "不满；投诉信中要说明不满意的原因。本处 reasons for my dissatisfaction 表示“我感到不满意的原因”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 42,
+          "end": 49,
+          "surface": "follows",
+          "lemma": "follow",
+          "id": "w11-42",
+          "detail": {
+            "ipa": "/ˈfɑːloʊz/",
+            "pos": "v.",
+            "common": "跟随；接着出现；遵循",
+            "context": "如下；as follows 用于引出具体理由、计划或纪要内容。本处 as follows 表示“如下，用来引出后续内容”。",
+            "form": "follow 的 第三人称单数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 62,
+          "end": 72,
+          "surface": "dictionary",
+          "lemma": "dictionary",
+          "id": "w11-62",
+          "detail": {
+            "ipa": "/ˈdɪkʃəneri/",
+            "pos": "n.",
+            "common": "词典；字典",
+            "context": "词典。此处用于“the dictionary worked properly”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 73,
+          "end": 79,
+          "surface": "worked",
+          "lemma": "work",
+          "id": "w11-73",
+          "detail": {
+            "ipa": "/wɜːrkt/",
+            "pos": "v.",
+            "common": "工作；运转；作品；工作任务",
+            "context": "运转、工作；这里描述电子词典或按键能否正常使用。本处 worked properly 表示“正常运转”。",
+            "form": "work 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 80,
+          "end": 88,
+          "surface": "properly",
+          "lemma": "properly",
+          "id": "w11-80",
+          "detail": {
+            "ipa": "/ˈprɑːpərli/",
+            "pos": "adv.",
+            "common": "正常地；适当地；正确地",
+            "context": "正常地。本处 worked properly 表示“正常运转”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 103,
+          "end": 107,
+          "surface": "soon",
+          "lemma": "soon",
+          "id": "w11-103",
+          "detail": {
+            "ipa": "/suːn/",
+            "pos": "adv.",
+            "common": "很快；不久",
+            "context": "很快。此处用于“but soon developed several”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 108,
+          "end": 117,
+          "surface": "developed",
+          "lemma": "develop",
+          "id": "w11-108",
+          "detail": {
+            "ipa": "/dɪˈveləpt/",
+            "pos": "v.",
+            "common": "发展；培养；逐渐出现",
+            "context": "出现；设备逐渐发生故障或问题。本处 developed several obvious problems 表示“逐渐出现了几个明显的故障”。",
+            "form": "develop 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 126,
+          "end": 133,
+          "surface": "obvious",
+          "lemma": "obvious",
+          "id": "w11-126",
+          "detail": {
+            "ipa": "/ˈɑːbviəs/",
+            "pos": "adj.",
+            "common": "明显的；显然的",
+            "context": "明显的。本处 developed several obvious problems 表示“逐渐出现了几个明显的故障”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 134,
+          "end": 142,
+          "surface": "problems",
+          "lemma": "problem",
+          "id": "w11-134",
+          "detail": {
+            "ipa": "/ˈprɑːbləmz/",
+            "pos": "n.",
+            "common": "问题；困难；故障",
+            "context": "问题。本处 developed several obvious problems 表示“逐渐出现了几个明显的故障”。",
+            "form": "problem 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 148,
+          "end": 154,
+          "surface": "screen",
+          "lemma": "screen",
+          "id": "w11-148",
+          "detail": {
+            "ipa": "/skriːn/",
+            "pos": "n.",
+            "common": "屏幕；荧幕；屏风",
+            "context": "屏幕。本处 the screen often went blank 表示“屏幕经常变成空白、不再显示内容”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 155,
+          "end": 160,
+          "surface": "often",
+          "lemma": "often",
+          "id": "w11-155",
+          "detail": {
+            "ipa": "/ˈɔːfən/",
+            "pos": "adv.",
+            "common": "经常；常常",
+            "context": "经常。本处 the screen often went blank 表示“屏幕经常变成空白、不再显示内容”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 161,
+          "end": 165,
+          "surface": "went",
+          "lemma": "go",
+          "id": "w11-161",
+          "detail": {
+            "ipa": "/went/",
+            "pos": "v.",
+            "common": "去；前往；进行；进展",
+            "context": "去。本处 the screen often went blank 表示“屏幕经常变成空白、不再显示内容”。",
+            "form": "go 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 166,
+          "end": 171,
+          "surface": "blank",
+          "lemma": "blank",
+          "id": "w11-166",
+          "detail": {
+            "ipa": "/blæŋk/",
+            "pos": "adj.",
+            "common": "空白的；无显示的；茫然的",
+            "context": "无显示的；屏幕变成空白，说明设备出现故障。本处 the screen often went blank 表示“屏幕经常变成空白、不再显示内容”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 184,
+          "end": 188,
+          "surface": "keys",
+          "lemma": "key",
+          "id": "w11-184",
+          "detail": {
+            "ipa": "/kiːz/",
+            "pos": "n.",
+            "common": "键；钥匙；关键",
+            "context": "按键；这里指电子词典的键，而不是钥匙。本处 keys stopped working 表示“按键停止工作、失灵”。",
+            "form": "key 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 189,
+          "end": 196,
+          "surface": "stopped",
+          "lemma": "stop",
+          "id": "w11-189",
+          "detail": {
+            "ipa": "/stɑːpt/",
+            "pos": "v.",
+            "common": "停止；停下",
+            "context": "停止。本处 keys stopped working 表示“按键停止工作、失灵”。",
+            "form": "stop 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 197,
+          "end": 204,
+          "surface": "working",
+          "lemma": "work",
+          "id": "w11-197",
+          "detail": {
+            "ipa": "/wɜːrkɪŋ/",
+            "pos": "v.",
+            "common": "工作；运转；作品；工作任务",
+            "context": "运转、工作；这里描述电子词典或按键能否正常使用。本处 keys stopped working 表示“按键停止工作、失灵”。",
+            "form": "work 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 206,
+          "end": 214,
+          "surface": "Moreover",
+          "lemma": "moreover",
+          "id": "w11-206",
+          "detail": {
+            "ipa": "/mɔːrˈoʊvər/",
+            "pos": "adv.",
+            "common": "此外；而且",
+            "context": "此外。此处用于“Moreover, I was”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 222,
+          "end": 234,
+          "surface": "disappointed",
+          "lemma": "disappointed",
+          "id": "w11-222",
+          "detail": {
+            "ipa": "/ˌdɪsəˈpɔɪntɪd/",
+            "pos": "adj.",
+            "common": "失望的；沮丧的",
+            "context": "失望的。本处 disappointed with 表示“对……感到失望”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 244,
+          "end": 255,
+          "surface": "after-sales",
+          "lemma": "after-sales",
+          "id": "w11-244",
+          "detail": {
+            "ipa": "/ˈæftərˌseɪlz/",
+            "pos": "adj.",
+            "common": "售后的",
+            "context": "售后的。本处 after-sales service 表示“售后服务”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 256,
+          "end": 263,
+          "surface": "service",
+          "lemma": "service",
+          "id": "w11-256",
+          "detail": {
+            "ipa": "/ˈsɜːrvɪs/",
+            "pos": "n.",
+            "common": "服务",
+            "context": "服务；此处讨论机构或商店向使用者提供的服务。本处 after-sales service 表示“售后服务”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 271,
+          "end": 278,
+          "surface": "request",
+          "lemma": "request",
+          "id": "w11-271",
+          "detail": {
+            "ipa": "/rɪˈkwest/",
+            "pos": "n.",
+            "common": "请求；要求",
+            "context": "请求。本处 my request was not handled promptly 表示“我的请求未得到及时处理”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 287,
+          "end": 294,
+          "surface": "handled",
+          "lemma": "handle",
+          "id": "w11-287",
+          "detail": {
+            "ipa": "/ˈhændəld/",
+            "pos": "v.",
+            "common": "处理；办理；应对",
+            "context": "处理；售后人员处理顾客提出的请求。本处 my request was not handled promptly 表示“我的请求未得到及时处理”。",
+            "form": "handle 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 295,
+          "end": 303,
+          "surface": "promptly",
+          "lemma": "promptly",
+          "id": "w11-295",
+          "detail": {
+            "ipa": "/ˈprɑːmptli/",
+            "pos": "adv.",
+            "common": "及时地；迅速地",
+            "context": "及时地。本处 my request was not handled promptly 表示“我的请求未得到及时处理”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 307,
+          "end": 316,
+          "surface": "therefore",
+          "lemma": "therefore",
+          "id": "w11-307",
+          "detail": {
+            "ipa": "/ˈðerfɔːr/",
+            "pos": "adv.",
+            "common": "因此；所以",
+            "context": "因此。此处用于“I therefore request that”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 317,
+          "end": 324,
+          "surface": "request",
+          "lemma": "request",
+          "id": "w11-317",
+          "detail": {
+            "ipa": "/rɪˈkwest/",
+            "pos": "v.",
+            "common": "请求；要求",
+            "context": "请求。此处用于“therefore request that you”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 334,
+          "end": 340,
+          "surface": "repair",
+          "lemma": "repair",
+          "id": "w11-334",
+          "detail": {
+            "ipa": "/rɪˈper/",
+            "pos": "v.",
+            "common": "修理；修复",
+            "context": "修理。此处用于“you repair or replace”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 344,
+          "end": 351,
+          "surface": "replace",
+          "lemma": "replace",
+          "id": "w11-344",
+          "detail": {
+            "ipa": "/rɪˈpleɪs/",
+            "pos": "v.",
+            "common": "更换；替换；取代",
+            "context": "更换。此处用于“or replace the dictionary”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 356,
+          "end": 366,
+          "surface": "dictionary",
+          "lemma": "dictionary",
+          "id": "w11-356",
+          "detail": {
+            "ipa": "/ˈdɪkʃəneri/",
+            "pos": "n.",
+            "common": "词典；字典",
+            "context": "词典。此处用于“the dictionary as soon”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 370,
+          "end": 374,
+          "surface": "soon",
+          "lemma": "soon",
+          "id": "w11-370",
+          "detail": {
+            "ipa": "/suːn/",
+            "pos": "adv.",
+            "common": "很快；不久",
+            "context": "很快。本处 as soon as possible 表示“尽快”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 378,
+          "end": 386,
+          "surface": "possible",
+          "lemma": "possible",
+          "id": "w11-378",
+          "detail": {
+            "ipa": "/ˈpɑːsəbəl/",
+            "pos": "adj.",
+            "common": "可能的；潜在的；可行的",
+            "context": "可能的。本处 as soon as possible 表示“尽快”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "I would appreciate your prompt attention to this matter. I'm looking forward to hearing from you.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 8,
+          "end": 18,
+          "surface": "appreciate",
+          "lemma": "appreciate",
+          "id": "w12-8",
+          "detail": {
+            "ipa": "/əˈpriːʃieɪt/",
+            "pos": "v.",
+            "common": "感激；欣赏；理解",
+            "context": "感激。本处 appreciate your prompt attention to this matter 表示“感谢你及时关注并处理此事”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 24,
+          "end": 30,
+          "surface": "prompt",
+          "lemma": "prompt",
+          "id": "w12-24",
+          "detail": {
+            "ipa": "/prɑːmpt/",
+            "pos": "adj.",
+            "common": "及时的；迅速的",
+            "context": "及时的；要求对方尽快关注问题并提供解决方案。本处 appreciate your prompt attention to this matter 表示“感谢你及时关注并处理此事”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 31,
+          "end": 40,
+          "surface": "attention",
+          "lemma": "attention",
+          "id": "w12-31",
+          "detail": {
+            "ipa": "/əˈtenʃən/",
+            "pos": "n.",
+            "common": "注意；关注；处理",
+            "context": "注意。本处 appreciate your prompt attention to this matter 表示“感谢你及时关注并处理此事”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 49,
+          "end": 55,
+          "surface": "matter",
+          "lemma": "matter",
+          "id": "w12-49",
+          "detail": {
+            "ipa": "/ˈmætər/",
+            "pos": "n.",
+            "common": "事情；问题；物质",
+            "context": "此事；指信中需要对方处理的问题。本处 appreciate your prompt attention to this matter 表示“感谢你及时关注并处理此事”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 61,
+          "end": 68,
+          "surface": "looking",
+          "lemma": "look",
+          "id": "w12-61",
+          "detail": {
+            "ipa": "/ˈlʊkɪŋ/",
+            "pos": "v.",
+            "common": "看；看起来；期待",
+            "context": "看。本处 looking forward to hearing from you 表示“期待收到你的回复”。",
+            "form": "look 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 69,
+          "end": 76,
+          "surface": "forward",
+          "lemma": "forward",
+          "id": "w12-69",
+          "detail": {
+            "ipa": "/ˈfɔːrwərd/",
+            "pos": "adv.",
+            "common": "向前；往前",
+            "context": "在 look forward to 中表达期待；不是让对方往前走。本处 looking forward to hearing from you 表示“期待收到你的回复”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 80,
+          "end": 87,
+          "surface": "hearing",
+          "lemma": "hear",
+          "id": "w12-80",
+          "detail": {
+            "ipa": "/ˈhɪrɪŋ/",
+            "pos": "v.",
+            "common": "听见；听说；得知",
+            "context": "听见。本处 looking forward to hearing from you 表示“期待收到你的回复”。",
+            "form": "hear 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "Yours sincerely,Zhang Wei",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 6,
+          "end": 15,
+          "surface": "sincerely",
+          "lemma": "sincerely",
+          "id": "w13-6",
+          "detail": {
+            "ipa": "/sɪnˈsɪrli/",
+            "pos": "adv.",
+            "common": "真诚地；诚挚地",
+            "context": "真诚地；正文中表示诚恳态度，落款 Yours sincerely 则是礼貌结尾。本处 Yours sincerely 表示“书信结尾的礼貌用语，相当于“此致／谨上””。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    }
+  ]
+}

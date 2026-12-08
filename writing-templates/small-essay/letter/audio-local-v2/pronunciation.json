@@ -1,0 +1,4460 @@
+{
+  "runId": "writing-audio-letter-modules-20260910",
+  "module": "writing-templates",
+  "vocabulary": {
+    "coreWords": [
+      {
+        "itemId": "letter-plugins-explanation-001",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-signal-1",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 0
+        },
+        "elementText": "introduce X｜介绍 X",
+        "displayText": "introduce X",
+        "anchorStart": 0,
+        "anchorEnd": 11,
+        "spokenText": "introduce X",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-001-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-002",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-signal-2",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 1
+        },
+        "elementText": "briefly introduce X｜简要介绍 X",
+        "displayText": "briefly introduce X",
+        "anchorStart": 0,
+        "anchorEnd": 19,
+        "spokenText": "briefly introduce X",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-002-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-003",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-signal-3",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 2
+        },
+        "elementText": "tell sb. about X｜告诉某人 X 的情况",
+        "displayText": "tell sb. about X",
+        "anchorStart": 0,
+        "anchorEnd": 16,
+        "spokenText": "tell somebody about X",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-003-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-004",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-signal-4",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 3
+        },
+        "elementText": "tell sb. the details｜告诉某人具体情况",
+        "displayText": "tell sb. the details",
+        "anchorStart": 0,
+        "anchorEnd": 20,
+        "spokenText": "tell somebody the details",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-004-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-005",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-signal-5",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 4
+        },
+        "elementText": "inform sb. about the details｜告知某人具体情况",
+        "displayText": "inform sb. about the details",
+        "anchorStart": 0,
+        "anchorEnd": 28,
+        "spokenText": "inform somebody about the details",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-005-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-006",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-signal-6",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 5
+        },
+        "elementText": "provide relevant information about X｜提供有关 X 的相关信息",
+        "displayText": "provide relevant information about X",
+        "anchorStart": 0,
+        "anchorEnd": 36,
+        "spokenText": "provide relevant information about X",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-006-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-007",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-signal-7",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 6
+        },
+        "elementText": "specify the details of X｜说明 X 的具体情况",
+        "displayText": "specify the details of X",
+        "anchorStart": 0,
+        "anchorEnd": 24,
+        "spokenText": "specify the details of X",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-007-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-008",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-signal-8",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 7
+        },
+        "elementText": "know more about X / tell me a bit more about X｜进一步了解 X／再多告诉我一些 X 的信息",
+        "displayText": "know more about X",
+        "anchorStart": 0,
+        "anchorEnd": 17,
+        "spokenText": "know more about X",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-008-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-009",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-signal-8",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 7
+        },
+        "elementText": "know more about X / tell me a bit more about X｜进一步了解 X／再多告诉我一些 X 的信息",
+        "displayText": "tell me a bit more about X",
+        "anchorStart": 20,
+        "anchorEnd": 46,
+        "spokenText": "tell me a bit more about X",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-009-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-010",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-signal-9",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 8
+        },
+        "elementText": "what they’ll show｜他们将展示什么",
+        "displayText": "what they’ll show",
+        "anchorStart": 0,
+        "anchorEnd": 17,
+        "spokenText": "what they'll show",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-010-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-012",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-phrase-list span-1",
+        "locator": {
+          "selector": ".letter-phrase-list span",
+          "index": 0
+        },
+        "elementText": "a short presentation",
+        "displayText": "a short presentation",
+        "anchorStart": 0,
+        "anchorEnd": 20,
+        "spokenText": "a short presentation",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-012-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-013",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-phrase-list span-2",
+        "locator": {
+          "selector": ".letter-phrase-list span",
+          "index": 1
+        },
+        "elementText": "a group discussion",
+        "displayText": "a group discussion",
+        "anchorStart": 0,
+        "anchorEnd": 18,
+        "spokenText": "a group discussion",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-013-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-014",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-phrase-list span-3",
+        "locator": {
+          "selector": ".letter-phrase-list span",
+          "index": 2
+        },
+        "elementText": "some interactive activities",
+        "displayText": "some interactive activities",
+        "anchorStart": 0,
+        "anchorEnd": 27,
+        "spokenText": "some interactive activities",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-014-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-015",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-phrase-list span-4",
+        "locator": {
+          "selector": ".letter-phrase-list span",
+          "index": 3
+        },
+        "elementText": "an opening ceremony",
+        "displayText": "an opening ceremony",
+        "anchorStart": 0,
+        "anchorEnd": 19,
+        "spokenText": "an opening ceremony",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-015-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-016",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-phrase-list span-5",
+        "locator": {
+          "selector": ".letter-phrase-list span",
+          "index": 4
+        },
+        "elementText": "a Q&A session",
+        "displayText": "a Q&A session",
+        "anchorStart": 0,
+        "anchorEnd": 13,
+        "spokenText": "a Q and A session",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-016-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-017",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-phrase-list span-6",
+        "locator": {
+          "selector": ".letter-phrase-list span",
+          "index": 5
+        },
+        "elementText": "a dinner party",
+        "displayText": "a dinner party",
+        "anchorStart": 0,
+        "anchorEnd": 14,
+        "spokenText": "a dinner party",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-017-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-018",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-phrase-list span-7",
+        "locator": {
+          "selector": ".letter-phrase-list span",
+          "index": 6
+        },
+        "elementText": "a banquet",
+        "displayText": "a banquet",
+        "anchorStart": 0,
+        "anchorEnd": 9,
+        "spokenText": "a banquet",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-018-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-019",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-phrase-list span-8",
+        "locator": {
+          "selector": ".letter-phrase-list span",
+          "index": 7
+        },
+        "elementText": "an interesting story",
+        "displayText": "an interesting story",
+        "anchorStart": 0,
+        "anchorEnd": 20,
+        "spokenText": "an interesting story",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-019-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-020",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-phrase-list span-9",
+        "locator": {
+          "selector": ".letter-phrase-list span",
+          "index": 8
+        },
+        "elementText": "several impressive characters",
+        "displayText": "several impressive characters",
+        "anchorStart": 0,
+        "anchorEnd": 29,
+        "spokenText": "several impressive characters",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-020-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-021",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-phrase-list span-10",
+        "locator": {
+          "selector": ".letter-phrase-list span",
+          "index": 9
+        },
+        "elementText": "a meaningful message",
+        "displayText": "a meaningful message",
+        "anchorStart": 0,
+        "anchorEnd": 20,
+        "spokenText": "a meaningful message",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-021-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-022",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-phrase-list span-11",
+        "locator": {
+          "selector": ".letter-phrase-list span",
+          "index": 10
+        },
+        "elementText": "traditional works",
+        "displayText": "traditional works",
+        "anchorStart": 0,
+        "anchorEnd": 17,
+        "spokenText": "traditional works",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-022-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-023",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-phrase-list span-12",
+        "locator": {
+          "selector": ".letter-phrase-list span",
+          "index": 11
+        },
+        "elementText": "modern designs",
+        "displayText": "modern designs",
+        "anchorStart": 0,
+        "anchorEnd": 14,
+        "spokenText": "modern designs",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-023-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-024",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-phrase-list span-13",
+        "locator": {
+          "selector": ".letter-phrase-list span",
+          "index": 12
+        },
+        "elementText": "live demonstrations",
+        "displayText": "live demonstrations",
+        "anchorStart": 0,
+        "anchorEnd": 19,
+        "spokenText": "live demonstrations",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-024-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-025",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-phrase-list span-14",
+        "locator": {
+          "selector": ".letter-phrase-list span",
+          "index": 13
+        },
+        "elementText": "family memories",
+        "displayText": "family memories",
+        "anchorStart": 0,
+        "anchorEnd": 15,
+        "spokenText": "family memories",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-025-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-026",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-phrase-list span-15",
+        "locator": {
+          "selector": ".letter-phrase-list span",
+          "index": 14
+        },
+        "elementText": "everyday life",
+        "displayText": "everyday life",
+        "anchorStart": 0,
+        "anchorEnd": 13,
+        "spokenText": "everyday life",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-026-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-027",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-phrase-list span-16",
+        "locator": {
+          "selector": ".letter-phrase-list span",
+          "index": 15
+        },
+        "elementText": "important moments",
+        "displayText": "important moments",
+        "anchorStart": 0,
+        "anchorEnd": 17,
+        "spokenText": "important moments",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-027-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-030",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-material-5",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 4
+        },
+        "elementText": "in the auditorium在礼堂／报告厅",
+        "displayText": "in the auditorium",
+        "anchorStart": 0,
+        "anchorEnd": 17,
+        "spokenText": "in the auditorium",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-030-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-031",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-material-6",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 5
+        },
+        "elementText": "on the playground在操场",
+        "displayText": "on the playground",
+        "anchorStart": 0,
+        "anchorEnd": 17,
+        "spokenText": "on the playground",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-031-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-032",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-material-7",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 6
+        },
+        "elementText": "online via DingTalk通过钉钉线上举行",
+        "displayText": "online via DingTalk",
+        "anchorStart": 0,
+        "anchorEnd": 19,
+        "spokenText": "online via DingTalk",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-032-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-034",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-material-8",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 7
+        },
+        "elementText": "s—strengthen connections among students拉近距离",
+        "displayText": "strengthen connections among students",
+        "anchorStart": 2,
+        "anchorEnd": 39,
+        "spokenText": "strengthen connections among students",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-034-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-035",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-material-9",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 8
+        },
+        "elementText": "m—make their campus life more colorful校园生活丰富",
+        "displayText": "make their campus life more colorful",
+        "anchorStart": 2,
+        "anchorEnd": 38,
+        "spokenText": "make their campus life more colorful",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-035-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-036",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-material-10",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 9
+        },
+        "elementText": "i—improve X提高 X",
+        "displayText": "improve X",
+        "anchorStart": 2,
+        "anchorEnd": 11,
+        "spokenText": "improve X",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-036-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-037",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-material-11",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 10
+        },
+        "elementText": "l—liberate their imagination激发他们的想象力",
+        "displayText": "liberate their imagination",
+        "anchorStart": 2,
+        "anchorEnd": 28,
+        "spokenText": "liberate their imagination",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-037-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-038",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-material-12",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 11
+        },
+        "elementText": "e—enrich their lives丰富他们的生活",
+        "displayText": "enrich their lives",
+        "anchorStart": 2,
+        "anchorEnd": 20,
+        "spokenText": "enrich their lives",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-038-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-039",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-material-13",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 12
+        },
+        "elementText": "b—broaden their horizons开阔他们的视野",
+        "displayText": "broaden their horizons",
+        "anchorStart": 2,
+        "anchorEnd": 24,
+        "spokenText": "broaden their horizons",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-039-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-040",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-material-14",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 13
+        },
+        "elementText": "a—arouse their interest in X激发对 X 的兴趣",
+        "displayText": "arouse their interest in X",
+        "anchorStart": 2,
+        "anchorEnd": 28,
+        "spokenText": "arouse their interest in X",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-040-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-041",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-material-15",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 14
+        },
+        "elementText": "r—relieve their stress缓解他们的压力",
+        "displayText": "relieve their stress",
+        "anchorStart": 2,
+        "anchorEnd": 22,
+        "spokenText": "relieve their stress",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-041-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-042",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-copy-1",
+        "locator": {
+          "selector": ".letter-copy",
+          "index": 0
+        },
+        "elementText": "X 可替换：confidence / the sense of responsibility / physical conditions / creativity / English / traditional culture",
+        "displayText": "confidence",
+        "anchorStart": 6,
+        "anchorEnd": 16,
+        "spokenText": "confidence",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-042-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-043",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-copy-1",
+        "locator": {
+          "selector": ".letter-copy",
+          "index": 0
+        },
+        "elementText": "X 可替换：confidence / the sense of responsibility / physical conditions / creativity / English / traditional culture",
+        "displayText": "the sense of responsibility",
+        "anchorStart": 19,
+        "anchorEnd": 46,
+        "spokenText": "the sense of responsibility",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-043-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-044",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-copy-1",
+        "locator": {
+          "selector": ".letter-copy",
+          "index": 0
+        },
+        "elementText": "X 可替换：confidence / the sense of responsibility / physical conditions / creativity / English / traditional culture",
+        "displayText": "physical conditions",
+        "anchorStart": 49,
+        "anchorEnd": 68,
+        "spokenText": "physical conditions",
+        "variantId": "3",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-044-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-045",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-copy-1",
+        "locator": {
+          "selector": ".letter-copy",
+          "index": 0
+        },
+        "elementText": "X 可替换：confidence / the sense of responsibility / physical conditions / creativity / English / traditional culture",
+        "displayText": "creativity",
+        "anchorStart": 71,
+        "anchorEnd": 81,
+        "spokenText": "creativity",
+        "variantId": "4",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-045-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-046",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-copy-1",
+        "locator": {
+          "selector": ".letter-copy",
+          "index": 0
+        },
+        "elementText": "X 可替换：confidence / the sense of responsibility / physical conditions / creativity / English / traditional culture",
+        "displayText": "English",
+        "anchorStart": 84,
+        "anchorEnd": 91,
+        "spokenText": "English",
+        "variantId": "5",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-046-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-explanation-047",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+        "blockId": "body-plugins-explanation-letter-copy-1",
+        "locator": {
+          "selector": ".letter-copy",
+          "index": 0
+        },
+        "elementText": "X 可替换：confidence / the sense of responsibility / physical conditions / creativity / English / traditional culture",
+        "displayText": "traditional culture",
+        "anchorStart": 94,
+        "anchorEnd": 113,
+        "spokenText": "traditional culture",
+        "variantId": "6",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-explanation-047-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-suggestion-001",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/suggestion/",
+        "blockId": "body-plugins-suggestion-letter-signal-1",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 0
+        },
+        "elementText": "make some suggestions｜提出一些建议",
+        "displayText": "make some suggestions",
+        "anchorStart": 0,
+        "anchorEnd": 21,
+        "spokenText": "make some suggestions",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-suggestion-001-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-suggestion-002",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/suggestion/",
+        "blockId": "body-plugins-suggestion-letter-signal-2",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 1
+        },
+        "elementText": "give advice｜给出建议",
+        "displayText": "give advice",
+        "anchorStart": 0,
+        "anchorEnd": 11,
+        "spokenText": "give advice",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-suggestion-002-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-suggestion-003",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/suggestion/",
+        "blockId": "body-plugins-suggestion-letter-signal-3",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 2
+        },
+        "elementText": "give some tips｜给一些提示／建议",
+        "displayText": "give some tips",
+        "anchorStart": 0,
+        "anchorEnd": 14,
+        "spokenText": "give some tips",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-suggestion-003-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-suggestion-004",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/suggestion/",
+        "blockId": "body-plugins-suggestion-letter-signal-4",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 3
+        },
+        "elementText": "how to prepare｜如何准备",
+        "displayText": "how to prepare",
+        "anchorStart": 0,
+        "anchorEnd": 14,
+        "spokenText": "how to prepare",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-suggestion-004-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-suggestion-005",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/suggestion/",
+        "blockId": "body-plugins-suggestion-letter-signal-5",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 4
+        },
+        "elementText": "how to get prepared for X｜如何为 X 做准备",
+        "displayText": "how to get prepared for X",
+        "anchorStart": 0,
+        "anchorEnd": 25,
+        "spokenText": "how to get prepared for X",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-suggestion-005-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-suggestion-006",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/suggestion/",
+        "blockId": "body-plugins-suggestion-letter-signal-6",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 5
+        },
+        "elementText": "what should I do｜我应该怎么做",
+        "displayText": "what should I do",
+        "anchorStart": 0,
+        "anchorEnd": 16,
+        "spokenText": "what should I do",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-suggestion-006-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-suggestion-007",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/suggestion/",
+        "blockId": "body-plugins-suggestion-letter-signal-7",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 6
+        },
+        "elementText": "Can you give me some advice?｜能给我一些建议吗？",
+        "displayText": "Can you give me some advice?",
+        "anchorStart": 0,
+        "anchorEnd": 28,
+        "spokenText": "Can you give me some advice?",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-suggestion-007-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-reason-001",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/reason/",
+        "blockId": "body-plugins-reason-letter-signal-1",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 0
+        },
+        "elementText": "recommend / recommendation推荐",
+        "displayText": "recommend",
+        "anchorStart": 0,
+        "anchorEnd": 9,
+        "spokenText": "recommend",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-reason-001-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-reason-002",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/reason/",
+        "blockId": "body-plugins-reason-letter-signal-1",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 0
+        },
+        "elementText": "recommend / recommendation推荐",
+        "displayText": "recommendation",
+        "anchorStart": 12,
+        "anchorEnd": 26,
+        "spokenText": "recommendation",
+        "variantId": "2",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-reason-002-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-reason-003",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/reason/",
+        "blockId": "body-plugins-reason-letter-signal-2",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 1
+        },
+        "elementText": "give reasons / state reasons / give your reason(s)给出理由",
+        "displayText": "give reasons",
+        "anchorStart": 0,
+        "anchorEnd": 12,
+        "spokenText": "give reasons",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-reason-003-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-reason-004",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/reason/",
+        "blockId": "body-plugins-reason-letter-signal-2",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 1
+        },
+        "elementText": "give reasons / state reasons / give your reason(s)给出理由",
+        "displayText": "state reasons",
+        "anchorStart": 15,
+        "anchorEnd": 28,
+        "spokenText": "state reasons",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-reason-004-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-reason-005",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/reason/",
+        "blockId": "body-plugins-reason-letter-signal-2",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 1
+        },
+        "elementText": "give reasons / state reasons / give your reason(s)给出理由",
+        "displayText": "give your reason(s)",
+        "anchorStart": 31,
+        "anchorEnd": 50,
+        "spokenText": "give your reasons",
+        "variantId": "3",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-reason-005-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-reason-006",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/reason/",
+        "blockId": "body-plugins-reason-letter-signal-3",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 2
+        },
+        "elementText": "why为什么",
+        "displayText": "why",
+        "anchorStart": 0,
+        "anchorEnd": 3,
+        "spokenText": "why",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-reason-006-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-reason-007",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/reason/",
+        "blockId": "body-plugins-reason-letter-signal-4",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 3
+        },
+        "elementText": "which one should he go to他应该去哪个",
+        "displayText": "which one should he go to",
+        "anchorStart": 0,
+        "anchorEnd": 25,
+        "spokenText": "which one should he go to",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-reason-007-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-reason-012",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/reason/",
+        "blockId": "body-plugins-reason-letter-copy-1",
+        "locator": {
+          "selector": ".letter-copy",
+          "index": 0
+        },
+        "elementText": "X 可换：interesting / promising / yummy / splendid",
+        "displayText": "interesting",
+        "anchorStart": 5,
+        "anchorEnd": 16,
+        "spokenText": "interesting",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-reason-012-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-reason-013",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/reason/",
+        "blockId": "body-plugins-reason-letter-copy-1",
+        "locator": {
+          "selector": ".letter-copy",
+          "index": 0
+        },
+        "elementText": "X 可换：interesting / promising / yummy / splendid",
+        "displayText": "promising",
+        "anchorStart": 19,
+        "anchorEnd": 28,
+        "spokenText": "promising",
+        "variantId": "2",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-reason-013-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-reason-014",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/reason/",
+        "blockId": "body-plugins-reason-letter-copy-1",
+        "locator": {
+          "selector": ".letter-copy",
+          "index": 0
+        },
+        "elementText": "X 可换：interesting / promising / yummy / splendid",
+        "displayText": "yummy",
+        "anchorStart": 31,
+        "anchorEnd": 36,
+        "spokenText": "yummy",
+        "variantId": "3",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-reason-014-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-reason-015",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/reason/",
+        "blockId": "body-plugins-reason-letter-copy-1",
+        "locator": {
+          "selector": ".letter-copy",
+          "index": 0
+        },
+        "elementText": "X 可换：interesting / promising / yummy / splendid",
+        "displayText": "splendid",
+        "anchorStart": 39,
+        "anchorEnd": 47,
+        "spokenText": "splendid",
+        "variantId": "4",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-reason-015-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-response-001",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/response/",
+        "blockId": "body-plugins-response-letter-signal-1",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 0
+        },
+        "elementText": "how you feel about X / share your feelings / impression of X你对 X 的感受／分享感受／对 X 的印象",
+        "displayText": "how you feel about X",
+        "anchorStart": 0,
+        "anchorEnd": 20,
+        "spokenText": "how you feel about X",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-response-001-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-response-002",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/response/",
+        "blockId": "body-plugins-response-letter-signal-1",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 0
+        },
+        "elementText": "how you feel about X / share your feelings / impression of X你对 X 的感受／分享感受／对 X 的印象",
+        "displayText": "share your feelings",
+        "anchorStart": 23,
+        "anchorEnd": 42,
+        "spokenText": "share your feelings",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-response-002-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-response-003",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/response/",
+        "blockId": "body-plugins-response-letter-signal-1",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 0
+        },
+        "elementText": "how you feel about X / share your feelings / impression of X你对 X 的感受／分享感受／对 X 的印象",
+        "displayText": "impression of X",
+        "anchorStart": 45,
+        "anchorEnd": 60,
+        "spokenText": "impression of X",
+        "variantId": "3",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-response-003-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-response-004",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/response/",
+        "blockId": "body-plugins-response-letter-signal-2",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 1
+        },
+        "elementText": "express your thanks / thank sb.感谢／感谢某人",
+        "displayText": "express your thanks",
+        "anchorStart": 0,
+        "anchorEnd": 19,
+        "spokenText": "express your thanks",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-response-004-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-response-005",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/response/",
+        "blockId": "body-plugins-response-letter-signal-2",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 1
+        },
+        "elementText": "express your thanks / thank sb.感谢／感谢某人",
+        "displayText": "thank sb.",
+        "anchorStart": 22,
+        "anchorEnd": 31,
+        "spokenText": "thank somebody",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-response-005-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-response-006",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/response/",
+        "blockId": "body-plugins-response-letter-signal-3",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 2
+        },
+        "elementText": "congratulate sb.祝贺某人",
+        "displayText": "congratulate sb.",
+        "anchorStart": 0,
+        "anchorEnd": 16,
+        "spokenText": "congratulate somebody",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-response-006-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-response-007",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/response/",
+        "blockId": "body-plugins-response-letter-signal-4",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 3
+        },
+        "elementText": "apologize / make an apology / explain the situation道歉／表示道歉／解释情况",
+        "displayText": "apologize",
+        "anchorStart": 0,
+        "anchorEnd": 9,
+        "spokenText": "apologize",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-response-007-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-response-008",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/response/",
+        "blockId": "body-plugins-response-letter-signal-4",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 3
+        },
+        "elementText": "apologize / make an apology / explain the situation道歉／表示道歉／解释情况",
+        "displayText": "make an apology",
+        "anchorStart": 12,
+        "anchorEnd": 27,
+        "spokenText": "make an apology",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-response-008-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-response-009",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/response/",
+        "blockId": "body-plugins-response-letter-signal-4",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 3
+        },
+        "elementText": "apologize / make an apology / explain the situation道歉／表示道歉／解释情况",
+        "displayText": "explain the situation",
+        "anchorStart": 30,
+        "anchorEnd": 51,
+        "spokenText": "explain the situation",
+        "variantId": "3",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-response-009-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-response-011",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/response/",
+        "blockId": "body-plugins-response-letter-copy-1",
+        "locator": {
+          "selector": ".letter-copy",
+          "index": 0
+        },
+        "elementText": "A／B：interesting + meaningful / vivid + impressive / informative + inspiring / enjoyable + memorable / useful + practical",
+        "displayText": "interesting",
+        "anchorStart": 4,
+        "anchorEnd": 15,
+        "spokenText": "interesting",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-response-011-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-response-012",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/response/",
+        "blockId": "body-plugins-response-letter-copy-1",
+        "locator": {
+          "selector": ".letter-copy",
+          "index": 0
+        },
+        "elementText": "A／B：interesting + meaningful / vivid + impressive / informative + inspiring / enjoyable + memorable / useful + practical",
+        "displayText": "meaningful",
+        "anchorStart": 18,
+        "anchorEnd": 28,
+        "spokenText": "meaningful",
+        "variantId": "2",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-response-012-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-response-013",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/response/",
+        "blockId": "body-plugins-response-letter-copy-1",
+        "locator": {
+          "selector": ".letter-copy",
+          "index": 0
+        },
+        "elementText": "A／B：interesting + meaningful / vivid + impressive / informative + inspiring / enjoyable + memorable / useful + practical",
+        "displayText": "vivid",
+        "anchorStart": 31,
+        "anchorEnd": 36,
+        "spokenText": "vivid",
+        "variantId": "3",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-response-013-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-response-014",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/response/",
+        "blockId": "body-plugins-response-letter-copy-1",
+        "locator": {
+          "selector": ".letter-copy",
+          "index": 0
+        },
+        "elementText": "A／B：interesting + meaningful / vivid + impressive / informative + inspiring / enjoyable + memorable / useful + practical",
+        "displayText": "impressive",
+        "anchorStart": 39,
+        "anchorEnd": 49,
+        "spokenText": "impressive",
+        "variantId": "4",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-response-014-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-response-015",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/response/",
+        "blockId": "body-plugins-response-letter-copy-1",
+        "locator": {
+          "selector": ".letter-copy",
+          "index": 0
+        },
+        "elementText": "A／B：interesting + meaningful / vivid + impressive / informative + inspiring / enjoyable + memorable / useful + practical",
+        "displayText": "informative",
+        "anchorStart": 52,
+        "anchorEnd": 63,
+        "spokenText": "informative",
+        "variantId": "5",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-response-015-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-response-016",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/response/",
+        "blockId": "body-plugins-response-letter-copy-1",
+        "locator": {
+          "selector": ".letter-copy",
+          "index": 0
+        },
+        "elementText": "A／B：interesting + meaningful / vivid + impressive / informative + inspiring / enjoyable + memorable / useful + practical",
+        "displayText": "inspiring",
+        "anchorStart": 66,
+        "anchorEnd": 75,
+        "spokenText": "inspiring",
+        "variantId": "6",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-response-016-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-response-017",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/response/",
+        "blockId": "body-plugins-response-letter-copy-1",
+        "locator": {
+          "selector": ".letter-copy",
+          "index": 0
+        },
+        "elementText": "A／B：interesting + meaningful / vivid + impressive / informative + inspiring / enjoyable + memorable / useful + practical",
+        "displayText": "enjoyable",
+        "anchorStart": 78,
+        "anchorEnd": 87,
+        "spokenText": "enjoyable",
+        "variantId": "7",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-response-017-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-response-018",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/response/",
+        "blockId": "body-plugins-response-letter-copy-1",
+        "locator": {
+          "selector": ".letter-copy",
+          "index": 0
+        },
+        "elementText": "A／B：interesting + meaningful / vivid + impressive / informative + inspiring / enjoyable + memorable / useful + practical",
+        "displayText": "memorable",
+        "anchorStart": 90,
+        "anchorEnd": 99,
+        "spokenText": "memorable",
+        "variantId": "8",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-response-018-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-response-019",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/response/",
+        "blockId": "body-plugins-response-letter-copy-1",
+        "locator": {
+          "selector": ".letter-copy",
+          "index": 0
+        },
+        "elementText": "A／B：interesting + meaningful / vivid + impressive / informative + inspiring / enjoyable + memorable / useful + practical",
+        "displayText": "useful",
+        "anchorStart": 102,
+        "anchorEnd": 108,
+        "spokenText": "useful",
+        "variantId": "9",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-response-019-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-response-020",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/response/",
+        "blockId": "body-plugins-response-letter-copy-1",
+        "locator": {
+          "selector": ".letter-copy",
+          "index": 0
+        },
+        "elementText": "A／B：interesting + meaningful / vivid + impressive / informative + inspiring / enjoyable + memorable / useful + practical",
+        "displayText": "practical",
+        "anchorStart": 111,
+        "anchorEnd": 120,
+        "spokenText": "practical",
+        "variantId": "10",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-response-020-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-inquiry-001",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/inquiry/",
+        "blockId": "body-plugins-inquiry-letter-signal-1",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 0
+        },
+        "elementText": "ask for his opinion / what do you think about X征求他的意见／你怎么看 X",
+        "displayText": "ask for his opinion",
+        "anchorStart": 0,
+        "anchorEnd": 19,
+        "spokenText": "ask for his opinion",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-inquiry-001-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-inquiry-002",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/inquiry/",
+        "blockId": "body-plugins-inquiry-letter-signal-1",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 0
+        },
+        "elementText": "ask for his opinion / what do you think about X征求他的意见／你怎么看 X",
+        "displayText": "what do you think about X",
+        "anchorStart": 22,
+        "anchorEnd": 47,
+        "spokenText": "what do you think about X",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-inquiry-002-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-inquiry-003",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/inquiry/",
+        "blockId": "body-plugins-inquiry-letter-signal-2",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 1
+        },
+        "elementText": "learn more about X / know more about X进一步了解 X",
+        "displayText": "learn more about X",
+        "anchorStart": 0,
+        "anchorEnd": 18,
+        "spokenText": "learn more about X",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-inquiry-003-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-inquiry-004",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/inquiry/",
+        "blockId": "body-plugins-inquiry-letter-signal-2",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 1
+        },
+        "elementText": "learn more about X / know more about X进一步了解 X",
+        "displayText": "know more about X",
+        "anchorStart": 21,
+        "anchorEnd": 38,
+        "spokenText": "know more about X",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-inquiry-004-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-inquiry-005",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/inquiry/",
+        "blockId": "body-plugins-inquiry-letter-signal-3",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 2
+        },
+        "elementText": "ask for information about X / inquire about X询问有关 X 的信息",
+        "displayText": "ask for information about X",
+        "anchorStart": 0,
+        "anchorEnd": 27,
+        "spokenText": "ask for information about X",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-inquiry-005-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-inquiry-006",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/inquiry/",
+        "blockId": "body-plugins-inquiry-letter-signal-3",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 2
+        },
+        "elementText": "ask for information about X / inquire about X询问有关 X 的信息",
+        "displayText": "inquire about X",
+        "anchorStart": 30,
+        "anchorEnd": 45,
+        "spokenText": "inquire about X",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-inquiry-006-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-inquiry-007",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/inquiry/",
+        "blockId": "body-plugins-inquiry-letter-signal-4",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 3
+        },
+        "elementText": "ask for advice about X询问有关 X 的建议",
+        "displayText": "ask for advice about X",
+        "anchorStart": 0,
+        "anchorEnd": 22,
+        "spokenText": "ask for advice about X",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-inquiry-007-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-inquiry-009",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/inquiry/",
+        "blockId": "body-plugins-inquiry-letter-en-2",
+        "locator": {
+          "selector": ".letter-en",
+          "index": 1
+        },
+        "elementText": "what you think about X",
+        "displayText": "what you think about X",
+        "anchorStart": 0,
+        "anchorEnd": 22,
+        "spokenText": "what you think about X",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-inquiry-009-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-inquiry-010",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/inquiry/",
+        "blockId": "body-plugins-inquiry-letter-en-3",
+        "locator": {
+          "selector": ".letter-en",
+          "index": 2
+        },
+        "elementText": "more about X, especially A and B",
+        "displayText": "more about X, especially A and B",
+        "anchorStart": 0,
+        "anchorEnd": 32,
+        "spokenText": "more about X, especially A and B",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-inquiry-010-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-inquiry-012",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/inquiry/",
+        "blockId": "body-plugins-inquiry-letter-en-5",
+        "locator": {
+          "selector": ".letter-en",
+          "index": 4
+        },
+        "elementText": "what X is / when X will begin / where X will be held / why X is important / how I can take part in it?",
+        "displayText": "what X is",
+        "anchorStart": 0,
+        "anchorEnd": 9,
+        "spokenText": "what X is",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-inquiry-012-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-inquiry-013",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/inquiry/",
+        "blockId": "body-plugins-inquiry-letter-en-5",
+        "locator": {
+          "selector": ".letter-en",
+          "index": 4
+        },
+        "elementText": "what X is / when X will begin / where X will be held / why X is important / how I can take part in it?",
+        "displayText": "when X will begin",
+        "anchorStart": 12,
+        "anchorEnd": 29,
+        "spokenText": "when X will begin",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-inquiry-013-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-inquiry-014",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/inquiry/",
+        "blockId": "body-plugins-inquiry-letter-en-5",
+        "locator": {
+          "selector": ".letter-en",
+          "index": 4
+        },
+        "elementText": "what X is / when X will begin / where X will be held / why X is important / how I can take part in it?",
+        "displayText": "where X will be held",
+        "anchorStart": 32,
+        "anchorEnd": 52,
+        "spokenText": "where X will be held",
+        "variantId": "3",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-inquiry-014-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-inquiry-015",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/inquiry/",
+        "blockId": "body-plugins-inquiry-letter-en-5",
+        "locator": {
+          "selector": ".letter-en",
+          "index": 4
+        },
+        "elementText": "what X is / when X will begin / where X will be held / why X is important / how I can take part in it?",
+        "displayText": "why X is important",
+        "anchorStart": 55,
+        "anchorEnd": 73,
+        "spokenText": "why X is important",
+        "variantId": "4",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-inquiry-015-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-inquiry-016",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/inquiry/",
+        "blockId": "body-plugins-inquiry-letter-en-5",
+        "locator": {
+          "selector": ".letter-en",
+          "index": 4
+        },
+        "elementText": "what X is / when X will begin / where X will be held / why X is important / how I can take part in it?",
+        "displayText": "how I can take part in it?",
+        "anchorStart": 76,
+        "anchorEnd": 102,
+        "spokenText": "how I can take part in it?",
+        "variantId": "5",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-inquiry-016-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-recruitment-001",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/recruitment/",
+        "blockId": "body-plugins-recruitment-letter-signal-1",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 0
+        },
+        "elementText": "recruit volunteers / call for volunteers / volunteers are needed招募志愿者／需要志愿者",
+        "displayText": "recruit volunteers",
+        "anchorStart": 0,
+        "anchorEnd": 18,
+        "spokenText": "recruit volunteers",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-recruitment-001-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-recruitment-002",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/recruitment/",
+        "blockId": "body-plugins-recruitment-letter-signal-1",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 0
+        },
+        "elementText": "recruit volunteers / call for volunteers / volunteers are needed招募志愿者／需要志愿者",
+        "displayText": "call for volunteers",
+        "anchorStart": 21,
+        "anchorEnd": 40,
+        "spokenText": "call for volunteers",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-recruitment-002-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-recruitment-003",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/recruitment/",
+        "blockId": "body-plugins-recruitment-letter-signal-1",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 0
+        },
+        "elementText": "recruit volunteers / call for volunteers / volunteers are needed招募志愿者／需要志愿者",
+        "displayText": "volunteers are needed",
+        "anchorStart": 43,
+        "anchorEnd": 64,
+        "spokenText": "volunteers are needed",
+        "variantId": "3",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-recruitment-003-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-recruitment-004",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/recruitment/",
+        "blockId": "body-plugins-recruitment-letter-signal-2",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 1
+        },
+        "elementText": "duties职责",
+        "displayText": "duties",
+        "anchorStart": 0,
+        "anchorEnd": 6,
+        "spokenText": "duties",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-recruitment-004-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-recruitment-005",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/recruitment/",
+        "blockId": "body-plugins-recruitment-letter-signal-3",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 2
+        },
+        "elementText": "requirements要求",
+        "displayText": "requirements",
+        "anchorStart": 0,
+        "anchorEnd": 12,
+        "spokenText": "requirements",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-recruitment-005-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-recruitment-006",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/recruitment/",
+        "blockId": "body-plugins-recruitment-letter-signal-4",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 3
+        },
+        "elementText": "qualifications资格／条件",
+        "displayText": "qualifications",
+        "anchorStart": 0,
+        "anchorEnd": 14,
+        "spokenText": "qualifications",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-recruitment-006-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-recruitment-007",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/recruitment/",
+        "blockId": "body-plugins-recruitment-letter-signal-5",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 4
+        },
+        "elementText": "applicants申请者",
+        "displayText": "applicants",
+        "anchorStart": 0,
+        "anchorEnd": 10,
+        "spokenText": "applicants",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-recruitment-007-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-recruitment-010",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/recruitment/",
+        "blockId": "body-plugins-recruitment-letter-material-1",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 0
+        },
+        "elementText": "调查／项目collect and organize information / conduct interviews",
+        "displayText": "collect and organize information",
+        "anchorStart": 5,
+        "anchorEnd": 37,
+        "spokenText": "collect and organize information",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-recruitment-010-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-recruitment-011",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/recruitment/",
+        "blockId": "body-plugins-recruitment-letter-material-1",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 0
+        },
+        "elementText": "调查／项目collect and organize information / conduct interviews",
+        "displayText": "conduct interviews",
+        "anchorStart": 40,
+        "anchorEnd": 58,
+        "spokenText": "conduct interviews",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-recruitment-011-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-recruitment-012",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/recruitment/",
+        "blockId": "body-plugins-recruitment-letter-material-2",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 1
+        },
+        "elementText": "接待welcome the guests / guide the participants",
+        "displayText": "welcome the guests",
+        "anchorStart": 2,
+        "anchorEnd": 20,
+        "spokenText": "welcome the guests",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-recruitment-012-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-recruitment-013",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/recruitment/",
+        "blockId": "body-plugins-recruitment-letter-material-2",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 1
+        },
+        "elementText": "接待welcome the guests / guide the participants",
+        "displayText": "guide the participants",
+        "anchorStart": 23,
+        "anchorEnd": 45,
+        "spokenText": "guide the participants",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-recruitment-013-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-recruitment-014",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/recruitment/",
+        "blockId": "body-plugins-recruitment-letter-material-3",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 2
+        },
+        "elementText": "活动prepare the materials / help with the activities",
+        "displayText": "prepare the materials",
+        "anchorStart": 2,
+        "anchorEnd": 23,
+        "spokenText": "prepare the materials",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-recruitment-014-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-recruitment-015",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/recruitment/",
+        "blockId": "body-plugins-recruitment-letter-material-3",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 2
+        },
+        "elementText": "活动prepare the materials / help with the activities",
+        "displayText": "help with the activities",
+        "anchorStart": 26,
+        "anchorEnd": 50,
+        "spokenText": "help with the activities",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-recruitment-015-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-recruitment-016",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/recruitment/",
+        "blockId": "body-plugins-recruitment-letter-material-4",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 3
+        },
+        "elementText": "会议help with registration / check the equipment",
+        "displayText": "help with registration",
+        "anchorStart": 2,
+        "anchorEnd": 24,
+        "spokenText": "help with registration",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-recruitment-016-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-recruitment-017",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/recruitment/",
+        "blockId": "body-plugins-recruitment-letter-material-4",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 3
+        },
+        "elementText": "会议help with registration / check the equipment",
+        "displayText": "check the equipment",
+        "anchorStart": 27,
+        "anchorEnd": 46,
+        "spokenText": "check the equipment",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-recruitment-017-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-recruitment-018",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/recruitment/",
+        "blockId": "body-plugins-recruitment-letter-material-5",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 4
+        },
+        "elementText": "宣传make some posters / share the event information",
+        "displayText": "make some posters",
+        "anchorStart": 2,
+        "anchorEnd": 19,
+        "spokenText": "make some posters",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-recruitment-018-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-recruitment-019",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/recruitment/",
+        "blockId": "body-plugins-recruitment-letter-material-5",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 4
+        },
+        "elementText": "宣传make some posters / share the event information",
+        "displayText": "share the event information",
+        "anchorStart": 22,
+        "anchorEnd": 49,
+        "spokenText": "share the event information",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-recruitment-019-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-recruitment-020",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/recruitment/",
+        "blockId": "body-plugins-recruitment-letter-material-6",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 5
+        },
+        "elementText": "第一保命组responsible / patient",
+        "displayText": "responsible",
+        "anchorStart": 5,
+        "anchorEnd": 16,
+        "spokenText": "responsible",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-recruitment-020-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-recruitment-021",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/recruitment/",
+        "blockId": "body-plugins-recruitment-letter-material-6",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 5
+        },
+        "elementText": "第一保命组responsible / patient",
+        "displayText": "patient",
+        "anchorStart": 19,
+        "anchorEnd": 26,
+        "spokenText": "patient",
+        "variantId": "2",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-recruitment-021-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-recruitment-022",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/recruitment/",
+        "blockId": "body-plugins-recruitment-letter-material-7",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 6
+        },
+        "elementText": "交流型responsible / good at communication",
+        "displayText": "responsible",
+        "anchorStart": 3,
+        "anchorEnd": 14,
+        "spokenText": "responsible",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-recruitment-022-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-recruitment-023",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/recruitment/",
+        "blockId": "body-plugins-recruitment-letter-material-7",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 6
+        },
+        "elementText": "交流型responsible / good at communication",
+        "displayText": "good at communication",
+        "anchorStart": 17,
+        "anchorEnd": 38,
+        "spokenText": "good at communication",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-recruitment-023-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-recruitment-024",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/recruitment/",
+        "blockId": "body-plugins-recruitment-letter-material-8",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 7
+        },
+        "elementText": "团队型patient / good at teamwork",
+        "displayText": "patient",
+        "anchorStart": 3,
+        "anchorEnd": 10,
+        "spokenText": "patient",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-recruitment-024-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-recruitment-025",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/recruitment/",
+        "blockId": "body-plugins-recruitment-letter-material-8",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 7
+        },
+        "elementText": "团队型patient / good at teamwork",
+        "displayText": "good at teamwork",
+        "anchorStart": 13,
+        "anchorEnd": 29,
+        "spokenText": "good at teamwork",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-recruitment-025-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-recruitment-026",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/recruitment/",
+        "blockId": "body-plugins-recruitment-letter-material-9",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 8
+        },
+        "elementText": "国际活动responsible / fluent in English",
+        "displayText": "responsible",
+        "anchorStart": 4,
+        "anchorEnd": 15,
+        "spokenText": "responsible",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-recruitment-026-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-recruitment-027",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/recruitment/",
+        "blockId": "body-plugins-recruitment-letter-material-9",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 8
+        },
+        "elementText": "国际活动responsible / fluent in English",
+        "displayText": "fluent in English",
+        "anchorStart": 18,
+        "anchorEnd": 35,
+        "spokenText": "fluent in English",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-recruitment-027-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-arrangement-001",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/arrangement/",
+        "blockId": "body-plugins-arrangement-letter-signal-1",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 0
+        },
+        "elementText": "plan / put forward your plan计划／提出你的计划",
+        "displayText": "plan",
+        "anchorStart": 0,
+        "anchorEnd": 4,
+        "spokenText": "plan",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-arrangement-001-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-arrangement-002",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/arrangement/",
+        "blockId": "body-plugins-arrangement-letter-signal-1",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 0
+        },
+        "elementText": "plan / put forward your plan计划／提出你的计划",
+        "displayText": "put forward your plan",
+        "anchorStart": 7,
+        "anchorEnd": 28,
+        "spokenText": "put forward your plan",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-arrangement-002-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-arrangement-003",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/arrangement/",
+        "blockId": "body-plugins-arrangement-letter-signal-2",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 1
+        },
+        "elementText": "arrangements安排",
+        "displayText": "arrangements",
+        "anchorStart": 0,
+        "anchorEnd": 12,
+        "spokenText": "arrangements",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-arrangement-003-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-arrangement-004",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/arrangement/",
+        "blockId": "body-plugins-arrangement-letter-signal-3",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 2
+        },
+        "elementText": "plan a debate策划一场辩论",
+        "displayText": "plan a debate",
+        "anchorStart": 0,
+        "anchorEnd": 13,
+        "spokenText": "plan a debate",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-arrangement-004-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-arrangement-005",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/arrangement/",
+        "blockId": "body-plugins-arrangement-letter-signal-4",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 3
+        },
+        "elementText": "schedule日程／安排",
+        "displayText": "schedule",
+        "anchorStart": 0,
+        "anchorEnd": 8,
+        "spokenText": "schedule",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-arrangement-005-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-arrangement-006",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/arrangement/",
+        "blockId": "body-plugins-arrangement-letter-signal-5",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 4
+        },
+        "elementText": "organize X组织 X",
+        "displayText": "organize X",
+        "anchorStart": 0,
+        "anchorEnd": 10,
+        "spokenText": "organize X",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-arrangement-006-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-arrangement-007",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/arrangement/",
+        "blockId": "body-plugins-arrangement-letter-signal-6",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 5
+        },
+        "elementText": "procedure流程",
+        "displayText": "procedure",
+        "anchorStart": 0,
+        "anchorEnd": 9,
+        "spokenText": "procedure",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-arrangement-007-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-arrangement-016",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/arrangement/",
+        "blockId": "body-plugins-arrangement-letter-material-1",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 0
+        },
+        "elementText": "万能decide on the time and place / prepare the necessary materials / talk with the people involved / confirm the schedule / check the equipment",
+        "displayText": "decide on the time and place",
+        "anchorStart": 2,
+        "anchorEnd": 30,
+        "spokenText": "decide on the time and place",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-arrangement-016-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-arrangement-017",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/arrangement/",
+        "blockId": "body-plugins-arrangement-letter-material-1",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 0
+        },
+        "elementText": "万能decide on the time and place / prepare the necessary materials / talk with the people involved / confirm the schedule / check the equipment",
+        "displayText": "prepare the necessary materials",
+        "anchorStart": 33,
+        "anchorEnd": 64,
+        "spokenText": "prepare the necessary materials",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-arrangement-017-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-arrangement-018",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/arrangement/",
+        "blockId": "body-plugins-arrangement-letter-material-1",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 0
+        },
+        "elementText": "万能decide on the time and place / prepare the necessary materials / talk with the people involved / confirm the schedule / check the equipment",
+        "displayText": "talk with the people involved",
+        "anchorStart": 67,
+        "anchorEnd": 96,
+        "spokenText": "talk with the people involved",
+        "variantId": "3",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-arrangement-018-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-arrangement-019",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/arrangement/",
+        "blockId": "body-plugins-arrangement-letter-material-1",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 0
+        },
+        "elementText": "万能decide on the time and place / prepare the necessary materials / talk with the people involved / confirm the schedule / check the equipment",
+        "displayText": "confirm the schedule",
+        "anchorStart": 99,
+        "anchorEnd": 119,
+        "spokenText": "confirm the schedule",
+        "variantId": "4",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-arrangement-019-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-arrangement-020",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/arrangement/",
+        "blockId": "body-plugins-arrangement-letter-material-1",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 0
+        },
+        "elementText": "万能decide on the time and place / prepare the necessary materials / talk with the people involved / confirm the schedule / check the equipment",
+        "displayText": "check the equipment",
+        "anchorStart": 122,
+        "anchorEnd": 141,
+        "spokenText": "check the equipment",
+        "variantId": "5",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-arrangement-020-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-arrangement-021",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/arrangement/",
+        "blockId": "body-plugins-arrangement-letter-material-2",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 1
+        },
+        "elementText": "演讲／报告／展示choose the main content / prepare the slides and materials / practice the presentation",
+        "displayText": "choose the main content",
+        "anchorStart": 8,
+        "anchorEnd": 31,
+        "spokenText": "choose the main content",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-arrangement-021-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-arrangement-022",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/arrangement/",
+        "blockId": "body-plugins-arrangement-letter-material-2",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 1
+        },
+        "elementText": "演讲／报告／展示choose the main content / prepare the slides and materials / practice the presentation",
+        "displayText": "prepare the slides and materials",
+        "anchorStart": 34,
+        "anchorEnd": 66,
+        "spokenText": "prepare the slides and materials",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-arrangement-022-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-arrangement-023",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/arrangement/",
+        "blockId": "body-plugins-arrangement-letter-material-2",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 1
+        },
+        "elementText": "演讲／报告／展示choose the main content / prepare the slides and materials / practice the presentation",
+        "displayText": "practice the presentation",
+        "anchorStart": 69,
+        "anchorEnd": 94,
+        "spokenText": "practice the presentation",
+        "variantId": "3",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-arrangement-023-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-arrangement-024",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/arrangement/",
+        "blockId": "body-plugins-arrangement-letter-material-3",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 2
+        },
+        "elementText": "比赛／辩论choose a suitable topic / invite the participants / make the final preparations",
+        "displayText": "choose a suitable topic",
+        "anchorStart": 5,
+        "anchorEnd": 28,
+        "spokenText": "choose a suitable topic",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-arrangement-024-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-arrangement-025",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/arrangement/",
+        "blockId": "body-plugins-arrangement-letter-material-3",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 2
+        },
+        "elementText": "比赛／辩论choose a suitable topic / invite the participants / make the final preparations",
+        "displayText": "invite the participants",
+        "anchorStart": 31,
+        "anchorEnd": 54,
+        "spokenText": "invite the participants",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-arrangement-025-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-arrangement-026",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/arrangement/",
+        "blockId": "body-plugins-arrangement-letter-material-3",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 2
+        },
+        "elementText": "比赛／辩论choose a suitable topic / invite the participants / make the final preparations",
+        "displayText": "make the final preparations",
+        "anchorStart": 57,
+        "anchorEnd": 84,
+        "spokenText": "make the final preparations",
+        "variantId": "3",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-arrangement-026-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-assistance-001",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/assistance/",
+        "blockId": "body-plugins-assistance-letter-signal-1",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 0
+        },
+        "elementText": "I’d like to help我想帮忙",
+        "displayText": "I’d like to help",
+        "anchorStart": 0,
+        "anchorEnd": 16,
+        "spokenText": "I'd like to help",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-assistance-001-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-assistance-002",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/assistance/",
+        "blockId": "body-plugins-assistance-letter-signal-2",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 1
+        },
+        "elementText": "Please let me know what I can do请告诉我我能做什么",
+        "displayText": "Please let me know what I can do",
+        "anchorStart": 0,
+        "anchorEnd": 32,
+        "spokenText": "Please let me know what I can do",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-assistance-002-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-assistance-003",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/assistance/",
+        "blockId": "body-plugins-assistance-letter-signal-3",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 2
+        },
+        "elementText": "How can I help?我能怎么帮忙？",
+        "displayText": "How can I help?",
+        "anchorStart": 0,
+        "anchorEnd": 15,
+        "spokenText": "How can I help?",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-assistance-003-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-assistance-004",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/assistance/",
+        "blockId": "body-plugins-assistance-letter-signal-4",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 3
+        },
+        "elementText": "help with X / assist with X帮助做 X／协助做 X",
+        "displayText": "help with X",
+        "anchorStart": 0,
+        "anchorEnd": 11,
+        "spokenText": "help with X",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-assistance-004-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-assistance-005",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/assistance/",
+        "blockId": "body-plugins-assistance-letter-signal-4",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 3
+        },
+        "elementText": "help with X / assist with X帮助做 X／协助做 X",
+        "displayText": "assist with X",
+        "anchorStart": 14,
+        "anchorEnd": 27,
+        "spokenText": "assist with X",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-assistance-005-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-assistance-006",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/assistance/",
+        "blockId": "body-plugins-assistance-letter-signal-5",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 4
+        },
+        "elementText": "take charge of X负责 X",
+        "displayText": "take charge of X",
+        "anchorStart": 0,
+        "anchorEnd": 16,
+        "spokenText": "take charge of X",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-assistance-006-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-assistance-007",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/assistance/",
+        "blockId": "body-plugins-assistance-letter-signal-6",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 5
+        },
+        "elementText": "task任务",
+        "displayText": "task",
+        "anchorStart": 0,
+        "anchorEnd": 4,
+        "spokenText": "task",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-assistance-007-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-assistance-009",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/assistance/",
+        "blockId": "body-plugins-assistance-letter-material-1",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 0
+        },
+        "elementText": "万能decide on the time and place / prepare the necessary materials / talk with the people involved / confirm the schedule / check the equipment",
+        "displayText": "decide on the time and place",
+        "anchorStart": 2,
+        "anchorEnd": 30,
+        "spokenText": "decide on the time and place",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-assistance-009-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-assistance-010",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/assistance/",
+        "blockId": "body-plugins-assistance-letter-material-1",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 0
+        },
+        "elementText": "万能decide on the time and place / prepare the necessary materials / talk with the people involved / confirm the schedule / check the equipment",
+        "displayText": "prepare the necessary materials",
+        "anchorStart": 33,
+        "anchorEnd": 64,
+        "spokenText": "prepare the necessary materials",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-assistance-010-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-assistance-011",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/assistance/",
+        "blockId": "body-plugins-assistance-letter-material-1",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 0
+        },
+        "elementText": "万能decide on the time and place / prepare the necessary materials / talk with the people involved / confirm the schedule / check the equipment",
+        "displayText": "talk with the people involved",
+        "anchorStart": 67,
+        "anchorEnd": 96,
+        "spokenText": "talk with the people involved",
+        "variantId": "3",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-assistance-011-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-assistance-012",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/assistance/",
+        "blockId": "body-plugins-assistance-letter-material-1",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 0
+        },
+        "elementText": "万能decide on the time and place / prepare the necessary materials / talk with the people involved / confirm the schedule / check the equipment",
+        "displayText": "confirm the schedule",
+        "anchorStart": 99,
+        "anchorEnd": 119,
+        "spokenText": "confirm the schedule",
+        "variantId": "4",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-assistance-012-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-assistance-013",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/assistance/",
+        "blockId": "body-plugins-assistance-letter-material-1",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 0
+        },
+        "elementText": "万能decide on the time and place / prepare the necessary materials / talk with the people involved / confirm the schedule / check the equipment",
+        "displayText": "check the equipment",
+        "anchorStart": 122,
+        "anchorEnd": 141,
+        "spokenText": "check the equipment",
+        "variantId": "5",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-assistance-013-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-assistance-014",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/assistance/",
+        "blockId": "body-plugins-assistance-letter-material-2",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 1
+        },
+        "elementText": "演讲／报告／展示choose the main content / prepare the slides and materials / practice the presentation",
+        "displayText": "choose the main content",
+        "anchorStart": 8,
+        "anchorEnd": 31,
+        "spokenText": "choose the main content",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-assistance-014-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-assistance-015",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/assistance/",
+        "blockId": "body-plugins-assistance-letter-material-2",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 1
+        },
+        "elementText": "演讲／报告／展示choose the main content / prepare the slides and materials / practice the presentation",
+        "displayText": "prepare the slides and materials",
+        "anchorStart": 34,
+        "anchorEnd": 66,
+        "spokenText": "prepare the slides and materials",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-assistance-015-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-assistance-016",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/assistance/",
+        "blockId": "body-plugins-assistance-letter-material-2",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 1
+        },
+        "elementText": "演讲／报告／展示choose the main content / prepare the slides and materials / practice the presentation",
+        "displayText": "practice the presentation",
+        "anchorStart": 69,
+        "anchorEnd": 94,
+        "spokenText": "practice the presentation",
+        "variantId": "3",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-assistance-016-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-assistance-017",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/assistance/",
+        "blockId": "body-plugins-assistance-letter-material-3",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 2
+        },
+        "elementText": "比赛／辩论choose a suitable topic / invite the participants / make the final preparations",
+        "displayText": "choose a suitable topic",
+        "anchorStart": 5,
+        "anchorEnd": 28,
+        "spokenText": "choose a suitable topic",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-assistance-017-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-assistance-018",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/assistance/",
+        "blockId": "body-plugins-assistance-letter-material-3",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 2
+        },
+        "elementText": "比赛／辩论choose a suitable topic / invite the participants / make the final preparations",
+        "displayText": "invite the participants",
+        "anchorStart": 31,
+        "anchorEnd": 54,
+        "spokenText": "invite the participants",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-assistance-018-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-assistance-019",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/assistance/",
+        "blockId": "body-plugins-assistance-letter-material-3",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 2
+        },
+        "elementText": "比赛／辩论choose a suitable topic / invite the participants / make the final preparations",
+        "displayText": "make the final preparations",
+        "anchorStart": 57,
+        "anchorEnd": 84,
+        "spokenText": "make the final preparations",
+        "variantId": "3",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-assistance-019-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-assistance-020",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/assistance/",
+        "blockId": "body-plugins-assistance-letter-material-4",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 3
+        },
+        "elementText": "调查collect information / organize the results",
+        "displayText": "collect information",
+        "anchorStart": 2,
+        "anchorEnd": 21,
+        "spokenText": "collect information",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-assistance-020-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-assistance-021",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/assistance/",
+        "blockId": "body-plugins-assistance-letter-material-4",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 3
+        },
+        "elementText": "调查collect information / organize the results",
+        "displayText": "organize the results",
+        "anchorStart": 24,
+        "anchorEnd": 44,
+        "spokenText": "organize the results",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-assistance-021-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-assistance-022",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/assistance/",
+        "blockId": "body-plugins-assistance-letter-material-5",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 4
+        },
+        "elementText": "接待welcome the guests / guide the participants",
+        "displayText": "welcome the guests",
+        "anchorStart": 2,
+        "anchorEnd": 20,
+        "spokenText": "welcome the guests",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-assistance-022-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-assistance-023",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/assistance/",
+        "blockId": "body-plugins-assistance-letter-material-5",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 4
+        },
+        "elementText": "接待welcome the guests / guide the participants",
+        "displayText": "guide the participants",
+        "anchorStart": 23,
+        "anchorEnd": 45,
+        "spokenText": "guide the participants",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-assistance-023-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-assistance-024",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/assistance/",
+        "blockId": "body-plugins-assistance-letter-material-6",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 5
+        },
+        "elementText": "宣传／现场make some posters / hand out the materials",
+        "displayText": "make some posters",
+        "anchorStart": 5,
+        "anchorEnd": 22,
+        "spokenText": "make some posters",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-assistance-024-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-assistance-025",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/assistance/",
+        "blockId": "body-plugins-assistance-letter-material-6",
+        "locator": {
+          "selector": ".letter-material",
+          "index": 5
+        },
+        "elementText": "宣传／现场make some posters / hand out the materials",
+        "displayText": "hand out the materials",
+        "anchorStart": 25,
+        "anchorEnd": 47,
+        "spokenText": "hand out the materials",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-assistance-025-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-complaint-001",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/complaint/",
+        "blockId": "body-plugins-complaint-letter-signal-1",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 0
+        },
+        "elementText": "make a complaint / complaint提出投诉／投诉",
+        "displayText": "make a complaint",
+        "anchorStart": 0,
+        "anchorEnd": 16,
+        "spokenText": "make a complaint",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-complaint-001-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-complaint-002",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/complaint/",
+        "blockId": "body-plugins-complaint-letter-signal-1",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 0
+        },
+        "elementText": "make a complaint / complaint提出投诉／投诉",
+        "displayText": "complaint",
+        "anchorStart": 19,
+        "anchorEnd": 28,
+        "spokenText": "complaint",
+        "variantId": "2",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-complaint-002-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-complaint-003",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/complaint/",
+        "blockId": "body-plugins-complaint-letter-signal-2",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 1
+        },
+        "elementText": "something wrong with XX 出了问题",
+        "displayText": "something wrong with X",
+        "anchorStart": 0,
+        "anchorEnd": 22,
+        "spokenText": "something wrong with X",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-complaint-003-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-complaint-004",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/complaint/",
+        "blockId": "body-plugins-complaint-letter-signal-3",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 2
+        },
+        "elementText": "not satisfied with X对 X 不满意",
+        "displayText": "not satisfied with X",
+        "anchorStart": 0,
+        "anchorEnd": 20,
+        "spokenText": "not satisfied with X",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-complaint-004-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-complaint-005",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/complaint/",
+        "blockId": "body-plugins-complaint-letter-signal-4",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 3
+        },
+        "elementText": "demand a prompt solution要求尽快解决",
+        "displayText": "demand a prompt solution",
+        "anchorStart": 0,
+        "anchorEnd": 24,
+        "spokenText": "demand a prompt solution",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-complaint-005-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-complaint-006",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/complaint/",
+        "blockId": "body-plugins-complaint-letter-signal-5",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 4
+        },
+        "elementText": "after-sales service售后服务",
+        "displayText": "after-sales service",
+        "anchorStart": 0,
+        "anchorEnd": 19,
+        "spokenText": "after-sales service",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-complaint-006-instant.m4a"
+        }
+      },
+      {
+        "itemId": "letter-plugins-complaint-007",
+        "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/complaint/",
+        "blockId": "body-plugins-complaint-letter-signal-6",
+        "locator": {
+          "selector": ".letter-signal",
+          "index": 5
+        },
+        "elementText": "compensate for my loss赔偿我的损失",
+        "displayText": "compensate for my loss",
+        "anchorStart": 0,
+        "anchorEnd": 22,
+        "spokenText": "compensate for my loss",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/vocab/letter-plugins-complaint-007-instant.m4a"
+        }
+      }
+    ]
+  },
+  "sentenceAnalysis": [
+    {
+      "itemId": "letter-opening-001",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/opening/",
+      "blockId": "body-opening-letter-en-1",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 0
+      },
+      "elementText": "I am Li Ming, a student of our university, and",
+      "displayText": "I am Li Ming, a student of our university, and",
+      "anchorStart": 0,
+      "anchorEnd": 46,
+      "spokenText": "I am Li Ming, a student of our university, and",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-opening-001-instant.m4a"
+    },
+    {
+      "itemId": "letter-opening-002",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/opening/",
+      "blockId": "body-opening-letter-en-2",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 1
+      },
+      "elementText": "I am Li Ming, the president of the Student Union, and",
+      "displayText": "I am Li Ming, the president of the Student Union, and",
+      "anchorStart": 0,
+      "anchorEnd": 53,
+      "spokenText": "I am Li Ming, the president of the Student Union, and",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-opening-002-instant.m4a"
+    },
+    {
+      "itemId": "letter-opening-003",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/opening/",
+      "blockId": "body-opening-letter-en-3",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 2
+      },
+      "elementText": "I am Li Ming, a student/a fan/customer who 定从..., and",
+      "displayText": "I am Li Ming, a student/a fan/customer who 定从..., and",
+      "anchorStart": 0,
+      "anchorEnd": 53,
+      "spokenText": "I am Li Ming, a student who relative clause, and",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-opening-003-instant.m4a"
+    },
+    {
+      "itemId": "letter-opening-004",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/opening/",
+      "blockId": "body-opening-letter-en-4",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 3
+      },
+      "elementText": "I am very glad/sorry that...（题干信息）, and",
+      "displayText": "I am very glad/sorry that...（题干信息）, and",
+      "anchorStart": 0,
+      "anchorEnd": 39,
+      "spokenText": "I am very glad that information from the prompt, and",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-opening-004-instant.m4a"
+    },
+    {
+      "itemId": "letter-opening-005",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/opening/",
+      "blockId": "body-opening-letter-en-5",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 4
+      },
+      "elementText": "I am very glad/sorry to hear/know/receive...（题干信息）, and",
+      "displayText": "I am very glad/sorry to hear/know/receive...（题干信息）, and",
+      "anchorStart": 0,
+      "anchorEnd": 55,
+      "spokenText": "I am very glad to hear information from the prompt, and",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-opening-005-instant.m4a"
+    },
+    {
+      "itemId": "letter-opening-006",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/opening/",
+      "blockId": "body-opening-letter-en-6",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 5
+      },
+      "elementText": "I am very glad that this letter has found its way to your attention, and",
+      "displayText": "I am very glad that this letter has found its way to your attention, and",
+      "anchorStart": 0,
+      "anchorEnd": 72,
+      "spokenText": "I am very glad that this letter has found its way to your attention, and",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-opening-006-instant.m4a"
+    },
+    {
+      "itemId": "letter-opening-007",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/opening/",
+      "blockId": "body-opening-letter-en-7",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 6
+      },
+      "elementText": "I am writing this letter/this email",
+      "displayText": "I am writing this letter/this email",
+      "anchorStart": 0,
+      "anchorEnd": 35,
+      "spokenText": "I am writing this letter",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-opening-007-instant.m4a"
+    },
+    {
+      "itemId": "letter-opening-008",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/opening/",
+      "blockId": "body-opening-letter-en-8",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 7
+      },
+      "elementText": "Thanks for your email.",
+      "displayText": "Thanks for your email.",
+      "anchorStart": 0,
+      "anchorEnd": 22,
+      "spokenText": "Thanks for your email.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-opening-008-instant.m4a"
+    },
+    {
+      "itemId": "letter-opening-009",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/opening/",
+      "blockId": "body-opening-letter-en-9",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 8
+      },
+      "elementText": "I would be happy to share some details/suggestions with you.",
+      "displayText": "I would be happy to share some details/suggestions with you.",
+      "anchorStart": 0,
+      "anchorEnd": 60,
+      "spokenText": "I would be happy to share some details with you.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-opening-009-instant.m4a"
+    },
+    {
+      "itemId": "letter-opening-010",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/opening/",
+      "blockId": "body-opening-letter-en-10",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 9
+      },
+      "elementText": "to extend my sincere gratitude/apology/congratulations/welcome to you because + 句子 / for + 短语",
+      "displayText": "to extend my sincere gratitude/apology/congratulations/welcome to you because + 句子 / for + 短语",
+      "anchorStart": 0,
+      "anchorEnd": 93,
+      "spokenText": "to extend my sincere gratitude to you because sentence",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-opening-010-instant.m4a"
+    },
+    {
+      "itemId": "letter-opening-011",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/opening/",
+      "blockId": "body-opening-letter-en-11",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 10
+      },
+      "elementText": "to make some useful suggestions about n + 名词 / doing + 短语",
+      "displayText": "to make some useful suggestions about n + 名词 / doing + 短语",
+      "anchorStart": 0,
+      "anchorEnd": 57,
+      "spokenText": "to make some useful suggestions about noun",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-opening-011-instant.m4a"
+    },
+    {
+      "itemId": "letter-opening-012",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/opening/",
+      "blockId": "body-opening-letter-en-12",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 11
+      },
+      "elementText": "to recommend you 东西—名字",
+      "displayText": "to recommend you 东西—名字",
+      "anchorStart": 0,
+      "anchorEnd": 22,
+      "spokenText": "to recommend you item, name",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-opening-012-instant.m4a"
+    },
+    {
+      "itemId": "letter-opening-013",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/opening/",
+      "blockId": "body-opening-letter-en-13",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 12
+      },
+      "elementText": "to invite you (1) to attend + 活动 (2) to be + 身份 + of + 活动",
+      "displayText": "to invite you (1) to attend + 活动 (2) to be + 身份 + of + 活动",
+      "anchorStart": 0,
+      "anchorEnd": 57,
+      "spokenText": "to invite you to attend activity",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-opening-013-instant.m4a"
+    },
+    {
+      "itemId": "letter-opening-014",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/opening/",
+      "blockId": "body-opening-letter-en-14",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 13
+      },
+      "elementText": "to apply for a job as an English teacher / admission to a university / scholarship / a project",
+      "displayText": "to apply for a job as an English teacher / admission to a university / scholarship / a project",
+      "anchorStart": 0,
+      "anchorEnd": 94,
+      "spokenText": "to apply for a job as an English teacher",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-opening-014-instant.m4a"
+    },
+    {
+      "itemId": "letter-opening-015",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/opening/",
+      "blockId": "body-opening-letter-en-15",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 14
+      },
+      "elementText": "to ask if you could give me information/suggestions about n + 名词 / doing + 短语",
+      "displayText": "to ask if you could give me information/suggestions about n + 名词 / doing + 短语",
+      "anchorStart": 0,
+      "anchorEnd": 77,
+      "spokenText": "to ask if you could give me information about noun",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-opening-015-instant.m4a"
+    },
+    {
+      "itemId": "letter-opening-016",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/opening/",
+      "blockId": "body-opening-letter-en-16",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 15
+      },
+      "elementText": "to ask if you could 题干信息.",
+      "displayText": "to ask if you could 题干信息.",
+      "anchorStart": 0,
+      "anchorEnd": 25,
+      "spokenText": "to ask if you could information from the prompt.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-opening-016-instant.m4a"
+    },
+    {
+      "itemId": "letter-opening-017",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/opening/",
+      "blockId": "body-opening-letter-en-17",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 16
+      },
+      "elementText": "to tell/inform you about X. — to tell you my decision to quit",
+      "displayText": "to tell/inform you about X. — to tell you my decision to quit",
+      "anchorStart": 0,
+      "anchorEnd": 61,
+      "spokenText": "to tell you about X.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-opening-017-instant.m4a"
+    },
+    {
+      "itemId": "letter-opening-018",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/opening/",
+      "blockId": "body-opening-letter-en-18",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 17
+      },
+      "elementText": "to make a complaint about X = 商品／服务",
+      "displayText": "to make a complaint about X = 商品／服务",
+      "anchorStart": 0,
+      "anchorEnd": 35,
+      "spokenText": "to make a complaint about X",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-opening-018-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-explanation-011",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+      "blockId": "body-plugins-explanation-letter-en-1",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 0
+      },
+      "elementText": "As for X, it mainly includes A, B and C.",
+      "displayText": "As for X, it mainly includes A, B and C.",
+      "anchorStart": 0,
+      "anchorEnd": 40,
+      "spokenText": "As for X, it mainly includes A, B and C.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-explanation-011-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-explanation-028",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+      "blockId": "body-plugins-explanation-letter-en-2",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 1
+      },
+      "elementText": "X is to be held by our university at 地点 at 7 a.m./p.m. on May 1st.",
+      "displayText": "X is to be held by our university at 地点 at 7 a.m./p.m. on May 1st.",
+      "anchorStart": 0,
+      "anchorEnd": 66,
+      "spokenText": "X is to be held by our university at location at seven A M on May first.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-explanation-028-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-explanation-029",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+      "blockId": "body-plugins-explanation-letter-en-3",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 2
+      },
+      "elementText": "X is currently being held at 地点.",
+      "displayText": "X is currently being held at 地点.",
+      "anchorStart": 0,
+      "anchorEnd": 32,
+      "spokenText": "X is currently being held at location.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-explanation-029-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-explanation-033",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/explanation/",
+      "blockId": "body-plugins-explanation-letter-en-4",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 3
+      },
+      "elementText": "It aims to do A, do B and do C.",
+      "displayText": "It aims to do A, do B and do C.",
+      "anchorStart": 0,
+      "anchorEnd": 31,
+      "spokenText": "It aims to do A, do B and do C.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-explanation-033-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-suggestion-008",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/suggestion/",
+      "blockId": "body-plugins-suggestion-letter-en-1",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 0
+      },
+      "elementText": "Here are some useful suggestions about X.",
+      "displayText": "Here are some useful suggestions about X.",
+      "anchorStart": 0,
+      "anchorEnd": 41,
+      "spokenText": "Here are some useful suggestions about X.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-suggestion-008-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-suggestion-009",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/suggestion/",
+      "blockId": "body-plugins-suggestion-letter-en-2",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 1
+      },
+      "elementText": "First and foremost, it is necessary for you to 动词 + 名词1.",
+      "displayText": "First and foremost, it is necessary for you to 动词 + 名词1.",
+      "anchorStart": 0,
+      "anchorEnd": 56,
+      "spokenText": "First and foremost, it is necessary for you to verb noun one.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-suggestion-009-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-suggestion-010",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/suggestion/",
+      "blockId": "body-plugins-suggestion-letter-en-3",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 2
+      },
+      "elementText": "In addition, you are supposed to 动词 + 名词2.",
+      "displayText": "In addition, you are supposed to 动词 + 名词2.",
+      "anchorStart": 0,
+      "anchorEnd": 42,
+      "spokenText": "In addition, you are supposed to verb noun two.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-suggestion-010-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-suggestion-011",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/suggestion/",
+      "blockId": "body-plugins-suggestion-letter-en-4",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 3
+      },
+      "elementText": "Last but not least, 名词3 should be 动词-ed.",
+      "displayText": "Last but not least, 名词3 should be 动词-ed.",
+      "anchorStart": 0,
+      "anchorEnd": 40,
+      "spokenText": "Last but not least, noun three should be verb E D.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-suggestion-011-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-suggestion-012",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/suggestion/",
+      "blockId": "body-plugins-suggestion-letter-en-5",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 4
+      },
+      "elementText": "主干句, which would be beneficial to you/students.",
+      "displayText": "主干句, which would be beneficial to you/students.",
+      "anchorStart": 0,
+      "anchorEnd": 47,
+      "spokenText": "main clause, which would be beneficial to you.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-suggestion-012-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-suggestion-013",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/suggestion/",
+      "blockId": "body-plugins-suggestion-letter-en-6",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 5
+      },
+      "elementText": "主干句, which would bring convenience to you/students.",
+      "displayText": "主干句, which would bring convenience to you/students.",
+      "anchorStart": 0,
+      "anchorEnd": 51,
+      "spokenText": "main clause, which would bring convenience to you.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-suggestion-013-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-suggestion-014",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/suggestion/",
+      "blockId": "body-plugins-suggestion-letter-en-7",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 6
+      },
+      "elementText": "主干句 so that you/students can do A, do B and do C.",
+      "displayText": "主干句 so that you/students can do A, do B and do C.",
+      "anchorStart": 0,
+      "anchorEnd": 49,
+      "spokenText": "main clause so that you can do A, do B and do C.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-suggestion-014-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-suggestion-015",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/suggestion/",
+      "blockId": "body-plugins-suggestion-letter-en-8",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 7
+      },
+      "elementText": "主干句 because + 原因.",
+      "displayText": "主干句 because + 原因.",
+      "anchorStart": 0,
+      "anchorEnd": 17,
+      "spokenText": "main clause because reason.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-suggestion-015-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-reason-008",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/reason/",
+      "blockId": "body-plugins-reason-letter-en-1",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 0
+      },
+      "elementText": "The reasons for recommending X to you are as follows.",
+      "displayText": "The reasons for recommending X to you are as follows.",
+      "anchorStart": 0,
+      "anchorEnd": 53,
+      "spokenText": "The reasons for recommending X to you are as follows.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-reason-008-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-reason-009",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/reason/",
+      "blockId": "body-plugins-reason-letter-en-2",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 1
+      },
+      "elementText": "First and foremost, X can bring you numerous benefits, such as A, B and C.",
+      "displayText": "First and foremost, X can bring you numerous benefits, such as A, B and C.",
+      "anchorStart": 0,
+      "anchorEnd": 74,
+      "spokenText": "First and foremost, X can bring you numerous benefits, such as A, B and C.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-reason-009-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-reason-010",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/reason/",
+      "blockId": "body-plugins-reason-letter-en-3",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 2
+      },
+      "elementText": "In addition, X is widely recognized and enjoys a good reputation.",
+      "displayText": "In addition, X is widely recognized and enjoys a good reputation.",
+      "anchorStart": 0,
+      "anchorEnd": 65,
+      "spokenText": "In addition, X is widely recognized and enjoys a good reputation.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-reason-010-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-reason-011",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/reason/",
+      "blockId": "body-plugins-reason-letter-en-4",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 3
+      },
+      "elementText": "Last but not least, it is so X that it never fails to attract me and leave a deep impression on me.",
+      "displayText": "Last but not least, it is so X that it never fails to attract me and leave a deep impression on me.",
+      "anchorStart": 0,
+      "anchorEnd": 99,
+      "spokenText": "Last but not least, it is so X that it never fails to attract me and leave a deep impression on me.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-reason-011-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-reason-016",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/reason/",
+      "blockId": "body-plugins-reason-letter-en-5",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 4
+      },
+      "elementText": "I believe I fully meet your requirements. / I believe he/she fully meets your requirements.",
+      "displayText": "I believe I fully meet your requirements. / I believe he/she fully meets your requirements.",
+      "anchorStart": 0,
+      "anchorEnd": 91,
+      "spokenText": "I believe I fully meet your requirements.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-reason-016-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-reason-017",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/reason/",
+      "blockId": "body-plugins-reason-letter-en-6",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 5
+      },
+      "elementText": "Over the past X years, I have maintained an average score of 90 and consistently performed as a straight-A student.",
+      "displayText": "Over the past X years, I have maintained an average score of 90 and consistently performed as a straight-A student.",
+      "anchorStart": 0,
+      "anchorEnd": 115,
+      "spokenText": "Over the past X years, I have maintained an average score of ninety and consistently performed as a straight-A student.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-reason-017-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-reason-018",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/reason/",
+      "blockId": "body-plugins-reason-letter-en-7",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 6
+      },
+      "elementText": "I am confident, optimistic and creative; more importantly, I have strong communication skills.",
+      "displayText": "I am confident, optimistic and creative; more importantly, I have strong communication skills.",
+      "anchorStart": 0,
+      "anchorEnd": 94,
+      "spokenText": "I am confident, optimistic and creative; more importantly, I have strong communication skills.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-reason-018-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-reason-019",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/reason/",
+      "blockId": "body-plugins-reason-letter-en-8",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 7
+      },
+      "elementText": "I have worked as X and gained substantial experience in this field.",
+      "displayText": "I have worked as X and gained substantial experience in this field.",
+      "anchorStart": 0,
+      "anchorEnd": 67,
+      "spokenText": "I have worked as X and gained substantial experience in this field.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-reason-019-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-response-010",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/response/",
+      "blockId": "body-plugins-response-letter-en-1",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 0
+      },
+      "elementText": "I found X both A and B, and it has left a lasting impression on me.",
+      "displayText": "I found X both A and B, and it has left a lasting impression on me.",
+      "anchorStart": 0,
+      "anchorEnd": 67,
+      "spokenText": "I found X both A and B, and it has left a lasting impression on me.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-response-010-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-response-021",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/response/",
+      "blockId": "body-plugins-response-letter-en-2",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 1
+      },
+      "elementText": "Had it not been for your assistance, I might not have been able to do X.",
+      "displayText": "Had it not been for your assistance, I might not have been able to do X.",
+      "anchorStart": 0,
+      "anchorEnd": 72,
+      "spokenText": "Had it not been for your assistance, I might not have been able to do X.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-response-021-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-response-022",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/response/",
+      "blockId": "body-plugins-response-letter-en-3",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 2
+      },
+      "elementText": "With your help, however, I was able to solve many problems.",
+      "displayText": "With your help, however, I was able to solve many problems.",
+      "anchorStart": 0,
+      "anchorEnd": 59,
+      "spokenText": "With your help, however, I was able to solve many problems.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-response-022-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-response-023",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/response/",
+      "blockId": "body-plugins-response-letter-en-4",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 3
+      },
+      "elementText": "Although many people talk about being selfless and helping others, few actually practice what they preach.",
+      "displayText": "Although many people talk about being selfless and helping others, few actually practice what they preach.",
+      "anchorStart": 0,
+      "anchorEnd": 106,
+      "spokenText": "Although many people talk about being selfless and helping others, few actually practice what they preach.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-response-023-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-response-024",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/response/",
+      "blockId": "body-plugins-response-letter-en-5",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 4
+      },
+      "elementText": "Your actions, however, have shown that you are a true exception.",
+      "displayText": "Your actions, however, have shown that you are a true exception.",
+      "anchorStart": 0,
+      "anchorEnd": 64,
+      "spokenText": "Your actions, however, have shown that you are a true exception.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-response-024-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-response-025",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/response/",
+      "blockId": "body-plugins-response-letter-en-6",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 5
+      },
+      "elementText": "Your intelligence and diligence have truly earned you this achievement.",
+      "displayText": "Your intelligence and diligence have truly earned you this achievement.",
+      "anchorStart": 0,
+      "anchorEnd": 71,
+      "spokenText": "Your intelligence and diligence have truly earned you this achievement.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-response-025-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-response-026",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/response/",
+      "blockId": "body-plugins-response-letter-en-7",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 6
+      },
+      "elementText": "I can well imagine how proud your parents must be of you and how eagerly they look forward to seeing your continued success.",
+      "displayText": "I can well imagine how proud your parents must be of you and how eagerly they look forward to seeing your continued success.",
+      "anchorStart": 0,
+      "anchorEnd": 124,
+      "spokenText": "I can well imagine how proud your parents must be of you and how eagerly they look forward to seeing your continued success.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-response-026-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-response-027",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/response/",
+      "blockId": "body-plugins-response-letter-en-8",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 7
+      },
+      "elementText": "I sincerely apologize for X.",
+      "displayText": "I sincerely apologize for X.",
+      "anchorStart": 0,
+      "anchorEnd": 28,
+      "spokenText": "I sincerely apologize for X.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-response-027-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-response-028",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/response/",
+      "blockId": "body-plugins-response-letter-en-9",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 8
+      },
+      "elementText": "I made this mistake because I was so careless that I failed to do Y.",
+      "displayText": "I made this mistake because I was so careless that I failed to do Y.",
+      "anchorStart": 0,
+      "anchorEnd": 68,
+      "spokenText": "I made this mistake because I was so careless that I failed to do Y.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-response-028-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-response-029",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/response/",
+      "blockId": "body-plugins-response-letter-en-10",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 9
+      },
+      "elementText": "I take full responsibility, and I assure you that this will not happen again.",
+      "displayText": "I take full responsibility, and I assure you that this will not happen again.",
+      "anchorStart": 0,
+      "anchorEnd": 77,
+      "spokenText": "I take full responsibility, and I assure you that this will not happen again.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-response-029-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-response-030",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/response/",
+      "blockId": "body-plugins-response-letter-en-11",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 10
+      },
+      "elementText": "To make up for it, I will + 解决办法.",
+      "displayText": "To make up for it, I will + 解决办法.",
+      "anchorStart": 0,
+      "anchorEnd": 33,
+      "spokenText": "To make up for it, I will solution.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-response-030-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-response-031",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/response/",
+      "blockId": "body-plugins-response-letter-en-12",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 11
+      },
+      "elementText": "I made this mistake because + 原因.",
+      "displayText": "I made this mistake because + 原因.",
+      "anchorStart": 0,
+      "anchorEnd": 33,
+      "spokenText": "I made this mistake because reason.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-response-031-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-inquiry-008",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/inquiry/",
+      "blockId": "body-plugins-inquiry-letter-en-1",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 0
+      },
+      "elementText": "First and foremost, I would like to know…",
+      "displayText": "First and foremost, I would like to know…",
+      "anchorStart": 0,
+      "anchorEnd": 41,
+      "spokenText": "First and foremost, I would like to know",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-inquiry-008-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-inquiry-011",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/inquiry/",
+      "blockId": "body-plugins-inquiry-letter-en-4",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 3
+      },
+      "elementText": "In addition, could you tell me…",
+      "displayText": "In addition, could you tell me…",
+      "anchorStart": 0,
+      "anchorEnd": 31,
+      "spokenText": "In addition, could you tell me",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-inquiry-011-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-inquiry-017",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/inquiry/",
+      "blockId": "body-plugins-inquiry-letter-en-6",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 5
+      },
+      "elementText": "Another aspect I am concerned about is X.",
+      "displayText": "Another aspect I am concerned about is X.",
+      "anchorStart": 0,
+      "anchorEnd": 41,
+      "spokenText": "Another aspect I am concerned about is X.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-inquiry-017-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-recruitment-008",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/recruitment/",
+      "blockId": "body-plugins-recruitment-letter-en-1",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 0
+      },
+      "elementText": "The main duties include A and B.",
+      "displayText": "The main duties include A and B.",
+      "anchorStart": 0,
+      "anchorEnd": 32,
+      "spokenText": "The main duties include A and B.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-recruitment-008-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-recruitment-009",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/recruitment/",
+      "blockId": "body-plugins-recruitment-letter-en-2",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 1
+      },
+      "elementText": "Applicants should be C and D.",
+      "displayText": "Applicants should be C and D.",
+      "anchorStart": 0,
+      "anchorEnd": 29,
+      "spokenText": "Applicants should be C and D.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-recruitment-009-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-arrangement-008",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/arrangement/",
+      "blockId": "body-plugins-arrangement-letter-en-1",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 0
+      },
+      "elementText": "My plan is as follows. First, we can A. Then, we can B. Finally, we can C.",
+      "displayText": "My plan is as follows.",
+      "anchorStart": 0,
+      "anchorEnd": 22,
+      "spokenText": "My plan is as follows.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-arrangement-008-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-arrangement-009",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/arrangement/",
+      "blockId": "body-plugins-arrangement-letter-en-1",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 0
+      },
+      "elementText": "My plan is as follows. First, we can A. Then, we can B. Finally, we can C.",
+      "displayText": "First, we can A.",
+      "anchorStart": 23,
+      "anchorEnd": 39,
+      "spokenText": "First, we can A.",
+      "variantId": "2",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-arrangement-009-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-arrangement-010",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/arrangement/",
+      "blockId": "body-plugins-arrangement-letter-en-1",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 0
+      },
+      "elementText": "My plan is as follows. First, we can A. Then, we can B. Finally, we can C.",
+      "displayText": "Then, we can B.",
+      "anchorStart": 40,
+      "anchorEnd": 55,
+      "spokenText": "Then, we can B.",
+      "variantId": "3",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-arrangement-010-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-arrangement-011",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/arrangement/",
+      "blockId": "body-plugins-arrangement-letter-en-1",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 0
+      },
+      "elementText": "My plan is as follows. First, we can A. Then, we can B. Finally, we can C.",
+      "displayText": "Finally, we can C.",
+      "anchorStart": 56,
+      "anchorEnd": 74,
+      "spokenText": "Finally, we can C.",
+      "variantId": "4",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-arrangement-011-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-arrangement-012",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/arrangement/",
+      "blockId": "body-plugins-arrangement-letter-en-2",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 1
+      },
+      "elementText": "主干句, which would be beneficial to you/students.",
+      "displayText": "主干句, which would be beneficial to you/students.",
+      "anchorStart": 0,
+      "anchorEnd": 47,
+      "spokenText": "main clause, which would be beneficial to you.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-arrangement-012-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-arrangement-013",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/arrangement/",
+      "blockId": "body-plugins-arrangement-letter-en-3",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 2
+      },
+      "elementText": "主干句, which would bring convenience to you/students.",
+      "displayText": "主干句, which would bring convenience to you/students.",
+      "anchorStart": 0,
+      "anchorEnd": 51,
+      "spokenText": "main clause, which would bring convenience to you.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-arrangement-013-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-arrangement-014",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/arrangement/",
+      "blockId": "body-plugins-arrangement-letter-en-4",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 3
+      },
+      "elementText": "主干句 so that you/students can do A, do B and do C.",
+      "displayText": "主干句 so that you/students can do A, do B and do C.",
+      "anchorStart": 0,
+      "anchorEnd": 49,
+      "spokenText": "main clause so that you can do A, do B and do C.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-arrangement-014-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-arrangement-015",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/arrangement/",
+      "blockId": "body-plugins-arrangement-letter-en-5",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 4
+      },
+      "elementText": "主干句 because + 原因.",
+      "displayText": "主干句 because + 原因.",
+      "anchorStart": 0,
+      "anchorEnd": 17,
+      "spokenText": "main clause because reason.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-arrangement-015-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-assistance-008",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/assistance/",
+      "blockId": "body-plugins-assistance-letter-en-1",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 0
+      },
+      "elementText": "It would be great if you could help us A and B.",
+      "displayText": "It would be great if you could help us A and B.",
+      "anchorStart": 0,
+      "anchorEnd": 47,
+      "spokenText": "It would be great if you could help us A and B.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-assistance-008-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-complaint-008",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/complaint/",
+      "blockId": "body-plugins-complaint-letter-en-1",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 0
+      },
+      "elementText": "The reasons for my dissatisfaction are as follows.",
+      "displayText": "The reasons for my dissatisfaction are as follows.",
+      "anchorStart": 0,
+      "anchorEnd": 50,
+      "spokenText": "The reasons for my dissatisfaction are as follows.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-complaint-008-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-complaint-009",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/complaint/",
+      "blockId": "body-plugins-complaint-letter-en-2",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 1
+      },
+      "elementText": "First, X worked properly at first, but soon developed several obvious problems.",
+      "displayText": "First, X worked properly at first, but soon developed several obvious problems.",
+      "anchorStart": 0,
+      "anchorEnd": 79,
+      "spokenText": "First, X worked properly at first, but soon developed several obvious problems.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-complaint-009-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-complaint-010",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/complaint/",
+      "blockId": "body-plugins-complaint-letter-en-3",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 2
+      },
+      "elementText": "Moreover, I was disappointed with the after-sales service, as my request was not handled promptly.",
+      "displayText": "Moreover, I was disappointed with the after-sales service, as my request was not handled promptly.",
+      "anchorStart": 0,
+      "anchorEnd": 98,
+      "spokenText": "Moreover, I was disappointed with the after-sales service, as my request was not handled promptly.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-complaint-010-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-complaint-011",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/complaint/",
+      "blockId": "body-plugins-complaint-letter-en-4",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 3
+      },
+      "elementText": "I therefore request that you provide a prompt and appropriate solution, such as repairing or replacing X.",
+      "displayText": "I therefore request that you provide a prompt and appropriate solution, such as repairing or replacing X.",
+      "anchorStart": 0,
+      "anchorEnd": 105,
+      "spokenText": "I therefore request that you provide a prompt and appropriate solution, such as repairing or replacing X.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-complaint-011-instant.m4a"
+    },
+    {
+      "itemId": "letter-plugins-complaint-012",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/plugins/complaint/",
+      "blockId": "body-plugins-complaint-letter-en-5",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 4
+      },
+      "elementText": "I would also appreciate reasonable compensation for any resulting loss.",
+      "displayText": "I would also appreciate reasonable compensation for any resulting loss.",
+      "anchorStart": 0,
+      "anchorEnd": 71,
+      "spokenText": "I would also appreciate reasonable compensation for any resulting loss.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-plugins-complaint-012-instant.m4a"
+    },
+    {
+      "itemId": "letter-closing-001",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/closing/",
+      "blockId": "body-closing-letter-en-1",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 0
+      },
+      "elementText": "I sincerely hope that you can accept my X.",
+      "displayText": "I sincerely hope that you can accept my X.",
+      "anchorStart": 0,
+      "anchorEnd": 42,
+      "spokenText": "I sincerely hope that you can accept my X.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-closing-001-instant.m4a"
+    },
+    {
+      "itemId": "letter-closing-002",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/closing/",
+      "blockId": "body-closing-letter-en-2",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 1
+      },
+      "elementText": "I hope the information above will be helpful to you.",
+      "displayText": "I hope the information above will be helpful to you.",
+      "anchorStart": 0,
+      "anchorEnd": 52,
+      "spokenText": "I hope the information above will be helpful to you.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-closing-002-instant.m4a"
+    },
+    {
+      "itemId": "letter-closing-003",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/closing/",
+      "blockId": "body-closing-letter-en-3",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 2
+      },
+      "elementText": "I would appreciate any comments or further information you could provide.",
+      "displayText": "I would appreciate any comments or further information you could provide.",
+      "anchorStart": 0,
+      "anchorEnd": 73,
+      "spokenText": "I would appreciate any comments or further information you could provide.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-closing-003-instant.m4a"
+    },
+    {
+      "itemId": "letter-closing-004",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/closing/",
+      "blockId": "body-closing-letter-en-4",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 3
+      },
+      "elementText": "I would appreciate your prompt attention to this matter.",
+      "displayText": "I would appreciate your prompt attention to this matter.",
+      "anchorStart": 0,
+      "anchorEnd": 56,
+      "spokenText": "I would appreciate your prompt attention to this matter.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-closing-004-instant.m4a"
+    },
+    {
+      "itemId": "letter-closing-005",
+      "pagePath": "/baoge/reading-review/writing-templates/small-essay/letter/body/closing/",
+      "blockId": "body-closing-letter-en-5",
+      "locator": {
+        "selector": ".letter-en",
+        "index": 4
+      },
+      "elementText": "I'm looking forward to hearing from you.",
+      "displayText": "I'm looking forward to hearing from you.",
+      "anchorStart": 0,
+      "anchorEnd": 40,
+      "spokenText": "I'm looking forward to hearing from you.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/small-essay/letter/audio-local-v2/instant/sentence/letter-closing-005-instant.m4a"
+    }
+  ]
+}

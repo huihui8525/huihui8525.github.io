@@ -1,0 +1,1197 @@
+{
+  "version": "20260911-small-warm1",
+  "route": "/baoge/reading-review/writing-templates/small-essay/memo/",
+  "sources": [],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "To: 题干对象",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 2,
+          "surface": "To",
+          "lemma": "to",
+          "id": "w0-0",
+          "detail": {
+            "ipa": "/tuː/",
+            "pos": "prep.",
+            "common": "给；致；向",
+            "context": "致、给；作为备忘录字段，引出接收这份文件的对象。此处用于“To”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "From: 写作者",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "From",
+          "lemma": "from",
+          "id": "w1-0",
+          "detail": {
+            "ipa": "/frʌm/",
+            "pos": "prep.",
+            "common": "来自；由……发出",
+            "context": "发件人、由谁发出；作为备忘录字段，引出写作者。此处用于“From”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Date: May 1st, 2026",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "Date",
+          "lemma": "date",
+          "id": "w2-0",
+          "detail": {
+            "ipa": "/deɪt/",
+            "pos": "n.",
+            "common": "日期；约会",
+            "context": "日期；在格式中填写会议或发文日期。此处用于“Date: May 1st”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Subject: 题干主题",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "Subject",
+          "lemma": "subject",
+          "id": "w3-0",
+          "detail": {
+            "ipa": "/ˈsʌbdʒɪkt/",
+            "pos": "n.",
+            "common": "主题；题目；学科；主语",
+            "context": "主题；此处是纪要或备忘录的主题栏，不是语法主语或“主体”。此处用于“Subject”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Directions:",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "Directions",
+          "lemma": "direction",
+          "id": "w4-0",
+          "detail": {
+            "ipa": "/dəˈrekʃənz/",
+            "pos": "n.",
+            "common": "方向；指示；说明",
+            "context": "写作要求；引出题目规定的任务与限制。此处用于“Directions”这一表达。",
+            "form": "direction 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Suppose the Environmental Protection Club is going to organize a Green Campus Week. As the club leader, write a memo to all members to",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "Suppose",
+          "lemma": "suppose",
+          "id": "w5-0",
+          "detail": {
+            "ipa": "/səˈpoʊz/",
+            "pos": "v.",
+            "common": "假设；认为；推想",
+            "context": "假设；引出需要根据其写作的情境。此处用于“Suppose the Environmental”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 12,
+          "end": 25,
+          "surface": "Environmental",
+          "lemma": "environmental",
+          "id": "w5-12",
+          "detail": {
+            "ipa": "/ɪnˌvaɪrənˈmentəl/",
+            "pos": "adj.",
+            "common": "环境的；有关环境保护的",
+            "context": "环境的。本处 Environmental Protection Club 表示“环境保护社团”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 26,
+          "end": 36,
+          "surface": "Protection",
+          "lemma": "protection",
+          "id": "w5-26",
+          "detail": {
+            "ipa": "/prəˈtekʃən/",
+            "pos": "n.",
+            "common": "保护；防护；保障",
+            "context": "保护。本处 Environmental Protection Club 表示“环境保护社团”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 37,
+          "end": 41,
+          "surface": "Club",
+          "lemma": "club",
+          "id": "w5-37",
+          "detail": {
+            "ipa": "/klʌb/",
+            "pos": "n.",
+            "common": "社团；俱乐部",
+            "context": "社团；校园中组织活动的团体。本处 Environmental Protection Club 表示“环境保护社团”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 45,
+          "end": 50,
+          "surface": "going",
+          "lemma": "go",
+          "id": "w5-45",
+          "detail": {
+            "ipa": "/ɡoʊɪŋ/",
+            "pos": "v.",
+            "common": "去；前往；进行；进展",
+            "context": "去。此处用于“is going to organize”这一表达。",
+            "form": "go 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 54,
+          "end": 62,
+          "surface": "organize",
+          "lemma": "organize",
+          "id": "w5-54",
+          "detail": {
+            "ipa": "/ˈɔːrɡənaɪz/",
+            "pos": "v.",
+            "common": "组织；安排；整理",
+            "context": "组织。此处用于“to organize a Green”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 65,
+          "end": 70,
+          "surface": "Green",
+          "lemma": "green",
+          "id": "w5-65",
+          "detail": {
+            "ipa": "/ɡriːn/",
+            "pos": "adj.",
+            "common": "绿色的；环保的；不成熟的",
+            "context": "绿色的。本处 Green Campus Week 表示“绿色校园周”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 71,
+          "end": 77,
+          "surface": "Campus",
+          "lemma": "campus",
+          "id": "w5-71",
+          "detail": {
+            "ipa": "/ˈkæmpəs/",
+            "pos": "n.",
+            "common": "校园",
+            "context": "校园。本处 Green Campus Week 表示“绿色校园周”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 78,
+          "end": 82,
+          "surface": "Week",
+          "lemma": "week",
+          "id": "w5-78",
+          "detail": {
+            "ipa": "/wiːk/",
+            "pos": "n.",
+            "common": "周；星期",
+            "context": "周。本处 Green Campus Week 表示“绿色校园周”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 91,
+          "end": 95,
+          "surface": "club",
+          "lemma": "club",
+          "id": "w5-91",
+          "detail": {
+            "ipa": "/klʌb/",
+            "pos": "n.",
+            "common": "社团；俱乐部",
+            "context": "社团；校园中组织活动的团体。本处 the club leader 表示“社团负责人”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 96,
+          "end": 102,
+          "surface": "leader",
+          "lemma": "leader",
+          "id": "w5-96",
+          "detail": {
+            "ipa": "/ˈliːdər/",
+            "pos": "n.",
+            "common": "负责人；领导者",
+            "context": "负责人。本处 the club leader 表示“社团负责人”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 104,
+          "end": 109,
+          "surface": "write",
+          "lemma": "write",
+          "id": "w5-104",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。本处 write a memo 表示“写一份备忘录”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 112,
+          "end": 116,
+          "surface": "memo",
+          "lemma": "memo",
+          "id": "w5-112",
+          "detail": {
+            "ipa": "/ˈmemoʊ/",
+            "pos": "n.",
+            "common": "备忘录；内部便笺",
+            "context": "备忘录。本处 write a memo 表示“写一份备忘录”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 124,
+          "end": 131,
+          "surface": "members",
+          "lemma": "member",
+          "id": "w5-124",
+          "detail": {
+            "ipa": "/ˈmembərz/",
+            "pos": "n.",
+            "common": "成员；会员",
+            "context": "成员。此处用于“all members to”这一表达。",
+            "form": "member 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "introduce the main activities, and",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "introduce",
+          "lemma": "introduce",
+          "id": "w6-0",
+          "detail": {
+            "ipa": "/ˌɪntrəˈduːs/",
+            "pos": "v.",
+            "common": "介绍；引入；推行",
+            "context": "介绍；向收信人说明活动或事物的具体内容。此处用于“introduce the main”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 14,
+          "end": 18,
+          "surface": "main",
+          "lemma": "main",
+          "id": "w6-14",
+          "detail": {
+            "ipa": "/meɪn/",
+            "pos": "adj.",
+            "common": "主要的；最重要的",
+            "context": "主要的。此处用于“the main activities, and”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 19,
+          "end": 29,
+          "surface": "activities",
+          "lemma": "activity",
+          "id": "w6-19",
+          "detail": {
+            "ipa": "/ækˈtɪvətiz/",
+            "pos": "n.",
+            "common": "活动；行动；活跃状态",
+            "context": "活动。此处用于“main activities, and”这一表达。",
+            "form": "activity 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "tell them what they can do to help.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "tell",
+          "lemma": "tell",
+          "id": "w7-0",
+          "detail": {
+            "ipa": "/tel/",
+            "pos": "v.",
+            "common": "告诉；讲述；辨别",
+            "context": "告诉。此处用于“tell them what”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 30,
+          "end": 34,
+          "surface": "help",
+          "lemma": "help",
+          "id": "w7-30",
+          "detail": {
+            "ipa": "/help/",
+            "pos": "v.",
+            "common": "帮助",
+            "context": "帮助。此处用于“to help”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "You should write about 100 words.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 11,
+          "end": 16,
+          "surface": "write",
+          "lemma": "write",
+          "id": "w8-11",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。此处用于“should write about 100 words”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 27,
+          "end": 32,
+          "surface": "words",
+          "lemma": "word",
+          "id": "w8-27",
+          "detail": {
+            "ipa": "/wɜːrdz/",
+            "pos": "n.",
+            "common": "单词；词；话语",
+            "context": "单词；这里用于计算题目要求的写作长度。本处 about 100 words 表示“大约一百词，规定写作长度”。",
+            "form": "word 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "To: All Club Members",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 2,
+          "surface": "To",
+          "lemma": "to",
+          "id": "w9-0",
+          "detail": {
+            "ipa": "/tuː/",
+            "pos": "prep.",
+            "common": "给；致；向",
+            "context": "致、给；作为备忘录字段，引出接收这份文件的对象。此处用于“To: All Club”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 8,
+          "end": 12,
+          "surface": "Club",
+          "lemma": "club",
+          "id": "w9-8",
+          "detail": {
+            "ipa": "/klʌb/",
+            "pos": "n.",
+            "common": "社团；俱乐部",
+            "context": "社团；校园中组织活动的团体。本处 All Club Members 表示“全体社团成员”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 13,
+          "end": 20,
+          "surface": "Members",
+          "lemma": "member",
+          "id": "w9-13",
+          "detail": {
+            "ipa": "/ˈmembərz/",
+            "pos": "n.",
+            "common": "成员；会员",
+            "context": "成员。本处 All Club Members 表示“全体社团成员”。",
+            "form": "member 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "From: Li Ming",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "From",
+          "lemma": "from",
+          "id": "w10-0",
+          "detail": {
+            "ipa": "/frʌm/",
+            "pos": "prep.",
+            "common": "来自；由……发出",
+            "context": "发件人、由谁发出；作为备忘录字段，引出写作者。此处用于“From: Li Ming”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "Date: May 1st, 2026",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "Date",
+          "lemma": "date",
+          "id": "w11-0",
+          "detail": {
+            "ipa": "/deɪt/",
+            "pos": "n.",
+            "common": "日期；约会",
+            "context": "日期；在格式中填写会议或发文日期。此处用于“Date: May 1st”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "Subject: Green Campus Week",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "Subject",
+          "lemma": "subject",
+          "id": "w12-0",
+          "detail": {
+            "ipa": "/ˈsʌbdʒɪkt/",
+            "pos": "n.",
+            "common": "主题；题目；学科；主语",
+            "context": "主题；此处是纪要或备忘录的主题栏，不是语法主语或“主体”。此处用于“Subject: Green Campus”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 9,
+          "end": 14,
+          "surface": "Green",
+          "lemma": "green",
+          "id": "w12-9",
+          "detail": {
+            "ipa": "/ɡriːn/",
+            "pos": "adj.",
+            "common": "绿色的；环保的；不成熟的",
+            "context": "绿色的。本处 Green Campus Week 表示“绿色校园周”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 15,
+          "end": 21,
+          "surface": "Campus",
+          "lemma": "campus",
+          "id": "w12-15",
+          "detail": {
+            "ipa": "/ˈkæmpəs/",
+            "pos": "n.",
+            "common": "校园",
+            "context": "校园。本处 Green Campus Week 表示“绿色校园周”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 22,
+          "end": 26,
+          "surface": "Week",
+          "lemma": "week",
+          "id": "w12-22",
+          "detail": {
+            "ipa": "/wiːk/",
+            "pos": "n.",
+            "common": "周；星期",
+            "context": "周。本处 Green Campus Week 表示“绿色校园周”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "This memo is written to inform you about the Green Campus Week.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 5,
+          "end": 9,
+          "surface": "memo",
+          "lemma": "memo",
+          "id": "w13-5",
+          "detail": {
+            "ipa": "/ˈmemoʊ/",
+            "pos": "n.",
+            "common": "备忘录；内部便笺",
+            "context": "备忘录。此处用于“This memo is written”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 13,
+          "end": 20,
+          "surface": "written",
+          "lemma": "write",
+          "id": "w13-13",
+          "detail": {
+            "ipa": "/ˈrɪtən/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。此处用于“is written to inform”这一表达。",
+            "form": "write 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 24,
+          "end": 30,
+          "surface": "inform",
+          "lemma": "inform",
+          "id": "w13-24",
+          "detail": {
+            "ipa": "/ɪnˈfɔːrm/",
+            "pos": "v.",
+            "common": "通知；告知",
+            "context": "通知。此处用于“to inform you about”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 45,
+          "end": 50,
+          "surface": "Green",
+          "lemma": "green",
+          "id": "w13-45",
+          "detail": {
+            "ipa": "/ɡriːn/",
+            "pos": "adj.",
+            "common": "绿色的；环保的；不成熟的",
+            "context": "绿色的。本处 Green Campus Week 表示“绿色校园周”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 51,
+          "end": 57,
+          "surface": "Campus",
+          "lemma": "campus",
+          "id": "w13-51",
+          "detail": {
+            "ipa": "/ˈkæmpəs/",
+            "pos": "n.",
+            "common": "校园",
+            "context": "校园。本处 Green Campus Week 表示“绿色校园周”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 58,
+          "end": 62,
+          "surface": "Week",
+          "lemma": "week",
+          "id": "w13-58",
+          "detail": {
+            "ipa": "/wiːk/",
+            "pos": "n.",
+            "common": "周；星期",
+            "context": "周。本处 Green Campus Week 表示“绿色校园周”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "As for the week, it mainly includes a short presentation, a group discussion and some interactive activities. It is to be held in the auditorium at 7 p.m. on May 10th. It aims to arouse students' interest in environmental protection and enrich campus life. It would be great if you could help us prepare the materials and arrange the venue.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 11,
+          "end": 15,
+          "surface": "week",
+          "lemma": "week",
+          "id": "w14-11",
+          "detail": {
+            "ipa": "/wiːk/",
+            "pos": "n.",
+            "common": "周；星期",
+            "context": "周。此处用于“the week, it mainly”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 20,
+          "end": 26,
+          "surface": "mainly",
+          "lemma": "mainly",
+          "id": "w14-20",
+          "detail": {
+            "ipa": "/ˈmeɪnli/",
+            "pos": "adv.",
+            "common": "主要地；大部分地",
+            "context": "主要地。此处用于“it mainly includes a”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 27,
+          "end": 35,
+          "surface": "includes",
+          "lemma": "include",
+          "id": "w14-27",
+          "detail": {
+            "ipa": "/ɪnˈkluːdz/",
+            "pos": "v.",
+            "common": "包括；包含",
+            "context": "包括；列举活动安排、故事内容或主要职责。此处用于“mainly includes a short”这一表达。",
+            "form": "include 的 第三人称单数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 38,
+          "end": 43,
+          "surface": "short",
+          "lemma": "short",
+          "id": "w14-38",
+          "detail": {
+            "ipa": "/ʃɔːrt/",
+            "pos": "adj.",
+            "common": "短的；简短的",
+            "context": "短的。本处 a short presentation 表示“简短介绍或展示”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 44,
+          "end": 56,
+          "surface": "presentation",
+          "lemma": "presentation",
+          "id": "w14-44",
+          "detail": {
+            "ipa": "/ˌprezənˈteɪʃən/",
+            "pos": "n.",
+            "common": "介绍；展示；演示报告",
+            "context": "介绍。本处 a short presentation 表示“简短介绍或展示”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 60,
+          "end": 65,
+          "surface": "group",
+          "lemma": "group",
+          "id": "w14-60",
+          "detail": {
+            "ipa": "/ɡruːp/",
+            "pos": "n.",
+            "common": "组；群体；小组",
+            "context": "组。本处 a group discussion 表示“小组讨论”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 66,
+          "end": 76,
+          "surface": "discussion",
+          "lemma": "discussion",
+          "id": "w14-66",
+          "detail": {
+            "ipa": "/dɪˈskʌʃən/",
+            "pos": "n.",
+            "common": "讨论；商讨",
+            "context": "讨论。本处 a group discussion 表示“小组讨论”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 86,
+          "end": 97,
+          "surface": "interactive",
+          "lemma": "interactive",
+          "id": "w14-86",
+          "detail": {
+            "ipa": "/ˌɪntərˈæktɪv/",
+            "pos": "adj.",
+            "common": "互动的；交互的",
+            "context": "互动的。本处 interactive activities 表示“互动活动”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 98,
+          "end": 108,
+          "surface": "activities",
+          "lemma": "activity",
+          "id": "w14-98",
+          "detail": {
+            "ipa": "/ækˈtɪvətiz/",
+            "pos": "n.",
+            "common": "活动；行动；活跃状态",
+            "context": "活动。本处 interactive activities 表示“互动活动”。",
+            "form": "activity 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 122,
+          "end": 126,
+          "surface": "held",
+          "lemma": "hold",
+          "id": "w14-122",
+          "detail": {
+            "ipa": "/held/",
+            "pos": "v.",
+            "common": "举行；举办；拿着",
+            "context": "举行。本处 is to be held 表示“将要举行”。",
+            "form": "hold 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 134,
+          "end": 144,
+          "surface": "auditorium",
+          "lemma": "auditorium",
+          "id": "w14-134",
+          "detail": {
+            "ipa": "/ˌɑːdəˈtɔːriəm/",
+            "pos": "n.",
+            "common": "礼堂；观众席",
+            "context": "礼堂。本处 in the auditorium 表示“在礼堂里”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 171,
+          "end": 175,
+          "surface": "aims",
+          "lemma": "aim",
+          "id": "w14-171",
+          "detail": {
+            "ipa": "/eɪmz/",
+            "pos": "v.",
+            "common": "旨在；力求",
+            "context": "旨在；aim to 引出活动希望达到的目的。此处用于“It aims to arouse”这一表达。",
+            "form": "aim 的 第三人称单数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 179,
+          "end": 185,
+          "surface": "arouse",
+          "lemma": "arouse",
+          "id": "w14-179",
+          "detail": {
+            "ipa": "/əˈraʊz/",
+            "pos": "v.",
+            "common": "激起；唤起",
+            "context": "激发；此处通常与 interest 搭配，表示激发兴趣。此处用于“to arouse students' interest”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 186,
+          "end": 194,
+          "surface": "students",
+          "lemma": "student",
+          "id": "w14-186",
+          "detail": {
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生。此处用于“arouse students' interest in”这一表达。",
+            "form": "student 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 196,
+          "end": 204,
+          "surface": "interest",
+          "lemma": "interest",
+          "id": "w14-196",
+          "detail": {
+            "ipa": "/ˈɪntrəst/",
+            "pos": "n.",
+            "common": "兴趣；利益；利息",
+            "context": "兴趣；指对语言、音乐、阅读或文化产生的兴趣，不是金融利息。此处用于“students' interest in environmental”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 208,
+          "end": 221,
+          "surface": "environmental",
+          "lemma": "environmental",
+          "id": "w14-208",
+          "detail": {
+            "ipa": "/ɪnˌvaɪrənˈmentəl/",
+            "pos": "adj.",
+            "common": "环境的；有关环境保护的",
+            "context": "环境的。此处用于“in environmental protection and”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 222,
+          "end": 232,
+          "surface": "protection",
+          "lemma": "protection",
+          "id": "w14-222",
+          "detail": {
+            "ipa": "/prəˈtekʃən/",
+            "pos": "n.",
+            "common": "保护；防护；保障",
+            "context": "保护。此处用于“environmental protection and enrich”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 237,
+          "end": 243,
+          "surface": "enrich",
+          "lemma": "enrich",
+          "id": "w14-237",
+          "detail": {
+            "ipa": "/ɪnˈrɪtʃ/",
+            "pos": "v.",
+            "common": "丰富；充实",
+            "context": "丰富；使校园生活、个人生活或经历更加充实。此处用于“and enrich campus life”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 244,
+          "end": 250,
+          "surface": "campus",
+          "lemma": "campus",
+          "id": "w14-244",
+          "detail": {
+            "ipa": "/ˈkæmpəs/",
+            "pos": "n.",
+            "common": "校园",
+            "context": "校园。此处用于“enrich campus life. It”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 251,
+          "end": 255,
+          "surface": "life",
+          "lemma": "life",
+          "id": "w14-251",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生活；生命",
+            "context": "生活。此处用于“campus life. It would”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 269,
+          "end": 274,
+          "surface": "great",
+          "lemma": "great",
+          "id": "w14-269",
+          "detail": {
+            "ipa": "/ɡreɪt/",
+            "pos": "adj.",
+            "common": "很大的；出色的",
+            "context": "很大的。本处 It would be great 表示“如果能做到，将会很好”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 288,
+          "end": 292,
+          "surface": "help",
+          "lemma": "help",
+          "id": "w14-288",
+          "detail": {
+            "ipa": "/help/",
+            "pos": "v.",
+            "common": "帮助",
+            "context": "帮助。此处用于“could help us prepare”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 296,
+          "end": 303,
+          "surface": "prepare",
+          "lemma": "prepare",
+          "id": "w14-296",
+          "detail": {
+            "ipa": "/prɪˈper/",
+            "pos": "v.",
+            "common": "准备；筹备",
+            "context": "准备。本处 prepare the materials and arrange the venue 表示“准备材料并布置场地”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 308,
+          "end": 317,
+          "surface": "materials",
+          "lemma": "material",
+          "id": "w14-308",
+          "detail": {
+            "ipa": "/məˈtɪriəlz/",
+            "pos": "n.",
+            "common": "材料；资料；物料",
+            "context": "资料、材料；这里指活动准备所需的文件、用品或展示材料。本处 prepare the materials and arrange the venue 表示“准备材料并布置场地”。",
+            "form": "material 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 322,
+          "end": 329,
+          "surface": "arrange",
+          "lemma": "arrange",
+          "id": "w14-322",
+          "detail": {
+            "ipa": "/əˈreɪndʒ/",
+            "pos": "v.",
+            "common": "安排；布置；整理",
+            "context": "安排。本处 prepare the materials and arrange the venue 表示“准备材料并布置场地”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 334,
+          "end": 339,
+          "surface": "venue",
+          "lemma": "venue",
+          "id": "w14-334",
+          "detail": {
+            "ipa": "/ˈvenjuː/",
+            "pos": "n.",
+            "common": "场地；活动地点",
+            "context": "场地；活动需要准备、布置的地点。本处 prepare the materials and arrange the venue 表示“准备材料并布置场地”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "I hope the information above will be helpful to you.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 6,
+          "surface": "hope",
+          "lemma": "hope",
+          "id": "w15-2",
+          "detail": {
+            "ipa": "/hoʊp/",
+            "pos": "v.",
+            "common": "希望；期望",
+            "context": "希望。此处用于“I hope the information”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 11,
+          "end": 22,
+          "surface": "information",
+          "lemma": "information",
+          "id": "w15-11",
+          "detail": {
+            "ipa": "/ˌɪnfərˈmeɪʃən/",
+            "pos": "n.",
+            "common": "信息；资料",
+            "context": "信息。本处 the information above 表示“以上信息”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 23,
+          "end": 28,
+          "surface": "above",
+          "lemma": "above",
+          "id": "w15-23",
+          "detail": {
+            "ipa": "/əˈbʌv/",
+            "pos": "adv.",
+            "common": "在上面；前文提到的",
+            "context": "在上面。本处 the information above 表示“以上信息”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 37,
+          "end": 44,
+          "surface": "helpful",
+          "lemma": "helpful",
+          "id": "w15-37",
+          "detail": {
+            "ipa": "/ˈhelpfəl/",
+            "pos": "adj.",
+            "common": "有帮助的；有用的",
+            "context": "有帮助的。本处 helpful to you 表示“对你有帮助”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    }
+  ]
+}

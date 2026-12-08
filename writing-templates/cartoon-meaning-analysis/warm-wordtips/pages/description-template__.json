@@ -1,0 +1,325 @@
+{
+  "version": "20260911-cartoon-warm1",
+  "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/",
+  "sources": [
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-1",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/",
+      "lemma": "vividly",
+      "memory": "viv 联想“生命” + id 身份证 + ly 副词后缀：画面像有生命一样，连人物的 ID 都看得清清楚楚 → 生动地；逼真地。",
+      "head": "vividly /ˈvɪvɪdli/ adv. 生动地；逼真地"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-2",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/",
+      "lemma": "depict",
+      "memory": "de 画下 + pict 联想 picture 图片：把 picture 图片里的内容一笔一笔“画出来、说出来” → 描绘；描述。",
+      "head": "depict /dɪˈpɪkt/ v. 描绘；描述"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-3",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/",
+      "lemma": "meanwhile",
+      "memory": "mean 意思；意味着 + while 一段时间；当……时候：一件事正在进行的 while，另一件事也同时发生 → 与此同时；同时。",
+      "head": "meanwhile /ˈmiːnwaɪl/ adv. 与此同时；同时"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-4",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/",
+      "lemma": "reply",
+      "memory": "re 再；回 + ply 联想“扑来”：别人一句话“扑来”，你再把一句话“扑回去” → 回复；回答。",
+      "head": "reply /rɪˈplaɪ/ v./n. 回复；回答"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-5",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/",
+      "lemma": "caption",
+      "memory": "cap 帽子 + tion 名词后缀：图片上面像戴了一顶“文字帽子”，用一句话说明图片内容 → 标题；图片说明文字。",
+      "head": "caption /ˈkæpʃn/ n. 标题；图片说明文字"
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "1. As is vividly depicted, 【介词短语（位置）】, 【对象1】 is doing 【动作1】 and saying/thinking “【文字1】”.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 9,
+          "end": 16,
+          "surface": "vividly",
+          "lemma": "vividly",
+          "id": "w0-9",
+          "detail": {
+            "ipa": "/ˈvɪvɪdli/",
+            "pos": "adv.",
+            "common": "生动地；逼真地",
+            "context": "生动地；形容漫画把人物和动作描绘得鲜明。本处“as is vividly depicted”表示“如图生动地描绘的那样”。"
+          },
+          "memory": "viv 联想“生命” + id 身份证 + ly 副词后缀：画面像有生命一样，连人物的 ID 都看得清清楚楚 → 生动地；逼真地。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-1",
+          "memoryHeadword": "vividly"
+        },
+        {
+          "start": 17,
+          "end": 25,
+          "surface": "depicted",
+          "lemma": "depict",
+          "id": "w0-17",
+          "detail": {
+            "ipa": "/dɪˈpɪktɪd/",
+            "pos": "v.",
+            "common": "描绘；描述",
+            "context": "描绘；用于引出漫画中呈现的画面。本处“as is vividly depicted”表示“如图生动地描绘的那样”。",
+            "form": "depict 的过去式／过去分词"
+          },
+          "memory": "de 画下 + pict 联想 picture 图片：把 picture 图片里的内容一笔一笔“画出来、说出来” → 描绘；描述。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-2",
+          "memoryHeadword": "depict"
+        },
+        {
+          "start": 64,
+          "end": 70,
+          "surface": "saying",
+          "lemma": "say",
+          "id": "w0-64",
+          "detail": {
+            "ipa": "/seɪɪŋ/",
+            "pos": "v.",
+            "common": "说；表达；写着",
+            "context": "说。这里用于“and saying/thinking”。",
+            "form": "say 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 71,
+          "end": 79,
+          "surface": "thinking",
+          "lemma": "think",
+          "id": "w0-71",
+          "detail": {
+            "ipa": "/θɪŋkɪŋ/",
+            "pos": "v.",
+            "common": "认为；思考；觉得",
+            "context": "想、心想；描述漫画人物内心的想法。这里用于“saying/thinking”。",
+            "form": "think 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "2. Meanwhile, 【对象2】 is doing 【动作2】 and replying/thinking “【文字2】”.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 12,
+          "surface": "Meanwhile",
+          "lemma": "meanwhile",
+          "id": "w1-3",
+          "detail": {
+            "ipa": "/ˈmiːnwaɪl/",
+            "pos": "adv.",
+            "common": "与此同时；同时",
+            "context": "与此同时；用来衔接画面中同时发生的另一件事。这里用于“Meanwhile”。"
+          },
+          "memory": "mean 意思；意味着 + while 一段时间；当……时候：一件事正在进行的 while，另一件事也同时发生 → 与此同时；同时。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-3",
+          "memoryHeadword": "meanwhile"
+        },
+        {
+          "start": 39,
+          "end": 47,
+          "surface": "replying",
+          "lemma": "reply",
+          "id": "w1-39",
+          "detail": {
+            "ipa": "/rɪˈplaɪɪŋ/",
+            "pos": "v.",
+            "common": "回复；回答",
+            "context": "回答、回应；描述另一位人物说的话。这里用于“and replying/thinking”。",
+            "form": "reply 的-ing 形式"
+          },
+          "memory": "re 再；回 + ply 联想“扑来”：别人一句话“扑来”，你再把一句话“扑回去” → 回复；回答。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-4",
+          "memoryHeadword": "reply"
+        },
+        {
+          "start": 48,
+          "end": 56,
+          "surface": "thinking",
+          "lemma": "think",
+          "id": "w1-48",
+          "detail": {
+            "ipa": "/θɪŋkɪŋ/",
+            "pos": "v.",
+            "common": "认为；思考；觉得",
+            "context": "想、心想；描述漫画人物内心的想法。这里用于“replying/thinking”。",
+            "form": "think 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "3. The caption reads, “【图注】”.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 7,
+          "end": 14,
+          "surface": "caption",
+          "lemma": "caption",
+          "id": "w2-7",
+          "detail": {
+            "ipa": "/ˈkæpʃn/",
+            "pos": "n.",
+            "common": "标题；图片说明文字",
+            "context": "图注；漫画下方用于点明画面主题的文字。本处“the caption reads”表示“图注写道”。"
+          },
+          "memory": "cap 帽子 + tion 名词后缀：图片上面像戴了一顶“文字帽子”，用一句话说明图片内容 → 标题；图片说明文字。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-5",
+          "memoryHeadword": "caption"
+        },
+        {
+          "start": 15,
+          "end": 20,
+          "surface": "reads",
+          "lemma": "read",
+          "id": "w2-15",
+          "detail": {
+            "ipa": "/riːdz/",
+            "pos": "v.",
+            "common": "阅读；读出；写着；内容是",
+            "context": "写道、内容是；用于说明漫画图注写了什么。本处“the caption reads”表示“图注写道”。",
+            "form": "read 的第三人称单数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "vividly  adv. 生动地；逼真地",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "vividly",
+          "lemma": "vividly",
+          "id": "w3-0",
+          "detail": {
+            "ipa": "/ˈvɪvɪdli/",
+            "pos": "adv.",
+            "common": "生动地；逼真地",
+            "context": "生动地；形容漫画把人物和动作描绘得鲜明；这是本页单词讲解中的主词。"
+          },
+          "memory": "viv 联想“生命” + id 身份证 + ly 副词后缀：画面像有生命一样，连人物的 ID 都看得清清楚楚 → 生动地；逼真地。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-1",
+          "memoryHeadword": "vividly"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "depict  v. 描绘；描述",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "depict",
+          "lemma": "depict",
+          "id": "w4-0",
+          "detail": {
+            "ipa": "/dɪˈpɪkt/",
+            "pos": "v.",
+            "common": "描绘；描述",
+            "context": "描绘；用于引出漫画中呈现的画面；这是本页单词讲解中的主词。"
+          },
+          "memory": "de 画下 + pict 联想 picture 图片：把 picture 图片里的内容一笔一笔“画出来、说出来” → 描绘；描述。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-2",
+          "memoryHeadword": "depict"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "meanwhile  adv. 与此同时；同时",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "meanwhile",
+          "lemma": "meanwhile",
+          "id": "w5-0",
+          "detail": {
+            "ipa": "/ˈmiːnwaɪl/",
+            "pos": "adv.",
+            "common": "与此同时；同时",
+            "context": "与此同时；用来衔接画面中同时发生的另一件事；这是本页单词讲解中的主词。"
+          },
+          "memory": "mean 意思；意味着 + while 一段时间；当……时候：一件事正在进行的 while，另一件事也同时发生 → 与此同时；同时。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-3",
+          "memoryHeadword": "meanwhile"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "reply  v./n. 回复；回答",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "reply",
+          "lemma": "reply",
+          "id": "w6-0",
+          "detail": {
+            "ipa": "/rɪˈplaɪ/",
+            "pos": "v./n.",
+            "common": "回复；回答",
+            "context": "回答、回应；描述另一位人物说的话；这是本页单词讲解中的主词。"
+          },
+          "memory": "re 再；回 + ply 联想“扑来”：别人一句话“扑来”，你再把一句话“扑回去” → 回复；回答。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-4",
+          "memoryHeadword": "reply"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "caption  n. 标题；图片说明文字",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "caption",
+          "lemma": "caption",
+          "id": "w7-0",
+          "detail": {
+            "ipa": "/ˈkæpʃn/",
+            "pos": "n.",
+            "common": "标题；图片说明文字",
+            "context": "图注；漫画下方用于点明画面主题的文字；这是本页单词讲解中的主词。"
+          },
+          "memory": "cap 帽子 + tion 名词后缀：图片上面像戴了一顶“文字帽子”，用一句话说明图片内容 → 标题；图片说明文字。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/#word-5",
+          "memoryHeadword": "caption"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "version": "20260923-homework-combined-latest1",
+  "route": "/baoge/reading-review/writing-templates/homework/combined/exercises/7/",
+  "sources": [],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "51. Directions:",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 14,
+          "surface": "Directions",
+          "lemma": "directions",
+          "id": "w0-4",
+          "detail": {
+            "ipa": "/dəˈrekʃənz/",
+            "pos": "n.",
+            "common": "方向；指示；说明",
+            "context": "本句中表示“方向；指示；说明”。",
+            "form": "direction 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Write an email to a professor at a British university, inviting him/her to organize a team for the international innovation contest to be held at your university.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "Write",
+          "lemma": "write",
+          "id": "w1-0",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "本句中表示“写；写信；撰写”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 9,
+          "end": 14,
+          "surface": "email",
+          "lemma": "email",
+          "id": "w1-9",
+          "detail": {
+            "ipa": "/ˈiːmeɪl/",
+            "pos": "n.",
+            "common": "电子邮件",
+            "context": "本句中表示“电子邮件”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 20,
+          "end": 29,
+          "surface": "professor",
+          "lemma": "professor",
+          "id": "w1-20",
+          "detail": {
+            "ipa": "/prəˈfesər/",
+            "pos": "n.",
+            "common": "教授",
+            "context": "本句中指受邀组织参赛队伍的英国大学教授。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 35,
+          "end": 42,
+          "surface": "British",
+          "lemma": "british",
+          "id": "w1-35",
+          "detail": {
+            "ipa": "/ˈbrɪtɪʃ/",
+            "pos": "adj.",
+            "common": "英国的",
+            "context": "本句中表示“英国的”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 43,
+          "end": 53,
+          "surface": "university",
+          "lemma": "university",
+          "id": "w1-43",
+          "detail": {
+            "ipa": "/ˌjuːnɪˈvɜːrsəti/",
+            "pos": "n.",
+            "common": "大学",
+            "context": "本句中指举办国际创新大赛的大学。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 55,
+          "end": 63,
+          "surface": "inviting",
+          "lemma": "inviting",
+          "id": "w1-55",
+          "detail": {
+            "ipa": "/ɪnˈvaɪtɪŋ/",
+            "pos": "v.",
+            "common": "邀请",
+            "context": "本句中表示邀请教授组织参赛队伍。",
+            "form": "invite 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 75,
+          "end": 83,
+          "surface": "organize",
+          "lemma": "organize",
+          "id": "w1-75",
+          "detail": {
+            "ipa": "/ˈɔːrɡənaɪz/",
+            "pos": "v.",
+            "common": "组织；安排；整理",
+            "context": "本句中表示组织、组建一支参赛队伍。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 86,
+          "end": 90,
+          "surface": "team",
+          "lemma": "team",
+          "id": "w1-86",
+          "detail": {
+            "ipa": "/tiːm/",
+            "pos": "n.",
+            "common": "队伍；团队",
+            "context": "本句中指参加国际创新大赛的队伍。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 99,
+          "end": 112,
+          "surface": "international",
+          "lemma": "international",
+          "id": "w1-99",
+          "detail": {
+            "ipa": "/ˌɪntərˈnæʃənəl/",
+            "pos": "adj.",
+            "common": "国际的",
+            "context": "本句中修饰创新大赛，表示“国际的”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 113,
+          "end": 123,
+          "surface": "innovation",
+          "lemma": "innovation",
+          "id": "w1-113",
+          "detail": {
+            "ipa": "/ˌɪnəˈveɪʃən/",
+            "pos": "n.",
+            "common": "创新；新方法",
+            "context": "本句中指创新、创意实践。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 124,
+          "end": 131,
+          "surface": "contest",
+          "lemma": "contest",
+          "id": "w1-124",
+          "detail": {
+            "ipa": "/ˈkɑːntest/",
+            "pos": "n.",
+            "common": "比赛；竞赛",
+            "context": "本句中指在本校举办的国际创新大赛。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 138,
+          "end": 142,
+          "surface": "held",
+          "lemma": "held",
+          "id": "w1-138",
+          "detail": {
+            "ipa": "/held/",
+            "pos": "v.",
+            "common": "举行；举办；拿着",
+            "context": "本句中表示“举行；举办；拿着”。",
+            "form": "hold 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 151,
+          "end": 161,
+          "surface": "university",
+          "lemma": "university",
+          "id": "w1-151",
+          "detail": {
+            "ipa": "/ˌjuːnɪˈvɜːrsəti/",
+            "pos": "n.",
+            "common": "大学",
+            "context": "本句中指举办国际创新大赛的大学。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "You should write about 100 words on the ANSWER SHEET.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 11,
+          "end": 16,
+          "surface": "write",
+          "lemma": "write",
+          "id": "w2-11",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "本句中表示“写；写信；撰写”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 27,
+          "end": 32,
+          "surface": "words",
+          "lemma": "words",
+          "id": "w2-27",
+          "detail": {
+            "ipa": "/wɜːrdz/",
+            "pos": "n.",
+            "common": "单词；词；话语",
+            "context": "本句中表示“单词；词；话语”。",
+            "form": "word 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 40,
+          "end": 46,
+          "surface": "ANSWER",
+          "lemma": "answer",
+          "id": "w2-40",
+          "detail": {
+            "ipa": "/ˈænsər/",
+            "pos": "n.",
+            "common": "答案；答复；回答",
+            "context": "本句中表示“答案；答复；回答”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 47,
+          "end": 52,
+          "surface": "SHEET",
+          "lemma": "sheet",
+          "id": "w2-47",
+          "detail": {
+            "ipa": "/ʃiːt/",
+            "pos": "n.",
+            "common": "纸张；表单；薄片",
+            "context": "本句中表示“纸张；表单；薄片”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Do not use your own name. Use “Li Ming” instead. (10 points)",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 7,
+          "end": 10,
+          "surface": "use",
+          "lemma": "use",
+          "id": "w3-7",
+          "detail": {
+            "ipa": "/juːz/",
+            "pos": "v.",
+            "common": "使用；利用",
+            "context": "本句中表示“使用；利用”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 20,
+          "end": 24,
+          "surface": "name",
+          "lemma": "name",
+          "id": "w3-20",
+          "detail": {
+            "ipa": "/neɪm/",
+            "pos": "n./v.",
+            "common": "名字；名称；命名",
+            "context": "本句中表示“名字；名称；命名”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 26,
+          "end": 29,
+          "surface": "Use",
+          "lemma": "use",
+          "id": "w3-26",
+          "detail": {
+            "ipa": "/juːz/",
+            "pos": "v.",
+            "common": "使用；利用",
+            "context": "本句中表示“使用；利用”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 53,
+          "end": 59,
+          "surface": "points",
+          "lemma": "points",
+          "id": "w3-53",
+          "detail": {
+            "ipa": "/pɔɪnts/",
+            "pos": "n.",
+            "common": "分数；要点；观点",
+            "context": "本句中表示“分数；要点；观点”。",
+            "form": "point 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    }
+  ]
+}

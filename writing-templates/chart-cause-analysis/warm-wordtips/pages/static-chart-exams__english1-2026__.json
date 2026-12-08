@@ -1,0 +1,1001 @@
+{
+  "route": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-exams/english1-2026/",
+  "blocks": [
+    {
+      "index": 0,
+      "text": "The chart(s)/table present(s) data concerning 【主题T＝中心词＋修饰词】.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b0-w0",
+          "start": 4,
+          "end": 9,
+          "surface": "chart",
+          "lemma": "chart",
+          "context": "展示数据的图表",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-0",
+          "ipa": "/tʃɑːrt/",
+          "pos": "n.",
+          "meaning": "图表；图示",
+          "memory": "char 查 + t 他：想“查他”的数据，先去看图表 → 图表；图示。",
+          "sourceWord": "Chart"
+        },
+        {
+          "id": "b0-w1",
+          "start": 13,
+          "end": 18,
+          "surface": "table",
+          "lemma": "table",
+          "context": "表格",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-1",
+          "ipa": "/ˈteɪbəl/",
+          "pos": "n.",
+          "meaning": "表格",
+          "memory": "table 桌子：表格就像一张桌子，被横线竖线分成一个个小格子 → 表格。",
+          "sourceWord": "Table"
+        },
+        {
+          "id": "b0-w2",
+          "start": 19,
+          "end": 26,
+          "surface": "present",
+          "lemma": "present",
+          "context": "展示、呈现",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-2",
+          "ipa": "/prɪˈzent/",
+          "pos": "v.",
+          "meaning": "展示；呈现",
+          "memory": "pre 提前 + sent 送出：提前把数据送到大家眼前，让所有人都能看到 → 展示；呈现。",
+          "sourceWord": "Present"
+        },
+        {
+          "id": "b0-w3",
+          "start": 30,
+          "end": 34,
+          "surface": "data",
+          "lemma": "data",
+          "context": "图表展示的数据",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-3",
+          "ipa": "/ˈdeɪtə/",
+          "pos": "n.",
+          "meaning": "数据；资料",
+          "memory": "da 打 + ta 他：“打他”之前先把他的各种资料、数据都查清楚 → 数据；资料。",
+          "sourceWord": "Data"
+        },
+        {
+          "id": "b0-w4",
+          "start": 35,
+          "end": 45,
+          "surface": "concerning",
+          "lemma": "concerning",
+          "context": "关于、涉及；引出图表的主题",
+          "detail": {
+            "ipa": "/kənˈsɜːrnɪŋ/",
+            "pos": "prep.",
+            "common": "关于；涉及；就……而言",
+            "context": "关于、涉及；它接在 data 后，引出图表数据所涉及的主题。这里的 data concerning 表示“有关……的数据”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "As can be seen, A1 ranks first at 比例%, followed by A2 at 比例%, A3 at 比例% and A4 at 比例%.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b1-w0",
+          "start": 10,
+          "end": 14,
+          "surface": "seen",
+          "lemma": "see",
+          "context": "看出、看到",
+          "detail": {
+            "ipa": "/siːn/",
+            "pos": "v.",
+            "common": "看见；看出；理解",
+            "form": "see 的过去分词；As can be seen 为“可以看出”",
+            "context": "看出、发现；As can be seen 引导读者观察图表中能够直接看到的信息。这里的 As can be seen 表示“可以看出”。"
+          }
+        },
+        {
+          "id": "b1-w1",
+          "start": 19,
+          "end": 24,
+          "surface": "ranks",
+          "lemma": "rank",
+          "context": "排名、位列",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-4",
+          "ipa": "/ræŋk/",
+          "pos": "v.",
+          "meaning": "排名；位列",
+          "memory": "bank 银行：bank 把开头的 b 换成 r 就是 rank，各家银行按实力排个名次 → 排名；位列。",
+          "sourceWord": "Rank"
+        },
+        {
+          "id": "b1-w2",
+          "start": 39,
+          "end": 47,
+          "surface": "followed",
+          "lemma": "follow",
+          "context": "紧随其后、位居其后",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-5",
+          "ipa": "/ˈfɑːloʊ/",
+          "pos": "v.",
+          "meaning": "跟随；位居其后",
+          "memory": "fo 佛 + low 低的：佛走在前面，你低着头跟在后面 → 跟随；位居其后。",
+          "sourceWord": "Follow"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Meanwhile/by contrast, the figure for B1 is the highest/lowest at 比例%, with B2 and B3 following at 比例% and 比例% respectively.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b2-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "Meanwhile",
+          "lemma": "meanwhile",
+          "context": "与此同时",
+          "detail": {
+            "ipa": "/ˈmiːnwaɪl/",
+            "pos": "adv.",
+            "common": "与此同时；在此期间；另一方面",
+            "context": "与此同时。在“Meanwhile/by contrast, the”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b2-w1",
+          "start": 13,
+          "end": 21,
+          "surface": "contrast",
+          "lemma": "contrast",
+          "context": "对比（by contrast：相比之下）",
+          "detail": {
+            "ipa": "/ˈkɑːntræst/",
+            "pos": "n.",
+            "common": "对比；差异；对照",
+            "context": "对比（by contrast：相比之下）。这里的 by contrast 表示“相比之下”。"
+          }
+        },
+        {
+          "id": "b2-w2",
+          "start": 27,
+          "end": 33,
+          "surface": "figure",
+          "lemma": "figure",
+          "context": "图表中的数值、数据",
+          "detail": {
+            "ipa": "/ˈfɪɡjər/",
+            "pos": "n.",
+            "common": "数字；数值；人物；体形",
+            "context": "图表中某一项目对应的数据或数值，不是人物或体形。在“contrast, the figure for B1 is”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b2-w3",
+          "start": 48,
+          "end": 55,
+          "surface": "highest",
+          "lemma": "high",
+          "context": "最高的",
+          "detail": {
+            "ipa": "/ˈhaɪɪst/",
+            "pos": "adj.",
+            "common": "最高的；程度最高的；数值最大的",
+            "form": "high 的最高级，表示“最高的”",
+            "context": "最高的；说明该项数值高于其他项目。在“is the highest/lowest at 比例%, with”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b2-w4",
+          "start": 56,
+          "end": 62,
+          "surface": "lowest",
+          "lemma": "low",
+          "context": "最低的",
+          "detail": {
+            "ipa": "/ˈloʊɪst/",
+            "pos": "adj.",
+            "common": "最低的；程度最低的；数值最小的",
+            "form": "low 的最高级，表示“最低的”",
+            "context": "最低的；说明该项数值低于其他项目。在“the highest/lowest at 比例%, with B2”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b2-w5",
+          "start": 86,
+          "end": 95,
+          "surface": "following",
+          "lemma": "follow",
+          "context": "紧随其后、位居其后",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-5",
+          "ipa": "/ˈfɑːloʊ/",
+          "pos": "v.",
+          "meaning": "跟随；位居其后",
+          "memory": "fo 佛 + low 低的：佛走在前面，你低着头跟在后面 → 跟随；位居其后。",
+          "sourceWord": "Follow"
+        },
+        {
+          "id": "b2-w6",
+          "start": 111,
+          "end": 123,
+          "surface": "respectively",
+          "lemma": "respectively",
+          "context": "分别地；与前面的项目按顺序对应",
+          "detail": {
+            "ipa": "/rɪˈspektɪvli/",
+            "pos": "adv.",
+            "common": "分别；各自；按所列顺序一一对应",
+            "context": "分别；按前面列出的项目顺序，与后面的数值一一对应。在“at 比例% and 比例% respectively”中使用这个意思。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "英文：consumer acceptance of elderly-care robots and their primary concerns",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "exam-fill-en",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b3-w0",
+          "start": 3,
+          "end": 11,
+          "surface": "consumer",
+          "lemma": "consumer",
+          "context": "消费者",
+          "detail": {
+            "ipa": "/kənˈsuːmər/",
+            "pos": "n.",
+            "common": "消费者；用户；使用者",
+            "context": "消费者。这里的 consumer acceptance 表示“消费者接受度”。"
+          }
+        },
+        {
+          "id": "b3-w1",
+          "start": 12,
+          "end": 22,
+          "surface": "acceptance",
+          "lemma": "acceptance",
+          "context": "接受程度",
+          "detail": {
+            "ipa": "/əkˈseptəns/",
+            "pos": "n.",
+            "common": "接受；认可；接受程度",
+            "context": "接受程度。这里的 consumer acceptance 表示“消费者接受度”。"
+          }
+        },
+        {
+          "id": "b3-w2",
+          "start": 26,
+          "end": 38,
+          "surface": "elderly-care",
+          "lemma": "elderly-care",
+          "context": "养老照护的",
+          "detail": {
+            "ipa": "/ˌeldərliˈker/",
+            "pos": "adj.",
+            "common": "养老的；老年照护的（复合修饰语）",
+            "context": "养老照护的。这里的 elderly-care robots 表示“养老机器人”。"
+          }
+        },
+        {
+          "id": "b3-w3",
+          "start": 39,
+          "end": 45,
+          "surface": "robots",
+          "lemma": "robot",
+          "context": "机器人",
+          "detail": {
+            "ipa": "/ˈroʊbɑːts/",
+            "pos": "n.",
+            "common": "机器人；自动装置",
+            "form": "robot 的复数形式",
+            "context": "机器人。这里的 elderly-care robots 表示“养老机器人”。"
+          }
+        },
+        {
+          "id": "b3-w4",
+          "start": 56,
+          "end": 63,
+          "surface": "primary",
+          "lemma": "primary",
+          "context": "首要的、最受关注的",
+          "detail": {
+            "ipa": "/ˈpraɪmeri/",
+            "pos": "adj.",
+            "common": "首要的；主要的；初级的",
+            "context": "主要的或首要的；限定最受关注的因素。这里的 primary concerns 表示“首要担忧”。"
+          }
+        },
+        {
+          "id": "b3-w5",
+          "start": 64,
+          "end": 72,
+          "surface": "concerns",
+          "lemma": "concern",
+          "context": "担忧、关注点",
+          "detail": {
+            "ipa": "/kənˈsɜːrnz/",
+            "pos": "n.",
+            "common": "担忧；关切；关注的事",
+            "form": "concern 的复数形式",
+            "context": "担忧、关注点。这里的 primary concerns 表示“首要担忧”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "full acceptance",
+      "kind": "expression",
+      "tag": "SPAN",
+      "cls": "exam-fill-en-text",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b4-w0",
+          "start": 0,
+          "end": 4,
+          "surface": "full",
+          "lemma": "full",
+          "context": "完全的、全面的",
+          "detail": {
+            "ipa": "/fʊl/",
+            "pos": "adj.",
+            "common": "满的；完全的；全面的",
+            "context": "完全的；full acceptance 指完全接受。这里的 full acceptance 表示“完全接受”。"
+          }
+        },
+        {
+          "id": "b4-w1",
+          "start": 5,
+          "end": 15,
+          "surface": "acceptance",
+          "lemma": "acceptance",
+          "context": "接受程度",
+          "detail": {
+            "ipa": "/əkˈseptəns/",
+            "pos": "n.",
+            "common": "接受；认可；接受程度",
+            "context": "接受程度。这里的 full acceptance 表示“完全接受”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "partial acceptance",
+      "kind": "expression",
+      "tag": "SPAN",
+      "cls": "exam-fill-en-text",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b5-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "partial",
+          "lemma": "partial",
+          "context": "部分的",
+          "detail": {
+            "ipa": "/ˈpɑːrʃəl/",
+            "pos": "adj.",
+            "common": "部分的；不完全的；偏袒的",
+            "context": "部分的；partial acceptance 指部分接受。这里的 partial acceptance 表示“部分接受”。"
+          }
+        },
+        {
+          "id": "b5-w1",
+          "start": 8,
+          "end": 18,
+          "surface": "acceptance",
+          "lemma": "acceptance",
+          "context": "接受程度",
+          "detail": {
+            "ipa": "/əkˈseptəns/",
+            "pos": "n.",
+            "common": "接受；认可；接受程度",
+            "context": "接受程度。这里的 partial acceptance 表示“部分接受”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "non-acceptance",
+      "kind": "expression",
+      "tag": "SPAN",
+      "cls": "exam-fill-en-text",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b6-w0",
+          "start": 0,
+          "end": 14,
+          "surface": "non-acceptance",
+          "lemma": "non-acceptance",
+          "context": "不接受",
+          "detail": {
+            "ipa": "/ˌnɑːnəkˈseptəns/",
+            "pos": "n.",
+            "common": "不接受；不认可",
+            "context": "不接受，属于调查中的一种态度类别。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "safety",
+      "kind": "expression",
+      "tag": "SPAN",
+      "cls": "exam-fill-en-text",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b7-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "safety",
+          "lemma": "safety",
+          "context": "安全性",
+          "detail": {
+            "ipa": "/ˈseɪfti/",
+            "pos": "n.",
+            "common": "安全；安全性；平安",
+            "context": "安全性。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "price",
+      "kind": "expression",
+      "tag": "SPAN",
+      "cls": "exam-fill-en-text",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b8-w0",
+          "start": 0,
+          "end": 5,
+          "surface": "price",
+          "lemma": "price",
+          "context": "价格",
+          "detail": {
+            "ipa": "/praɪs/",
+            "pos": "n.",
+            "common": "价格；价钱；代价",
+            "context": "价格；在养老机器人话题中属于消费者关心的费用因素。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "convenience",
+      "kind": "expression",
+      "tag": "SPAN",
+      "cls": "exam-fill-en-text",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b9-w0",
+          "start": 0,
+          "end": 11,
+          "surface": "convenience",
+          "lemma": "convenience",
+          "context": "便利性",
+          "detail": {
+            "ipa": "/kənˈviːniəns/",
+            "pos": "n.",
+            "common": "便利；方便；便利设施",
+            "context": "便利性。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "The charts present data concerning consumer acceptance of elderly-care robots and their primary concerns.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "",
+      "section": "范文与翻译",
+      "items": [
+        {
+          "id": "b10-w0",
+          "start": 4,
+          "end": 10,
+          "surface": "charts",
+          "lemma": "chart",
+          "context": "展示数据的图表",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-0",
+          "ipa": "/tʃɑːrt/",
+          "pos": "n.",
+          "meaning": "图表；图示",
+          "memory": "char 查 + t 他：想“查他”的数据，先去看图表 → 图表；图示。",
+          "sourceWord": "Chart"
+        },
+        {
+          "id": "b10-w1",
+          "start": 11,
+          "end": 18,
+          "surface": "present",
+          "lemma": "present",
+          "context": "展示、呈现",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-2",
+          "ipa": "/prɪˈzent/",
+          "pos": "v.",
+          "meaning": "展示；呈现",
+          "memory": "pre 提前 + sent 送出：提前把数据送到大家眼前，让所有人都能看到 → 展示；呈现。",
+          "sourceWord": "Present"
+        },
+        {
+          "id": "b10-w2",
+          "start": 19,
+          "end": 23,
+          "surface": "data",
+          "lemma": "data",
+          "context": "图表展示的数据",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-3",
+          "ipa": "/ˈdeɪtə/",
+          "pos": "n.",
+          "meaning": "数据；资料",
+          "memory": "da 打 + ta 他：“打他”之前先把他的各种资料、数据都查清楚 → 数据；资料。",
+          "sourceWord": "Data"
+        },
+        {
+          "id": "b10-w3",
+          "start": 24,
+          "end": 34,
+          "surface": "concerning",
+          "lemma": "concerning",
+          "context": "关于、涉及；引出图表的主题",
+          "detail": {
+            "ipa": "/kənˈsɜːrnɪŋ/",
+            "pos": "prep.",
+            "common": "关于；涉及；就……而言",
+            "context": "关于、涉及；它接在 data 后，引出图表数据所涉及的主题。这里的 data concerning 表示“有关……的数据”。"
+          }
+        },
+        {
+          "id": "b10-w4",
+          "start": 35,
+          "end": 43,
+          "surface": "consumer",
+          "lemma": "consumer",
+          "context": "消费者",
+          "detail": {
+            "ipa": "/kənˈsuːmər/",
+            "pos": "n.",
+            "common": "消费者；用户；使用者",
+            "context": "消费者。这里的 consumer acceptance 表示“消费者接受度”。"
+          }
+        },
+        {
+          "id": "b10-w5",
+          "start": 44,
+          "end": 54,
+          "surface": "acceptance",
+          "lemma": "acceptance",
+          "context": "接受程度",
+          "detail": {
+            "ipa": "/əkˈseptəns/",
+            "pos": "n.",
+            "common": "接受；认可；接受程度",
+            "context": "接受程度。这里的 consumer acceptance 表示“消费者接受度”。"
+          }
+        },
+        {
+          "id": "b10-w6",
+          "start": 58,
+          "end": 70,
+          "surface": "elderly-care",
+          "lemma": "elderly-care",
+          "context": "养老照护的",
+          "detail": {
+            "ipa": "/ˌeldərliˈker/",
+            "pos": "adj.",
+            "common": "养老的；老年照护的（复合修饰语）",
+            "context": "养老照护的。这里的 elderly-care robots 表示“养老机器人”。"
+          }
+        },
+        {
+          "id": "b10-w7",
+          "start": 71,
+          "end": 77,
+          "surface": "robots",
+          "lemma": "robot",
+          "context": "机器人",
+          "detail": {
+            "ipa": "/ˈroʊbɑːts/",
+            "pos": "n.",
+            "common": "机器人；自动装置",
+            "form": "robot 的复数形式",
+            "context": "机器人。这里的 elderly-care robots 表示“养老机器人”。"
+          }
+        },
+        {
+          "id": "b10-w8",
+          "start": 88,
+          "end": 95,
+          "surface": "primary",
+          "lemma": "primary",
+          "context": "首要的、最受关注的",
+          "detail": {
+            "ipa": "/ˈpraɪmeri/",
+            "pos": "adj.",
+            "common": "首要的；主要的；初级的",
+            "context": "主要的或首要的；限定最受关注的因素。这里的 primary concerns 表示“首要担忧”。"
+          }
+        },
+        {
+          "id": "b10-w9",
+          "start": 96,
+          "end": 104,
+          "surface": "concerns",
+          "lemma": "concern",
+          "context": "担忧、关注点",
+          "detail": {
+            "ipa": "/kənˈsɜːrnz/",
+            "pos": "n.",
+            "common": "担忧；关切；关注的事",
+            "form": "concern 的复数形式",
+            "context": "担忧、关注点。这里的 primary concerns 表示“首要担忧”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "As can be seen, full acceptance ranks first at 39.3%, followed by partial acceptance at 32.8% and non-acceptance at 27.9%.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "",
+      "section": "范文与翻译",
+      "items": [
+        {
+          "id": "b11-w0",
+          "start": 10,
+          "end": 14,
+          "surface": "seen",
+          "lemma": "see",
+          "context": "看出、看到",
+          "detail": {
+            "ipa": "/siːn/",
+            "pos": "v.",
+            "common": "看见；看出；理解",
+            "form": "see 的过去分词；As can be seen 为“可以看出”",
+            "context": "看出、发现；As can be seen 引导读者观察图表中能够直接看到的信息。这里的 As can be seen 表示“可以看出”。"
+          }
+        },
+        {
+          "id": "b11-w1",
+          "start": 16,
+          "end": 20,
+          "surface": "full",
+          "lemma": "full",
+          "context": "完全的、全面的",
+          "detail": {
+            "ipa": "/fʊl/",
+            "pos": "adj.",
+            "common": "满的；完全的；全面的",
+            "context": "完全的；full acceptance 指完全接受。这里的 full acceptance 表示“完全接受”。"
+          }
+        },
+        {
+          "id": "b11-w2",
+          "start": 21,
+          "end": 31,
+          "surface": "acceptance",
+          "lemma": "acceptance",
+          "context": "接受程度",
+          "detail": {
+            "ipa": "/əkˈseptəns/",
+            "pos": "n.",
+            "common": "接受；认可；接受程度",
+            "context": "接受程度。这里的 full acceptance 表示“完全接受”。"
+          }
+        },
+        {
+          "id": "b11-w3",
+          "start": 32,
+          "end": 37,
+          "surface": "ranks",
+          "lemma": "rank",
+          "context": "排名、位列",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-4",
+          "ipa": "/ræŋk/",
+          "pos": "v.",
+          "meaning": "排名；位列",
+          "memory": "bank 银行：bank 把开头的 b 换成 r 就是 rank，各家银行按实力排个名次 → 排名；位列。",
+          "sourceWord": "Rank"
+        },
+        {
+          "id": "b11-w4",
+          "start": 54,
+          "end": 62,
+          "surface": "followed",
+          "lemma": "follow",
+          "context": "紧随其后、位居其后",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-5",
+          "ipa": "/ˈfɑːloʊ/",
+          "pos": "v.",
+          "meaning": "跟随；位居其后",
+          "memory": "fo 佛 + low 低的：佛走在前面，你低着头跟在后面 → 跟随；位居其后。",
+          "sourceWord": "Follow"
+        },
+        {
+          "id": "b11-w5",
+          "start": 66,
+          "end": 73,
+          "surface": "partial",
+          "lemma": "partial",
+          "context": "部分的",
+          "detail": {
+            "ipa": "/ˈpɑːrʃəl/",
+            "pos": "adj.",
+            "common": "部分的；不完全的；偏袒的",
+            "context": "部分的；partial acceptance 指部分接受。这里的 partial acceptance 表示“部分接受”。"
+          }
+        },
+        {
+          "id": "b11-w6",
+          "start": 74,
+          "end": 84,
+          "surface": "acceptance",
+          "lemma": "acceptance",
+          "context": "接受程度",
+          "detail": {
+            "ipa": "/əkˈseptəns/",
+            "pos": "n.",
+            "common": "接受；认可；接受程度",
+            "context": "接受程度。这里的 partial acceptance 表示“部分接受”。"
+          }
+        },
+        {
+          "id": "b11-w7",
+          "start": 98,
+          "end": 112,
+          "surface": "non-acceptance",
+          "lemma": "non-acceptance",
+          "context": "不接受",
+          "detail": {
+            "ipa": "/ˌnɑːnəkˈseptəns/",
+            "pos": "n.",
+            "common": "不接受；不认可",
+            "context": "不接受，属于调查中的一种态度类别。在“32.8% and non-acceptance at 27.9%”中使用这个意思。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "Meanwhile, the figure for safety is the highest at 46.3%, with price and convenience following at 24.9% and 10.7% respectively.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "",
+      "section": "范文与翻译",
+      "items": [
+        {
+          "id": "b12-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "Meanwhile",
+          "lemma": "meanwhile",
+          "context": "与此同时",
+          "detail": {
+            "ipa": "/ˈmiːnwaɪl/",
+            "pos": "adv.",
+            "common": "与此同时；在此期间；另一方面",
+            "context": "与此同时。在“Meanwhile, the figure for”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b12-w1",
+          "start": 15,
+          "end": 21,
+          "surface": "figure",
+          "lemma": "figure",
+          "context": "图表中的数值、数据",
+          "detail": {
+            "ipa": "/ˈfɪɡjər/",
+            "pos": "n.",
+            "common": "数字；数值；人物；体形",
+            "context": "图表中某一项目对应的数据或数值，不是人物或体形。在“Meanwhile, the figure for safety is”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b12-w2",
+          "start": 26,
+          "end": 32,
+          "surface": "safety",
+          "lemma": "safety",
+          "context": "安全性",
+          "detail": {
+            "ipa": "/ˈseɪfti/",
+            "pos": "n.",
+            "common": "安全；安全性；平安",
+            "context": "安全性。在“figure for safety is the highest”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b12-w3",
+          "start": 40,
+          "end": 47,
+          "surface": "highest",
+          "lemma": "high",
+          "context": "最高的",
+          "detail": {
+            "ipa": "/ˈhaɪɪst/",
+            "pos": "adj.",
+            "common": "最高的；程度最高的；数值最大的",
+            "form": "high 的最高级，表示“最高的”",
+            "context": "最高的；说明该项数值高于其他项目。在“is the highest at 46.3%, with”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b12-w4",
+          "start": 63,
+          "end": 68,
+          "surface": "price",
+          "lemma": "price",
+          "context": "价格",
+          "detail": {
+            "ipa": "/praɪs/",
+            "pos": "n.",
+            "common": "价格；价钱；代价",
+            "context": "价格；在养老机器人话题中属于消费者关心的费用因素。在“46.3%, with price and convenience following”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b12-w5",
+          "start": 73,
+          "end": 84,
+          "surface": "convenience",
+          "lemma": "convenience",
+          "context": "便利性",
+          "detail": {
+            "ipa": "/kənˈviːniəns/",
+            "pos": "n.",
+            "common": "便利；方便；便利设施",
+            "context": "便利性。在“price and convenience following at 24.9%”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b12-w6",
+          "start": 85,
+          "end": 94,
+          "surface": "following",
+          "lemma": "follow",
+          "context": "紧随其后、位居其后",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-5",
+          "ipa": "/ˈfɑːloʊ/",
+          "pos": "v.",
+          "meaning": "跟随；位居其后",
+          "memory": "fo 佛 + low 低的：佛走在前面，你低着头跟在后面 → 跟随；位居其后。",
+          "sourceWord": "Follow"
+        },
+        {
+          "id": "b12-w7",
+          "start": 114,
+          "end": 126,
+          "surface": "respectively",
+          "lemma": "respectively",
+          "context": "分别地；与前面的项目按顺序对应",
+          "detail": {
+            "ipa": "/rɪˈspektɪvli/",
+            "pos": "adv.",
+            "common": "分别；各自；按所列顺序一一对应",
+            "context": "分别；按前面列出的项目顺序，与后面的数值一一对应。在“and 10.7% respectively”中使用这个意思。"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-0",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+      "cardIndex": 0,
+      "heading": "Chart  n. 图表；图示",
+      "word": "Chart",
+      "lemmas": [
+        "chart"
+      ],
+      "ipa": "/tʃɑːrt/",
+      "pos": "n.",
+      "meaning": "图表；图示",
+      "memory": "char 查 + t 他：想“查他”的数据，先去看图表 → 图表；图示。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-1",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+      "cardIndex": 1,
+      "heading": "Table  n. 表格",
+      "word": "Table",
+      "lemmas": [
+        "table"
+      ],
+      "ipa": "/ˈteɪbəl/",
+      "pos": "n.",
+      "meaning": "表格",
+      "memory": "table 桌子：表格就像一张桌子，被横线竖线分成一个个小格子 → 表格。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-2",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+      "cardIndex": 2,
+      "heading": "Present  v. 展示；呈现",
+      "word": "Present",
+      "lemmas": [
+        "present"
+      ],
+      "ipa": "/prɪˈzent/",
+      "pos": "v.",
+      "meaning": "展示；呈现",
+      "memory": "pre 提前 + sent 送出：提前把数据送到大家眼前，让所有人都能看到 → 展示；呈现。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-3",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+      "cardIndex": 3,
+      "heading": "Data  n. 数据；资料",
+      "word": "Data",
+      "lemmas": [
+        "data"
+      ],
+      "ipa": "/ˈdeɪtə/",
+      "pos": "n.",
+      "meaning": "数据；资料",
+      "memory": "da 打 + ta 他：“打他”之前先把他的各种资料、数据都查清楚 → 数据；资料。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-4",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+      "cardIndex": 4,
+      "heading": "Rank  v. 排名；位列",
+      "word": "Rank",
+      "lemmas": [
+        "rank"
+      ],
+      "ipa": "/ræŋk/",
+      "pos": "v.",
+      "meaning": "排名；位列",
+      "memory": "bank 银行：bank 把开头的 b 换成 r 就是 rank，各家银行按实力排个名次 → 排名；位列。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-5",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+      "cardIndex": 5,
+      "heading": "Follow  v. 跟随；位居其后",
+      "word": "Follow",
+      "lemmas": [
+        "follow"
+      ],
+      "ipa": "/ˈfɑːloʊ/",
+      "pos": "v.",
+      "meaning": "跟随；位居其后",
+      "memory": "fo 佛 + low 低的：佛走在前面，你低着头跟在后面 → 跟随；位居其后。"
+    }
+  ],
+  "detailVersion": "20260911-chart-detail1"
+}

@@ -1,0 +1,19 @@
+<!doctype html><html lang="zh-CN"><head><!--bf-offline--><script>window.__BG="../../../../..";</script><script src="../../../../../_offline-data.js"></script><script src="../../../../../_offline-api.js"></script><!--/bf-offline--><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>大作文真题套用</title><link rel="stylesheet" href="assets/portal.css"><link rel="stylesheet" href="assets/menu.css"></head><body class="writing-page"><main><a class="back" href="../../index.html">返回作文模版</a><section class="hero"><span class="kicker">05 作文模版 · 大作文</span><h1>大作文真题套用</h1><p>英语一、英语二历年真题与参考范文。</p></section><nav class="menu"><a class="menu-card" href="english1/index.html"><span class="number">01</span><div><strong>英语一</strong><small>2024—2026年 · 三套真题</small></div><span class="arrow">›</span></a><a class="menu-card" href="english2/index.html"><span class="number">02</span><div><strong>英语二</strong><small>2020—2026年 · 七套真题</small></div><span class="arrow">›</span></a></nav></main><script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body></html>

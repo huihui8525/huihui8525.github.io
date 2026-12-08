@@ -1,0 +1,1829 @@
+{
+  "runId": "writing-audio-chart-modules-20260909",
+  "module": "writing-templates",
+  "vocabulary": {
+    "coreWords": [
+      {
+        "itemId": "dynamic-chart-template-005-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+        "blockId": "dynamic-chart-template-005",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 0
+        },
+        "elementText": "chart /tʃɑːrt/ n. 图表；图示",
+        "displayText": "chart",
+        "anchorStart": 0,
+        "anchorEnd": 5,
+        "spokenText": "chart",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/dynamic-chart-template-005-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "dynamic-chart-template-006-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+        "blockId": "dynamic-chart-template-006",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 1
+        },
+        "elementText": "table /ˈteɪbəl/ n. 表格",
+        "displayText": "table",
+        "anchorStart": 0,
+        "anchorEnd": 5,
+        "spokenText": "table",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/dynamic-chart-template-006-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "dynamic-chart-template-007-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+        "blockId": "dynamic-chart-template-007",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 2
+        },
+        "elementText": "present /prɪˈzent/ v. 展示；呈现",
+        "displayText": "present",
+        "anchorStart": 0,
+        "anchorEnd": 7,
+        "spokenText": "present",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/dynamic-chart-template-007-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "dynamic-chart-template-008-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+        "blockId": "dynamic-chart-template-008",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 3
+        },
+        "elementText": "data /ˈdeɪtə/ n. 数据；资料",
+        "displayText": "data",
+        "anchorStart": 0,
+        "anchorEnd": 4,
+        "spokenText": "data",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/dynamic-chart-template-008-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "dynamic-chart-template-009-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+        "blockId": "dynamic-chart-template-009",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 4
+        },
+        "elementText": "percentage /pərˈsentɪdʒ/ n. 百分比；比例",
+        "displayText": "percentage",
+        "anchorStart": 0,
+        "anchorEnd": 10,
+        "spokenText": "percentage",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/dynamic-chart-template-009-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "dynamic-chart-template-010-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+        "blockId": "dynamic-chart-template-010",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 5
+        },
+        "elementText": "rose /roʊz/ v. 上升；增加",
+        "displayText": "rose",
+        "anchorStart": 0,
+        "anchorEnd": 4,
+        "spokenText": "rose",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/dynamic-chart-template-010-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "dynamic-chart-template-011-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+        "blockId": "dynamic-chart-template-011",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 6
+        },
+        "elementText": "fell /fel/ v. 下降；减少",
+        "displayText": "fell",
+        "anchorStart": 0,
+        "anchorEnd": 4,
+        "spokenText": "fell",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/dynamic-chart-template-011-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "dynamic-chart-template-012-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+        "blockId": "dynamic-chart-template-012",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 7
+        },
+        "elementText": "figure /ˈfɪɡjər/ n. 数字；数据；体型",
+        "displayText": "figure",
+        "anchorStart": 0,
+        "anchorEnd": 6,
+        "spokenText": "figure",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/dynamic-chart-template-012-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "dynamic-chart-template-013-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+        "blockId": "dynamic-chart-template-013",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 8
+        },
+        "elementText": "period /ˈpɪriəd/ n. 时期；一段时间",
+        "displayText": "period",
+        "anchorStart": 0,
+        "anchorEnd": 6,
+        "spokenText": "period",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/dynamic-chart-template-013-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "dynamic-chart-template-014-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+        "blockId": "dynamic-chart-template-014",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 9
+        },
+        "elementText": "remain /rɪˈmeɪn/ v. 保持；仍然是；剩余",
+        "displayText": "remain",
+        "anchorStart": 0,
+        "anchorEnd": 6,
+        "spokenText": "remain",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/dynamic-chart-template-014-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "dynamic-chart-template-015-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+        "blockId": "dynamic-chart-template-015",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 10
+        },
+        "elementText": "stable /ˈsteɪbəl/ adj. 稳定的；平稳的",
+        "displayText": "stable",
+        "anchorStart": 0,
+        "anchorEnd": 6,
+        "spokenText": "stable",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/dynamic-chart-template-015-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "chart-cartoon-template-005-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/",
+        "blockId": "chart-cartoon-template-005",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 0
+        },
+        "elementText": "percentage /pərˈsentɪdʒ/ n. 百分比；比例",
+        "displayText": "percentage",
+        "anchorStart": 0,
+        "anchorEnd": 10,
+        "spokenText": "percentage",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/chart-cartoon-template-005-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "chart-cartoon-template-006-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/",
+        "blockId": "chart-cartoon-template-006",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 1
+        },
+        "elementText": "rose /roʊz/ v. 上升；增加",
+        "displayText": "rose",
+        "anchorStart": 0,
+        "anchorEnd": 4,
+        "spokenText": "rose",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/chart-cartoon-template-006-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "chart-cartoon-template-007-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/",
+        "blockId": "chart-cartoon-template-007",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 2
+        },
+        "elementText": "fell /fel/ v. 下降；减少",
+        "displayText": "fell",
+        "anchorStart": 0,
+        "anchorEnd": 4,
+        "spokenText": "fell",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/chart-cartoon-template-007-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "chart-cartoon-template-008-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/",
+        "blockId": "chart-cartoon-template-008",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 3
+        },
+        "elementText": "rank /ræŋk/ v. 排名；位列",
+        "displayText": "rank",
+        "anchorStart": 0,
+        "anchorEnd": 4,
+        "spokenText": "rank",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/chart-cartoon-template-008-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "chart-cartoon-template-009-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/",
+        "blockId": "chart-cartoon-template-009",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 4
+        },
+        "elementText": "follow /ˈfɑːloʊ/ v. 跟随；位居其后",
+        "displayText": "follow",
+        "anchorStart": 0,
+        "anchorEnd": 6,
+        "spokenText": "follow",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/chart-cartoon-template-009-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "chart-cartoon-template-010-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/",
+        "blockId": "chart-cartoon-template-010",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 5
+        },
+        "elementText": "visual /ˈvɪʒuəl/ adj. 视觉的；视力的",
+        "displayText": "visual",
+        "anchorStart": 0,
+        "anchorEnd": 6,
+        "spokenText": "visual",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/chart-cartoon-template-010-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "chart-cartoon-template-011-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/",
+        "blockId": "chart-cartoon-template-011",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 6
+        },
+        "elementText": "numerical /nuːˈmerɪkəl/ adj. 数字的；数值的",
+        "displayText": "numerical",
+        "anchorStart": 0,
+        "anchorEnd": 9,
+        "spokenText": "numerical",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/chart-cartoon-template-011-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "chart-cartoon-template-012-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/",
+        "blockId": "chart-cartoon-template-012",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 7
+        },
+        "elementText": "combination /ˌkɑːmbɪˈneɪʃən/ n. 结合；组合",
+        "displayText": "combination",
+        "anchorStart": 0,
+        "anchorEnd": 11,
+        "spokenText": "combination",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/chart-cartoon-template-012-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "chart-cartoon-template-013-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/",
+        "blockId": "chart-cartoon-template-013",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 8
+        },
+        "elementText": "message /ˈmesɪdʒ/ n. 信息；消息",
+        "displayText": "message",
+        "anchorStart": 0,
+        "anchorEnd": 7,
+        "spokenText": "message",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/chart-cartoon-template-013-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "chart-cartoon-template-014-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/",
+        "blockId": "chart-cartoon-template-014",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 9
+        },
+        "elementText": "convincing /kənˈvɪnsɪŋ/ adj. 令人信服的；有说服力的",
+        "displayText": "convincing",
+        "anchorStart": 0,
+        "anchorEnd": 10,
+        "spokenText": "convincing",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/chart-cartoon-template-014-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-vocabulary-001-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/vocabulary/",
+        "blockId": "comment-template-vocabulary-001",
+        "locator": {
+          "selector": "h2",
+          "index": 0
+        },
+        "elementText": "useful",
+        "displayText": "useful",
+        "anchorStart": 0,
+        "anchorEnd": 6,
+        "spokenText": "useful",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-vocabulary-001-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-vocabulary-002-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/vocabulary/",
+        "blockId": "comment-template-vocabulary-002",
+        "locator": {
+          "selector": "h2",
+          "index": 1
+        },
+        "elementText": "insight",
+        "displayText": "insight",
+        "anchorStart": 0,
+        "anchorEnd": 7,
+        "spokenText": "insight",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-vocabulary-002-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-vocabulary-003-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/vocabulary/",
+        "blockId": "comment-template-vocabulary-003",
+        "locator": {
+          "selector": "h2",
+          "index": 2
+        },
+        "elementText": "forward",
+        "displayText": "forward",
+        "anchorStart": 0,
+        "anchorEnd": 7,
+        "spokenText": "forward",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-vocabulary-003-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-vocabulary-004-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/vocabulary/",
+        "blockId": "comment-template-vocabulary-004",
+        "locator": {
+          "selector": "h2",
+          "index": 3
+        },
+        "elementText": "effort",
+        "displayText": "effort",
+        "anchorStart": 0,
+        "anchorEnd": 6,
+        "spokenText": "effort",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-vocabulary-004-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-vocabulary-005-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/vocabulary/",
+        "blockId": "comment-template-vocabulary-005",
+        "locator": {
+          "selector": "h2",
+          "index": 4
+        },
+        "elementText": "trend",
+        "displayText": "trend",
+        "anchorStart": 0,
+        "anchorEnd": 5,
+        "spokenText": "trend",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-vocabulary-005-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-vocabulary-006-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/vocabulary/",
+        "blockId": "comment-template-vocabulary-006",
+        "locator": {
+          "selector": "h2",
+          "index": 5
+        },
+        "elementText": "pattern",
+        "displayText": "pattern",
+        "anchorStart": 0,
+        "anchorEnd": 7,
+        "spokenText": "pattern",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-vocabulary-006-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-vocabulary-007-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/vocabulary/",
+        "blockId": "comment-template-vocabulary-007",
+        "locator": {
+          "selector": "h2",
+          "index": 6
+        },
+        "elementText": "preference",
+        "displayText": "preference",
+        "anchorStart": 0,
+        "anchorEnd": 10,
+        "spokenText": "preference",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-vocabulary-007-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-vocabulary-008-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/vocabulary/",
+        "blockId": "comment-template-vocabulary-008",
+        "locator": {
+          "selector": "h2",
+          "index": 7
+        },
+        "elementText": "priority",
+        "displayText": "priority",
+        "anchorStart": 0,
+        "anchorEnd": 8,
+        "spokenText": "priority",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-vocabulary-008-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-vocabulary-009-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/vocabulary/",
+        "blockId": "comment-template-vocabulary-009",
+        "locator": {
+          "selector": "h2",
+          "index": 8
+        },
+        "elementText": "rapid",
+        "displayText": "rapid",
+        "anchorStart": 0,
+        "anchorEnd": 5,
+        "spokenText": "rapid",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-vocabulary-009-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-vocabulary-010-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/vocabulary/",
+        "blockId": "comment-template-vocabulary-010",
+        "locator": {
+          "selector": "h2",
+          "index": 9
+        },
+        "elementText": "distribution",
+        "displayText": "distribution",
+        "anchorStart": 0,
+        "anchorEnd": 12,
+        "spokenText": "distribution",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-vocabulary-010-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-vocabulary-011-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/vocabulary/",
+        "blockId": "comment-template-vocabulary-011",
+        "locator": {
+          "selector": "h2",
+          "index": 10
+        },
+        "elementText": "relevant",
+        "displayText": "relevant",
+        "anchorStart": 0,
+        "anchorEnd": 8,
+        "spokenText": "relevant",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-vocabulary-011-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-vocabulary-012-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/vocabulary/",
+        "blockId": "comment-template-vocabulary-012",
+        "locator": {
+          "selector": "h2",
+          "index": 11
+        },
+        "elementText": "realize",
+        "displayText": "realize",
+        "anchorStart": 0,
+        "anchorEnd": 7,
+        "spokenText": "realize",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-vocabulary-012-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-vocabulary-013-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/vocabulary/",
+        "blockId": "comment-template-vocabulary-013",
+        "locator": {
+          "selector": "h2",
+          "index": 12
+        },
+        "elementText": "sustain",
+        "displayText": "sustain",
+        "anchorStart": 0,
+        "anchorEnd": 7,
+        "spokenText": "sustain",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-vocabulary-013-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-vocabulary-014-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/vocabulary/",
+        "blockId": "comment-template-vocabulary-014",
+        "locator": {
+          "selector": "h2",
+          "index": 13
+        },
+        "elementText": "preserve",
+        "displayText": "preserve",
+        "anchorStart": 0,
+        "anchorEnd": 8,
+        "spokenText": "preserve",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-vocabulary-014-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-vocabulary-015-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/vocabulary/",
+        "blockId": "comment-template-vocabulary-015",
+        "locator": {
+          "selector": "h2",
+          "index": 14
+        },
+        "elementText": "diverse",
+        "displayText": "diverse",
+        "anchorStart": 0,
+        "anchorEnd": 7,
+        "spokenText": "diverse",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-vocabulary-015-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-vocabulary-016-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/vocabulary/",
+        "blockId": "comment-template-vocabulary-016",
+        "locator": {
+          "selector": "h2",
+          "index": 15
+        },
+        "elementText": "implication",
+        "displayText": "implication",
+        "anchorStart": 0,
+        "anchorEnd": 11,
+        "spokenText": "implication",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-vocabulary-016-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-vocabulary-017-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/vocabulary/",
+        "blockId": "comment-template-vocabulary-017",
+        "locator": {
+          "selector": "h2",
+          "index": 16
+        },
+        "elementText": "phenomenon",
+        "displayText": "phenomenon",
+        "anchorStart": 0,
+        "anchorEnd": 10,
+        "spokenText": "phenomenon",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-vocabulary-017-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-vocabulary-018-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/vocabulary/",
+        "blockId": "comment-template-vocabulary-018",
+        "locator": {
+          "selector": "h2",
+          "index": 17
+        },
+        "elementText": "effective",
+        "displayText": "effective",
+        "anchorStart": 0,
+        "anchorEnd": 9,
+        "spokenText": "effective",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-vocabulary-018-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-018-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-018",
+        "locator": {
+          "selector": ".comment-choice-card strong",
+          "index": 0
+        },
+        "elementText": "trend",
+        "displayText": "trend",
+        "anchorStart": 0,
+        "anchorEnd": 5,
+        "spokenText": "trend",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-018-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-019-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-019",
+        "locator": {
+          "selector": ".comment-choice-card strong",
+          "index": 1
+        },
+        "elementText": "pattern",
+        "displayText": "pattern",
+        "anchorStart": 0,
+        "anchorEnd": 7,
+        "spokenText": "pattern",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-019-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-020-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-020",
+        "locator": {
+          "selector": ".comment-choice-card strong",
+          "index": 2
+        },
+        "elementText": "findings",
+        "displayText": "findings",
+        "anchorStart": 0,
+        "anchorEnd": 8,
+        "spokenText": "findings",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-020-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-003-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-003",
+        "locator": {
+          "selector": ".comment-expression",
+          "index": 0
+        },
+        "elementText": "the value of X for Y",
+        "displayText": "the value of X for Y",
+        "anchorStart": 0,
+        "anchorEnd": 20,
+        "spokenText": "the value of X for Y",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-003-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-007-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-007",
+        "locator": {
+          "selector": ".comment-expression",
+          "index": 1
+        },
+        "elementText": "sb's attitudes and priorities regarding X",
+        "displayText": "sb's attitudes and priorities regarding X",
+        "anchorStart": 0,
+        "anchorEnd": 41,
+        "spokenText": "somebody's attitudes and priorities regarding X",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-007-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-008-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-008",
+        "locator": {
+          "selector": ".comment-expression",
+          "index": 2
+        },
+        "elementText": "the rapid / steady growth in X",
+        "displayText": "rapid",
+        "anchorStart": 4,
+        "anchorEnd": 9,
+        "spokenText": "the rapid growth in X",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-008-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-008-02",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-008",
+        "locator": {
+          "selector": ".comment-expression",
+          "index": 2
+        },
+        "elementText": "the rapid / steady growth in X",
+        "displayText": "steady",
+        "anchorStart": 12,
+        "anchorEnd": 18,
+        "spokenText": "the steady growth in X",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-008-02-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-011-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-011",
+        "locator": {
+          "selector": ".comment-expression",
+          "index": 3
+        },
+        "elementText": "provide more opportunities for sb to V",
+        "displayText": "provide",
+        "anchorStart": 0,
+        "anchorEnd": 7,
+        "spokenText": "provide more opportunities for somebody to V",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-011-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-021-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-021",
+        "locator": {
+          "selector": ".comment-inline-note",
+          "index": 0
+        },
+        "elementText": "V 可替换：engage in X（参与）／gain or acquire X（获得）／experience X（体验）／use or access X（使用／获得）",
+        "displayText": "engage in X",
+        "anchorStart": 6,
+        "anchorEnd": 17,
+        "spokenText": "engage in X",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-021-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-021-02",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-021",
+        "locator": {
+          "selector": ".comment-inline-note",
+          "index": 0
+        },
+        "elementText": "V 可替换：engage in X（参与）／gain or acquire X（获得）／experience X（体验）／use or access X（使用／获得）",
+        "displayText": "gain",
+        "anchorStart": 22,
+        "anchorEnd": 26,
+        "spokenText": "gain X",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-021-02-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-021-03",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-021",
+        "locator": {
+          "selector": ".comment-inline-note",
+          "index": 0
+        },
+        "elementText": "V 可替换：engage in X（参与）／gain or acquire X（获得）／experience X（体验）／use or access X（使用／获得）",
+        "displayText": "acquire X",
+        "anchorStart": 30,
+        "anchorEnd": 39,
+        "spokenText": "acquire X",
+        "variantId": "3",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-021-03-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-021-04",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-021",
+        "locator": {
+          "selector": ".comment-inline-note",
+          "index": 0
+        },
+        "elementText": "V 可替换：engage in X（参与）／gain or acquire X（获得）／experience X（体验）／use or access X（使用／获得）",
+        "displayText": "experience X",
+        "anchorStart": 44,
+        "anchorEnd": 56,
+        "spokenText": "experience X",
+        "variantId": "4",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-021-04-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-021-05",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-021",
+        "locator": {
+          "selector": ".comment-inline-note",
+          "index": 0
+        },
+        "elementText": "V 可替换：engage in X（参与）／gain or acquire X（获得）／experience X（体验）／use or access X（使用／获得）",
+        "displayText": "use",
+        "anchorStart": 61,
+        "anchorEnd": 64,
+        "spokenText": "use X",
+        "variantId": "5",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-021-05-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-021-06",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-021",
+        "locator": {
+          "selector": ".comment-inline-note",
+          "index": 0
+        },
+        "elementText": "V 可替换：engage in X（参与）／gain or acquire X（获得）／experience X（体验）／use or access X（使用／获得）",
+        "displayText": "access X",
+        "anchorStart": 68,
+        "anchorEnd": 76,
+        "spokenText": "access X",
+        "variantId": "6",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-021-06-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-012-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-012",
+        "locator": {
+          "selector": ".comment-expression",
+          "index": 4
+        },
+        "elementText": "improve X",
+        "displayText": "improve",
+        "anchorStart": 0,
+        "anchorEnd": 7,
+        "spokenText": "improve X",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-012-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-022-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-022",
+        "locator": {
+          "selector": ".comment-inline-note",
+          "index": 1
+        },
+        "elementText": "improve：quality（质量）／efficiency（效率）／accessibility（可获得性）／reliability（可靠性）／affordability（可负担性）／safety（安全性）／user-friendliness（使用友好性）／education（教育）／guidance（指导）／infrastructure（基础设施）／support（支持）／regulation（监管）",
+        "displayText": "quality",
+        "anchorStart": 8,
+        "anchorEnd": 15,
+        "spokenText": "quality",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-022-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-022-02",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-022",
+        "locator": {
+          "selector": ".comment-inline-note",
+          "index": 1
+        },
+        "elementText": "improve：quality（质量）／efficiency（效率）／accessibility（可获得性）／reliability（可靠性）／affordability（可负担性）／safety（安全性）／user-friendliness（使用友好性）／education（教育）／guidance（指导）／infrastructure（基础设施）／support（支持）／regulation（监管）",
+        "displayText": "efficiency",
+        "anchorStart": 20,
+        "anchorEnd": 30,
+        "spokenText": "efficiency",
+        "variantId": "2",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-022-02-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-022-03",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-022",
+        "locator": {
+          "selector": ".comment-inline-note",
+          "index": 1
+        },
+        "elementText": "improve：quality（质量）／efficiency（效率）／accessibility（可获得性）／reliability（可靠性）／affordability（可负担性）／safety（安全性）／user-friendliness（使用友好性）／education（教育）／guidance（指导）／infrastructure（基础设施）／support（支持）／regulation（监管）",
+        "displayText": "accessibility",
+        "anchorStart": 35,
+        "anchorEnd": 48,
+        "spokenText": "accessibility",
+        "variantId": "3",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-022-03-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-022-04",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-022",
+        "locator": {
+          "selector": ".comment-inline-note",
+          "index": 1
+        },
+        "elementText": "improve：quality（质量）／efficiency（效率）／accessibility（可获得性）／reliability（可靠性）／affordability（可负担性）／safety（安全性）／user-friendliness（使用友好性）／education（教育）／guidance（指导）／infrastructure（基础设施）／support（支持）／regulation（监管）",
+        "displayText": "reliability",
+        "anchorStart": 55,
+        "anchorEnd": 66,
+        "spokenText": "reliability",
+        "variantId": "4",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-022-04-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-022-05",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-022",
+        "locator": {
+          "selector": ".comment-inline-note",
+          "index": 1
+        },
+        "elementText": "improve：quality（质量）／efficiency（效率）／accessibility（可获得性）／reliability（可靠性）／affordability（可负担性）／safety（安全性）／user-friendliness（使用友好性）／education（教育）／guidance（指导）／infrastructure（基础设施）／support（支持）／regulation（监管）",
+        "displayText": "affordability",
+        "anchorStart": 72,
+        "anchorEnd": 85,
+        "spokenText": "affordability",
+        "variantId": "5",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-022-05-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-022-06",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-022",
+        "locator": {
+          "selector": ".comment-inline-note",
+          "index": 1
+        },
+        "elementText": "improve：quality（质量）／efficiency（效率）／accessibility（可获得性）／reliability（可靠性）／affordability（可负担性）／safety（安全性）／user-friendliness（使用友好性）／education（教育）／guidance（指导）／infrastructure（基础设施）／support（支持）／regulation（监管）",
+        "displayText": "safety",
+        "anchorStart": 92,
+        "anchorEnd": 98,
+        "spokenText": "safety",
+        "variantId": "6",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-022-06-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-022-07",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-022",
+        "locator": {
+          "selector": ".comment-inline-note",
+          "index": 1
+        },
+        "elementText": "improve：quality（质量）／efficiency（效率）／accessibility（可获得性）／reliability（可靠性）／affordability（可负担性）／safety（安全性）／user-friendliness（使用友好性）／education（教育）／guidance（指导）／infrastructure（基础设施）／support（支持）／regulation（监管）",
+        "displayText": "user-friendliness",
+        "anchorStart": 104,
+        "anchorEnd": 121,
+        "spokenText": "user-friendliness",
+        "variantId": "7",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-022-07-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-023-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-023",
+        "locator": {
+          "selector": ".comment-inline-note",
+          "index": 1
+        },
+        "elementText": "improve：quality（质量）／efficiency（效率）／accessibility（可获得性）／reliability（可靠性）／affordability（可负担性）／safety（安全性）／user-friendliness（使用友好性）／education（教育）／guidance（指导）／infrastructure（基础设施）／support（支持）／regulation（监管）",
+        "displayText": "education",
+        "anchorStart": 129,
+        "anchorEnd": 138,
+        "spokenText": "education",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-023-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-023-02",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-023",
+        "locator": {
+          "selector": ".comment-inline-note",
+          "index": 1
+        },
+        "elementText": "improve：quality（质量）／efficiency（效率）／accessibility（可获得性）／reliability（可靠性）／affordability（可负担性）／safety（安全性）／user-friendliness（使用友好性）／education（教育）／guidance（指导）／infrastructure（基础设施）／support（支持）／regulation（监管）",
+        "displayText": "guidance",
+        "anchorStart": 143,
+        "anchorEnd": 151,
+        "spokenText": "guidance",
+        "variantId": "2",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-023-02-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-023-03",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-023",
+        "locator": {
+          "selector": ".comment-inline-note",
+          "index": 1
+        },
+        "elementText": "improve：quality（质量）／efficiency（效率）／accessibility（可获得性）／reliability（可靠性）／affordability（可负担性）／safety（安全性）／user-friendliness（使用友好性）／education（教育）／guidance（指导）／infrastructure（基础设施）／support（支持）／regulation（监管）",
+        "displayText": "infrastructure",
+        "anchorStart": 156,
+        "anchorEnd": 170,
+        "spokenText": "infrastructure",
+        "variantId": "3",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-023-03-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-023-04",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-023",
+        "locator": {
+          "selector": ".comment-inline-note",
+          "index": 1
+        },
+        "elementText": "improve：quality（质量）／efficiency（效率）／accessibility（可获得性）／reliability（可靠性）／affordability（可负担性）／safety（安全性）／user-friendliness（使用友好性）／education（教育）／guidance（指导）／infrastructure（基础设施）／support（支持）／regulation（监管）",
+        "displayText": "support",
+        "anchorStart": 177,
+        "anchorEnd": 184,
+        "spokenText": "support",
+        "variantId": "4",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-023-04-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-023-05",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-023",
+        "locator": {
+          "selector": ".comment-inline-note",
+          "index": 1
+        },
+        "elementText": "improve：quality（质量）／efficiency（效率）／accessibility（可获得性）／reliability（可靠性）／affordability（可负担性）／safety（安全性）／user-friendliness（使用友好性）／education（教育）／guidance（指导）／infrastructure（基础设施）／support（支持）／regulation（监管）",
+        "displayText": "regulation",
+        "anchorStart": 189,
+        "anchorEnd": 199,
+        "spokenText": "regulation",
+        "variantId": "5",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-023-05-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-013-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-013",
+        "locator": {
+          "selector": ".comment-expression",
+          "index": 5
+        },
+        "elementText": "the relevant benefits can be more fully realized, sustained and widely shared.",
+        "displayText": "the relevant benefits can be more fully realized, sustained and widely shared.",
+        "anchorStart": 0,
+        "anchorEnd": 78,
+        "spokenText": "the relevant benefits can be more fully realized, sustained and widely shared.",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-013-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-014-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-014",
+        "locator": {
+          "selector": ".comment-expression",
+          "index": 6
+        },
+        "elementText": "the relevant benefits can be more fully realized while possible risks are better addressed.",
+        "displayText": "the relevant benefits can be more fully realized while possible risks are better addressed.",
+        "anchorStart": 0,
+        "anchorEnd": 91,
+        "spokenText": "the relevant benefits can be more fully realized while possible risks are better addressed.",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-014-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-016-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-016",
+        "locator": {
+          "selector": ".comment-expression",
+          "index": 7
+        },
+        "elementText": "their all-round / long-term development can be better supported.",
+        "displayText": "all-round",
+        "anchorStart": 6,
+        "anchorEnd": 15,
+        "spokenText": "their all-round development can be better supported.",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-016-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-016-02",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-016",
+        "locator": {
+          "selector": ".comment-expression",
+          "index": 7
+        },
+        "elementText": "their all-round / long-term development can be better supported.",
+        "displayText": "long-term",
+        "anchorStart": 18,
+        "anchorEnd": 27,
+        "spokenText": "their long-term development can be better supported.",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-016-02-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-024-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-024",
+        "locator": {
+          "selector": ".comment-inline-note",
+          "index": 2
+        },
+        "elementText": "学生／儿童 → all-round development；毕业／就业／职业 → long-term development。",
+        "displayText": "all-round development",
+        "anchorStart": 8,
+        "anchorEnd": 29,
+        "spokenText": "all-round development",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-024-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-024-02",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-024",
+        "locator": {
+          "selector": ".comment-inline-note",
+          "index": 2
+        },
+        "elementText": "学生／儿童 → all-round development；毕业／就业／职业 → long-term development。",
+        "displayText": "long-term development",
+        "anchorStart": 41,
+        "anchorEnd": 62,
+        "spokenText": "long-term development",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-024-02-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-017-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-017",
+        "locator": {
+          "selector": ".comment-expression",
+          "index": 8
+        },
+        "elementText": "their diverse needs can be better met.",
+        "displayText": "their diverse needs can be better met.",
+        "anchorStart": 0,
+        "anchorEnd": 38,
+        "spokenText": "their diverse needs can be better met.",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-017-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-025-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-025",
+        "locator": {
+          "selector": ".comment-inline-note",
+          "index": 3
+        },
+        "elementText": "主体可替换：people／students／older people／children／consumers／employees 等。",
+        "displayText": "people",
+        "anchorStart": 6,
+        "anchorEnd": 12,
+        "spokenText": "people",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-025-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-025-02",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-025",
+        "locator": {
+          "selector": ".comment-inline-note",
+          "index": 3
+        },
+        "elementText": "主体可替换：people／students／older people／children／consumers／employees 等。",
+        "displayText": "students",
+        "anchorStart": 13,
+        "anchorEnd": 21,
+        "spokenText": "students",
+        "variantId": "2",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-025-02-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-025-03",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-025",
+        "locator": {
+          "selector": ".comment-inline-note",
+          "index": 3
+        },
+        "elementText": "主体可替换：people／students／older people／children／consumers／employees 等。",
+        "displayText": "older people",
+        "anchorStart": 22,
+        "anchorEnd": 34,
+        "spokenText": "older people",
+        "variantId": "3",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-025-03-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-025-04",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-025",
+        "locator": {
+          "selector": ".comment-inline-note",
+          "index": 3
+        },
+        "elementText": "主体可替换：people／students／older people／children／consumers／employees 等。",
+        "displayText": "children",
+        "anchorStart": 35,
+        "anchorEnd": 43,
+        "spokenText": "children",
+        "variantId": "4",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-025-04-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-025-05",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-025",
+        "locator": {
+          "selector": ".comment-inline-note",
+          "index": 3
+        },
+        "elementText": "主体可替换：people／students／older people／children／consumers／employees 等。",
+        "displayText": "consumers",
+        "anchorStart": 44,
+        "anchorEnd": 53,
+        "spokenText": "consumers",
+        "variantId": "5",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-025-05-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-025-06",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+        "blockId": "comment-template-025",
+        "locator": {
+          "selector": ".comment-inline-note",
+          "index": 3
+        },
+        "elementText": "主体可替换：people／students／older people／children／consumers／employees 等。",
+        "displayText": "employees",
+        "anchorStart": 54,
+        "anchorEnd": 63,
+        "spokenText": "employees",
+        "variantId": "6",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-025-06-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-universal-002-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/universal/",
+        "blockId": "comment-template-universal-002",
+        "locator": {
+          "selector": ".comment-expression",
+          "index": 0
+        },
+        "elementText": "the broader implications of this phenomenon for individuals and society",
+        "displayText": "phenomenon",
+        "anchorStart": 33,
+        "anchorEnd": 43,
+        "spokenText": "the broader implications of this phenomenon for individuals and society",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-universal-002-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-universal-003-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/universal/",
+        "blockId": "comment-template-universal-003",
+        "locator": {
+          "selector": ".comment-expression",
+          "index": 1
+        },
+        "elementText": "improve relevant conditions and provide more effective support in this area",
+        "displayText": "improve relevant conditions and provide more effective support in this area",
+        "anchorStart": 0,
+        "anchorEnd": 75,
+        "spokenText": "improve relevant conditions and provide more effective support in this area",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-universal-003-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-universal-004-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/universal/",
+        "blockId": "comment-template-universal-004",
+        "locator": {
+          "selector": ".comment-expression",
+          "index": 2
+        },
+        "elementText": "people's / students' / older people's / children's diverse needs can be better met",
+        "displayText": "people's",
+        "anchorStart": 0,
+        "anchorEnd": 8,
+        "spokenText": "people's diverse needs can be better met",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-universal-004-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-universal-004-02",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/universal/",
+        "blockId": "comment-template-universal-004",
+        "locator": {
+          "selector": ".comment-expression",
+          "index": 2
+        },
+        "elementText": "people's / students' / older people's / children's diverse needs can be better met",
+        "displayText": "students'",
+        "anchorStart": 11,
+        "anchorEnd": 20,
+        "spokenText": "students' diverse needs can be better met",
+        "variantId": "2",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-universal-004-02-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-universal-004-03",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/universal/",
+        "blockId": "comment-template-universal-004",
+        "locator": {
+          "selector": ".comment-expression",
+          "index": 2
+        },
+        "elementText": "people's / students' / older people's / children's diverse needs can be better met",
+        "displayText": "older people's",
+        "anchorStart": 23,
+        "anchorEnd": 37,
+        "spokenText": "older people's diverse needs can be better met",
+        "variantId": "3",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-universal-004-03-instant.m4a"
+        }
+      },
+      {
+        "itemId": "comment-template-universal-004-04",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/universal/",
+        "blockId": "comment-template-universal-004",
+        "locator": {
+          "selector": ".comment-expression",
+          "index": 2
+        },
+        "elementText": "people's / students' / older people's / children's diverse needs can be better met",
+        "displayText": "children's",
+        "anchorStart": 40,
+        "anchorEnd": 50,
+        "spokenText": "children's diverse needs can be better met",
+        "variantId": "4",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/comment-template-universal-004-04-instant.m4a"
+        }
+      }
+    ]
+  },
+  "sentenceAnalysis": [
+    {
+      "itemId": "dynamic-chart-template-001-01",
+      "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+      "blockId": "dynamic-chart-template-001",
+      "locator": {
+        "selector": ".template-en",
+        "index": 0
+      },
+      "elementText": "The chart(s)/table present(s) data concerning 【主题T＝中心词＋修饰词】.",
+      "displayText": "The chart(s)/table present(s) data concerning 【主题T＝中心词＋修饰词】.",
+      "anchorStart": 0,
+      "anchorEnd": 60,
+      "spokenText": "The chart presents data concerning topic T.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/sentence/dynamic-chart-template-001-01-instant.m4a"
+    },
+    {
+      "itemId": "dynamic-chart-template-002-01",
+      "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+      "blockId": "dynamic-chart-template-002",
+      "locator": {
+        "selector": ".template-en",
+        "index": 1
+      },
+      "elementText": "As can be seen, the number/percentage of A1 rose/fell from X in 【年份】 to Y in 【年份】.",
+      "displayText": "As can be seen, the number/percentage of A1 rose/fell from X in 【年份】 to Y in 【年份】.",
+      "anchorStart": 0,
+      "anchorEnd": 82,
+      "spokenText": "As can be seen, the number of A one rose from X in year one to Y in year two.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/sentence/dynamic-chart-template-002-01-instant.m4a"
+    },
+    {
+      "itemId": "dynamic-chart-template-003-01",
+      "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+      "blockId": "dynamic-chart-template-003",
+      "locator": {
+        "selector": ".template-en",
+        "index": 2
+      },
+      "elementText": "Meanwhile, the figure(s) for A2 and A3 increased/decreased from X1 and X2 to Y1 and Y2 respectively during the same period.",
+      "displayText": "Meanwhile, the figure(s) for A2 and A3 increased/decreased from X1 and X2 to Y1 and Y2 respectively during the same period.",
+      "anchorStart": 0,
+      "anchorEnd": 123,
+      "spokenText": "Meanwhile, the figures for A two and A three increased from X one and X two to Y one and Y two respectively during the same period.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/sentence/dynamic-chart-template-003-01-instant.m4a"
+    },
+    {
+      "itemId": "dynamic-chart-template-004-01",
+      "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+      "blockId": "dynamic-chart-template-004",
+      "locator": {
+        "selector": ".template-en",
+        "index": 3
+      },
+      "elementText": "And the number/percentage of A3 remained stable at 数字/比例 during the same period.",
+      "displayText": "And the number/percentage of A3 remained stable at 数字/比例 during the same period.",
+      "anchorStart": 0,
+      "anchorEnd": 80,
+      "spokenText": "And the number of A three remained stable at X during the same period.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/sentence/dynamic-chart-template-004-01-instant.m4a"
+    },
+    {
+      "itemId": "chart-cartoon-template-001-01",
+      "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/",
+      "blockId": "chart-cartoon-template-001",
+      "locator": {
+        "selector": ".template-en",
+        "index": 0
+      },
+      "elementText": "The picture shows that 【对象】 is doing 【动作】 and saying/thinking “【文字】”.",
+      "displayText": "The picture shows that 【对象】 is doing 【动作】 and saying/thinking “【文字】”.",
+      "anchorStart": 0,
+      "anchorEnd": 69,
+      "spokenText": "The picture shows that the subject is doing an action and saying the words.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/sentence/chart-cartoon-template-001-01-instant.m4a"
+    },
+    {
+      "itemId": "chart-cartoon-template-002-01",
+      "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/",
+      "blockId": "chart-cartoon-template-002",
+      "locator": {
+        "selector": ".template-en",
+        "index": 1
+      },
+      "elementText": "The chart shows that the number/percentage of A rose/fell from X in 【年份1】 to Y in 【年份2】.",
+      "displayText": "The chart shows that the number/percentage of A rose/fell from X in 【年份1】 to Y in 【年份2】.",
+      "anchorStart": 0,
+      "anchorEnd": 88,
+      "spokenText": "The chart shows that the number of A rose from X in year one to Y in year two.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/sentence/chart-cartoon-template-002-01-instant.m4a"
+    },
+    {
+      "itemId": "chart-cartoon-template-003-01",
+      "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/",
+      "blockId": "chart-cartoon-template-003",
+      "locator": {
+        "selector": ".template-en",
+        "index": 2
+      },
+      "elementText": "The chart shows that A1 ranks first at 比例%, followed by A2 at 比例%, A3 at 比例% and A4 at 比例%.",
+      "displayText": "The chart shows that A1 ranks first at 比例%, followed by A2 at 比例%, A3 at 比例% and A4 at 比例%.",
+      "anchorStart": 0,
+      "anchorEnd": 91,
+      "spokenText": "The chart shows that A one ranks first at X percent, followed by A two at X percent, A three at X percent and A four at X percent.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/sentence/chart-cartoon-template-003-01-instant.m4a"
+    },
+    {
+      "itemId": "chart-cartoon-template-004-01",
+      "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/",
+      "blockId": "chart-cartoon-template-004",
+      "locator": {
+        "selector": ".template-en",
+        "index": 3
+      },
+      "elementText": "This visual-numerical combination makes the message about 【主题】 more convincing.",
+      "displayText": "This visual-numerical combination makes the message about 【主题】 more convincing.",
+      "anchorStart": 0,
+      "anchorEnd": 79,
+      "spokenText": "This visual-numerical combination makes the message about the topic more convincing.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/sentence/chart-cartoon-template-004-01-instant.m4a"
+    },
+    {
+      "itemId": "comment-template-001-01",
+      "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+      "blockId": "comment-template-001",
+      "locator": {
+        "selector": ".template-en",
+        "index": 0
+      },
+      "elementText": "Overall, the pattern shown in the chart offers useful insight into 【T】.",
+      "displayText": "Overall, the pattern shown in the chart offers useful insight into 【T】.",
+      "anchorStart": 0,
+      "anchorEnd": 71,
+      "spokenText": "Overall, the pattern shown in the chart offers useful insight into T.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/sentence/comment-template-001-01-instant.m4a"
+    },
+    {
+      "itemId": "comment-template-002-01",
+      "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/",
+      "blockId": "comment-template-002",
+      "locator": {
+        "selector": ".template-en",
+        "index": 1
+      },
+      "elementText": "Going forward, greater efforts should be made to 【do A】, so that 【G】.",
+      "displayText": "Going forward, greater efforts should be made to 【do A】, so that 【G】.",
+      "anchorStart": 0,
+      "anchorEnd": 69,
+      "spokenText": "Going forward, greater efforts should be made to do A, so that G.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/sentence/comment-template-002-01-instant.m4a"
+    },
+    {
+      "itemId": "comment-template-universal-001-01",
+      "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/universal/",
+      "blockId": "comment-template-universal-001",
+      "locator": {
+        "selector": ".reason-english-block",
+        "index": 0
+      },
+      "elementText": "Overall, the pattern shown in the chart offers useful insight into the broader implications of this phenomenon for individuals and society. Going forward, greater efforts should be made to improve relevant conditions and provide more effective support in this area, so that people's diverse needs can be better met.",
+      "displayText": "Overall, the pattern shown in the chart offers useful insight into the broader implications of this phenomenon for individuals and society.",
+      "anchorStart": 0,
+      "anchorEnd": 139,
+      "spokenText": "Overall, the pattern shown in the chart offers useful insight into the broader implications of this phenomenon for individuals and society.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/sentence/comment-template-universal-001-01-instant.m4a"
+    },
+    {
+      "itemId": "comment-template-universal-001-02",
+      "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/universal/",
+      "blockId": "comment-template-universal-001",
+      "locator": {
+        "selector": ".reason-english-block",
+        "index": 0
+      },
+      "elementText": "Overall, the pattern shown in the chart offers useful insight into the broader implications of this phenomenon for individuals and society. Going forward, greater efforts should be made to improve relevant conditions and provide more effective support in this area, so that people's diverse needs can be better met.",
+      "displayText": "Going forward, greater efforts should be made to improve relevant conditions and provide more effective support in this area, so that people's diverse needs can be better met.",
+      "anchorStart": 140,
+      "anchorEnd": 315,
+      "spokenText": "Going forward, greater efforts should be made to improve relevant conditions and provide more effective support in this area, so that people's diverse needs can be better met.",
+      "variantId": "2",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/sentence/comment-template-universal-001-02-instant.m4a"
+    }
+  ]
+}

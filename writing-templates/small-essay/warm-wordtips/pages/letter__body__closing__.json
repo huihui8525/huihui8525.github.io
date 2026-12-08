@@ -1,0 +1,413 @@
+{
+  "version": "20260911-small-warm1",
+  "route": "/baoge/reading-review/writing-templates/small-essay/letter/body/closing/",
+  "sources": [],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "I sincerely hope that you can accept my X.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 11,
+          "surface": "sincerely",
+          "lemma": "sincerely",
+          "id": "w0-2",
+          "detail": {
+            "ipa": "/sɪnˈsɪrli/",
+            "pos": "adv.",
+            "common": "真诚地；诚挚地",
+            "context": "真诚地；正文中表示诚恳态度，落款 Yours sincerely 则是礼貌结尾。本处 sincerely hope 表示“真诚地希望”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 12,
+          "end": 16,
+          "surface": "hope",
+          "lemma": "hope",
+          "id": "w0-12",
+          "detail": {
+            "ipa": "/hoʊp/",
+            "pos": "v.",
+            "common": "希望；期望",
+            "context": "希望。本处 sincerely hope 表示“真诚地希望”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 30,
+          "end": 36,
+          "surface": "accept",
+          "lemma": "accept",
+          "id": "w0-30",
+          "detail": {
+            "ipa": "/əkˈsept/",
+            "pos": "v.",
+            "common": "接受；同意",
+            "context": "接受。本处 accept my X 表示“接受我提出的具体邀请、建议或请求等”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "X = invitation 邀请 / suggestions 建议 / recommendation 推荐 / request 请求 / apology 道歉",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 4,
+          "end": 14,
+          "surface": "invitation",
+          "lemma": "invitation",
+          "id": "w1-4",
+          "detail": {
+            "ipa": "/ˌɪnvɪˈteɪʃən/",
+            "pos": "n.",
+            "common": "邀请；请柬",
+            "context": "邀请。此处用于“X = invitation 邀请 / suggestions 建议 / recommendation”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 20,
+          "end": 31,
+          "surface": "suggestions",
+          "lemma": "suggestion",
+          "id": "w1-20",
+          "detail": {
+            "ipa": "/səˈdʒestʃənz/",
+            "pos": "n.",
+            "common": "建议；提议",
+            "context": "建议。此处用于“invitation 邀请 / suggestions 建议 / recommendation 推荐 / request”这一表达。",
+            "form": "suggestion 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 37,
+          "end": 51,
+          "surface": "recommendation",
+          "lemma": "recommendation",
+          "id": "w1-37",
+          "detail": {
+            "ipa": "/ˌrekəmenˈdeɪʃən/",
+            "pos": "n.",
+            "common": "推荐；建议",
+            "context": "推荐。此处用于“suggestions 建议 / recommendation 推荐 / request 请求 / apology”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 57,
+          "end": 64,
+          "surface": "request",
+          "lemma": "request",
+          "id": "w1-57",
+          "detail": {
+            "ipa": "/rɪˈkwest/",
+            "pos": "n.",
+            "common": "请求；要求",
+            "context": "请求。此处用于“recommendation 推荐 / request 请求 / apology”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 70,
+          "end": 77,
+          "surface": "apology",
+          "lemma": "apology",
+          "id": "w1-70",
+          "detail": {
+            "ipa": "/əˈpɑːlədʒi/",
+            "pos": "n.",
+            "common": "道歉；歉意",
+            "context": "道歉、歉意；对自己的过错表示抱歉。此处用于“request 请求 / apology”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "I hope the information above will be helpful to you.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 6,
+          "surface": "hope",
+          "lemma": "hope",
+          "id": "w2-2",
+          "detail": {
+            "ipa": "/hoʊp/",
+            "pos": "v.",
+            "common": "希望；期望",
+            "context": "希望。此处用于“I hope the information”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 11,
+          "end": 22,
+          "surface": "information",
+          "lemma": "information",
+          "id": "w2-11",
+          "detail": {
+            "ipa": "/ˌɪnfərˈmeɪʃən/",
+            "pos": "n.",
+            "common": "信息；资料",
+            "context": "信息。本处 the information above 表示“以上信息”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 23,
+          "end": 28,
+          "surface": "above",
+          "lemma": "above",
+          "id": "w2-23",
+          "detail": {
+            "ipa": "/əˈbʌv/",
+            "pos": "adv.",
+            "common": "在上面；前文提到的",
+            "context": "在上面。本处 the information above 表示“以上信息”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 37,
+          "end": 44,
+          "surface": "helpful",
+          "lemma": "helpful",
+          "id": "w2-37",
+          "detail": {
+            "ipa": "/ˈhelpfəl/",
+            "pos": "adj.",
+            "common": "有帮助的；有用的",
+            "context": "有帮助的。本处 helpful to you 表示“对你有帮助”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "I would appreciate any comments or further information you could provide.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 8,
+          "end": 18,
+          "surface": "appreciate",
+          "lemma": "appreciate",
+          "id": "w3-8",
+          "detail": {
+            "ipa": "/əˈpriːʃieɪt/",
+            "pos": "v.",
+            "common": "感激；欣赏；理解",
+            "context": "感激。本处 appreciate any comments 表示“欢迎并感谢对方提供意见”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 23,
+          "end": 31,
+          "surface": "comments",
+          "lemma": "comment",
+          "id": "w3-23",
+          "detail": {
+            "ipa": "/ˈkɑːments/",
+            "pos": "n.",
+            "common": "意见；评论；建议",
+            "context": "意见。本处 appreciate any comments 表示“欢迎并感谢对方提供意见”。",
+            "form": "comment 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 35,
+          "end": 42,
+          "surface": "further",
+          "lemma": "further",
+          "id": "w3-35",
+          "detail": {
+            "ipa": "/ˈfɜːrðər/",
+            "pos": "adj.",
+            "common": "进一步的；更多的",
+            "context": "进一步的。本处 further information 表示“进一步的信息”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 43,
+          "end": 54,
+          "surface": "information",
+          "lemma": "information",
+          "id": "w3-43",
+          "detail": {
+            "ipa": "/ˌɪnfərˈmeɪʃən/",
+            "pos": "n.",
+            "common": "信息；资料",
+            "context": "信息。本处 further information 表示“进一步的信息”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 65,
+          "end": 72,
+          "surface": "provide",
+          "lemma": "provide",
+          "id": "w3-65",
+          "detail": {
+            "ipa": "/prəˈvaɪd/",
+            "pos": "v.",
+            "common": "提供；供应",
+            "context": "提供。此处用于“could provide”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "I would appreciate your prompt attention to this matter.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 8,
+          "end": 18,
+          "surface": "appreciate",
+          "lemma": "appreciate",
+          "id": "w4-8",
+          "detail": {
+            "ipa": "/əˈpriːʃieɪt/",
+            "pos": "v.",
+            "common": "感激；欣赏；理解",
+            "context": "感激。本处 appreciate your prompt attention to this matter 表示“感谢你及时关注并处理此事”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 24,
+          "end": 30,
+          "surface": "prompt",
+          "lemma": "prompt",
+          "id": "w4-24",
+          "detail": {
+            "ipa": "/prɑːmpt/",
+            "pos": "adj.",
+            "common": "及时的；迅速的",
+            "context": "及时的；要求对方尽快关注问题并提供解决方案。本处 appreciate your prompt attention to this matter 表示“感谢你及时关注并处理此事”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 31,
+          "end": 40,
+          "surface": "attention",
+          "lemma": "attention",
+          "id": "w4-31",
+          "detail": {
+            "ipa": "/əˈtenʃən/",
+            "pos": "n.",
+            "common": "注意；关注；处理",
+            "context": "注意。本处 appreciate your prompt attention to this matter 表示“感谢你及时关注并处理此事”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 49,
+          "end": 55,
+          "surface": "matter",
+          "lemma": "matter",
+          "id": "w4-49",
+          "detail": {
+            "ipa": "/ˈmætər/",
+            "pos": "n.",
+            "common": "事情；问题；物质",
+            "context": "此事；指信中需要对方处理的问题。本处 appreciate your prompt attention to this matter 表示“感谢你及时关注并处理此事”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "I'm looking forward to hearing from you.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 11,
+          "surface": "looking",
+          "lemma": "look",
+          "id": "w5-4",
+          "detail": {
+            "ipa": "/ˈlʊkɪŋ/",
+            "pos": "v.",
+            "common": "看；看起来；期待",
+            "context": "看。本处 looking forward to hearing from you 表示“期待收到你的回复”。",
+            "form": "look 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 12,
+          "end": 19,
+          "surface": "forward",
+          "lemma": "forward",
+          "id": "w5-12",
+          "detail": {
+            "ipa": "/ˈfɔːrwərd/",
+            "pos": "adv.",
+            "common": "向前；往前",
+            "context": "在 look forward to 中表达期待；不是让对方往前走。本处 looking forward to hearing from you 表示“期待收到你的回复”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 23,
+          "end": 30,
+          "surface": "hearing",
+          "lemma": "hear",
+          "id": "w5-23",
+          "detail": {
+            "ipa": "/ˈhɪrɪŋ/",
+            "pos": "v.",
+            "common": "听见；听说；得知",
+            "context": "听见。本处 looking forward to hearing from you 表示“期待收到你的回复”。",
+            "form": "hear 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    }
+  ]
+}

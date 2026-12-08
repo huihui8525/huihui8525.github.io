@@ -1,0 +1,613 @@
+{
+  "version": "20260911-cartoon-warm1",
+  "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/description-template/prepositions/",
+  "sources": [],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "in front of在……前面",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 3,
+          "end": 8,
+          "surface": "front",
+          "lemma": "front",
+          "id": "w0-3",
+          "detail": {
+            "ipa": "/frʌnt/",
+            "pos": "n.",
+            "common": "前面；前部；正面",
+            "context": "前面。本处“in front of”表示“在……前面”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "behind在……后面",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "behind",
+          "lemma": "behind",
+          "id": "w1-0",
+          "detail": {
+            "ipa": "/bɪˈhaɪnd/",
+            "pos": "prep.",
+            "common": "在……后面；落后于",
+            "context": "在……后面。本处“behind”表示“在……后面”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "on在……上面",
+      "kind": "instruction",
+      "items": []
+    },
+    {
+      "index": 3,
+      "text": "in在……里面",
+      "kind": "instruction",
+      "items": []
+    },
+    {
+      "index": 4,
+      "text": "around在……周围",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "around",
+          "lemma": "around",
+          "id": "w4-0",
+          "detail": {
+            "ipa": "/əˈraʊnd/",
+            "pos": "prep.",
+            "common": "在……周围；环绕；大约",
+            "context": "在……周围。本处“around”表示“在……周围”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "on the left/right side of在……左／右侧",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 7,
+          "end": 11,
+          "surface": "left",
+          "lemma": "left",
+          "id": "w5-7",
+          "detail": {
+            "ipa": "/left/",
+            "pos": "adj.",
+            "common": "左边的；左边",
+            "context": "左边的。本处“on the left/right side of”表示“在……左／右侧”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 12,
+          "end": 17,
+          "surface": "right",
+          "lemma": "right",
+          "id": "w5-12",
+          "detail": {
+            "ipa": "/raɪt/",
+            "pos": "adj.",
+            "common": "右边的；正确的；权利",
+            "context": "右边的。本处“on the left/right side of”表示“在……左／右侧”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 18,
+          "end": 22,
+          "surface": "side",
+          "lemma": "side",
+          "id": "w5-18",
+          "detail": {
+            "ipa": "/saɪd/",
+            "pos": "n.",
+            "common": "一边；一面；方面",
+            "context": "一边。本处“on the left/right side of”表示“在……左／右侧”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "under在……下面",
+      "kind": "phrase",
+      "items": []
+    },
+    {
+      "index": 7,
+      "text": "beside / next to在……旁边",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "beside",
+          "lemma": "beside",
+          "id": "w7-0",
+          "detail": {
+            "ipa": "/bɪˈsaɪd/",
+            "pos": "prep.",
+            "common": "在……旁边",
+            "context": "在……旁边。本处“beside / next to”表示“在……旁边”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 9,
+          "end": 13,
+          "surface": "next",
+          "lemma": "next",
+          "id": "w7-9",
+          "detail": {
+            "ipa": "/nekst/",
+            "pos": "adj./adv.",
+            "common": "下一个的；接下来的；紧接着",
+            "context": "下一个的。本处“beside / next to”表示“在……旁边”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "at在……处",
+      "kind": "instruction",
+      "items": []
+    },
+    {
+      "index": 9,
+      "text": "by在……边上",
+      "kind": "instruction",
+      "items": []
+    },
+    {
+      "index": 10,
+      "text": "sofa沙发",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "sofa",
+          "lemma": "sofa",
+          "id": "w10-0",
+          "detail": {
+            "ipa": "/ˈsoʊfə/",
+            "pos": "n.",
+            "common": "沙发",
+            "context": "沙发。本处“sofa”表示“沙发”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "chair椅子",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "chair",
+          "lemma": "chair",
+          "id": "w11-0",
+          "detail": {
+            "ipa": "/tʃer/",
+            "pos": "n.",
+            "common": "椅子；主席",
+            "context": "椅子。本处“chair”表示“椅子”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "soccer field足球场",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "soccer",
+          "lemma": "soccer",
+          "id": "w12-0",
+          "detail": {
+            "ipa": "/ˈsɑːkər/",
+            "pos": "n.",
+            "common": "足球",
+            "context": "足球。本处“soccer field”表示“足球场”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 7,
+          "end": 12,
+          "surface": "field",
+          "lemma": "field",
+          "id": "w12-7",
+          "detail": {
+            "ipa": "/fiːld/",
+            "pos": "n.",
+            "common": "领域；专业；田野",
+            "context": "场地；soccer field 指足球场，不是学习专业。本处“soccer field”表示“足球场”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "track跑道",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "track",
+          "lemma": "track",
+          "id": "w13-0",
+          "detail": {
+            "ipa": "/træk/",
+            "pos": "n.",
+            "common": "跑道；轨道；踪迹",
+            "context": "跑道。本处“track”表示“跑道”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "crossroads十字路口",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "crossroads",
+          "lemma": "crossroads",
+          "id": "w14-0",
+          "detail": {
+            "ipa": "/ˈkrɔːsroʊdz/",
+            "pos": "n.",
+            "common": "十字路口；关键抉择时刻",
+            "context": "十字路口。本处“crossroads”表示“十字路口”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "table / dining table桌子／餐桌",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "table",
+          "lemma": "table",
+          "id": "w15-0",
+          "detail": {
+            "ipa": "/ˈteɪbəl/",
+            "pos": "n.",
+            "common": "表格；桌子",
+            "context": "桌子；在这里作为漫画人物所在位置的参照物，不是数据表格。本处“table / dining table”表示“桌子／餐桌”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 8,
+          "end": 14,
+          "surface": "dining",
+          "lemma": "dining",
+          "id": "w15-8",
+          "detail": {
+            "ipa": "/ˈdaɪnɪŋ/",
+            "pos": "n.",
+            "common": "用餐；进餐",
+            "context": "用餐。本处“table / dining table”表示“桌子／餐桌”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 15,
+          "end": 20,
+          "surface": "table",
+          "lemma": "table",
+          "id": "w15-15",
+          "detail": {
+            "ipa": "/ˈteɪbəl/",
+            "pos": "n.",
+            "common": "表格；桌子",
+            "context": "桌子；在这里作为漫画人物所在位置的参照物，不是数据表格。本处“table / dining table”表示“桌子／餐桌”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": "desk书桌",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "desk",
+          "lemma": "desk",
+          "id": "w16-0",
+          "detail": {
+            "ipa": "/desk/",
+            "pos": "n.",
+            "common": "书桌；办公桌",
+            "context": "书桌。本处“desk”表示“书桌”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": "picture / cartoon图片／漫画",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 7,
+          "surface": "picture",
+          "lemma": "picture",
+          "id": "w17-0",
+          "detail": {
+            "ipa": "/ˈpɪktʃər/",
+            "pos": "n.",
+            "common": "图片；画面；照片；形象",
+            "context": "图片。本处“picture / cartoon”表示“图片／漫画”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 10,
+          "end": 17,
+          "surface": "cartoon",
+          "lemma": "cartoon",
+          "id": "w17-10",
+          "detail": {
+            "ipa": "/kɑːˈtuːn/",
+            "pos": "n.",
+            "common": "漫画；卡通画",
+            "context": "漫画。本处“picture / cartoon”表示“图片／漫画”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": "notice board公告栏",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "notice",
+          "lemma": "notice",
+          "id": "w18-0",
+          "detail": {
+            "ipa": "/ˈnoʊtɪs/",
+            "pos": "n.",
+            "common": "通知；告示；注意到",
+            "context": "通知。本处“notice board”表示“公告栏”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 7,
+          "end": 12,
+          "surface": "board",
+          "lemma": "board",
+          "id": "w18-7",
+          "detail": {
+            "ipa": "/bɔːrd/",
+            "pos": "n.",
+            "common": "板；布告板；董事会",
+            "context": "板。本处“notice board”表示“公告栏”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "text": "bookshelf书架",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "bookshelf",
+          "lemma": "bookshelf",
+          "id": "w19-0",
+          "detail": {
+            "ipa": "/ˈbʊkʃelf/",
+            "pos": "n.",
+            "common": "书架",
+            "context": "书架。本处“bookshelf”表示“书架”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "text": "laptop / computer笔记本电脑／电脑",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "laptop",
+          "lemma": "laptop",
+          "id": "w20-0",
+          "detail": {
+            "ipa": "/ˈlæptɑːp/",
+            "pos": "n.",
+            "common": "笔记本电脑",
+            "context": "笔记本电脑。本处“laptop / computer”表示“笔记本电脑／电脑”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 9,
+          "end": 17,
+          "surface": "computer",
+          "lemma": "computer",
+          "id": "w20-9",
+          "detail": {
+            "ipa": "/kəmˈpjuːtər/",
+            "pos": "n.",
+            "common": "计算机；电脑",
+            "context": "计算机。本处“laptop / computer”表示“笔记本电脑／电脑”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "text": "steps台阶",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "steps",
+          "lemma": "step",
+          "id": "w21-0",
+          "detail": {
+            "ipa": "/steps/",
+            "pos": "n.",
+            "common": "台阶；步骤；迈步",
+            "context": "台阶；这里描述登山者坐下休息的位置，不是操作步骤。本处“steps”表示“台阶”。",
+            "form": "step 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "text": "river河流",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "river",
+          "lemma": "river",
+          "id": "w22-0",
+          "detail": {
+            "ipa": "/ˈrɪvər/",
+            "pos": "n.",
+            "common": "河；河流",
+            "context": "河。本处“river”表示“河流”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "text": "bridge桥",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "bridge",
+          "lemma": "bridge",
+          "id": "w23-0",
+          "detail": {
+            "ipa": "/brɪdʒ/",
+            "pos": "n.",
+            "common": "桥；桥梁；纽带",
+            "context": "桥。本处“bridge”表示“桥”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "text": "boat船",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "boat",
+          "lemma": "boat",
+          "id": "w24-0",
+          "detail": {
+            "ipa": "/boʊt/",
+            "pos": "n.",
+            "common": "船；小船",
+            "context": "船。本处“boat”表示“船”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    }
+  ]
+}

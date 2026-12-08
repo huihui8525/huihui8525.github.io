@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-CN"><head><!--bf-offline--><script>window.__BG="../../../..";</script><script src="../../../../_offline-data.js"></script><script src="../../../../_offline-api.js"></script><!--/bf-offline--><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><link rel="stylesheet" href="../release-assets/portal.css"><link rel="stylesheet" href="universal.css?v=20261028-3"><title>万能模板</title></head><body><main class="universal-main"><a class="back" href="../index.html">‹ 返回作文模版</a><header class="page-head"><span class="eyebrow">05 作文模版</span><h1>万能模板</h1><p>看模板 · 听领读 · 记表达</p></header><div class="menu-grid"><a class="menu-card" href="large/index.html"><span class="menu-number">01</span><div><h2>大作文</h2><p>图表 · 漫画 · 文字材料</p></div><span class="arrow">›</span></a><a class="menu-card" href="small/index.html"><span class="menu-number">02</span><div><h2>小作文</h2><p>书信 · 通知 · 点词查义</p></div><span class="arrow">›</span></a></div><button class="instructions-button" data-instructions>注意事项与使用说明 <span>›</span></button></main><dialog id="instructions"><div class="dialog-top"><h2>注意事项与使用说明</h2><button class="close" data-close aria-label="关闭使用说明">×</button></div><ol id="instruction-list"></ol></dialog>
+<dialog id="word-dialog"><div class="dialog-top"><h2 id="word-title"></h2><button class="close" data-close aria-label="关闭单词释义">×</button></div><p id="word-meaning"></p><div class="memory"><span>记忆提示</span><p id="word-memory"></p></div></dialog><script src="./app.js?v=20261028-3"></script><script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body></html>

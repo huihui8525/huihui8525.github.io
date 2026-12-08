@@ -1,0 +1,20 @@
+.prediction-page .model-entry-nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 20px;margin-bottom:20px}
+.prediction-page .model-entry-nav .back{margin:0}
+.prediction-page #practiceEntry{color:#26734d}
+.prediction-page h1 .essay-kind{white-space:nowrap}
+.prediction-page .prediction-essay p{text-indent:2em;text-align:justify}
+.prediction-page .topic-boundary{line-height:1.8;color:#756348;margin:0 0 22px}
+.prediction-page .material-version h3{font-size:19px;margin-bottom:18px}
+.prediction-page .material-version h4{margin-top:22px}
+.prediction-page .support-list{list-style:none;padding:0;margin:10px 0}
+.prediction-page .support-list li{margin:14px 0;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px}
+.prediction-page .support-list li .bilingual{flex:1;min-width:180px}
+.prediction-page .material-zh{font-size:14px;color:#756b5c}
+.prediction-page .slot-label{display:block;flex-basis:100%;color:#796140;font-size:13px}
+.prediction-page .drawing-terms{display:grid;grid-template-columns:1fr 1fr;gap:16px 24px}
+.prediction-page .drawing-item{min-width:0}
+.prediction-page .source-excerpt{padding:18px 20px;background:#faf5eb;border-left:3px solid #d8c6a5;margin:20px 0}
+.prediction-page .source-excerpt p{font:18px/1.8 Georgia,'Times New Roman',serif;margin:0}
+.prediction-page .practice-guidance{font-size:14px;color:#756348;line-height:1.7}
+.prediction-page .homework-translation-content p{white-space:normal}
+@media(max-width:600px){.prediction-page .drawing-terms{grid-template-columns:1fr}.prediction-page .source-excerpt{padding:15px}.prediction-page .source-excerpt p{font-size:17px}.prediction-page .material-version h3{font-size:18px}}

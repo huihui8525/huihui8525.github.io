@@ -1,0 +1,26 @@
+/* Scoped to the nine approved letter plugins. Content and audio are unchanged. */
+html[data-small-warm] body.plugin-heading-page .letter-detail-card > .letter-detail-head {
+ display:flex;align-items:center;gap:10px;
+ margin:0;padding:9px 12px;
+ background:#f6eee1;border-bottom:1px solid #e7dac7;border-radius:15px 15px 0 0;
+}
+html[data-small-warm] body.plugin-heading-page .letter-detail-head > .letter-card-index {
+ display:inline-flex;align-items:center;justify-content:center;flex:0 0 32px;
+ width:32px;height:30px;min-width:32px;margin:0;padding:0;border:0;border-radius:8px;
+ background:#92613f;color:#fff;
+ font:700 14px/1 -apple-system,'PingFang SC','Microsoft YaHei',Arial,sans-serif;
+ font-variant-numeric:tabular-nums;letter-spacing:.3px;
+}
+html[data-small-warm] body.plugin-heading-page .letter-detail-head > h2 {
+ flex:1;min-width:0;margin:0;
+ color:#3f352b;font-size:19px;font-weight:700;line-height:1.45;
+ text-align:left;word-break:normal;overflow-wrap:break-word;
+}
+/* An English word in a Chinese hint is still a hint, not an English paragraph. */
+html[data-small-warm] body.plugin-heading-page main .plugin-hints li.small-expression {
+ font:400 13px/1.55 -apple-system,system-ui,'Segoe UI','PingFang SC','Microsoft YaHei',Arial,sans-serif;
+ text-align:left;text-align-last:left;
+}
+html[data-small-warm] body.plugin-heading-page main .plugin-hints li.small-expression :is(.small-cn,.small-word) {
+ font:inherit;letter-spacing:inherit;
+}

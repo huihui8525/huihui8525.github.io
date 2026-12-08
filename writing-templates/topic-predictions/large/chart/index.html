@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN"><head><!--bf-offline--><script>window.__BG="../../../../../..";</script><script src="../../../../../../_offline-data.js"></script><script src="../../../../../../_offline-api.js"></script><!--/bf-offline--><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>图表 · 主题词预测</title><link rel="icon" href="data:,"><link rel="stylesheet" href="../../../release-assets/portal.css"><link rel="stylesheet" href="../../theme.css"><link rel="stylesheet" href="../../chart-assets/chart.css?v=20261120-1"></head>
+<body class="prediction-page chart-index-new"><main><a class="back" href="../index.html">‹ 返回大作文</a><header class="hero"><span class="kicker">主题词预测</span><h1>图表</h1></header><nav class="menu-list" aria-label="图表预测"><a href="../ai/index.html" class="menu-card"><span class="menu-copy"><strong>预测一 · 人工智能</strong><small>学习工具的主要目的 / 使用情况与关注点</small></span><span class="menu-tail">2 组图表 ›</span></a><a href="../community/index.html" class="menu-card"><span class="menu-copy"><strong>预测二 · 社区服务</strong><small>便民服务 · 社区健身 · 社区阅读</small></span><span class="menu-tail">4 组图表 ›</span></a><a href="../life/index.html" class="menu-card"><span class="menu-copy"><strong>预测三 · 居民生活</strong><small>文体消费 · 通勤方式 · 旅游方式</small></span><span class="menu-tail">3 组图表 ›</span></a><a href="../college/index.html" class="menu-card"><span class="menu-copy"><strong>预测四 · 大学生活</strong><small>实习参与 · 跨专业选课 · 课外阅读 · 体育锻炼</small></span><span class="menu-tail">4 组图表 ›</span></a></nav><footer>八哥smile · 我希望你学好英语，更希望你快乐。</footer></main><script src="../../ui.js" defer></script><script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body></html>

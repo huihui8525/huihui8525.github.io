@@ -1,0 +1,19 @@
+<!doctype html><html lang="zh-CN"><head><!--bf-offline--><script>window.__BG="../../../../../..";</script><script src="../../../../../../_offline-data.js"></script><script src="../../../../../../_offline-api.js"></script><!--/bf-offline--><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>漫画 · 主题词预测</title><link rel="icon" href="data:,"><link rel="stylesheet" href="../../../release-assets/portal.css"><link rel="stylesheet" href="../../theme.css"></head><body class="prediction-page"><main><a class="back" href="../index.html">‹ 返回大作文</a><header class="hero"><span class="kicker">主题词预测 / 大作文</span><h1>漫画</h1></header><nav class="menu-list" aria-label="漫画预测"><a href="1/index.html" class="menu-card"><span class="menu-copy"><strong>预测一 · 把知识用于实践</strong><small>主题表达 · 记忆密码 · 基础版与高阶版</small></span><span class="menu-tail">›</span></a><a href="2/index.html" class="menu-card"><span class="menu-copy"><strong>预测二 · 善用AI并保持思考</strong><small>主题表达 · 记忆密码 · 基础版与高阶版</small></span><span class="menu-tail">›</span></a><a href="3/index.html" class="menu-card"><span class="menu-copy"><strong>预测三 · 让传统技艺融入今天</strong><small>主题表达 · 记忆密码 · 基础版与高阶版</small></span><span class="menu-tail">›</span></a><a href="4/index.html" class="menu-card"><span class="menu-copy"><strong>预测四 · 让公共文化服务触手可及</strong><small>主题表达 · 记忆密码 · 基础版与高阶版</small></span><span class="menu-tail">›</span></a><a href="5/index.html" class="menu-card"><span class="menu-copy"><strong>预测五 · 从一餐开始珍惜资源</strong><small>主题表达 · 记忆密码 · 基础版与高阶版</small></span><span class="menu-tail">›</span></a></nav><footer>八哥smile · 我希望你学好英语，更希望你快乐。</footer></main><script src="../../ui.js" defer></script><script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body></html>

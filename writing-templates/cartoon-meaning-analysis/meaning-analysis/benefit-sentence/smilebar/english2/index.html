@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="zh-CN" data-chart-warm="a">
+  <head><!--bf-offline--><script>window.__BG="../../../../../../../..";</script><script src="../../../../../../../../_offline-data.js"></script><script src="../../../../../../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>smilebar 记忆密码｜英语二</title>
+    <link rel="stylesheet" href="../../../../../release-assets/cartoon-homework-first3/abdaf77668d3-portal.css?v=20260921-cartoon-homework-first3-1" />
+    <link rel="stylesheet" href="../../../../../release-assets/cartoon-homework-first3/7b0b5e56ba76-style.css?v=20260921-cartoon-homework-first3-1" />
+  <link rel="stylesheet" href="../../../../../release-assets/cartoon-homework-first3/e2ed88ac786a-cartoon-warm.css?v=20260921-cartoon-homework-first3-1" />
+<style id="smilebar-tabs-style">
+  .smilebar-tabs-page .smilebar-count-strip {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 14px;
+  }
+  .smilebar-tabs-page .smilebar-count-cell {
+    appearance: none;
+    width: 100%;
+    min-height: 78px;
+    padding: 8px 4px;
+    gap: 2px;
+    border: 1px solid #e2d8c8;
+    border-radius: 12px;
+    background: #f3eee4;
+    color: #795439;
+    cursor: pointer;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .smilebar-tabs-page .smilebar-count-cell > span {
+    color: inherit;
+    font: 700 22px/1.2 Georgia, "Times New Roman", serif;
+    text-transform: none;
+  }
+  .smilebar-tabs-page .smilebar-count-cell > strong {
+    color: inherit;
+    font: 700 28px/1.2 Georgia, "Times New Roman", serif;
+  }
+  .smilebar-tabs-page .smilebar-count-cell[aria-selected="true"] {
+    background: #795439;
+    border-color: #795439;
+    color: #fffaf0;
+    box-shadow: 0 2px 5px #79543920;
+  }
+  .smilebar-tabs-page .smilebar-count-cell:focus-visible {
+    outline: 3px solid #b57948;
+    outline-offset: 3px;
+  }
+  .smilebar-tabs-page [role="tabpanel"][hidden] { display: none !important; }
+  .smilebar-tabs-page .content-head h2 {
+    display: flex;
+    align-items: baseline;
+    gap: 7px;
+    color: #716357;
+    font-size: 14px;
+    line-height: 1.35;
+    flex-wrap: wrap;
+  }
+  .smilebar-tabs-page .smilebar-group-letter {
+    color: #96633e;
+    font: 700 32px/1.2 Georgia, "Times New Roman", serif;
+    text-transform: none;
+  }
+  .smilebar-tabs-page .smilebar-group-count {
+    color: #96633e;
+    font: 700 24px/1.2 Georgia, "Times New Roman", serif;
+  }
+  .smilebar-tabs-page .smilebar-phrase-head > b {
+    color: #96633e;
+    text-transform: none;
+  }
+  @media (min-width: 700px) {
+    .smilebar-tabs-page .smilebar-count-strip { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+  }
+</style>
+  <link rel="icon" href="data:," />
+</head>
+  <body class="writing-page" data-reason-page="smilebar-english2">
+    <main id="reason-app"></main>
+    <script src="../../../../../release-assets/cartoon-homework-first3/5d9ab9304a17-cartoon-reason-pages.js?v=20260921-cartoon-homework-first3-1"></script>
+  <script src="../../../../../release-assets/cartoon-homework-first3/ec74754e0c86-cartoon-select.js?v=20260921-cartoon-homework-first3-1"></script>
+<script src="../../../../warm-wordtips/smilebar-warm.js?v=20260921-cartoon-meaning1"></script>
+<script id="smilebar-tabs-interaction">
+(() => {
+  "use strict";
+  const main = document.querySelector("#reason-app");
+  const strip = main.querySelector(".smilebar-count-strip");
+  const panels = [...main.querySelectorAll(".content-stack > .content-card")];
+  const cells = [...strip.querySelectorAll(".smilebar-count-cell")];
+  if (panels.length !== 8 || cells.length !== panels.length) return;
+  document.body.classList.add("smilebar-tabs-page");
+  strip.setAttribute("role", "tablist");
+  strip.setAttribute("aria-label", "smilebar 表达分组");
+  const buttons = cells.map((cell, index) => {
+    const letter = cell.querySelector("span").textContent.toLowerCase();
+    const count = cell.querySelector("strong").textContent;
+    const panel = panels[index];
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = cell.className;
+    button.id = "smilebar-tab-" + letter;
+    button.setAttribute("role", "tab");
+    button.setAttribute("aria-controls", "smilebar-group-" + letter);
+    button.setAttribute("aria-label", letter + "，" + count + "条表达");
+    const label = document.createElement("span");
+    label.textContent = letter;
+    const number = document.createElement("strong");
+    number.textContent = count;
+    button.append(label, number);
+    cell.replaceWith(button);
+    panel.id = "smilebar-group-" + letter;
+    panel.setAttribute("role", "tabpanel");
+    panel.setAttribute("aria-labelledby", button.id);
+    panel.tabIndex = 0;
+    const heading = panel.querySelector(".content-head h2");
+    const headingLetter = document.createElement("span");
+    headingLetter.className = "smilebar-group-letter";
+    headingLetter.textContent = letter;
+    const headingCount = heading.querySelector(".smilebar-group-count");
+    heading.replaceChildren(headingLetter, document.createTextNode(" · "), headingCount, document.createTextNode("条表达"));
+    panel.querySelectorAll(".smilebar-phrase-head > b").forEach(code => {
+      code.textContent = code.textContent.toLowerCase();
+    });
+    button.addEventListener("click", () => select(index));
+    button.addEventListener("keydown", event => {
+      const keys = {ArrowRight: 1, ArrowLeft: -1, ArrowDown: 4, ArrowUp: -4};
+      let target;
+      if (event.key === "Home") target = 0;
+      else if (event.key === "End") target = buttons.length - 1;
+      else if (event.key in keys) target = (index + keys[event.key] + buttons.length) % buttons.length;
+      else return;
+      event.preventDefault();
+      select(target);
+      buttons[target].focus({preventScroll: true});
+    });
+    return button;
+  });
+  function select(index) {
+    const popup = document.querySelector(".warm-tip:not([hidden])");
+    if (popup) {
+      popup.querySelector(".warm-tip-close").click();
+      buttons[index].focus({preventScroll: true});
+    }
+    panels.forEach((panel, i) => { panel.hidden = i !== index; });
+    buttons.forEach((button, i) => {
+      button.setAttribute("aria-selected", String(i === index));
+      button.tabIndex = i === index ? 0 : -1;
+    });
+    main.dataset.smilebarSelected = buttons[index].querySelector("span").textContent;
+  }
+  select(0);
+  const total = cells.reduce((sum, cell) => sum + Number(cell.querySelector("strong").textContent), 0);
+  main.querySelector(".hero > p").textContent = "点击字母查看对应表达，共" + total + "条表达。";
+  const back = main.querySelector("a.back");
+  const backURL = new URL(back.href);
+  backURL.searchParams.set("v", "20260919-smilebar-tabs1");
+  back.href = backURL.pathname + backURL.search;
+  main.dataset.smilebarTabs = "ready";
+})();
+</script>
+<script id="cartoon-smilebar-branch">
+(() => {
+  const back = document.querySelector("#reason-app a.back");
+  if (back) back.href = "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/benefit-sentence/smilebar/?v=20260921-cartoon-meaning1";
+  document.querySelector("#reason-app")?.setAttribute("data-cartoon-smilebar-copy", "ready");
+})();
+</script>
+<script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

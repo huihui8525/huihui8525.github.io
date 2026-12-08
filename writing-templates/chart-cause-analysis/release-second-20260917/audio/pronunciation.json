@@ -1,0 +1,308 @@
+{
+  "runId": "writing-audio-chart-modules-20260909",
+  "module": "writing-templates",
+  "vocabulary": {
+    "coreWords": [
+      {
+        "itemId": "benefit-cause-008-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+        "blockId": "benefit-cause-008",
+        "locator": {
+          "selector": ".template-en",
+          "index": 9
+        },
+        "elementText": "respondents' generally positive views of X",
+        "displayText": "respondents' generally positive views of X",
+        "anchorStart": 0,
+        "anchorEnd": 42,
+        "spokenText": "respondents' generally positive views of X",
+        "variantId": "1",
+        "itemKind": "phrase",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/benefit-cause-008-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "benefit-cause-009-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+        "blockId": "benefit-cause-009",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 0
+        },
+        "elementText": "1. explain /ɪkˈspleɪn/ v. 解释；说明",
+        "displayText": "explain",
+        "anchorStart": 3,
+        "anchorEnd": 10,
+        "spokenText": "explain",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/benefit-cause-009-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "benefit-cause-010-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+        "blockId": "benefit-cause-010",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 1
+        },
+        "elementText": "2. tangible /ˈtændʒəbl/ adj. 切实的；有形的",
+        "displayText": "tangible",
+        "anchorStart": 3,
+        "anchorEnd": 11,
+        "spokenText": "tangible",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/benefit-cause-010-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "benefit-cause-011-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+        "blockId": "benefit-cause-011",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 2
+        },
+        "elementText": "3. benefit /ˈbenɪfɪt/ n. 益处；好处",
+        "displayText": "benefit",
+        "anchorStart": 3,
+        "anchorEnd": 10,
+        "spokenText": "benefit",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/benefit-cause-011-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "benefit-cause-012-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+        "blockId": "benefit-cause-012",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 3
+        },
+        "elementText": "4. deliver /dɪˈlɪvə/ v. 带来；提供；递送",
+        "displayText": "deliver",
+        "anchorStart": 3,
+        "anchorEnd": 10,
+        "spokenText": "deliver",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/benefit-cause-012-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "benefit-cause-013-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+        "blockId": "benefit-cause-013",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 4
+        },
+        "elementText": "5. rapid /ˈræpɪd/ adj. 快速的；迅速的",
+        "displayText": "rapid",
+        "anchorStart": 3,
+        "anchorEnd": 8,
+        "spokenText": "rapid",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/benefit-cause-013-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "benefit-cause-014-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+        "blockId": "benefit-cause-014",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 5
+        },
+        "elementText": "6. steady /ˈstedi/ adj. 稳定的；持续的",
+        "displayText": "steady",
+        "anchorStart": 3,
+        "anchorEnd": 9,
+        "spokenText": "steady",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/benefit-cause-014-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "benefit-cause-015-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+        "blockId": "benefit-cause-015",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 6
+        },
+        "elementText": "7. popularity /ˌpɒpjuˈlærəti/ n. 流行；受欢迎程度",
+        "displayText": "popularity",
+        "anchorStart": 3,
+        "anchorEnd": 13,
+        "spokenText": "popularity",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/benefit-cause-015-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "benefit-cause-016-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+        "blockId": "benefit-cause-016",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 7
+        },
+        "elementText": "8. preference /ˈprefrəns/ n. 偏好；偏爱",
+        "displayText": "preference",
+        "anchorStart": 3,
+        "anchorEnd": 13,
+        "spokenText": "preference",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/benefit-cause-016-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "benefit-cause-017-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+        "blockId": "benefit-cause-017",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 8
+        },
+        "elementText": "9. proportion /prəˈpɔːʃn/ n. 比例；占比",
+        "displayText": "proportion",
+        "anchorStart": 3,
+        "anchorEnd": 13,
+        "spokenText": "proportion",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/benefit-cause-017-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "benefit-cause-018-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+        "blockId": "benefit-cause-018",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 9
+        },
+        "elementText": "10. respondent /rɪˈspɒndənt/ n. 受访者；回答者",
+        "displayText": "respondent",
+        "anchorStart": 4,
+        "anchorEnd": 14,
+        "spokenText": "respondent",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/benefit-cause-018-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "benefit-cause-019-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+        "blockId": "benefit-cause-019",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 10
+        },
+        "elementText": "11. generally /ˈdʒenrəli/ adv. 总体上；通常",
+        "displayText": "generally",
+        "anchorStart": 4,
+        "anchorEnd": 13,
+        "spokenText": "generally",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/benefit-cause-019-01-instant.m4a"
+        }
+      },
+      {
+        "itemId": "benefit-cause-020-01",
+        "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+        "blockId": "benefit-cause-020",
+        "locator": {
+          "selector": ".word-card h4",
+          "index": 11
+        },
+        "elementText": "12. positive /ˈpɒzətɪv/ adj. 积极的；正面的",
+        "displayText": "positive",
+        "anchorStart": 4,
+        "anchorEnd": 12,
+        "spokenText": "positive",
+        "variantId": "1",
+        "itemKind": "word",
+        "pronunciation": {
+          "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/vocab/benefit-cause-020-01-instant.m4a"
+        }
+      }
+    ]
+  },
+  "sentenceAnalysis": [
+    {
+      "itemId": "cause-overview-001-01",
+      "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/",
+      "blockId": "cause-overview-001",
+      "locator": {
+        "selector": ".template-en",
+        "index": 0
+      },
+      "elementText": "Several forces have probably driven this trend.",
+      "displayText": "Several forces have probably driven this trend.",
+      "anchorStart": 0,
+      "anchorEnd": 47,
+      "spokenText": "Several forces have probably driven this trend.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/sentence/cause-overview-001-01-instant.m4a"
+    },
+    {
+      "itemId": "cause-overview-002-01",
+      "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/",
+      "blockId": "cause-overview-002",
+      "locator": {
+        "selector": ".template-en",
+        "index": 1
+      },
+      "elementText": "Several factors may account for this pattern.",
+      "displayText": "Several factors may account for this pattern.",
+      "anchorStart": 0,
+      "anchorEnd": 45,
+      "spokenText": "Several factors may account for this pattern.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/sentence/cause-overview-002-01-instant.m4a"
+    },
+    {
+      "itemId": "cause-overview-003-01",
+      "pagePath": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/",
+      "blockId": "cause-overview-003",
+      "locator": {
+        "selector": ".template-en",
+        "index": 2
+      },
+      "elementText": "Several factors may account for these findings.",
+      "displayText": "Several factors may account for these findings.",
+      "anchorStart": 0,
+      "anchorEnd": 47,
+      "spokenText": "Several factors may account for these findings.",
+      "variantId": "1",
+      "itemKind": "template_sentence",
+      "audioSrc": "/baoge/reading-review/writing-templates/chart-cause-analysis/audio-local-v2/instant/sentence/cause-overview-003-01-instant.m4a"
+    }
+  ]
+}

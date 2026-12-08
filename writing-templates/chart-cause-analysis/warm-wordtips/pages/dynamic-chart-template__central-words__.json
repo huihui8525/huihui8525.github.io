@@ -1,0 +1,902 @@
+{
+  "route": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/",
+  "blocks": [
+    {
+      "index": 0,
+      "text": "Percentage  n. 百分比；比例",
+      "kind": "vocabulary",
+      "tag": "H3",
+      "cls": "",
+      "section": "",
+      "items": [
+        {
+          "id": "b0-w0",
+          "start": 0,
+          "end": 10,
+          "surface": "Percentage",
+          "lemma": "percentage",
+          "context": "百分比、比例",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-0",
+          "ipa": "/pərˈsentɪdʒ/",
+          "pos": "n.",
+          "meaning": "百分比；比例",
+          "memory": "per 每 + cent 分（一分钱的“分”）+ age 名词后缀：每一“分”都算清楚，再看它在整体里占多少 → 百分比；比例。",
+          "sourceWord": "Percentage"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Share  n. 份额；占比",
+      "kind": "vocabulary",
+      "tag": "H3",
+      "cls": "",
+      "section": "",
+      "items": [
+        {
+          "id": "b1-w0",
+          "start": 0,
+          "end": 5,
+          "surface": "Share",
+          "lemma": "share",
+          "context": "占比、份额",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-1",
+          "ipa": "/ʃer/",
+          "pos": "n.",
+          "meaning": "份额；占比",
+          "memory": "care 关心 → share 份额；占比：你最 care、最关心的是“自己能分到多少”，分到的那一份就是 share → 份额；占比。",
+          "sourceWord": "Share"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Distribution  n. 分布；分配",
+      "kind": "vocabulary",
+      "tag": "H3",
+      "cls": "",
+      "section": "",
+      "items": [
+        {
+          "id": "b2-w0",
+          "start": 0,
+          "end": 12,
+          "surface": "Distribution",
+          "lemma": "distribution",
+          "context": "分布",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-2",
+          "ipa": "/ˌdɪstrɪˈbjuːʃən/",
+          "pos": "n.",
+          "meaning": "分布；分配",
+          "memory": "dis 分开 + tribute 贡品：把贡品分开，分到不同的人、不同的地方，就形成了分布 → 分布；分配。",
+          "sourceWord": "Distribution"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Rate n. 比率",
+      "kind": "vocabulary",
+      "tag": "H3",
+      "cls": "",
+      "section": "",
+      "items": [
+        {
+          "id": "b3-w0",
+          "start": 0,
+          "end": 4,
+          "surface": "Rate",
+          "lemma": "rate",
+          "context": "比率",
+          "detail": {
+            "ipa": "/reɪt/",
+            "pos": "n.",
+            "common": "比率；速率；费用标准",
+            "context": "比率；可作图表主题的中心词，说明某项指标的比例或发生率。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Way(s) 方式",
+      "kind": "vocabulary",
+      "tag": "H3",
+      "cls": "",
+      "section": "",
+      "items": [
+        {
+          "id": "b4-w0",
+          "start": 0,
+          "end": 3,
+          "surface": "Way",
+          "lemma": "way",
+          "context": "方式",
+          "detail": {
+            "ipa": "/weɪ/",
+            "pos": "n.",
+            "common": "方式；方法；道路；方向",
+            "context": "方式或方法；可作图表主题的中心词，概括人们的不同做法。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Activity／activities 活动",
+      "kind": "vocabulary",
+      "tag": "H3",
+      "cls": "",
+      "section": "",
+      "items": [
+        {
+          "id": "b5-w0",
+          "start": 0,
+          "end": 8,
+          "surface": "Activity",
+          "lemma": "activity",
+          "context": "活动",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-5",
+          "ipa": "",
+          "pos": "",
+          "meaning": "活动",
+          "memory": "active 活跃的；积极的 + ity 名词后缀：人一 active、活跃起来，就会参加各种活动 → 活动。",
+          "sourceWord": "Activity／activities"
+        },
+        {
+          "id": "b5-w1",
+          "start": 9,
+          "end": 19,
+          "surface": "activities",
+          "lemma": "activity",
+          "context": "活动",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-5",
+          "ipa": "",
+          "pos": "",
+          "meaning": "活动",
+          "memory": "active 活跃的；积极的 + ity 名词后缀：人一 active、活跃起来，就会参加各种活动 → 活动。",
+          "sourceWord": "Activity／activities"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Method(s) 方法",
+      "kind": "vocabulary",
+      "tag": "H3",
+      "cls": "",
+      "section": "",
+      "items": [
+        {
+          "id": "b6-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "Method",
+          "lemma": "method",
+          "context": "方法",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-6",
+          "ipa": "",
+          "pos": "",
+          "meaning": "方法",
+          "memory": "me 我 + thod 套的：我套的方法、办法 → 方法。",
+          "sourceWord": "Method(s)"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Mode(s) 模式；方式",
+      "kind": "vocabulary",
+      "tag": "H3",
+      "cls": "",
+      "section": "",
+      "items": [
+        {
+          "id": "b7-w0",
+          "start": 0,
+          "end": 4,
+          "surface": "Mode",
+          "lemma": "mode",
+          "context": "方式、模式",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-7",
+          "ipa": "",
+          "pos": "",
+          "meaning": "模式；方式",
+          "memory": "model 模型；模式：model 去掉最后一个 l 就变成 mode，从“模式”直接记“方式、模式” → 方式；模式。",
+          "sourceWord": "Mode(s)"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "Form(s) 形式",
+      "kind": "vocabulary",
+      "tag": "H3",
+      "cls": "",
+      "section": "",
+      "items": [
+        {
+          "id": "b8-w0",
+          "start": 0,
+          "end": 4,
+          "surface": "Form",
+          "lemma": "form",
+          "context": "形式",
+          "detail": {
+            "ipa": "/fɔːrm/",
+            "pos": "n.",
+            "common": "形式；类型；表格",
+            "context": "形式；可作图表主题的中心词，概括不同类型或表现方式。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "Number 数量",
+      "kind": "vocabulary",
+      "tag": "H3",
+      "cls": "",
+      "section": "",
+      "items": [
+        {
+          "id": "b9-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "Number",
+          "lemma": "number",
+          "context": "数量",
+          "detail": {
+            "ipa": "/ˈnʌmbər/",
+            "pos": "n.",
+            "common": "数量；数目；数字；号码",
+            "context": "数量；用作图表主题的中心词，后面可以接 of 加统计对象。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "Subscription(s) 用户订阅量；用户量",
+      "kind": "vocabulary",
+      "tag": "H3",
+      "cls": "",
+      "section": "",
+      "items": [
+        {
+          "id": "b10-w0",
+          "start": 0,
+          "end": 12,
+          "surface": "Subscription",
+          "lemma": "subscription",
+          "context": "订阅量、用户量",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-10",
+          "ipa": "",
+          "pos": "",
+          "meaning": "用户订阅量；用户量",
+          "memory": "sub 下面 + script 文字；书写 + ion 名词后缀：在下面写下自己的名字完成订阅 → 用户订阅量；用户量。",
+          "sourceWord": "Subscription(s)"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "Volume 业务量；总量",
+      "kind": "vocabulary",
+      "tag": "H3",
+      "cls": "",
+      "section": "",
+      "items": [
+        {
+          "id": "b11-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "Volume",
+          "lemma": "volume",
+          "context": "业务量、总量",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-11",
+          "ipa": "",
+          "pos": "",
+          "meaning": "业务量；总量",
+          "memory": "vo 哇 + lu 路 + me 我：哇！一路上全是我的货，这货的总量可真大 → 总量；业务量。",
+          "sourceWord": "Volume"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "Ownership 拥有量",
+      "kind": "vocabulary",
+      "tag": "H3",
+      "cls": "",
+      "section": "",
+      "items": [
+        {
+          "id": "b12-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "Ownership",
+          "lemma": "ownership",
+          "context": "拥有量、持有情况",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-12",
+          "ipa": "",
+          "pos": "",
+          "meaning": "拥有量",
+          "memory": "own 拥有 + er 人 + ship 状态：一个人处于“拥有某物”的状态，统计多少人拥有，就是拥有量 → 所有权；拥有量。",
+          "sourceWord": "Ownership"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "Sales 销量",
+      "kind": "vocabulary",
+      "tag": "H3",
+      "cls": "",
+      "section": "",
+      "items": [
+        {
+          "id": "b13-w0",
+          "start": 0,
+          "end": 5,
+          "surface": "Sales",
+          "lemma": "sale",
+          "context": "销售量、销量",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-13",
+          "ipa": "",
+          "pos": "",
+          "meaning": "销量",
+          "memory": "sell 卖；出售：东西一件件 sell 出去，最后统计卖出去多少 → 销售；销量。",
+          "sourceWord": "Sales"
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "Output 产量；产出",
+      "kind": "vocabulary",
+      "tag": "H3",
+      "cls": "",
+      "section": "",
+      "items": [
+        {
+          "id": "b14-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "Output",
+          "lemma": "output",
+          "context": "产出、产量",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-14",
+          "ipa": "",
+          "pos": "",
+          "meaning": "产量；产出",
+          "memory": "out 出去 + put 放：工厂把生产出来的东西不断放出去，放出去多少就是产量 → 产量；产出。",
+          "sourceWord": "Output"
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "Consumption 消费量",
+      "kind": "vocabulary",
+      "tag": "H3",
+      "cls": "",
+      "section": "",
+      "items": [
+        {
+          "id": "b15-w0",
+          "start": 0,
+          "end": 11,
+          "surface": "Consumption",
+          "lemma": "consumption",
+          "context": "消费、消费量",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-15",
+          "ipa": "",
+          "pos": "",
+          "meaning": "消费量",
+          "memory": "consume 消费 + tion 名词后缀：消费量。",
+          "sourceWord": "Consumption"
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": "Purpose  n. 目的；用途",
+      "kind": "vocabulary",
+      "tag": "H3",
+      "cls": "",
+      "section": "",
+      "items": [
+        {
+          "id": "b16-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "Purpose",
+          "lemma": "purpose",
+          "context": "目的、用途",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-16",
+          "ipa": "/ˈpɜːrpəs/",
+          "pos": "n.",
+          "meaning": "目的；用途",
+          "memory": "pur 扑 + pose 姿势：突然扑过去摆出一个 pose，你这么做肯定有自己的目的 → 目的；用途。",
+          "sourceWord": "Purpose"
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": "Destination  n. 目的地；去向",
+      "kind": "vocabulary",
+      "tag": "H3",
+      "cls": "",
+      "section": "",
+      "items": [
+        {
+          "id": "b17-w0",
+          "start": 0,
+          "end": 11,
+          "surface": "Destination",
+          "lemma": "destination",
+          "context": "目的地、去向",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-17",
+          "ipa": "/ˌdestɪˈneɪʃən/",
+          "pos": "n.",
+          "meaning": "目的地；去向",
+          "memory": "best 最好的 + i 我 + nation 国家：我想去“最好的国家”，那个国家就是我要到达的地方 → 目的地；去向。",
+          "sourceWord": "Destination"
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": "Change n. 变化",
+      "kind": "vocabulary",
+      "tag": "H3",
+      "cls": "",
+      "section": "",
+      "items": [
+        {
+          "id": "b18-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "Change",
+          "lemma": "change",
+          "context": "变化、转变",
+          "detail": {
+            "ipa": "/tʃeɪndʒ/",
+            "pos": "n.",
+            "common": "变化；改变；转变",
+            "context": "变化、转变；这里可指社会、行为或家庭结构等方面的改变。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "text": "Attitude(s) 态度",
+      "kind": "vocabulary",
+      "tag": "H3",
+      "cls": "",
+      "section": "",
+      "items": [
+        {
+          "id": "b19-w0",
+          "start": 0,
+          "end": 8,
+          "surface": "Attitude",
+          "lemma": "attitude",
+          "context": "态度、看法",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-19",
+          "ipa": "",
+          "pos": "",
+          "meaning": "态度",
+          "memory": "at 爱 + ti 踢 + tu 兔 + de 的：“爱踢兔的”，你对这种行为怎么看？你的看法就是你的态度 → 态度；看法。",
+          "sourceWord": "Attitude(s)"
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "text": "Satisfaction 满意度",
+      "kind": "vocabulary",
+      "tag": "H3",
+      "cls": "",
+      "section": "",
+      "items": [
+        {
+          "id": "b20-w0",
+          "start": 0,
+          "end": 12,
+          "surface": "Satisfaction",
+          "lemma": "satisfaction",
+          "context": "满意度",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-20",
+          "ipa": "",
+          "pos": "",
+          "meaning": "满意度",
+          "memory": "sat 坐下 + is 是 + fact 事实 + ion 名词后缀：终于坐下来确认“这就是事实”，心里很满意 → 满意；满意度。",
+          "sourceWord": "Satisfaction"
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "text": "Factor(s) 因素",
+      "kind": "vocabulary",
+      "tag": "H3",
+      "cls": "",
+      "section": "",
+      "items": [
+        {
+          "id": "b21-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "Factor",
+          "lemma": "factor",
+          "context": "影响结果的因素",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-21",
+          "ipa": "",
+          "pos": "",
+          "meaning": "因素",
+          "memory": "fact 事实 + or 或者：这个 fact 或者另一个 fact，都可能影响最终结果，这些都是影响结果的因素 → 因素；要素。",
+          "sourceWord": "Factor(s)"
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "text": "View(s) 看法；观点",
+      "kind": "vocabulary",
+      "tag": "H3",
+      "cls": "",
+      "section": "",
+      "items": [
+        {
+          "id": "b22-w0",
+          "start": 0,
+          "end": 4,
+          "surface": "View",
+          "lemma": "view",
+          "context": "看法、观点",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-22",
+          "ipa": "",
+          "pos": "",
+          "meaning": "看法；观点",
+          "memory": "view 看；观看：你“怎么看”一件事情，就代表你对它有什么看法 → 观点；看法。",
+          "sourceWord": "View(s)"
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "text": "Acceptance 接受度",
+      "kind": "vocabulary",
+      "tag": "H3",
+      "cls": "",
+      "section": "",
+      "items": [
+        {
+          "id": "b23-w0",
+          "start": 0,
+          "end": 10,
+          "surface": "Acceptance",
+          "lemma": "acceptance",
+          "context": "接受程度",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-23",
+          "ipa": "",
+          "pos": "",
+          "meaning": "接受度",
+          "memory": "accept 接受 + ance 名词后缀：有多少人愿意 accept，就可以看出大家的接受程度 → 接受；接受度。",
+          "sourceWord": "Acceptance"
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "text": "Concern(s) 担忧；关注点",
+      "kind": "vocabulary",
+      "tag": "H3",
+      "cls": "",
+      "section": "",
+      "items": [
+        {
+          "id": "b24-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "Concern",
+          "lemma": "concern",
+          "context": "担忧、关注点",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-24",
+          "ipa": "",
+          "pos": "",
+          "meaning": "担忧；关注点",
+          "memory": "con 一起 + cer“sir先生” + n 你：先生们都到一起，说明大家都很担忧、很关注你的情况 → 担忧；关注。",
+          "sourceWord": "Concern(s)"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-0",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/",
+      "cardIndex": 0,
+      "heading": "Percentage  n. 百分比；比例",
+      "word": "Percentage",
+      "lemmas": [
+        "percentage"
+      ],
+      "ipa": "/pərˈsentɪdʒ/",
+      "pos": "n.",
+      "meaning": "百分比；比例",
+      "memory": "per 每 + cent 分（一分钱的“分”）+ age 名词后缀：每一“分”都算清楚，再看它在整体里占多少 → 百分比；比例。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-1",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/",
+      "cardIndex": 1,
+      "heading": "Share  n. 份额；占比",
+      "word": "Share",
+      "lemmas": [
+        "share"
+      ],
+      "ipa": "/ʃer/",
+      "pos": "n.",
+      "meaning": "份额；占比",
+      "memory": "care 关心 → share 份额；占比：你最 care、最关心的是“自己能分到多少”，分到的那一份就是 share → 份额；占比。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-2",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/",
+      "cardIndex": 2,
+      "heading": "Distribution  n. 分布；分配",
+      "word": "Distribution",
+      "lemmas": [
+        "distribution"
+      ],
+      "ipa": "/ˌdɪstrɪˈbjuːʃən/",
+      "pos": "n.",
+      "meaning": "分布；分配",
+      "memory": "dis 分开 + tribute 贡品：把贡品分开，分到不同的人、不同的地方，就形成了分布 → 分布；分配。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-5",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/",
+      "cardIndex": 5,
+      "heading": "Activity／activities 活动",
+      "word": "Activity／activities",
+      "lemmas": [
+        "activity"
+      ],
+      "ipa": "",
+      "pos": "",
+      "meaning": "活动",
+      "memory": "active 活跃的；积极的 + ity 名词后缀：人一 active、活跃起来，就会参加各种活动 → 活动。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-6",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/",
+      "cardIndex": 6,
+      "heading": "Method(s) 方法",
+      "word": "Method(s)",
+      "lemmas": [
+        "method"
+      ],
+      "ipa": "",
+      "pos": "",
+      "meaning": "方法",
+      "memory": "me 我 + thod 套的：我套的方法、办法 → 方法。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-7",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/",
+      "cardIndex": 7,
+      "heading": "Mode(s) 模式；方式",
+      "word": "Mode(s)",
+      "lemmas": [
+        "mode"
+      ],
+      "ipa": "",
+      "pos": "",
+      "meaning": "模式；方式",
+      "memory": "model 模型；模式：model 去掉最后一个 l 就变成 mode，从“模式”直接记“方式、模式” → 方式；模式。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-10",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/",
+      "cardIndex": 10,
+      "heading": "Subscription(s) 用户订阅量；用户量",
+      "word": "Subscription(s)",
+      "lemmas": [
+        "subscription"
+      ],
+      "ipa": "",
+      "pos": "",
+      "meaning": "用户订阅量；用户量",
+      "memory": "sub 下面 + script 文字；书写 + ion 名词后缀：在下面写下自己的名字完成订阅 → 用户订阅量；用户量。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-11",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/",
+      "cardIndex": 11,
+      "heading": "Volume 业务量；总量",
+      "word": "Volume",
+      "lemmas": [
+        "volume"
+      ],
+      "ipa": "",
+      "pos": "",
+      "meaning": "业务量；总量",
+      "memory": "vo 哇 + lu 路 + me 我：哇！一路上全是我的货，这货的总量可真大 → 总量；业务量。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-12",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/",
+      "cardIndex": 12,
+      "heading": "Ownership 拥有量",
+      "word": "Ownership",
+      "lemmas": [
+        "ownership"
+      ],
+      "ipa": "",
+      "pos": "",
+      "meaning": "拥有量",
+      "memory": "own 拥有 + er 人 + ship 状态：一个人处于“拥有某物”的状态，统计多少人拥有，就是拥有量 → 所有权；拥有量。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-13",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/",
+      "cardIndex": 13,
+      "heading": "Sales 销量",
+      "word": "Sales",
+      "lemmas": [
+        "sale"
+      ],
+      "ipa": "",
+      "pos": "",
+      "meaning": "销量",
+      "memory": "sell 卖；出售：东西一件件 sell 出去，最后统计卖出去多少 → 销售；销量。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-14",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/",
+      "cardIndex": 14,
+      "heading": "Output 产量；产出",
+      "word": "Output",
+      "lemmas": [
+        "output"
+      ],
+      "ipa": "",
+      "pos": "",
+      "meaning": "产量；产出",
+      "memory": "out 出去 + put 放：工厂把生产出来的东西不断放出去，放出去多少就是产量 → 产量；产出。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-15",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/",
+      "cardIndex": 15,
+      "heading": "Consumption 消费量",
+      "word": "Consumption",
+      "lemmas": [
+        "consumption"
+      ],
+      "ipa": "",
+      "pos": "",
+      "meaning": "消费量",
+      "memory": "consume 消费 + tion 名词后缀：消费量。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-16",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/",
+      "cardIndex": 16,
+      "heading": "Purpose  n. 目的；用途",
+      "word": "Purpose",
+      "lemmas": [
+        "purpose"
+      ],
+      "ipa": "/ˈpɜːrpəs/",
+      "pos": "n.",
+      "meaning": "目的；用途",
+      "memory": "pur 扑 + pose 姿势：突然扑过去摆出一个 pose，你这么做肯定有自己的目的 → 目的；用途。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-17",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/",
+      "cardIndex": 17,
+      "heading": "Destination  n. 目的地；去向",
+      "word": "Destination",
+      "lemmas": [
+        "destination"
+      ],
+      "ipa": "/ˌdestɪˈneɪʃən/",
+      "pos": "n.",
+      "meaning": "目的地；去向",
+      "memory": "best 最好的 + i 我 + nation 国家：我想去“最好的国家”，那个国家就是我要到达的地方 → 目的地；去向。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-19",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/",
+      "cardIndex": 19,
+      "heading": "Attitude(s) 态度",
+      "word": "Attitude(s)",
+      "lemmas": [
+        "attitude"
+      ],
+      "ipa": "",
+      "pos": "",
+      "meaning": "态度",
+      "memory": "at 爱 + ti 踢 + tu 兔 + de 的：“爱踢兔的”，你对这种行为怎么看？你的看法就是你的态度 → 态度；看法。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-20",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/",
+      "cardIndex": 20,
+      "heading": "Satisfaction 满意度",
+      "word": "Satisfaction",
+      "lemmas": [
+        "satisfaction"
+      ],
+      "ipa": "",
+      "pos": "",
+      "meaning": "满意度",
+      "memory": "sat 坐下 + is 是 + fact 事实 + ion 名词后缀：终于坐下来确认“这就是事实”，心里很满意 → 满意；满意度。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-21",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/",
+      "cardIndex": 21,
+      "heading": "Factor(s) 因素",
+      "word": "Factor(s)",
+      "lemmas": [
+        "factor"
+      ],
+      "ipa": "",
+      "pos": "",
+      "meaning": "因素",
+      "memory": "fact 事实 + or 或者：这个 fact 或者另一个 fact，都可能影响最终结果，这些都是影响结果的因素 → 因素；要素。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-22",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/",
+      "cardIndex": 22,
+      "heading": "View(s) 看法；观点",
+      "word": "View(s)",
+      "lemmas": [
+        "view"
+      ],
+      "ipa": "",
+      "pos": "",
+      "meaning": "看法；观点",
+      "memory": "view 看；观看：你“怎么看”一件事情，就代表你对它有什么看法 → 观点；看法。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-23",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/",
+      "cardIndex": 23,
+      "heading": "Acceptance 接受度",
+      "word": "Acceptance",
+      "lemmas": [
+        "acceptance"
+      ],
+      "ipa": "",
+      "pos": "",
+      "meaning": "接受度",
+      "memory": "accept 接受 + ance 名词后缀：有多少人愿意 accept，就可以看出大家的接受程度 → 接受；接受度。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/#word-24",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/central-words/",
+      "cardIndex": 24,
+      "heading": "Concern(s) 担忧；关注点",
+      "word": "Concern(s)",
+      "lemmas": [
+        "concern"
+      ],
+      "ipa": "",
+      "pos": "",
+      "meaning": "担忧；关注点",
+      "memory": "con 一起 + cer“sir先生” + n 你：先生们都到一起，说明大家都很担忧、很关注你的情况 → 担忧；关注。"
+    }
+  ],
+  "detailVersion": "20260911-chart-detail1"
+}

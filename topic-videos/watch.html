@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>主题词预测视频 · 播放</title>
+<link rel="stylesheet" href="static/style.css">
+</head>
+<body data-video-base=".">
+<main class="watch-main">
+<a class="back" href="index.html">‹ 返回视频目录</a>
+<header><div class="eyebrow" id="lesson-label">主题词预测视频</div><h1 id="lesson-title">正在打开课程…</h1><p id="lesson-duration"></p></header>
+<div class="player-shell"><video id="player" controls playsinline preload="metadata" aria-label="课程视频播放器"></video></div>
+<div class="player-toolbar"><label for="rate">播放速度</label><select id="rate"><option value="0.75">0.75 倍</option><option value="1" selected>1 倍</option><option value="1.25">1.25 倍</option><option value="1.5">1.5 倍</option><option value="2">2 倍</option></select><span id="playback-state" role="status">正在打开课程</span></div>
+<div id="error" class="error" hidden></div>
+<button id="retry" hidden>重新加载视频</button>
+<p class="hint">视频已保存到本地，无需联网。可拖动进度条跳转，或全屏观看。</p>
+</main>
+<script>
+(function(){
+  var lessons = {
+    "1": {label:"第一次", title:"大作文图表", duration:"1 小时 28 分 20 秒 · 720p"},
+    "2": {label:"第二次", title:"小作文书信", duration:"1 小时 32 分 03 秒 · 720p"},
+    "3": {label:"第三次", title:"大作文漫画文字材料", duration:"1 小时 19 分 21 秒 · 720p"},
+    "4": {label:"第四次", title:"小作文告示", duration:"44 分 24 秒 · 720p"},
+    "5": {label:"第五次", title:"大作文图表2", duration:"1 小时 1 分 07 秒 · 720p"},
+    "6": {label:"第六次", title:"大作文图表", duration:"1 小时 2 分 10 秒 · 720p"}
+  };
+  var id = new URLSearchParams(location.search).get("lesson");
+  var lesson = lessons[id];
+  var player = document.getElementById("player");
+  var state = document.getElementById("playback-state");
+  var error = document.getElementById("error");
+  var retry = document.getElementById("retry");
+  var rate = document.getElementById("rate");
+  if (!lesson) {
+    document.getElementById("lesson-title").textContent = "未找到这节课程";
+    state.textContent = "请返回目录重新选择";
+    document.querySelector(".player-shell").hidden = true;
+    rate.disabled = true;
+    return;
+  }
+  document.title = lesson.label + " · " + lesson.title;
+  document.getElementById("lesson-label").textContent = "主题词预测视频 · " + lesson.label;
+  document.getElementById("lesson-title").textContent = lesson.title;
+  document.getElementById("lesson-duration").textContent = lesson.duration;
+  function time(s){ s=Math.floor(s||0); return [Math.floor(s/3600),Math.floor(s/60)%60,s%60].map(function(x){return String(x).padStart(2,"0");}).join(":"); }
+  function update(){ if (isFinite(player.duration)) state.textContent = (player.paused?"已暂停":"播放中") + " · " + time(player.currentTime) + " / " + time(player.duration); }
+  function load(resume){
+    var position = resume ? player.currentTime : 0;
+    var speed = Number(rate.value) || 1;
+    error.hidden = true; retry.hidden = true;
+    state.textContent = "正在打开课程";
+    player.addEventListener("loadedmetadata", function(){
+      if (position > 0) player.currentTime = position;
+      player.playbackRate = speed; update();
+    }, {once:true});
+    player.src = "media/lesson" + id + ".mp4";
+    player.load();
+  }
+  player.addEventListener("play", function(){ state.textContent = "正在播放"; });
+  player.addEventListener("pause", function(){ if(!player.ended) state.textContent = "已暂停"; });
+  player.addEventListener("ended", function(){ state.textContent = "已播放完毕"; });
+  player.addEventListener("waiting", function(){ state.textContent = "正在缓冲"; });
+  player.addEventListener("playing", function(){ update(); });
+  player.addEventListener("timeupdate", update);
+  player.addEventListener("ratechange", function(){ rate.value = String(player.playbackRate); });
+  player.addEventListener("error", function(){ error.textContent = "视频暂时无法播放，请点“重新加载视频”重试。"; error.hidden = false; retry.hidden = false; state.textContent = "加载失败"; });
+  rate.addEventListener("change", function(){ player.playbackRate = Number(rate.value); });
+  retry.addEventListener("click", function(){ load(true); });
+  load(false);
+})();
+</script>
+</body></html>

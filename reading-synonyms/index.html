@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><!--bf-offline--><script>window.__BG="../../..";</script><script src="../../../_offline-data.js"></script><script src="./_api-data.js"></script><script src="../../../_offline-api.js"></script><!--/bf-offline-->
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>阅读同义词替换 · 八哥学习中心</title>
+  <link rel="stylesheet" href="style.noon-20261116.css?v=20261116.noon.1">
+  <script defer src="audio-player.noon-20261116.js?v=20261116.noon.1"></script>
+  <script defer src="phonetics.noon-20261116.js?v=20261116.noon.1"></script>
+  <script defer src="exam-client.noon-20261116.js?v=20261116.noon.1"></script>
+  <script defer src="app.noon-20261116.js?v=20261116.noon.1"></script>
+</head>
+<body>
+  <main id="app" tabindex="-1"><p class="loading" role="status">正在载入学习内容……</p></main>
+  <div id="notice" role="alert" hidden></div>
+<script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

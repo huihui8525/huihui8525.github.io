@@ -1,0 +1,1334 @@
+{
+  "title": "图表类万能模板",
+  "blocks": [
+    {
+      "id": "dynamic",
+      "title": "第一段 · 描述动态图",
+      "displayText": "The chart presents data concerning 【图表主题】. As can be seen, the figure for 【变量一】 rose/fell from 【起点数值】 in 【起始年份】 to 【终点数值】 in 【结束年份】. Meanwhile, the figure for 【变量二】 increased/decreased from 【起点数值】 to 【终点数值】 during the same period.",
+      "translation": "图表呈现了与图表主题相关的数据。可以看出，变量一的数据由起始年份的起点数值上升或下降至结束年份的终点数值。与此同时，变量二的数据在同一时期由起点数值增加或减少至终点数值。",
+      "wordTips": true,
+      "audioSrc": "/baoge/reading-review/writing-templates/universal-templates/instant/dynamic-instant.m4a"
+    },
+    {
+      "id": "policy",
+      "title": "第二段 · 从中获益＋政府政策＋观念转变",
+      "displayText": "Several factors may account for this pattern. First and foremost, the pattern can be partly explained by the tangible benefits, including 【获益A】, 【获益B】 and 【获益C】. At the institutional level, supportive policies and sustained public investment have created favorable conditions for the expansion of 【相关设施或服务】. Equally important, changing attitudes and priorities regarding X have led people to place greater emphasis on 【重视内容】.",
+      "translation": "有多种因素可以解释这一数据格局。首先，这一格局可以部分归因于实际益处，包括获益A、获益B和获益C。在制度层面，支持性政策与持续的公共投入，为相关设施或服务的扩展创造了有利条件。同样重要的是，观念与关注重点的变化使人们更重视重视内容。",
+      "wordTips": true,
+      "audioSrc": "/baoge/reading-review/writing-templates/universal-templates/instant/policy-instant.m4a",
+      "wordEntries": [
+        {
+          "surface": "Several",
+          "start": 0,
+          "end": 7,
+          "meaning": "几个；若干",
+          "memory": "记 several factors“几个因素”；表示不止一个，但数量不很多。"
+        },
+        {
+          "surface": "factors",
+          "start": 8,
+          "end": 15,
+          "meaning": "因素",
+          "memory": "抓住 fact“事实”：几个事实共同影响结果，就是 several factors“几个因素”。这是拼写联想。"
+        },
+        {
+          "surface": "may",
+          "start": 16,
+          "end": 19,
+          "meaning": "可能",
+          "memory": "may account for＝可能解释；用 may 表示这是对原因的合理推测。"
+        },
+        {
+          "surface": "account",
+          "start": 20,
+          "end": 27,
+          "meaning": "解释；说明（account for）",
+          "memory": "联想 count“算”：把来龙去脉算清楚，就能解释原因。account for this pattern＝解释这种格局。"
+        },
+        {
+          "surface": "for",
+          "start": 28,
+          "end": 31,
+          "meaning": "与 account 组成“解释”",
+          "memory": "把 account for 整体记成“解释”：several factors may account for…＝几个因素可能解释……。"
+        },
+        {
+          "surface": "this",
+          "start": 32,
+          "end": 36,
+          "meaning": "这个；这种",
+          "memory": "this 指刚说过的内容；this pattern＝这种格局，this way＝这种方式。"
+        },
+        {
+          "surface": "pattern",
+          "start": 37,
+          "end": 44,
+          "meaning": "图表所呈现的格局；趋势特征",
+          "memory": "把 pattern 和图案联系记：重复出现的图案有固定规律，数据呈现出的规律也叫 pattern。"
+        },
+        {
+          "surface": "First",
+          "start": 46,
+          "end": 51,
+          "meaning": "首先",
+          "memory": "first＝第一，foremost＝最重要的；First and foremost＝首先，最重要的是。"
+        },
+        {
+          "surface": "and",
+          "start": 52,
+          "end": 55,
+          "meaning": "和；并且",
+          "memory": "把 and 看成一座小桥，连接同类内容：growth and innovation＝增长和创新。"
+        },
+        {
+          "surface": "foremost",
+          "start": 56,
+          "end": 64,
+          "meaning": "最重要的；首要的",
+          "memory": "fore 联想“前面”，most＝最；把最重要的理由放在前面 → First and foremost“首先，最重要的是”。"
+        },
+        {
+          "surface": "the",
+          "start": 66,
+          "end": 69,
+          "meaning": "这；该；表示特指",
+          "memory": "the 指读者能确定的对象：the chart＝该图表，the topic＝前面提到的那个话题。"
+        },
+        {
+          "surface": "pattern",
+          "start": 70,
+          "end": 77,
+          "meaning": "图表所呈现的格局；趋势特征",
+          "memory": "把 pattern 和图案联系记：重复出现的图案有固定规律，数据呈现出的规律也叫 pattern。"
+        },
+        {
+          "surface": "can",
+          "start": 78,
+          "end": 81,
+          "meaning": "能够；可以",
+          "memory": "can 后面接动词原形：can bring＝能带来，can help＝能帮助。"
+        },
+        {
+          "surface": "be",
+          "start": 82,
+          "end": 84,
+          "meaning": "是；被（随搭配判断）",
+          "memory": "be 后接过去分词常表示“被”：be explained＝被解释，be met＝得到满足。和后面的词连起来记。"
+        },
+        {
+          "surface": "partly",
+          "start": 85,
+          "end": 91,
+          "meaning": "部分地；在一定程度上",
+          "memory": "part＝部分，加 -ly：partly explained＝可以部分地得到解释。"
+        },
+        {
+          "surface": "explained",
+          "start": 92,
+          "end": 101,
+          "meaning": "被解释；得到说明",
+          "memory": "plain 可表示“清楚明白的”；联想把事情说得 plain、说明白 → explain。explained 是其过去分词。"
+        },
+        {
+          "surface": "by",
+          "start": 102,
+          "end": 104,
+          "meaning": "由；通过",
+          "memory": "be explained by…＝可以用……来解释；by 后面接解释这一现象的原因。"
+        },
+        {
+          "surface": "the",
+          "start": 105,
+          "end": 108,
+          "meaning": "这；该；表示特指",
+          "memory": "the 指读者能确定的对象：the chart＝该图表，the topic＝前面提到的那个话题。"
+        },
+        {
+          "surface": "tangible",
+          "start": 109,
+          "end": 117,
+          "meaning": "切实的；可感知的",
+          "memory": "tang 联想“烫”：能烫到手、能真实感受到 → tangible“切实的、可感知的”。这是记忆联想。"
+        },
+        {
+          "surface": "benefits",
+          "start": 118,
+          "end": 126,
+          "meaning": "益处；好处",
+          "memory": "记 benefit from“从……中获益”：能从一件事中得到的好处，就是它的 benefits。"
+        },
+        {
+          "surface": "including",
+          "start": 128,
+          "end": 137,
+          "meaning": "包括",
+          "memory": "include＝包括；including 后列出具体项目，比如 including A, B and C＝包括 A、B 和 C。"
+        },
+        {
+          "surface": "and",
+          "start": 151,
+          "end": 154,
+          "meaning": "和；并且",
+          "memory": "把 and 看成一座小桥，连接同类内容：growth and innovation＝增长和创新。"
+        },
+        {
+          "surface": "At",
+          "start": 162,
+          "end": 164,
+          "meaning": "在……层面",
+          "memory": "at the…level＝在……层面；institutional level＝制度层面。"
+        },
+        {
+          "surface": "the",
+          "start": 165,
+          "end": 168,
+          "meaning": "这；该；表示特指",
+          "memory": "the 指读者能确定的对象：the chart＝该图表，the topic＝前面提到的那个话题。"
+        },
+        {
+          "surface": "institutional",
+          "start": 169,
+          "end": 182,
+          "meaning": "制度层面的；机构的",
+          "memory": "institution＝制度、机构；institutional 是形容词。institutional level＝制度层面。"
+        },
+        {
+          "surface": "level",
+          "start": 183,
+          "end": 188,
+          "meaning": "层面；水平",
+          "memory": "level 像一层台阶；at the institutional level＝在制度这一层面。"
+        },
+        {
+          "surface": "supportive",
+          "start": 190,
+          "end": 200,
+          "meaning": "支持性的；扶持性的",
+          "memory": "support＝支持，-ive 变成形容词；supportive policies＝扶持性政策。"
+        },
+        {
+          "surface": "policies",
+          "start": 201,
+          "end": 209,
+          "meaning": "政策（复数）",
+          "memory": "联想 police“警察”执行 policy“政策”；policy 的复数把 y 变为 -ies：policies。"
+        },
+        {
+          "surface": "and",
+          "start": 210,
+          "end": 213,
+          "meaning": "和；并且",
+          "memory": "把 and 看成一座小桥，连接同类内容：growth and innovation＝增长和创新。"
+        },
+        {
+          "surface": "sustained",
+          "start": 214,
+          "end": 223,
+          "meaning": "持续的；持久的",
+          "memory": "sustain＝维持；一直维持下去 → sustained“持续的”。sustained investment＝持续投入。"
+        },
+        {
+          "surface": "public",
+          "start": 224,
+          "end": 230,
+          "meaning": "公共的；公众的",
+          "memory": "记 public services“公共服务”；public investment＝公共投入。"
+        },
+        {
+          "surface": "investment",
+          "start": 231,
+          "end": 241,
+          "meaning": "投资；投入",
+          "memory": "invest＝投资，-ment 变成名词；public investment＝公共投入。"
+        },
+        {
+          "surface": "have",
+          "start": 242,
+          "end": 246,
+          "meaning": "已经（与 created 构成完成时）",
+          "memory": "have created＝已经创造；这里 have 是完成时的助动词。"
+        },
+        {
+          "surface": "created",
+          "start": 247,
+          "end": 254,
+          "meaning": "创造了；形成了",
+          "memory": "create＝创造；加 -d 成 created。have created conditions＝已经创造了条件。"
+        },
+        {
+          "surface": "favorable",
+          "start": 255,
+          "end": 264,
+          "meaning": "有利的",
+          "memory": "favor 有“支持”的意思：条件在“支持”你做成一件事，就是 favorable“有利的”。"
+        },
+        {
+          "surface": "conditions",
+          "start": 265,
+          "end": 275,
+          "meaning": "条件",
+          "memory": "condition＝条件，复数 conditions 表示多方面条件；create favorable conditions＝创造有利条件。"
+        },
+        {
+          "surface": "for",
+          "start": 276,
+          "end": 279,
+          "meaning": "有利于；为……提供条件",
+          "memory": "conditions for…＝开展某事的条件；conditions for the expansion＝有利于扩张的条件。"
+        },
+        {
+          "surface": "the",
+          "start": 280,
+          "end": 283,
+          "meaning": "这；该；表示特指",
+          "memory": "the 指读者能确定的对象：the chart＝该图表，the topic＝前面提到的那个话题。"
+        },
+        {
+          "surface": "expansion",
+          "start": 284,
+          "end": 293,
+          "meaning": "扩张；扩大",
+          "memory": "expand＝扩大，expansion 是相应的名词；设施越建越多，就是 the expansion of facilities。"
+        },
+        {
+          "surface": "of",
+          "start": 294,
+          "end": 296,
+          "meaning": "……的；连接名词关系",
+          "memory": "the value of…＝……的价值；把 of 前后的名词连起来理解。"
+        },
+        {
+          "surface": "Equally",
+          "start": 308,
+          "end": 315,
+          "meaning": "同样地；同等地",
+          "memory": "equal＝相等的，加 -ly 变为副词；两件事一样重要 → equally important“同样重要”。"
+        },
+        {
+          "surface": "important",
+          "start": 316,
+          "end": 325,
+          "meaning": "重要的",
+          "memory": "用同一词族记：important“重要的”→ importance“重要性”。equally important＝同样重要。"
+        },
+        {
+          "surface": "changing",
+          "start": 327,
+          "end": 335,
+          "meaning": "正在变化的；不断转变的",
+          "memory": "change＝改变；加 -ing，表示变化正在发生。changing attitudes＝不断转变的观念。"
+        },
+        {
+          "surface": "attitudes",
+          "start": 336,
+          "end": 345,
+          "meaning": "态度；观念",
+          "memory": "记 attitude to/towards…“对……的态度”；看待同一件事的方式不同，attitudes 就不同。"
+        },
+        {
+          "surface": "and",
+          "start": 346,
+          "end": 349,
+          "meaning": "和；并且",
+          "memory": "把 and 看成一座小桥，连接同类内容：growth and innovation＝增长和创新。"
+        },
+        {
+          "surface": "priorities",
+          "start": 350,
+          "end": 360,
+          "meaning": "优先事项；关注重点",
+          "memory": "priority 联想“排我第一”：排在第一、要优先处理的事，就是优先事项。priorities 是复数。"
+        },
+        {
+          "surface": "regarding",
+          "start": 361,
+          "end": 370,
+          "meaning": "关于；就……而言",
+          "memory": "regard＝关注、看待；regarding 后接正在关注的话题 → 关于……。"
+        },
+        {
+          "surface": "have",
+          "start": 373,
+          "end": 377,
+          "meaning": "已经（与 led 构成完成时）",
+          "memory": "have led＝已经促使；led 是 lead 的过去分词。"
+        },
+        {
+          "surface": "led",
+          "start": 378,
+          "end": 381,
+          "meaning": "促使；引导（lead 的过去分词）",
+          "memory": "lead＝引导、促使；have led people to…＝已经促使人们去……。led 是 lead 的过去分词。"
+        },
+        {
+          "surface": "people",
+          "start": 382,
+          "end": 388,
+          "meaning": "人们",
+          "memory": "记 people and society“人们与社会”；people 本身就表示复数的人。"
+        },
+        {
+          "surface": "to",
+          "start": 389,
+          "end": 391,
+          "meaning": "引出被促使去做的动作",
+          "memory": "lead people to do…＝促使人们做……；这里是促使人们更加重视某事。"
+        },
+        {
+          "surface": "place",
+          "start": 392,
+          "end": 397,
+          "meaning": "给予重视；把重点放在……上",
+          "memory": "place＝放置；把更大的 emphasis“强调”放到某事上 → place greater emphasis on“更加重视”。"
+        },
+        {
+          "surface": "greater",
+          "start": 398,
+          "end": 405,
+          "meaning": "更大的；更多的（重视）",
+          "memory": "great＝大的，-er 表示“更”；greater emphasis＝更大程度的重视。"
+        },
+        {
+          "surface": "emphasis",
+          "start": 406,
+          "end": 414,
+          "meaning": "重视；强调",
+          "memory": "place emphasis on＝把重点放在……上；加 greater 就是“更加重视”。"
+        },
+        {
+          "surface": "on",
+          "start": 415,
+          "end": 417,
+          "meaning": "对……；把重点放在……上",
+          "memory": "place greater emphasis on…＝更加重视……；on 后面接被重视的内容。"
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "title": "第二段 · 从中获益＋科技行业＋观念转变",
+      "displayText": "Several factors may account for this pattern. First and foremost, the pattern can be partly explained by the tangible benefits, including 【获益A】, 【获益B】 and 【获益C】. On the supply side, technological advances have fueled growth and innovation in the X industry / sector, making its products and services more efficient, reliable and affordable. Equally important, changing attitudes and priorities regarding X have led people to place greater emphasis on 【重视内容】.",
+      "translation": "有多种因素可以解释这一数据格局。首先，这一格局可以部分归因于实际益处，包括获益A、获益B和获益C。在供给端，科技进步推动了X行业或领域的增长与创新，使其产品和服务更加高效、可靠且价格可负担。同样重要的是，与X相关的观念与关注重点的变化，使人们更加重视重视内容。",
+      "wordTips": true,
+      "audioSrc": "/baoge/reading-review/writing-templates/universal-templates/instant/technology-instant.m4a",
+      "wordEntries": [
+        {
+          "surface": "Several",
+          "start": 0,
+          "end": 7,
+          "meaning": "几个；若干",
+          "memory": "记 several factors“几个因素”；表示不止一个，但数量不很多。"
+        },
+        {
+          "surface": "factors",
+          "start": 8,
+          "end": 15,
+          "meaning": "因素",
+          "memory": "抓住 fact“事实”：几个事实共同影响结果，就是 several factors“几个因素”。这是拼写联想。"
+        },
+        {
+          "surface": "may",
+          "start": 16,
+          "end": 19,
+          "meaning": "可能",
+          "memory": "may account for＝可能解释；用 may 表示这是对原因的合理推测。"
+        },
+        {
+          "surface": "account",
+          "start": 20,
+          "end": 27,
+          "meaning": "解释；说明（account for）",
+          "memory": "联想 count“算”：把来龙去脉算清楚，就能解释原因。account for this pattern＝解释这种格局。"
+        },
+        {
+          "surface": "for",
+          "start": 28,
+          "end": 31,
+          "meaning": "与 account 组成“解释”",
+          "memory": "把 account for 整体记成“解释”：several factors may account for…＝几个因素可能解释……。"
+        },
+        {
+          "surface": "this",
+          "start": 32,
+          "end": 36,
+          "meaning": "这个；这种",
+          "memory": "this 指刚说过的内容；this pattern＝这种格局，this way＝这种方式。"
+        },
+        {
+          "surface": "pattern",
+          "start": 37,
+          "end": 44,
+          "meaning": "图表所呈现的格局；趋势特征",
+          "memory": "把 pattern 和图案联系记：重复出现的图案有固定规律，数据呈现出的规律也叫 pattern。"
+        },
+        {
+          "surface": "First",
+          "start": 46,
+          "end": 51,
+          "meaning": "首先",
+          "memory": "first＝第一，foremost＝最重要的；First and foremost＝首先，最重要的是。"
+        },
+        {
+          "surface": "and",
+          "start": 52,
+          "end": 55,
+          "meaning": "和；并且",
+          "memory": "把 and 看成一座小桥，连接同类内容：growth and innovation＝增长和创新。"
+        },
+        {
+          "surface": "foremost",
+          "start": 56,
+          "end": 64,
+          "meaning": "最重要的；首要的",
+          "memory": "fore 联想“前面”，most＝最；把最重要的理由放在前面 → First and foremost“首先，最重要的是”。"
+        },
+        {
+          "surface": "the",
+          "start": 66,
+          "end": 69,
+          "meaning": "这；该；表示特指",
+          "memory": "the 指读者能确定的对象：the chart＝该图表，the topic＝前面提到的那个话题。"
+        },
+        {
+          "surface": "pattern",
+          "start": 70,
+          "end": 77,
+          "meaning": "图表所呈现的格局；趋势特征",
+          "memory": "把 pattern 和图案联系记：重复出现的图案有固定规律，数据呈现出的规律也叫 pattern。"
+        },
+        {
+          "surface": "can",
+          "start": 78,
+          "end": 81,
+          "meaning": "能够；可以",
+          "memory": "can 后面接动词原形：can bring＝能带来，can help＝能帮助。"
+        },
+        {
+          "surface": "be",
+          "start": 82,
+          "end": 84,
+          "meaning": "是；被（随搭配判断）",
+          "memory": "be 后接过去分词常表示“被”：be explained＝被解释，be met＝得到满足。和后面的词连起来记。"
+        },
+        {
+          "surface": "partly",
+          "start": 85,
+          "end": 91,
+          "meaning": "部分地；在一定程度上",
+          "memory": "part＝部分，加 -ly：partly explained＝可以部分地得到解释。"
+        },
+        {
+          "surface": "explained",
+          "start": 92,
+          "end": 101,
+          "meaning": "被解释；得到说明",
+          "memory": "plain 可表示“清楚明白的”；联想把事情说得 plain、说明白 → explain。explained 是其过去分词。"
+        },
+        {
+          "surface": "by",
+          "start": 102,
+          "end": 104,
+          "meaning": "由；通过",
+          "memory": "be explained by…＝可以用……来解释；by 后面接解释这一现象的原因。"
+        },
+        {
+          "surface": "the",
+          "start": 105,
+          "end": 108,
+          "meaning": "这；该；表示特指",
+          "memory": "the 指读者能确定的对象：the chart＝该图表，the topic＝前面提到的那个话题。"
+        },
+        {
+          "surface": "tangible",
+          "start": 109,
+          "end": 117,
+          "meaning": "切实的；可感知的",
+          "memory": "tang 联想“烫”：能烫到手、能真实感受到 → tangible“切实的、可感知的”。这是记忆联想。"
+        },
+        {
+          "surface": "benefits",
+          "start": 118,
+          "end": 126,
+          "meaning": "益处；好处",
+          "memory": "记 benefit from“从……中获益”：能从一件事中得到的好处，就是它的 benefits。"
+        },
+        {
+          "surface": "including",
+          "start": 128,
+          "end": 137,
+          "meaning": "包括",
+          "memory": "include＝包括；including 后列出具体项目，比如 including A, B and C＝包括 A、B 和 C。"
+        },
+        {
+          "surface": "and",
+          "start": 151,
+          "end": 154,
+          "meaning": "和；并且",
+          "memory": "把 and 看成一座小桥，连接同类内容：growth and innovation＝增长和创新。"
+        },
+        {
+          "surface": "On",
+          "start": 162,
+          "end": 164,
+          "meaning": "在……一方；在……端",
+          "memory": "on the supply side＝在供给端；把 supply side“供给这一边”连起来记。"
+        },
+        {
+          "surface": "the",
+          "start": 165,
+          "end": 168,
+          "meaning": "这；该；表示特指",
+          "memory": "the 指读者能确定的对象：the chart＝该图表，the topic＝前面提到的那个话题。"
+        },
+        {
+          "surface": "supply",
+          "start": 169,
+          "end": 175,
+          "meaning": "供给；供应",
+          "memory": "记 supply and demand“供给与需求”；on the supply side＝在供给端。"
+        },
+        {
+          "surface": "side",
+          "start": 176,
+          "end": 180,
+          "meaning": "一方；一侧",
+          "memory": "side＝一边；on the supply side＝在供给这一边，即“在供给端”。"
+        },
+        {
+          "surface": "technological",
+          "start": 182,
+          "end": 195,
+          "meaning": "科技的；技术的",
+          "memory": "technology＝技术、科技；technological 是相应的形容词，technological advances＝技术进步。"
+        },
+        {
+          "surface": "advances",
+          "start": 196,
+          "end": 204,
+          "meaning": "进步；进展",
+          "memory": "advance 中间有 van“面包车”：车向前开，技术向前走 → 进步。advances 是名词复数。"
+        },
+        {
+          "surface": "have",
+          "start": 205,
+          "end": 209,
+          "meaning": "已经（与 fueled 构成完成时）",
+          "memory": "have fueled＝已经推动；这里 have 是完成时的助动词。"
+        },
+        {
+          "surface": "fueled",
+          "start": 210,
+          "end": 216,
+          "meaning": "推动了；促进了",
+          "memory": "fuel＝燃料：给机器加燃料能推动它前进，给行业“加燃料”就是推动行业发展。"
+        },
+        {
+          "surface": "growth",
+          "start": 217,
+          "end": 223,
+          "meaning": "增长；成长",
+          "memory": "grow＝生长，growth 是相应的名词；personal growth＝个人成长。"
+        },
+        {
+          "surface": "and",
+          "start": 224,
+          "end": 227,
+          "meaning": "和；并且",
+          "memory": "把 and 看成一座小桥，连接同类内容：growth and innovation＝增长和创新。"
+        },
+        {
+          "surface": "innovation",
+          "start": 228,
+          "end": 238,
+          "meaning": "创新",
+          "memory": "抓住 nov，联想 new“新的”：创造新东西、新方法 → innovation“创新”。"
+        },
+        {
+          "surface": "in",
+          "start": 239,
+          "end": 241,
+          "meaning": "在……行业中",
+          "memory": "in the…industry / sector＝在……行业中；此处说明增长和创新发生在哪个行业。"
+        },
+        {
+          "surface": "the",
+          "start": 242,
+          "end": 245,
+          "meaning": "这；该；表示特指",
+          "memory": "the 指读者能确定的对象：the chart＝该图表，the topic＝前面提到的那个话题。"
+        },
+        {
+          "surface": "industry",
+          "start": 248,
+          "end": 256,
+          "meaning": "行业；产业",
+          "memory": "记 the technology industry“科技行业”；industry 可以指某一类生产或服务行业。"
+        },
+        {
+          "surface": "sector",
+          "start": 259,
+          "end": 265,
+          "meaning": "行业；领域",
+          "memory": "把整个经济想成分成几块，每一块就是一个 sector“行业、领域”；这里和 industry 二选一。"
+        },
+        {
+          "surface": "making",
+          "start": 267,
+          "end": 273,
+          "meaning": "使得；让……变得",
+          "memory": "make something better＝使某物变得更好；making its products more efficient＝使其产品更加高效。"
+        },
+        {
+          "surface": "its",
+          "start": 274,
+          "end": 277,
+          "meaning": "它的；指该行业的",
+          "memory": "its 回指前面的 X industry / sector“某个行业”；its products and services＝该行业的产品和服务。"
+        },
+        {
+          "surface": "products",
+          "start": 278,
+          "end": 286,
+          "meaning": "产品",
+          "memory": "produce＝生产，product＝生产出来的产品；products 是复数。"
+        },
+        {
+          "surface": "and",
+          "start": 287,
+          "end": 290,
+          "meaning": "和；并且",
+          "memory": "把 and 看成一座小桥，连接同类内容：growth and innovation＝增长和创新。"
+        },
+        {
+          "surface": "services",
+          "start": 291,
+          "end": 299,
+          "meaning": "服务",
+          "memory": "serve＝服务，service 是名词；products and services＝产品和服务。"
+        },
+        {
+          "surface": "more",
+          "start": 300,
+          "end": 304,
+          "meaning": "更；更多的",
+          "memory": "more 加形容词或副词常表示“更”：more efficient＝更高效；加名词表示“更多”：more support＝更多支持。"
+        },
+        {
+          "surface": "efficient",
+          "start": 305,
+          "end": 314,
+          "meaning": "高效的",
+          "memory": "联系 efficiency“效率”记；efficient 强调省时间、省力气、效率高。efficient services＝高效的服务。"
+        },
+        {
+          "surface": "reliable",
+          "start": 316,
+          "end": 324,
+          "meaning": "可靠的",
+          "memory": "rely＝依赖、信赖；能让你放心 rely on“依赖”的，就是 reliable“可靠的”。"
+        },
+        {
+          "surface": "and",
+          "start": 325,
+          "end": 328,
+          "meaning": "和；并且",
+          "memory": "把 and 看成一座小桥，连接同类内容：growth and innovation＝增长和创新。"
+        },
+        {
+          "surface": "affordable",
+          "start": 329,
+          "end": 339,
+          "meaning": "负担得起的；价格可承受的",
+          "memory": "afford＝买得起，-able＝能够……的：能够买得起的 → affordable。记 affordable products“买得起的产品”。"
+        },
+        {
+          "surface": "Equally",
+          "start": 341,
+          "end": 348,
+          "meaning": "同样地；同等地",
+          "memory": "equal＝相等的，加 -ly 变为副词；两件事一样重要 → equally important“同样重要”。"
+        },
+        {
+          "surface": "important",
+          "start": 349,
+          "end": 358,
+          "meaning": "重要的",
+          "memory": "用同一词族记：important“重要的”→ importance“重要性”。equally important＝同样重要。"
+        },
+        {
+          "surface": "changing",
+          "start": 360,
+          "end": 368,
+          "meaning": "正在变化的；不断转变的",
+          "memory": "change＝改变；加 -ing，表示变化正在发生。changing attitudes＝不断转变的观念。"
+        },
+        {
+          "surface": "attitudes",
+          "start": 369,
+          "end": 378,
+          "meaning": "态度；观念",
+          "memory": "记 attitude to/towards…“对……的态度”；看待同一件事的方式不同，attitudes 就不同。"
+        },
+        {
+          "surface": "and",
+          "start": 379,
+          "end": 382,
+          "meaning": "和；并且",
+          "memory": "把 and 看成一座小桥，连接同类内容：growth and innovation＝增长和创新。"
+        },
+        {
+          "surface": "priorities",
+          "start": 383,
+          "end": 393,
+          "meaning": "优先事项；关注重点",
+          "memory": "priority 联想“排我第一”：排在第一、要优先处理的事，就是优先事项。priorities 是复数。"
+        },
+        {
+          "surface": "regarding",
+          "start": 394,
+          "end": 403,
+          "meaning": "关于；就……而言",
+          "memory": "regard＝关注、看待；regarding 后接正在关注的话题 → 关于……。"
+        },
+        {
+          "surface": "have",
+          "start": 406,
+          "end": 410,
+          "meaning": "已经（与 led 构成完成时）",
+          "memory": "have led＝已经促使；led 是 lead 的过去分词。"
+        },
+        {
+          "surface": "led",
+          "start": 411,
+          "end": 414,
+          "meaning": "促使；引导（lead 的过去分词）",
+          "memory": "lead＝引导、促使；have led people to…＝已经促使人们去……。led 是 lead 的过去分词。"
+        },
+        {
+          "surface": "people",
+          "start": 415,
+          "end": 421,
+          "meaning": "人们",
+          "memory": "记 people and society“人们与社会”；people 本身就表示复数的人。"
+        },
+        {
+          "surface": "to",
+          "start": 422,
+          "end": 424,
+          "meaning": "引出被促使去做的动作",
+          "memory": "lead people to do…＝促使人们做……；这里是促使人们更加重视某事。"
+        },
+        {
+          "surface": "place",
+          "start": 425,
+          "end": 430,
+          "meaning": "给予重视；把重点放在……上",
+          "memory": "place＝放置；把更大的 emphasis“强调”放到某事上 → place greater emphasis on“更加重视”。"
+        },
+        {
+          "surface": "greater",
+          "start": 431,
+          "end": 438,
+          "meaning": "更大的；更多的（重视）",
+          "memory": "great＝大的，-er 表示“更”；greater emphasis＝更大程度的重视。"
+        },
+        {
+          "surface": "emphasis",
+          "start": 439,
+          "end": 447,
+          "meaning": "重视；强调",
+          "memory": "place emphasis on＝把重点放在……上；加 greater 就是“更加重视”。"
+        },
+        {
+          "surface": "on",
+          "start": 448,
+          "end": 450,
+          "meaning": "对……；把重点放在……上",
+          "memory": "place greater emphasis on…＝更加重视……；on 后面接被重视的内容。"
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "title": "第三段 · 总结与评论",
+      "displayText": "Overall, the pattern shown in the chart offers useful insight into the broader implications of this phenomenon for individuals and society. Going forward, greater efforts should be made to improve relevant conditions and provide more effective support in this area, so that people's diverse needs can be better met.",
+      "translation": "总体而言，图表所呈现的格局有助于理解这一现象对个人和社会的更广泛影响。今后，应更加努力地改善相关条件，并在这一领域提供更有效的支持，从而更好地满足人们的多样化需求。",
+      "wordTips": true,
+      "audioSrc": "/baoge/reading-review/writing-templates/universal-templates/instant/conclusion-instant.m4a",
+      "wordEntries": [
+        {
+          "surface": "Overall",
+          "start": 0,
+          "end": 7,
+          "meaning": "总体而言",
+          "memory": "over 联想“看过去”，all＝全部：把全部情况放在一起看 → 总体而言。这是词形联想。"
+        },
+        {
+          "surface": "the",
+          "start": 9,
+          "end": 12,
+          "meaning": "这；该；表示特指",
+          "memory": "the 指读者能确定的对象：the chart＝该图表，the topic＝前面提到的那个话题。"
+        },
+        {
+          "surface": "pattern",
+          "start": 13,
+          "end": 20,
+          "meaning": "图表所呈现的格局；趋势特征",
+          "memory": "把 pattern 和图案联系记：重复出现的图案有固定规律，数据呈现出的规律也叫 pattern。"
+        },
+        {
+          "surface": "shown",
+          "start": 21,
+          "end": 26,
+          "meaning": "呈现的；显示的",
+          "memory": "show＝显示，shown 是过去分词；the pattern shown in the chart＝图表中呈现的格局。"
+        },
+        {
+          "surface": "in",
+          "start": 27,
+          "end": 29,
+          "meaning": "在……中",
+          "memory": "shown in the chart＝图表中呈现的；in 表示数据呈现的位置。"
+        },
+        {
+          "surface": "the",
+          "start": 30,
+          "end": 33,
+          "meaning": "这；该；表示特指",
+          "memory": "the 指读者能确定的对象：the chart＝该图表，the topic＝前面提到的那个话题。"
+        },
+        {
+          "surface": "chart",
+          "start": 34,
+          "end": 39,
+          "meaning": "图表",
+          "memory": "记 bar chart“柱状图”；用图来呈现数字的，就是 chart。"
+        },
+        {
+          "surface": "offers",
+          "start": 40,
+          "end": 46,
+          "meaning": "提供",
+          "memory": "offer＝提供；主语 the pattern 是单数，动词加 -s。offers insight＝提供见解。"
+        },
+        {
+          "surface": "useful",
+          "start": 47,
+          "end": 53,
+          "meaning": "有用的；有益的",
+          "memory": "use＝用途，-ful 联想“充满”：充满用途、能派上用场 → useful“有用的”。"
+        },
+        {
+          "surface": "insight",
+          "start": 54,
+          "end": 61,
+          "meaning": "深入理解；见解",
+          "memory": "in＝在里面，sight＝看见；联想“看到里面”，看得深入 → insight“深入理解、见解”。"
+        },
+        {
+          "surface": "into",
+          "start": 62,
+          "end": 66,
+          "meaning": "对……的深入理解",
+          "memory": "insight＝深入理解；insight into… 连起来表示“对……的深入理解”。"
+        },
+        {
+          "surface": "the",
+          "start": 67,
+          "end": 70,
+          "meaning": "这；该；表示特指",
+          "memory": "the 指读者能确定的对象：the chart＝该图表，the topic＝前面提到的那个话题。"
+        },
+        {
+          "surface": "broader",
+          "start": 71,
+          "end": 78,
+          "meaning": "更广泛的",
+          "memory": "broad＝宽广的，-er 表示“更”；broader significance＝更广泛的意义。"
+        },
+        {
+          "surface": "implications",
+          "start": 79,
+          "end": 91,
+          "meaning": "影响；启示",
+          "memory": "把 implications 和 effects“影响”联系起来：看完图表，再想它对个人、社会意味着什么、会带来什么影响。"
+        },
+        {
+          "surface": "of",
+          "start": 92,
+          "end": 94,
+          "meaning": "……的；连接名词关系",
+          "memory": "the value of…＝……的价值；把 of 前后的名词连起来理解。"
+        },
+        {
+          "surface": "this",
+          "start": 95,
+          "end": 99,
+          "meaning": "这个；这种",
+          "memory": "this 指刚说过的内容；this pattern＝这种格局，this way＝这种方式。"
+        },
+        {
+          "surface": "phenomenon",
+          "start": 100,
+          "end": 110,
+          "meaning": "现象",
+          "memory": "联想拼写 phe＋no＋men＋on：“飞”机上 no men“没有男人”，这是看到的一种现象。这里只作记忆联想。"
+        },
+        {
+          "surface": "for",
+          "start": 111,
+          "end": 114,
+          "meaning": "对……而言",
+          "memory": "implications for…＝对……的影响；这里是对个人和社会的影响。"
+        },
+        {
+          "surface": "individuals",
+          "start": 115,
+          "end": 126,
+          "meaning": "个人；个体",
+          "memory": "individual＝单个的、个人；加 -s 指各个个人。记 individuals and society“个人与社会”。"
+        },
+        {
+          "surface": "and",
+          "start": 127,
+          "end": 130,
+          "meaning": "和；并且",
+          "memory": "把 and 看成一座小桥，连接同类内容：growth and innovation＝增长和创新。"
+        },
+        {
+          "surface": "society",
+          "start": 131,
+          "end": 138,
+          "meaning": "社会",
+          "memory": "和 social“社会的”成对记：society 是名词；individuals and society＝个人与社会。"
+        },
+        {
+          "surface": "Going",
+          "start": 140,
+          "end": 145,
+          "meaning": "与 forward 组成“今后、展望未来”",
+          "memory": "go＝走；going forward 字面像“往前走”，这里引出今后应该采取的行动。"
+        },
+        {
+          "surface": "forward",
+          "start": 146,
+          "end": 153,
+          "meaning": "向前；面向未来",
+          "memory": "going forward＝今后、展望未来。把两词一起记。"
+        },
+        {
+          "surface": "greater",
+          "start": 155,
+          "end": 162,
+          "meaning": "更大的（努力）",
+          "memory": "great＝大的，-er 表示“更”；make greater efforts＝作出更大的努力。"
+        },
+        {
+          "surface": "efforts",
+          "start": 163,
+          "end": 170,
+          "meaning": "努力",
+          "memory": "记 make an effort“作出努力”；greater efforts 就是“更大的努力”。"
+        },
+        {
+          "surface": "should",
+          "start": 171,
+          "end": 177,
+          "meaning": "应该",
+          "memory": "should 后接动词原形；should be made＝应该作出。"
+        },
+        {
+          "surface": "be",
+          "start": 178,
+          "end": 180,
+          "meaning": "被；构成被动表达",
+          "memory": "make efforts＝作出努力；efforts should be made＝应该作出努力。"
+        },
+        {
+          "surface": "made",
+          "start": 181,
+          "end": 185,
+          "meaning": "被作出（make 的过去分词）",
+          "memory": "make efforts＝作出努力；efforts should be made＝应该作出努力。make 变成过去分词 made。"
+        },
+        {
+          "surface": "to",
+          "start": 186,
+          "end": 188,
+          "meaning": "去；用来引出目的",
+          "memory": "make efforts to improve…＝努力去改善……；to 后面接动词原形 improve。"
+        },
+        {
+          "surface": "improve",
+          "start": 189,
+          "end": 196,
+          "meaning": "改善；提高",
+          "memory": "记 improve conditions“改善条件”，把条件从不好变得更好，就是 improve。"
+        },
+        {
+          "surface": "relevant",
+          "start": 197,
+          "end": 205,
+          "meaning": "相关的",
+          "memory": "记 relevant to“与……有关”；relevant conditions 就是与当前主题有关的条件。"
+        },
+        {
+          "surface": "conditions",
+          "start": 206,
+          "end": 216,
+          "meaning": "条件",
+          "memory": "condition＝条件，复数 conditions 表示多方面条件；create favorable conditions＝创造有利条件。"
+        },
+        {
+          "surface": "and",
+          "start": 217,
+          "end": 220,
+          "meaning": "和；并且",
+          "memory": "把 and 看成一座小桥，连接同类内容：growth and innovation＝增长和创新。"
+        },
+        {
+          "surface": "provide",
+          "start": 221,
+          "end": 228,
+          "meaning": "提供",
+          "memory": "记 provide support“提供支持”，把需要的帮助拿出来供别人使用。"
+        },
+        {
+          "surface": "more",
+          "start": 229,
+          "end": 233,
+          "meaning": "更（有效）",
+          "memory": "more effective＝更有效的；provide more effective support＝提供更有效的支持。"
+        },
+        {
+          "surface": "effective",
+          "start": 234,
+          "end": 243,
+          "meaning": "有效的",
+          "memory": "effect＝效果，effective 就是能产生效果的；effective support＝有效支持。"
+        },
+        {
+          "surface": "support",
+          "start": 244,
+          "end": 251,
+          "meaning": "支持；帮助",
+          "memory": "记 support someone“支持某人”；provide support＝提供支持。"
+        },
+        {
+          "surface": "in",
+          "start": 252,
+          "end": 254,
+          "meaning": "在……方面",
+          "memory": "in this area＝在这方面；area 此处表示讨论的领域。"
+        },
+        {
+          "surface": "this",
+          "start": 255,
+          "end": 259,
+          "meaning": "这个；这种",
+          "memory": "this 指刚说过的内容；this pattern＝这种格局，this way＝这种方式。"
+        },
+        {
+          "surface": "area",
+          "start": 260,
+          "end": 264,
+          "meaning": "领域；方面",
+          "memory": "area 可以是一块地区，也可以是一块研究或工作领域；in this area＝在这方面。"
+        },
+        {
+          "surface": "so",
+          "start": 266,
+          "end": 268,
+          "meaning": "以便；从而（so that）",
+          "memory": "so that 连起来引出希望达到的结果：从而让人们的需求得到更好满足。"
+        },
+        {
+          "surface": "that",
+          "start": 269,
+          "end": 273,
+          "meaning": "与 so 组成“以便、从而”",
+          "memory": "so that 引出结果或目的从句；这里不是指“那个”。"
+        },
+        {
+          "surface": "people's",
+          "start": 274,
+          "end": 282,
+          "meaning": "人们的",
+          "memory": "people＝人们，加 's 表示“……的”；people's needs＝人们的需求。"
+        },
+        {
+          "surface": "diverse",
+          "start": 283,
+          "end": 290,
+          "meaning": "多种多样的",
+          "memory": "用拼写联想：di 想 different“不同的”，verse 是“诗句”；不同的诗句各有风格 → 多种多样的。"
+        },
+        {
+          "surface": "needs",
+          "start": 291,
+          "end": 296,
+          "meaning": "需求；需要（名词复数）",
+          "memory": "need＝需要，加 -s 指多种需求；diverse needs＝多样化的需求。"
+        },
+        {
+          "surface": "can",
+          "start": 297,
+          "end": 300,
+          "meaning": "能够；可以",
+          "memory": "can 后面接动词原形：can bring＝能带来，can help＝能帮助。"
+        },
+        {
+          "surface": "be",
+          "start": 301,
+          "end": 303,
+          "meaning": "被；得到（满足）",
+          "memory": "meet needs＝满足需求；needs can be better met＝需求能得到更好满足。"
+        },
+        {
+          "surface": "better",
+          "start": 304,
+          "end": 310,
+          "meaning": "更好地",
+          "memory": "better 是 well 的比较级；better met＝得到更好满足。"
+        },
+        {
+          "surface": "met",
+          "start": 311,
+          "end": 314,
+          "meaning": "得到满足（meet 的过去分词）",
+          "memory": "meet 除了“遇见”，还能表示“满足”；meet needs＝满足需求，needs are met＝需求得到满足。"
+        }
+      ]
+    },
+    {
+      "id": "static",
+      "title": "静态图第一段替换版",
+      "displayText": "The chart presents data concerning 【图表主题】. As can be seen, the figure for 【最高项】 is the highest at 【数值或比例】. By contrast, the figure for 【最低项】 is the lowest at 【数值或比例】.",
+      "translation": "图表呈现了与图表主题相关的数据。可以看出，最高项的数据最高，为数值或比例。相比之下，最低项的数据最低，为数值或比例。",
+      "wordTips": true,
+      "audioSrc": "/baoge/reading-review/writing-templates/universal-templates/instant/static-instant.m4a"
+    }
+  ],
+  "instructions": [
+    "1、记忆密码，区分英语一和英语二，在讲义的后面，英语一的同学就背英语一的，英语二的同学就背英语二的。",
+    "2、此大作文合并模板，模板内容和我们原讲义一模一样，只是把它做了合并，做了简化。英语目标在40分左右的，在职的，零基础的可以背诵这个合并版的，看着更简单，但是目标稍高的还是建议按我们原模板去准备，原模板的原因分析的更丰富，此合并版原因用的相对偏简单，但更万能，好背诵。",
+    "3、英语二的同学可以暂时背诵图表的万能模板以及漫画的万能模板，这个文字材料的可以放到最后看一看。另外，文字材料的模板其实和漫画是一样的，只是多了第一段的一句话，后面我们会专门有一周带着大家练习文字材料的。",
+    "4、英语一的同学，图表、漫画和文字材料都要进行背诵，不要担心多，因为漫画和文字材料模板使用的句型基本一致，文字材料只是在第一段多加了两句话。"
+  ],
+  "words": {
+    "the": {
+      "meaning": "这个；该",
+      "memory": "放在名词前，指出这里说的是哪一个。the chart 就是“该图表”。"
+    },
+    "chart": {
+      "meaning": "图表",
+      "memory": "拼写联想：char 想成“查”，t 想成“他”；要“查他”的数据，先看图表。"
+    },
+    "presents": {
+      "meaning": "呈现；展示",
+      "memory": "拼写联想：pre 想成“提前”，sent 想成“送出”；把数据送到眼前，让大家看到 → 呈现。这里是 present 的第三人称单数。"
+    },
+    "data": {
+      "meaning": "数据",
+      "memory": "连着 big data（大数据）一起记：data 就是一组整理好的数据。"
+    },
+    "concerning": {
+      "meaning": "关于；涉及",
+      "memory": "记住 data concerning…＝“有关……的数据”，concerning 后面接图表主题。"
+    },
+    "as": {
+      "meaning": "正如；如同",
+      "memory": "整块记 As can be seen＝“正如可以看到的”，写图表时译为“可以看出”。"
+    },
+    "can": {
+      "meaning": "能够；可以",
+      "memory": "can 后面接动词原形：can be seen＝“可以被看到”，也就是“可以看出”。"
+    },
+    "be": {
+      "meaning": "被；构成被动语态",
+      "memory": "be seen 连着记成“被看到”；can be seen 就是“可以被看到”。"
+    },
+    "seen": {
+      "meaning": "看到；看见",
+      "memory": "see—saw—seen：原形、过去式、过去分词。这里跟在 be 后，用 seen 表示“被看到”。"
+    },
+    "figure": {
+      "meaning": "数值；数据",
+      "memory": "拼写联想：fi 想成“非”，gure 想成“哥”；这组身高、体重数据并非我哥的 → 数字、数据。此处指图表数值。"
+    },
+    "for": {
+      "meaning": "……的；对应……的",
+      "memory": "the figure for A 整块记为“A 的数值”，这里 for 后面接数据对应的项目。"
+    },
+    "rose": {
+      "meaning": "上升了；增长了",
+      "memory": "rise 表示“上升”；rose 是 rise 的过去式，表示图表中的数据已经上升了。"
+    },
+    "fell": {
+      "meaning": "下降了；减少了",
+      "memory": "fall 表示“落下”；fell 是 fall 的过去式。想象数据从高处落下来，就记住“下降了”。"
+    },
+    "from": {
+      "meaning": "从；由",
+      "memory": "from…to… 配成一对记：“从……到……”，from 后面是起点。"
+    },
+    "in": {
+      "meaning": "在（某年）",
+      "memory": "in 2020＝“在 2020 年”；这里 in 后面接起始年份。"
+    },
+    "to": {
+      "meaning": "到；至",
+      "memory": "from…to…＝“从……到……”，to 后面是终点。"
+    },
+    "meanwhile": {
+      "meaning": "与此同时",
+      "memory": "连着两组数据记：先说第一组，再用 meanwhile 引出“与此同时”的第二组。"
+    },
+    "increased": {
+      "meaning": "增加了；上升了",
+      "memory": "increase＝增加；加上 d 变成 increased，表示过去已经增加。与 decreased 成对记。"
+    },
+    "decreased": {
+      "meaning": "减少了；下降了",
+      "memory": "decrease＝减少，可把开头 de 联想成“跌”，数字往下跌；decreased 表示过去已经减少。"
+    },
+    "during": {
+      "meaning": "在……期间",
+      "memory": "during the same period＝“在同一时期”，during 后面接一段时间。"
+    },
+    "same": {
+      "meaning": "相同的；同一的",
+      "memory": "the same＝“同一个”；the same period 就是“同一时期”。"
+    },
+    "period": {
+      "meaning": "时期；一段时间",
+      "memory": "把 period 放进词块 a period of time＝“一段时间”；这里指图表比较的那一段时期。"
+    },
+    "is": {
+      "meaning": "是",
+      "memory": "is 是 be 的一种形式，跟在单数主语后；the figure is…＝“该数值是……”。"
+    },
+    "highest": {
+      "meaning": "最高的",
+      "memory": "high＝高；加上 est 成为 highest，表示同组比较中“最高的”。"
+    },
+    "at": {
+      "meaning": "为；达到（某数值）",
+      "memory": "at 后面接具体数值；the highest at 40%＝“最高，为 40%”。"
+    },
+    "by": {
+      "meaning": "相比；与……相较",
+      "memory": "与 contrast 一起记：by contrast＝“相比之下”，用来引出不同情况。"
+    },
+    "contrast": {
+      "meaning": "对比；反差",
+      "memory": "记住 by contrast＝“相比之下”；把最高项与最低项放在一起看，就形成对比。"
+    },
+    "lowest": {
+      "meaning": "最低的",
+      "memory": "low＝低；加上 est 成为 lowest，表示同组比较中“最低的”。"
+    }
+  },
+  "intro": "各段英文均可点词查看意思和记忆提示。第二段选择一版使用。"
+}

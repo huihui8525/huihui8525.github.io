@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN" data-cartoon-warm="20260911-cartoon-warm1">
+  <head><!--bf-offline--><script>window.__BG="../../../../..";</script><script src="../../../../../_offline-data.js"></script><script src="../../../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>第一段｜描述漫画套真题</title>
+    <link rel="stylesheet" href="../../../portal.css?v=20260831-writing-local1" />
+    <link rel="stylesheet" href="../../style.css?v=20260902-writing-local41" />
+  <link rel="icon" href="data:," />
+<link rel="stylesheet" href="../warm-wordtips/warm.css?v=20260911-cartoon-warm1" />
+</head>
+  <body class="writing-page cartoon-exam-index-page">
+    <main>
+      <a class="back" href="../index.html?v=20260902-local41">返回漫画意义分析</a>
+      <section class="hero">
+        <span class="kicker">第一段 · 描述漫画</span>
+        <h1>套真题</h1>
+        <p>选择年份，查看漫画与高配、中配、低配三个版本。</p>
+      </section>
+
+      <section class="cartoon-exam-list" aria-label="描述漫画真题目录">
+        <a class="cartoon-exam-link" href="english1-2023/index.html?v=20260902-local41">
+          <span>01</span>
+          <div><strong>2023年 英语一</strong><small>龙舟比赛越来越热闹</small></div>
+        </a>
+        <a class="cartoon-exam-link" href="english1-2019/index.html?v=20260902-local41">
+          <span>02</span>
+          <div><strong>2019年 英语一</strong><small>途中：坚持与帮助</small></div>
+        </a>
+      </section>
+    </main>
+  <script src="../warm-wordtips/select.js?v=20260911-cartoon-warm1"></script>
+<script src="../warm-wordtips/warm.js?v=20260911-cartoon-warm1"></script>
+<script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

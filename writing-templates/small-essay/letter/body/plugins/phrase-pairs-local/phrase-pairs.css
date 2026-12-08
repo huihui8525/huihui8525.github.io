@@ -1,0 +1,17 @@
+/* Loaded only on the seven approved plugin pages; inquiry and complaint are unchanged. */
+html[data-small-warm] body.plugin-phrase-page .plugin-inline-audio {
+ display:inline-flex;align-items:center;justify-content:center;vertical-align:baseline;
+ margin:0 0 0 6px;padding:3px 8px;min-width:40px;min-height:44px;
+ font:600 11px/1.4 -apple-system,'PingFang SC',sans-serif;letter-spacing:0;text-indent:0;
+ white-space:nowrap;cursor:pointer;touch-action:manipulation;
+}
+html[data-small-warm] body.plugin-phrase-page .plugin-translated-material { display:block; }
+html[data-small-warm] body.plugin-phrase-page .plugin-translated-material>strong { display:block;margin:0 0 3px;font:650 13px/1.5 -apple-system,'PingFang SC',sans-serif;color:#756244; }
+html[data-small-warm] body.plugin-phrase-page .plugin-phrase-list { display:block; }
+html[data-small-warm] body.plugin-phrase-page .plugin-audio-tail { display:inline-block;white-space:nowrap;text-indent:0; }
+html[data-small-warm] body.plugin-phrase-page .plugin-phrase-pair { display:block;padding:3px 0;margin:0; }
+html[data-small-warm] body.plugin-phrase-page .plugin-phrase-pair+.plugin-phrase-pair { margin-top:4px; }
+html[data-small-warm] body.plugin-phrase-page .plugin-phrase-en { display:block;font:500 20px/1.45 Georgia,'Times New Roman',serif;color:#282b2a;text-align:left;text-align-last:left;min-width:0;overflow-wrap:normal;word-break:normal; }
+html[data-small-warm] body.plugin-phrase-page .plugin-phrase-cn { display:block;margin:2px 0 0;padding:0;border:0;font:400 13px/1.5 -apple-system,'PingFang SC',sans-serif;color:#747165;text-align:left;white-space:normal; }
+@media(min-width:700px){html[data-small-warm] body.plugin-phrase-page .plugin-phrase-en{font-size:21px}}
+@media(max-width:350px){html[data-small-warm] body.plugin-phrase-page .plugin-phrase-en{font-size:18px}}

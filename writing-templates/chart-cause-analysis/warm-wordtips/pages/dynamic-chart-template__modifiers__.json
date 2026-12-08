@@ -1,0 +1,334 @@
+{
+  "route": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/modifiers/",
+  "blocks": [
+    {
+      "index": 0,
+      "text": "a／an",
+      "kind": "vocabulary",
+      "tag": "P",
+      "cls": "",
+      "section": "",
+      "items": []
+    },
+    {
+      "index": 1,
+      "text": "in ＋ 年份／from A to B／in A and B",
+      "kind": "vocabulary",
+      "tag": "P",
+      "cls": "",
+      "section": "",
+      "items": []
+    },
+    {
+      "index": 2,
+      "text": "China／Chinese",
+      "kind": "vocabulary",
+      "tag": "P",
+      "cls": "",
+      "section": "",
+      "items": [
+        {
+          "id": "b2-w0",
+          "start": 0,
+          "end": 5,
+          "surface": "China",
+          "lemma": "China",
+          "context": "中国",
+          "detail": {
+            "ipa": "/ˈtʃaɪnə/",
+            "pos": "n.",
+            "common": "中国",
+            "context": "中国。"
+          }
+        },
+        {
+          "id": "b2-w1",
+          "start": 6,
+          "end": 13,
+          "surface": "Chinese",
+          "lemma": "Chinese",
+          "context": "中国的",
+          "detail": {
+            "ipa": "/ˌtʃaɪˈniːz/",
+            "pos": "adj.",
+            "common": "中国的；中国人的；汉语的",
+            "context": "中国的。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "a university",
+      "kind": "vocabulary",
+      "tag": "P",
+      "cls": "",
+      "section": "",
+      "items": [
+        {
+          "id": "b3-w0",
+          "start": 2,
+          "end": 12,
+          "surface": "university",
+          "lemma": "university",
+          "context": "大学",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/modifiers/#word-3",
+          "ipa": "",
+          "pos": "",
+          "meaning": "高校／大学",
+          "memory": "uni 一个 + vers 转 + ity 名词后缀：各种不同的知识都“转”到一个地方来学习，这个地方就是大学 → 大学。",
+          "sourceWord": "a university"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "student(s)／undergraduate(s)／university graduate(s)",
+      "kind": "vocabulary",
+      "tag": "P",
+      "cls": "",
+      "section": "",
+      "items": [
+        {
+          "id": "b4-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "student",
+          "lemma": "student",
+          "context": "学生",
+          "detail": {
+            "ipa": "/ˈstuːdənt/",
+            "pos": "n.",
+            "common": "学生；学习者",
+            "context": "学生。"
+          }
+        },
+        {
+          "id": "b4-w1",
+          "start": 11,
+          "end": 24,
+          "surface": "undergraduate",
+          "lemma": "undergraduate",
+          "context": "本科生",
+          "detail": {
+            "ipa": "/ˌʌndərˈɡrædʒuət/",
+            "pos": "n.",
+            "common": "大学本科生；尚未取得学士学位的学生",
+            "context": "本科生。"
+          }
+        },
+        {
+          "id": "b4-w2",
+          "start": 28,
+          "end": 38,
+          "surface": "university",
+          "lemma": "university",
+          "context": "大学",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/modifiers/#word-3",
+          "ipa": "",
+          "pos": "",
+          "meaning": "高校／大学",
+          "memory": "uni 一个 + vers 转 + ity 名词后缀：各种不同的知识都“转”到一个地方来学习，这个地方就是大学 → 大学。",
+          "sourceWord": "a university"
+        },
+        {
+          "id": "b4-w3",
+          "start": 39,
+          "end": 47,
+          "surface": "graduate",
+          "lemma": "graduate",
+          "context": "毕业生",
+          "detail": {
+            "ipa": "/ˈɡrædʒuət/",
+            "pos": "n.",
+            "common": "毕业生；大学毕业生",
+            "context": "毕业生。这里的 university graduate 表示“大学毕业生”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "residents",
+      "kind": "vocabulary",
+      "tag": "P",
+      "cls": "",
+      "section": "",
+      "items": [
+        {
+          "id": "b5-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "residents",
+          "lemma": "resident",
+          "context": "居民",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/modifiers/#word-5",
+          "ipa": "",
+          "pos": "",
+          "meaning": "居民",
+          "memory": "president 总统去掉 p：总统 president 去掉最前面的 p 就变成 resident，总统来到社区里，也只是这里的一名居民 → 居民；住户。",
+          "sourceWord": "residents"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "a city／in a city",
+      "kind": "vocabulary",
+      "tag": "P",
+      "cls": "",
+      "section": "",
+      "items": [
+        {
+          "id": "b6-w0",
+          "start": 2,
+          "end": 6,
+          "surface": "city",
+          "lemma": "city",
+          "context": "城市",
+          "detail": {
+            "ipa": "/ˈsɪti/",
+            "pos": "n.",
+            "common": "城市；都市",
+            "context": "城市。"
+          }
+        },
+        {
+          "id": "b6-w1",
+          "start": 12,
+          "end": 16,
+          "surface": "city",
+          "lemma": "city",
+          "context": "城市",
+          "detail": {
+            "ipa": "/ˈsɪti/",
+            "pos": "n.",
+            "common": "城市；都市",
+            "context": "城市。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "main／primary",
+      "kind": "vocabulary",
+      "tag": "P",
+      "cls": "",
+      "section": "",
+      "items": [
+        {
+          "id": "b7-w0",
+          "start": 0,
+          "end": 4,
+          "surface": "main",
+          "lemma": "main",
+          "context": "主要的",
+          "detail": {
+            "ipa": "/meɪn/",
+            "pos": "adj.",
+            "common": "主要的；最重要的",
+            "context": "主要的。"
+          }
+        },
+        {
+          "id": "b7-w1",
+          "start": 5,
+          "end": 12,
+          "surface": "primary",
+          "lemma": "primary",
+          "context": "主要的、首要的",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/modifiers/#word-7",
+          "ipa": "",
+          "pos": "",
+          "meaning": "主要／首要",
+          "memory": "prime 主要的；首要的 + ary 形容词后缀：prime 本身就是“主要的、首要的”，加上形容词尾巴继续记这个意思 → 主要的；首要的。",
+          "sourceWord": "main／primary"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "consumers",
+      "kind": "vocabulary",
+      "tag": "P",
+      "cls": "",
+      "section": "",
+      "items": [
+        {
+          "id": "b8-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "consumers",
+          "lemma": "consumer",
+          "context": "消费者",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/modifiers/#word-8",
+          "ipa": "",
+          "pos": "",
+          "meaning": "消费者",
+          "memory": "con 一起 + sum 总数 + er 人：把一群人的消费总数 sum 到一起，这一群花钱消费的人就是消费者 → 消费者。",
+          "sourceWord": "consumers"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/modifiers/#word-3",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/modifiers/",
+      "cardIndex": 3,
+      "heading": "a university",
+      "word": "a university",
+      "lemmas": [
+        "university"
+      ],
+      "ipa": "",
+      "pos": "",
+      "meaning": "高校／大学",
+      "memory": "uni 一个 + vers 转 + ity 名词后缀：各种不同的知识都“转”到一个地方来学习，这个地方就是大学 → 大学。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/modifiers/#word-5",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/modifiers/",
+      "cardIndex": 5,
+      "heading": "residents",
+      "word": "residents",
+      "lemmas": [
+        "resident"
+      ],
+      "ipa": "",
+      "pos": "",
+      "meaning": "居民",
+      "memory": "president 总统去掉 p：总统 president 去掉最前面的 p 就变成 resident，总统来到社区里，也只是这里的一名居民 → 居民；住户。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/modifiers/#word-7",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/modifiers/",
+      "cardIndex": 7,
+      "heading": "main／primary",
+      "word": "main／primary",
+      "lemmas": [
+        "primary"
+      ],
+      "ipa": "",
+      "pos": "",
+      "meaning": "主要／首要",
+      "memory": "prime 主要的；首要的 + ary 形容词后缀：prime 本身就是“主要的、首要的”，加上形容词尾巴继续记这个意思 → 主要的；首要的。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/modifiers/#word-8",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/modifiers/",
+      "cardIndex": 8,
+      "heading": "consumers",
+      "word": "consumers",
+      "lemmas": [
+        "consumer"
+      ],
+      "ipa": "",
+      "pos": "",
+      "meaning": "消费者",
+      "memory": "con 一起 + sum 总数 + er 人：把一群人的消费总数 sum 到一起，这一群花钱消费的人就是消费者 → 消费者。"
+    }
+  ],
+  "detailVersion": "20260911-chart-detail1"
+}

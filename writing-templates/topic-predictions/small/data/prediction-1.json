@@ -1,0 +1,884 @@
+{
+  "id": "small-prediction-1",
+  "number": 1,
+  "title": "中国传统节日习俗展示",
+  "prompt": [
+    {
+      "id": "prompt-1",
+      "text": "51. Directions: Read the following email from your friend Paul and write him a reply.",
+      "translation": "51. 写作要求：阅读下面你的朋友保罗发来的邮件，并给他写一封回信。",
+      "tokens": [
+        {
+          "id": "p1-w1",
+          "surface": "Directions",
+          "key": "directions",
+          "start": 4,
+          "end": 14,
+          "meaning": "写作要求；题目说明",
+          "note": ""
+        },
+        {
+          "id": "p1-w2",
+          "surface": "Read",
+          "key": "read",
+          "start": 16,
+          "end": 20,
+          "meaning": "阅读",
+          "note": ""
+        },
+        {
+          "id": "p1-w3",
+          "surface": "the",
+          "key": "the",
+          "start": 21,
+          "end": 24,
+          "meaning": "这；这些（定冠词，指特定的人或事物）",
+          "note": ""
+        },
+        {
+          "id": "p1-w4",
+          "surface": "following",
+          "key": "following",
+          "start": 25,
+          "end": 34,
+          "meaning": "下面的；接下来的",
+          "note": ""
+        },
+        {
+          "id": "p1-w5",
+          "surface": "email",
+          "key": "email",
+          "start": 35,
+          "end": 40,
+          "meaning": "电子邮件",
+          "note": ""
+        },
+        {
+          "id": "p1-w6",
+          "surface": "from",
+          "key": "from",
+          "start": 41,
+          "end": 45,
+          "meaning": "来自",
+          "note": ""
+        },
+        {
+          "id": "p1-w7",
+          "surface": "your",
+          "key": "your",
+          "start": 46,
+          "end": 50,
+          "meaning": "你的",
+          "note": ""
+        },
+        {
+          "id": "p1-w8",
+          "surface": "friend",
+          "key": "friend",
+          "start": 51,
+          "end": 57,
+          "meaning": "朋友",
+          "note": ""
+        },
+        {
+          "id": "p1-w9",
+          "surface": "Paul",
+          "key": "paul",
+          "start": 58,
+          "end": 62,
+          "meaning": "保罗（人名）",
+          "note": ""
+        },
+        {
+          "id": "p1-w10",
+          "surface": "and",
+          "key": "and",
+          "start": 63,
+          "end": 66,
+          "meaning": "和；并且",
+          "note": ""
+        },
+        {
+          "id": "p1-w11",
+          "surface": "write",
+          "key": "write",
+          "start": 67,
+          "end": 72,
+          "meaning": "写",
+          "note": ""
+        },
+        {
+          "id": "p1-w12",
+          "surface": "him",
+          "key": "him",
+          "start": 73,
+          "end": 76,
+          "meaning": "他；给他（此处指保罗）",
+          "note": ""
+        },
+        {
+          "id": "p1-w13",
+          "surface": "a",
+          "key": "a",
+          "start": 77,
+          "end": 78,
+          "meaning": "一；一个（不定冠词）",
+          "note": ""
+        },
+        {
+          "id": "p1-w14",
+          "surface": "reply",
+          "key": "reply",
+          "start": 79,
+          "end": 84,
+          "meaning": "回信；回复",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "prompt-2",
+      "text": "Dear Li Ming,",
+      "translation": "亲爱的李明：",
+      "tokens": [
+        {
+          "id": "p2-w1",
+          "surface": "Dear",
+          "key": "dear",
+          "start": 0,
+          "end": 4,
+          "meaning": "亲爱的（邮件称呼）",
+          "note": ""
+        },
+        {
+          "id": "p2-w2",
+          "surface": "Li",
+          "key": "li",
+          "start": 5,
+          "end": 7,
+          "meaning": "李（姓氏；Li Ming为“李明”）",
+          "note": ""
+        },
+        {
+          "id": "p2-w3",
+          "surface": "Ming",
+          "key": "ming",
+          "start": 8,
+          "end": 12,
+          "meaning": "明（名字；Li Ming为“李明”）",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "prompt-3",
+      "text": "The photos of your university’s Spring Festival exhibition looked wonderful. I would love to learn more about Chinese New Year and join the activities. What advice would you give me for preparing for the visit and taking part in the activities?",
+      "translation": "你们大学春节展览的照片看起来很精彩。我很想进一步了解中国新年，并参加这些活动。对于参观前的准备和活动的参与，你会给我什么建议？",
+      "tokens": [
+        {
+          "id": "p3-w1",
+          "surface": "The",
+          "key": "the",
+          "start": 0,
+          "end": 3,
+          "meaning": "这；这些（定冠词，指特定的人或事物）",
+          "note": ""
+        },
+        {
+          "id": "p3-w2",
+          "surface": "photos",
+          "key": "photos",
+          "start": 4,
+          "end": 10,
+          "meaning": "照片（photo的复数）",
+          "note": ""
+        },
+        {
+          "id": "p3-w3",
+          "surface": "of",
+          "key": "of",
+          "start": 11,
+          "end": 13,
+          "meaning": "……的",
+          "note": ""
+        },
+        {
+          "id": "p3-w4",
+          "surface": "your",
+          "key": "your",
+          "start": 14,
+          "end": 18,
+          "meaning": "你的",
+          "note": ""
+        },
+        {
+          "id": "p3-w5",
+          "surface": "university’s",
+          "key": "university’s",
+          "start": 19,
+          "end": 31,
+          "meaning": "大学的（university的所有格）",
+          "note": ""
+        },
+        {
+          "id": "p3-w6",
+          "surface": "Spring",
+          "key": "spring",
+          "start": 32,
+          "end": 38,
+          "meaning": "春天；Spring Festival指“春节”",
+          "note": ""
+        },
+        {
+          "id": "p3-w7",
+          "surface": "Festival",
+          "key": "festival",
+          "start": 39,
+          "end": 47,
+          "meaning": "节日；Spring Festival指“春节”",
+          "note": ""
+        },
+        {
+          "id": "p3-w8",
+          "surface": "exhibition",
+          "key": "exhibition",
+          "start": 48,
+          "end": 58,
+          "meaning": "展览",
+          "note": ""
+        },
+        {
+          "id": "p3-w9",
+          "surface": "looked",
+          "key": "looked",
+          "start": 59,
+          "end": 65,
+          "meaning": "看起来（look的过去式）",
+          "note": ""
+        },
+        {
+          "id": "p3-w10",
+          "surface": "wonderful",
+          "key": "wonderful",
+          "start": 66,
+          "end": 75,
+          "meaning": "精彩的；很棒的",
+          "note": ""
+        },
+        {
+          "id": "p3-w11",
+          "surface": "I",
+          "key": "i",
+          "start": 77,
+          "end": 78,
+          "meaning": "我",
+          "note": ""
+        },
+        {
+          "id": "p3-w12",
+          "surface": "would",
+          "key": "would",
+          "start": 79,
+          "end": 84,
+          "meaning": "很想；很愿意（would love to）",
+          "note": ""
+        },
+        {
+          "id": "p3-w13",
+          "surface": "love",
+          "key": "love",
+          "start": 85,
+          "end": 89,
+          "meaning": "喜欢；would love to表示“很想；很愿意”",
+          "note": ""
+        },
+        {
+          "id": "p3-w14",
+          "surface": "to",
+          "key": "to",
+          "start": 90,
+          "end": 92,
+          "meaning": "用于动词原形前；would love to learn意为“很想了解”",
+          "note": ""
+        },
+        {
+          "id": "p3-w15",
+          "surface": "learn",
+          "key": "learn",
+          "start": 93,
+          "end": 98,
+          "meaning": "了解；学习",
+          "note": ""
+        },
+        {
+          "id": "p3-w16",
+          "surface": "more",
+          "key": "more",
+          "start": 99,
+          "end": 103,
+          "meaning": "更多；进一步",
+          "note": ""
+        },
+        {
+          "id": "p3-w17",
+          "surface": "about",
+          "key": "about",
+          "start": 104,
+          "end": 109,
+          "meaning": "关于",
+          "note": ""
+        },
+        {
+          "id": "p3-w18",
+          "surface": "Chinese",
+          "key": "chinese",
+          "start": 110,
+          "end": 117,
+          "meaning": "中国的；中国人的",
+          "note": ""
+        },
+        {
+          "id": "p3-w19",
+          "surface": "New",
+          "key": "new",
+          "start": 118,
+          "end": 121,
+          "meaning": "新的；Chinese New Year指“中国新年”",
+          "note": ""
+        },
+        {
+          "id": "p3-w20",
+          "surface": "Year",
+          "key": "year",
+          "start": 122,
+          "end": 126,
+          "meaning": "年；Chinese New Year指“中国新年”",
+          "note": ""
+        },
+        {
+          "id": "p3-w21",
+          "surface": "and",
+          "key": "and",
+          "start": 127,
+          "end": 130,
+          "meaning": "和；并且",
+          "note": ""
+        },
+        {
+          "id": "p3-w22",
+          "surface": "join",
+          "key": "join",
+          "start": 131,
+          "end": 135,
+          "meaning": "参加；加入",
+          "note": ""
+        },
+        {
+          "id": "p3-w23",
+          "surface": "the",
+          "key": "the",
+          "start": 136,
+          "end": 139,
+          "meaning": "这；这些（定冠词，指特定的人或事物）",
+          "note": ""
+        },
+        {
+          "id": "p3-w24",
+          "surface": "activities",
+          "key": "activities",
+          "start": 140,
+          "end": 150,
+          "meaning": "活动（activity的复数）",
+          "note": ""
+        },
+        {
+          "id": "p3-w25",
+          "surface": "What",
+          "key": "what",
+          "start": 152,
+          "end": 156,
+          "meaning": "什么；哪些",
+          "note": ""
+        },
+        {
+          "id": "p3-w26",
+          "surface": "advice",
+          "key": "advice",
+          "start": 157,
+          "end": 163,
+          "meaning": "建议（不可数名词）",
+          "note": ""
+        },
+        {
+          "id": "p3-w27",
+          "surface": "would",
+          "key": "would",
+          "start": 164,
+          "end": 169,
+          "meaning": "会（用于委婉询问建议）",
+          "note": ""
+        },
+        {
+          "id": "p3-w28",
+          "surface": "you",
+          "key": "you",
+          "start": 170,
+          "end": 173,
+          "meaning": "你",
+          "note": ""
+        },
+        {
+          "id": "p3-w29",
+          "surface": "give",
+          "key": "give",
+          "start": 174,
+          "end": 178,
+          "meaning": "给；提供",
+          "note": ""
+        },
+        {
+          "id": "p3-w30",
+          "surface": "me",
+          "key": "me",
+          "start": 179,
+          "end": 181,
+          "meaning": "我；给我",
+          "note": ""
+        },
+        {
+          "id": "p3-w31",
+          "surface": "for",
+          "key": "for",
+          "start": 182,
+          "end": 185,
+          "meaning": "关于；在……方面",
+          "note": "就准备和参加活动提出建议。"
+        },
+        {
+          "id": "p3-w32",
+          "surface": "preparing",
+          "key": "preparing",
+          "start": 186,
+          "end": 195,
+          "meaning": "准备（prepare的-ing形式）",
+          "note": ""
+        },
+        {
+          "id": "p3-w33",
+          "surface": "for",
+          "key": "for",
+          "start": 196,
+          "end": 199,
+          "meaning": "为……做准备",
+          "note": "preparing for the visit：为参观做准备"
+        },
+        {
+          "id": "p3-w34",
+          "surface": "the",
+          "key": "the",
+          "start": 200,
+          "end": 203,
+          "meaning": "这；这些（定冠词，指特定的人或事物）",
+          "note": ""
+        },
+        {
+          "id": "p3-w35",
+          "surface": "visit",
+          "key": "visit",
+          "start": 204,
+          "end": 209,
+          "meaning": "参观；访问",
+          "note": ""
+        },
+        {
+          "id": "p3-w36",
+          "surface": "and",
+          "key": "and",
+          "start": 210,
+          "end": 213,
+          "meaning": "和；并且",
+          "note": ""
+        },
+        {
+          "id": "p3-w37",
+          "surface": "taking",
+          "key": "taking",
+          "start": 214,
+          "end": 220,
+          "meaning": "参加；这里taking part in表示“参加”",
+          "note": "taking part in the activities：参加这些活动。"
+        },
+        {
+          "id": "p3-w38",
+          "surface": "part",
+          "key": "part",
+          "start": 221,
+          "end": 225,
+          "meaning": "部分；这里take part in表示“参加”",
+          "note": "taking part in the activities：参加这些活动。"
+        },
+        {
+          "id": "p3-w39",
+          "surface": "in",
+          "key": "in",
+          "start": 226,
+          "end": 228,
+          "meaning": "在……中",
+          "note": "taking part in the activities：参加这些活动。"
+        },
+        {
+          "id": "p3-w40",
+          "surface": "the",
+          "key": "the",
+          "start": 229,
+          "end": 232,
+          "meaning": "这；这些（定冠词，指特定的人或事物）",
+          "note": ""
+        },
+        {
+          "id": "p3-w41",
+          "surface": "activities",
+          "key": "activities",
+          "start": 233,
+          "end": 243,
+          "meaning": "活动（activity的复数）",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "prompt-4",
+      "text": "Yours,\nPaul",
+      "translation": "祝好！\n保罗",
+      "tokens": [
+        {
+          "id": "p4-w1",
+          "surface": "Yours",
+          "key": "yours",
+          "start": 0,
+          "end": 5,
+          "meaning": "祝好；此致（邮件结尾用语）",
+          "note": ""
+        },
+        {
+          "id": "p4-w2",
+          "surface": "Paul",
+          "key": "paul",
+          "start": 7,
+          "end": 11,
+          "meaning": "保罗（人名）",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "prompt-5",
+      "text": "Write your answer in about 100 words on the ANSWER SHEET.\nDo not use your own name in your email; use “Li Ming” instead. (10 points)",
+      "translation": "请在答题卡上用约100个英语单词作答。\n邮件中不要使用你自己的姓名，请用“Li Ming”代替。（10分）",
+      "tokens": [
+        {
+          "id": "p5-w1",
+          "surface": "Write",
+          "key": "write",
+          "start": 0,
+          "end": 5,
+          "meaning": "写",
+          "note": ""
+        },
+        {
+          "id": "p5-w2",
+          "surface": "your",
+          "key": "your",
+          "start": 6,
+          "end": 10,
+          "meaning": "你的",
+          "note": ""
+        },
+        {
+          "id": "p5-w3",
+          "surface": "answer",
+          "key": "answer",
+          "start": 11,
+          "end": 17,
+          "meaning": "答案；作答",
+          "note": ""
+        },
+        {
+          "id": "p5-w4",
+          "surface": "in",
+          "key": "in",
+          "start": 18,
+          "end": 20,
+          "meaning": "用；以",
+          "note": "in about 100 words：用约100个英语单词。"
+        },
+        {
+          "id": "p5-w5",
+          "surface": "about",
+          "key": "about",
+          "start": 21,
+          "end": 26,
+          "meaning": "大约",
+          "note": "about 100 words：大约100个英语单词。"
+        },
+        {
+          "id": "p5-w6",
+          "surface": "words",
+          "key": "words",
+          "start": 31,
+          "end": 36,
+          "meaning": "单词；词（word的复数）",
+          "note": ""
+        },
+        {
+          "id": "p5-w7",
+          "surface": "on",
+          "key": "on",
+          "start": 37,
+          "end": 39,
+          "meaning": "在……上",
+          "note": ""
+        },
+        {
+          "id": "p5-w8",
+          "surface": "the",
+          "key": "the",
+          "start": 40,
+          "end": 43,
+          "meaning": "这；这些（定冠词，指特定的人或事物）",
+          "note": ""
+        },
+        {
+          "id": "p5-w9",
+          "surface": "ANSWER",
+          "key": "answer",
+          "start": 44,
+          "end": 50,
+          "meaning": "答题卡中的“答题”",
+          "note": "ANSWER SHEET：答题卡。"
+        },
+        {
+          "id": "p5-w10",
+          "surface": "SHEET",
+          "key": "sheet",
+          "start": 51,
+          "end": 56,
+          "meaning": "纸；表格；ANSWER SHEET指“答题卡”",
+          "note": ""
+        },
+        {
+          "id": "p5-w11",
+          "surface": "Do",
+          "key": "do",
+          "start": 58,
+          "end": 60,
+          "meaning": "助动词；Do not用于表示“不要”",
+          "note": ""
+        },
+        {
+          "id": "p5-w12",
+          "surface": "not",
+          "key": "not",
+          "start": 61,
+          "end": 64,
+          "meaning": "不；不要",
+          "note": ""
+        },
+        {
+          "id": "p5-w13",
+          "surface": "use",
+          "key": "use",
+          "start": 65,
+          "end": 68,
+          "meaning": "使用",
+          "note": ""
+        },
+        {
+          "id": "p5-w14",
+          "surface": "your",
+          "key": "your",
+          "start": 69,
+          "end": 73,
+          "meaning": "你的",
+          "note": ""
+        },
+        {
+          "id": "p5-w15",
+          "surface": "own",
+          "key": "own",
+          "start": 74,
+          "end": 77,
+          "meaning": "自己的",
+          "note": ""
+        },
+        {
+          "id": "p5-w16",
+          "surface": "name",
+          "key": "name",
+          "start": 78,
+          "end": 82,
+          "meaning": "姓名；名字",
+          "note": ""
+        },
+        {
+          "id": "p5-w17",
+          "surface": "in",
+          "key": "in",
+          "start": 83,
+          "end": 85,
+          "meaning": "在……中",
+          "note": ""
+        },
+        {
+          "id": "p5-w18",
+          "surface": "your",
+          "key": "your",
+          "start": 86,
+          "end": 90,
+          "meaning": "你的",
+          "note": ""
+        },
+        {
+          "id": "p5-w19",
+          "surface": "email",
+          "key": "email",
+          "start": 91,
+          "end": 96,
+          "meaning": "电子邮件",
+          "note": ""
+        },
+        {
+          "id": "p5-w20",
+          "surface": "use",
+          "key": "use",
+          "start": 98,
+          "end": 101,
+          "meaning": "使用",
+          "note": ""
+        },
+        {
+          "id": "p5-w21",
+          "surface": "Li",
+          "key": "li",
+          "start": 103,
+          "end": 105,
+          "meaning": "李（姓氏；Li Ming为“李明”）",
+          "note": ""
+        },
+        {
+          "id": "p5-w22",
+          "surface": "Ming",
+          "key": "ming",
+          "start": 106,
+          "end": 110,
+          "meaning": "明（名字；Li Ming为“李明”）",
+          "note": ""
+        },
+        {
+          "id": "p5-w23",
+          "surface": "instead",
+          "key": "instead",
+          "start": 112,
+          "end": 119,
+          "meaning": "代替；作为替代",
+          "note": ""
+        },
+        {
+          "id": "p5-w24",
+          "surface": "points",
+          "key": "points",
+          "start": 125,
+          "end": 131,
+          "meaning": "分；分数（point的复数）",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "lesson": {
+    "theme": {
+      "english": "visiting the Spring Festival exhibition",
+      "chinese": "参观春节习俗展览",
+      "sourceParagraph": 99
+    },
+    "basicTitle": "基础版三条建议",
+    "basic": [
+      {
+        "number": 1,
+        "english": "make preparations in advance",
+        "chinese": "提前做好准备",
+        "sourceParagraph": 101,
+        "sourceText": "1. make preparations in advance  提前做好准备"
+      },
+      {
+        "number": 2,
+        "english": "actively seek help from others",
+        "chinese": "主动向他人寻求帮助",
+        "sourceParagraph": 102,
+        "sourceText": "2. actively seek help from others  主动向他人寻求帮助"
+      },
+      {
+        "number": 3,
+        "english": "follow the instructions",
+        "chinese": "遵循指导",
+        "sourceParagraph": 103,
+        "sourceText": "3. follow the instructions  遵循指导"
+      }
+    ],
+    "advancedTitle": "高阶版四条建议",
+    "advanced": [
+      {
+        "number": 1,
+        "english": "check the event programme",
+        "chinese": "查看活动安排",
+        "sourceParagraph": 105,
+        "sourceText": "1. check the event programme  查看活动安排"
+      },
+      {
+        "number": 2,
+        "english": "ask about unfamiliar customs",
+        "chinese": "询问不熟悉的习俗",
+        "sourceParagraph": 106,
+        "sourceText": "2. ask about unfamiliar customs  询问不熟悉的习俗"
+      },
+      {
+        "number": 3,
+        "english": "try writing spring couplets",
+        "chinese": "尝试写春联",
+        "sourceParagraph": 107,
+        "sourceText": "3. try writing spring couplets  尝试写春联"
+      },
+      {
+        "number": 4,
+        "english": "prepare questions about festival customs",
+        "chinese": "准备有关节日习俗的问题",
+        "sourceParagraph": 108,
+        "sourceText": "4. prepare questions about festival customs  准备有关节日习俗的问题"
+      }
+    ],
+    "memory": [
+      {
+        "head": "1. custom  /ˈkʌstəm/ n. 风俗；习惯",
+        "notes": [
+          "customer“顾客”，去掉 er → custom：老顾客总来同一家店，这是他的习惯。",
+          "cus“卡死”＋tom“汤姆”：风俗卡死汤姆。"
+        ],
+        "sourceParagraphs": [
+          110,
+          111,
+          112
+        ]
+      },
+      {
+        "head": "2. couplet  /ˈkʌplət/ n. 对联；对句",
+        "notes": [
+          "couple“一对”＋t 联想“贴”：一对文字，成对贴在门的两边 → 对联。"
+        ],
+        "sourceParagraphs": [
+          113,
+          114
+        ]
+      }
+    ]
+  }
+}

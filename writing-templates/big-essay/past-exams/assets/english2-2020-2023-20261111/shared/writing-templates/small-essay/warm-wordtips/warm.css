@@ -1,0 +1,125 @@
+/* Locked V1: this stylesheet is loaded only by the 30 small-essay pages. */
+html[data-small-warm] { --ink:#282b2a;--muted:#6d6c66;--line:#e3dfd5;--accent:#96633e;--dark:#292c28;--paper:#fffef9;--soft:#f5f2eb;-webkit-text-size-adjust:100%;text-size-adjust:100%; }
+html[data-small-warm] body.writing-page { --accent:#96633e;background:var(--soft);color:var(--ink); }
+html[data-small-warm] main { width:min(760px,100%);padding:20px 18px 56px; }
+.writing-page .back { color:#777064;font-size:13px;line-height:1.6;margin-bottom:12px; }
+.writing-page .hero { padding:16px 4px 12px;margin:0 0 12px;border:0;background:none;box-shadow:none; }
+.writing-page .hero .kicker { padding:0;border:0;border-radius:0;background:none;color:var(--accent);font-size:11px;letter-spacing:.08em;font-weight:600; }
+.writing-page .hero h1 { font-size:27px;line-height:1.4;margin:9px 0 8px;font-weight:750;letter-spacing:-.02em;color:var(--dark); }
+.writing-page .hero h1 small { font-size:16px;line-height:1.7;color:#7b6b53; }
+.writing-page .hero p { font-size:13px;color:var(--muted);margin:0;line-height:1.7; }
+.writing-page :is(.letter-detail-stack,.notice-stack,.letter-paragraph-stack,.letter-example-list,.plugin-practice-stack) { gap:14px; }
+.writing-page :is(.letter-detail-card,.letter-flow-card,.notice-card,.notice-paper,.letter-paragraph-card,.letter-exam-card) { background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:0 4px 15px #403a2809;overflow:visible; }
+.writing-page :is(.letter-detail-head,.letter-flow-head) { padding:15px 17px 0;border:0;background:none;gap:9px;align-items:center; }
+.writing-page :is(.letter-detail-head h2,.letter-flow-head h2) { font-size:16px;font-weight:650;line-height:1.55;color:#48483f;min-width:0; }
+.writing-page :is(.letter-detail-body,.letter-flow-body) { padding:16px 17px; }
+.writing-page :is(.notice-card,.notice-paper) { padding:16px 17px; }
+.writing-page .notice-heading { font-size:16px;line-height:1.6;color:#48483f;gap:9px; }
+.writing-page :is(.letter-card-index,.notice-heading>span) { color:var(--accent);background:transparent;font:500 15px/1.5 Georgia,serif; }
+.writing-page :is(.letter-menu-card,.letter-paragraph-card) { border-color:var(--line);background:var(--paper);box-shadow:none; }
+.writing-page .letter-menu-card { min-height:68px;padding:12px 14px;border-radius:12px; }
+.writing-page .letter-menu-card::after,.writing-page .letter-paragraph-arrow { color:var(--accent); }
+.writing-page .letter-menu-card>span:first-child,.writing-page .homework-section-heading>.letter-card-index { background:var(--accent);color:white; }
+.writing-page :is(.letter-menu-copy strong,.letter-paragraph-copy strong) { font-size:18px;line-height:1.5;color:#4f4a3f; }
+.writing-page :is(.letter-menu-copy small,.letter-paragraph-copy small) { color:#807664;font-size:12px;line-height:1.7; }
+.writing-page .letter-plugin-grid { gap:7px; }
+.writing-page .letter-plugin-card { min-height:46px;padding:8px;border-color:#dfd4c2;border-radius:8px;background:#fdfaf3;color:#806241; }
+.writing-page .letter-plugin-card span { color:#96633e; }
+.writing-page .letter-plugin-card strong { font-size:14px;color:#66543d; }
+.writing-page :is(.letter-flow-arrow,.inline-heading) { color:#80755e; }
+.writing-page .inline-heading { margin:18px 0 9px;font-size:14px;line-height:1.65; }
+.writing-page :is(.letter-example,.letter-material,.letter-signal,.letter-framework-band,.letter-opening-group,.letter-inline-row) { background:#fcf9f2;border-color:#e8dfcd;border-radius:10px; }
+.writing-page .letter-example { padding:12px 13px; }
+.writing-page .letter-material-grid { grid-template-columns:1fr;gap:9px; }
+.writing-page .letter-material { padding:11px 13px; }
+.writing-page :is(.letter-material>strong,.letter-framework-band>strong) { display:block;font:650 13px/1.65 -apple-system,'PingFang SC',sans-serif;margin-bottom:4px;color:#756244; }
+.writing-page :is(.letter-copy,.letter-note,.notice-tip) { border-color:#e4d7bf;background:#f7f1e5;color:#74644d;border-radius:8px; }
+.writing-page .letter-note { padding:9px 11px;font-size:13px;line-height:1.8; }
+.writing-page :is(.letter-framework-band,.letter-inline-row) { grid-template-columns:1fr;gap:6px; }
+.writing-page .letter-purpose-item { grid-template-columns:26px minmax(0,1fr);gap:8px;padding:13px 0;border-color:var(--line); }
+.writing-page .letter-purpose-item>span { color:#96633e;background:#f0e8d9; }
+.writing-page .letter-no-break { white-space:normal; }
+.writing-page .letter-phrase-list p { padding:5px 0; }
+.writing-page .letter-phrase-list small { font-size:13px;color:#797363; }
+.writing-page .letter-exam-head { padding:11px 13px;background:#f4efe4;border-color:var(--line);border-radius:14px 14px 0 0; }
+.writing-page .letter-exam-head strong { font-size:15px;line-height:1.65; }
+.writing-page .letter-exam-directions { padding:13px;border-color:var(--line);background:transparent; }
+.writing-page :is(.plugin-practice-body,.plugin-section-body) { padding:12px 13px; }
+.writing-page .plugin-added-section { border-color:var(--line); }
+.writing-page .plugin-subheading { margin:14px 0 7px;color:#776146;font-size:14px;line-height:1.65; }
+.writing-page .plugin-sentences { padding-left:1.4em; }
+.writing-page .plugin-sentences>li { padding:4px 0 10px; }
+.writing-page main .small-expression { font:500 22px/1.88 Georgia,'Times New Roman',serif;text-align:justify;text-align-last:left;text-justify:inter-word;overflow-wrap:normal;word-break:normal;min-width:0; }
+.writing-page main .small-expression.small-phrase { font-size:20px;line-height:1.75;text-align:left; }
+.writing-page main .small-expression.small-directions { font-size:18px;line-height:1.8;color:#595951; }
+.writing-page main .small-expression.small-instruction { font-size:17px;line-height:1.85;text-align:left; }
+.small-cn { font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;font-size:.73em;line-height:1.6; }
+.small-cn .small-cn { font-size:1em; }
+.writing-page :is(.letter-cn,.plugin-cn,.notice-cn) { font-size:13px;line-height:1.8;color:#747165;margin-top:7px; }
+.writing-page :is(.letter-example>.letter-cn,.letter-bilingual-line>.letter-cn,.plugin-sentences .plugin-cn) { padding-left:9px;border-left:2px solid #dfd3bc; }
+.writing-page :is(.notice-model-translation,.homework-translation-content) { font-size:13px;color:#747165;line-height:1.85;background:transparent; }
+.writing-page :is(.homework-translation,.homework-question-translation) { border-color:#e0d5c3;background:#fcf9f2;border-radius:10px;margin-top:13px; }
+.writing-page :is(.homework-translation,.homework-question-translation) summary { padding:11px 12px;min-height:44px;color:#806241;font-size:14px;line-height:1.65; }
+.writing-page :is(.homework-translation,.homework-question-translation) summary small { font-size:12px;color:#8b7c67; }
+.writing-page .homework-model-header { flex-wrap:wrap;gap:7px 10px;align-items:center; }
+.writing-page .homework-word-count { font-size:12px;line-height:1.6;color:#82755f;margin-left:auto; }
+.writing-page .homework-model-body .notice-en { margin-bottom:14px; }
+.writing-page :is(.homework-signoff,.homework-signoff p,.plugin-signoff,.plugin-signoff p,.letter-signoff,.letter-signoff span,.notice-paper-signoff,.homework-salutation,.plugin-salutation,.letter-salutation) { text-indent:0; }
+.writing-page main :is(.homework-signoff p,.plugin-signoff,.plugin-signoff p,.letter-signoff span,.notice-paper-signoff).small-expression { text-align:right;text-align-last:right; }
+.writing-page main :is(.homework-salutation,.plugin-salutation,.letter-salutation).small-expression { text-align:left;text-align-last:left; }
+.writing-page .notice-paper-title.small-expression { font-size:25px;text-align:center;text-align-last:center;font-weight:700;margin-bottom:8px; }
+.writing-page .notice-paper-date.small-expression { font-size:17px;text-align:right;text-align-last:right; }
+.writing-page .notice-paper-signoff { margin-top:17px; }
+.writing-page .document-mnemonic { background:#f4edde;border-color:#e2d5be;color:#776146; }
+.writing-page .document-field { margin:0; }
+.writing-page .document-field-label { white-space:nowrap; }
+.writing-page .document-fields { gap:4px; }
+.writing-page .document-model-list { padding-left:1.3em; }
+.writing-page .document-optional { font-size:13px; }
+.writing-page .notice-position { color:#827761;font-size:12px; }
+.writing-page .homework-section-heading { font-size:18px;color:#4f4a3f; }
+.writing-page .homework-rule-number { background:#f0e8d9;color:#96633e; }
+.writing-page .homework-rules>li+li { border-color:var(--line); }
+.writing-page .homework-rules p { font-size:14px;line-height:1.8;color:#686357; }
+.writing-page .homework-rule-emphasis,.writing-page .homework-exam-heading span { color:#96633e; }
+.writing-page .homework-rule-schedule { background:#f6f0e5;border-color:#d8c8ae; }
+.writing-page .homework-rule-schedule p { color:#7a6c58; }
+.writing-page .homework-exam-heading { font-size:17px;line-height:1.65; }
+.writing-page :is(.w2-audio-button,.writing-audio-button,.homework-leadread-button) { background:#f8f1e8;color:#806241;border-color:#d9c9b7;min-height:44px; }
+.writing-page :is(.w2-audio-button,.writing-audio-button).is-playing { background:#806241;color:white; }
+.writing-page .homework-leadread-button[aria-expanded="true"] { background:#806241;color:#fff;border-color:#806241; }
+.writing-page .homework-leadread-button:hover { background:#806241;color:#fff; }
+.writing-page .letter-opening-group h3 { color:#806241;font-size:14px; }
+.writing-page .letter-bilingual-line { background:transparent;border-color:#e8dfcd; }
+.writing-page .small-audio-row { display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end;margin:6px 0; }
+.writing-page .small-audio-row button { margin:0;padding:5px 9px;font:600 11px/1.5 -apple-system,'PingFang SC',sans-serif; }
+.writing-page :is(.w2-audio-panel,.homework-leadread-panel) { width:100%;max-width:100%;padding:9px;background:#f5eee0;border-color:#e0d2bb; }
+.writing-page audio { max-width:100%; }
+.small-hint { font-size:12px;color:#777064;line-height:1.7;margin:0 4px 16px; }
+.small-word { cursor:pointer;font:inherit;color:inherit;text-decoration:underline dotted #b2aa94 1px;text-underline-offset:5px;border-radius:3px;-webkit-tap-highlight-color:transparent;touch-action:manipulation;box-decoration-break:clone; }
+.small-word:hover,.small-word:focus-visible,.small-word[aria-expanded=true] { background:#f3e6c9;text-decoration-color:#96633e; }
+.small-word:focus-visible { outline:2px solid #96633e;outline-offset:2px; }
+.small-tip { position:fixed;z-index:10000;box-sizing:border-box;width:min(350px,calc(100vw - 24px));padding:13px 15px 12px;background:#f1f6fc;border:1px solid #9cb3cb;border-radius:12px;box-shadow:0 9px 32px #203b5730;color:#292722;text-align:left;text-indent:0;font:15px/1.6 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;max-height:calc(100dvh - 24px);overflow:auto;overscroll-behavior:contain; }
+.small-tip[hidden],.small-tip [hidden] { display:none!important; }
+.small-tip-header { display:flex;align-items:flex-start;gap:8px; }
+.small-tip-heading { display:flex;align-items:baseline;flex:1;min-width:0;flex-wrap:wrap;gap:3px 10px; }
+.small-tip-title { font:700 22px/1.35 Georgia,serif;margin:0;overflow-wrap:anywhere; }
+.small-tip-ipa { color:#62675f;font:14px/1.5 Arial,sans-serif;overflow-wrap:anywhere; }
+.small-tip-close { display:grid;place-items:center;flex:none;width:40px;height:40px;margin:-5px -7px 0 0;border:0;border-radius:7px;background:transparent;color:#686257;font-size:25px;cursor:pointer; }
+.small-tip-brief { margin:7px 0 3px;font-size:15px;line-height:1.75; }
+.small-tip-form { font-size:13px;line-height:1.65;color:#62675f;margin:5px 0 0; }
+.small-tip-context { margin:9px 0 0;padding-top:8px;border-top:1px solid #ccd9e7;color:#315e85;font-size:15px;line-height:1.75;overflow-wrap:anywhere; }
+.small-tip-memory { margin:8px 0 0;padding-top:8px;border-top:1px solid #ccd9e7;font-size:15px;line-height:1.65;color:#171717;font-weight:500;overflow-wrap:anywhere; }
+.small-tip-memory strong { display:block;margin-bottom:3px;color:#111;font-weight:800; }
+.small-tip-memory strong::before { content:'!';color:#c32929;font:900 18px/1 Arial,sans-serif;margin-right:6px; }
+/* Outrank the legacy compact-framework rules without touching the shared CSS. */
+html[data-small-warm] .writing-page main .small-expression { font-size:22px;line-height:1.88; }
+html[data-small-warm] .writing-page main .small-expression.small-phrase { font-size:20px;line-height:1.75; }
+html[data-small-warm] .writing-page main .small-expression.small-directions { font-size:18px;line-height:1.8; }
+html[data-small-warm] .writing-page main .small-expression.small-instruction { font-size:17px;line-height:1.85; }
+html[data-small-warm] .writing-page main .notice-paper-title.small-expression { font-size:25px; }
+html[data-small-warm] .writing-page main .notice-paper-date.small-expression { font-size:17px; }
+@media(min-width:700px){html[data-small-warm] main{padding:28px 26px 70px}.writing-page :is(.letter-detail-body,.letter-flow-body,.notice-card,.notice-paper){padding:22px 25px}.writing-page :is(.letter-detail-head,.letter-flow-head){padding:20px 25px 0}.writing-page main .small-expression{font-size:25px}.writing-page main .small-expression.small-phrase{font-size:21px}.writing-page main .small-expression.small-directions{font-size:19px}.writing-page main .small-expression.small-instruction{font-size:17px}}
+@media(max-width:350px){html[data-small-warm] main{padding:16px 12px 45px}.writing-page .hero h1{font-size:24px}.writing-page :is(.letter-detail-body,.letter-flow-body,.notice-card,.notice-paper){padding:15px 13px}.writing-page :is(.letter-detail-head,.letter-flow-head){padding:14px 13px 0}.writing-page main .small-expression{font-size:20px;line-height:1.9}.writing-page main .small-expression.small-phrase{font-size:18px}.writing-page main .small-expression.small-directions{font-size:17px}.writing-page main .small-expression.small-instruction{font-size:16px}.writing-page .letter-plugin-grid{gap:5px}.writing-page .letter-plugin-card{padding:6px}.writing-page .letter-plugin-card strong{font-size:13px}.writing-page .letter-purpose-item{grid-template-columns:21px minmax(0,1fr);gap:6px}.writing-page .plugin-practice-body{padding:10px}.writing-page .letter-example{padding:10px}}
+@media(min-width:700px){html[data-small-warm] .writing-page main .small-expression{font-size:25px}html[data-small-warm] .writing-page main .small-expression.small-phrase{font-size:21px}html[data-small-warm] .writing-page main .small-expression.small-directions{font-size:19px}html[data-small-warm] .writing-page main .small-expression.small-instruction{font-size:17px}}
+@media(max-width:350px){html[data-small-warm] .writing-page main .small-expression{font-size:20px;line-height:1.9}html[data-small-warm] .writing-page main .small-expression.small-phrase{font-size:18px}html[data-small-warm] .writing-page main .small-expression.small-directions{font-size:17px}html[data-small-warm] .writing-page main .small-expression.small-instruction{font-size:16px}}

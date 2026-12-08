@@ -1,0 +1,1104 @@
+{
+  "route": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/applications/english1-2025/",
+  "blocks": [
+    {
+      "index": 0,
+      "text": "this pattern",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "数据特征",
+      "items": [
+        {
+          "id": "b0-w0",
+          "start": 5,
+          "end": 12,
+          "surface": "pattern",
+          "lemma": "pattern",
+          "context": "上述图表呈现的数据格局；用来概括前文描述的数据特征。此处“this pattern”表示“上述数据格局”。",
+          "detail": {
+            "ipa": "/ˈpætərn/",
+            "pos": "n.",
+            "common": "模式；规律；图案；分布格局",
+            "context": "上述图表呈现的数据格局；用来概括前文描述的数据特征。此处“this pattern”表示“上述数据格局”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "the increase",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "数据特征",
+      "items": [
+        {
+          "id": "b1-w0",
+          "start": 4,
+          "end": 12,
+          "surface": "increase",
+          "lemma": "increase",
+          "context": "增长、增加；这里是名词，概括图表中数量上升的情况。此处“the increase”表示“上述增长”。",
+          "detail": {
+            "ipa": "/ˈɪnkriːs/",
+            "pos": "n.",
+            "common": "增加；增长；增长量",
+            "context": "增长、增加；这里是名词，概括图表中数量上升的情况。此处“the increase”表示“上述增长”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "the increase in household-appliance ownership",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "数据特征",
+      "items": [
+        {
+          "id": "b2-w0",
+          "start": 4,
+          "end": 12,
+          "surface": "increase",
+          "lemma": "increase",
+          "context": "增长、增加；这里是名词，概括图表中数量上升的情况。此处“the increase in household-appliance ownership”表示“家用电器拥有量的增长”。",
+          "detail": {
+            "ipa": "/ˈɪnkriːs/",
+            "pos": "n.",
+            "common": "增加；增长；增长量",
+            "context": "增长、增加；这里是名词，概括图表中数量上升的情况。此处“the increase in household-appliance ownership”表示“家用电器拥有量的增长”。"
+          }
+        },
+        {
+          "id": "b2-w1",
+          "start": 16,
+          "end": 35,
+          "surface": "household-appliance",
+          "lemma": "household-appliance",
+          "context": "家用电器的（复合修饰语）。此处“the increase in household-appliance ownership”表示“家用电器拥有量的增长”。",
+          "detail": {
+            "ipa": "/ˌhaʊshoʊldəˈplaɪəns/",
+            "pos": "adj.",
+            "common": "家用电器的（复合修饰语）",
+            "context": "家用电器的（复合修饰语）。此处“the increase in household-appliance ownership”表示“家用电器拥有量的增长”。"
+          }
+        },
+        {
+          "id": "b2-w2",
+          "start": 36,
+          "end": 45,
+          "surface": "ownership",
+          "lemma": "ownership",
+          "context": "拥有量；这里指家用电器的拥有情况，而不是讨论法律上的所有权。此处“the increase in household-appliance ownership”表示“家用电器拥有量的增长”。",
+          "detail": {
+            "ipa": "/ˈoʊnərʃɪp/",
+            "pos": "n.",
+            "common": "所有权；拥有；拥有状况",
+            "context": "拥有量；这里指家用电器的拥有情况，而不是讨论法律上的所有权。此处“the increase in household-appliance ownership”表示“家用电器拥有量的增长”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "saving time and effort",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "ABC 短语 · 三档共用",
+      "items": [
+        {
+          "id": "b3-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "saving",
+          "lemma": "save",
+          "context": "节省。此处“saving time and effort”表示“节省时间和精力”。",
+          "detail": {
+            "ipa": "/seɪvɪŋ/",
+            "pos": "v.",
+            "common": "节省；储存；挽救",
+            "form": "save 的 -ing 形式，表示相应动作或持续状态",
+            "context": "节省。此处“saving time and effort”表示“节省时间和精力”。"
+          }
+        },
+        {
+          "id": "b3-w1",
+          "start": 7,
+          "end": 11,
+          "surface": "time",
+          "lemma": "time",
+          "context": "时间。此处“saving time and effort”表示“节省时间和精力”。",
+          "detail": {
+            "ipa": "/taɪm/",
+            "pos": "n.",
+            "common": "时间；时候；次数",
+            "context": "时间。此处“saving time and effort”表示“节省时间和精力”。"
+          }
+        },
+        {
+          "id": "b3-w2",
+          "start": 16,
+          "end": 22,
+          "surface": "effort",
+          "lemma": "effort",
+          "context": "努力。此处“saving time and effort”表示“节省时间和精力”。",
+          "detail": {
+            "ipa": "/ˈefərt/",
+            "pos": "n.",
+            "common": "努力；力气；尝试",
+            "context": "努力。此处“saving time and effort”表示“节省时间和精力”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "reducing household burdens",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "ABC 短语 · 三档共用",
+      "items": [
+        {
+          "id": "b4-w0",
+          "start": 0,
+          "end": 8,
+          "surface": "reducing",
+          "lemma": "reduce",
+          "context": "减少。此处“reducing household burdens”表示“减轻家务负担”。",
+          "detail": {
+            "ipa": "/rɪˈduːsɪŋ/",
+            "pos": "v.",
+            "common": "减少；降低；缩小",
+            "context": "减少。此处“reducing household burdens”表示“减轻家务负担”。"
+          }
+        },
+        {
+          "id": "b4-w1",
+          "start": 9,
+          "end": 18,
+          "surface": "household",
+          "lemma": "household",
+          "context": "家庭的。此处“reducing household burdens”表示“减轻家务负担”。",
+          "detail": {
+            "ipa": "/ˈhaʊshoʊld/",
+            "pos": "adj.",
+            "common": "家庭的；家用的；住户的",
+            "context": "家庭的。此处“reducing household burdens”表示“减轻家务负担”。"
+          }
+        },
+        {
+          "id": "b4-w2",
+          "start": 19,
+          "end": 26,
+          "surface": "burdens",
+          "lemma": "burden",
+          "context": "负担。此处“reducing household burdens”表示“减轻家务负担”。",
+          "detail": {
+            "ipa": "/ˈbɜːrdənz/",
+            "pos": "n.",
+            "common": "负担；重担；负荷",
+            "form": "burden 的复数形式",
+            "context": "负担。此处“reducing household burdens”表示“减轻家务负担”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "making daily life more convenient",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "ABC 短语 · 三档共用",
+      "items": [
+        {
+          "id": "b5-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "making",
+          "lemma": "make",
+          "context": "制作。此处“making daily life more convenient”表示“便利日常生活”。",
+          "detail": {
+            "ipa": "/meɪkɪŋ/",
+            "pos": "v.",
+            "common": "制作；使；让；作出",
+            "form": "make 的 -ing 形式，表示相应动作或持续状态",
+            "context": "制作。此处“making daily life more convenient”表示“便利日常生活”。"
+          }
+        },
+        {
+          "id": "b5-w1",
+          "start": 7,
+          "end": 12,
+          "surface": "daily",
+          "lemma": "daily",
+          "context": "每天的。此处“making daily life more convenient”表示“便利日常生活”。",
+          "detail": {
+            "ipa": "/ˈdeɪli/",
+            "pos": "adj.",
+            "common": "每天的；日常的",
+            "context": "每天的。此处“making daily life more convenient”表示“便利日常生活”。"
+          }
+        },
+        {
+          "id": "b5-w2",
+          "start": 13,
+          "end": 17,
+          "surface": "life",
+          "lemma": "life",
+          "context": "生命。此处“making daily life more convenient”表示“便利日常生活”。",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生命；生活；人生",
+            "context": "生命。此处“making daily life more convenient”表示“便利日常生活”。"
+          }
+        },
+        {
+          "id": "b5-w3",
+          "start": 23,
+          "end": 33,
+          "surface": "convenient",
+          "lemma": "convenient",
+          "context": "方便的。此处“making daily life more convenient”表示“便利日常生活”。",
+          "detail": {
+            "ipa": "/kənˈviːniənt/",
+            "pos": "adj.",
+            "common": "方便的；便利的；合适的",
+            "context": "方便的。此处“making daily life more convenient”表示“便利日常生活”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "First and foremost, this pattern can partly be explained by the tangible benefits, including saving time and effort, reducing household burdens and making daily life more convenient.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "reason-english-block",
+      "section": "三档完整句",
+      "items": [
+        {
+          "id": "b6-w0",
+          "start": 10,
+          "end": 18,
+          "surface": "foremost",
+          "lemma": "foremost",
+          "context": "与 first and 构成“首先／首要的是”，用来引出第一个原因。",
+          "detail": {
+            "ipa": "/ˈfɔːrmoʊst/",
+            "pos": "adv.",
+            "common": "首先；首要地",
+            "context": "与 first and 构成“首先／首要的是”，用来引出第一个原因。"
+          }
+        },
+        {
+          "id": "b6-w1",
+          "start": 25,
+          "end": 32,
+          "surface": "pattern",
+          "lemma": "pattern",
+          "context": "上述图表呈现的数据格局；用来概括前文描述的数据特征。此处“this pattern”表示“上述数据格局”。",
+          "detail": {
+            "ipa": "/ˈpætərn/",
+            "pos": "n.",
+            "common": "模式；规律；图案；分布格局",
+            "context": "上述图表呈现的数据格局；用来概括前文描述的数据特征。此处“this pattern”表示“上述数据格局”。"
+          }
+        },
+        {
+          "id": "b6-w2",
+          "start": 37,
+          "end": 43,
+          "surface": "partly",
+          "lemma": "partly",
+          "context": "在一定程度上；说明益处可以解释这一现象的一部分原因，并不是唯一原因。",
+          "detail": {
+            "ipa": "/ˈpɑːrtli/",
+            "pos": "adv.",
+            "common": "部分地；在一定程度上",
+            "context": "在一定程度上；说明益处可以解释这一现象的一部分原因，并不是唯一原因。"
+          }
+        },
+        {
+          "id": "b6-w3",
+          "start": 47,
+          "end": 56,
+          "surface": "explained",
+          "lemma": "explain",
+          "context": "解释；此处为被动表达 explained by，表示数据特征可以用后面的益处来解释。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-0",
+          "ipa": "/ɪkˈspleɪn/",
+          "pos": "v.",
+          "meaning": "解释；说明",
+          "memory": "plain 清楚的；明白的：把一件事情说得 plain、说清楚，就是 explain → 解释；说明。",
+          "sourceWord": "explain"
+        },
+        {
+          "id": "b6-w4",
+          "start": 64,
+          "end": 72,
+          "surface": "tangible",
+          "lemma": "tangible",
+          "context": "切实的、实际可感受到的；修饰 benefits，强调实际好处。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-1",
+          "ipa": "/ˈtændʒəbl/",
+          "pos": "adj.",
+          "meaning": "切实的；有形的",
+          "memory": "tang “烫” + ible 能……的：能“烫”到手、能真切感受到，说明不是虚的 → 切实的；有形的。",
+          "sourceWord": "tangible"
+        },
+        {
+          "id": "b6-w5",
+          "start": 73,
+          "end": 81,
+          "surface": "benefits",
+          "lemma": "benefit",
+          "context": "益处、好处；这里指人们从产品、服务或活动中获得的实际好处。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-2",
+          "ipa": "/ˈbenɪfɪt/",
+          "pos": "n.",
+          "meaning": "益处；好处",
+          "memory": "Be 变 + ne 能 + fit，重点抓 fit 健康的；合适的：能让你变得更 fit，就是一种 benefit → 益处；好处。",
+          "sourceWord": "benefit"
+        },
+        {
+          "id": "b6-w6",
+          "start": 83,
+          "end": 92,
+          "surface": "including",
+          "lemma": "including",
+          "context": "包括；引出三项具体益处 A、B 和 C。",
+          "detail": {
+            "ipa": "/ɪnˈkluːdɪŋ/",
+            "pos": "prep.",
+            "common": "包括；包含在内",
+            "context": "包括；引出三项具体益处 A、B 和 C。"
+          }
+        },
+        {
+          "id": "b6-w7",
+          "start": 93,
+          "end": 99,
+          "surface": "saving",
+          "lemma": "save",
+          "context": "节省。此处“saving time and effort”表示“节省时间和精力”。",
+          "detail": {
+            "ipa": "/seɪvɪŋ/",
+            "pos": "v.",
+            "common": "节省；储存；挽救",
+            "form": "save 的 -ing 形式，表示相应动作或持续状态",
+            "context": "节省。此处“saving time and effort”表示“节省时间和精力”。"
+          }
+        },
+        {
+          "id": "b6-w8",
+          "start": 100,
+          "end": 104,
+          "surface": "time",
+          "lemma": "time",
+          "context": "时间。此处“saving time and effort”表示“节省时间和精力”。",
+          "detail": {
+            "ipa": "/taɪm/",
+            "pos": "n.",
+            "common": "时间；时候；次数",
+            "context": "时间。此处“saving time and effort”表示“节省时间和精力”。"
+          }
+        },
+        {
+          "id": "b6-w9",
+          "start": 109,
+          "end": 115,
+          "surface": "effort",
+          "lemma": "effort",
+          "context": "努力。此处“saving time and effort”表示“节省时间和精力”。",
+          "detail": {
+            "ipa": "/ˈefərt/",
+            "pos": "n.",
+            "common": "努力；力气；尝试",
+            "context": "努力。此处“saving time and effort”表示“节省时间和精力”。"
+          }
+        },
+        {
+          "id": "b6-w10",
+          "start": 117,
+          "end": 125,
+          "surface": "reducing",
+          "lemma": "reduce",
+          "context": "减少。此处“reducing household burdens”表示“减轻家务负担”。",
+          "detail": {
+            "ipa": "/rɪˈduːsɪŋ/",
+            "pos": "v.",
+            "common": "减少；降低；缩小",
+            "context": "减少。此处“reducing household burdens”表示“减轻家务负担”。"
+          }
+        },
+        {
+          "id": "b6-w11",
+          "start": 126,
+          "end": 135,
+          "surface": "household",
+          "lemma": "household",
+          "context": "家庭的。此处“reducing household burdens”表示“减轻家务负担”。",
+          "detail": {
+            "ipa": "/ˈhaʊshoʊld/",
+            "pos": "adj.",
+            "common": "家庭的；家用的；住户的",
+            "context": "家庭的。此处“reducing household burdens”表示“减轻家务负担”。"
+          }
+        },
+        {
+          "id": "b6-w12",
+          "start": 136,
+          "end": 143,
+          "surface": "burdens",
+          "lemma": "burden",
+          "context": "负担。此处“reducing household burdens”表示“减轻家务负担”。",
+          "detail": {
+            "ipa": "/ˈbɜːrdənz/",
+            "pos": "n.",
+            "common": "负担；重担；负荷",
+            "form": "burden 的复数形式",
+            "context": "负担。此处“reducing household burdens”表示“减轻家务负担”。"
+          }
+        },
+        {
+          "id": "b6-w13",
+          "start": 148,
+          "end": 154,
+          "surface": "making",
+          "lemma": "make",
+          "context": "制作。此处“making daily life more convenient”表示“便利日常生活”。",
+          "detail": {
+            "ipa": "/meɪkɪŋ/",
+            "pos": "v.",
+            "common": "制作；使；让；作出",
+            "form": "make 的 -ing 形式，表示相应动作或持续状态",
+            "context": "制作。此处“making daily life more convenient”表示“便利日常生活”。"
+          }
+        },
+        {
+          "id": "b6-w14",
+          "start": 155,
+          "end": 160,
+          "surface": "daily",
+          "lemma": "daily",
+          "context": "每天的。此处“making daily life more convenient”表示“便利日常生活”。",
+          "detail": {
+            "ipa": "/ˈdeɪli/",
+            "pos": "adj.",
+            "common": "每天的；日常的",
+            "context": "每天的。此处“making daily life more convenient”表示“便利日常生活”。"
+          }
+        },
+        {
+          "id": "b6-w15",
+          "start": 161,
+          "end": 165,
+          "surface": "life",
+          "lemma": "life",
+          "context": "生命。此处“making daily life more convenient”表示“便利日常生活”。",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生命；生活；人生",
+            "context": "生命。此处“making daily life more convenient”表示“便利日常生活”。"
+          }
+        },
+        {
+          "id": "b6-w16",
+          "start": 171,
+          "end": 181,
+          "surface": "convenient",
+          "lemma": "convenient",
+          "context": "方便的。此处“making daily life more convenient”表示“便利日常生活”。",
+          "detail": {
+            "ipa": "/kənˈviːniənt/",
+            "pos": "adj.",
+            "common": "方便的；便利的；合适的",
+            "context": "方便的。此处“making daily life more convenient”表示“便利日常生活”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "First and foremost, the increase can partly be explained by the tangible benefits, including saving time and effort, reducing household burdens and making daily life more convenient.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "reason-english-block",
+      "section": "三档完整句",
+      "items": [
+        {
+          "id": "b7-w0",
+          "start": 10,
+          "end": 18,
+          "surface": "foremost",
+          "lemma": "foremost",
+          "context": "与 first and 构成“首先／首要的是”，用来引出第一个原因。",
+          "detail": {
+            "ipa": "/ˈfɔːrmoʊst/",
+            "pos": "adv.",
+            "common": "首先；首要地",
+            "context": "与 first and 构成“首先／首要的是”，用来引出第一个原因。"
+          }
+        },
+        {
+          "id": "b7-w1",
+          "start": 24,
+          "end": 32,
+          "surface": "increase",
+          "lemma": "increase",
+          "context": "增长、增加；这里是名词，概括图表中数量上升的情况。此处“the increase”表示“上述增长”。",
+          "detail": {
+            "ipa": "/ˈɪnkriːs/",
+            "pos": "n.",
+            "common": "增加；增长；增长量",
+            "context": "增长、增加；这里是名词，概括图表中数量上升的情况。此处“the increase”表示“上述增长”。"
+          }
+        },
+        {
+          "id": "b7-w2",
+          "start": 37,
+          "end": 43,
+          "surface": "partly",
+          "lemma": "partly",
+          "context": "在一定程度上；说明益处可以解释这一现象的一部分原因，并不是唯一原因。",
+          "detail": {
+            "ipa": "/ˈpɑːrtli/",
+            "pos": "adv.",
+            "common": "部分地；在一定程度上",
+            "context": "在一定程度上；说明益处可以解释这一现象的一部分原因，并不是唯一原因。"
+          }
+        },
+        {
+          "id": "b7-w3",
+          "start": 47,
+          "end": 56,
+          "surface": "explained",
+          "lemma": "explain",
+          "context": "解释；此处为被动表达 explained by，表示数据特征可以用后面的益处来解释。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-0",
+          "ipa": "/ɪkˈspleɪn/",
+          "pos": "v.",
+          "meaning": "解释；说明",
+          "memory": "plain 清楚的；明白的：把一件事情说得 plain、说清楚，就是 explain → 解释；说明。",
+          "sourceWord": "explain"
+        },
+        {
+          "id": "b7-w4",
+          "start": 64,
+          "end": 72,
+          "surface": "tangible",
+          "lemma": "tangible",
+          "context": "切实的、实际可感受到的；修饰 benefits，强调实际好处。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-1",
+          "ipa": "/ˈtændʒəbl/",
+          "pos": "adj.",
+          "meaning": "切实的；有形的",
+          "memory": "tang “烫” + ible 能……的：能“烫”到手、能真切感受到，说明不是虚的 → 切实的；有形的。",
+          "sourceWord": "tangible"
+        },
+        {
+          "id": "b7-w5",
+          "start": 73,
+          "end": 81,
+          "surface": "benefits",
+          "lemma": "benefit",
+          "context": "益处、好处；这里指人们从产品、服务或活动中获得的实际好处。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-2",
+          "ipa": "/ˈbenɪfɪt/",
+          "pos": "n.",
+          "meaning": "益处；好处",
+          "memory": "Be 变 + ne 能 + fit，重点抓 fit 健康的；合适的：能让你变得更 fit，就是一种 benefit → 益处；好处。",
+          "sourceWord": "benefit"
+        },
+        {
+          "id": "b7-w6",
+          "start": 83,
+          "end": 92,
+          "surface": "including",
+          "lemma": "including",
+          "context": "包括；引出三项具体益处 A、B 和 C。",
+          "detail": {
+            "ipa": "/ɪnˈkluːdɪŋ/",
+            "pos": "prep.",
+            "common": "包括；包含在内",
+            "context": "包括；引出三项具体益处 A、B 和 C。"
+          }
+        },
+        {
+          "id": "b7-w7",
+          "start": 93,
+          "end": 99,
+          "surface": "saving",
+          "lemma": "save",
+          "context": "节省。此处“saving time and effort”表示“节省时间和精力”。",
+          "detail": {
+            "ipa": "/seɪvɪŋ/",
+            "pos": "v.",
+            "common": "节省；储存；挽救",
+            "form": "save 的 -ing 形式，表示相应动作或持续状态",
+            "context": "节省。此处“saving time and effort”表示“节省时间和精力”。"
+          }
+        },
+        {
+          "id": "b7-w8",
+          "start": 100,
+          "end": 104,
+          "surface": "time",
+          "lemma": "time",
+          "context": "时间。此处“saving time and effort”表示“节省时间和精力”。",
+          "detail": {
+            "ipa": "/taɪm/",
+            "pos": "n.",
+            "common": "时间；时候；次数",
+            "context": "时间。此处“saving time and effort”表示“节省时间和精力”。"
+          }
+        },
+        {
+          "id": "b7-w9",
+          "start": 109,
+          "end": 115,
+          "surface": "effort",
+          "lemma": "effort",
+          "context": "努力。此处“saving time and effort”表示“节省时间和精力”。",
+          "detail": {
+            "ipa": "/ˈefərt/",
+            "pos": "n.",
+            "common": "努力；力气；尝试",
+            "context": "努力。此处“saving time and effort”表示“节省时间和精力”。"
+          }
+        },
+        {
+          "id": "b7-w10",
+          "start": 117,
+          "end": 125,
+          "surface": "reducing",
+          "lemma": "reduce",
+          "context": "减少。此处“reducing household burdens”表示“减轻家务负担”。",
+          "detail": {
+            "ipa": "/rɪˈduːsɪŋ/",
+            "pos": "v.",
+            "common": "减少；降低；缩小",
+            "context": "减少。此处“reducing household burdens”表示“减轻家务负担”。"
+          }
+        },
+        {
+          "id": "b7-w11",
+          "start": 126,
+          "end": 135,
+          "surface": "household",
+          "lemma": "household",
+          "context": "家庭的。此处“reducing household burdens”表示“减轻家务负担”。",
+          "detail": {
+            "ipa": "/ˈhaʊshoʊld/",
+            "pos": "adj.",
+            "common": "家庭的；家用的；住户的",
+            "context": "家庭的。此处“reducing household burdens”表示“减轻家务负担”。"
+          }
+        },
+        {
+          "id": "b7-w12",
+          "start": 136,
+          "end": 143,
+          "surface": "burdens",
+          "lemma": "burden",
+          "context": "负担。此处“reducing household burdens”表示“减轻家务负担”。",
+          "detail": {
+            "ipa": "/ˈbɜːrdənz/",
+            "pos": "n.",
+            "common": "负担；重担；负荷",
+            "form": "burden 的复数形式",
+            "context": "负担。此处“reducing household burdens”表示“减轻家务负担”。"
+          }
+        },
+        {
+          "id": "b7-w13",
+          "start": 148,
+          "end": 154,
+          "surface": "making",
+          "lemma": "make",
+          "context": "制作。此处“making daily life more convenient”表示“便利日常生活”。",
+          "detail": {
+            "ipa": "/meɪkɪŋ/",
+            "pos": "v.",
+            "common": "制作；使；让；作出",
+            "form": "make 的 -ing 形式，表示相应动作或持续状态",
+            "context": "制作。此处“making daily life more convenient”表示“便利日常生活”。"
+          }
+        },
+        {
+          "id": "b7-w14",
+          "start": 155,
+          "end": 160,
+          "surface": "daily",
+          "lemma": "daily",
+          "context": "每天的。此处“making daily life more convenient”表示“便利日常生活”。",
+          "detail": {
+            "ipa": "/ˈdeɪli/",
+            "pos": "adj.",
+            "common": "每天的；日常的",
+            "context": "每天的。此处“making daily life more convenient”表示“便利日常生活”。"
+          }
+        },
+        {
+          "id": "b7-w15",
+          "start": 161,
+          "end": 165,
+          "surface": "life",
+          "lemma": "life",
+          "context": "生命。此处“making daily life more convenient”表示“便利日常生活”。",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生命；生活；人生",
+            "context": "生命。此处“making daily life more convenient”表示“便利日常生活”。"
+          }
+        },
+        {
+          "id": "b7-w16",
+          "start": 171,
+          "end": 181,
+          "surface": "convenient",
+          "lemma": "convenient",
+          "context": "方便的。此处“making daily life more convenient”表示“便利日常生活”。",
+          "detail": {
+            "ipa": "/kənˈviːniənt/",
+            "pos": "adj.",
+            "common": "方便的；便利的；合适的",
+            "context": "方便的。此处“making daily life more convenient”表示“便利日常生活”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "First and foremost, the increase in household-appliance ownership can partly be explained by the tangible benefits, including saving time and effort, reducing household burdens and making daily life more convenient.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "reason-english-block",
+      "section": "三档完整句",
+      "items": [
+        {
+          "id": "b8-w0",
+          "start": 10,
+          "end": 18,
+          "surface": "foremost",
+          "lemma": "foremost",
+          "context": "与 first and 构成“首先／首要的是”，用来引出第一个原因。",
+          "detail": {
+            "ipa": "/ˈfɔːrmoʊst/",
+            "pos": "adv.",
+            "common": "首先；首要地",
+            "context": "与 first and 构成“首先／首要的是”，用来引出第一个原因。"
+          }
+        },
+        {
+          "id": "b8-w1",
+          "start": 24,
+          "end": 32,
+          "surface": "increase",
+          "lemma": "increase",
+          "context": "增长、增加；这里是名词，概括图表中数量上升的情况。此处“the increase in household-appliance ownership”表示“家用电器拥有量的增长”。",
+          "detail": {
+            "ipa": "/ˈɪnkriːs/",
+            "pos": "n.",
+            "common": "增加；增长；增长量",
+            "context": "增长、增加；这里是名词，概括图表中数量上升的情况。此处“the increase in household-appliance ownership”表示“家用电器拥有量的增长”。"
+          }
+        },
+        {
+          "id": "b8-w2",
+          "start": 36,
+          "end": 55,
+          "surface": "household-appliance",
+          "lemma": "household-appliance",
+          "context": "家用电器的（复合修饰语）。此处“the increase in household-appliance ownership”表示“家用电器拥有量的增长”。",
+          "detail": {
+            "ipa": "/ˌhaʊshoʊldəˈplaɪəns/",
+            "pos": "adj.",
+            "common": "家用电器的（复合修饰语）",
+            "context": "家用电器的（复合修饰语）。此处“the increase in household-appliance ownership”表示“家用电器拥有量的增长”。"
+          }
+        },
+        {
+          "id": "b8-w3",
+          "start": 56,
+          "end": 65,
+          "surface": "ownership",
+          "lemma": "ownership",
+          "context": "拥有量；这里指家用电器的拥有情况，而不是讨论法律上的所有权。此处“the increase in household-appliance ownership”表示“家用电器拥有量的增长”。",
+          "detail": {
+            "ipa": "/ˈoʊnərʃɪp/",
+            "pos": "n.",
+            "common": "所有权；拥有；拥有状况",
+            "context": "拥有量；这里指家用电器的拥有情况，而不是讨论法律上的所有权。此处“the increase in household-appliance ownership”表示“家用电器拥有量的增长”。"
+          }
+        },
+        {
+          "id": "b8-w4",
+          "start": 70,
+          "end": 76,
+          "surface": "partly",
+          "lemma": "partly",
+          "context": "在一定程度上；说明益处可以解释这一现象的一部分原因，并不是唯一原因。",
+          "detail": {
+            "ipa": "/ˈpɑːrtli/",
+            "pos": "adv.",
+            "common": "部分地；在一定程度上",
+            "context": "在一定程度上；说明益处可以解释这一现象的一部分原因，并不是唯一原因。"
+          }
+        },
+        {
+          "id": "b8-w5",
+          "start": 80,
+          "end": 89,
+          "surface": "explained",
+          "lemma": "explain",
+          "context": "解释；此处为被动表达 explained by，表示数据特征可以用后面的益处来解释。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-0",
+          "ipa": "/ɪkˈspleɪn/",
+          "pos": "v.",
+          "meaning": "解释；说明",
+          "memory": "plain 清楚的；明白的：把一件事情说得 plain、说清楚，就是 explain → 解释；说明。",
+          "sourceWord": "explain"
+        },
+        {
+          "id": "b8-w6",
+          "start": 97,
+          "end": 105,
+          "surface": "tangible",
+          "lemma": "tangible",
+          "context": "切实的、实际可感受到的；修饰 benefits，强调实际好处。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-1",
+          "ipa": "/ˈtændʒəbl/",
+          "pos": "adj.",
+          "meaning": "切实的；有形的",
+          "memory": "tang “烫” + ible 能……的：能“烫”到手、能真切感受到，说明不是虚的 → 切实的；有形的。",
+          "sourceWord": "tangible"
+        },
+        {
+          "id": "b8-w7",
+          "start": 106,
+          "end": 114,
+          "surface": "benefits",
+          "lemma": "benefit",
+          "context": "益处、好处；这里指人们从产品、服务或活动中获得的实际好处。",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-2",
+          "ipa": "/ˈbenɪfɪt/",
+          "pos": "n.",
+          "meaning": "益处；好处",
+          "memory": "Be 变 + ne 能 + fit，重点抓 fit 健康的；合适的：能让你变得更 fit，就是一种 benefit → 益处；好处。",
+          "sourceWord": "benefit"
+        },
+        {
+          "id": "b8-w8",
+          "start": 116,
+          "end": 125,
+          "surface": "including",
+          "lemma": "including",
+          "context": "包括；引出三项具体益处 A、B 和 C。",
+          "detail": {
+            "ipa": "/ɪnˈkluːdɪŋ/",
+            "pos": "prep.",
+            "common": "包括；包含在内",
+            "context": "包括；引出三项具体益处 A、B 和 C。"
+          }
+        },
+        {
+          "id": "b8-w9",
+          "start": 126,
+          "end": 132,
+          "surface": "saving",
+          "lemma": "save",
+          "context": "节省。此处“saving time and effort”表示“节省时间和精力”。",
+          "detail": {
+            "ipa": "/seɪvɪŋ/",
+            "pos": "v.",
+            "common": "节省；储存；挽救",
+            "form": "save 的 -ing 形式，表示相应动作或持续状态",
+            "context": "节省。此处“saving time and effort”表示“节省时间和精力”。"
+          }
+        },
+        {
+          "id": "b8-w10",
+          "start": 133,
+          "end": 137,
+          "surface": "time",
+          "lemma": "time",
+          "context": "时间。此处“saving time and effort”表示“节省时间和精力”。",
+          "detail": {
+            "ipa": "/taɪm/",
+            "pos": "n.",
+            "common": "时间；时候；次数",
+            "context": "时间。此处“saving time and effort”表示“节省时间和精力”。"
+          }
+        },
+        {
+          "id": "b8-w11",
+          "start": 142,
+          "end": 148,
+          "surface": "effort",
+          "lemma": "effort",
+          "context": "努力。此处“saving time and effort”表示“节省时间和精力”。",
+          "detail": {
+            "ipa": "/ˈefərt/",
+            "pos": "n.",
+            "common": "努力；力气；尝试",
+            "context": "努力。此处“saving time and effort”表示“节省时间和精力”。"
+          }
+        },
+        {
+          "id": "b8-w12",
+          "start": 150,
+          "end": 158,
+          "surface": "reducing",
+          "lemma": "reduce",
+          "context": "减少。此处“reducing household burdens”表示“减轻家务负担”。",
+          "detail": {
+            "ipa": "/rɪˈduːsɪŋ/",
+            "pos": "v.",
+            "common": "减少；降低；缩小",
+            "context": "减少。此处“reducing household burdens”表示“减轻家务负担”。"
+          }
+        },
+        {
+          "id": "b8-w13",
+          "start": 159,
+          "end": 168,
+          "surface": "household",
+          "lemma": "household",
+          "context": "家庭的。此处“reducing household burdens”表示“减轻家务负担”。",
+          "detail": {
+            "ipa": "/ˈhaʊshoʊld/",
+            "pos": "adj.",
+            "common": "家庭的；家用的；住户的",
+            "context": "家庭的。此处“reducing household burdens”表示“减轻家务负担”。"
+          }
+        },
+        {
+          "id": "b8-w14",
+          "start": 169,
+          "end": 176,
+          "surface": "burdens",
+          "lemma": "burden",
+          "context": "负担。此处“reducing household burdens”表示“减轻家务负担”。",
+          "detail": {
+            "ipa": "/ˈbɜːrdənz/",
+            "pos": "n.",
+            "common": "负担；重担；负荷",
+            "form": "burden 的复数形式",
+            "context": "负担。此处“reducing household burdens”表示“减轻家务负担”。"
+          }
+        },
+        {
+          "id": "b8-w15",
+          "start": 181,
+          "end": 187,
+          "surface": "making",
+          "lemma": "make",
+          "context": "制作。此处“making daily life more convenient”表示“便利日常生活”。",
+          "detail": {
+            "ipa": "/meɪkɪŋ/",
+            "pos": "v.",
+            "common": "制作；使；让；作出",
+            "form": "make 的 -ing 形式，表示相应动作或持续状态",
+            "context": "制作。此处“making daily life more convenient”表示“便利日常生活”。"
+          }
+        },
+        {
+          "id": "b8-w16",
+          "start": 188,
+          "end": 193,
+          "surface": "daily",
+          "lemma": "daily",
+          "context": "每天的。此处“making daily life more convenient”表示“便利日常生活”。",
+          "detail": {
+            "ipa": "/ˈdeɪli/",
+            "pos": "adj.",
+            "common": "每天的；日常的",
+            "context": "每天的。此处“making daily life more convenient”表示“便利日常生活”。"
+          }
+        },
+        {
+          "id": "b8-w17",
+          "start": 194,
+          "end": 198,
+          "surface": "life",
+          "lemma": "life",
+          "context": "生命。此处“making daily life more convenient”表示“便利日常生活”。",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生命；生活；人生",
+            "context": "生命。此处“making daily life more convenient”表示“便利日常生活”。"
+          }
+        },
+        {
+          "id": "b8-w18",
+          "start": 204,
+          "end": 214,
+          "surface": "convenient",
+          "lemma": "convenient",
+          "context": "方便的。此处“making daily life more convenient”表示“便利日常生活”。",
+          "detail": {
+            "ipa": "/kənˈviːniənt/",
+            "pos": "adj.",
+            "common": "方便的；便利的；合适的",
+            "context": "方便的。此处“making daily life more convenient”表示“便利日常生活”。"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-0",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 0,
+      "heading": "explain  v. 解释；说明",
+      "word": "explain",
+      "lemmas": [
+        "explain"
+      ],
+      "ipa": "/ɪkˈspleɪn/",
+      "pos": "v.",
+      "meaning": "解释；说明",
+      "memory": "plain 清楚的；明白的：把一件事情说得 plain、说清楚，就是 explain → 解释；说明。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-1",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 1,
+      "heading": "tangible  adj. 切实的；有形的",
+      "word": "tangible",
+      "lemmas": [
+        "tangible"
+      ],
+      "ipa": "/ˈtændʒəbl/",
+      "pos": "adj.",
+      "meaning": "切实的；有形的",
+      "memory": "tang “烫” + ible 能……的：能“烫”到手、能真切感受到，说明不是虚的 → 切实的；有形的。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-2",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 2,
+      "heading": "benefit  n. 益处；好处",
+      "word": "benefit",
+      "lemmas": [
+        "benefit"
+      ],
+      "ipa": "/ˈbenɪfɪt/",
+      "pos": "n.",
+      "meaning": "益处；好处",
+      "memory": "Be 变 + ne 能 + fit，重点抓 fit 健康的；合适的：能让你变得更 fit，就是一种 benefit → 益处；好处。"
+    }
+  ],
+  "detailVersion": "20260917-benefit1"
+}

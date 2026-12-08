@@ -1,0 +1,728 @@
+{
+  "route": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/",
+  "blocks": [
+    {
+      "index": 0,
+      "text": "The picture shows that 【对象】 is doing 【动作】 and saying/thinking “【文字】”.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "第一句话：描述漫画",
+      "items": [
+        {
+          "id": "b0-w0",
+          "start": 4,
+          "end": 11,
+          "surface": "picture",
+          "lemma": "picture",
+          "context": "漫画、图画",
+          "detail": {
+            "ipa": "/ˈpɪktʃər/",
+            "pos": "n.",
+            "common": "图片；画面；照片；形象",
+            "context": "漫画、图画。这里的 The picture shows 表示“画面显示”。"
+          }
+        },
+        {
+          "id": "b0-w1",
+          "start": 12,
+          "end": 17,
+          "surface": "shows",
+          "lemma": "show",
+          "context": "显示、展示",
+          "detail": {
+            "ipa": "/ʃoʊz/",
+            "pos": "v.",
+            "common": "展示；表明；显示",
+            "form": "show 的第三人称单数形式",
+            "context": "显示、展示。这里的 The picture shows 表示“画面显示”。"
+          }
+        },
+        {
+          "id": "b0-w2",
+          "start": 46,
+          "end": 52,
+          "surface": "saying",
+          "lemma": "say",
+          "context": "说、表达",
+          "detail": {
+            "ipa": "/seɪɪŋ/",
+            "pos": "v.",
+            "common": "说；表达；写着",
+            "form": "say 的 -ing 形式，表示相应动作或持续状态",
+            "context": "说、表达。"
+          }
+        },
+        {
+          "id": "b0-w3",
+          "start": 53,
+          "end": 61,
+          "surface": "thinking",
+          "lemma": "thinking",
+          "context": "思考、思维",
+          "detail": {
+            "ipa": "/ˈθɪŋkɪŋ/",
+            "pos": "v.",
+            "common": "想；思考；认为",
+            "form": "think /θɪŋk/ 的现在分词，承接前面的 is",
+            "context": "正在想；描述漫画人物脑海中的想法，与 saying 对应。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "The chart shows that the number/percentage of A rose/fell from X in 【年份1】 to Y in 【年份2】.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "第二句话：描述图表（二选一）",
+      "items": [
+        {
+          "id": "b1-w0",
+          "start": 4,
+          "end": 9,
+          "surface": "chart",
+          "lemma": "chart",
+          "context": "展示数据的图表",
+          "detail": {
+            "ipa": "/tʃɑːrt/",
+            "pos": "n.",
+            "common": "图表；图示；示意图",
+            "context": "展示数据的图表。这里的 The chart shows 表示“图表显示”。"
+          }
+        },
+        {
+          "id": "b1-w1",
+          "start": 10,
+          "end": 15,
+          "surface": "shows",
+          "lemma": "show",
+          "context": "显示、展示",
+          "detail": {
+            "ipa": "/ʃoʊz/",
+            "pos": "v.",
+            "common": "展示；表明；显示",
+            "form": "show 的第三人称单数形式",
+            "context": "显示、展示。这里的 The chart shows 表示“图表显示”。"
+          }
+        },
+        {
+          "id": "b1-w2",
+          "start": 25,
+          "end": 31,
+          "surface": "number",
+          "lemma": "number",
+          "context": "数量",
+          "detail": {
+            "ipa": "/ˈnʌmbər/",
+            "pos": "n.",
+            "common": "数量；数目；数字；号码",
+            "context": "数量、数目；the number of 后接统计对象，表示“……的数量”，不是编号。在“that the number/percentage of A”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b1-w3",
+          "start": 32,
+          "end": 42,
+          "surface": "percentage",
+          "lemma": "percentage",
+          "context": "百分比、比例",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-0",
+          "ipa": "/pərˈsentɪdʒ/",
+          "pos": "n.",
+          "meaning": "百分比；比例",
+          "memory": "per 每 + cent 分（一分钱的“分”）+ age 名词后缀：每一“分”都算清楚，看它在整体中占多少 → 百分比；比例。",
+          "sourceWord": "percentage"
+        },
+        {
+          "id": "b1-w4",
+          "start": 48,
+          "end": 52,
+          "surface": "rose",
+          "lemma": "rise",
+          "context": "上升、增加",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-1",
+          "ipa": "/roʊz/",
+          "pos": "v.",
+          "meaning": "上升；增加",
+          "memory": "rise 上升；增加：rose 是 rise 的过去式，图表里表示某个数据已经“上升了” → 上升；增加。",
+          "sourceWord": "rose"
+        },
+        {
+          "id": "b1-w5",
+          "start": 53,
+          "end": 57,
+          "surface": "fell",
+          "lemma": "fall",
+          "context": "下降、减少",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-2",
+          "ipa": "/fel/",
+          "pos": "v.",
+          "meaning": "下降；减少",
+          "memory": "fall n. 秋天；v. 下降；落下：fall 的过去式是 fell，数据从高处“落下来”了 → 下降；减少。",
+          "sourceWord": "fell"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "percentage  n. 百分比；比例",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "第二句话：描述图表（二选一）",
+      "items": [
+        {
+          "id": "b2-w0",
+          "start": 0,
+          "end": 10,
+          "surface": "percentage",
+          "lemma": "percentage",
+          "context": "百分比、比例",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-0",
+          "ipa": "/pərˈsentɪdʒ/",
+          "pos": "n.",
+          "meaning": "百分比；比例",
+          "memory": "per 每 + cent 分（一分钱的“分”）+ age 名词后缀：每一“分”都算清楚，看它在整体中占多少 → 百分比；比例。",
+          "sourceWord": "percentage"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "rose  v. 上升；增加",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "第二句话：描述图表（二选一）",
+      "items": [
+        {
+          "id": "b3-w0",
+          "start": 0,
+          "end": 4,
+          "surface": "rose",
+          "lemma": "rise",
+          "context": "上升、增加",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-1",
+          "ipa": "/roʊz/",
+          "pos": "v.",
+          "meaning": "上升；增加",
+          "memory": "rise 上升；增加：rose 是 rise 的过去式，图表里表示某个数据已经“上升了” → 上升；增加。",
+          "sourceWord": "rose"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "fell  v. 下降；减少",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "第二句话：描述图表（二选一）",
+      "items": [
+        {
+          "id": "b4-w0",
+          "start": 0,
+          "end": 4,
+          "surface": "fell",
+          "lemma": "fall",
+          "context": "下降、减少",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-2",
+          "ipa": "/fel/",
+          "pos": "v.",
+          "meaning": "下降；减少",
+          "memory": "fall n. 秋天；v. 下降；落下：fall 的过去式是 fell，数据从高处“落下来”了 → 下降；减少。",
+          "sourceWord": "fell"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "The chart shows that A1 ranks first at 比例%, followed by A2 at 比例%, A3 at 比例% and A4 at 比例%.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "第二句话：描述图表（二选一）",
+      "items": [
+        {
+          "id": "b5-w0",
+          "start": 4,
+          "end": 9,
+          "surface": "chart",
+          "lemma": "chart",
+          "context": "展示数据的图表",
+          "detail": {
+            "ipa": "/tʃɑːrt/",
+            "pos": "n.",
+            "common": "图表；图示；示意图",
+            "context": "展示数据的图表。这里的 The chart shows 表示“图表显示”。"
+          }
+        },
+        {
+          "id": "b5-w1",
+          "start": 10,
+          "end": 15,
+          "surface": "shows",
+          "lemma": "show",
+          "context": "显示、展示",
+          "detail": {
+            "ipa": "/ʃoʊz/",
+            "pos": "v.",
+            "common": "展示；表明；显示",
+            "form": "show 的第三人称单数形式",
+            "context": "显示、展示。这里的 The chart shows 表示“图表显示”。"
+          }
+        },
+        {
+          "id": "b5-w2",
+          "start": 24,
+          "end": 29,
+          "surface": "ranks",
+          "lemma": "rank",
+          "context": "排名、位列",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-3",
+          "ipa": "/ræŋk/",
+          "pos": "v.",
+          "meaning": "排名；位列",
+          "memory": "bank 银行：bank 把开头的 b 换成 r 就是 rank，各家银行按实力排个名次 → 排名；位列。",
+          "sourceWord": "rank"
+        },
+        {
+          "id": "b5-w3",
+          "start": 44,
+          "end": 52,
+          "surface": "followed",
+          "lemma": "follow",
+          "context": "紧随其后、位居其后",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-4",
+          "ipa": "/ˈfɑːloʊ/",
+          "pos": "v.",
+          "meaning": "跟随；位居其后",
+          "memory": "fo 佛 + low 低的：佛走在前面，你低着头跟在后面 → 跟随；位居其后。",
+          "sourceWord": "follow"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "rank  v. 排名；位列",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "第二句话：描述图表（二选一）",
+      "items": [
+        {
+          "id": "b6-w0",
+          "start": 0,
+          "end": 4,
+          "surface": "rank",
+          "lemma": "rank",
+          "context": "排名、位列",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-3",
+          "ipa": "/ræŋk/",
+          "pos": "v.",
+          "meaning": "排名；位列",
+          "memory": "bank 银行：bank 把开头的 b 换成 r 就是 rank，各家银行按实力排个名次 → 排名；位列。",
+          "sourceWord": "rank"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "follow  v. 跟随；位居其后",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "第二句话：描述图表（二选一）",
+      "items": [
+        {
+          "id": "b7-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "follow",
+          "lemma": "follow",
+          "context": "紧随其后、位居其后",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-4",
+          "ipa": "/ˈfɑːloʊ/",
+          "pos": "v.",
+          "meaning": "跟随；位居其后",
+          "memory": "fo 佛 + low 低的：佛走在前面，你低着头跟在后面 → 跟随；位居其后。",
+          "sourceWord": "follow"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "This visual-numerical combination makes the message about 【主题】 more convincing.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "第三句话：连接图像与数据",
+      "items": [
+        {
+          "id": "b8-w0",
+          "start": 5,
+          "end": 11,
+          "surface": "visual",
+          "lemma": "visual",
+          "context": "视觉的、图像的",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-5",
+          "ipa": "/ˈvɪʒuəl/",
+          "pos": "adj.",
+          "meaning": "视觉的；视力的",
+          "memory": "vis 看 + ual 形容词后缀：跟“看”有关的，就是视觉上的 → 视觉的；视力的。",
+          "sourceWord": "visual"
+        },
+        {
+          "id": "b8-w1",
+          "start": 12,
+          "end": 21,
+          "surface": "numerical",
+          "lemma": "numerical",
+          "context": "数字的、数值的",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-6",
+          "ipa": "/nuːˈmerɪkəl/",
+          "pos": "adj.",
+          "meaning": "数字的；数值的",
+          "memory": "number 数字；数量：numerical 和 number 都跟“数字”有关，用数字来表示的 → 数字的；数值的。",
+          "sourceWord": "numerical"
+        },
+        {
+          "id": "b8-w2",
+          "start": 22,
+          "end": 33,
+          "surface": "combination",
+          "lemma": "combination",
+          "context": "结合、组合",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-7",
+          "ipa": "/ˌkɑːmbɪˈneɪʃən/",
+          "pos": "n.",
+          "meaning": "结合；组合",
+          "memory": "combine 结合；组合 + ation 名词后缀：把两个东西 combine 到一起，形成一个整体 → 结合；组合。",
+          "sourceWord": "combination"
+        },
+        {
+          "id": "b8-w3",
+          "start": 34,
+          "end": 39,
+          "surface": "makes",
+          "lemma": "make",
+          "context": "使、让",
+          "detail": {
+            "ipa": "/meɪks/",
+            "pos": "v.",
+            "common": "制作；使；让；作出",
+            "form": "make 的第三人称单数形式",
+            "context": "使、让；连接对象与它产生的结果或状态。在“visual-numerical combination makes the message about”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b8-w4",
+          "start": 44,
+          "end": 51,
+          "surface": "message",
+          "lemma": "message",
+          "context": "传达的信息、主旨",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-8",
+          "ipa": "/ˈmesɪdʒ/",
+          "pos": "n.",
+          "meaning": "信息；消息",
+          "memory": "mess 混乱；脏乱 + age 时代：在一个 mess、乱糟糟的时代里，突然收到一条重要消息 → 信息；消息。",
+          "sourceWord": "message"
+        },
+        {
+          "id": "b8-w5",
+          "start": 52,
+          "end": 57,
+          "surface": "about",
+          "lemma": "about",
+          "context": "关于、涉及",
+          "detail": {
+            "ipa": "/əˈbaʊt/",
+            "pos": "prep.",
+            "common": "关于；涉及；围绕",
+            "context": "关于、涉及。在“the message about 【主题】 more convincing”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b8-w6",
+          "start": 68,
+          "end": 78,
+          "surface": "convincing",
+          "lemma": "convincing",
+          "context": "有说服力的",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-9",
+          "ipa": "/kənˈvɪnsɪŋ/",
+          "pos": "adj.",
+          "meaning": "令人信服的；有说服力的",
+          "memory": "con 一起 + vince 联想 win“赢” + ing：一个说法把大家一起“赢”过来，让大家都相信它 → 令人信服的；有说服力的。",
+          "sourceWord": "convincing"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "visual  adj. 视觉的；视力的",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "第三句话：连接图像与数据",
+      "items": [
+        {
+          "id": "b9-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "visual",
+          "lemma": "visual",
+          "context": "视觉的、图像的",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-5",
+          "ipa": "/ˈvɪʒuəl/",
+          "pos": "adj.",
+          "meaning": "视觉的；视力的",
+          "memory": "vis 看 + ual 形容词后缀：跟“看”有关的，就是视觉上的 → 视觉的；视力的。",
+          "sourceWord": "visual"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "numerical  adj. 数字的；数值的",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "第三句话：连接图像与数据",
+      "items": [
+        {
+          "id": "b10-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "numerical",
+          "lemma": "numerical",
+          "context": "数字的、数值的",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-6",
+          "ipa": "/nuːˈmerɪkəl/",
+          "pos": "adj.",
+          "meaning": "数字的；数值的",
+          "memory": "number 数字；数量：numerical 和 number 都跟“数字”有关，用数字来表示的 → 数字的；数值的。",
+          "sourceWord": "numerical"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "combination  n. 结合；组合",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "第三句话：连接图像与数据",
+      "items": [
+        {
+          "id": "b11-w0",
+          "start": 0,
+          "end": 11,
+          "surface": "combination",
+          "lemma": "combination",
+          "context": "结合、组合",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-7",
+          "ipa": "/ˌkɑːmbɪˈneɪʃən/",
+          "pos": "n.",
+          "meaning": "结合；组合",
+          "memory": "combine 结合；组合 + ation 名词后缀：把两个东西 combine 到一起，形成一个整体 → 结合；组合。",
+          "sourceWord": "combination"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "message  n. 信息；消息",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "第三句话：连接图像与数据",
+      "items": [
+        {
+          "id": "b12-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "message",
+          "lemma": "message",
+          "context": "传达的信息、主旨",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-8",
+          "ipa": "/ˈmesɪdʒ/",
+          "pos": "n.",
+          "meaning": "信息；消息",
+          "memory": "mess 混乱；脏乱 + age 时代：在一个 mess、乱糟糟的时代里，突然收到一条重要消息 → 信息；消息。",
+          "sourceWord": "message"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "convincing  adj. 令人信服的；有说服力的",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "第三句话：连接图像与数据",
+      "items": [
+        {
+          "id": "b13-w0",
+          "start": 0,
+          "end": 10,
+          "surface": "convincing",
+          "lemma": "convincing",
+          "context": "有说服力的",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-9",
+          "ipa": "/kənˈvɪnsɪŋ/",
+          "pos": "adj.",
+          "meaning": "令人信服的；有说服力的",
+          "memory": "con 一起 + vince 联想 win“赢” + ing：一个说法把大家一起“赢”过来，让大家都相信它 → 令人信服的；有说服力的。",
+          "sourceWord": "convincing"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-0",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/",
+      "cardIndex": 0,
+      "heading": "percentage  n. 百分比；比例",
+      "word": "percentage",
+      "lemmas": [
+        "percentage"
+      ],
+      "ipa": "/pərˈsentɪdʒ/",
+      "pos": "n.",
+      "meaning": "百分比；比例",
+      "memory": "per 每 + cent 分（一分钱的“分”）+ age 名词后缀：每一“分”都算清楚，看它在整体中占多少 → 百分比；比例。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-1",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/",
+      "cardIndex": 1,
+      "heading": "rose  v. 上升；增加",
+      "word": "rose",
+      "lemmas": [
+        "rise"
+      ],
+      "ipa": "/roʊz/",
+      "pos": "v.",
+      "meaning": "上升；增加",
+      "memory": "rise 上升；增加：rose 是 rise 的过去式，图表里表示某个数据已经“上升了” → 上升；增加。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-2",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/",
+      "cardIndex": 2,
+      "heading": "fell  v. 下降；减少",
+      "word": "fell",
+      "lemmas": [
+        "fall"
+      ],
+      "ipa": "/fel/",
+      "pos": "v.",
+      "meaning": "下降；减少",
+      "memory": "fall n. 秋天；v. 下降；落下：fall 的过去式是 fell，数据从高处“落下来”了 → 下降；减少。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-3",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/",
+      "cardIndex": 3,
+      "heading": "rank  v. 排名；位列",
+      "word": "rank",
+      "lemmas": [
+        "rank"
+      ],
+      "ipa": "/ræŋk/",
+      "pos": "v.",
+      "meaning": "排名；位列",
+      "memory": "bank 银行：bank 把开头的 b 换成 r 就是 rank，各家银行按实力排个名次 → 排名；位列。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-4",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/",
+      "cardIndex": 4,
+      "heading": "follow  v. 跟随；位居其后",
+      "word": "follow",
+      "lemmas": [
+        "follow"
+      ],
+      "ipa": "/ˈfɑːloʊ/",
+      "pos": "v.",
+      "meaning": "跟随；位居其后",
+      "memory": "fo 佛 + low 低的：佛走在前面，你低着头跟在后面 → 跟随；位居其后。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-5",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/",
+      "cardIndex": 5,
+      "heading": "visual  adj. 视觉的；视力的",
+      "word": "visual",
+      "lemmas": [
+        "visual"
+      ],
+      "ipa": "/ˈvɪʒuəl/",
+      "pos": "adj.",
+      "meaning": "视觉的；视力的",
+      "memory": "vis 看 + ual 形容词后缀：跟“看”有关的，就是视觉上的 → 视觉的；视力的。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-6",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/",
+      "cardIndex": 6,
+      "heading": "numerical  adj. 数字的；数值的",
+      "word": "numerical",
+      "lemmas": [
+        "numerical"
+      ],
+      "ipa": "/nuːˈmerɪkəl/",
+      "pos": "adj.",
+      "meaning": "数字的；数值的",
+      "memory": "number 数字；数量：numerical 和 number 都跟“数字”有关，用数字来表示的 → 数字的；数值的。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-7",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/",
+      "cardIndex": 7,
+      "heading": "combination  n. 结合；组合",
+      "word": "combination",
+      "lemmas": [
+        "combination"
+      ],
+      "ipa": "/ˌkɑːmbɪˈneɪʃən/",
+      "pos": "n.",
+      "meaning": "结合；组合",
+      "memory": "combine 结合；组合 + ation 名词后缀：把两个东西 combine 到一起，形成一个整体 → 结合；组合。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-8",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/",
+      "cardIndex": 8,
+      "heading": "message  n. 信息；消息",
+      "word": "message",
+      "lemmas": [
+        "message"
+      ],
+      "ipa": "/ˈmesɪdʒ/",
+      "pos": "n.",
+      "meaning": "信息；消息",
+      "memory": "mess 混乱；脏乱 + age 时代：在一个 mess、乱糟糟的时代里，突然收到一条重要消息 → 信息；消息。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-9",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/",
+      "cardIndex": 9,
+      "heading": "convincing  adj. 令人信服的；有说服力的",
+      "word": "convincing",
+      "lemmas": [
+        "convincing"
+      ],
+      "ipa": "/kənˈvɪnsɪŋ/",
+      "pos": "adj.",
+      "meaning": "令人信服的；有说服力的",
+      "memory": "con 一起 + vince 联想 win“赢” + ing：一个说法把大家一起“赢”过来，让大家都相信它 → 令人信服的；有说服力的。"
+    }
+  ],
+  "detailVersion": "20260911-chart-detail1"
+}

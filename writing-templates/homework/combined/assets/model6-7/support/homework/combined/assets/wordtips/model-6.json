@@ -1,0 +1,3380 @@
+{
+  "version": "20260923-homework-combined-model6-model8-benefit1",
+  "route": "/baoge/reading-review/writing-templates/big-essay/homework/english2/models/english2-2026/",
+  "sources": [
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-0",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+      "cardIndex": 0,
+      "heading": "Chart  n. 图表；图示",
+      "word": "Chart",
+      "lemmas": [
+        "chart"
+      ],
+      "ipa": "/tʃɑːrt/",
+      "pos": "n.",
+      "meaning": "图表；图示",
+      "memory": "char 查 + t 他：想“查他”的数据，先去看图表 → 图表；图示。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-2",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+      "cardIndex": 2,
+      "heading": "Present  v. 展示；呈现",
+      "word": "Present",
+      "lemmas": [
+        "present"
+      ],
+      "ipa": "/prɪˈzent/",
+      "pos": "v.",
+      "meaning": "展示；呈现",
+      "memory": "pre 提前 + sent 送出：提前把数据送到大家眼前，让所有人都能看到 → 展示；呈现。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-3",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+      "cardIndex": 3,
+      "heading": "Data  n. 数据；资料",
+      "word": "Data",
+      "lemmas": [
+        "data"
+      ],
+      "ipa": "/ˈdeɪtə/",
+      "pos": "n.",
+      "meaning": "数据；资料",
+      "memory": "da 打 + ta 他：“打他”之前先把他的各种资料、数据都查清楚 → 数据；资料。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-4",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+      "cardIndex": 4,
+      "heading": "Rank  v. 排名；位列",
+      "word": "Rank",
+      "lemmas": [
+        "rank"
+      ],
+      "ipa": "/ræŋk/",
+      "pos": "v.",
+      "meaning": "排名；位列",
+      "memory": "bank 银行：bank 把开头的 b 换成 r 就是 rank，各家银行按实力排个名次 → 排名；位列。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-5",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+      "cardIndex": 5,
+      "heading": "Follow  v. 跟随；位居其后",
+      "word": "Follow",
+      "lemmas": [
+        "follow"
+      ],
+      "ipa": "/ˈfɑːloʊ/",
+      "pos": "v.",
+      "meaning": "跟随；位居其后",
+      "memory": "fo 佛 + low 低的：佛走在前面，你低着头跟在后面 → 跟随；位居其后。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/#word-3",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/",
+      "cardIndex": 3,
+      "heading": "factors  n. 因素",
+      "word": "factors",
+      "lemmas": [
+        "factor"
+      ],
+      "ipa": "/ˈfæktəz/",
+      "pos": "n.",
+      "meaning": "因素",
+      "memory": "fact 事实 + or 或者：这个 fact，或者另一个 fact，都可能影响结果，都是因素 → 因素。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/#word-4",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/",
+      "cardIndex": 4,
+      "heading": "account for  占；占据（比例）",
+      "word": "account for",
+      "lemmas": [
+        "account"
+      ],
+      "ipa": "/əˈkaʊnt fɔː/",
+      "pos": "",
+      "meaning": "占；占据（比例）",
+      "memory": "account 账户；账目：把各项数据都记到账上，看其中这一项占了多少 → 占；占据（比例）。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-9",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 9,
+      "heading": "respondent  n. 受访者；回答者",
+      "word": "respondent",
+      "lemmas": [
+        "respondent"
+      ],
+      "ipa": "/rɪˈspɒndənt/",
+      "pos": "n.",
+      "meaning": "受访者；回答者",
+      "memory": "respond 回答；回应 + ent 人：负责 respond、作出回答的那个人，就是 respondent → 受访者；回答者。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-10",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 10,
+      "heading": "generally  adv. 总体上；通常",
+      "word": "generally",
+      "lemmas": [
+        "generally"
+      ],
+      "ipa": "/ˈdʒenrəli/",
+      "pos": "adv.",
+      "meaning": "总体上；通常",
+      "memory": "gene 基因 + rally 集会：把各种 gene 都 rally 聚到一起，从整体来看 → 总体上；通常。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-11",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 11,
+      "heading": "positive  adj. 积极的；正面的",
+      "word": "positive",
+      "lemmas": [
+        "positive"
+      ],
+      "ipa": "/ˈpɒzətɪv/",
+      "pos": "adj.",
+      "meaning": "积极的；正面的",
+      "memory": "po + sit 坐 + ive：sit 坐得端正，心态也摆正，给出正面的评价 → 积极的；正面的。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-0",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 0,
+      "heading": "explain  v. 解释；说明",
+      "word": "explain",
+      "lemmas": [
+        "explain"
+      ],
+      "ipa": "/ɪkˈspleɪn/",
+      "pos": "v.",
+      "meaning": "解释；说明",
+      "memory": "plain 清楚的；明白的：把一件事情说得 plain、说清楚，就是 explain → 解释；说明。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-1",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 1,
+      "heading": "tangible  adj. 切实的；有形的",
+      "word": "tangible",
+      "lemmas": [
+        "tangible"
+      ],
+      "ipa": "/ˈtændʒəbl/",
+      "pos": "adj.",
+      "meaning": "切实的；有形的",
+      "memory": "tang “烫” + ible 能……的：能“烫”到手、能真切感受到，说明不是虚的 → 切实的；有形的。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-2",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 2,
+      "heading": "benefit  n. 益处；好处",
+      "word": "benefit",
+      "lemmas": [
+        "benefit"
+      ],
+      "ipa": "/ˈbenɪfɪt/",
+      "pos": "n.",
+      "meaning": "益处；好处",
+      "memory": "Be 变 + ne 能 + fit，重点抓 fit 健康的；合适的：能让你变得更 fit，就是一种 benefit → 益处；好处。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-3",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/",
+      "cardIndex": 3,
+      "heading": "deliver  v. 带来；提供；递送",
+      "word": "deliver",
+      "lemmas": [
+        "deliver"
+      ],
+      "ipa": "/dɪˈlɪvə/",
+      "pos": "v.",
+      "meaning": "带来；提供；递送",
+      "memory": "De 递送 + live 生活：把产品和服务“送进”你的 live 生活里，给你带来实际价值 → 带来；提供；递送。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/3/#word-0",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/3/",
+      "cardIndex": 0,
+      "heading": "institutional  adj. 制度的；机构的",
+      "word": "institutional",
+      "lemmas": [
+        "institutional"
+      ],
+      "ipa": "/ˌɪnstɪˈtjuːʃənl/",
+      "pos": "adj.",
+      "meaning": "制度的；机构的",
+      "memory": "institution 机构；制度 + al 形容词后缀：和 institution 有关 → 制度的；机构的。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/3/#word-1",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/3/",
+      "cardIndex": 1,
+      "heading": "policy  n. 政策",
+      "word": "policy",
+      "lemmas": [
+        "policy"
+      ],
+      "ipa": "/ˈpɒləsi/",
+      "pos": "n.",
+      "meaning": "政策",
+      "memory": "police 警察 → policy 政策：police 警察执行各种政策和规定 → 政策。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/3/#word-2",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/3/",
+      "cardIndex": 2,
+      "heading": "sustained  adj. 持续的；持久的",
+      "word": "sustained",
+      "lemmas": [
+        "sustain"
+      ],
+      "ipa": "/səˈsteɪnd/",
+      "pos": "adj.",
+      "meaning": "持续的；持久的",
+      "memory": "sustain 维持；保持 + ed：一直 sustain、一直维持下去 → 持续的；持久的。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/3/#word-3",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/3/",
+      "cardIndex": 3,
+      "heading": "favorable  adj. 有利的；赞成的",
+      "word": "favorable",
+      "lemmas": [
+        "favorable"
+      ],
+      "ipa": "/ˈfeɪvərəbl/",
+      "pos": "adj.",
+      "meaning": "有利的；赞成的",
+      "memory": "favor 支持；喜爱 + able：大家都 favor、都支持，说明条件是 favorable → 有利的；赞成的。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/3/#word-4",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/3/",
+      "cardIndex": 4,
+      "heading": "expansion  n. 扩张；扩大",
+      "word": "expansion",
+      "lemmas": [
+        "expansion"
+      ],
+      "ipa": "/ɪkˈspænʃn/",
+      "pos": "n.",
+      "meaning": "扩张；扩大",
+      "memory": "expand 扩大；扩张：expand 是动作，expansion 就是扩大这一过程 → 扩张；扩大。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/7/#word-0",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/7/",
+      "cardIndex": 0,
+      "heading": "equally  adv. 同样地；同等地",
+      "word": "equally",
+      "lemmas": [
+        "equally"
+      ],
+      "ipa": "/ˈiːkwəli/",
+      "pos": "adv.",
+      "meaning": "同样地；同等地",
+      "memory": "equal 相等的；同等的 + ly：两边 equal、一样重要 → 同样地；同等地。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/7/#word-1",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/7/",
+      "cardIndex": 1,
+      "heading": "attitude  n. 态度；看法",
+      "word": "attitude",
+      "lemmas": [
+        "attitude"
+      ],
+      "ipa": "/ˈætɪtjuːd/",
+      "pos": "n.",
+      "meaning": "态度；看法",
+      "memory": "at 爱 + ti 踢 + tu 兔 + de 的：一个人的态度是“爱踢兔子的”。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/7/#word-2",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/7/",
+      "cardIndex": 2,
+      "heading": "priority  n. 优先事项；优先级",
+      "word": "priority",
+      "lemmas": [
+        "priority"
+      ],
+      "ipa": "/praɪˈɒrəti/",
+      "pos": "n.",
+      "meaning": "优先事项；优先级",
+      "memory": "prior 在先的；优先的 + ity 名词后缀：必须 prior、先处理的事情，就是 priority → 优先事项；优先级。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/7/#word-3",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/7/",
+      "cardIndex": 3,
+      "heading": "regarding  prep. 关于；就……而言",
+      "word": "regarding",
+      "lemmas": [
+        "regarding"
+      ],
+      "ipa": "/rɪˈɡɑːdɪŋ/",
+      "pos": "prep.",
+      "meaning": "关于；就……而言",
+      "memory": "regard 关注；看待 → regarding 关于：你正在 regard、关注哪个话题，你说的内容就是 regarding 它。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/7/#word-4",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/7/",
+      "cardIndex": 4,
+      "heading": "led  v. 导致了；引领了",
+      "word": "led",
+      "lemmas": [
+        "lead"
+      ],
+      "ipa": "/led/",
+      "pos": "v.",
+      "meaning": "导致了；引领了",
+      "memory": "lead 导致；引领：led 就是 lead 的过去式 → 导致了；引领了。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/7/#word-5",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/7/",
+      "cardIndex": 5,
+      "heading": "place greater emphasis on  phr. 更加重视",
+      "word": "place greater emphasis on",
+      "lemmas": [
+        "place",
+        "great",
+        "emphasis"
+      ],
+      "ipa": "/pleɪs ˌɡreɪtər ˈemfəsɪs ɒn/",
+      "pos": "phr.",
+      "meaning": "更加重视",
+      "memory": "place 放置 + greater 更大的 + emphasis 强调 + on 在……上：把更大的“强调”放到某件事上 → 更加重视。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/vocabulary/#word-0",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/vocabulary/",
+      "cardIndex": 0,
+      "heading": "useful",
+      "word": "useful",
+      "lemmas": [
+        "useful"
+      ],
+      "ipa": "/ˈjuːsfəl/",
+      "pos": "adj.",
+      "meaning": "有用的；有益的",
+      "memory": "use 使用；用途 + ful 充满……的：一个东西“充满用途”，能派上用场 → 有用的；有益的。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/vocabulary/#word-1",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/vocabulary/",
+      "cardIndex": 1,
+      "heading": "insight",
+      "word": "insight",
+      "lemmas": [
+        "insight"
+      ],
+      "ipa": "/ˈɪnsaɪt/",
+      "pos": "n.",
+      "meaning": "洞察力；深刻见解",
+      "memory": "in 在里面 + sight 视力；看见：不只看表面，而是能“看到里面” → 洞察力；深刻见解。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/vocabulary/#word-2",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/vocabulary/",
+      "cardIndex": 2,
+      "heading": "forward",
+      "word": "forward",
+      "lemmas": [
+        "forward"
+      ],
+      "ipa": "/ˈfɔːrwərd/",
+      "pos": "adv./adj.",
+      "meaning": "向前；向前的",
+      "memory": "for 向着 + ward 朝……方向：朝着前面的方向走 → 向前；向前的。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/vocabulary/#word-3",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/vocabulary/",
+      "cardIndex": 3,
+      "heading": "effort",
+      "word": "effort",
+      "lemmas": [
+        "effort"
+      ],
+      "ipa": "/ˈefərt/",
+      "pos": "n.",
+      "meaning": "努力；力气",
+      "memory": "ef + for 为了 + t 他：为了他，你付出了很多力气 → 努力；力气。"
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "The chart presents data concerning people's views on the value of children’s outdoor activities. As can be seen, satisfying curiosity ranks first at 54.6%, followed by improving observation at 54.5% and enhancing physical fitness at 37.2%. Meanwhile, the figure for enhancing parent-child interaction is the lowest at 33.2%.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "",
+      "section": "完整英文范文",
+      "items": [
+        {
+          "id": "english2-2026-two-p0-w4",
+          "start": 4,
+          "end": 9,
+          "surface": "chart",
+          "lemma": "chart",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-0",
+          "memory": "char 查 + t 他：想“查他”的数据，先去看图表 → 图表；图示。",
+          "detail": {
+            "ipa": "/tʃɑːrt/",
+            "pos": "n.",
+            "common": "图表；图示；示意图",
+            "context": "图表；展示本题调查结果或活动占比的统计图。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p0-w10",
+          "start": 10,
+          "end": 18,
+          "surface": "presents",
+          "lemma": "present",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-2",
+          "memory": "pre 提前 + sent 送出：提前把数据送到大家眼前，让所有人都能看到 → 展示；呈现。",
+          "detail": {
+            "ipa": "/prɪˈzents/",
+            "pos": "v.",
+            "common": "展示；呈现；提出",
+            "form": "present 的第三人称单数形式",
+            "context": "展示、呈现；图表展示调查数据。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p0-w19",
+          "start": 19,
+          "end": 23,
+          "surface": "data",
+          "lemma": "data",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-3",
+          "memory": "da 打 + ta 他：“打他”之前先把他的各种资料、数据都查清楚 → 数据；资料。",
+          "detail": {
+            "ipa": "/ˈdeɪtə/",
+            "pos": "n.",
+            "common": "数据；资料；信息",
+            "context": "数据；图表中给出的统计资料。首音节读双元音 /eɪ/。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p0-w24",
+          "start": 24,
+          "end": 34,
+          "surface": "concerning",
+          "lemma": "concerning",
+          "detail": {
+            "ipa": "/kənˈsɜːrnɪŋ/",
+            "pos": "prep.",
+            "common": "关于；涉及；就……而言",
+            "context": "关于、涉及；它接在 data 后，引出图表数据所涉及的主题。这里的 data concerning 表示“有关……的数据”。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p0-w35",
+          "start": 35,
+          "end": 43,
+          "surface": "people's",
+          "lemma": "people",
+          "detail": {
+            "ipa": "/ˈpiːpəlz/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "form": "people 的所有格，表示“人们的”",
+            "context": "人们。这里的 people's views 表示“人们的看法”。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p0-w44",
+          "start": 44,
+          "end": 49,
+          "surface": "views",
+          "lemma": "view",
+          "detail": {
+            "ipa": "/vjuːz/",
+            "pos": "n.",
+            "common": "看法；观点；视野；景色",
+            "form": "view 的复数形式",
+            "context": "受访者的看法或评价，不是景色或视野。这里的 people's views 表示“人们的看法”。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p0-w57",
+          "start": 57,
+          "end": 62,
+          "surface": "value",
+          "lemma": "value",
+          "detail": {
+            "ipa": "/ˈvæljuː/",
+            "pos": "n.",
+            "common": "价值；重要性；数值",
+            "context": "价值。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p0-w66",
+          "start": 66,
+          "end": 76,
+          "surface": "children’s",
+          "lemma": "child",
+          "detail": {
+            "ipa": "/ˈtʃɪldrənz/",
+            "pos": "n.",
+            "common": "孩子；儿童；子女",
+            "form": "children 的所有格，表示“孩子们的”",
+            "context": "儿童、孩子。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p0-w77",
+          "start": 77,
+          "end": 84,
+          "surface": "outdoor",
+          "lemma": "outdoor",
+          "detail": {
+            "ipa": "/ˈaʊtdɔːr/",
+            "pos": "adj.",
+            "common": "户外的；室外的",
+            "context": "户外的。这里的 outdoor activities 表示“户外活动”。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p0-w85",
+          "start": 85,
+          "end": 95,
+          "surface": "activities",
+          "lemma": "activity",
+          "detail": {
+            "ipa": "/ækˈtɪvətiz/",
+            "pos": "n.",
+            "common": "活动；行动；活跃状态",
+            "form": "activity 的复数形式",
+            "context": "活动。这里的 outdoor activities 表示“户外活动”。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p0-w107",
+          "start": 107,
+          "end": 111,
+          "surface": "seen",
+          "lemma": "see",
+          "detail": {
+            "ipa": "/siːn/",
+            "pos": "v.",
+            "common": "看见；看出；理解",
+            "form": "see 的过去分词；As can be seen 为“可以看出”",
+            "context": "看出、发现；As can be seen 引导读者观察图表中能够直接看到的信息。这里的 As can be seen 表示“可以看出”。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p0-w113",
+          "start": 113,
+          "end": 123,
+          "surface": "satisfying",
+          "lemma": "satisfy",
+          "detail": {
+            "ipa": "/ˈsætɪsfaɪɪŋ/",
+            "pos": "v.",
+            "common": "满足；使满意；符合（要求）",
+            "form": "satisfy 的 -ing 形式，表示相应动作或持续状态",
+            "context": "满足。这里的 satisfying curiosity 表示“满足好奇心”。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p0-w124",
+          "start": 124,
+          "end": 133,
+          "surface": "curiosity",
+          "lemma": "curiosity",
+          "detail": {
+            "ipa": "/ˌkjʊriˈɑːsəti/",
+            "pos": "n.",
+            "common": "好奇心；求知欲；奇物",
+            "context": "好奇心；此处是户外活动可以满足的一种求知需求。这里的 satisfying curiosity 表示“满足好奇心”。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p0-w134",
+          "start": 134,
+          "end": 139,
+          "surface": "ranks",
+          "lemma": "rank",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-4",
+          "memory": "bank 银行：bank 把开头的 b 换成 r 就是 rank，各家银行按实力排个名次 → 排名；位列。",
+          "detail": {
+            "ipa": "/ræŋks/",
+            "pos": "v.",
+            "common": "排名；位列；把……分级",
+            "form": "rank 的第三人称单数形式",
+            "context": "位列、排名；ranks first 表示该项占比排名第一。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p0-w156",
+          "start": 156,
+          "end": 164,
+          "surface": "followed",
+          "lemma": "follow",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-5",
+          "memory": "fo 佛 + low 低的：佛走在前面，你低着头跟在后面 → 跟随；位居其后。",
+          "detail": {
+            "ipa": "/ˈfɑːloʊd/",
+            "pos": "v.",
+            "common": "跟随；随后发生；遵循",
+            "form": "follow 的过去分词，构成省略的被动表达",
+            "context": "位居其后；followed by 引出占比次高的活动或价值项目。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p0-w168",
+          "start": 168,
+          "end": 177,
+          "surface": "improving",
+          "lemma": "improve",
+          "detail": {
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "form": "improve 的 -ing 形式，表示相应动作或持续状态",
+            "context": "改善、提高。这里的 improving observation 表示“提高观察力”。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p0-w178",
+          "start": 178,
+          "end": 189,
+          "surface": "observation",
+          "lemma": "observation",
+          "detail": {
+            "ipa": "/ˌɑːbzərˈveɪʃən/",
+            "pos": "n.",
+            "common": "观察；观察力；观察结果",
+            "context": "观察力；这里强调儿童观察和认识周围事物的能力。这里的 improving observation 表示“提高观察力”。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p0-w203",
+          "start": 203,
+          "end": 212,
+          "surface": "enhancing",
+          "lemma": "enhance",
+          "detail": {
+            "ipa": "/ɪnˈhænsɪŋ/",
+            "pos": "v.",
+            "common": "增强；提高；改善",
+            "form": "enhance 的 -ing 形式，表示相应动作或持续状态",
+            "context": "增强、提升。在“54.5% and enhancing physical fitness at”中使用这个意思。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p0-w213",
+          "start": 213,
+          "end": 221,
+          "surface": "physical",
+          "lemma": "physical",
+          "detail": {
+            "ipa": "/ˈfɪzɪkəl/",
+            "pos": "adj.",
+            "common": "身体的；物质的；物理的",
+            "context": "身体方面的。这里的 physical fitness 表示“体能；身体健康”。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p0-w222",
+          "start": 222,
+          "end": 229,
+          "surface": "fitness",
+          "lemma": "fitness",
+          "detail": {
+            "ipa": "/ˈfɪtnəs/",
+            "pos": "n.",
+            "common": "身体健康；体能；适合程度",
+            "context": "身体健康或体能；与 physical 搭配时强调身体状态。这里的 physical fitness 表示“体能；身体健康”。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p0-w240",
+          "start": 240,
+          "end": 249,
+          "surface": "Meanwhile",
+          "lemma": "meanwhile",
+          "detail": {
+            "ipa": "/ˈmiːnwaɪl/",
+            "pos": "adv.",
+            "common": "与此同时；在此期间；另一方面",
+            "context": "与此同时。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p0-w255",
+          "start": 255,
+          "end": 261,
+          "surface": "figure",
+          "lemma": "figure",
+          "detail": {
+            "ipa": "/ˈfɪɡjər/",
+            "pos": "n.",
+            "common": "数字；数值；人物；体形",
+            "context": "图表中某一项目对应的数据或数值，不是人物或体形。在“Meanwhile, the figure for enhancing parent-child”中使用这个意思。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p0-w266",
+          "start": 266,
+          "end": 275,
+          "surface": "enhancing",
+          "lemma": "enhance",
+          "detail": {
+            "ipa": "/ɪnˈhænsɪŋ/",
+            "pos": "v.",
+            "common": "增强；提高；改善",
+            "form": "enhance 的 -ing 形式，表示相应动作或持续状态",
+            "context": "增强、提升。在“figure for enhancing parent-child interaction is”中使用这个意思。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p0-w276",
+          "start": 276,
+          "end": 288,
+          "surface": "parent-child",
+          "lemma": "parent-child",
+          "detail": {
+            "ipa": "/ˌperəntˈtʃaɪld/",
+            "pos": "adj.",
+            "common": "亲子的；父母与子女之间的",
+            "context": "亲子之间的。这里的 parent-child interaction 表示“亲子互动”。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p0-w289",
+          "start": 289,
+          "end": 300,
+          "surface": "interaction",
+          "lemma": "interaction",
+          "detail": {
+            "ipa": "/ˌɪntərˈækʃən/",
+            "pos": "n.",
+            "common": "互动；交流；相互作用",
+            "context": "互动、交流。这里的 parent-child interaction 表示“亲子互动”。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p0-w308",
+          "start": 308,
+          "end": 314,
+          "surface": "lowest",
+          "lemma": "low",
+          "detail": {
+            "ipa": "/ˈloʊɪst/",
+            "pos": "adj.",
+            "common": "最低的；程度最低的；数值最小的",
+            "form": "low 的最高级，表示“最低的”",
+            "context": "最低的；说明该项数值低于其他项目。在“is the lowest at 33.2%”中使用这个意思。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Several factors may account for these findings. First and foremost, respondents' generally positive views of outdoor activities can partly be explained by the tangible benefits, including enriching children's lives, improving cognitive skills and broadening their horizons. Equally important, changing attitudes and priorities regarding parenting have led parents to place greater emphasis on children's experience, exploration and all-round development.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "",
+      "section": "完整英文范文",
+      "items": [
+        {
+          "id": "combined-m6-b1-w8-0",
+          "start": 8,
+          "end": 15,
+          "surface": "factors",
+          "lemma": "factor",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/#word-3",
+          "memory": "fact 事实 + or 或者：这个 fact，或者另一个 fact，都可能影响结果，都是因素 → 因素。",
+          "detail": {
+            "ipa": "/ˈfæktərz/",
+            "pos": "n.",
+            "common": "因素；要素；因子",
+            "form": "factor 的复数形式",
+            "context": "因素；能够解释本题调查结果或选择格局的影响因素。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w20-1",
+          "start": 20,
+          "end": 27,
+          "surface": "account",
+          "lemma": "account",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/#word-4",
+          "memory": "account 账户；账目：把各项数据都记到账上，看其中这一项占了多少 → 占；占据（比例）。",
+          "detail": {
+            "ipa": "/əˈkaʊnt/",
+            "pos": "v.",
+            "common": "解释；说明；把……视为",
+            "context": "解释、说明；account for 与 findings 或 pattern 搭配，表示解释调查结果或数据格局，不是“占比例”。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w38-2",
+          "start": 38,
+          "end": 46,
+          "surface": "findings",
+          "lemma": "finding",
+          "detail": {
+            "ipa": "/ˈfaɪndɪŋz/",
+            "pos": "n.",
+            "common": "调查发现；研究结果；裁定",
+            "form": "finding 的复数形式",
+            "context": "调查所发现的结果；强调受访者的看法、评价或反馈。这里的 these findings 表示“这些调查结果”。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w58-3",
+          "start": 58,
+          "end": 66,
+          "surface": "foremost",
+          "lemma": "foremost",
+          "detail": {
+            "ipa": "/ˈfɔːrmoʊst/",
+            "pos": "adv.",
+            "common": "首先；首要地",
+            "context": "首要地；与 first and 构成“首先／首要的是”，引出第一个原因。这里的 First and foremost 表示“首先；首要的是”。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w68-4",
+          "start": 68,
+          "end": 79,
+          "surface": "respondents",
+          "lemma": "respondent",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-9",
+          "memory": "respond 回答；回应 + ent 人：负责 respond、作出回答的那个人，就是 respondent → 受访者；回答者。",
+          "detail": {
+            "ipa": "/rɪˈspɑːndənts/",
+            "pos": "n.",
+            "common": "受访者；回答者；应答者",
+            "form": "respondent 的复数形式",
+            "context": "受访者；参与儿童户外活动价值调查并给出评价的人。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w81-5",
+          "start": 81,
+          "end": 90,
+          "surface": "generally",
+          "lemma": "generally",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-10",
+          "memory": "gene 基因 + rally 集会：把各种 gene 都 rally 聚到一起，从整体来看 → 总体上；通常。",
+          "detail": {
+            "ipa": "/ˈdʒenərəli/",
+            "pos": "adv.",
+            "common": "总体上；通常；普遍地",
+            "context": "总体上；修饰 positive，说明受访者总体持积极看法。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w91-6",
+          "start": 91,
+          "end": 99,
+          "surface": "positive",
+          "lemma": "positive",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-11",
+          "memory": "po + sit 坐 + ive：sit 坐得端正，心态也摆正，给出正面的评价 → 积极的；正面的。",
+          "detail": {
+            "ipa": "/ˈpɑːzətɪv/",
+            "pos": "adj.",
+            "common": "积极的；肯定的；正面的",
+            "context": "积极的、肯定的；positive views 指对户外活动价值的认可。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w100-7",
+          "start": 100,
+          "end": 105,
+          "surface": "views",
+          "lemma": "view",
+          "detail": {
+            "ipa": "/vjuːz/",
+            "pos": "n.",
+            "common": "看法；观点；视野；景色",
+            "form": "view 的复数形式",
+            "context": "受访者的看法或评价，不是景色或视野。这里的 positive views 表示“积极的看法”。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w109-8",
+          "start": 109,
+          "end": 116,
+          "surface": "outdoor",
+          "lemma": "outdoor",
+          "detail": {
+            "ipa": "/ˈaʊtdɔːr/",
+            "pos": "adj.",
+            "common": "户外的；室外的",
+            "context": "户外的。这里的 outdoor activities 表示“户外活动”。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w117-9",
+          "start": 117,
+          "end": 127,
+          "surface": "activities",
+          "lemma": "activity",
+          "detail": {
+            "ipa": "/ækˈtɪvətiz/",
+            "pos": "n.",
+            "common": "活动；行动；活跃状态",
+            "form": "activity 的复数形式",
+            "context": "活动。这里的 outdoor activities 表示“户外活动”。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w132-10",
+          "start": 132,
+          "end": 138,
+          "surface": "partly",
+          "lemma": "partly",
+          "context": "在一定程度上；说明益处可以解释这一现象的一部分原因，并不是唯一原因。",
+          "detail": {
+            "ipa": "/ˈpɑːrtli/",
+            "pos": "adv.",
+            "common": "部分地；在一定程度上",
+            "context": "在一定程度上；说明益处可以解释这一现象的一部分原因，并不是唯一原因。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w142-11",
+          "start": 142,
+          "end": 151,
+          "surface": "explained",
+          "lemma": "explain",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-0",
+          "memory": "plain 清楚的；明白的：把一件事情说得 plain、说清楚，就是 explain → 解释；说明。",
+          "detail": {
+            "ipa": "/ɪkˈspleɪnd/",
+            "pos": "v.",
+            "common": "解释；说明；阐明",
+            "form": "explain 的过去分词，用于被动语态",
+            "context": "被解释；can be explained by 表示可用后面的实际益处来解释人们的评价或选择。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w159-12",
+          "start": 159,
+          "end": 167,
+          "surface": "tangible",
+          "lemma": "tangible",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-1",
+          "memory": "tang “烫” + ible 能……的：能“烫”到手、能真切感受到，说明不是虚的 → 切实的；有形的。",
+          "detail": {
+            "ipa": "/ˈtændʒəbəl/",
+            "pos": "adj.",
+            "common": "切实的；可感知的；有形的",
+            "context": "切实的、实际可感的；tangible benefits 指参与活动获得的具体好处。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w168-13",
+          "start": 168,
+          "end": 176,
+          "surface": "benefits",
+          "lemma": "benefit",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-2",
+          "memory": "Be 变 + ne 能 + fit，重点抓 fit 健康的；合适的：能让你变得更 fit，就是一种 benefit → 益处；好处。",
+          "detail": {
+            "ipa": "/ˈbenɪfɪts/",
+            "pos": "n.",
+            "common": "益处；好处；利益",
+            "form": "benefit 的复数形式",
+            "context": "益处、好处；后面的 including 列举活动能够带来的具体收益。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w178-14",
+          "start": 178,
+          "end": 187,
+          "surface": "including",
+          "lemma": "including",
+          "detail": {
+            "ipa": "/ɪnˈkluːdɪŋ/",
+            "pos": "prep.",
+            "common": "包括；包含在内",
+            "context": "包括；引出前面 benefits 所包含的具体益处。在“can deliver, including enriching children's lives”中使用这个意思。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w188-15",
+          "start": 188,
+          "end": 197,
+          "surface": "enriching",
+          "lemma": "enrich",
+          "detail": {
+            "ipa": "/ɪnˈrɪtʃɪŋ/",
+            "pos": "v.",
+            "common": "丰富；充实；使更有价值",
+            "form": "enrich 的 -ing 形式，表示相应动作或持续状态",
+            "context": "丰富、充实。在“deliver, including enriching children's lives, improving”中使用这个意思。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w198-16",
+          "start": 198,
+          "end": 208,
+          "surface": "children's",
+          "lemma": "child",
+          "detail": {
+            "ipa": "/ˈtʃɪldrənz/",
+            "pos": "n.",
+            "common": "孩子；儿童；子女",
+            "form": "children 的所有格，表示“孩子们的”",
+            "context": "儿童、孩子。在“including enriching children's lives, improving cognitive”中使用这个意思。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w209-17",
+          "start": 209,
+          "end": 214,
+          "surface": "lives",
+          "lemma": "life",
+          "detail": {
+            "ipa": "/laɪvz/",
+            "pos": "n.",
+            "common": "生命；生活；人生",
+            "form": "life 的复数，此处表示不同人的生活",
+            "context": "生活；enriching children’s lives 指丰富儿童的日常生活，不是增加生命数量。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w216-18",
+          "start": 216,
+          "end": 225,
+          "surface": "improving",
+          "lemma": "improve",
+          "detail": {
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "form": "improve 的 -ing 形式，表示相应动作或持续状态",
+            "context": "改善、提高。在“children's lives, improving cognitive skills and”中使用这个意思。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w226-19",
+          "start": 226,
+          "end": 235,
+          "surface": "cognitive",
+          "lemma": "cognitive",
+          "detail": {
+            "ipa": "/ˈkɑːɡnətɪv/",
+            "pos": "adj.",
+            "common": "认知的；与认识和思维有关的",
+            "context": "认知的。这里的 cognitive skills 表示“认知能力”。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w236-20",
+          "start": 236,
+          "end": 242,
+          "surface": "skills",
+          "lemma": "skill",
+          "detail": {
+            "ipa": "/skɪlz/",
+            "pos": "n.",
+            "common": "技能；技巧；能力",
+            "form": "skill 的复数形式",
+            "context": "技能、能力。这里的 cognitive skills 表示“认知能力”。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w247-21",
+          "start": 247,
+          "end": 257,
+          "surface": "broadening",
+          "lemma": "broaden",
+          "detail": {
+            "ipa": "/ˈbrɔːdənɪŋ/",
+            "pos": "v.",
+            "common": "拓宽；扩大；增长（知识、阅历等）",
+            "form": "broaden 的 -ing 形式，表示相应动作或持续状态",
+            "context": "开阔、拓宽。这里的 broadening their horizons 表示“开阔他们的视野”。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w264-22",
+          "start": 264,
+          "end": 272,
+          "surface": "horizons",
+          "lemma": "horizon",
+          "detail": {
+            "ipa": "/həˈraɪzənz/",
+            "pos": "n.",
+            "common": "地平线；视野；眼界",
+            "form": "horizon 的复数形式",
+            "context": "视野、眼界；这里是比喻用法，不是实际的地平线。这里的 broadening their horizons 表示“开阔他们的视野”。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w274-23",
+          "start": 274,
+          "end": 281,
+          "surface": "Equally",
+          "lemma": "equally",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/7/#word-0",
+          "memory": "equal 相等的；同等的 + ly：两边 equal、一样重要 → 同样地；同等地。",
+          "detail": {
+            "ipa": "/ˈiːkwəli/",
+            "pos": "adv.",
+            "common": "同样地；同等地；平均地",
+            "context": "同样地；Equally important 表示接下来的观念变化同样重要。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w282-24",
+          "start": 282,
+          "end": 291,
+          "surface": "important",
+          "lemma": "important",
+          "detail": {
+            "ipa": "/ɪmˈpɔːrtənt/",
+            "pos": "adj.",
+            "common": "重要的；有重大影响的",
+            "context": "重要的。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w293-25",
+          "start": 293,
+          "end": 301,
+          "surface": "changing",
+          "lemma": "change",
+          "detail": {
+            "ipa": "/tʃeɪndʒɪŋ/",
+            "pos": "adj.",
+            "common": "变化中的；不断改变的",
+            "form": "change 的 -ing 形式在此作定语，修饰 attitudes 和 priorities",
+            "context": "变化中的；说明人们的态度正在发生转变。这里的 changing attitudes 表示“不断变化的态度”。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w302-26",
+          "start": 302,
+          "end": 311,
+          "surface": "attitudes",
+          "lemma": "attitude",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/7/#word-1",
+          "memory": "at 爱 + ti 踢 + tu 兔 + de 的：一个人的态度是“爱踢兔子的”。",
+          "detail": {
+            "ipa": "/ˈætɪtuːdz/",
+            "pos": "n.",
+            "common": "态度；看法；姿态",
+            "form": "attitude 的复数形式",
+            "context": "态度；指家长对育儿方式、儿童体验和全面发展的看法。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w316-27",
+          "start": 316,
+          "end": 326,
+          "surface": "priorities",
+          "lemma": "priority",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/7/#word-2",
+          "memory": "prior 在先的；优先的 + ity 名词后缀：必须 prior、先处理的事情，就是 priority → 优先事项；优先级。",
+          "detail": {
+            "ipa": "/praɪˈɔːrətiz/",
+            "pos": "n.",
+            "common": "优先事项；优先权；重点",
+            "form": "priority 的复数形式",
+            "context": "优先关注的事项、关注重点；指人们在生活选择或育儿中看重的方面。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w327-28",
+          "start": 327,
+          "end": 336,
+          "surface": "regarding",
+          "lemma": "regarding",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/7/#word-3",
+          "memory": "regard 关注；看待 → regarding 关于：你正在 regard、关注哪个话题，你说的内容就是 regarding 它。",
+          "detail": {
+            "ipa": "/rɪˈɡɑːrdɪŋ/",
+            "pos": "prep.",
+            "common": "关于；涉及；就……而言",
+            "context": "关于；regarding parenting 表示关于育儿。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w337-29",
+          "start": 337,
+          "end": 346,
+          "surface": "parenting",
+          "lemma": "parenting",
+          "detail": {
+            "ipa": "/ˈperəntɪŋ/",
+            "pos": "n.",
+            "common": "育儿；养育子女；父母教养",
+            "context": "育儿、子女教育。这里的 regarding parenting 表示“关于育儿”。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w352-30",
+          "start": 352,
+          "end": 355,
+          "surface": "led",
+          "lemma": "lead",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/7/#word-4",
+          "memory": "lead 导致；引领：led 就是 lead 的过去式 → 导致了；引领了。",
+          "detail": {
+            "ipa": "/led/",
+            "pos": "v.",
+            "common": "引领；导致；促使",
+            "form": "lead 的过去分词，与 have 构成现在完成时",
+            "context": "促使；have led parents to… 表示观念变化促使家长采取某种做法。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w356-31",
+          "start": 356,
+          "end": 363,
+          "surface": "parents",
+          "lemma": "parent",
+          "detail": {
+            "ipa": "/ˈperənts/",
+            "pos": "n.",
+            "common": "父亲或母亲；家长",
+            "form": "parent 的复数形式",
+            "context": "父母、家长。在“have led parents to place greater”中使用这个意思。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w367-32",
+          "start": 367,
+          "end": 372,
+          "surface": "place",
+          "lemma": "place",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/7/#word-5",
+          "memory": "place 放置 + greater 更大的 + emphasis 强调 + on 在……上：把更大的“强调”放到某件事上 → 更加重视。",
+          "detail": {
+            "ipa": "/pleɪs/",
+            "pos": "v.",
+            "common": "放置；安置；给予",
+            "context": "给予、放在；place greater emphasis on 整体表示更加重视。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w373-33",
+          "start": 373,
+          "end": 380,
+          "surface": "greater",
+          "lemma": "great",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/7/#word-5",
+          "memory": "place 放置 + greater 更大的 + emphasis 强调 + on 在……上：把更大的“强调”放到某件事上 → 更加重视。",
+          "detail": {
+            "ipa": "/ˈɡreɪtər/",
+            "pos": "adj.",
+            "common": "更大的；程度更高的；更多的",
+            "form": "great 的比较级",
+            "context": "更大的、更多的；在 greater emphasis 中表示更重视，在 greater efforts 中表示付出更多努力。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w381-34",
+          "start": 381,
+          "end": 389,
+          "surface": "emphasis",
+          "lemma": "emphasis",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/7/#word-5",
+          "memory": "place 放置 + greater 更大的 + emphasis 强调 + on 在……上：把更大的“强调”放到某件事上 → 更加重视。",
+          "detail": {
+            "ipa": "/ˈemfəsɪs/",
+            "pos": "n.",
+            "common": "强调；重视；重点",
+            "context": "重视、强调；place greater emphasis on 表示更加重视后面的儿童体验、探索与全面发展。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w393-35",
+          "start": 393,
+          "end": 403,
+          "surface": "children's",
+          "lemma": "child",
+          "detail": {
+            "ipa": "/ˈtʃɪldrənz/",
+            "pos": "n.",
+            "common": "孩子；儿童；子女",
+            "form": "children 的所有格，表示“孩子们的”",
+            "context": "儿童、孩子。这里的 children's experience 表示“孩子们的体验”。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w404-36",
+          "start": 404,
+          "end": 414,
+          "surface": "experience",
+          "lemma": "experience",
+          "detail": {
+            "ipa": "/ɪkˈspɪriəns/",
+            "pos": "n.",
+            "common": "经验；经历；体验",
+            "context": "体验、亲身经历；这里侧重参与活动或使用产品所获得的感受。这里的 children's experience 表示“孩子们的体验”。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w416-37",
+          "start": 416,
+          "end": 427,
+          "surface": "exploration",
+          "lemma": "exploration",
+          "detail": {
+            "ipa": "/ˌekspləˈreɪʃən/",
+            "pos": "n.",
+            "common": "探索；探究；勘探",
+            "context": "探索。在“children's experience, exploration and all-round development”中使用这个意思。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w432-38",
+          "start": 432,
+          "end": 441,
+          "surface": "all-round",
+          "lemma": "all-round",
+          "detail": {
+            "ipa": "/ˌɔːlˈraʊnd/",
+            "pos": "adj.",
+            "common": "全面的；多方面的；多才多艺的",
+            "context": "全面的。这里的 all-round development 表示“全面发展”。"
+          }
+        },
+        {
+          "id": "combined-m6-b1-w442-39",
+          "start": 442,
+          "end": 453,
+          "surface": "development",
+          "lemma": "development",
+          "detail": {
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展。这里的 all-round development 表示“全面发展”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Overall, the findings shown in the chart offer useful insight into the value of outdoor activities for children's development. Going forward, greater efforts should be made to provide more opportunities for children to engage in safe and meaningful outdoor activities, so that their all-round development can be better supported.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "",
+      "section": "完整英文范文",
+      "items": [
+        {
+          "id": "english2-2026-two-p2-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "Overall",
+          "lemma": "overall",
+          "detail": {
+            "ipa": "/ˌoʊvərˈɔːl/",
+            "pos": "adv.",
+            "common": "总的来说；总体上；大体上",
+            "context": "总的来说；用于收束前文并引出评论。在“Overall, the findings shown”中使用这个意思。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p2-w13",
+          "start": 13,
+          "end": 21,
+          "surface": "findings",
+          "lemma": "finding",
+          "detail": {
+            "ipa": "/ˈfaɪndɪŋz/",
+            "pos": "n.",
+            "common": "调查发现；研究结果；裁定",
+            "form": "finding 的复数形式",
+            "context": "调查所发现的结果；强调受访者的看法、评价或反馈。在“Overall, the findings shown in the”中使用这个意思。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p2-w22",
+          "start": 22,
+          "end": 27,
+          "surface": "shown",
+          "lemma": "show",
+          "detail": {
+            "ipa": "/ʃoʊn/",
+            "pos": "v.",
+            "common": "展示；表明；显示",
+            "form": "show 的过去分词；shown in… 修饰前面的数据趋势或格局",
+            "context": "显示、展示。这里的 shown in the chart 表示“图表中呈现的”。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p2-w35",
+          "start": 35,
+          "end": 40,
+          "surface": "chart",
+          "lemma": "chart",
+          "detail": {
+            "ipa": "/tʃɑːrt/",
+            "pos": "n.",
+            "common": "图表；图示；示意图",
+            "context": "图表；展示本题调查结果或活动占比的统计图。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p2-w41",
+          "start": 41,
+          "end": 46,
+          "surface": "offer",
+          "lemma": "offer",
+          "detail": {
+            "ipa": "/ˈɔːfər/",
+            "pos": "v.",
+            "common": "提供；给予；提出",
+            "context": "提供。这里的 offer useful insight 表示“提供有益的认识”。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p2-w47",
+          "start": 47,
+          "end": 53,
+          "surface": "useful",
+          "lemma": "useful",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/vocabulary/#word-0",
+          "memory": "use 使用；用途 + ful 充满……的：一个东西“充满用途”，能派上用场 → 有用的；有益的。",
+          "detail": {
+            "ipa": "/ˈjuːsfəl/",
+            "pos": "adj.",
+            "common": "有用的；有益的；实用的",
+            "context": "有益的、有用的；useful insight 指图表带来的有益认识。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p2-w54",
+          "start": 54,
+          "end": 61,
+          "surface": "insight",
+          "lemma": "insight",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/vocabulary/#word-1",
+          "memory": "in 在里面 + sight 视力；看见：不只看表面，而是能“看到里面” → 洞察力；深刻见解。",
+          "detail": {
+            "ipa": "/ˈɪnsaɪt/",
+            "pos": "n.",
+            "common": "洞察力；深刻见解；深入理解",
+            "context": "深入的认识；insight into 引出我们通过图表理解的主题。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p2-w71",
+          "start": 71,
+          "end": 76,
+          "surface": "value",
+          "lemma": "value",
+          "detail": {
+            "ipa": "/ˈvæljuː/",
+            "pos": "n.",
+            "common": "价值；重要性；数值",
+            "context": "价值。在“into the value of outdoor activities”中使用这个意思。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p2-w80",
+          "start": 80,
+          "end": 87,
+          "surface": "outdoor",
+          "lemma": "outdoor",
+          "detail": {
+            "ipa": "/ˈaʊtdɔːr/",
+            "pos": "adj.",
+            "common": "户外的；室外的",
+            "context": "户外的。这里的 outdoor activities 表示“户外活动”。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p2-w88",
+          "start": 88,
+          "end": 98,
+          "surface": "activities",
+          "lemma": "activity",
+          "detail": {
+            "ipa": "/ækˈtɪvətiz/",
+            "pos": "n.",
+            "common": "活动；行动；活跃状态",
+            "form": "activity 的复数形式",
+            "context": "活动。这里的 outdoor activities 表示“户外活动”。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p2-w103",
+          "start": 103,
+          "end": 113,
+          "surface": "children's",
+          "lemma": "child",
+          "detail": {
+            "ipa": "/ˈtʃɪldrənz/",
+            "pos": "n.",
+            "common": "孩子；儿童；子女",
+            "form": "children 的所有格，表示“孩子们的”",
+            "context": "儿童、孩子。这里的 children's development 表示“儿童的发展”。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p2-w114",
+          "start": 114,
+          "end": 125,
+          "surface": "development",
+          "lemma": "development",
+          "detail": {
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展。这里的 children's development 表示“儿童的发展”。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p2-w127",
+          "start": 127,
+          "end": 132,
+          "surface": "Going",
+          "lemma": "go",
+          "detail": {
+            "ipa": "/ɡoʊɪŋ/",
+            "pos": "v.",
+            "common": "去；前往；进行；进展",
+            "form": "go 的 -ing 形式；Going forward 是“今后／展望未来”的篇章表达",
+            "context": "走向；going forward整体表示未来。这里的 Going forward 表示“今后；展望未来”。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p2-w133",
+          "start": 133,
+          "end": 140,
+          "surface": "forward",
+          "lemma": "forward",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/vocabulary/#word-2",
+          "memory": "for 向着 + ward 朝……方向：朝着前面的方向走 → 向前；向前的。",
+          "detail": {
+            "ipa": "/ˈfɔːrwərd/",
+            "pos": "adv.",
+            "common": "向前；向未来；往前",
+            "context": "向未来；Going forward 整体表示今后、展望未来。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p2-w142",
+          "start": 142,
+          "end": 149,
+          "surface": "greater",
+          "lemma": "great",
+          "detail": {
+            "ipa": "/ˈɡreɪtər/",
+            "pos": "adj.",
+            "common": "更大的；程度更高的；更重要的",
+            "form": "great 的比较级，表示程度或数量“更大”",
+            "context": "更大的、更多的；在 greater emphasis 中表示更重视，在 greater efforts 中表示付出更多努力。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p2-w150",
+          "start": 150,
+          "end": 157,
+          "surface": "efforts",
+          "lemma": "effort",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/vocabulary/#word-3",
+          "memory": "ef + for 为了 + t 他：为了他，你付出了很多力气 → 努力；力气。",
+          "detail": {
+            "ipa": "/ˈefərts/",
+            "pos": "n.",
+            "common": "努力；尝试；力气",
+            "form": "effort 的复数形式",
+            "context": "努力；为增加参与机会、改进活动安排而付出的努力。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p2-w168",
+          "start": 168,
+          "end": 172,
+          "surface": "made",
+          "lemma": "make",
+          "detail": {
+            "ipa": "/meɪd/",
+            "pos": "v.",
+            "common": "制作；使；让；作出",
+            "form": "make 的过去分词；should be made 是被动形式，表示“应当付出”",
+            "context": "付出；efforts should be made 表示“应当作出努力”。这里的 efforts should be made 表示“应当付出努力”。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p2-w176",
+          "start": 176,
+          "end": 183,
+          "surface": "provide",
+          "lemma": "provide",
+          "detail": {
+            "ipa": "/prəˈvaɪd/",
+            "pos": "v.",
+            "common": "提供；供应；给予",
+            "context": "提供。在“made to provide more opportunities for”中使用这个意思。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p2-w189",
+          "start": 189,
+          "end": 202,
+          "surface": "opportunities",
+          "lemma": "opportunity",
+          "detail": {
+            "ipa": "/ˌɑːpərˈtuːnətiz/",
+            "pos": "n.",
+            "common": "机会；时机",
+            "form": "opportunity 的复数形式",
+            "context": "机会。这里的 opportunities for children 表示“提供给儿童的机会”。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p2-w207",
+          "start": 207,
+          "end": 215,
+          "surface": "children",
+          "lemma": "child",
+          "detail": {
+            "ipa": "/ˈtʃɪldrən/",
+            "pos": "n.",
+            "common": "孩子；儿童；子女",
+            "form": "child 的不规则复数",
+            "context": "儿童、孩子。这里的 opportunities for children 表示“提供给儿童的机会”。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p2-w219",
+          "start": 219,
+          "end": 225,
+          "surface": "engage",
+          "lemma": "engage",
+          "detail": {
+            "ipa": "/ɪnˈɡeɪdʒ/",
+            "pos": "v.",
+            "common": "参与；从事；吸引（注意力）",
+            "context": "参与、从事（engage in）。在“children to engage in safe and”中使用这个意思。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p2-w229",
+          "start": 229,
+          "end": 233,
+          "surface": "safe",
+          "lemma": "safe",
+          "detail": {
+            "ipa": "/seɪf/",
+            "pos": "adj.",
+            "common": "安全的；无危险的；稳妥的",
+            "context": "安全的。这里的 safe and meaningful 表示“安全且有意义的”。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p2-w238",
+          "start": 238,
+          "end": 248,
+          "surface": "meaningful",
+          "lemma": "meaningful",
+          "detail": {
+            "ipa": "/ˈmiːnɪŋfəl/",
+            "pos": "adj.",
+            "common": "有意义的；有价值的；重要的",
+            "context": "有意义的。这里的 safe and meaningful 表示“安全且有意义的”。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p2-w249",
+          "start": 249,
+          "end": 256,
+          "surface": "outdoor",
+          "lemma": "outdoor",
+          "detail": {
+            "ipa": "/ˈaʊtdɔːr/",
+            "pos": "adj.",
+            "common": "户外的；室外的",
+            "context": "户外的。这里的 outdoor activities 表示“户外活动”。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p2-w257",
+          "start": 257,
+          "end": 267,
+          "surface": "activities",
+          "lemma": "activity",
+          "detail": {
+            "ipa": "/ækˈtɪvətiz/",
+            "pos": "n.",
+            "common": "活动；行动；活跃状态",
+            "form": "activity 的复数形式",
+            "context": "活动。这里的 outdoor activities 表示“户外活动”。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p2-w283",
+          "start": 283,
+          "end": 292,
+          "surface": "all-round",
+          "lemma": "all-round",
+          "detail": {
+            "ipa": "/ˌɔːlˈraʊnd/",
+            "pos": "adj.",
+            "common": "全面的；多方面的；多才多艺的",
+            "context": "全面的。这里的 all-round development 表示“全面发展”。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p2-w293",
+          "start": 293,
+          "end": 304,
+          "surface": "development",
+          "lemma": "development",
+          "detail": {
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展。这里的 all-round development 表示“全面发展”。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p2-w312",
+          "start": 312,
+          "end": 318,
+          "surface": "better",
+          "lemma": "better",
+          "detail": {
+            "ipa": "/ˈbetər/",
+            "pos": "adv.",
+            "common": "更好地；更妥善地",
+            "form": "well 的比较级；修饰后面的动作",
+            "context": "更好地；修饰满足、支持或应对等动作的效果。这里的 better supported 表示“得到更好的支持”。"
+          }
+        },
+        {
+          "id": "english2-2026-two-p2-w319",
+          "start": 319,
+          "end": 328,
+          "surface": "supported",
+          "lemma": "support",
+          "detail": {
+            "ipa": "/səˈpɔːrtɪd/",
+            "pos": "v.",
+            "common": "支持；扶持；支撑",
+            "form": "support 的过去分词；be supported 表示“得到支持”",
+            "context": "得到支持或促进；此处强调促进人的全面或长远发展。这里的 better supported 表示“得到更好的支持”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "The chart presents data concerning people's views on the value of children’s outdoor activities. As can be seen, satisfying curiosity ranks first at 54.6%, followed by improving observation at 54.5% and enhancing physical fitness at 37.2%. Meanwhile, the figure for enhancing parent-child interaction is the lowest at 33.2%.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "",
+      "section": "完整英文范文",
+      "items": [
+        {
+          "id": "english2-2026-three-p3-w4",
+          "start": 4,
+          "end": 9,
+          "surface": "chart",
+          "lemma": "chart",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-0",
+          "memory": "char 查 + t 他：想“查他”的数据，先去看图表 → 图表；图示。",
+          "detail": {
+            "ipa": "/tʃɑːrt/",
+            "pos": "n.",
+            "common": "图表；图示；示意图",
+            "context": "图表；展示本题调查结果或活动占比的统计图。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p3-w10",
+          "start": 10,
+          "end": 18,
+          "surface": "presents",
+          "lemma": "present",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-2",
+          "memory": "pre 提前 + sent 送出：提前把数据送到大家眼前，让所有人都能看到 → 展示；呈现。",
+          "detail": {
+            "ipa": "/prɪˈzents/",
+            "pos": "v.",
+            "common": "展示；呈现；提出",
+            "form": "present 的第三人称单数形式",
+            "context": "展示、呈现；图表展示调查数据。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p3-w19",
+          "start": 19,
+          "end": 23,
+          "surface": "data",
+          "lemma": "data",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-3",
+          "memory": "da 打 + ta 他：“打他”之前先把他的各种资料、数据都查清楚 → 数据；资料。",
+          "detail": {
+            "ipa": "/ˈdeɪtə/",
+            "pos": "n.",
+            "common": "数据；资料；信息",
+            "context": "数据；图表中给出的统计资料。首音节读双元音 /eɪ/。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p3-w24",
+          "start": 24,
+          "end": 34,
+          "surface": "concerning",
+          "lemma": "concerning",
+          "detail": {
+            "ipa": "/kənˈsɜːrnɪŋ/",
+            "pos": "prep.",
+            "common": "关于；涉及；就……而言",
+            "context": "关于、涉及；它接在 data 后，引出图表数据所涉及的主题。这里的 data concerning 表示“有关……的数据”。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p3-w35",
+          "start": 35,
+          "end": 43,
+          "surface": "people's",
+          "lemma": "people",
+          "detail": {
+            "ipa": "/ˈpiːpəlz/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "form": "people 的所有格，表示“人们的”",
+            "context": "人们。这里的 people's views 表示“人们的看法”。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p3-w44",
+          "start": 44,
+          "end": 49,
+          "surface": "views",
+          "lemma": "view",
+          "detail": {
+            "ipa": "/vjuːz/",
+            "pos": "n.",
+            "common": "看法；观点；视野；景色",
+            "form": "view 的复数形式",
+            "context": "受访者的看法或评价，不是景色或视野。这里的 people's views 表示“人们的看法”。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p3-w57",
+          "start": 57,
+          "end": 62,
+          "surface": "value",
+          "lemma": "value",
+          "detail": {
+            "ipa": "/ˈvæljuː/",
+            "pos": "n.",
+            "common": "价值；重要性；数值",
+            "context": "价值。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p3-w66",
+          "start": 66,
+          "end": 76,
+          "surface": "children’s",
+          "lemma": "child",
+          "detail": {
+            "ipa": "/ˈtʃɪldrənz/",
+            "pos": "n.",
+            "common": "孩子；儿童；子女",
+            "form": "children 的所有格，表示“孩子们的”",
+            "context": "儿童、孩子。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p3-w77",
+          "start": 77,
+          "end": 84,
+          "surface": "outdoor",
+          "lemma": "outdoor",
+          "detail": {
+            "ipa": "/ˈaʊtdɔːr/",
+            "pos": "adj.",
+            "common": "户外的；室外的",
+            "context": "户外的。这里的 outdoor activities 表示“户外活动”。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p3-w85",
+          "start": 85,
+          "end": 95,
+          "surface": "activities",
+          "lemma": "activity",
+          "detail": {
+            "ipa": "/ækˈtɪvətiz/",
+            "pos": "n.",
+            "common": "活动；行动；活跃状态",
+            "form": "activity 的复数形式",
+            "context": "活动。这里的 outdoor activities 表示“户外活动”。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p3-w107",
+          "start": 107,
+          "end": 111,
+          "surface": "seen",
+          "lemma": "see",
+          "detail": {
+            "ipa": "/siːn/",
+            "pos": "v.",
+            "common": "看见；看出；理解",
+            "form": "see 的过去分词；As can be seen 为“可以看出”",
+            "context": "看出、发现；As can be seen 引导读者观察图表中能够直接看到的信息。这里的 As can be seen 表示“可以看出”。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p3-w113",
+          "start": 113,
+          "end": 123,
+          "surface": "satisfying",
+          "lemma": "satisfy",
+          "detail": {
+            "ipa": "/ˈsætɪsfaɪɪŋ/",
+            "pos": "v.",
+            "common": "满足；使满意；符合（要求）",
+            "form": "satisfy 的 -ing 形式，表示相应动作或持续状态",
+            "context": "满足。这里的 satisfying curiosity 表示“满足好奇心”。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p3-w124",
+          "start": 124,
+          "end": 133,
+          "surface": "curiosity",
+          "lemma": "curiosity",
+          "detail": {
+            "ipa": "/ˌkjʊriˈɑːsəti/",
+            "pos": "n.",
+            "common": "好奇心；求知欲；奇物",
+            "context": "好奇心；此处是户外活动可以满足的一种求知需求。这里的 satisfying curiosity 表示“满足好奇心”。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p3-w134",
+          "start": 134,
+          "end": 139,
+          "surface": "ranks",
+          "lemma": "rank",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-4",
+          "memory": "bank 银行：bank 把开头的 b 换成 r 就是 rank，各家银行按实力排个名次 → 排名；位列。",
+          "detail": {
+            "ipa": "/ræŋks/",
+            "pos": "v.",
+            "common": "排名；位列；把……分级",
+            "form": "rank 的第三人称单数形式",
+            "context": "位列、排名；ranks first 表示该项占比排名第一。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p3-w156",
+          "start": 156,
+          "end": 164,
+          "surface": "followed",
+          "lemma": "follow",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-5",
+          "memory": "fo 佛 + low 低的：佛走在前面，你低着头跟在后面 → 跟随；位居其后。",
+          "detail": {
+            "ipa": "/ˈfɑːloʊd/",
+            "pos": "v.",
+            "common": "跟随；随后发生；遵循",
+            "form": "follow 的过去分词，构成省略的被动表达",
+            "context": "位居其后；followed by 引出占比次高的活动或价值项目。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p3-w168",
+          "start": 168,
+          "end": 177,
+          "surface": "improving",
+          "lemma": "improve",
+          "detail": {
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "form": "improve 的 -ing 形式，表示相应动作或持续状态",
+            "context": "改善、提高。这里的 improving observation 表示“提高观察力”。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p3-w178",
+          "start": 178,
+          "end": 189,
+          "surface": "observation",
+          "lemma": "observation",
+          "detail": {
+            "ipa": "/ˌɑːbzərˈveɪʃən/",
+            "pos": "n.",
+            "common": "观察；观察力；观察结果",
+            "context": "观察力；这里强调儿童观察和认识周围事物的能力。这里的 improving observation 表示“提高观察力”。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p3-w203",
+          "start": 203,
+          "end": 212,
+          "surface": "enhancing",
+          "lemma": "enhance",
+          "detail": {
+            "ipa": "/ɪnˈhænsɪŋ/",
+            "pos": "v.",
+            "common": "增强；提高；改善",
+            "form": "enhance 的 -ing 形式，表示相应动作或持续状态",
+            "context": "增强、提升。在“54.5% and enhancing physical fitness at”中使用这个意思。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p3-w213",
+          "start": 213,
+          "end": 221,
+          "surface": "physical",
+          "lemma": "physical",
+          "detail": {
+            "ipa": "/ˈfɪzɪkəl/",
+            "pos": "adj.",
+            "common": "身体的；物质的；物理的",
+            "context": "身体方面的。这里的 physical fitness 表示“体能；身体健康”。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p3-w222",
+          "start": 222,
+          "end": 229,
+          "surface": "fitness",
+          "lemma": "fitness",
+          "detail": {
+            "ipa": "/ˈfɪtnəs/",
+            "pos": "n.",
+            "common": "身体健康；体能；适合程度",
+            "context": "身体健康或体能；与 physical 搭配时强调身体状态。这里的 physical fitness 表示“体能；身体健康”。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p3-w240",
+          "start": 240,
+          "end": 249,
+          "surface": "Meanwhile",
+          "lemma": "meanwhile",
+          "detail": {
+            "ipa": "/ˈmiːnwaɪl/",
+            "pos": "adv.",
+            "common": "与此同时；在此期间；另一方面",
+            "context": "与此同时。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p3-w255",
+          "start": 255,
+          "end": 261,
+          "surface": "figure",
+          "lemma": "figure",
+          "detail": {
+            "ipa": "/ˈfɪɡjər/",
+            "pos": "n.",
+            "common": "数字；数值；人物；体形",
+            "context": "图表中某一项目对应的数据或数值，不是人物或体形。在“Meanwhile, the figure for enhancing parent-child”中使用这个意思。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p3-w266",
+          "start": 266,
+          "end": 275,
+          "surface": "enhancing",
+          "lemma": "enhance",
+          "detail": {
+            "ipa": "/ɪnˈhænsɪŋ/",
+            "pos": "v.",
+            "common": "增强；提高；改善",
+            "form": "enhance 的 -ing 形式，表示相应动作或持续状态",
+            "context": "增强、提升。在“figure for enhancing parent-child interaction is”中使用这个意思。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p3-w276",
+          "start": 276,
+          "end": 288,
+          "surface": "parent-child",
+          "lemma": "parent-child",
+          "detail": {
+            "ipa": "/ˌperəntˈtʃaɪld/",
+            "pos": "adj.",
+            "common": "亲子的；父母与子女之间的",
+            "context": "亲子之间的。这里的 parent-child interaction 表示“亲子互动”。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p3-w289",
+          "start": 289,
+          "end": 300,
+          "surface": "interaction",
+          "lemma": "interaction",
+          "detail": {
+            "ipa": "/ˌɪntərˈækʃən/",
+            "pos": "n.",
+            "common": "互动；交流；相互作用",
+            "context": "互动、交流。这里的 parent-child interaction 表示“亲子互动”。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p3-w308",
+          "start": 308,
+          "end": 314,
+          "surface": "lowest",
+          "lemma": "low",
+          "detail": {
+            "ipa": "/ˈloʊɪst/",
+            "pos": "adj.",
+            "common": "最低的；程度最低的；数值最小的",
+            "form": "low 的最高级，表示“最低的”",
+            "context": "最低的；说明该项数值低于其他项目。在“is the lowest at 33.2%”中使用这个意思。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Several factors may account for these findings. First and foremost, respondents' generally positive views of outdoor activities can partly be explained by the tangible benefits, including enriching children's lives, improving cognitive skills and broadening their horizons. At the institutional level, supportive policies and sustained public investment have created favorable conditions for the expansion of public fitness facilities and outdoor activity programs. Equally important, changing attitudes and priorities regarding parenting have led parents to place greater emphasis on children's experience, exploration and all-round development.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "",
+      "section": "完整英文范文",
+      "items": [
+        {
+          "id": "combined-m6-b4-w8-0",
+          "start": 8,
+          "end": 15,
+          "surface": "factors",
+          "lemma": "factor",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/#word-3",
+          "memory": "fact 事实 + or 或者：这个 fact，或者另一个 fact，都可能影响结果，都是因素 → 因素。",
+          "detail": {
+            "ipa": "/ˈfæktərz/",
+            "pos": "n.",
+            "common": "因素；要素；因子",
+            "form": "factor 的复数形式",
+            "context": "因素；能够解释本题调查结果或选择格局的影响因素。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w20-1",
+          "start": 20,
+          "end": 27,
+          "surface": "account",
+          "lemma": "account",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/#word-4",
+          "memory": "account 账户；账目：把各项数据都记到账上，看其中这一项占了多少 → 占；占据（比例）。",
+          "detail": {
+            "ipa": "/əˈkaʊnt/",
+            "pos": "v.",
+            "common": "解释；说明；把……视为",
+            "context": "解释、说明；account for 与 findings 或 pattern 搭配，表示解释调查结果或数据格局，不是“占比例”。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w38-2",
+          "start": 38,
+          "end": 46,
+          "surface": "findings",
+          "lemma": "finding",
+          "detail": {
+            "ipa": "/ˈfaɪndɪŋz/",
+            "pos": "n.",
+            "common": "调查发现；研究结果；裁定",
+            "form": "finding 的复数形式",
+            "context": "调查所发现的结果；强调受访者的看法、评价或反馈。这里的 these findings 表示“这些调查结果”。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w58-3",
+          "start": 58,
+          "end": 66,
+          "surface": "foremost",
+          "lemma": "foremost",
+          "detail": {
+            "ipa": "/ˈfɔːrmoʊst/",
+            "pos": "adv.",
+            "common": "首先；首要地",
+            "context": "首要地；与 first and 构成“首先／首要的是”，引出第一个原因。这里的 First and foremost 表示“首先；首要的是”。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w68-4",
+          "start": 68,
+          "end": 79,
+          "surface": "respondents",
+          "lemma": "respondent",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-9",
+          "memory": "respond 回答；回应 + ent 人：负责 respond、作出回答的那个人，就是 respondent → 受访者；回答者。",
+          "detail": {
+            "ipa": "/rɪˈspɑːndənts/",
+            "pos": "n.",
+            "common": "受访者；回答者；应答者",
+            "form": "respondent 的复数形式",
+            "context": "受访者；参与儿童户外活动价值调查并给出评价的人。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w81-5",
+          "start": 81,
+          "end": 90,
+          "surface": "generally",
+          "lemma": "generally",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-10",
+          "memory": "gene 基因 + rally 集会：把各种 gene 都 rally 聚到一起，从整体来看 → 总体上；通常。",
+          "detail": {
+            "ipa": "/ˈdʒenərəli/",
+            "pos": "adv.",
+            "common": "总体上；通常；普遍地",
+            "context": "总体上；修饰 positive，说明受访者总体持积极看法。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w91-6",
+          "start": 91,
+          "end": 99,
+          "surface": "positive",
+          "lemma": "positive",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-11",
+          "memory": "po + sit 坐 + ive：sit 坐得端正，心态也摆正，给出正面的评价 → 积极的；正面的。",
+          "detail": {
+            "ipa": "/ˈpɑːzətɪv/",
+            "pos": "adj.",
+            "common": "积极的；肯定的；正面的",
+            "context": "积极的、肯定的；positive views 指对户外活动价值的认可。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w100-7",
+          "start": 100,
+          "end": 105,
+          "surface": "views",
+          "lemma": "view",
+          "detail": {
+            "ipa": "/vjuːz/",
+            "pos": "n.",
+            "common": "看法；观点；视野；景色",
+            "form": "view 的复数形式",
+            "context": "受访者的看法或评价，不是景色或视野。这里的 positive views 表示“积极的看法”。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w109-8",
+          "start": 109,
+          "end": 116,
+          "surface": "outdoor",
+          "lemma": "outdoor",
+          "detail": {
+            "ipa": "/ˈaʊtdɔːr/",
+            "pos": "adj.",
+            "common": "户外的；室外的",
+            "context": "户外的。这里的 outdoor activities 表示“户外活动”。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w117-9",
+          "start": 117,
+          "end": 127,
+          "surface": "activities",
+          "lemma": "activity",
+          "detail": {
+            "ipa": "/ækˈtɪvətiz/",
+            "pos": "n.",
+            "common": "活动；行动；活跃状态",
+            "form": "activity 的复数形式",
+            "context": "活动。这里的 outdoor activities 表示“户外活动”。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w132-10",
+          "start": 132,
+          "end": 138,
+          "surface": "partly",
+          "lemma": "partly",
+          "context": "在一定程度上；说明益处可以解释这一现象的一部分原因，并不是唯一原因。",
+          "detail": {
+            "ipa": "/ˈpɑːrtli/",
+            "pos": "adv.",
+            "common": "部分地；在一定程度上",
+            "context": "在一定程度上；说明益处可以解释这一现象的一部分原因，并不是唯一原因。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w142-11",
+          "start": 142,
+          "end": 151,
+          "surface": "explained",
+          "lemma": "explain",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-0",
+          "memory": "plain 清楚的；明白的：把一件事情说得 plain、说清楚，就是 explain → 解释；说明。",
+          "detail": {
+            "ipa": "/ɪkˈspleɪnd/",
+            "pos": "v.",
+            "common": "解释；说明；阐明",
+            "form": "explain 的过去分词，用于被动语态",
+            "context": "被解释；can be explained by 表示可用后面的实际益处来解释人们的评价或选择。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w159-12",
+          "start": 159,
+          "end": 167,
+          "surface": "tangible",
+          "lemma": "tangible",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-1",
+          "memory": "tang “烫” + ible 能……的：能“烫”到手、能真切感受到，说明不是虚的 → 切实的；有形的。",
+          "detail": {
+            "ipa": "/ˈtændʒəbəl/",
+            "pos": "adj.",
+            "common": "切实的；可感知的；有形的",
+            "context": "切实的、实际可感的；tangible benefits 指参与活动获得的具体好处。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w168-13",
+          "start": 168,
+          "end": 176,
+          "surface": "benefits",
+          "lemma": "benefit",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/benefit-cause/#word-2",
+          "memory": "Be 变 + ne 能 + fit，重点抓 fit 健康的；合适的：能让你变得更 fit，就是一种 benefit → 益处；好处。",
+          "detail": {
+            "ipa": "/ˈbenɪfɪts/",
+            "pos": "n.",
+            "common": "益处；好处；利益",
+            "form": "benefit 的复数形式",
+            "context": "益处、好处；后面的 including 列举活动能够带来的具体收益。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w178-14",
+          "start": 178,
+          "end": 187,
+          "surface": "including",
+          "lemma": "including",
+          "detail": {
+            "ipa": "/ɪnˈkluːdɪŋ/",
+            "pos": "prep.",
+            "common": "包括；包含在内",
+            "context": "包括；引出前面 benefits 所包含的具体益处。在“can deliver, including enriching children's lives”中使用这个意思。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w188-15",
+          "start": 188,
+          "end": 197,
+          "surface": "enriching",
+          "lemma": "enrich",
+          "detail": {
+            "ipa": "/ɪnˈrɪtʃɪŋ/",
+            "pos": "v.",
+            "common": "丰富；充实；使更有价值",
+            "form": "enrich 的 -ing 形式，表示相应动作或持续状态",
+            "context": "丰富、充实。在“deliver, including enriching children's lives, improving”中使用这个意思。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w198-16",
+          "start": 198,
+          "end": 208,
+          "surface": "children's",
+          "lemma": "child",
+          "detail": {
+            "ipa": "/ˈtʃɪldrənz/",
+            "pos": "n.",
+            "common": "孩子；儿童；子女",
+            "form": "children 的所有格，表示“孩子们的”",
+            "context": "儿童、孩子。在“including enriching children's lives, improving cognitive”中使用这个意思。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w209-17",
+          "start": 209,
+          "end": 214,
+          "surface": "lives",
+          "lemma": "life",
+          "detail": {
+            "ipa": "/laɪvz/",
+            "pos": "n.",
+            "common": "生命；生活；人生",
+            "form": "life 的复数，此处表示不同人的生活",
+            "context": "生活；enriching children’s lives 指丰富儿童的日常生活，不是增加生命数量。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w216-18",
+          "start": 216,
+          "end": 225,
+          "surface": "improving",
+          "lemma": "improve",
+          "detail": {
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "form": "improve 的 -ing 形式，表示相应动作或持续状态",
+            "context": "改善、提高。在“children's lives, improving cognitive skills and”中使用这个意思。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w226-19",
+          "start": 226,
+          "end": 235,
+          "surface": "cognitive",
+          "lemma": "cognitive",
+          "detail": {
+            "ipa": "/ˈkɑːɡnətɪv/",
+            "pos": "adj.",
+            "common": "认知的；与认识和思维有关的",
+            "context": "认知的。这里的 cognitive skills 表示“认知能力”。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w236-20",
+          "start": 236,
+          "end": 242,
+          "surface": "skills",
+          "lemma": "skill",
+          "detail": {
+            "ipa": "/skɪlz/",
+            "pos": "n.",
+            "common": "技能；技巧；能力",
+            "form": "skill 的复数形式",
+            "context": "技能、能力。这里的 cognitive skills 表示“认知能力”。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w247-21",
+          "start": 247,
+          "end": 257,
+          "surface": "broadening",
+          "lemma": "broaden",
+          "detail": {
+            "ipa": "/ˈbrɔːdənɪŋ/",
+            "pos": "v.",
+            "common": "拓宽；扩大；增长（知识、阅历等）",
+            "form": "broaden 的 -ing 形式，表示相应动作或持续状态",
+            "context": "开阔、拓宽。这里的 broadening their horizons 表示“开阔他们的视野”。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w264-22",
+          "start": 264,
+          "end": 272,
+          "surface": "horizons",
+          "lemma": "horizon",
+          "detail": {
+            "ipa": "/həˈraɪzənz/",
+            "pos": "n.",
+            "common": "地平线；视野；眼界",
+            "form": "horizon 的复数形式",
+            "context": "视野、眼界；这里是比喻用法，不是实际的地平线。这里的 broadening their horizons 表示“开阔他们的视野”。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w281-23",
+          "start": 281,
+          "end": 294,
+          "surface": "institutional",
+          "lemma": "institutional",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/3/#word-0",
+          "memory": "institution 机构；制度 + al 形容词后缀：和 institution 有关 → 制度的；机构的。",
+          "detail": {
+            "ipa": "/ˌɪnstɪˈtuːʃənəl/",
+            "pos": "adj.",
+            "common": "制度的；机构的；组织层面的",
+            "context": "制度层面的；引出支持政策和公共投资这一原因。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w295-24",
+          "start": 295,
+          "end": 300,
+          "surface": "level",
+          "lemma": "level",
+          "detail": {
+            "ipa": "/ˈlevəl/",
+            "pos": "n.",
+            "common": "水平；层次；程度",
+            "context": "分析问题的层次或角度，而不是考试等级。这里的 institutional level 表示“制度层面”。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w302-25",
+          "start": 302,
+          "end": 312,
+          "surface": "supportive",
+          "lemma": "supportive",
+          "detail": {
+            "ipa": "/səˈpɔːrtɪv/",
+            "pos": "adj.",
+            "common": "给予支持的；支持性的",
+            "context": "支持性的。这里的 supportive policies 表示“支持性的政策”。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w313-26",
+          "start": 313,
+          "end": 321,
+          "surface": "policies",
+          "lemma": "policy",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/3/#word-1",
+          "memory": "police 警察 → policy 政策：police 警察执行各种政策和规定 → 政策。",
+          "detail": {
+            "ipa": "/ˈpɑːləsiz/",
+            "pos": "n.",
+            "common": "政策；方针；保险单",
+            "form": "policy 的复数形式",
+            "context": "政策；支持公共健身设施和户外活动项目发展的政策。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w326-27",
+          "start": 326,
+          "end": 335,
+          "surface": "sustained",
+          "lemma": "sustain",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/3/#word-2",
+          "memory": "sustain 维持；保持 + ed：一直 sustain、一直维持下去 → 持续的；持久的。",
+          "detail": {
+            "ipa": "/səˈsteɪnd/",
+            "pos": "adj.",
+            "common": "持续的；持久的；长期保持的",
+            "form": "sustain 的过去分词在此作形容词",
+            "context": "持续的、持久的；修饰 public investment，强调公共投入的持续性。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w336-28",
+          "start": 336,
+          "end": 342,
+          "surface": "public",
+          "lemma": "public",
+          "detail": {
+            "ipa": "/ˈpʌblɪk/",
+            "pos": "adj.",
+            "common": "公众的；公共的；公开的",
+            "context": "公共的、公众的。这里的 public investment 表示“公共投资”。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w343-29",
+          "start": 343,
+          "end": 353,
+          "surface": "investment",
+          "lemma": "investment",
+          "detail": {
+            "ipa": "/ɪnˈvestmənt/",
+            "pos": "n.",
+            "common": "投资；投入；投资额",
+            "context": "投资、投入。这里的 public investment 表示“公共投资”。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w359-30",
+          "start": 359,
+          "end": 366,
+          "surface": "created",
+          "lemma": "create",
+          "detail": {
+            "ipa": "/kriˈeɪtɪd/",
+            "pos": "v.",
+            "common": "创造；创立；造成；产生",
+            "form": "create 的过去式／过去分词",
+            "context": "创造、提供。这里的 created favorable conditions 表示“创造了有利条件”。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w367-31",
+          "start": 367,
+          "end": 376,
+          "surface": "favorable",
+          "lemma": "favorable",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/3/#word-3",
+          "memory": "favor 支持；喜爱 + able：大家都 favor、都支持，说明条件是 favorable → 有利的；赞成的。",
+          "detail": {
+            "ipa": "/ˈfeɪvərəbəl/",
+            "pos": "adj.",
+            "common": "有利的；赞同的；良好的",
+            "context": "有利的；政策和投资为相关设施、项目发展创造有利条件。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w377-32",
+          "start": 377,
+          "end": 387,
+          "surface": "conditions",
+          "lemma": "condition",
+          "detail": {
+            "ipa": "/kənˈdɪʃənz/",
+            "pos": "n.",
+            "common": "条件；状况；环境",
+            "form": "condition 的复数形式",
+            "context": "条件。这里的 created favorable conditions 表示“创造了有利条件”。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w396-33",
+          "start": 396,
+          "end": 405,
+          "surface": "expansion",
+          "lemma": "expansion",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/3/#word-4",
+          "memory": "expand 扩大；扩张：expand 是动作，expansion 就是扩大这一过程 → 扩张；扩大。",
+          "detail": {
+            "ipa": "/ɪkˈspænʃən/",
+            "pos": "n.",
+            "common": "扩展；扩大；扩张",
+            "context": "扩大、扩展；指公共健身设施和户外活动项目的发展。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w409-34",
+          "start": 409,
+          "end": 415,
+          "surface": "public",
+          "lemma": "public",
+          "detail": {
+            "ipa": "/ˈpʌblɪk/",
+            "pos": "adj.",
+            "common": "公众的；公共的；公开的",
+            "context": "公共的、公众的。在“expansion of public fitness facilities and”中使用这个意思。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w416-35",
+          "start": 416,
+          "end": 423,
+          "surface": "fitness",
+          "lemma": "fitness",
+          "detail": {
+            "ipa": "/ˈfɪtnəs/",
+            "pos": "n.",
+            "common": "身体健康；体能；适合程度",
+            "context": "身体健康或体能；与 physical 搭配时强调身体状态。这里的 fitness facilities 表示“健身设施”。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w424-36",
+          "start": 424,
+          "end": 434,
+          "surface": "facilities",
+          "lemma": "facility",
+          "detail": {
+            "ipa": "/fəˈsɪlətiz/",
+            "pos": "n.",
+            "common": "设施；设备；场所",
+            "form": "facility 的复数形式",
+            "context": "设施。这里的 fitness facilities 表示“健身设施”。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w439-37",
+          "start": 439,
+          "end": 446,
+          "surface": "outdoor",
+          "lemma": "outdoor",
+          "detail": {
+            "ipa": "/ˈaʊtdɔːr/",
+            "pos": "adj.",
+            "common": "户外的；室外的",
+            "context": "户外的。这里的 outdoor activity programs 表示“户外活动项目”。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w447-38",
+          "start": 447,
+          "end": 455,
+          "surface": "activity",
+          "lemma": "activity",
+          "detail": {
+            "ipa": "/ækˈtɪvəti/",
+            "pos": "n.",
+            "common": "活动；行动；活跃状态",
+            "context": "活动。这里的 outdoor activity programs 表示“户外活动项目”。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w456-39",
+          "start": 456,
+          "end": 464,
+          "surface": "programs",
+          "lemma": "program",
+          "detail": {
+            "ipa": "/ˈproʊɡræmz/",
+            "pos": "n.",
+            "common": "项目；计划；节目；程序",
+            "form": "program 的复数形式",
+            "context": "项目、活动计划。这里的 outdoor activity programs 表示“户外活动项目”。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w466-40",
+          "start": 466,
+          "end": 473,
+          "surface": "Equally",
+          "lemma": "equally",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/7/#word-0",
+          "memory": "equal 相等的；同等的 + ly：两边 equal、一样重要 → 同样地；同等地。",
+          "detail": {
+            "ipa": "/ˈiːkwəli/",
+            "pos": "adv.",
+            "common": "同样地；同等地；平均地",
+            "context": "同样地；Equally important 表示接下来的观念变化同样重要。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w474-41",
+          "start": 474,
+          "end": 483,
+          "surface": "important",
+          "lemma": "important",
+          "detail": {
+            "ipa": "/ɪmˈpɔːrtənt/",
+            "pos": "adj.",
+            "common": "重要的；有重大影响的",
+            "context": "重要的。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w485-42",
+          "start": 485,
+          "end": 493,
+          "surface": "changing",
+          "lemma": "change",
+          "detail": {
+            "ipa": "/tʃeɪndʒɪŋ/",
+            "pos": "adj.",
+            "common": "变化中的；不断改变的",
+            "form": "change 的 -ing 形式在此作定语，修饰 attitudes 和 priorities",
+            "context": "变化中的；说明人们的态度正在发生转变。这里的 changing attitudes 表示“不断变化的态度”。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w494-43",
+          "start": 494,
+          "end": 503,
+          "surface": "attitudes",
+          "lemma": "attitude",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/7/#word-1",
+          "memory": "at 爱 + ti 踢 + tu 兔 + de 的：一个人的态度是“爱踢兔子的”。",
+          "detail": {
+            "ipa": "/ˈætɪtuːdz/",
+            "pos": "n.",
+            "common": "态度；看法；姿态",
+            "form": "attitude 的复数形式",
+            "context": "态度；指家长对育儿方式、儿童体验和全面发展的看法。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w508-44",
+          "start": 508,
+          "end": 518,
+          "surface": "priorities",
+          "lemma": "priority",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/7/#word-2",
+          "memory": "prior 在先的；优先的 + ity 名词后缀：必须 prior、先处理的事情，就是 priority → 优先事项；优先级。",
+          "detail": {
+            "ipa": "/praɪˈɔːrətiz/",
+            "pos": "n.",
+            "common": "优先事项；优先权；重点",
+            "form": "priority 的复数形式",
+            "context": "优先关注的事项、关注重点；指人们在生活选择或育儿中看重的方面。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w519-45",
+          "start": 519,
+          "end": 528,
+          "surface": "regarding",
+          "lemma": "regarding",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/7/#word-3",
+          "memory": "regard 关注；看待 → regarding 关于：你正在 regard、关注哪个话题，你说的内容就是 regarding 它。",
+          "detail": {
+            "ipa": "/rɪˈɡɑːrdɪŋ/",
+            "pos": "prep.",
+            "common": "关于；涉及；就……而言",
+            "context": "关于；regarding parenting 表示关于育儿。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w529-46",
+          "start": 529,
+          "end": 538,
+          "surface": "parenting",
+          "lemma": "parenting",
+          "detail": {
+            "ipa": "/ˈperəntɪŋ/",
+            "pos": "n.",
+            "common": "育儿；养育子女；父母教养",
+            "context": "育儿、子女教育。这里的 regarding parenting 表示“关于育儿”。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w544-47",
+          "start": 544,
+          "end": 547,
+          "surface": "led",
+          "lemma": "lead",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/7/#word-4",
+          "memory": "lead 导致；引领：led 就是 lead 的过去式 → 导致了；引领了。",
+          "detail": {
+            "ipa": "/led/",
+            "pos": "v.",
+            "common": "引领；导致；促使",
+            "form": "lead 的过去分词，与 have 构成现在完成时",
+            "context": "促使；have led parents to… 表示观念变化促使家长采取某种做法。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w548-48",
+          "start": 548,
+          "end": 555,
+          "surface": "parents",
+          "lemma": "parent",
+          "detail": {
+            "ipa": "/ˈperənts/",
+            "pos": "n.",
+            "common": "父亲或母亲；家长",
+            "form": "parent 的复数形式",
+            "context": "父母、家长。在“have led parents to place greater”中使用这个意思。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w559-49",
+          "start": 559,
+          "end": 564,
+          "surface": "place",
+          "lemma": "place",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/7/#word-5",
+          "memory": "place 放置 + greater 更大的 + emphasis 强调 + on 在……上：把更大的“强调”放到某件事上 → 更加重视。",
+          "detail": {
+            "ipa": "/pleɪs/",
+            "pos": "v.",
+            "common": "放置；安置；给予",
+            "context": "给予、放在；place greater emphasis on 整体表示更加重视。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w565-50",
+          "start": 565,
+          "end": 572,
+          "surface": "greater",
+          "lemma": "great",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/7/#word-5",
+          "memory": "place 放置 + greater 更大的 + emphasis 强调 + on 在……上：把更大的“强调”放到某件事上 → 更加重视。",
+          "detail": {
+            "ipa": "/ˈɡreɪtər/",
+            "pos": "adj.",
+            "common": "更大的；程度更高的；更多的",
+            "form": "great 的比较级",
+            "context": "更大的、更多的；在 greater emphasis 中表示更重视，在 greater efforts 中表示付出更多努力。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w573-51",
+          "start": 573,
+          "end": 581,
+          "surface": "emphasis",
+          "lemma": "emphasis",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/reason-library/7/#word-5",
+          "memory": "place 放置 + greater 更大的 + emphasis 强调 + on 在……上：把更大的“强调”放到某件事上 → 更加重视。",
+          "detail": {
+            "ipa": "/ˈemfəsɪs/",
+            "pos": "n.",
+            "common": "强调；重视；重点",
+            "context": "重视、强调；place greater emphasis on 表示更加重视后面的儿童体验、探索与全面发展。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w585-52",
+          "start": 585,
+          "end": 595,
+          "surface": "children's",
+          "lemma": "child",
+          "detail": {
+            "ipa": "/ˈtʃɪldrənz/",
+            "pos": "n.",
+            "common": "孩子；儿童；子女",
+            "form": "children 的所有格，表示“孩子们的”",
+            "context": "儿童、孩子。这里的 children's experience 表示“孩子们的体验”。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w596-53",
+          "start": 596,
+          "end": 606,
+          "surface": "experience",
+          "lemma": "experience",
+          "detail": {
+            "ipa": "/ɪkˈspɪriəns/",
+            "pos": "n.",
+            "common": "经验；经历；体验",
+            "context": "体验、亲身经历；这里侧重参与活动或使用产品所获得的感受。这里的 children's experience 表示“孩子们的体验”。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w608-54",
+          "start": 608,
+          "end": 619,
+          "surface": "exploration",
+          "lemma": "exploration",
+          "detail": {
+            "ipa": "/ˌekspləˈreɪʃən/",
+            "pos": "n.",
+            "common": "探索；探究；勘探",
+            "context": "探索。在“children's experience, exploration and all-round development”中使用这个意思。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w624-55",
+          "start": 624,
+          "end": 633,
+          "surface": "all-round",
+          "lemma": "all-round",
+          "detail": {
+            "ipa": "/ˌɔːlˈraʊnd/",
+            "pos": "adj.",
+            "common": "全面的；多方面的；多才多艺的",
+            "context": "全面的。这里的 all-round development 表示“全面发展”。"
+          }
+        },
+        {
+          "id": "combined-m6-b4-w634-56",
+          "start": 634,
+          "end": 645,
+          "surface": "development",
+          "lemma": "development",
+          "detail": {
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展。这里的 all-round development 表示“全面发展”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Overall, the findings shown in the chart offer useful insight into the value of outdoor activities for children's development. Going forward, greater efforts should be made to provide more opportunities for children to engage in safe and meaningful outdoor activities, so that their all-round development can be better supported.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "",
+      "section": "完整英文范文",
+      "items": [
+        {
+          "id": "english2-2026-three-p5-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "Overall",
+          "lemma": "overall",
+          "detail": {
+            "ipa": "/ˌoʊvərˈɔːl/",
+            "pos": "adv.",
+            "common": "总的来说；总体上；大体上",
+            "context": "总的来说；用于收束前文并引出评论。在“Overall, the findings shown”中使用这个意思。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p5-w13",
+          "start": 13,
+          "end": 21,
+          "surface": "findings",
+          "lemma": "finding",
+          "detail": {
+            "ipa": "/ˈfaɪndɪŋz/",
+            "pos": "n.",
+            "common": "调查发现；研究结果；裁定",
+            "form": "finding 的复数形式",
+            "context": "调查所发现的结果；强调受访者的看法、评价或反馈。在“Overall, the findings shown in the”中使用这个意思。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p5-w22",
+          "start": 22,
+          "end": 27,
+          "surface": "shown",
+          "lemma": "show",
+          "detail": {
+            "ipa": "/ʃoʊn/",
+            "pos": "v.",
+            "common": "展示；表明；显示",
+            "form": "show 的过去分词；shown in… 修饰前面的数据趋势或格局",
+            "context": "显示、展示。这里的 shown in the chart 表示“图表中呈现的”。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p5-w35",
+          "start": 35,
+          "end": 40,
+          "surface": "chart",
+          "lemma": "chart",
+          "detail": {
+            "ipa": "/tʃɑːrt/",
+            "pos": "n.",
+            "common": "图表；图示；示意图",
+            "context": "图表；展示本题调查结果或活动占比的统计图。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p5-w41",
+          "start": 41,
+          "end": 46,
+          "surface": "offer",
+          "lemma": "offer",
+          "detail": {
+            "ipa": "/ˈɔːfər/",
+            "pos": "v.",
+            "common": "提供；给予；提出",
+            "context": "提供。这里的 offer useful insight 表示“提供有益的认识”。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p5-w47",
+          "start": 47,
+          "end": 53,
+          "surface": "useful",
+          "lemma": "useful",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/vocabulary/#word-0",
+          "memory": "use 使用；用途 + ful 充满……的：一个东西“充满用途”，能派上用场 → 有用的；有益的。",
+          "detail": {
+            "ipa": "/ˈjuːsfəl/",
+            "pos": "adj.",
+            "common": "有用的；有益的；实用的",
+            "context": "有益的、有用的；useful insight 指图表带来的有益认识。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p5-w54",
+          "start": 54,
+          "end": 61,
+          "surface": "insight",
+          "lemma": "insight",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/vocabulary/#word-1",
+          "memory": "in 在里面 + sight 视力；看见：不只看表面，而是能“看到里面” → 洞察力；深刻见解。",
+          "detail": {
+            "ipa": "/ˈɪnsaɪt/",
+            "pos": "n.",
+            "common": "洞察力；深刻见解；深入理解",
+            "context": "深入的认识；insight into 引出我们通过图表理解的主题。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p5-w71",
+          "start": 71,
+          "end": 76,
+          "surface": "value",
+          "lemma": "value",
+          "detail": {
+            "ipa": "/ˈvæljuː/",
+            "pos": "n.",
+            "common": "价值；重要性；数值",
+            "context": "价值。在“into the value of outdoor activities”中使用这个意思。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p5-w80",
+          "start": 80,
+          "end": 87,
+          "surface": "outdoor",
+          "lemma": "outdoor",
+          "detail": {
+            "ipa": "/ˈaʊtdɔːr/",
+            "pos": "adj.",
+            "common": "户外的；室外的",
+            "context": "户外的。这里的 outdoor activities 表示“户外活动”。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p5-w88",
+          "start": 88,
+          "end": 98,
+          "surface": "activities",
+          "lemma": "activity",
+          "detail": {
+            "ipa": "/ækˈtɪvətiz/",
+            "pos": "n.",
+            "common": "活动；行动；活跃状态",
+            "form": "activity 的复数形式",
+            "context": "活动。这里的 outdoor activities 表示“户外活动”。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p5-w103",
+          "start": 103,
+          "end": 113,
+          "surface": "children's",
+          "lemma": "child",
+          "detail": {
+            "ipa": "/ˈtʃɪldrənz/",
+            "pos": "n.",
+            "common": "孩子；儿童；子女",
+            "form": "children 的所有格，表示“孩子们的”",
+            "context": "儿童、孩子。这里的 children's development 表示“儿童的发展”。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p5-w114",
+          "start": 114,
+          "end": 125,
+          "surface": "development",
+          "lemma": "development",
+          "detail": {
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展。这里的 children's development 表示“儿童的发展”。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p5-w127",
+          "start": 127,
+          "end": 132,
+          "surface": "Going",
+          "lemma": "go",
+          "detail": {
+            "ipa": "/ɡoʊɪŋ/",
+            "pos": "v.",
+            "common": "去；前往；进行；进展",
+            "form": "go 的 -ing 形式；Going forward 是“今后／展望未来”的篇章表达",
+            "context": "走向；going forward整体表示未来。这里的 Going forward 表示“今后；展望未来”。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p5-w133",
+          "start": 133,
+          "end": 140,
+          "surface": "forward",
+          "lemma": "forward",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/vocabulary/#word-2",
+          "memory": "for 向着 + ward 朝……方向：朝着前面的方向走 → 向前；向前的。",
+          "detail": {
+            "ipa": "/ˈfɔːrwərd/",
+            "pos": "adv.",
+            "common": "向前；向未来；往前",
+            "context": "向未来；Going forward 整体表示今后、展望未来。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p5-w142",
+          "start": 142,
+          "end": 149,
+          "surface": "greater",
+          "lemma": "great",
+          "detail": {
+            "ipa": "/ˈɡreɪtər/",
+            "pos": "adj.",
+            "common": "更大的；程度更高的；更重要的",
+            "form": "great 的比较级，表示程度或数量“更大”",
+            "context": "更大的、更多的；在 greater emphasis 中表示更重视，在 greater efforts 中表示付出更多努力。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p5-w150",
+          "start": 150,
+          "end": 157,
+          "surface": "efforts",
+          "lemma": "effort",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/comment-template/vocabulary/#word-3",
+          "memory": "ef + for 为了 + t 他：为了他，你付出了很多力气 → 努力；力气。",
+          "detail": {
+            "ipa": "/ˈefərts/",
+            "pos": "n.",
+            "common": "努力；尝试；力气",
+            "form": "effort 的复数形式",
+            "context": "努力；为增加参与机会、改进活动安排而付出的努力。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p5-w168",
+          "start": 168,
+          "end": 172,
+          "surface": "made",
+          "lemma": "make",
+          "detail": {
+            "ipa": "/meɪd/",
+            "pos": "v.",
+            "common": "制作；使；让；作出",
+            "form": "make 的过去分词；should be made 是被动形式，表示“应当付出”",
+            "context": "付出；efforts should be made 表示“应当作出努力”。这里的 efforts should be made 表示“应当付出努力”。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p5-w176",
+          "start": 176,
+          "end": 183,
+          "surface": "provide",
+          "lemma": "provide",
+          "detail": {
+            "ipa": "/prəˈvaɪd/",
+            "pos": "v.",
+            "common": "提供；供应；给予",
+            "context": "提供。在“made to provide more opportunities for”中使用这个意思。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p5-w189",
+          "start": 189,
+          "end": 202,
+          "surface": "opportunities",
+          "lemma": "opportunity",
+          "detail": {
+            "ipa": "/ˌɑːpərˈtuːnətiz/",
+            "pos": "n.",
+            "common": "机会；时机",
+            "form": "opportunity 的复数形式",
+            "context": "机会。这里的 opportunities for children 表示“提供给儿童的机会”。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p5-w207",
+          "start": 207,
+          "end": 215,
+          "surface": "children",
+          "lemma": "child",
+          "detail": {
+            "ipa": "/ˈtʃɪldrən/",
+            "pos": "n.",
+            "common": "孩子；儿童；子女",
+            "form": "child 的不规则复数",
+            "context": "儿童、孩子。这里的 opportunities for children 表示“提供给儿童的机会”。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p5-w219",
+          "start": 219,
+          "end": 225,
+          "surface": "engage",
+          "lemma": "engage",
+          "detail": {
+            "ipa": "/ɪnˈɡeɪdʒ/",
+            "pos": "v.",
+            "common": "参与；从事；吸引（注意力）",
+            "context": "参与、从事（engage in）。在“children to engage in safe and”中使用这个意思。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p5-w229",
+          "start": 229,
+          "end": 233,
+          "surface": "safe",
+          "lemma": "safe",
+          "detail": {
+            "ipa": "/seɪf/",
+            "pos": "adj.",
+            "common": "安全的；无危险的；稳妥的",
+            "context": "安全的。这里的 safe and meaningful 表示“安全且有意义的”。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p5-w238",
+          "start": 238,
+          "end": 248,
+          "surface": "meaningful",
+          "lemma": "meaningful",
+          "detail": {
+            "ipa": "/ˈmiːnɪŋfəl/",
+            "pos": "adj.",
+            "common": "有意义的；有价值的；重要的",
+            "context": "有意义的。这里的 safe and meaningful 表示“安全且有意义的”。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p5-w249",
+          "start": 249,
+          "end": 256,
+          "surface": "outdoor",
+          "lemma": "outdoor",
+          "detail": {
+            "ipa": "/ˈaʊtdɔːr/",
+            "pos": "adj.",
+            "common": "户外的；室外的",
+            "context": "户外的。这里的 outdoor activities 表示“户外活动”。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p5-w257",
+          "start": 257,
+          "end": 267,
+          "surface": "activities",
+          "lemma": "activity",
+          "detail": {
+            "ipa": "/ækˈtɪvətiz/",
+            "pos": "n.",
+            "common": "活动；行动；活跃状态",
+            "form": "activity 的复数形式",
+            "context": "活动。这里的 outdoor activities 表示“户外活动”。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p5-w283",
+          "start": 283,
+          "end": 292,
+          "surface": "all-round",
+          "lemma": "all-round",
+          "detail": {
+            "ipa": "/ˌɔːlˈraʊnd/",
+            "pos": "adj.",
+            "common": "全面的；多方面的；多才多艺的",
+            "context": "全面的。这里的 all-round development 表示“全面发展”。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p5-w293",
+          "start": 293,
+          "end": 304,
+          "surface": "development",
+          "lemma": "development",
+          "detail": {
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展。这里的 all-round development 表示“全面发展”。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p5-w312",
+          "start": 312,
+          "end": 318,
+          "surface": "better",
+          "lemma": "better",
+          "detail": {
+            "ipa": "/ˈbetər/",
+            "pos": "adv.",
+            "common": "更好地；更妥善地",
+            "form": "well 的比较级；修饰后面的动作",
+            "context": "更好地；修饰满足、支持或应对等动作的效果。这里的 better supported 表示“得到更好的支持”。"
+          }
+        },
+        {
+          "id": "english2-2026-three-p5-w319",
+          "start": 319,
+          "end": 328,
+          "surface": "supported",
+          "lemma": "support",
+          "detail": {
+            "ipa": "/səˈpɔːrtɪd/",
+            "pos": "v.",
+            "common": "支持；扶持；支撑",
+            "form": "support 的过去分词；be supported 表示“得到支持”",
+            "context": "得到支持或促进；此处强调促进人的全面或长远发展。这里的 better supported 表示“得到更好的支持”。"
+          }
+        }
+      ]
+    }
+  ],
+  "sourceWordtips": "baoge/reading-review/writing-templates/big-essay/homework/english2/assets/pages/english2-2026.json"
+}

@@ -1,0 +1,2634 @@
+{
+  "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/benefit-sentence/smilebar/english2/",
+  "blocks": [
+    {
+      "index": 0,
+      "text": "strengthening X",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "S · 2条表达",
+      "items": [
+        {
+          "id": "b0-w0",
+          "start": 0,
+          "end": 13,
+          "surface": "strengthening",
+          "lemma": "strengthen",
+          "context": "增强。此处“strengthening X”表示“增强 X”。",
+          "detail": {
+            "ipa": "/ˈstreŋθənɪŋ/",
+            "pos": "v.",
+            "common": "增强；加强；巩固",
+            "form": "strengthen 的 -ing 形式，表示相应动作或持续状态",
+            "context": "增强。此处“strengthening X”表示“增强 X”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "competitiveness",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "S · 2条表达",
+      "items": [
+        {
+          "id": "b1-w0",
+          "start": 0,
+          "end": 15,
+          "surface": "competitiveness",
+          "lemma": "competitiveness",
+          "context": "竞争力。此处“competitiveness”表示“竞争力”。",
+          "detail": {
+            "ipa": "/kəmˈpetətɪvnəs/",
+            "pos": "n.",
+            "common": "竞争力；竞争能力；好胜心",
+            "context": "竞争力。此处“competitiveness”表示“竞争力”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "social ties",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "S · 2条表达",
+      "items": [
+        {
+          "id": "b2-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "social",
+          "lemma": "social",
+          "context": "社会的、社交的；结合后面的联系、互动或氛围理解。此处“social ties”表示“社会联系”。",
+          "detail": {
+            "ipa": "/ˈsoʊʃəl/",
+            "pos": "adj.",
+            "common": "社会的；社交的；群体的",
+            "context": "社会的、社交的；结合后面的联系、互动或氛围理解。此处“social ties”表示“社会联系”。"
+          }
+        },
+        {
+          "id": "b2-w1",
+          "start": 7,
+          "end": 11,
+          "surface": "ties",
+          "lemma": "tie",
+          "context": "联系、纽带；social ties 指人与人之间的社会联系。此处“social ties”表示“社会联系”。",
+          "detail": {
+            "ipa": "/taɪz/",
+            "pos": "n.",
+            "common": "联系；纽带；领带",
+            "form": "tie 的复数形式",
+            "context": "联系、纽带；social ties 指人与人之间的社会联系。此处“social ties”表示“社会联系”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "family bonds",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "S · 2条表达",
+      "items": [
+        {
+          "id": "b3-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "family",
+          "lemma": "family",
+          "context": "家庭。此处“family bonds”表示“家庭感情”。",
+          "detail": {
+            "ipa": "/ˈfæməli/",
+            "pos": "n.",
+            "common": "家庭；家人；家族",
+            "context": "家庭。此处“family bonds”表示“家庭感情”。"
+          }
+        },
+        {
+          "id": "b3-w1",
+          "start": 7,
+          "end": 12,
+          "surface": "bonds",
+          "lemma": "bond",
+          "context": "感情纽带；family bonds 指家庭成员之间的感情联系。此处“family bonds”表示“家庭感情”。",
+          "detail": {
+            "ipa": "/bɑːndz/",
+            "pos": "n.",
+            "common": "纽带；联系；关系",
+            "context": "感情纽带；family bonds 指家庭成员之间的感情联系。此处“family bonds”表示“家庭感情”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "physical fitness",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "S · 2条表达",
+      "items": [
+        {
+          "id": "b4-w0",
+          "start": 0,
+          "end": 8,
+          "surface": "physical",
+          "lemma": "physical",
+          "context": "身体的。此处“physical fitness”表示“体质”。",
+          "detail": {
+            "ipa": "/ˈfɪzɪkəl/",
+            "pos": "adj.",
+            "common": "身体的；物质的；物理的",
+            "context": "身体的。此处“physical fitness”表示“体质”。"
+          }
+        },
+        {
+          "id": "b4-w1",
+          "start": 9,
+          "end": 16,
+          "surface": "fitness",
+          "lemma": "fitness",
+          "context": "身体健康。此处“physical fitness”表示“体质”。",
+          "detail": {
+            "ipa": "/ˈfɪtnəs/",
+            "pos": "n.",
+            "common": "身体健康；体能；适合程度",
+            "context": "身体健康。此处“physical fitness”表示“体质”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "social interaction",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "S · 2条表达",
+      "items": [
+        {
+          "id": "b5-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "social",
+          "lemma": "social",
+          "context": "社会的、社交的；结合后面的联系、互动或氛围理解。此处“social interaction”表示“社交互动”。",
+          "detail": {
+            "ipa": "/ˈsoʊʃəl/",
+            "pos": "adj.",
+            "common": "社会的；社交的；群体的",
+            "context": "社会的、社交的；结合后面的联系、互动或氛围理解。此处“social interaction”表示“社交互动”。"
+          }
+        },
+        {
+          "id": "b5-w1",
+          "start": 7,
+          "end": 18,
+          "surface": "interaction",
+          "lemma": "interaction",
+          "context": "互动。此处“social interaction”表示“社交互动”。",
+          "detail": {
+            "ipa": "/ˌɪntərˈækʃən/",
+            "pos": "n.",
+            "common": "互动；交流；相互作用",
+            "context": "互动。此处“social interaction”表示“社交互动”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "saving time/money/effort/labor",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "S · 2条表达",
+      "items": [
+        {
+          "id": "b6-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "saving",
+          "lemma": "save",
+          "context": "节省。此处“saving time/money/effort/labor”表示“节省时间／金钱／精力／劳力”。",
+          "detail": {
+            "ipa": "/seɪvɪŋ/",
+            "pos": "v.",
+            "common": "节省；储存；挽救",
+            "form": "save 的 -ing 形式，表示相应动作或持续状态",
+            "context": "节省。此处“saving time/money/effort/labor”表示“节省时间／金钱／精力／劳力”。"
+          }
+        },
+        {
+          "id": "b6-w1",
+          "start": 7,
+          "end": 11,
+          "surface": "time",
+          "lemma": "time",
+          "context": "时间。此处“saving time/money/effort/labor”表示“节省时间／金钱／精力／劳力”。",
+          "detail": {
+            "ipa": "/taɪm/",
+            "pos": "n.",
+            "common": "时间；时候；次数",
+            "context": "时间。此处“saving time/money/effort/labor”表示“节省时间／金钱／精力／劳力”。"
+          }
+        },
+        {
+          "id": "b6-w2",
+          "start": 12,
+          "end": 17,
+          "surface": "money",
+          "lemma": "money",
+          "context": "钱。此处“saving time/money/effort/labor”表示“节省时间／金钱／精力／劳力”。",
+          "detail": {
+            "ipa": "/ˈmʌni/",
+            "pos": "n.",
+            "common": "钱；金钱；资金",
+            "context": "钱。此处“saving time/money/effort/labor”表示“节省时间／金钱／精力／劳力”。"
+          }
+        },
+        {
+          "id": "b6-w3",
+          "start": 18,
+          "end": 24,
+          "surface": "effort",
+          "lemma": "effort",
+          "context": "努力。此处“saving time/money/effort/labor”表示“节省时间／金钱／精力／劳力”。",
+          "detail": {
+            "ipa": "/ˈefərt/",
+            "pos": "n.",
+            "common": "努力；力气；尝试",
+            "context": "努力。此处“saving time/money/effort/labor”表示“节省时间／金钱／精力／劳力”。"
+          }
+        },
+        {
+          "id": "b6-w4",
+          "start": 25,
+          "end": 30,
+          "surface": "labor",
+          "lemma": "labor",
+          "context": "劳力、人力；saving labor 表示减少需要付出的劳动。此处“saving time/money/effort/labor”表示“节省时间／金钱／精力／劳力”。",
+          "detail": {
+            "ipa": "/ˈleɪbər/",
+            "pos": "n.",
+            "common": "劳动；劳力；人力",
+            "context": "劳力、人力；saving labor 表示减少需要付出的劳动。此处“saving time/money/effort/labor”表示“节省时间／金钱／精力／劳力”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "making X more convenient",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "M · 3条表达",
+      "items": [
+        {
+          "id": "b7-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "making",
+          "lemma": "make",
+          "context": "制作。此处“making X more convenient”表示“使 X 更便捷”。",
+          "detail": {
+            "ipa": "/meɪkɪŋ/",
+            "pos": "v.",
+            "common": "制作；使；让；作出",
+            "form": "make 的 -ing 形式，表示相应动作或持续状态",
+            "context": "制作。此处“making X more convenient”表示“使 X 更便捷”。"
+          }
+        },
+        {
+          "id": "b7-w1",
+          "start": 14,
+          "end": 24,
+          "surface": "convenient",
+          "lemma": "convenient",
+          "context": "方便的。此处“making X more convenient”表示“使 X 更便捷”。",
+          "detail": {
+            "ipa": "/kənˈviːniənt/",
+            "pos": "adj.",
+            "common": "方便的；便利的；合适的",
+            "context": "方便的。此处“making X more convenient”表示“使 X 更便捷”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "daily life",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "M · 3条表达",
+      "items": [
+        {
+          "id": "b8-w0",
+          "start": 0,
+          "end": 5,
+          "surface": "daily",
+          "lemma": "daily",
+          "context": "每天的。此处“daily life”表示“日常生活”。",
+          "detail": {
+            "ipa": "/ˈdeɪli/",
+            "pos": "adj.",
+            "common": "每天的；日常的",
+            "context": "每天的。此处“daily life”表示“日常生活”。"
+          }
+        },
+        {
+          "id": "b8-w1",
+          "start": 6,
+          "end": 10,
+          "surface": "life",
+          "lemma": "life",
+          "context": "生命。此处“daily life”表示“日常生活”。",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生命；生活；人生",
+            "context": "生命。此处“daily life”表示“日常生活”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "shopping",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "M · 3条表达",
+      "items": [
+        {
+          "id": "b9-w0",
+          "start": 0,
+          "end": 8,
+          "surface": "shopping",
+          "lemma": "shopping",
+          "context": "购物。此处“shopping”表示“购物”。",
+          "detail": {
+            "ipa": "/ˈʃɑːpɪŋ/",
+            "pos": "n.",
+            "common": "购物；采购",
+            "context": "购物。此处“shopping”表示“购物”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "travel",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "M · 3条表达",
+      "items": [
+        {
+          "id": "b10-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "travel",
+          "lemma": "travel",
+          "context": "旅行。此处“travel”表示“出行”。",
+          "detail": {
+            "ipa": "/ˈtrævəl/",
+            "pos": "n.",
+            "common": "旅行；出行；旅游",
+            "context": "旅行。此处“travel”表示“出行”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "exercise",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "M · 3条表达",
+      "items": [
+        {
+          "id": "b11-w0",
+          "start": 0,
+          "end": 8,
+          "surface": "exercise",
+          "lemma": "exercise",
+          "context": "锻炼。此处“exercise”表示“锻炼”。",
+          "detail": {
+            "ipa": "/ˈeksərsaɪz/",
+            "pos": "n.",
+            "common": "锻炼；运动；练习",
+            "context": "锻炼。此处“exercise”表示“锻炼”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "public services",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "M · 3条表达",
+      "items": [
+        {
+          "id": "b12-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "public",
+          "lemma": "public",
+          "context": "公众的。此处“public services”表示“公共服务”。",
+          "detail": {
+            "ipa": "/ˈpʌblɪk/",
+            "pos": "adj.",
+            "common": "公众的；公共的；公开的",
+            "context": "公众的。此处“public services”表示“公共服务”。"
+          }
+        },
+        {
+          "id": "b12-w1",
+          "start": 7,
+          "end": 15,
+          "surface": "services",
+          "lemma": "service",
+          "context": "服务。此处“public services”表示“公共服务”。",
+          "detail": {
+            "ipa": "/ˈsɜːrvɪsɪz/",
+            "pos": "n.",
+            "common": "服务；服务业；公共事业",
+            "form": "service 的复数形式",
+            "context": "服务。此处“public services”表示“公共服务”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "meeting diverse consumer needs",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "M · 3条表达",
+      "items": [
+        {
+          "id": "b13-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "meeting",
+          "lemma": "meet",
+          "context": "满足；meeting diverse consumer needs 指满足多样化的消费者需求。此处“meeting diverse consumer needs”表示“满足多样化消费需求”。",
+          "detail": {
+            "ipa": "/ˈmiːtɪŋ/",
+            "pos": "v.",
+            "common": "满足；遇见；达到",
+            "context": "满足；meeting diverse consumer needs 指满足多样化的消费者需求。此处“meeting diverse consumer needs”表示“满足多样化消费需求”。"
+          }
+        },
+        {
+          "id": "b13-w1",
+          "start": 8,
+          "end": 15,
+          "surface": "diverse",
+          "lemma": "diverse",
+          "context": "多种多样的。此处“meeting diverse consumer needs”表示“满足多样化消费需求”。",
+          "detail": {
+            "ipa": "/daɪˈvɜːrs/",
+            "pos": "adj.",
+            "common": "多种多样的；不同的",
+            "context": "多种多样的。此处“meeting diverse consumer needs”表示“满足多样化消费需求”。"
+          }
+        },
+        {
+          "id": "b13-w2",
+          "start": 16,
+          "end": 24,
+          "surface": "consumer",
+          "lemma": "consumer",
+          "context": "消费者。此处“meeting diverse consumer needs”表示“满足多样化消费需求”。",
+          "detail": {
+            "ipa": "/kənˈsuːmər/",
+            "pos": "n.",
+            "common": "消费者；用户；使用者",
+            "context": "消费者。此处“meeting diverse consumer needs”表示“满足多样化消费需求”。"
+          }
+        },
+        {
+          "id": "b13-w3",
+          "start": 25,
+          "end": 30,
+          "surface": "needs",
+          "lemma": "need",
+          "context": "需要。此处“meeting diverse consumer needs”表示“满足多样化消费需求”。",
+          "detail": {
+            "ipa": "/niːdz/",
+            "pos": "n.",
+            "common": "需要；需求；必要",
+            "form": "need 的复数形式",
+            "context": "需要。此处“meeting diverse consumer needs”表示“满足多样化消费需求”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "making full use of spare(fragmented) time to study/to do exercises",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "M · 3条表达",
+      "items": [
+        {
+          "id": "b14-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "making",
+          "lemma": "make",
+          "context": "制作。此处“making full use of spare(fragmented) time to study/to do exercises”表示“充分利用空闲（碎片）时间学习／锻炼”。",
+          "detail": {
+            "ipa": "/meɪkɪŋ/",
+            "pos": "v.",
+            "common": "制作；使；让；作出",
+            "form": "make 的 -ing 形式，表示相应动作或持续状态",
+            "context": "制作。此处“making full use of spare(fragmented) time to study/to do exercises”表示“充分利用空闲（碎片）时间学习／锻炼”。"
+          }
+        },
+        {
+          "id": "b14-w1",
+          "start": 7,
+          "end": 11,
+          "surface": "full",
+          "lemma": "full",
+          "context": "充分的、全部的；强调充分利用时间或发挥潜能。此处“making full use of spare(fragmented) time to study/to do exercises”表示“充分利用空闲（碎片）时间学习／锻炼”。",
+          "detail": {
+            "ipa": "/fʊl/",
+            "pos": "adj.",
+            "common": "满的；完全的；全面的",
+            "context": "充分的、全部的；强调充分利用时间或发挥潜能。此处“making full use of spare(fragmented) time to study/to do exercises”表示“充分利用空闲（碎片）时间学习／锻炼”。"
+          }
+        },
+        {
+          "id": "b14-w2",
+          "start": 12,
+          "end": 15,
+          "surface": "use",
+          "lemma": "use",
+          "context": "利用；make full use of 表示充分利用。此处“making full use of spare(fragmented) time to study/to do exercises”表示“充分利用空闲（碎片）时间学习／锻炼”。",
+          "detail": {
+            "ipa": "/juːs/",
+            "pos": "n.",
+            "common": "使用；利用；用途",
+            "context": "利用；make full use of 表示充分利用。此处“making full use of spare(fragmented) time to study/to do exercises”表示“充分利用空闲（碎片）时间学习／锻炼”。"
+          }
+        },
+        {
+          "id": "b14-w3",
+          "start": 19,
+          "end": 24,
+          "surface": "spare",
+          "lemma": "spare",
+          "context": "空闲的。此处“making full use of spare(fragmented) time to study/to do exercises”表示“充分利用空闲（碎片）时间学习／锻炼”。",
+          "detail": {
+            "ipa": "/sper/",
+            "pos": "adj.",
+            "common": "空闲的；备用的；多余的",
+            "context": "空闲的。此处“making full use of spare(fragmented) time to study/to do exercises”表示“充分利用空闲（碎片）时间学习／锻炼”。"
+          }
+        },
+        {
+          "id": "b14-w4",
+          "start": 25,
+          "end": 35,
+          "surface": "fragmented",
+          "lemma": "fragmented",
+          "context": "零碎的。此处“making full use of spare(fragmented) time to study/to do exercises”表示“充分利用空闲（碎片）时间学习／锻炼”。",
+          "detail": {
+            "ipa": "/ˈfræɡmentɪd/",
+            "pos": "adj.",
+            "common": "零碎的；碎片化的；分散的",
+            "context": "零碎的。此处“making full use of spare(fragmented) time to study/to do exercises”表示“充分利用空闲（碎片）时间学习／锻炼”。"
+          }
+        },
+        {
+          "id": "b14-w5",
+          "start": 37,
+          "end": 41,
+          "surface": "time",
+          "lemma": "time",
+          "context": "时间。此处“making full use of spare(fragmented) time to study/to do exercises”表示“充分利用空闲（碎片）时间学习／锻炼”。",
+          "detail": {
+            "ipa": "/taɪm/",
+            "pos": "n.",
+            "common": "时间；时候；次数",
+            "context": "时间。此处“making full use of spare(fragmented) time to study/to do exercises”表示“充分利用空闲（碎片）时间学习／锻炼”。"
+          }
+        },
+        {
+          "id": "b14-w6",
+          "start": 45,
+          "end": 50,
+          "surface": "study",
+          "lemma": "study",
+          "context": "学习；这里是充分利用空闲或碎片时间所做的事。此处“making full use of spare(fragmented) time to study/to do exercises”表示“充分利用空闲（碎片）时间学习／锻炼”。",
+          "detail": {
+            "ipa": "/ˈstʌdi/",
+            "pos": "v.",
+            "common": "学习；研究；仔细查看",
+            "context": "学习；这里是充分利用空闲或碎片时间所做的事。此处“making full use of spare(fragmented) time to study/to do exercises”表示“充分利用空闲（碎片）时间学习／锻炼”。"
+          }
+        },
+        {
+          "id": "b14-w7",
+          "start": 57,
+          "end": 66,
+          "surface": "exercises",
+          "lemma": "exercise",
+          "context": "锻炼。此处“making full use of spare(fragmented) time to study/to do exercises”表示“充分利用空闲（碎片）时间学习／锻炼”。",
+          "detail": {
+            "ipa": "/ˈeksərsaɪzɪz/",
+            "pos": "n.",
+            "common": "锻炼；练习；练习题",
+            "context": "锻炼。此处“making full use of spare(fragmented) time to study/to do exercises”表示“充分利用空闲（碎片）时间学习／锻炼”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "improving X",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "I · 1条表达",
+      "items": [
+        {
+          "id": "b15-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "improving",
+          "lemma": "improve",
+          "context": "改善。此处“improving X”表示“提升／改善 X”。",
+          "detail": {
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "form": "improve 的 -ing 形式，表示相应动作或持续状态",
+            "context": "改善。此处“improving X”表示“提升／改善 X”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": "their prospects for personal and professional success",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "I · 1条表达",
+      "items": [
+        {
+          "id": "b16-w0",
+          "start": 6,
+          "end": 15,
+          "surface": "prospects",
+          "lemma": "prospect",
+          "context": "前景；这里指将来在个人生活或职业领域取得成功的可能性。此处“their prospects for personal and professional success”表示“个人与职业成功的前景”。",
+          "detail": {
+            "ipa": "/ˈprɑːspekts/",
+            "pos": "n.",
+            "common": "前景；成功的可能性；展望",
+            "context": "前景；这里指将来在个人生活或职业领域取得成功的可能性。此处“their prospects for personal and professional success”表示“个人与职业成功的前景”。"
+          }
+        },
+        {
+          "id": "b16-w1",
+          "start": 20,
+          "end": 28,
+          "surface": "personal",
+          "lemma": "personal",
+          "context": "个人的。此处“their prospects for personal and professional success”表示“个人与职业成功的前景”。",
+          "detail": {
+            "ipa": "/ˈpɜːrsənəl/",
+            "pos": "adj.",
+            "common": "个人的；私人的；亲自的",
+            "context": "个人的。此处“their prospects for personal and professional success”表示“个人与职业成功的前景”。"
+          }
+        },
+        {
+          "id": "b16-w2",
+          "start": 33,
+          "end": 45,
+          "surface": "professional",
+          "lemma": "professional",
+          "context": "专业的。此处“their prospects for personal and professional success”表示“个人与职业成功的前景”。",
+          "detail": {
+            "ipa": "/prəˈfeʃənəl/",
+            "pos": "adj.",
+            "common": "专业的；职业的；有专业水准的",
+            "context": "专业的。此处“their prospects for personal and professional success”表示“个人与职业成功的前景”。"
+          }
+        },
+        {
+          "id": "b16-w3",
+          "start": 46,
+          "end": 53,
+          "surface": "success",
+          "lemma": "success",
+          "context": "成功。此处“their prospects for personal and professional success”表示“个人与职业成功的前景”。",
+          "detail": {
+            "ipa": "/səkˈses/",
+            "pos": "n.",
+            "common": "成功；成就；成功的人或事",
+            "context": "成功。此处“their prospects for personal and professional success”表示“个人与职业成功的前景”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": "study or work efficiency",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "I · 1条表达",
+      "items": [
+        {
+          "id": "b17-w0",
+          "start": 0,
+          "end": 5,
+          "surface": "study",
+          "lemma": "study",
+          "context": "学习；study or work efficiency 指学习或工作效率。此处“study or work efficiency”表示“学习或工作效率”。",
+          "detail": {
+            "ipa": "/ˈstʌdi/",
+            "pos": "n.",
+            "common": "学习；研究；学业",
+            "context": "学习；study or work efficiency 指学习或工作效率。此处“study or work efficiency”表示“学习或工作效率”。"
+          }
+        },
+        {
+          "id": "b17-w1",
+          "start": 9,
+          "end": 13,
+          "surface": "work",
+          "lemma": "work",
+          "context": "工作。此处“study or work efficiency”表示“学习或工作效率”。",
+          "detail": {
+            "ipa": "/wɜːrk/",
+            "pos": "n.",
+            "common": "工作；劳动；工作成果",
+            "context": "工作。此处“study or work efficiency”表示“学习或工作效率”。"
+          }
+        },
+        {
+          "id": "b17-w2",
+          "start": 14,
+          "end": 24,
+          "surface": "efficiency",
+          "lemma": "efficiency",
+          "context": "效率。此处“study or work efficiency”表示“学习或工作效率”。",
+          "detail": {
+            "ipa": "/ɪˈfɪʃənsi/",
+            "pos": "n.",
+            "common": "效率；效能",
+            "context": "效率。此处“study or work efficiency”表示“学习或工作效率”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": "practical skills",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "I · 1条表达",
+      "items": [
+        {
+          "id": "b18-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "practical",
+          "lemma": "practical",
+          "context": "实践的、实用的；说明技能、知识或经验能够在实际生活和工作中运用。此处“practical skills”表示“实践技能”。",
+          "detail": {
+            "ipa": "/ˈpræktɪkəl/",
+            "pos": "adj.",
+            "common": "实际的；实践的；实用的",
+            "context": "实践的、实用的；说明技能、知识或经验能够在实际生活和工作中运用。此处“practical skills”表示“实践技能”。"
+          }
+        },
+        {
+          "id": "b18-w1",
+          "start": 10,
+          "end": 16,
+          "surface": "skills",
+          "lemma": "skill",
+          "context": "技能。此处“practical skills”表示“实践技能”。",
+          "detail": {
+            "ipa": "/skɪlz/",
+            "pos": "n.",
+            "common": "技能；技巧；能力",
+            "form": "skill 的复数形式",
+            "context": "技能。此处“practical skills”表示“实践技能”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "text": "quality of life",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "I · 1条表达",
+      "items": [
+        {
+          "id": "b19-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "quality",
+          "lemma": "quality",
+          "context": "质量。此处“quality of life”表示“生活质量”。",
+          "detail": {
+            "ipa": "/ˈkwɑːləti/",
+            "pos": "n.",
+            "common": "质量；品质；素质；特性",
+            "context": "质量。此处“quality of life”表示“生活质量”。"
+          }
+        },
+        {
+          "id": "b19-w1",
+          "start": 11,
+          "end": 15,
+          "surface": "life",
+          "lemma": "life",
+          "context": "生命。此处“quality of life”表示“生活质量”。",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生命；生活；人生",
+            "context": "生命。此处“quality of life”表示“生活质量”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "text": "living conditions",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "I · 1条表达",
+      "items": [
+        {
+          "id": "b20-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "living",
+          "lemma": "living",
+          "context": "生活的；living conditions 指生活条件。此处“living conditions”表示“生活条件”。",
+          "detail": {
+            "ipa": "/ˈlɪvɪŋ/",
+            "pos": "adj.",
+            "common": "生活的；活着的",
+            "context": "生活的；living conditions 指生活条件。此处“living conditions”表示“生活条件”。"
+          }
+        },
+        {
+          "id": "b20-w1",
+          "start": 7,
+          "end": 17,
+          "surface": "conditions",
+          "lemma": "condition",
+          "context": "条件。此处“living conditions”表示“生活条件”。",
+          "detail": {
+            "ipa": "/kənˈdɪʃənz/",
+            "pos": "n.",
+            "common": "条件；状况；环境",
+            "form": "condition 的复数形式",
+            "context": "条件。此处“living conditions”表示“生活条件”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "text": "physical health",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "I · 1条表达",
+      "items": [
+        {
+          "id": "b21-w0",
+          "start": 0,
+          "end": 8,
+          "surface": "physical",
+          "lemma": "physical",
+          "context": "身体的。此处“physical health”表示“身体健康”。",
+          "detail": {
+            "ipa": "/ˈfɪzɪkəl/",
+            "pos": "adj.",
+            "common": "身体的；物质的；物理的",
+            "context": "身体的。此处“physical health”表示“身体健康”。"
+          }
+        },
+        {
+          "id": "b21-w1",
+          "start": 9,
+          "end": 15,
+          "surface": "health",
+          "lemma": "health",
+          "context": "健康。此处“physical health”表示“身体健康”。",
+          "detail": {
+            "ipa": "/helθ/",
+            "pos": "n.",
+            "common": "健康；健康状况；健全状态",
+            "context": "健康。此处“physical health”表示“身体健康”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "text": "career readiness",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "I · 1条表达",
+      "items": [
+        {
+          "id": "b22-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "career",
+          "lemma": "career",
+          "context": "职业；career readiness 指进入职场、从事职业活动的准备。此处“career readiness”表示“职业准备”。",
+          "detail": {
+            "ipa": "/kəˈrɪr/",
+            "pos": "n.",
+            "common": "职业；事业；职业生涯",
+            "context": "职业；career readiness 指进入职场、从事职业活动的准备。此处“career readiness”表示“职业准备”。"
+          }
+        },
+        {
+          "id": "b22-w1",
+          "start": 7,
+          "end": 16,
+          "surface": "readiness",
+          "lemma": "readiness",
+          "context": "准备就绪。此处“career readiness”表示“职业准备”。",
+          "detail": {
+            "ipa": "/ˈredinəs/",
+            "pos": "n.",
+            "common": "准备就绪；准备程度；愿意",
+            "context": "准备就绪。此处“career readiness”表示“职业准备”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "text": "consumer experience",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "I · 1条表达",
+      "items": [
+        {
+          "id": "b23-w0",
+          "start": 0,
+          "end": 8,
+          "surface": "consumer",
+          "lemma": "consumer",
+          "context": "消费者。此处“consumer experience”表示“消费体验”。",
+          "detail": {
+            "ipa": "/kənˈsuːmər/",
+            "pos": "n.",
+            "common": "消费者；用户；使用者",
+            "context": "消费者。此处“consumer experience”表示“消费体验”。"
+          }
+        },
+        {
+          "id": "b23-w1",
+          "start": 9,
+          "end": 19,
+          "surface": "experience",
+          "lemma": "experience",
+          "context": "体验或经验；消费、独特体验指亲身感受，工作或实践经验指通过经历积累的经验。此处“consumer experience”表示“消费体验”。",
+          "detail": {
+            "ipa": "/ɪkˈspɪriəns/",
+            "pos": "n.",
+            "common": "经验；经历；体验",
+            "context": "体验或经验；消费、独特体验指亲身感受，工作或实践经验指通过经历积累的经验。此处“consumer experience”表示“消费体验”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "text": "cognitive skills",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "I · 1条表达",
+      "items": [
+        {
+          "id": "b24-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "cognitive",
+          "lemma": "cognitive",
+          "context": "认知的；这里指理解、思考和处理信息的能力。此处“cognitive skills”表示“认知能力”。",
+          "detail": {
+            "ipa": "/ˈkɑːɡnətɪv/",
+            "pos": "adj.",
+            "common": "认知的；与认识和思维有关的",
+            "context": "认知的；这里指理解、思考和处理信息的能力。此处“cognitive skills”表示“认知能力”。"
+          }
+        },
+        {
+          "id": "b24-w1",
+          "start": 10,
+          "end": 16,
+          "surface": "skills",
+          "lemma": "skill",
+          "context": "技能。此处“cognitive skills”表示“认知能力”。",
+          "detail": {
+            "ipa": "/skɪlz/",
+            "pos": "n.",
+            "common": "技能；技巧；能力",
+            "form": "skill 的复数形式",
+            "context": "技能。此处“cognitive skills”表示“认知能力”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "text": "enhance people’s sense of well-being",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "I · 1条表达",
+      "items": [
+        {
+          "id": "b25-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "enhance",
+          "lemma": "enhance",
+          "context": "增强。此处“enhance people’s sense of well-being”表示“增强人们的幸福感”。",
+          "detail": {
+            "ipa": "/ɪnˈhæns/",
+            "pos": "v.",
+            "common": "增强；提高；改善",
+            "context": "增强。此处“enhance people’s sense of well-being”表示“增强人们的幸福感”。"
+          }
+        },
+        {
+          "id": "b25-w1",
+          "start": 8,
+          "end": 16,
+          "surface": "people’s",
+          "lemma": "people",
+          "context": "人。此处“enhance people’s sense of well-being”表示“增强人们的幸福感”。",
+          "detail": {
+            "ipa": "/ˈpiːpəlz/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "form": "people 的所有格，表示“人们的”",
+            "context": "人。此处“enhance people’s sense of well-being”表示“增强人们的幸福感”。"
+          }
+        },
+        {
+          "id": "b25-w2",
+          "start": 17,
+          "end": 22,
+          "surface": "sense",
+          "lemma": "sense",
+          "context": "感受；sense of well-being 指人们对幸福、身心安康的感受。此处“enhance people’s sense of well-being”表示“增强人们的幸福感”。",
+          "detail": {
+            "ipa": "/sens/",
+            "pos": "n.",
+            "common": "感觉；意识；意义",
+            "context": "感受；sense of well-being 指人们对幸福、身心安康的感受。此处“enhance people’s sense of well-being”表示“增强人们的幸福感”。"
+          }
+        },
+        {
+          "id": "b25-w3",
+          "start": 26,
+          "end": 36,
+          "surface": "well-being",
+          "lemma": "well-being",
+          "context": "身心健康。此处“enhance people’s sense of well-being”表示“增强人们的幸福感”。",
+          "detail": {
+            "ipa": "/ˌwelˈbiːɪŋ/",
+            "pos": "n.",
+            "common": "身心健康；幸福；安康",
+            "context": "身心健康。此处“enhance people’s sense of well-being”表示“增强人们的幸福感”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "text": "lowering consumption of resources",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "L · 2条表达",
+      "items": [
+        {
+          "id": "b26-w0",
+          "start": 0,
+          "end": 8,
+          "surface": "lowering",
+          "lemma": "lower",
+          "context": "降低。此处“lowering consumption of resources”表示“降低资源消耗”。",
+          "detail": {
+            "ipa": "/ˈloʊərɪŋ/",
+            "pos": "v.",
+            "common": "降低；减少；放低",
+            "context": "降低。此处“lowering consumption of resources”表示“降低资源消耗”。"
+          }
+        },
+        {
+          "id": "b26-w1",
+          "start": 9,
+          "end": 20,
+          "surface": "consumption",
+          "lemma": "consumption",
+          "context": "消耗；在资源、环保表达中指资源的消耗，不只是花钱购物。此处“lowering consumption of resources”表示“降低资源消耗”。",
+          "detail": {
+            "ipa": "/kənˈsʌmpʃən/",
+            "pos": "n.",
+            "common": "消费；消费量；消耗",
+            "context": "消耗；在资源、环保表达中指资源的消耗，不只是花钱购物。此处“lowering consumption of resources”表示“降低资源消耗”。"
+          }
+        },
+        {
+          "id": "b26-w2",
+          "start": 24,
+          "end": 33,
+          "surface": "resources",
+          "lemma": "resource",
+          "context": "资源。此处“lowering consumption of resources”表示“降低资源消耗”。",
+          "detail": {
+            "ipa": "/ˈriːsɔːrsɪz/",
+            "pos": "n.",
+            "common": "资源；物力；可利用的条件",
+            "form": "resource 的复数形式",
+            "context": "资源。此处“lowering consumption of resources”表示“降低资源消耗”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "text": "leading a low-carbon lifestyle",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "L · 2条表达",
+      "items": [
+        {
+          "id": "b27-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "leading",
+          "lemma": "lead",
+          "context": "过某种生活；leading a low-carbon lifestyle 指过低碳生活。此处“leading a low-carbon lifestyle”表示“过低碳生活”。",
+          "detail": {
+            "ipa": "/liːdɪŋ/",
+            "pos": "v.",
+            "common": "引领；导致；过（某种生活）",
+            "form": "lead 的 -ing 形式，表示相应动作或持续状态",
+            "context": "过某种生活；leading a low-carbon lifestyle 指过低碳生活。此处“leading a low-carbon lifestyle”表示“过低碳生活”。"
+          }
+        },
+        {
+          "id": "b27-w1",
+          "start": 10,
+          "end": 20,
+          "surface": "low-carbon",
+          "lemma": "low-carbon",
+          "context": "低碳的。此处“leading a low-carbon lifestyle”表示“过低碳生活”。",
+          "detail": {
+            "ipa": "/ˌloʊˈkɑːrbən/",
+            "pos": "adj.",
+            "common": "低碳的；碳排放较少的",
+            "context": "低碳的。此处“leading a low-carbon lifestyle”表示“过低碳生活”。"
+          }
+        },
+        {
+          "id": "b27-w2",
+          "start": 21,
+          "end": 30,
+          "surface": "lifestyle",
+          "lemma": "lifestyle",
+          "context": "生活方式。此处“leading a low-carbon lifestyle”表示“过低碳生活”。",
+          "detail": {
+            "ipa": "/ˈlaɪfstaɪl/",
+            "pos": "n.",
+            "common": "生活方式",
+            "context": "生活方式。此处“leading a low-carbon lifestyle”表示“过低碳生活”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "text": "expressing love/respect/gratitude for others(our country)",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "E · 2条表达",
+      "items": [
+        {
+          "id": "b28-w0",
+          "start": 0,
+          "end": 10,
+          "surface": "expressing",
+          "lemma": "express",
+          "context": "表达。此处“expressing love/respect/gratitude for others(our country)”表示“向他人（我们的国家）表达爱／尊重／感激”。",
+          "detail": {
+            "ipa": "/ɪkˈspresɪŋ/",
+            "pos": "v.",
+            "common": "表达；表示；表露",
+            "context": "表达。此处“expressing love/respect/gratitude for others(our country)”表示“向他人（我们的国家）表达爱／尊重／感激”。"
+          }
+        },
+        {
+          "id": "b28-w1",
+          "start": 11,
+          "end": 15,
+          "surface": "love",
+          "lemma": "love",
+          "context": "爱。此处“expressing love/respect/gratitude for others(our country)”表示“向他人（我们的国家）表达爱／尊重／感激”。",
+          "detail": {
+            "ipa": "/lʌv/",
+            "pos": "n.",
+            "common": "爱；关爱；喜爱",
+            "context": "爱。此处“expressing love/respect/gratitude for others(our country)”表示“向他人（我们的国家）表达爱／尊重／感激”。"
+          }
+        },
+        {
+          "id": "b28-w2",
+          "start": 16,
+          "end": 23,
+          "surface": "respect",
+          "lemma": "respect",
+          "context": "尊重。此处“expressing love/respect/gratitude for others(our country)”表示“向他人（我们的国家）表达爱／尊重／感激”。",
+          "detail": {
+            "ipa": "/rɪˈspekt/",
+            "pos": "n.",
+            "common": "尊重；敬意；重视",
+            "context": "尊重。此处“expressing love/respect/gratitude for others(our country)”表示“向他人（我们的国家）表达爱／尊重／感激”。"
+          }
+        },
+        {
+          "id": "b28-w3",
+          "start": 24,
+          "end": 33,
+          "surface": "gratitude",
+          "lemma": "gratitude",
+          "context": "感激。此处“expressing love/respect/gratitude for others(our country)”表示“向他人（我们的国家）表达爱／尊重／感激”。",
+          "detail": {
+            "ipa": "/ˈɡrætɪtuːd/",
+            "pos": "n.",
+            "common": "感激；感谢之情",
+            "context": "感激。此处“expressing love/respect/gratitude for others(our country)”表示“向他人（我们的国家）表达爱／尊重／感激”。"
+          }
+        },
+        {
+          "id": "b28-w4",
+          "start": 49,
+          "end": 56,
+          "surface": "country",
+          "lemma": "country",
+          "context": "国家；our country 指我们的国家。此处“expressing love/respect/gratitude for others(our country)”表示“向他人（我们的国家）表达爱／尊重／感激”。",
+          "detail": {
+            "ipa": "/ˈkʌntri/",
+            "pos": "n.",
+            "common": "国家；乡村；国土",
+            "context": "国家；our country 指我们的国家。此处“expressing love/respect/gratitude for others(our country)”表示“向他人（我们的国家）表达爱／尊重／感激”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "text": "enriching X",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "E · 2条表达",
+      "items": [
+        {
+          "id": "b29-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "enriching",
+          "lemma": "enrich",
+          "context": "丰富。此处“enriching X”表示“丰富 X”。",
+          "detail": {
+            "ipa": "/ɪnˈrɪtʃɪŋ/",
+            "pos": "v.",
+            "common": "丰富；充实；使更有价值",
+            "form": "enrich 的 -ing 形式，表示相应动作或持续状态",
+            "context": "丰富。此处“enriching X”表示“丰富 X”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "text": "spiritual lives",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "E · 2条表达",
+      "items": [
+        {
+          "id": "b30-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "spiritual",
+          "lemma": "spiritual",
+          "context": "精神的。此处“spiritual lives”表示“精神生活”。",
+          "detail": {
+            "ipa": "/ˈspɪrɪtʃuəl/",
+            "pos": "adj.",
+            "common": "精神的；心灵的；宗教的",
+            "context": "精神的。此处“spiritual lives”表示“精神生活”。"
+          }
+        },
+        {
+          "id": "b30-w1",
+          "start": 10,
+          "end": 15,
+          "surface": "lives",
+          "lemma": "life",
+          "context": "生命。此处“spiritual lives”表示“精神生活”。",
+          "detail": {
+            "ipa": "/laɪvz/",
+            "pos": "n.",
+            "common": "生命；生活；人生",
+            "form": "life 的复数，此处表示不同人的生活",
+            "context": "生命。此处“spiritual lives”表示“精神生活”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "text": "campus life",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "E · 2条表达",
+      "items": [
+        {
+          "id": "b31-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "campus",
+          "lemma": "campus",
+          "context": "校园。此处“campus life”表示“校园生活”。",
+          "detail": {
+            "ipa": "/ˈkæmpəs/",
+            "pos": "n.",
+            "common": "校园；校区",
+            "context": "校园。此处“campus life”表示“校园生活”。"
+          }
+        },
+        {
+          "id": "b31-w1",
+          "start": 7,
+          "end": 11,
+          "surface": "life",
+          "lemma": "life",
+          "context": "生命。此处“campus life”表示“校园生活”。",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生命；生活；人生",
+            "context": "生命。此处“campus life”表示“校园生活”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "text": "cultural diversity",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "E · 2条表达",
+      "items": [
+        {
+          "id": "b32-w0",
+          "start": 0,
+          "end": 8,
+          "surface": "cultural",
+          "lemma": "cultural",
+          "context": "文化的。此处“cultural diversity”表示“文化多样性”。",
+          "detail": {
+            "ipa": "/ˈkʌltʃərəl/",
+            "pos": "adj.",
+            "common": "文化的；与文化或艺术有关的",
+            "context": "文化的。此处“cultural diversity”表示“文化多样性”。"
+          }
+        },
+        {
+          "id": "b32-w1",
+          "start": 9,
+          "end": 18,
+          "surface": "diversity",
+          "lemma": "diversity",
+          "context": "多样性。此处“cultural diversity”表示“文化多样性”。",
+          "detail": {
+            "ipa": "/daɪˈvɜːrsəti/",
+            "pos": "n.",
+            "common": "多样性；多样化；差异",
+            "context": "多样性。此处“cultural diversity”表示“文化多样性”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "text": "broadening horizons",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "B · 2条表达",
+      "items": [
+        {
+          "id": "b33-w0",
+          "start": 0,
+          "end": 10,
+          "surface": "broadening",
+          "lemma": "broaden",
+          "context": "拓宽。此处“broadening horizons”表示“开阔视野”。",
+          "detail": {
+            "ipa": "/ˈbrɔːdənɪŋ/",
+            "pos": "v.",
+            "common": "拓宽；扩大；增长（知识、阅历等）",
+            "form": "broaden 的 -ing 形式，表示相应动作或持续状态",
+            "context": "拓宽。此处“broadening horizons”表示“开阔视野”。"
+          }
+        },
+        {
+          "id": "b33-w1",
+          "start": 11,
+          "end": 19,
+          "surface": "horizons",
+          "lemma": "horizon",
+          "context": "视野、眼界；broadening horizons 是比喻表达，不是拓宽实际地平线。此处“broadening horizons”表示“开阔视野”。",
+          "detail": {
+            "ipa": "/həˈraɪzənz/",
+            "pos": "n.",
+            "common": "地平线；视野；眼界",
+            "form": "horizon 的复数形式",
+            "context": "视野、眼界；broadening horizons 是比喻表达，不是拓宽实际地平线。此处“broadening horizons”表示“开阔视野”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "text": "building a positive social atmosphere",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "B · 2条表达",
+      "items": [
+        {
+          "id": "b34-w0",
+          "start": 0,
+          "end": 8,
+          "surface": "building",
+          "lemma": "build",
+          "context": "营造、建立；这里指营造积极的社会氛围。此处“building a positive social atmosphere”表示“营造积极的社会氛围”。",
+          "detail": {
+            "ipa": "/ˈbɪldɪŋ/",
+            "pos": "v.",
+            "common": "建造；建立；营造",
+            "context": "营造、建立；这里指营造积极的社会氛围。此处“building a positive social atmosphere”表示“营造积极的社会氛围”。"
+          }
+        },
+        {
+          "id": "b34-w1",
+          "start": 11,
+          "end": 19,
+          "surface": "positive",
+          "lemma": "positive",
+          "context": "正面的、积极的；用于形容受访者的看法或希望营造的社会氛围。此处“building a positive social atmosphere”表示“营造积极的社会氛围”。",
+          "detail": {
+            "ipa": "/ˈpɒzətɪv/",
+            "pos": "adj.",
+            "common": "积极的；正面的",
+            "context": "正面的、积极的；用于形容受访者的看法或希望营造的社会氛围。此处“building a positive social atmosphere”表示“营造积极的社会氛围”。"
+          }
+        },
+        {
+          "id": "b34-w2",
+          "start": 20,
+          "end": 26,
+          "surface": "social",
+          "lemma": "social",
+          "context": "社会的、社交的；结合后面的联系、互动或氛围理解。此处“building a positive social atmosphere”表示“营造积极的社会氛围”。",
+          "detail": {
+            "ipa": "/ˈsoʊʃəl/",
+            "pos": "adj.",
+            "common": "社会的；社交的；群体的",
+            "context": "社会的、社交的；结合后面的联系、互动或氛围理解。此处“building a positive social atmosphere”表示“营造积极的社会氛围”。"
+          }
+        },
+        {
+          "id": "b34-w3",
+          "start": 27,
+          "end": 37,
+          "surface": "atmosphere",
+          "lemma": "atmosphere",
+          "context": "气氛。此处“building a positive social atmosphere”表示“营造积极的社会氛围”。",
+          "detail": {
+            "ipa": "/ˈætməsfɪr/",
+            "pos": "n.",
+            "common": "气氛；氛围；大气",
+            "context": "气氛。此处“building a positive social atmosphere”表示“营造积极的社会氛围”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "text": "allowing greater flexibility in X",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "A · 3条表达",
+      "items": [
+        {
+          "id": "b35-w0",
+          "start": 0,
+          "end": 8,
+          "surface": "allowing",
+          "lemma": "allow",
+          "context": "允许。此处“allowing greater flexibility in X”表示“为 X 提供更大的灵活性”。",
+          "detail": {
+            "ipa": "/əˈlaʊɪŋ/",
+            "pos": "v.",
+            "common": "允许；使能够；给予",
+            "context": "允许。此处“allowing greater flexibility in X”表示“为 X 提供更大的灵活性”。"
+          }
+        },
+        {
+          "id": "b35-w1",
+          "start": 9,
+          "end": 16,
+          "surface": "greater",
+          "lemma": "great",
+          "context": "更大的。此处“allowing greater flexibility in X”表示“为 X 提供更大的灵活性”。",
+          "detail": {
+            "ipa": "/ˈɡreɪtər/",
+            "pos": "adj.",
+            "common": "更大的；程度更高的；更重要的",
+            "form": "great 的比较级，表示程度或数量“更大”",
+            "context": "更大的。此处“allowing greater flexibility in X”表示“为 X 提供更大的灵活性”。"
+          }
+        },
+        {
+          "id": "b35-w2",
+          "start": 17,
+          "end": 28,
+          "surface": "flexibility",
+          "lemma": "flexibility",
+          "context": "灵活性。此处“allowing greater flexibility in X”表示“为 X 提供更大的灵活性”。",
+          "detail": {
+            "ipa": "/ˌfleksəˈbɪləti/",
+            "pos": "n.",
+            "common": "灵活性；适应性；柔韧性",
+            "context": "灵活性。此处“allowing greater flexibility in X”表示“为 X 提供更大的灵活性”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "text": "offering easier access to X",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "A · 3条表达",
+      "items": [
+        {
+          "id": "b36-w0",
+          "start": 0,
+          "end": 8,
+          "surface": "offering",
+          "lemma": "offer",
+          "context": "提供。此处“offering easier access to X”表示“让人们更容易获得／使用 X”。",
+          "detail": {
+            "ipa": "/ˈɔːfərɪŋ/",
+            "pos": "v.",
+            "common": "提供；给予；主动提出",
+            "context": "提供。此处“offering easier access to X”表示“让人们更容易获得／使用 X”。"
+          }
+        },
+        {
+          "id": "b36-w1",
+          "start": 9,
+          "end": 15,
+          "surface": "easier",
+          "lemma": "easy",
+          "context": "更容易的。此处“offering easier access to X”表示“让人们更容易获得／使用 X”。",
+          "detail": {
+            "ipa": "/ˈiːziər/",
+            "pos": "adj.",
+            "common": "更容易的；更轻松的；更不费力的",
+            "form": "easy 的比较级，表示“更容易的”",
+            "context": "更容易的。此处“offering easier access to X”表示“让人们更容易获得／使用 X”。"
+          }
+        },
+        {
+          "id": "b36-w2",
+          "start": 16,
+          "end": 22,
+          "surface": "access",
+          "lemma": "access",
+          "context": "获得或使用的机会；access to 后接可以获得的资源、服务或信息。此处“offering easier access to X”表示“让人们更容易获得／使用 X”。",
+          "detail": {
+            "ipa": "/ˈækses/",
+            "pos": "n.",
+            "common": "使用权；获取机会；接触或进入的途径",
+            "context": "获得或使用的机会；access to 后接可以获得的资源、服务或信息。此处“offering easier access to X”表示“让人们更容易获得／使用 X”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "text": "personalized support",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "A · 3条表达",
+      "items": [
+        {
+          "id": "b37-w0",
+          "start": 0,
+          "end": 12,
+          "surface": "personalized",
+          "lemma": "personalized",
+          "context": "个性化的。此处“personalized support”表示“个性化支持”。",
+          "detail": {
+            "ipa": "/ˈpɜːrsənəlaɪzd/",
+            "pos": "adj.",
+            "common": "个性化的；按个人需求定制的",
+            "context": "个性化的。此处“personalized support”表示“个性化支持”。"
+          }
+        },
+        {
+          "id": "b37-w1",
+          "start": 13,
+          "end": 20,
+          "surface": "support",
+          "lemma": "support",
+          "context": "支持。此处“personalized support”表示“个性化支持”。",
+          "detail": {
+            "ipa": "/səˈpɔːrt/",
+            "pos": "n.",
+            "common": "支持；支撑；援助",
+            "context": "支持。此处“personalized support”表示“个性化支持”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "text": "high-quality public services",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "A · 3条表达",
+      "items": [
+        {
+          "id": "b38-w0",
+          "start": 0,
+          "end": 12,
+          "surface": "high-quality",
+          "lemma": "high-quality",
+          "context": "高质量的。此处“high-quality public services”表示“优质公共服务”。",
+          "detail": {
+            "ipa": "/ˌhaɪˈkwɑːləti/",
+            "pos": "adj.",
+            "common": "高质量的；优质的",
+            "context": "高质量的。此处“high-quality public services”表示“优质公共服务”。"
+          }
+        },
+        {
+          "id": "b38-w1",
+          "start": 13,
+          "end": 19,
+          "surface": "public",
+          "lemma": "public",
+          "context": "公众的。此处“high-quality public services”表示“优质公共服务”。",
+          "detail": {
+            "ipa": "/ˈpʌblɪk/",
+            "pos": "adj.",
+            "common": "公众的；公共的；公开的",
+            "context": "公众的。此处“high-quality public services”表示“优质公共服务”。"
+          }
+        },
+        {
+          "id": "b38-w2",
+          "start": 20,
+          "end": 28,
+          "surface": "services",
+          "lemma": "service",
+          "context": "服务。此处“high-quality public services”表示“优质公共服务”。",
+          "detail": {
+            "ipa": "/ˈsɜːrvɪsɪz/",
+            "pos": "n.",
+            "common": "服务；服务业；公共事业",
+            "form": "service 的复数形式",
+            "context": "服务。此处“high-quality public services”表示“优质公共服务”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "text": "high-quality educational resources",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "A · 3条表达",
+      "items": [
+        {
+          "id": "b39-w0",
+          "start": 0,
+          "end": 12,
+          "surface": "high-quality",
+          "lemma": "high-quality",
+          "context": "高质量的。此处“high-quality educational resources”表示“优质教育资源”。",
+          "detail": {
+            "ipa": "/ˌhaɪˈkwɑːləti/",
+            "pos": "adj.",
+            "common": "高质量的；优质的",
+            "context": "高质量的。此处“high-quality educational resources”表示“优质教育资源”。"
+          }
+        },
+        {
+          "id": "b39-w1",
+          "start": 13,
+          "end": 24,
+          "surface": "educational",
+          "lemma": "educational",
+          "context": "教育的。此处“high-quality educational resources”表示“优质教育资源”。",
+          "detail": {
+            "ipa": "/ˌedʒuˈkeɪʃənəl/",
+            "pos": "adj.",
+            "common": "教育的；有教育意义的",
+            "context": "教育的。此处“high-quality educational resources”表示“优质教育资源”。"
+          }
+        },
+        {
+          "id": "b39-w2",
+          "start": 25,
+          "end": 34,
+          "surface": "resources",
+          "lemma": "resource",
+          "context": "资源。此处“high-quality educational resources”表示“优质教育资源”。",
+          "detail": {
+            "ipa": "/ˈriːsɔːrsɪz/",
+            "pos": "n.",
+            "common": "资源；物力；可利用的条件",
+            "form": "resource 的复数形式",
+            "context": "资源。此处“high-quality educational resources”表示“优质教育资源”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "text": "high-quality healthcare services",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "A · 3条表达",
+      "items": [
+        {
+          "id": "b40-w0",
+          "start": 0,
+          "end": 12,
+          "surface": "high-quality",
+          "lemma": "high-quality",
+          "context": "高质量的。此处“high-quality healthcare services”表示“优质医疗服务”。",
+          "detail": {
+            "ipa": "/ˌhaɪˈkwɑːləti/",
+            "pos": "adj.",
+            "common": "高质量的；优质的",
+            "context": "高质量的。此处“high-quality healthcare services”表示“优质医疗服务”。"
+          }
+        },
+        {
+          "id": "b40-w1",
+          "start": 13,
+          "end": 23,
+          "surface": "healthcare",
+          "lemma": "healthcare",
+          "context": "医疗。此处“high-quality healthcare services”表示“优质医疗服务”。",
+          "detail": {
+            "ipa": "/ˈhelθker/",
+            "pos": "n.",
+            "common": "医疗；卫生保健；医疗服务",
+            "context": "医疗。此处“high-quality healthcare services”表示“优质医疗服务”。"
+          }
+        },
+        {
+          "id": "b40-w2",
+          "start": 24,
+          "end": 32,
+          "surface": "services",
+          "lemma": "service",
+          "context": "服务。此处“high-quality healthcare services”表示“优质医疗服务”。",
+          "detail": {
+            "ipa": "/ˈsɜːrvɪsɪz/",
+            "pos": "n.",
+            "common": "服务；服务业；公共事业",
+            "form": "service 的复数形式",
+            "context": "服务。此处“high-quality healthcare services”表示“优质医疗服务”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "text": "more job opportunities",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "A · 3条表达",
+      "items": [
+        {
+          "id": "b41-w0",
+          "start": 5,
+          "end": 8,
+          "surface": "job",
+          "lemma": "job",
+          "context": "工作。此处“more job opportunities”表示“更多就业机会”。",
+          "detail": {
+            "ipa": "/dʒɑːb/",
+            "pos": "n.",
+            "common": "工作；职位；任务",
+            "context": "工作。此处“more job opportunities”表示“更多就业机会”。"
+          }
+        },
+        {
+          "id": "b41-w1",
+          "start": 9,
+          "end": 22,
+          "surface": "opportunities",
+          "lemma": "opportunity",
+          "context": "机会。此处“more job opportunities”表示“更多就业机会”。",
+          "detail": {
+            "ipa": "/ˌɑːpərˈtuːnətiz/",
+            "pos": "n.",
+            "common": "机会；时机",
+            "form": "opportunity 的复数形式",
+            "context": "机会。此处“more job opportunities”表示“更多就业机会”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "text": "cost-effective products",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "A · 3条表达",
+      "items": [
+        {
+          "id": "b42-w0",
+          "start": 0,
+          "end": 14,
+          "surface": "cost-effective",
+          "lemma": "cost-effective",
+          "context": "划算的。此处“cost-effective products”表示“高性价比产品”。",
+          "detail": {
+            "ipa": "/ˌkɔːst ɪˈfektɪv/",
+            "pos": "adj.",
+            "common": "划算的；成本效益高的；性价比高的",
+            "context": "划算的。此处“cost-effective products”表示“高性价比产品”。"
+          }
+        },
+        {
+          "id": "b42-w1",
+          "start": 15,
+          "end": 23,
+          "surface": "products",
+          "lemma": "product",
+          "context": "产品。此处“cost-effective products”表示“高性价比产品”。",
+          "detail": {
+            "ipa": "/ˈprɑːdʌkts/",
+            "pos": "n.",
+            "common": "产品；产物；结果",
+            "form": "product 的复数形式",
+            "context": "产品。此处“cost-effective products”表示“高性价比产品”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "text": "unique experience",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "A · 3条表达",
+      "items": [
+        {
+          "id": "b43-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "unique",
+          "lemma": "unique",
+          "context": "独特的。此处“unique experience”表示“独特体验”。",
+          "detail": {
+            "ipa": "/juˈniːk/",
+            "pos": "adj.",
+            "common": "独特的；独一无二的；特有的",
+            "context": "独特的。此处“unique experience”表示“独特体验”。"
+          }
+        },
+        {
+          "id": "b43-w1",
+          "start": 7,
+          "end": 17,
+          "surface": "experience",
+          "lemma": "experience",
+          "context": "体验或经验；消费、独特体验指亲身感受，工作或实践经验指通过经历积累的经验。此处“unique experience”表示“独特体验”。",
+          "detail": {
+            "ipa": "/ɪkˈspɪriəns/",
+            "pos": "n.",
+            "common": "经验；经历；体验",
+            "context": "体验或经验；消费、独特体验指亲身感受，工作或实践经验指通过经历积累的经验。此处“unique experience”表示“独特体验”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "text": "reliable information",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "A · 3条表达",
+      "items": [
+        {
+          "id": "b44-w0",
+          "start": 0,
+          "end": 8,
+          "surface": "reliable",
+          "lemma": "reliable",
+          "context": "可靠的。此处“reliable information”表示“可靠信息”。",
+          "detail": {
+            "ipa": "/rɪˈlaɪəbəl/",
+            "pos": "adj.",
+            "common": "可靠的；可信赖的",
+            "context": "可靠的。此处“reliable information”表示“可靠信息”。"
+          }
+        },
+        {
+          "id": "b44-w1",
+          "start": 9,
+          "end": 20,
+          "surface": "information",
+          "lemma": "information",
+          "context": "信息。此处“reliable information”表示“可靠信息”。",
+          "detail": {
+            "ipa": "/ˌɪnfərˈmeɪʃən/",
+            "pos": "n.",
+            "common": "信息；资料；消息",
+            "context": "信息。此处“reliable information”表示“可靠信息”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "text": "acquiring X",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "A · 3条表达",
+      "items": [
+        {
+          "id": "b45-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "acquiring",
+          "lemma": "acquire",
+          "context": "获得。此处“acquiring X”表示“获得 X”。",
+          "detail": {
+            "ipa": "/əˈkwaɪərɪŋ/",
+            "pos": "v.",
+            "common": "获得；购得；学到",
+            "form": "acquire 的 -ing 形式，表示相应动作或持续状态",
+            "context": "获得。此处“acquiring X”表示“获得 X”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "text": "new knowledge and skills",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "A · 3条表达",
+      "items": [
+        {
+          "id": "b46-w0",
+          "start": 0,
+          "end": 3,
+          "surface": "new",
+          "lemma": "new",
+          "context": "新的。此处“new knowledge and skills”表示“新的知识和技能”。",
+          "detail": {
+            "ipa": "/nuː/",
+            "pos": "adj.",
+            "common": "新的；新近出现的；新颖的",
+            "context": "新的。此处“new knowledge and skills”表示“新的知识和技能”。"
+          }
+        },
+        {
+          "id": "b46-w1",
+          "start": 4,
+          "end": 13,
+          "surface": "knowledge",
+          "lemma": "knowledge",
+          "context": "知识。此处“new knowledge and skills”表示“新的知识和技能”。",
+          "detail": {
+            "ipa": "/ˈnɑːlɪdʒ/",
+            "pos": "n.",
+            "common": "知识；学问；了解",
+            "context": "知识。此处“new knowledge and skills”表示“新的知识和技能”。"
+          }
+        },
+        {
+          "id": "b46-w2",
+          "start": 18,
+          "end": 24,
+          "surface": "skills",
+          "lemma": "skill",
+          "context": "技能。此处“new knowledge and skills”表示“新的知识和技能”。",
+          "detail": {
+            "ipa": "/skɪlz/",
+            "pos": "n.",
+            "common": "技能；技巧；能力",
+            "form": "skill 的复数形式",
+            "context": "技能。此处“new knowledge and skills”表示“新的知识和技能”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "text": "new knowledge and perspectives",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "A · 3条表达",
+      "items": [
+        {
+          "id": "b47-w0",
+          "start": 0,
+          "end": 3,
+          "surface": "new",
+          "lemma": "new",
+          "context": "新的。此处“new knowledge and perspectives”表示“新知识、新视角”。",
+          "detail": {
+            "ipa": "/nuː/",
+            "pos": "adj.",
+            "common": "新的；新近出现的；新颖的",
+            "context": "新的。此处“new knowledge and perspectives”表示“新知识、新视角”。"
+          }
+        },
+        {
+          "id": "b47-w1",
+          "start": 4,
+          "end": 13,
+          "surface": "knowledge",
+          "lemma": "knowledge",
+          "context": "知识。此处“new knowledge and perspectives”表示“新知识、新视角”。",
+          "detail": {
+            "ipa": "/ˈnɑːlɪdʒ/",
+            "pos": "n.",
+            "common": "知识；学问；了解",
+            "context": "知识。此处“new knowledge and perspectives”表示“新知识、新视角”。"
+          }
+        },
+        {
+          "id": "b47-w2",
+          "start": 18,
+          "end": 30,
+          "surface": "perspectives",
+          "lemma": "perspective",
+          "context": "视角。此处“new knowledge and perspectives”表示“新知识、新视角”。",
+          "detail": {
+            "ipa": "/pərˈspektɪvz/",
+            "pos": "n.",
+            "common": "视角；观点；看问题的角度",
+            "context": "视角。此处“new knowledge and perspectives”表示“新知识、新视角”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "text": "work experience",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "A · 3条表达",
+      "items": [
+        {
+          "id": "b48-w0",
+          "start": 0,
+          "end": 4,
+          "surface": "work",
+          "lemma": "work",
+          "context": "工作。此处“work experience”表示“工作经验”。",
+          "detail": {
+            "ipa": "/wɜːrk/",
+            "pos": "n.",
+            "common": "工作；劳动；工作成果",
+            "context": "工作。此处“work experience”表示“工作经验”。"
+          }
+        },
+        {
+          "id": "b48-w1",
+          "start": 5,
+          "end": 15,
+          "surface": "experience",
+          "lemma": "experience",
+          "context": "体验或经验；消费、独特体验指亲身感受，工作或实践经验指通过经历积累的经验。此处“work experience”表示“工作经验”。",
+          "detail": {
+            "ipa": "/ɪkˈspɪriəns/",
+            "pos": "n.",
+            "common": "经验；经历；体验",
+            "context": "体验或经验；消费、独特体验指亲身感受，工作或实践经验指通过经历积累的经验。此处“work experience”表示“工作经验”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "text": "practical experience",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "A · 3条表达",
+      "items": [
+        {
+          "id": "b49-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "practical",
+          "lemma": "practical",
+          "context": "实践的、实用的；说明技能、知识或经验能够在实际生活和工作中运用。此处“practical experience”表示“实践经验”。",
+          "detail": {
+            "ipa": "/ˈpræktɪkəl/",
+            "pos": "adj.",
+            "common": "实际的；实践的；实用的",
+            "context": "实践的、实用的；说明技能、知识或经验能够在实际生活和工作中运用。此处“practical experience”表示“实践经验”。"
+          }
+        },
+        {
+          "id": "b49-w1",
+          "start": 10,
+          "end": 20,
+          "surface": "experience",
+          "lemma": "experience",
+          "context": "体验或经验；消费、独特体验指亲身感受，工作或实践经验指通过经历积累的经验。此处“practical experience”表示“实践经验”。",
+          "detail": {
+            "ipa": "/ɪkˈspɪriəns/",
+            "pos": "n.",
+            "common": "经验；经历；体验",
+            "context": "体验或经验；消费、独特体验指亲身感受，工作或实践经验指通过经历积累的经验。此处“practical experience”表示“实践经验”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "text": "practical knowledge",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "A · 3条表达",
+      "items": [
+        {
+          "id": "b50-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "practical",
+          "lemma": "practical",
+          "context": "实践的、实用的；说明技能、知识或经验能够在实际生活和工作中运用。此处“practical knowledge”表示“实践知识”。",
+          "detail": {
+            "ipa": "/ˈpræktɪkəl/",
+            "pos": "adj.",
+            "common": "实际的；实践的；实用的",
+            "context": "实践的、实用的；说明技能、知识或经验能够在实际生活和工作中运用。此处“practical knowledge”表示“实践知识”。"
+          }
+        },
+        {
+          "id": "b50-w1",
+          "start": 10,
+          "end": 19,
+          "surface": "knowledge",
+          "lemma": "knowledge",
+          "context": "知识。此处“practical knowledge”表示“实践知识”。",
+          "detail": {
+            "ipa": "/ˈnɑːlɪdʒ/",
+            "pos": "n.",
+            "common": "知识；学问；了解",
+            "context": "知识。此处“practical knowledge”表示“实践知识”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "text": "reducing X",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "R · 3条表达",
+      "items": [
+        {
+          "id": "b51-w0",
+          "start": 0,
+          "end": 8,
+          "surface": "reducing",
+          "lemma": "reduce",
+          "context": "减少。此处“reducing X”表示“减少 X”。",
+          "detail": {
+            "ipa": "/rɪˈduːsɪŋ/",
+            "pos": "v.",
+            "common": "减少；降低；缩小",
+            "context": "减少。此处“reducing X”表示“减少 X”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "text": "workload",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "R · 3条表达",
+      "items": [
+        {
+          "id": "b52-w0",
+          "start": 0,
+          "end": 8,
+          "surface": "workload",
+          "lemma": "workload",
+          "context": "工作量。此处“workload”表示“工作量”。",
+          "detail": {
+            "ipa": "/ˈwɜːrkloʊd/",
+            "pos": "n.",
+            "common": "工作量；工作负荷",
+            "context": "工作量。此处“workload”表示“工作量”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "text": "burden",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "R · 3条表达",
+      "items": [
+        {
+          "id": "b53-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "burden",
+          "lemma": "burden",
+          "context": "负担。此处“burden”表示“负担”。",
+          "detail": {
+            "ipa": "/ˈbɜːrdən/",
+            "pos": "n.",
+            "common": "负担；重担；负荷",
+            "context": "负担。此处“burden”表示“负担”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "text": "carbon emissions",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "R · 3条表达",
+      "items": [
+        {
+          "id": "b54-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "carbon",
+          "lemma": "carbon",
+          "context": "碳。此处“carbon emissions”表示“碳排放”。",
+          "detail": {
+            "ipa": "/ˈkɑːrbən/",
+            "pos": "n.",
+            "common": "碳；碳元素",
+            "context": "碳。此处“carbon emissions”表示“碳排放”。"
+          }
+        },
+        {
+          "id": "b54-w1",
+          "start": 7,
+          "end": 16,
+          "surface": "emissions",
+          "lemma": "emission",
+          "context": "排放物。此处“carbon emissions”表示“碳排放”。",
+          "detail": {
+            "ipa": "/ɪˈmɪʃənz/",
+            "pos": "n.",
+            "common": "排放物；排放；释放",
+            "context": "排放物。此处“carbon emissions”表示“碳排放”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "text": "regional gaps",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "R · 3条表达",
+      "items": [
+        {
+          "id": "b55-w0",
+          "start": 0,
+          "end": 8,
+          "surface": "regional",
+          "lemma": "regional",
+          "context": "地区的。此处“regional gaps”表示“地区差距”。",
+          "detail": {
+            "ipa": "/ˈriːdʒənəl/",
+            "pos": "adj.",
+            "common": "地区的；区域性的；地方的",
+            "context": "地区的。此处“regional gaps”表示“地区差距”。"
+          }
+        },
+        {
+          "id": "b55-w1",
+          "start": 9,
+          "end": 13,
+          "surface": "gaps",
+          "lemma": "gap",
+          "context": "差距。此处“regional gaps”表示“地区差距”。",
+          "detail": {
+            "ipa": "/ɡæps/",
+            "pos": "n.",
+            "common": "差距；缺口；间隔",
+            "context": "差距。此处“regional gaps”表示“地区差距”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "text": "health risks",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "R · 3条表达",
+      "items": [
+        {
+          "id": "b56-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "health",
+          "lemma": "health",
+          "context": "健康。此处“health risks”表示“健康风险”。",
+          "detail": {
+            "ipa": "/helθ/",
+            "pos": "n.",
+            "common": "健康；健康状况；健全状态",
+            "context": "健康。此处“health risks”表示“健康风险”。"
+          }
+        },
+        {
+          "id": "b56-w1",
+          "start": 7,
+          "end": 12,
+          "surface": "risks",
+          "lemma": "risk",
+          "context": "风险。此处“health risks”表示“健康风险”。",
+          "detail": {
+            "ipa": "/rɪsks/",
+            "pos": "n.",
+            "common": "风险；危险；隐患",
+            "form": "risk 的复数形式",
+            "context": "风险。此处“health risks”表示“健康风险”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "text": "unnecessary consumption",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "R · 3条表达",
+      "items": [
+        {
+          "id": "b57-w0",
+          "start": 0,
+          "end": 11,
+          "surface": "unnecessary",
+          "lemma": "unnecessary",
+          "context": "不必要的。此处“unnecessary consumption”表示“不必要的消耗”。",
+          "detail": {
+            "ipa": "/ʌnˈnesəseri/",
+            "pos": "adj.",
+            "common": "不必要的；多余的",
+            "context": "不必要的。此处“unnecessary consumption”表示“不必要的消耗”。"
+          }
+        },
+        {
+          "id": "b57-w1",
+          "start": 12,
+          "end": 23,
+          "surface": "consumption",
+          "lemma": "consumption",
+          "context": "消耗；在资源、环保表达中指资源的消耗，不只是花钱购物。此处“unnecessary consumption”表示“不必要的消耗”。",
+          "detail": {
+            "ipa": "/kənˈsʌmpʃən/",
+            "pos": "n.",
+            "common": "消费；消费量；消耗",
+            "context": "消耗；在资源、环保表达中指资源的消耗，不只是花钱购物。此处“unnecessary consumption”表示“不必要的消耗”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "text": "environmental pollution",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "R · 3条表达",
+      "items": [
+        {
+          "id": "b58-w0",
+          "start": 0,
+          "end": 13,
+          "surface": "environmental",
+          "lemma": "environmental",
+          "context": "环境的。此处“environmental pollution”表示“环境污染”。",
+          "detail": {
+            "ipa": "/ɪnˌvaɪrənˈmentəl/",
+            "pos": "adj.",
+            "common": "环境的；有关环境保护的",
+            "context": "环境的。此处“environmental pollution”表示“环境污染”。"
+          }
+        },
+        {
+          "id": "b58-w1",
+          "start": 14,
+          "end": 23,
+          "surface": "pollution",
+          "lemma": "pollution",
+          "context": "污染。此处“environmental pollution”表示“环境污染”。",
+          "detail": {
+            "ipa": "/pəˈluːʃən/",
+            "pos": "n.",
+            "common": "污染；污染物",
+            "context": "污染。此处“environmental pollution”表示“环境污染”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "text": "realizing one’s full potential",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "R · 3条表达",
+      "items": [
+        {
+          "id": "b59-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "realizing",
+          "lemma": "realize",
+          "context": "充分发挥；realizing one’s full potential 指让潜能得到实现。此处“realizing one’s full potential”表示“充分发挥潜能”。",
+          "detail": {
+            "ipa": "/ˈriːəlaɪzɪŋ/",
+            "pos": "v.",
+            "common": "实现；意识到；充分发挥",
+            "context": "充分发挥；realizing one’s full potential 指让潜能得到实现。此处“realizing one’s full potential”表示“充分发挥潜能”。"
+          }
+        },
+        {
+          "id": "b59-w1",
+          "start": 16,
+          "end": 20,
+          "surface": "full",
+          "lemma": "full",
+          "context": "充分的、全部的；强调充分利用时间或发挥潜能。此处“realizing one’s full potential”表示“充分发挥潜能”。",
+          "detail": {
+            "ipa": "/fʊl/",
+            "pos": "adj.",
+            "common": "满的；完全的；全面的",
+            "context": "充分的、全部的；强调充分利用时间或发挥潜能。此处“realizing one’s full potential”表示“充分发挥潜能”。"
+          }
+        },
+        {
+          "id": "b59-w2",
+          "start": 21,
+          "end": 30,
+          "surface": "potential",
+          "lemma": "potential",
+          "context": "潜能；realizing one’s full potential 指充分发挥一个人的潜能。此处“realizing one’s full potential”表示“充分发挥潜能”。",
+          "detail": {
+            "ipa": "/pəˈtenʃəl/",
+            "pos": "n.",
+            "common": "潜力；潜能；可能性",
+            "context": "潜能；realizing one’s full potential 指充分发挥一个人的潜能。此处“realizing one’s full potential”表示“充分发挥潜能”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "text": "relieving stress",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "R · 3条表达",
+      "items": [
+        {
+          "id": "b60-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "relieving",
+          "lemma": "relieve",
+          "context": "缓解。此处“relieving stress”表示“缓解压力”。",
+          "detail": {
+            "ipa": "/rɪˈliːvɪŋ/",
+            "pos": "v.",
+            "common": "缓解；减轻；解除",
+            "form": "relieve 的 -ing 形式，表示相应动作或持续状态",
+            "context": "缓解。此处“relieving stress”表示“缓解压力”。"
+          }
+        },
+        {
+          "id": "b60-w1",
+          "start": 10,
+          "end": 16,
+          "surface": "stress",
+          "lemma": "stress",
+          "context": "压力。此处“relieving stress”表示“缓解压力”。",
+          "detail": {
+            "ipa": "/stres/",
+            "pos": "n.",
+            "common": "压力；紧张；重音；强调",
+            "context": "压力。此处“relieving stress”表示“缓解压力”。"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [],
+  "detailVersion": "20260917-benefit1"
+}

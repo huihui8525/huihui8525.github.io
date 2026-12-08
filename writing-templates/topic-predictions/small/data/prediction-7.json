@@ -1,0 +1,557 @@
+{
+  "id": "small-prediction-7",
+  "number": 7,
+  "title": "校园中国传统节日体验",
+  "category": "activities",
+  "prompt": [
+    {
+      "id": "prompt-1",
+      "text": "47. Directions: Suppose your university is going to hold a Dragon Boat Festival celebration. Write an email to the international students in your university to\n1) introduce the celebration, and\n2) invite them to participate.",
+      "translation": "47. 写作要求：假设你们大学将举办端午节庆祝活动。请给本校留学生写一封电子邮件，\n1）介绍此次庆祝活动；\n2）邀请他们参加。",
+      "tokens": [
+        {
+          "id": "p1-w1",
+          "surface": "Directions",
+          "key": "directions",
+          "start": 4,
+          "end": 14,
+          "meaning": "写作要求；题目说明",
+          "note": ""
+        },
+        {
+          "id": "p1-w2",
+          "surface": "Suppose",
+          "key": "suppose",
+          "start": 16,
+          "end": 23,
+          "meaning": "假设；假定",
+          "note": ""
+        },
+        {
+          "id": "p1-w3",
+          "surface": "your",
+          "key": "your",
+          "start": 24,
+          "end": 28,
+          "meaning": "你的",
+          "note": ""
+        },
+        {
+          "id": "p1-w4",
+          "surface": "university",
+          "key": "university",
+          "start": 29,
+          "end": 39,
+          "meaning": "大学",
+          "note": ""
+        },
+        {
+          "id": "p1-w5",
+          "surface": "is",
+          "key": "is",
+          "start": 40,
+          "end": 42,
+          "meaning": "助动词，与going to构成“将要……”",
+          "note": "be going to：打算；将要。"
+        },
+        {
+          "id": "p1-w6",
+          "surface": "going",
+          "key": "going",
+          "start": 43,
+          "end": 48,
+          "meaning": "将要；即将",
+          "note": "be going to：打算；将要。"
+        },
+        {
+          "id": "p1-w7",
+          "surface": "to",
+          "key": "to",
+          "start": 49,
+          "end": 51,
+          "meaning": "用于动词原形前，与be going搭配",
+          "note": "be going to：打算；将要。"
+        },
+        {
+          "id": "p1-w8",
+          "surface": "hold",
+          "key": "hold",
+          "start": 52,
+          "end": 56,
+          "meaning": "举办；举行",
+          "note": ""
+        },
+        {
+          "id": "p1-w9",
+          "surface": "a",
+          "key": "a",
+          "start": 57,
+          "end": 58,
+          "meaning": "一；一个（不定冠词）",
+          "note": ""
+        },
+        {
+          "id": "p1-w10",
+          "surface": "Dragon",
+          "key": "dragon",
+          "start": 59,
+          "end": 65,
+          "meaning": "龙；与Boat Festival合起来指“端午节”",
+          "note": "Dragon Boat Festival：端午节。"
+        },
+        {
+          "id": "p1-w11",
+          "surface": "Boat",
+          "key": "boat",
+          "start": 66,
+          "end": 70,
+          "meaning": "船；与Dragon、Festival合起来指“端午节”",
+          "note": "Dragon Boat Festival：端午节。"
+        },
+        {
+          "id": "p1-w12",
+          "surface": "Festival",
+          "key": "festival",
+          "start": 71,
+          "end": 79,
+          "meaning": "节日；整个短语指“端午节”",
+          "note": "Dragon Boat Festival：端午节。"
+        },
+        {
+          "id": "p1-w13",
+          "surface": "celebration",
+          "key": "celebration",
+          "start": 80,
+          "end": 91,
+          "meaning": "庆祝活动",
+          "note": ""
+        },
+        {
+          "id": "p1-w14",
+          "surface": "Write",
+          "key": "write",
+          "start": 93,
+          "end": 98,
+          "meaning": "写",
+          "note": ""
+        },
+        {
+          "id": "p1-w15",
+          "surface": "an",
+          "key": "an",
+          "start": 99,
+          "end": 101,
+          "meaning": "一；一个（不定冠词）",
+          "note": ""
+        },
+        {
+          "id": "p1-w16",
+          "surface": "email",
+          "key": "email",
+          "start": 102,
+          "end": 107,
+          "meaning": "电子邮件",
+          "note": ""
+        },
+        {
+          "id": "p1-w17",
+          "surface": "to",
+          "key": "to",
+          "start": 108,
+          "end": 110,
+          "meaning": "给；向",
+          "note": ""
+        },
+        {
+          "id": "p1-w18",
+          "surface": "the",
+          "key": "the",
+          "start": 111,
+          "end": 114,
+          "meaning": "这；这些（定冠词，指特定的人或事物）",
+          "note": ""
+        },
+        {
+          "id": "p1-w19",
+          "surface": "international",
+          "key": "international",
+          "start": 115,
+          "end": 128,
+          "meaning": "国际的；整个短语指“留学生”",
+          "note": "international students：留学生。"
+        },
+        {
+          "id": "p1-w20",
+          "surface": "students",
+          "key": "students",
+          "start": 129,
+          "end": 137,
+          "meaning": "学生；整个短语指“留学生”",
+          "note": "international students：留学生。"
+        },
+        {
+          "id": "p1-w21",
+          "surface": "in",
+          "key": "in",
+          "start": 138,
+          "end": 140,
+          "meaning": "在……中；用",
+          "note": ""
+        },
+        {
+          "id": "p1-w22",
+          "surface": "your",
+          "key": "your",
+          "start": 141,
+          "end": 145,
+          "meaning": "你的",
+          "note": ""
+        },
+        {
+          "id": "p1-w23",
+          "surface": "university",
+          "key": "university",
+          "start": 146,
+          "end": 156,
+          "meaning": "大学",
+          "note": ""
+        },
+        {
+          "id": "p1-w24",
+          "surface": "to",
+          "key": "to",
+          "start": 157,
+          "end": 159,
+          "meaning": "为了；用于引出写信要完成的任务",
+          "note": ""
+        },
+        {
+          "id": "p1-w25",
+          "surface": "introduce",
+          "key": "introduce",
+          "start": 163,
+          "end": 172,
+          "meaning": "介绍",
+          "note": ""
+        },
+        {
+          "id": "p1-w26",
+          "surface": "the",
+          "key": "the",
+          "start": 173,
+          "end": 176,
+          "meaning": "这；这些（定冠词，指特定的人或事物）",
+          "note": ""
+        },
+        {
+          "id": "p1-w27",
+          "surface": "celebration",
+          "key": "celebration",
+          "start": 177,
+          "end": 188,
+          "meaning": "庆祝活动",
+          "note": ""
+        },
+        {
+          "id": "p1-w28",
+          "surface": "and",
+          "key": "and",
+          "start": 190,
+          "end": 193,
+          "meaning": "和；并且",
+          "note": ""
+        },
+        {
+          "id": "p1-w29",
+          "surface": "invite",
+          "key": "invite",
+          "start": 197,
+          "end": 203,
+          "meaning": "邀请",
+          "note": ""
+        },
+        {
+          "id": "p1-w30",
+          "surface": "them",
+          "key": "them",
+          "start": 204,
+          "end": 208,
+          "meaning": "他们（指留学生）",
+          "note": ""
+        },
+        {
+          "id": "p1-w31",
+          "surface": "to",
+          "key": "to",
+          "start": 209,
+          "end": 211,
+          "meaning": "用于动词原形前，或表示“向；给”等",
+          "note": ""
+        },
+        {
+          "id": "p1-w32",
+          "surface": "participate",
+          "key": "participate",
+          "start": 212,
+          "end": 223,
+          "meaning": "参加；参与",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "prompt-2",
+      "text": "Write your answer in about 100 words on the ANSWER SHEET.",
+      "translation": "请在答题卡上用约100个英语单词作答。",
+      "tokens": [
+        {
+          "id": "p2-w1",
+          "surface": "Write",
+          "key": "write",
+          "start": 0,
+          "end": 5,
+          "meaning": "写",
+          "note": ""
+        },
+        {
+          "id": "p2-w2",
+          "surface": "your",
+          "key": "your",
+          "start": 6,
+          "end": 10,
+          "meaning": "你的",
+          "note": ""
+        },
+        {
+          "id": "p2-w3",
+          "surface": "answer",
+          "key": "answer",
+          "start": 11,
+          "end": 17,
+          "meaning": "答案；作答",
+          "note": ""
+        },
+        {
+          "id": "p2-w4",
+          "surface": "in",
+          "key": "in",
+          "start": 18,
+          "end": 20,
+          "meaning": "用；以",
+          "note": "in about 100 words：用约100个英语单词。"
+        },
+        {
+          "id": "p2-w5",
+          "surface": "about",
+          "key": "about",
+          "start": 21,
+          "end": 26,
+          "meaning": "大约",
+          "note": "in about 100 words：用约100个英语单词。"
+        },
+        {
+          "id": "p2-w6",
+          "surface": "words",
+          "key": "words",
+          "start": 31,
+          "end": 36,
+          "meaning": "单词；词（word的复数）",
+          "note": "in about 100 words：用约100个英语单词。"
+        },
+        {
+          "id": "p2-w7",
+          "surface": "on",
+          "key": "on",
+          "start": 37,
+          "end": 39,
+          "meaning": "在……上；关于",
+          "note": ""
+        },
+        {
+          "id": "p2-w8",
+          "surface": "the",
+          "key": "the",
+          "start": 40,
+          "end": 43,
+          "meaning": "这；这些（定冠词，指特定的人或事物）",
+          "note": ""
+        },
+        {
+          "id": "p2-w9",
+          "surface": "ANSWER",
+          "key": "answer",
+          "start": 44,
+          "end": 50,
+          "meaning": "答题；答案",
+          "note": "ANSWER SHEET：答题卡。"
+        },
+        {
+          "id": "p2-w10",
+          "surface": "SHEET",
+          "key": "sheet",
+          "start": 51,
+          "end": 56,
+          "meaning": "纸；表格；整个短语指“答题卡”",
+          "note": "ANSWER SHEET：答题卡。"
+        }
+      ]
+    },
+    {
+      "id": "prompt-3",
+      "text": "Do not use your own name in your email; use “Li Ming” instead. (10 points)",
+      "translation": "邮件中不要使用你自己的姓名，请用“Li Ming”代替。（10分）",
+      "tokens": [
+        {
+          "id": "p3-w1",
+          "surface": "Do",
+          "key": "do",
+          "start": 0,
+          "end": 2,
+          "meaning": "助动词；用于疑问句或否定句",
+          "note": ""
+        },
+        {
+          "id": "p3-w2",
+          "surface": "not",
+          "key": "not",
+          "start": 3,
+          "end": 6,
+          "meaning": "不；不要",
+          "note": ""
+        },
+        {
+          "id": "p3-w3",
+          "surface": "use",
+          "key": "use",
+          "start": 7,
+          "end": 10,
+          "meaning": "使用",
+          "note": ""
+        },
+        {
+          "id": "p3-w4",
+          "surface": "your",
+          "key": "your",
+          "start": 11,
+          "end": 15,
+          "meaning": "你的",
+          "note": ""
+        },
+        {
+          "id": "p3-w5",
+          "surface": "own",
+          "key": "own",
+          "start": 16,
+          "end": 19,
+          "meaning": "自己的",
+          "note": ""
+        },
+        {
+          "id": "p3-w6",
+          "surface": "name",
+          "key": "name",
+          "start": 20,
+          "end": 24,
+          "meaning": "姓名；名字",
+          "note": ""
+        },
+        {
+          "id": "p3-w7",
+          "surface": "in",
+          "key": "in",
+          "start": 25,
+          "end": 27,
+          "meaning": "在……中",
+          "note": "in your email：在你的邮件中。"
+        },
+        {
+          "id": "p3-w8",
+          "surface": "your",
+          "key": "your",
+          "start": 28,
+          "end": 32,
+          "meaning": "你的",
+          "note": ""
+        },
+        {
+          "id": "p3-w9",
+          "surface": "email",
+          "key": "email",
+          "start": 33,
+          "end": 38,
+          "meaning": "电子邮件",
+          "note": ""
+        },
+        {
+          "id": "p3-w10",
+          "surface": "use",
+          "key": "use",
+          "start": 40,
+          "end": 43,
+          "meaning": "使用",
+          "note": ""
+        },
+        {
+          "id": "p3-w11",
+          "surface": "Li",
+          "key": "li",
+          "start": 45,
+          "end": 47,
+          "meaning": "李（姓氏；Li Ming为“李明”）",
+          "note": ""
+        },
+        {
+          "id": "p3-w12",
+          "surface": "Ming",
+          "key": "ming",
+          "start": 48,
+          "end": 52,
+          "meaning": "明（名字；Li Ming为“李明”）",
+          "note": ""
+        },
+        {
+          "id": "p3-w13",
+          "surface": "instead",
+          "key": "instead",
+          "start": 54,
+          "end": 61,
+          "meaning": "代替；作为替代",
+          "note": ""
+        },
+        {
+          "id": "p3-w14",
+          "surface": "points",
+          "key": "points",
+          "start": 67,
+          "end": 73,
+          "meaning": "分；分数（point的复数）",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "lesson": {
+    "paragraphs": [
+      "活动名称（两版通用）  the Dragon Boat Festival celebration  端午节庆祝活动",
+      "时间地点  at 2 p.m. on June 5th  6月5日下午2点  in the auditorium  在礼堂",
+      "基础版骨架",
+      "目的",
+      "1. enrich students’ lives  丰富学生的生活",
+      "2. broaden their horizons  开阔他们的视野",
+      "3. arouse their interest in traditional Chinese culture  激发他们对中国传统文化的兴趣",
+      "内容流程",
+      "1. a short presentation  简短介绍",
+      "2. a group discussion  小组讨论",
+      "3. some interactive activities  一些互动活动",
+      "高阶版骨架",
+      "目的",
+      "1. deepen students’ understanding of festival customs  加深学生对节日习俗的理解",
+      "2. encourage cultural exchange  促进文化交流",
+      "3. help students experience Chinese traditions  帮助学生亲身体验中国传统习俗",
+      "内容流程",
+      "1. a talk on festival customs  节日习俗讲解",
+      "2. a rice dumpling-making workshop  包粽子体验",
+      "3. a discussion of family traditions  家庭传统习俗交流"
+    ]
+  }
+}

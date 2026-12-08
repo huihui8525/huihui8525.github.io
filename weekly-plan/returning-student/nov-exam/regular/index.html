@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN"><head><!--bf-offline--><script>window.__BG="../../../../../..";</script><script src="../../../../../../_offline-data.js"></script><script src="../../../../../../_offline-api.js"></script><!--/bf-offline--><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>老生十一月至考前规划｜27考研英语</title><link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../../../portal.css"><link rel="stylesheet" href="../../../plan.css?v=20261026-3">
+<script defer src="../../../plan-model.js?v=20261026-3"></script><script defer src="../../../plan.js?v=20261026-3"></script>
+</head><body class="plan-page"><main>
+<a class="back" href="../index.html">返回选择版本</a>
+<section class="overview" aria-labelledby="overview-title"><div class="overview-heading"><span class="kicker">27考研英语</span><h1 id="overview-title">十一月至考前规划</h1><p>老生（备考开始早）</p></div>
+<ol class="overview-list">
+<li><span class="item-number">（1）</span><div><b>新阅读</b>每周2篇 <span class="year-range">（2020—2026）</span><small class="overview-selection">截至12月18日，本阶段安排<strong id="reading-total">12篇</strong>。</small></div></li>
+<li><span class="item-number">（2）</span><div><b>老阅读二刷</b>每周2篇 <span class="year-range">（2020—2023）</span></div></li>
+<li><span class="item-number">（3）</span><div><b>小三门</b>翻译—新题型—完形 <span class="year-range">（2021—2026）</span><small class="overview-selection">第一周：翻译＋新题型；第二周：完形。每两周完成一年。</small></div></li>
+<li><span class="item-number">（4）</span><div><b>作文批改</b>每周保证<strong>2—3次批改练习</strong></div></li>
+</ol></section>
+<section class="personalize-panel" aria-labelledby="personalize-title">
+<div class="personalize-heading"><span class="kicker">我的学习进度</span><h2 id="personalize-title">选好起点，生成自己的计划</h2><p>阅读和小三门可以从不同年份开始；改选后，课表自动调整。</p></div>
+<div class="year-choices">
+<label class="year-choice" for="reading-year"><span>阅读，你准备从哪一年开始？</span><select id="reading-year"><option value="2021">2021年</option><option value="2022">2022年</option><option value="2023">2023年</option><option value="2024" selected>2024年</option></select><small id="reading-summary">本阶段安排12篇新阅读</small></label>
+<label class="year-choice" for="minor-year"><span>小三门，你准备从哪一年开始？</span><select id="minor-year"><option value="2021">2021年</option><option value="2022">2022年</option><option value="2023">2023年</option><option value="2024" selected>2024年</option></select><small id="minor-summary">本阶段安排9项小三门内容</small></label>
+</div>
+<div class="fixed-period"><span>学习时间固定为</span><strong>10月26日—12月18日</strong><small>7周＋5天 · 最后一周排至周五</small></div>
+<div class="reach-grid" aria-label="到12月18日能学到哪里"><div><span>新阅读能学到</span><strong id="reading-reach">2026年第四篇（T4）</strong><small id="reading-reach-date"></small></div><div><span>小三门能学到</span><strong id="minor-reach">2026年完形</strong><small id="minor-reach-date"></small></div></div>
+<p id="review-boundary" class="review-boundary"></p>
+<p id="cutoff-status" class="cutoff-status">计划统一于12月18日结束，未排入的内容列为待完成任务。</p>
+<p id="plan-error" class="plan-error" role="alert" hidden></p>
+<p id="save-note" class="save-note">选择和打卡保存在当前浏览器，随时可以调整。</p>
+<span id="plan-announcement" class="sr-only" aria-live="polite" aria-atomic="true"></span>
+</section>
+<section class="schedule-heading"><p>专心备考版</p><h2>老生十一月至考前规划</h2><div id="schedule-range">2026年10月26日—12月18日</div></section>
+<nav id="week-nav" class="week-nav" aria-label="跳转到周次"></nav>
+<p class="table-hint">手机可左右滑动课表，查看周一至周日的安排。</p>
+<noscript><p class="end-note">请启用浏览器的JavaScript，以便按所选年份生成课表。</p></noscript>
+<div id="schedule-weeks"></div>
+<section id="deferred-panel" class="deferred-panel" aria-labelledby="deferred-title" hidden><div class="deferred-heading"><h2 id="deferred-title">待完成任务</h2><span id="deferred-count"></span></div><p id="deferred-note"></p><div id="deferred-list"></div></section>
+<aside class="end-note"><strong>每次学习后及时打卡，养成习惯，坚持到底。</strong><p id="completion-note"></p><p>阅读和小三门各自推进；先排完的一项转入复盘，另一项继续。</p><small>打卡仅保存在当前浏览器。</small></aside>
+<a class="back bottom-back" href="../index.html">返回选择版本</a>
+</main><script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body></html>

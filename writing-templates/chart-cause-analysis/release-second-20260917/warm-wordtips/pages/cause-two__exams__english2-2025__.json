@@ -1,0 +1,570 @@
+{
+  "route": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/exams/english2-2025/",
+  "blocks": [
+    {
+      "index": 0,
+      "text": "Equally important, changing attitudes and priorities regarding 话题 have led people/consumers/students to place greater emphasis on X.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "观念转变",
+      "items": [
+        {
+          "id": "b0-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "Equally",
+          "lemma": "equally",
+          "context": "同样地；equally important 表示接下来的原因同样重要。",
+          "sourceId": "cause2-attitudes-1",
+          "ipa": "/ˈiːkwəli/",
+          "pos": "adv.",
+          "meaning": "同样地；同等地",
+          "memory": "equal 相等的；同等的 + ly：两边 equal、一样重要 → 同样地；同等地。",
+          "sourceWord": "equally"
+        },
+        {
+          "id": "b0-w1",
+          "start": 8,
+          "end": 17,
+          "surface": "important",
+          "lemma": "important",
+          "context": "重要的；用来强调观念转变也是重要原因。",
+          "detail": {
+            "ipa": "/ɪmˈpɔːrtənt/",
+            "pos": "adj.",
+            "common": "重要的；有重大影响的",
+            "context": "重要的；用来强调观念转变也是重要原因。"
+          }
+        },
+        {
+          "id": "b0-w2",
+          "start": 19,
+          "end": 27,
+          "surface": "changing",
+          "lemma": "change",
+          "context": "变化、转变；这里涉及态度、关注重点或行为的改变。",
+          "detail": {
+            "ipa": "/ˈtʃeɪndʒɪŋ/",
+            "pos": "adj.",
+            "common": "变化中的；不断改变的",
+            "form": "change 的现在分词在此修饰 attitudes 和 priorities",
+            "context": "变化、转变；这里涉及态度、关注重点或行为的改变。"
+          }
+        },
+        {
+          "id": "b0-w3",
+          "start": 28,
+          "end": 37,
+          "surface": "attitudes",
+          "lemma": "attitude",
+          "context": "态度、观念；这里指人们对消费、教育、休闲等话题的看法。",
+          "sourceId": "cause2-attitudes-2",
+          "ipa": "/ˈætɪtjuːd/",
+          "pos": "n.",
+          "meaning": "态度；看法",
+          "memory": "at 爱+ ti踢 + tu兔 + de的，一个人态度是，爱踢兔子的。",
+          "sourceWord": "attitude"
+        },
+        {
+          "id": "b0-w4",
+          "start": 42,
+          "end": 52,
+          "surface": "priorities",
+          "lemma": "priority",
+          "context": "优先关注的事项；这里指人们对某一话题最看重的事情。",
+          "sourceId": "cause2-attitudes-3",
+          "ipa": "/praɪˈɒrəti/",
+          "pos": "n.",
+          "meaning": "优先事项；优先级",
+          "memory": "prior 在先的；优先的 + ity 名词后缀：必须 prior、先处理的事情，就是 priority → 优先事项；优先级。",
+          "sourceWord": "priority"
+        },
+        {
+          "id": "b0-w5",
+          "start": 53,
+          "end": 62,
+          "surface": "regarding",
+          "lemma": "regarding",
+          "context": "关于、就……而言；后接消费、健康、教育等话题。",
+          "sourceId": "cause2-attitudes-4",
+          "ipa": "/rɪˈɡɑːdɪŋ/",
+          "pos": "prep.",
+          "meaning": "关于；就……而言",
+          "memory": "regard 关注；看待 → regarding 关于：你正在 regard、关注哪个话题，你说的内容就是 regarding 它 → 关于；就……而言。",
+          "sourceWord": "regarding"
+        },
+        {
+          "id": "b0-w6",
+          "start": 71,
+          "end": 74,
+          "surface": "led",
+          "lemma": "led",
+          "context": "使、促使；have led somebody to do 表示已经促使某人做某事。",
+          "sourceId": "cause2-attitudes-5",
+          "ipa": "/led/",
+          "pos": "v.",
+          "meaning": "导致了；引领了",
+          "memory": "lead 导致；引领：led 就是 lead 的过去式 → 导致了；引领了。",
+          "sourceWord": "led"
+        },
+        {
+          "id": "b0-w7",
+          "start": 75,
+          "end": 81,
+          "surface": "people",
+          "lemma": "people",
+          "context": "人们；在本题中指相关活动、消费或调查涉及的人群。",
+          "detail": {
+            "ipa": "/ˈpiːpəl/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "context": "人们；在本题中指相关活动、消费或调查涉及的人群。"
+          }
+        },
+        {
+          "id": "b0-w8",
+          "start": 82,
+          "end": 91,
+          "surface": "consumers",
+          "lemma": "consumer",
+          "context": "消费者；指作出购买或消费选择的人。",
+          "detail": {
+            "ipa": "/kənˈsuːmərz/",
+            "pos": "n.",
+            "common": "消费者；用户；使用者",
+            "form": "consumer 的复数形式",
+            "context": "消费者；指作出购买或消费选择的人。"
+          }
+        },
+        {
+          "id": "b0-w9",
+          "start": 92,
+          "end": 100,
+          "surface": "students",
+          "lemma": "student",
+          "context": "学生；指接受教育、参加学习或实践活动的人。此处“students”表示“学生”。",
+          "detail": {
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生；学习者",
+            "form": "student 的复数形式",
+            "context": "学生；指接受教育、参加学习或实践活动的人。此处“students”表示“学生”。"
+          }
+        },
+        {
+          "id": "b0-w10",
+          "start": 104,
+          "end": 129,
+          "surface": "place greater emphasis on",
+          "lemma": "place greater emphasis on",
+          "context": "更加重视；on 后接人们重视的内容 X。",
+          "sourceId": "cause2-attitudes-6",
+          "ipa": "/pleɪs ˌɡreɪtər ˈemfəsɪs ɒn/",
+          "pos": "phr.",
+          "meaning": "更加重视",
+          "memory": "place 放置 + greater 更大的 + emphasis 强调 + on 在……上 → place greater emphasis on 更加重视：把更大的“强调”放到某件事上 → 更加重视。",
+          "sourceWord": "place greater emphasis on"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "leisure",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "观念转变",
+      "items": [
+        {
+          "id": "b1-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "leisure",
+          "lemma": "leisure",
+          "context": "闲暇。此处“leisure”表示“休闲”。",
+          "detail": {
+            "ipa": "/ˈliːʒər/",
+            "pos": "n.",
+            "common": "闲暇；空闲时间；休闲",
+            "context": "闲暇。此处“leisure”表示“休闲”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "older people",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "观念转变",
+      "items": [
+        {
+          "id": "b2-w0",
+          "start": 0,
+          "end": 5,
+          "surface": "older",
+          "lemma": "old",
+          "context": "年长的；older people 在本题中指老年人。此处“older people”表示“老年人”。",
+          "detail": {
+            "ipa": "/ˈoʊldər/",
+            "pos": "adj.",
+            "common": "年纪更大的；较年长的；年代更久的",
+            "form": "old 的比较级，指年龄更大或较年长",
+            "context": "年长的；older people 在本题中指老年人。此处“older people”表示“老年人”。"
+          }
+        },
+        {
+          "id": "b2-w1",
+          "start": 6,
+          "end": 12,
+          "surface": "people",
+          "lemma": "people",
+          "context": "人们；在本题中指相关活动、消费或调查涉及的人群。此处“older people”表示“老年人”。",
+          "detail": {
+            "ipa": "/ˈpiːpəl/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "context": "人们；在本题中指相关活动、消费或调查涉及的人群。此处“older people”表示“老年人”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "relaxation and emotional well-being",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "观念转变",
+      "items": [
+        {
+          "id": "b3-w0",
+          "start": 0,
+          "end": 10,
+          "surface": "relaxation",
+          "lemma": "relaxation",
+          "context": "放松、休息；指老年人通过休闲活动舒缓身心。此处“relaxation and emotional well-being”表示“放松与情绪幸福感”。",
+          "detail": {
+            "ipa": "/ˌriːlækˈseɪʃən/",
+            "pos": "n.",
+            "common": "放松；休息；消遣",
+            "context": "放松、休息；指老年人通过休闲活动舒缓身心。此处“relaxation and emotional well-being”表示“放松与情绪幸福感”。"
+          }
+        },
+        {
+          "id": "b3-w1",
+          "start": 15,
+          "end": 24,
+          "surface": "emotional",
+          "lemma": "emotional",
+          "context": "情绪的、情感的；emotional well-being 指情绪健康和良好感受。此处“relaxation and emotional well-being”表示“放松与情绪幸福感”。",
+          "detail": {
+            "ipa": "/ɪˈmoʊʃənəl/",
+            "pos": "adj.",
+            "common": "情感的；情绪的；易激动的",
+            "context": "情绪的、情感的；emotional well-being 指情绪健康和良好感受。此处“relaxation and emotional well-being”表示“放松与情绪幸福感”。"
+          }
+        },
+        {
+          "id": "b3-w2",
+          "start": 25,
+          "end": 35,
+          "surface": "well-being",
+          "lemma": "well-being",
+          "context": "身心健康。此处“relaxation and emotional well-being”表示“放松与情绪幸福感”。",
+          "detail": {
+            "ipa": "/ˌwelˈbiːɪŋ/",
+            "pos": "n.",
+            "common": "身心健康；幸福；安康",
+            "context": "身心健康。此处“relaxation and emotional well-being”表示“放松与情绪幸福感”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Equally important, changing attitudes and priorities regarding leisure have led older people to place greater emphasis on relaxation and emotional well-being.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "观念转变",
+      "items": [
+        {
+          "id": "b4-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "Equally",
+          "lemma": "equally",
+          "context": "同样地；equally important 表示接下来的原因同样重要。",
+          "sourceId": "cause2-attitudes-1",
+          "ipa": "/ˈiːkwəli/",
+          "pos": "adv.",
+          "meaning": "同样地；同等地",
+          "memory": "equal 相等的；同等的 + ly：两边 equal、一样重要 → 同样地；同等地。",
+          "sourceWord": "equally"
+        },
+        {
+          "id": "b4-w1",
+          "start": 8,
+          "end": 17,
+          "surface": "important",
+          "lemma": "important",
+          "context": "重要的；用来强调观念转变也是重要原因。",
+          "detail": {
+            "ipa": "/ɪmˈpɔːrtənt/",
+            "pos": "adj.",
+            "common": "重要的；有重大影响的",
+            "context": "重要的；用来强调观念转变也是重要原因。"
+          }
+        },
+        {
+          "id": "b4-w2",
+          "start": 19,
+          "end": 27,
+          "surface": "changing",
+          "lemma": "change",
+          "context": "变化、转变；这里涉及态度、关注重点或行为的改变。",
+          "detail": {
+            "ipa": "/ˈtʃeɪndʒɪŋ/",
+            "pos": "adj.",
+            "common": "变化中的；不断改变的",
+            "form": "change 的现在分词在此修饰 attitudes 和 priorities",
+            "context": "变化、转变；这里涉及态度、关注重点或行为的改变。"
+          }
+        },
+        {
+          "id": "b4-w3",
+          "start": 28,
+          "end": 37,
+          "surface": "attitudes",
+          "lemma": "attitude",
+          "context": "态度、观念；这里指人们对消费、教育、休闲等话题的看法。",
+          "sourceId": "cause2-attitudes-2",
+          "ipa": "/ˈætɪtjuːd/",
+          "pos": "n.",
+          "meaning": "态度；看法",
+          "memory": "at 爱+ ti踢 + tu兔 + de的，一个人态度是，爱踢兔子的。",
+          "sourceWord": "attitude"
+        },
+        {
+          "id": "b4-w4",
+          "start": 42,
+          "end": 52,
+          "surface": "priorities",
+          "lemma": "priority",
+          "context": "优先关注的事项；这里指人们对某一话题最看重的事情。",
+          "sourceId": "cause2-attitudes-3",
+          "ipa": "/praɪˈɒrəti/",
+          "pos": "n.",
+          "meaning": "优先事项；优先级",
+          "memory": "prior 在先的；优先的 + ity 名词后缀：必须 prior、先处理的事情，就是 priority → 优先事项；优先级。",
+          "sourceWord": "priority"
+        },
+        {
+          "id": "b4-w5",
+          "start": 53,
+          "end": 62,
+          "surface": "regarding",
+          "lemma": "regarding",
+          "context": "关于、就……而言；后接消费、健康、教育等话题。此处“regarding leisure”表示“关于休闲”。",
+          "sourceId": "cause2-attitudes-4",
+          "ipa": "/rɪˈɡɑːdɪŋ/",
+          "pos": "prep.",
+          "meaning": "关于；就……而言",
+          "memory": "regard 关注；看待 → regarding 关于：你正在 regard、关注哪个话题，你说的内容就是 regarding 它 → 关于；就……而言。",
+          "sourceWord": "regarding"
+        },
+        {
+          "id": "b4-w6",
+          "start": 63,
+          "end": 70,
+          "surface": "leisure",
+          "lemma": "leisure",
+          "context": "闲暇。此处“regarding leisure”表示“关于休闲”。",
+          "detail": {
+            "ipa": "/ˈliːʒər/",
+            "pos": "n.",
+            "common": "闲暇；空闲时间；休闲",
+            "context": "闲暇。此处“regarding leisure”表示“关于休闲”。"
+          }
+        },
+        {
+          "id": "b4-w7",
+          "start": 76,
+          "end": 79,
+          "surface": "led",
+          "lemma": "led",
+          "context": "使、促使；have led somebody to do 表示已经促使某人做某事。",
+          "sourceId": "cause2-attitudes-5",
+          "ipa": "/led/",
+          "pos": "v.",
+          "meaning": "导致了；引领了",
+          "memory": "lead 导致；引领：led 就是 lead 的过去式 → 导致了；引领了。",
+          "sourceWord": "led"
+        },
+        {
+          "id": "b4-w8",
+          "start": 80,
+          "end": 85,
+          "surface": "older",
+          "lemma": "old",
+          "context": "年长的；older people 在本题中指老年人。此处“older people”表示“老年人”。",
+          "detail": {
+            "ipa": "/ˈoʊldər/",
+            "pos": "adj.",
+            "common": "年纪更大的；较年长的；年代更久的",
+            "form": "old 的比较级，指年龄更大或较年长",
+            "context": "年长的；older people 在本题中指老年人。此处“older people”表示“老年人”。"
+          }
+        },
+        {
+          "id": "b4-w9",
+          "start": 86,
+          "end": 92,
+          "surface": "people",
+          "lemma": "people",
+          "context": "人们；在本题中指相关活动、消费或调查涉及的人群。此处“older people”表示“老年人”。",
+          "detail": {
+            "ipa": "/ˈpiːpəl/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "context": "人们；在本题中指相关活动、消费或调查涉及的人群。此处“older people”表示“老年人”。"
+          }
+        },
+        {
+          "id": "b4-w10",
+          "start": 96,
+          "end": 121,
+          "surface": "place greater emphasis on",
+          "lemma": "place greater emphasis on",
+          "context": "更加重视；on 后接人们重视的内容 X。",
+          "sourceId": "cause2-attitudes-6",
+          "ipa": "/pleɪs ˌɡreɪtər ˈemfəsɪs ɒn/",
+          "pos": "phr.",
+          "meaning": "更加重视",
+          "memory": "place 放置 + greater 更大的 + emphasis 强调 + on 在……上 → place greater emphasis on 更加重视：把更大的“强调”放到某件事上 → 更加重视。",
+          "sourceWord": "place greater emphasis on"
+        },
+        {
+          "id": "b4-w11",
+          "start": 122,
+          "end": 132,
+          "surface": "relaxation",
+          "lemma": "relaxation",
+          "context": "放松、休息；指老年人通过休闲活动舒缓身心。此处“relaxation and emotional well-being”表示“放松与情绪幸福感”。",
+          "detail": {
+            "ipa": "/ˌriːlækˈseɪʃən/",
+            "pos": "n.",
+            "common": "放松；休息；消遣",
+            "context": "放松、休息；指老年人通过休闲活动舒缓身心。此处“relaxation and emotional well-being”表示“放松与情绪幸福感”。"
+          }
+        },
+        {
+          "id": "b4-w12",
+          "start": 137,
+          "end": 146,
+          "surface": "emotional",
+          "lemma": "emotional",
+          "context": "情绪的、情感的；emotional well-being 指情绪健康和良好感受。此处“relaxation and emotional well-being”表示“放松与情绪幸福感”。",
+          "detail": {
+            "ipa": "/ɪˈmoʊʃənəl/",
+            "pos": "adj.",
+            "common": "情感的；情绪的；易激动的",
+            "context": "情绪的、情感的；emotional well-being 指情绪健康和良好感受。此处“relaxation and emotional well-being”表示“放松与情绪幸福感”。"
+          }
+        },
+        {
+          "id": "b4-w13",
+          "start": 147,
+          "end": 157,
+          "surface": "well-being",
+          "lemma": "well-being",
+          "context": "身心健康。此处“relaxation and emotional well-being”表示“放松与情绪幸福感”。",
+          "detail": {
+            "ipa": "/ˌwelˈbiːɪŋ/",
+            "pos": "n.",
+            "common": "身心健康；幸福；安康",
+            "context": "身心健康。此处“relaxation and emotional well-being”表示“放松与情绪幸福感”。"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "word": "equally",
+      "ipa": "/ˈiːkwəli/",
+      "meaning": "同样地；同等地",
+      "memory": "equal 相等的；同等的 + ly：两边 equal、一样重要 → 同样地；同等地。",
+      "sourceIndex": 554,
+      "id": "cause2-attitudes-1",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/attitudes/",
+      "category": "attitudes",
+      "cardIndex": 0,
+      "pos": "adv."
+    },
+    {
+      "word": "attitude",
+      "ipa": "/ˈætɪtjuːd/",
+      "meaning": "态度；看法",
+      "memory": "at 爱+ ti踢 + tu兔 + de的，一个人态度是，爱踢兔子的。",
+      "sourceIndex": 556,
+      "id": "cause2-attitudes-2",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/attitudes/",
+      "category": "attitudes",
+      "cardIndex": 1,
+      "pos": "n."
+    },
+    {
+      "word": "priority",
+      "ipa": "/praɪˈɒrəti/",
+      "meaning": "优先事项；优先级",
+      "memory": "prior 在先的；优先的 + ity 名词后缀：必须 prior、先处理的事情，就是 priority → 优先事项；优先级。",
+      "sourceIndex": 558,
+      "id": "cause2-attitudes-3",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/attitudes/",
+      "category": "attitudes",
+      "cardIndex": 2,
+      "pos": "n."
+    },
+    {
+      "word": "regarding",
+      "ipa": "/rɪˈɡɑːdɪŋ/",
+      "meaning": "关于；就……而言",
+      "memory": "regard 关注；看待 → regarding 关于：你正在 regard、关注哪个话题，你说的内容就是 regarding 它 → 关于；就……而言。",
+      "sourceIndex": 560,
+      "id": "cause2-attitudes-4",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/attitudes/",
+      "category": "attitudes",
+      "cardIndex": 3,
+      "pos": "prep."
+    },
+    {
+      "word": "led",
+      "ipa": "/led/",
+      "meaning": "导致了；引领了",
+      "memory": "lead 导致；引领：led 就是 lead 的过去式 → 导致了；引领了。",
+      "sourceIndex": 562,
+      "id": "cause2-attitudes-5",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/attitudes/",
+      "category": "attitudes",
+      "cardIndex": 4,
+      "pos": "v."
+    },
+    {
+      "word": "place greater emphasis on",
+      "ipa": "/pleɪs ˌɡreɪtər ˈemfəsɪs ɒn/",
+      "meaning": "更加重视",
+      "memory": "place 放置 + greater 更大的 + emphasis 强调 + on 在……上 → place greater emphasis on 更加重视：把更大的“强调”放到某件事上 → 更加重视。",
+      "sourceIndex": 564,
+      "id": "cause2-attitudes-6",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-two/attitudes/",
+      "category": "attitudes",
+      "cardIndex": 5,
+      "pos": "phr."
+    }
+  ],
+  "detailVersion": "20260917-cause2-1"
+}

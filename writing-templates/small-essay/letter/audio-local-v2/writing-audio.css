@@ -1,0 +1,26 @@
+.w2-audio-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  min-height: 29px;
+  padding: 3px 7px;
+  margin: 2px 4px;
+  border: 1px solid #cba298;
+  border-radius: 999px;
+  background: #fff3e6;
+  color: #923628;
+  font: 700 12px/1.3 -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+  white-space: nowrap;
+  cursor: pointer;
+  text-indent: 0;
+  text-decoration: none;
+}
+.w2-audio-button:hover { background: #fce6d6; }
+.w2-audio-button:focus-visible { outline: 2px solid #a43a2f; outline-offset: 3px; }
+.w2-audio-button.is-playing { background: #a43a2f; color: #fff; }
+.w2-audio-button.has-error { border-style: dashed; }
+.w2-audio-panel { margin: 6px 0; max-width: 100%; }
+.w2-audio-panel[hidden] { display: none; }
+.w2-audio-panel audio { display: block; width: 100%; max-width: 420px; height: 40px; }
+.w2-vocabulary-audio[hidden] { display: none; }

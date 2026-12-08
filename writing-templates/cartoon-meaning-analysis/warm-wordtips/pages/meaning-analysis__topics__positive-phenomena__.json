@@ -1,0 +1,340 @@
+{
+  "version": "20260911-cartoon-warm1",
+  "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/positive-phenomena/",
+  "sources": [
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/positive-phenomena/#word-1",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/positive-phenomena/",
+      "lemma": "volunteer",
+      "memory": "vo≈我 + lun 轮 + teer≈挺身而出：轮到我的时候，我主动挺身而出，不等别人要求 → 自愿做；志愿者。",
+      "head": "01 volunteer /ˌvɒlənˈtɪə/ n./v. 志愿者；自愿做"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/positive-phenomena/#word-2",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/positive-phenomena/",
+      "lemma": "participation",
+      "memory": "part 部分：你真正成为一项活动的 part、一部分，说明你已经参与进去了 → 参与；参加。",
+      "head": "02 participation /pɑːˌtɪsɪˈpeɪʃən/ n. 参与；参加"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/positive-phenomena/#word-3",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/positive-phenomena/",
+      "lemma": "community",
+      "memory": "com(m) 共同 + unity 团结；统一：一群人共同生活、团结在一起，就形成一个 → 社区；共同体。",
+      "head": "03 community /kəˈmjuːnəti/ n. 社区；共同体"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/positive-phenomena/#word-4",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/positive-phenomena/",
+      "lemma": "assistance",
+      "memory": "assist 帮助；协助 + -ance 名词后缀：把 assist 这个动作变成名词 → 帮助；援助。",
+      "head": "04 assistance /əˈsɪstəns/ n. 帮助；援助"
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "volunteering志愿服务",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 12,
+          "surface": "volunteering",
+          "lemma": "volunteer",
+          "id": "w0-0",
+          "detail": {
+            "ipa": "/ˌvɒlənˈtɪərɪŋ/",
+            "pos": "n.",
+            "common": "志愿者；自愿做",
+            "context": "志愿服务；指自愿参与公益活动。本处“volunteering”表示“志愿服务”。",
+            "form": "volunteer 的-ing 形式"
+          },
+          "memory": "vo≈我 + lun 轮 + teer≈挺身而出：轮到我的时候，我主动挺身而出，不等别人要求 → 自愿做；志愿者。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/positive-phenomena/#word-1",
+          "memoryHeadword": "volunteer"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "public participation公众参与",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "public",
+          "lemma": "public",
+          "id": "w1-0",
+          "detail": {
+            "ipa": "/ˈpʌblɪk/",
+            "pos": "adj.",
+            "common": "公众的；公共的；公开的",
+            "context": "公众的。本处“public participation”表示“公众参与”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 7,
+          "end": 20,
+          "surface": "participation",
+          "lemma": "participation",
+          "id": "w1-7",
+          "detail": {
+            "ipa": "/pɑːˌtɪsɪˈpeɪʃən/",
+            "pos": "n.",
+            "common": "参与；参加",
+            "context": "参与。本处“public participation”表示“公众参与”。"
+          },
+          "memory": "part 部分：你真正成为一项活动的 part、一部分，说明你已经参与进去了 → 参与；参加。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/positive-phenomena/#word-2",
+          "memoryHeadword": "participation"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "community service社区服务",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "community",
+          "lemma": "community",
+          "id": "w2-0",
+          "detail": {
+            "ipa": "/kəˈmjuːnəti/",
+            "pos": "n.",
+            "common": "社区；共同体",
+            "context": "社区。本处“community service”表示“社区服务”。"
+          },
+          "memory": "com(m) 共同 + unity 团结；统一：一群人共同生活、团结在一起，就形成一个 → 社区；共同体。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/positive-phenomena/#word-3",
+          "memoryHeadword": "community"
+        },
+        {
+          "start": 10,
+          "end": 17,
+          "surface": "service",
+          "lemma": "service",
+          "id": "w2-10",
+          "detail": {
+            "ipa": "/ˈsɜːrvɪs/",
+            "pos": "n.",
+            "common": "服务；服务业；公共事业",
+            "context": "服务。本处“community service”表示“社区服务”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "mutual assistance互助",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "mutual",
+          "lemma": "mutual",
+          "id": "w3-0",
+          "detail": {
+            "ipa": "/ˈmjuːtʃuəl/",
+            "pos": "adj.",
+            "common": "相互的；共同的",
+            "context": "相互的。本处“mutual assistance”表示“互助”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "surface": "assistance",
+          "lemma": "assistance",
+          "id": "w3-7",
+          "detail": {
+            "ipa": "/əˈsɪstəns/",
+            "pos": "n.",
+            "common": "帮助；援助",
+            "context": "帮助。本处“mutual assistance”表示“互助”。"
+          },
+          "memory": "assist 帮助；协助 + -ance 名词后缀：把 assist 这个动作变成名词 → 帮助；援助。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/positive-phenomena/#word-4",
+          "memoryHeadword": "assistance"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "social cooperation社会合作",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "social",
+          "lemma": "social",
+          "id": "w4-0",
+          "detail": {
+            "ipa": "/ˈsoʊʃəl/",
+            "pos": "adj.",
+            "common": "社会的；社交的；群体的",
+            "context": "社会的。本处“social cooperation”表示“社会合作”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 7,
+          "end": 18,
+          "surface": "cooperation",
+          "lemma": "cooperation",
+          "id": "w4-7",
+          "detail": {
+            "ipa": "/koʊˌɑːpəˈreɪʃən/",
+            "pos": "n.",
+            "common": "合作；协作；配合",
+            "context": "合作。本处“social cooperation”表示“社会合作”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "public responsibility公共责任",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "public",
+          "lemma": "public",
+          "id": "w5-0",
+          "detail": {
+            "ipa": "/ˈpʌblɪk/",
+            "pos": "adj.",
+            "common": "公众的；公共的；公开的",
+            "context": "公众的。本处“public responsibility”表示“公共责任”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 7,
+          "end": 21,
+          "surface": "responsibility",
+          "lemma": "responsibility",
+          "id": "w5-7",
+          "detail": {
+            "ipa": "/rɪˌspɑːnsəˈbɪləti/",
+            "pos": "n.",
+            "common": "责任；职责；负责",
+            "context": "责任；指对父母、家庭或社会应承担的责任。本处“public responsibility”表示“公共责任”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "01 volunteer  n./v. 志愿者；自愿做",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 12,
+          "surface": "volunteer",
+          "lemma": "volunteer",
+          "id": "w6-3",
+          "detail": {
+            "ipa": "/ˌvɒlənˈtɪə/",
+            "pos": "n./v.",
+            "common": "志愿者；自愿做",
+            "context": "志愿者；这是本页单词讲解中的主词。"
+          },
+          "memory": "vo≈我 + lun 轮 + teer≈挺身而出：轮到我的时候，我主动挺身而出，不等别人要求 → 自愿做；志愿者。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/positive-phenomena/#word-1",
+          "memoryHeadword": "volunteer"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "02 participation  n. 参与；参加",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 16,
+          "surface": "participation",
+          "lemma": "participation",
+          "id": "w7-3",
+          "detail": {
+            "ipa": "/pɑːˌtɪsɪˈpeɪʃən/",
+            "pos": "n.",
+            "common": "参与；参加",
+            "context": "参与；这是本页单词讲解中的主词。"
+          },
+          "memory": "part 部分：你真正成为一项活动的 part、一部分，说明你已经参与进去了 → 参与；参加。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/positive-phenomena/#word-2",
+          "memoryHeadword": "participation"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "03 community  n. 社区；共同体",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 12,
+          "surface": "community",
+          "lemma": "community",
+          "id": "w8-3",
+          "detail": {
+            "ipa": "/kəˈmjuːnəti/",
+            "pos": "n.",
+            "common": "社区；共同体",
+            "context": "社区；这是本页单词讲解中的主词。"
+          },
+          "memory": "com(m) 共同 + unity 团结；统一：一群人共同生活、团结在一起，就形成一个 → 社区；共同体。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/positive-phenomena/#word-3",
+          "memoryHeadword": "community"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "04 assistance  n. 帮助；援助",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 13,
+          "surface": "assistance",
+          "lemma": "assistance",
+          "id": "w9-3",
+          "detail": {
+            "ipa": "/əˈsɪstəns/",
+            "pos": "n.",
+            "common": "帮助；援助",
+            "context": "帮助；这是本页单词讲解中的主词。"
+          },
+          "memory": "assist 帮助；协助 + -ance 名词后缀：把 assist 这个动作变成名词 → 帮助；援助。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/positive-phenomena/#word-4",
+          "memoryHeadword": "assistance"
+        }
+      ]
+    }
+  ]
+}

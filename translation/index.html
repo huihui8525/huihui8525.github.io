@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head><!--bf-offline--><script>window.__BG="../../..";</script><script src="../../../_offline-data.js"></script><script src="../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>翻译复盘</title>
+    <link rel="stylesheet" href="../portal.css" />
+  </head>
+  <body>
+    <main>
+      <a class="back" href="../student-center/index.html">返回学习中心</a>
+      <section class="hero">
+        <span class="kicker">02 翻译复盘</span>
+        <h1>翻译复盘</h1>
+        <p>按英语一、英语二分流查看逐年翻译长难句复盘。</p>
+      </section>
+
+      <section class="grid" aria-label="翻译复盘入口">
+        <a class="entry" href="english1/index.html">
+          <span>01</span>
+          <strong>英语一翻译</strong>
+          <small>英语一历年翻译复盘。</small>
+        </a>
+
+        <a class="entry" href="english2/index.html">
+          <span>02</span>
+          <strong>英语二翻译</strong>
+          <small>英语二历年翻译复盘。</small>
+        </a>
+      </section>
+    </main>
+  <script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

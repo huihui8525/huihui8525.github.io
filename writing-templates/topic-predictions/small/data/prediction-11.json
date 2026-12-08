@@ -1,0 +1,860 @@
+{
+  "id": "small-prediction-11",
+  "number": 11,
+  "title": "中国经典诗词",
+  "category": "recommendations",
+  "prompt": [
+    {
+      "id": "prompt-1",
+      "text": "51. Directions: Read the following email from your friend Paul and write him a reply.",
+      "translation": "51. 写作要求：阅读下面你的朋友保罗发来的邮件，并给他写一封回信。",
+      "tokens": [
+        {
+          "id": "p1-w1",
+          "surface": "Directions",
+          "key": "directions",
+          "start": 4,
+          "end": 14,
+          "meaning": "写作要求；题目说明",
+          "note": ""
+        },
+        {
+          "id": "p1-w2",
+          "surface": "Read",
+          "key": "read",
+          "start": 16,
+          "end": 20,
+          "meaning": "阅读",
+          "note": ""
+        },
+        {
+          "id": "p1-w3",
+          "surface": "the",
+          "key": "the",
+          "start": 21,
+          "end": 24,
+          "meaning": "这；这些（定冠词，指特定的人或事物）",
+          "note": ""
+        },
+        {
+          "id": "p1-w4",
+          "surface": "following",
+          "key": "following",
+          "start": 25,
+          "end": 34,
+          "meaning": "下面的；接下来的",
+          "note": ""
+        },
+        {
+          "id": "p1-w5",
+          "surface": "email",
+          "key": "email",
+          "start": 35,
+          "end": 40,
+          "meaning": "电子邮件",
+          "note": ""
+        },
+        {
+          "id": "p1-w6",
+          "surface": "from",
+          "key": "from",
+          "start": 41,
+          "end": 45,
+          "meaning": "来自",
+          "note": ""
+        },
+        {
+          "id": "p1-w7",
+          "surface": "your",
+          "key": "your",
+          "start": 46,
+          "end": 50,
+          "meaning": "你的",
+          "note": ""
+        },
+        {
+          "id": "p1-w8",
+          "surface": "friend",
+          "key": "friend",
+          "start": 51,
+          "end": 57,
+          "meaning": "朋友",
+          "note": ""
+        },
+        {
+          "id": "p1-w9",
+          "surface": "Paul",
+          "key": "paul",
+          "start": 58,
+          "end": 62,
+          "meaning": "保罗（人名）",
+          "note": ""
+        },
+        {
+          "id": "p1-w10",
+          "surface": "and",
+          "key": "and",
+          "start": 63,
+          "end": 66,
+          "meaning": "和；并且",
+          "note": ""
+        },
+        {
+          "id": "p1-w11",
+          "surface": "write",
+          "key": "write",
+          "start": 67,
+          "end": 72,
+          "meaning": "写",
+          "note": ""
+        },
+        {
+          "id": "p1-w12",
+          "surface": "him",
+          "key": "him",
+          "start": 73,
+          "end": 76,
+          "meaning": "他；给他（此处指保罗）",
+          "note": ""
+        },
+        {
+          "id": "p1-w13",
+          "surface": "a",
+          "key": "a",
+          "start": 77,
+          "end": 78,
+          "meaning": "一；一个（不定冠词）",
+          "note": ""
+        },
+        {
+          "id": "p1-w14",
+          "surface": "reply",
+          "key": "reply",
+          "start": 79,
+          "end": 84,
+          "meaning": "回信；回复",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "prompt-2",
+      "text": "Dear Li Ming,",
+      "translation": "亲爱的李明：",
+      "tokens": [
+        {
+          "id": "p2-w1",
+          "surface": "Dear",
+          "key": "dear",
+          "start": 0,
+          "end": 4,
+          "meaning": "亲爱的（邮件称呼）",
+          "note": ""
+        },
+        {
+          "id": "p2-w2",
+          "surface": "Li",
+          "key": "li",
+          "start": 5,
+          "end": 7,
+          "meaning": "李（姓氏；Li Ming为“李明”）",
+          "note": ""
+        },
+        {
+          "id": "p2-w3",
+          "surface": "Ming",
+          "key": "ming",
+          "start": 8,
+          "end": 12,
+          "meaning": "明（名字；Li Ming为“李明”）",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "prompt-3",
+      "text": "Our class will hold a Chinese poetry sharing session. I would like to introduce one short poem, but I do not know which one to choose. Could you recommend a suitable poem and tell me why it would be a good choice for beginners?",
+      "translation": "我们班将举行中国诗词分享会。我想介绍一首短诗，但不知道该选哪一首。你能推荐一首合适的诗，并告诉我为什么它适合初学者吗？",
+      "tokens": [
+        {
+          "id": "p3-w1",
+          "surface": "Our",
+          "key": "our",
+          "start": 0,
+          "end": 3,
+          "meaning": "我们的",
+          "note": ""
+        },
+        {
+          "id": "p3-w2",
+          "surface": "class",
+          "key": "class",
+          "start": 4,
+          "end": 9,
+          "meaning": "班级",
+          "note": ""
+        },
+        {
+          "id": "p3-w3",
+          "surface": "will",
+          "key": "will",
+          "start": 10,
+          "end": 14,
+          "meaning": "将；将会",
+          "note": ""
+        },
+        {
+          "id": "p3-w4",
+          "surface": "hold",
+          "key": "hold",
+          "start": 15,
+          "end": 19,
+          "meaning": "举办；举行",
+          "note": ""
+        },
+        {
+          "id": "p3-w5",
+          "surface": "a",
+          "key": "a",
+          "start": 20,
+          "end": 21,
+          "meaning": "一；一个（不定冠词）",
+          "note": ""
+        },
+        {
+          "id": "p3-w6",
+          "surface": "Chinese",
+          "key": "chinese",
+          "start": 22,
+          "end": 29,
+          "meaning": "中国的；中国人的",
+          "note": ""
+        },
+        {
+          "id": "p3-w7",
+          "surface": "poetry",
+          "key": "poetry",
+          "start": 30,
+          "end": 36,
+          "meaning": "诗歌；诗词（统称）",
+          "note": ""
+        },
+        {
+          "id": "p3-w8",
+          "surface": "sharing",
+          "key": "sharing",
+          "start": 37,
+          "end": 44,
+          "meaning": "分享；交流",
+          "note": ""
+        },
+        {
+          "id": "p3-w9",
+          "surface": "session",
+          "key": "session",
+          "start": 45,
+          "end": 52,
+          "meaning": "一场活动；一个环节",
+          "note": ""
+        },
+        {
+          "id": "p3-w10",
+          "surface": "I",
+          "key": "i",
+          "start": 54,
+          "end": 55,
+          "meaning": "我",
+          "note": ""
+        },
+        {
+          "id": "p3-w11",
+          "surface": "would",
+          "key": "would",
+          "start": 56,
+          "end": 61,
+          "meaning": "与like to搭配，委婉表示“想要”",
+          "note": "would like to：想要；愿意做某事。"
+        },
+        {
+          "id": "p3-w12",
+          "surface": "like",
+          "key": "like",
+          "start": 62,
+          "end": 66,
+          "meaning": "想要；would like to表示“想要做……”",
+          "note": "would like to：想要；愿意做某事。"
+        },
+        {
+          "id": "p3-w13",
+          "surface": "to",
+          "key": "to",
+          "start": 67,
+          "end": 69,
+          "meaning": "用于动词原形前，与would like搭配",
+          "note": "would like to：想要；愿意做某事。"
+        },
+        {
+          "id": "p3-w14",
+          "surface": "introduce",
+          "key": "introduce",
+          "start": 70,
+          "end": 79,
+          "meaning": "介绍",
+          "note": ""
+        },
+        {
+          "id": "p3-w15",
+          "surface": "one",
+          "key": "one",
+          "start": 80,
+          "end": 83,
+          "meaning": "一个；一首；此处也可代替前文提到的事物",
+          "note": ""
+        },
+        {
+          "id": "p3-w16",
+          "surface": "short",
+          "key": "short",
+          "start": 84,
+          "end": 89,
+          "meaning": "短的；简短的",
+          "note": ""
+        },
+        {
+          "id": "p3-w17",
+          "surface": "poem",
+          "key": "poem",
+          "start": 90,
+          "end": 94,
+          "meaning": "诗；一首诗",
+          "note": ""
+        },
+        {
+          "id": "p3-w18",
+          "surface": "but",
+          "key": "but",
+          "start": 96,
+          "end": 99,
+          "meaning": "但是",
+          "note": ""
+        },
+        {
+          "id": "p3-w19",
+          "surface": "I",
+          "key": "i",
+          "start": 100,
+          "end": 101,
+          "meaning": "我",
+          "note": ""
+        },
+        {
+          "id": "p3-w20",
+          "surface": "do",
+          "key": "do",
+          "start": 102,
+          "end": 104,
+          "meaning": "助动词；用于疑问句或否定句",
+          "note": ""
+        },
+        {
+          "id": "p3-w21",
+          "surface": "not",
+          "key": "not",
+          "start": 105,
+          "end": 108,
+          "meaning": "不；不要",
+          "note": ""
+        },
+        {
+          "id": "p3-w22",
+          "surface": "know",
+          "key": "know",
+          "start": 109,
+          "end": 113,
+          "meaning": "知道；了解",
+          "note": ""
+        },
+        {
+          "id": "p3-w23",
+          "surface": "which",
+          "key": "which",
+          "start": 114,
+          "end": 119,
+          "meaning": "哪一个；哪一首",
+          "note": ""
+        },
+        {
+          "id": "p3-w24",
+          "surface": "one",
+          "key": "one",
+          "start": 120,
+          "end": 123,
+          "meaning": "一个；一首；此处也可代替前文提到的事物",
+          "note": ""
+        },
+        {
+          "id": "p3-w25",
+          "surface": "to",
+          "key": "to",
+          "start": 124,
+          "end": 126,
+          "meaning": "用于动词原形前，或表示“向；给”等",
+          "note": ""
+        },
+        {
+          "id": "p3-w26",
+          "surface": "choose",
+          "key": "choose",
+          "start": 127,
+          "end": 133,
+          "meaning": "选择",
+          "note": ""
+        },
+        {
+          "id": "p3-w27",
+          "surface": "Could",
+          "key": "could",
+          "start": 135,
+          "end": 140,
+          "meaning": "能；可以（用于委婉请求）",
+          "note": ""
+        },
+        {
+          "id": "p3-w28",
+          "surface": "you",
+          "key": "you",
+          "start": 141,
+          "end": 144,
+          "meaning": "你",
+          "note": ""
+        },
+        {
+          "id": "p3-w29",
+          "surface": "recommend",
+          "key": "recommend",
+          "start": 145,
+          "end": 154,
+          "meaning": "推荐",
+          "note": ""
+        },
+        {
+          "id": "p3-w30",
+          "surface": "a",
+          "key": "a",
+          "start": 155,
+          "end": 156,
+          "meaning": "一；一个（不定冠词）",
+          "note": ""
+        },
+        {
+          "id": "p3-w31",
+          "surface": "suitable",
+          "key": "suitable",
+          "start": 157,
+          "end": 165,
+          "meaning": "合适的",
+          "note": ""
+        },
+        {
+          "id": "p3-w32",
+          "surface": "poem",
+          "key": "poem",
+          "start": 166,
+          "end": 170,
+          "meaning": "诗；一首诗",
+          "note": ""
+        },
+        {
+          "id": "p3-w33",
+          "surface": "and",
+          "key": "and",
+          "start": 171,
+          "end": 174,
+          "meaning": "和；并且",
+          "note": ""
+        },
+        {
+          "id": "p3-w34",
+          "surface": "tell",
+          "key": "tell",
+          "start": 175,
+          "end": 179,
+          "meaning": "告诉；讲述",
+          "note": ""
+        },
+        {
+          "id": "p3-w35",
+          "surface": "me",
+          "key": "me",
+          "start": 180,
+          "end": 182,
+          "meaning": "我；给我",
+          "note": ""
+        },
+        {
+          "id": "p3-w36",
+          "surface": "why",
+          "key": "why",
+          "start": 183,
+          "end": 186,
+          "meaning": "为什么",
+          "note": ""
+        },
+        {
+          "id": "p3-w37",
+          "surface": "it",
+          "key": "it",
+          "start": 187,
+          "end": 189,
+          "meaning": "它（指所推荐的诗）",
+          "note": ""
+        },
+        {
+          "id": "p3-w38",
+          "surface": "would",
+          "key": "would",
+          "start": 190,
+          "end": 195,
+          "meaning": "会；将会（委婉表达）",
+          "note": "would be a good choice：会是一个不错的选择。"
+        },
+        {
+          "id": "p3-w39",
+          "surface": "be",
+          "key": "be",
+          "start": 196,
+          "end": 198,
+          "meaning": "是；be动词原形，也可用于构成时态或语态",
+          "note": "would be a good choice：会是一个不错的选择。"
+        },
+        {
+          "id": "p3-w40",
+          "surface": "a",
+          "key": "a",
+          "start": 199,
+          "end": 200,
+          "meaning": "一；一个（不定冠词）",
+          "note": "would be a good choice：会是一个不错的选择。"
+        },
+        {
+          "id": "p3-w41",
+          "surface": "good",
+          "key": "good",
+          "start": 201,
+          "end": 205,
+          "meaning": "好的；合适的",
+          "note": "would be a good choice：会是一个不错的选择。"
+        },
+        {
+          "id": "p3-w42",
+          "surface": "choice",
+          "key": "choice",
+          "start": 206,
+          "end": 212,
+          "meaning": "选择",
+          "note": "would be a good choice：会是一个不错的选择。"
+        },
+        {
+          "id": "p3-w43",
+          "surface": "for",
+          "key": "for",
+          "start": 213,
+          "end": 216,
+          "meaning": "对……而言；适合",
+          "note": ""
+        },
+        {
+          "id": "p3-w44",
+          "surface": "beginners",
+          "key": "beginners",
+          "start": 217,
+          "end": 226,
+          "meaning": "初学者（beginner的复数）",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "prompt-4",
+      "text": "Yours,",
+      "translation": "祝好！",
+      "tokens": [
+        {
+          "id": "p4-w1",
+          "surface": "Yours",
+          "key": "yours",
+          "start": 0,
+          "end": 5,
+          "meaning": "祝好；此致（邮件结尾用语）",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "prompt-5",
+      "text": "Paul",
+      "translation": "保罗",
+      "tokens": [
+        {
+          "id": "p5-w1",
+          "surface": "Paul",
+          "key": "paul",
+          "start": 0,
+          "end": 4,
+          "meaning": "保罗（人名）",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "prompt-6",
+      "text": "Write your answer in about 100 words on the ANSWER SHEET.",
+      "translation": "请在答题卡上用约100个英语单词作答。",
+      "tokens": [
+        {
+          "id": "p6-w1",
+          "surface": "Write",
+          "key": "write",
+          "start": 0,
+          "end": 5,
+          "meaning": "写",
+          "note": ""
+        },
+        {
+          "id": "p6-w2",
+          "surface": "your",
+          "key": "your",
+          "start": 6,
+          "end": 10,
+          "meaning": "你的",
+          "note": ""
+        },
+        {
+          "id": "p6-w3",
+          "surface": "answer",
+          "key": "answer",
+          "start": 11,
+          "end": 17,
+          "meaning": "答案；作答",
+          "note": ""
+        },
+        {
+          "id": "p6-w4",
+          "surface": "in",
+          "key": "in",
+          "start": 18,
+          "end": 20,
+          "meaning": "用；以",
+          "note": "in about 100 words：用约100个英语单词。"
+        },
+        {
+          "id": "p6-w5",
+          "surface": "about",
+          "key": "about",
+          "start": 21,
+          "end": 26,
+          "meaning": "大约",
+          "note": "in about 100 words：用约100个英语单词。"
+        },
+        {
+          "id": "p6-w6",
+          "surface": "words",
+          "key": "words",
+          "start": 31,
+          "end": 36,
+          "meaning": "单词；词（word的复数）",
+          "note": "in about 100 words：用约100个英语单词。"
+        },
+        {
+          "id": "p6-w7",
+          "surface": "on",
+          "key": "on",
+          "start": 37,
+          "end": 39,
+          "meaning": "在……上；关于",
+          "note": ""
+        },
+        {
+          "id": "p6-w8",
+          "surface": "the",
+          "key": "the",
+          "start": 40,
+          "end": 43,
+          "meaning": "这；这些（定冠词，指特定的人或事物）",
+          "note": ""
+        },
+        {
+          "id": "p6-w9",
+          "surface": "ANSWER",
+          "key": "answer",
+          "start": 44,
+          "end": 50,
+          "meaning": "答题；答案",
+          "note": "ANSWER SHEET：答题卡。"
+        },
+        {
+          "id": "p6-w10",
+          "surface": "SHEET",
+          "key": "sheet",
+          "start": 51,
+          "end": 56,
+          "meaning": "纸；表格；整个短语指“答题卡”",
+          "note": "ANSWER SHEET：答题卡。"
+        }
+      ]
+    },
+    {
+      "id": "prompt-7",
+      "text": "Do not use your own name in your email; use “Li Ming” instead. (10 points)",
+      "translation": "邮件中不要使用你自己的姓名，请用“Li Ming”代替。（10分）",
+      "tokens": [
+        {
+          "id": "p7-w1",
+          "surface": "Do",
+          "key": "do",
+          "start": 0,
+          "end": 2,
+          "meaning": "助动词；用于疑问句或否定句",
+          "note": ""
+        },
+        {
+          "id": "p7-w2",
+          "surface": "not",
+          "key": "not",
+          "start": 3,
+          "end": 6,
+          "meaning": "不；不要",
+          "note": ""
+        },
+        {
+          "id": "p7-w3",
+          "surface": "use",
+          "key": "use",
+          "start": 7,
+          "end": 10,
+          "meaning": "使用",
+          "note": ""
+        },
+        {
+          "id": "p7-w4",
+          "surface": "your",
+          "key": "your",
+          "start": 11,
+          "end": 15,
+          "meaning": "你的",
+          "note": ""
+        },
+        {
+          "id": "p7-w5",
+          "surface": "own",
+          "key": "own",
+          "start": 16,
+          "end": 19,
+          "meaning": "自己的",
+          "note": ""
+        },
+        {
+          "id": "p7-w6",
+          "surface": "name",
+          "key": "name",
+          "start": 20,
+          "end": 24,
+          "meaning": "姓名；名字",
+          "note": ""
+        },
+        {
+          "id": "p7-w7",
+          "surface": "in",
+          "key": "in",
+          "start": 25,
+          "end": 27,
+          "meaning": "在……中",
+          "note": "in your email：在你的邮件中。"
+        },
+        {
+          "id": "p7-w8",
+          "surface": "your",
+          "key": "your",
+          "start": 28,
+          "end": 32,
+          "meaning": "你的",
+          "note": ""
+        },
+        {
+          "id": "p7-w9",
+          "surface": "email",
+          "key": "email",
+          "start": 33,
+          "end": 38,
+          "meaning": "电子邮件",
+          "note": ""
+        },
+        {
+          "id": "p7-w10",
+          "surface": "use",
+          "key": "use",
+          "start": 40,
+          "end": 43,
+          "meaning": "使用",
+          "note": ""
+        },
+        {
+          "id": "p7-w11",
+          "surface": "Li",
+          "key": "li",
+          "start": 45,
+          "end": 47,
+          "meaning": "李（姓氏；Li Ming为“李明”）",
+          "note": ""
+        },
+        {
+          "id": "p7-w12",
+          "surface": "Ming",
+          "key": "ming",
+          "start": 48,
+          "end": 52,
+          "meaning": "明（名字；Li Ming为“李明”）",
+          "note": ""
+        },
+        {
+          "id": "p7-w13",
+          "surface": "instead",
+          "key": "instead",
+          "start": 54,
+          "end": 61,
+          "meaning": "代替；作为替代",
+          "note": ""
+        },
+        {
+          "id": "p7-w14",
+          "surface": "points",
+          "key": "points",
+          "start": 67,
+          "end": 73,
+          "meaning": "分；分数（point的复数）",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "lesson": {
+    "paragraphs": [
+      "推荐对象（两版通用）  Quiet Night Thoughts by Li Bai  李白的《静夜思》",
+      "基础版骨架",
+      "益处",
+      "1. broadening your horizons  开阔你的视野",
+      "2. enriching your life  丰富你的生活",
+      "3. arousing your interest in classical Chinese poetry  激发你对中国经典诗词的兴趣",
+      "声誉  is widely recognized and enjoys a good reputation  受到广泛认可并享有良好声誉",
+      "感受  interesting  有趣",
+      "高阶版骨架",
+      "益处",
+      "1. appreciating vivid poetic imagery  欣赏生动的诗歌意象",
+      "2. understanding the theme of homesickness  理解思乡主题",
+      "3. learning about classical Chinese poetry  了解中国经典诗词",
+      "声誉  is widely recognized and enjoys a good reputation  受到广泛认可并享有良好声誉",
+      "原因  because its simple language expresses feelings that many readers share  因为它用简洁的语言表达了许多读者共有的情感",
+      "感受  moving  感人"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><!--bf-offline--><script>window.__BG="../../../../..";</script><script src="../../../../../_offline-data.js"></script><script src="../../../../../_offline-api.js"></script><!--/bf-offline-->
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小作文万能模板</title><link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../release-assets/portal.css">
+<link rel="stylesheet" href="../universal.css?v=20261028-3">
+<link rel="stylesheet" href="./small.css?v=20261106-small-local1">
+</head>
+<body><main class="universal-main small-main">
+<a class="back" href="../index.html">‹ 返回万能模板</a>
+<header class="page-head compact"><span class="eyebrow">02 小作文</span><h1>小作文万能模板</h1><p>按任务选句 · 点单词看中文意思</p></header>
+<nav class="small-types" aria-label="小作文文体">
+<button data-type="letter" class="active" aria-current="page">书信 / 邮件</button>
+<button data-type="notice">告示 / 通知</button>
+<button data-type="minutes">纪要 <small>待补充</small></button>
+<button data-type="memo">备忘录 / 报告 <small>待补充</small></button>
+</nav>
+<div id="load-status" role="status">正在加载模板……</div>
+<div id="small-content"></div>
+<a class="back bottom-back" href="../index.html">‹ 返回万能模板</a>
+</main>
+<dialog id="small-word-dialog" aria-labelledby="small-word-title"><div class="dialog-top"><h2 id="small-word-title"></h2><button class="close" data-close aria-label="关闭单词释义">×</button></div><p id="small-word-meaning"></p><div id="small-phrase" class="phrase-box" hidden><span class="phrase-label">所在搭配</span><p id="small-phrase-en" lang="en"></p><p id="small-phrase-zh"></p></div><div class="word-example"><span class="phrase-label">所在句子 / 表达</span><p id="small-word-context"></p></div></dialog>
+<script src="./small.js?v=20261106-small-local1"></script><script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body></html>

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN"><head><!--bf-offline--><script>window.__BG="../../..";</script><script src="../../../_offline-data.js"></script><script src="../../../_offline-api.js"></script><!--/bf-offline--><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>主题词预测视频 · 第二次</title>
+<link rel="stylesheet" href="static/style.css"></head>
+<body data-video-base="."><main class="watch-main">
+<a class="back" href="index.html">‹ 返回视频目录</a>
+<header><div class="eyebrow">主题词预测视频 · 第二次</div><h1>小作文书信</h1><p>1 小时 32 分 03 秒 · 720p</p></header>
+<div class="player-shell"><video id="player" controls playsinline preload="metadata" src="media/lesson2.mp4" aria-label="课程视频播放器"></video></div>
+<div class="player-toolbar"><label for="rate">播放速度</label><select id="rate"><option value="0.75">0.75 倍</option><option value="1" selected>1 倍</option><option value="1.25">1.25 倍</option><option value="1.5">1.5 倍</option><option value="2">2 倍</option></select><span id="playback-state" role="status">点击播放键开始观看</span></div>
+<p class="hint">建议横屏或全屏观看。可拖动进度条跳转，视频已保存到本地，无需联网。</p>
+</main>
+<script>
+(function(){
+  var p=document.getElementById("player"), r=document.getElementById("rate"), s=document.getElementById("playback-state");
+  r.addEventListener("change",function(){ p.playbackRate=Number(r.value); });
+  p.addEventListener("play",function(){ s.textContent="正在播放"; });
+  p.addEventListener("pause",function(){ if(!p.ended) s.textContent="已暂停"; });
+  p.addEventListener("ended",function(){ s.textContent="已播放完毕"; });
+  p.addEventListener("waiting",function(){ s.textContent="正在缓冲"; });
+  p.addEventListener("playing",function(){ s.textContent="正在播放"; });
+  p.addEventListener("error",function(){ s.textContent="视频文件加载失败"; });
+})();
+</script>
+</body></html>

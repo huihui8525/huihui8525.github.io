@@ -1,0 +1,560 @@
+{
+  "route": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+  "blocks": [
+    {
+      "index": 0,
+      "text": "The chart(s)/table present(s) data concerning 【主题T＝中心词＋修饰词】. ",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "第一句话：引出图表主题",
+      "items": [
+        {
+          "id": "b0-w0",
+          "start": 4,
+          "end": 9,
+          "surface": "chart",
+          "lemma": "chart",
+          "context": "展示数据的图表",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-0",
+          "ipa": "/tʃɑːrt/",
+          "pos": "n.",
+          "meaning": "图表；图示",
+          "memory": "char 查 + t 他：想“查他”的数据，先去看图表 → 图表；图示。",
+          "sourceWord": "Chart",
+          "detail": {
+            "ipa": "/tʃɑːrt/",
+            "pos": "n.",
+            "common": "图表；图示",
+            "context": "这里指展示数据的图表。The chart ... 表示接下来要介绍图表所呈现的信息。"
+          }
+        },
+        {
+          "id": "b0-w1",
+          "start": 13,
+          "end": 18,
+          "surface": "table",
+          "lemma": "table",
+          "context": "表格",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-1",
+          "ipa": "/ˈteɪbəl/",
+          "pos": "n.",
+          "meaning": "表格",
+          "memory": "table 桌子：表格就像一张桌子，被横线竖线分成一个个小格子 → 表格。",
+          "sourceWord": "Table",
+          "detail": {
+            "ipa": "/ˈteɪbəl/",
+            "pos": "n.",
+            "common": "表格",
+            "context": "这里指按行、列排列数据的表格，与 chart 并列作为图表类型的备选词。"
+          }
+        },
+        {
+          "id": "b0-w2",
+          "start": 19,
+          "end": 26,
+          "surface": "present",
+          "lemma": "present",
+          "context": "展示、呈现",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-2",
+          "ipa": "/prɪˈzent/",
+          "pos": "v.",
+          "meaning": "展示；呈现",
+          "memory": "pre 提前 + sent 送出：提前把数据送到大家眼前，让所有人都能看到 → 展示；呈现。",
+          "sourceWord": "Present",
+          "detail": {
+            "ipa": "/prɪˈzent/",
+            "pos": "v.",
+            "common": "展示；呈现",
+            "context": "这里作动词，表示“展示、呈现”。present data 即“展示数据”，不是“礼物”或“现在”的意思。"
+          }
+        },
+        {
+          "id": "b0-w3",
+          "start": 30,
+          "end": 34,
+          "surface": "data",
+          "lemma": "data",
+          "context": "图表展示的数据",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-3",
+          "ipa": "/ˈdeɪtə/",
+          "pos": "n.",
+          "meaning": "数据；资料",
+          "memory": "da 打 + ta 他：“打他”之前先把他的各种资料、数据都查清楚 → 数据；资料。",
+          "sourceWord": "Data",
+          "detail": {
+            "ipa": "/ˈdeɪtə/",
+            "pos": "n.",
+            "common": "数据；资料",
+            "context": "这里指图表提供的数据或统计资料，是 present 的宾语。首音节使用已确认的双元音 /eɪ/。"
+          }
+        },
+        {
+          "id": "b0-w4",
+          "start": 35,
+          "end": 45,
+          "surface": "concerning",
+          "lemma": "concerning",
+          "context": "关于、涉及；引出图表的主题",
+          "detail": {
+            "ipa": "/kənˈsɜːrnɪŋ/",
+            "pos": "prep.",
+            "common": "关于；涉及；就……而言",
+            "context": "这里表示“关于”，引出图表的主题。data concerning T 就是“有关主题 T 的数据”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Chart  n. 图表；图示",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "第一句话：引出图表主题",
+      "items": [
+        {
+          "id": "b1-w0",
+          "start": 0,
+          "end": 5,
+          "surface": "Chart",
+          "lemma": "chart",
+          "context": "展示数据的图表",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-0",
+          "ipa": "/tʃɑːrt/",
+          "pos": "n.",
+          "meaning": "图表；图示",
+          "memory": "char 查 + t 他：想“查他”的数据，先去看图表 → 图表；图示。",
+          "sourceWord": "Chart",
+          "detail": {
+            "ipa": "/tʃɑːrt/",
+            "pos": "n.",
+            "common": "图表；图示",
+            "context": "这里指展示数据的图表。The chart ... 表示接下来要介绍图表所呈现的信息。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Table  n. 表格",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "第一句话：引出图表主题",
+      "items": [
+        {
+          "id": "b2-w0",
+          "start": 0,
+          "end": 5,
+          "surface": "Table",
+          "lemma": "table",
+          "context": "表格",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-1",
+          "ipa": "/ˈteɪbəl/",
+          "pos": "n.",
+          "meaning": "表格",
+          "memory": "table 桌子：表格就像一张桌子，被横线竖线分成一个个小格子 → 表格。",
+          "sourceWord": "Table",
+          "detail": {
+            "ipa": "/ˈteɪbəl/",
+            "pos": "n.",
+            "common": "表格",
+            "context": "这里指按行、列排列数据的表格，与 chart 并列作为图表类型的备选词。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Present  v. 展示；呈现",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "第一句话：引出图表主题",
+      "items": [
+        {
+          "id": "b3-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "Present",
+          "lemma": "present",
+          "context": "展示、呈现",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-2",
+          "ipa": "/prɪˈzent/",
+          "pos": "v.",
+          "meaning": "展示；呈现",
+          "memory": "pre 提前 + sent 送出：提前把数据送到大家眼前，让所有人都能看到 → 展示；呈现。",
+          "sourceWord": "Present",
+          "detail": {
+            "ipa": "/prɪˈzent/",
+            "pos": "v.",
+            "common": "展示；呈现",
+            "context": "这里作动词，表示“展示、呈现”。present data 即“展示数据”，不是“礼物”或“现在”的意思。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Data  n. 数据；资料",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "第一句话：引出图表主题",
+      "items": [
+        {
+          "id": "b4-w0",
+          "start": 0,
+          "end": 4,
+          "surface": "Data",
+          "lemma": "data",
+          "context": "图表展示的数据",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-3",
+          "ipa": "/ˈdeɪtə/",
+          "pos": "n.",
+          "meaning": "数据；资料",
+          "memory": "da 打 + ta 他：“打他”之前先把他的各种资料、数据都查清楚 → 数据；资料。",
+          "sourceWord": "Data",
+          "detail": {
+            "ipa": "/ˈdeɪtə/",
+            "pos": "n.",
+            "common": "数据；资料",
+            "context": "这里指图表提供的数据或统计资料，是 present 的宾语。首音节使用已确认的双元音 /eɪ/。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "As can be seen, A1 ranks first at 比例%, followed by A2 at 比例%, A3 at 比例% and A4 at 比例%. ",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "第二句话：描述第一组数据",
+      "items": [
+        {
+          "id": "b5-w0",
+          "start": 10,
+          "end": 14,
+          "surface": "seen",
+          "lemma": "see",
+          "context": "看出、看到",
+          "detail": {
+            "ipa": "/siːn/",
+            "pos": "v.",
+            "common": "看见；看出；理解",
+            "form": "see 的过去分词；原形 see /siː/。",
+            "context": "这里表示“看出”。As can be seen 整体意为“可以看出”，用来引出从图表中观察到的数据特点。"
+          }
+        },
+        {
+          "id": "b5-w1",
+          "start": 19,
+          "end": 24,
+          "surface": "ranks",
+          "lemma": "rank",
+          "context": "排名、位列",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-4",
+          "ipa": "/ræŋk/",
+          "pos": "v.",
+          "meaning": "排名；位列",
+          "memory": "bank 银行：bank 把开头的 b 换成 r 就是 rank，各家银行按实力排个名次 → 排名；位列。",
+          "sourceWord": "Rank",
+          "detail": {
+            "ipa": "/ræŋks/",
+            "pos": "v.",
+            "common": "排名；位列",
+            "form": "rank 的第三人称单数形式；原形 rank /ræŋk/。",
+            "context": "这里表示“排名、位列”。A1 ranks first 指“A1位居第一”，后面的 at 引出对应比例。"
+          }
+        },
+        {
+          "id": "b5-w2",
+          "start": 39,
+          "end": 47,
+          "surface": "followed",
+          "lemma": "follow",
+          "context": "紧随其后、位居其后",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-5",
+          "ipa": "/ˈfɑːloʊ/",
+          "pos": "v.",
+          "meaning": "跟随；位居其后",
+          "memory": "fo 佛 + low 低的：佛走在前面，你低着头跟在后面 → 跟随；位居其后。",
+          "sourceWord": "Follow",
+          "detail": {
+            "ipa": "/ˈfɑːloʊd/",
+            "pos": "v.",
+            "common": "跟随；位居其后",
+            "form": "follow 的过去分词；原形 follow /ˈfɑːloʊ/。",
+            "context": "这里不是说人跟在后面，而是说明数据排名。followed by A2 ... 表示“其次是 A2……”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Rank  v. 排名；位列",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "第二句话：描述第一组数据",
+      "items": [
+        {
+          "id": "b6-w0",
+          "start": 0,
+          "end": 4,
+          "surface": "Rank",
+          "lemma": "rank",
+          "context": "排名、位列",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-4",
+          "ipa": "/ræŋk/",
+          "pos": "v.",
+          "meaning": "排名；位列",
+          "memory": "bank 银行：bank 把开头的 b 换成 r 就是 rank，各家银行按实力排个名次 → 排名；位列。",
+          "sourceWord": "Rank",
+          "detail": {
+            "ipa": "/ræŋk/",
+            "pos": "v.",
+            "common": "排名；位列",
+            "context": "在第二句中表示“排名、位列”；rank first 是“位居第一”，主语为 A1 时使用 ranks。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Follow  v. 跟随；位居其后",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "第二句话：描述第一组数据",
+      "items": [
+        {
+          "id": "b7-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "Follow",
+          "lemma": "follow",
+          "context": "紧随其后、位居其后",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-5",
+          "ipa": "/ˈfɑːloʊ/",
+          "pos": "v.",
+          "meaning": "跟随；位居其后",
+          "memory": "fo 佛 + low 低的：佛走在前面，你低着头跟在后面 → 跟随；位居其后。",
+          "sourceWord": "Follow",
+          "detail": {
+            "ipa": "/ˈfɑːloʊ/",
+            "pos": "v.",
+            "common": "跟随；位居其后",
+            "context": "在这组模板中表示“位居其后”。followed by ... 引出后面的项目，following 则说明这些项目随后排列。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "Meanwhile/by contrast, the figure for B1 is the highest/lowest at 比例%, with B2 and B3 following at 比例% and 比例% respectively. ",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "第三句话：描述第二组数据",
+      "items": [
+        {
+          "id": "b8-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "Meanwhile",
+          "lemma": "meanwhile",
+          "context": "与此同时",
+          "detail": {
+            "ipa": "/ˈmiːnwaɪl/",
+            "pos": "adv.",
+            "common": "与此同时；在此期间",
+            "context": "这里作为衔接词，引出另一组数据，意为“与此同时”。它与 by contrast 是两种按图表关系选用的开头。"
+          }
+        },
+        {
+          "id": "b8-w1",
+          "start": 13,
+          "end": 21,
+          "surface": "contrast",
+          "lemma": "contrast",
+          "context": "对比（by contrast：相比之下）",
+          "detail": {
+            "ipa": "/ˈkɑːntræst/",
+            "pos": "n.",
+            "common": "对比；反差；明显的差异",
+            "context": "这里用于 by contrast，整体表示“相比之下”。当后面一组数据与前面的情况形成对比时使用。"
+          }
+        },
+        {
+          "id": "b8-w2",
+          "start": 27,
+          "end": 33,
+          "surface": "figure",
+          "lemma": "figure",
+          "context": "图表中的数值、数据",
+          "detail": {
+            "ipa": "/ˈfɪɡjər/",
+            "pos": "n.",
+            "common": "数字；数值；人物；体形",
+            "context": "这里指某个项目对应的数据或比例，不是“人物、体形”。the figure for B1 表示“B1这一项的数据”。"
+          }
+        },
+        {
+          "id": "b8-w3",
+          "start": 48,
+          "end": 55,
+          "surface": "highest",
+          "lemma": "high",
+          "context": "最高的",
+          "detail": {
+            "ipa": "/ˈhaɪɪst/",
+            "pos": "adj.",
+            "common": "最高的；数值最大的；级别最高的",
+            "form": "high 的最高级；原形 high /haɪ/。",
+            "context": "这里表示“数据最高、比例最大”。the figure ... is the highest 说明该项在所比较的数据中数值最大。"
+          }
+        },
+        {
+          "id": "b8-w4",
+          "start": 56,
+          "end": 62,
+          "surface": "lowest",
+          "lemma": "low",
+          "context": "最低的",
+          "detail": {
+            "ipa": "/ˈloʊɪst/",
+            "pos": "adj.",
+            "common": "最低的；数值最小的；级别最低的",
+            "form": "low 的最高级；原形 low /loʊ/。",
+            "context": "这里表示“数据最低、比例最小”。它与 highest 是备选表达，按图表中实际的最高值或最低值选择。"
+          }
+        },
+        {
+          "id": "b8-w5",
+          "start": 86,
+          "end": 95,
+          "surface": "following",
+          "lemma": "follow",
+          "context": "紧随其后、位居其后",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-5",
+          "ipa": "/ˈfɑːloʊ/",
+          "pos": "v.",
+          "meaning": "跟随；位居其后",
+          "memory": "fo 佛 + low 低的：佛走在前面，你低着头跟在后面 → 跟随；位居其后。",
+          "sourceWord": "Follow",
+          "detail": {
+            "ipa": "/ˈfɑːloʊɪŋ/",
+            "pos": "v.",
+            "common": "跟随；位居其后",
+            "form": "follow 的现在分词；原形 follow /ˈfɑːloʊ/。",
+            "context": "这里表示“随后排列、位居其后”。with B2 and B3 following ... 说明 B2、B3 的数据随后列出，不是“以下的”这个形容词用法。"
+          }
+        },
+        {
+          "id": "b8-w6",
+          "start": 111,
+          "end": 123,
+          "surface": "respectively",
+          "lemma": "respectively",
+          "context": "分别地；与前面的项目按顺序对应",
+          "detail": {
+            "ipa": "/rɪˈspektɪvli/",
+            "pos": "adv.",
+            "common": "分别地；各自地（按所列顺序对应）",
+            "context": "这里强调顺序对应：B2 对应前一个比例，B3 对应后一个比例。不是把两个比例合起来解释。"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-0",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+      "cardIndex": 0,
+      "heading": "Chart  n. 图表；图示",
+      "word": "Chart",
+      "lemmas": [
+        "chart"
+      ],
+      "ipa": "/tʃɑːrt/",
+      "pos": "n.",
+      "meaning": "图表；图示",
+      "memory": "char 查 + t 他：想“查他”的数据，先去看图表 → 图表；图示。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-1",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+      "cardIndex": 1,
+      "heading": "Table  n. 表格",
+      "word": "Table",
+      "lemmas": [
+        "table"
+      ],
+      "ipa": "/ˈteɪbəl/",
+      "pos": "n.",
+      "meaning": "表格",
+      "memory": "table 桌子：表格就像一张桌子，被横线竖线分成一个个小格子 → 表格。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-2",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+      "cardIndex": 2,
+      "heading": "Present  v. 展示；呈现",
+      "word": "Present",
+      "lemmas": [
+        "present"
+      ],
+      "ipa": "/prɪˈzent/",
+      "pos": "v.",
+      "meaning": "展示；呈现",
+      "memory": "pre 提前 + sent 送出：提前把数据送到大家眼前，让所有人都能看到 → 展示；呈现。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-3",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+      "cardIndex": 3,
+      "heading": "Data  n. 数据；资料",
+      "word": "Data",
+      "lemmas": [
+        "data"
+      ],
+      "ipa": "/ˈdeɪtə/",
+      "pos": "n.",
+      "meaning": "数据；资料",
+      "memory": "da 打 + ta 他：“打他”之前先把他的各种资料、数据都查清楚 → 数据；资料。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-4",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+      "cardIndex": 4,
+      "heading": "Rank  v. 排名；位列",
+      "word": "Rank",
+      "lemmas": [
+        "rank"
+      ],
+      "ipa": "/ræŋk/",
+      "pos": "v.",
+      "meaning": "排名；位列",
+      "memory": "bank 银行：bank 把开头的 b 换成 r 就是 rank，各家银行按实力排个名次 → 排名；位列。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-5",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+      "cardIndex": 5,
+      "heading": "Follow  v. 跟随；位居其后",
+      "word": "Follow",
+      "lemmas": [
+        "follow"
+      ],
+      "ipa": "/ˈfɑːloʊ/",
+      "pos": "v.",
+      "meaning": "跟随；位居其后",
+      "memory": "fo 佛 + low 低的：佛走在前面，你低着头跟在后面 → 跟随；位居其后。"
+    }
+  ],
+  "detailVersion": "20260911-static-detail1"
+}

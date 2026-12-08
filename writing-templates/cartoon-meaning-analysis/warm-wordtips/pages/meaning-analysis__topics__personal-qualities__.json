@@ -1,0 +1,467 @@
+{
+  "version": "20260911-cartoon-warm1",
+  "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/personal-qualities/",
+  "sources": [
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/personal-qualities/#word-1",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/personal-qualities/",
+      "lemma": "perseverance",
+      "memory": "pre 提前 + seven 七 + ance：一件事提前练 seven 七遍，一遍又一遍不放弃 → 坚持不懈；毅力。",
+      "head": "01 perseverance /ˌpɜːsɪˈvɪərəns/ n. 坚持不懈；毅力"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/personal-qualities/#word-2",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/personal-qualities/",
+      "lemma": "optimism",
+      "memory": "opt 选择 + im≈I'm 我是 + ism 主义：无论遇到什么，都选择告诉自己“I'm OK” → 乐观；乐观主义。",
+      "head": "02 optimism /ˈɒptɪmɪzəm/ n. 乐观；乐观主义"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/personal-qualities/#word-3",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/personal-qualities/",
+      "lemma": "discipline",
+      "memory": "Dis 不 + cip 说破 + line 线；界线：给自己划好一条 line，严格要求自己不越线 → 自律；纪律。",
+      "head": "03 discipline /ˈdɪsəplɪn/ n. 自律；纪律"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/personal-qualities/#word-4",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/personal-qualities/",
+      "lemma": "informed",
+      "memory": "inform 通知；告知 → informed 了解情况的；有充分信息的；理性的：别人已经把信息 inform 给你了，你掌握充分信息后再作选择。",
+      "head": "04 informed /ɪnˈfɔːmd/ adj. 了解情况的；有充分信息的；理性的"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/personal-qualities/#word-5",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/personal-qualities/",
+      "lemma": "embrace",
+      "memory": "brace 支撑；固定：两只胳膊像两个 brace 一样把人环住 → 拥抱；进一步联想主动张开双臂接受新事物 → 欣然接受。",
+      "head": "05 embrace /ɪmˈbreɪs/ v. 拥抱；欣然接受"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/personal-qualities/#word-6",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/personal-qualities/",
+      "lemma": "independent",
+      "memory": "depend 依靠；依赖：前面加 in- 不，不再 depend、不过度依赖别人 → 独立的；自主的。",
+      "head": "06 independent /ˌɪndɪˈpendənt/ adj. 独立的；自主的"
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "perseverance坚持不懈",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 12,
+          "surface": "perseverance",
+          "lemma": "perseverance",
+          "id": "w0-0",
+          "detail": {
+            "ipa": "/ˌpɜːsɪˈvɪərəns/",
+            "pos": "n.",
+            "common": "坚持不懈；毅力",
+            "context": "坚持不懈；面对困难仍然继续努力的品质。本处“perseverance”表示“坚持不懈／毅力”。"
+          },
+          "memory": "pre 提前 + seven 七 + ance：一件事提前练 seven 七遍，一遍又一遍不放弃 → 坚持不懈；毅力。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/personal-qualities/#word-1",
+          "memoryHeadword": "perseverance"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "optimism乐观",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "optimism",
+          "lemma": "optimism",
+          "id": "w1-0",
+          "detail": {
+            "ipa": "/ˈɒptɪmɪzəm/",
+            "pos": "n.",
+            "common": "乐观；乐观主义",
+            "context": "乐观。本处“optimism”表示“乐观”。"
+          },
+          "memory": "opt 选择 + im≈I'm 我是 + ism 主义：无论遇到什么，都选择告诉自己“I'm OK” → 乐观；乐观主义。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/personal-qualities/#word-2",
+          "memoryHeadword": "optimism"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "self-discipline自律",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 15,
+          "surface": "self-discipline",
+          "lemma": "self-discipline",
+          "id": "w2-0",
+          "detail": {
+            "ipa": "/ˌself ˈdɪsəplɪn/",
+            "pos": "n.",
+            "common": "自律；自我约束",
+            "context": "自律。本处“self-discipline”表示“自律”。"
+          },
+          "memory": "Dis 不 + cip 说破 + line 线；界线：给自己划好一条 line，严格要求自己不越线 → 自律；纪律。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/personal-qualities/#word-3",
+          "memoryHeadword": "discipline"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "taking action付诸行动",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "taking",
+          "lemma": "take",
+          "id": "w3-0",
+          "detail": {
+            "ipa": "/teɪkɪŋ/",
+            "pos": "v.",
+            "common": "拿；采取；进行；花费",
+            "context": "采取；take action 表示付诸行动。本处“taking action”表示“付诸行动”。",
+            "form": "take 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 7,
+          "end": 13,
+          "surface": "action",
+          "lemma": "action",
+          "id": "w3-7",
+          "detail": {
+            "ipa": "/ˈækʃən/",
+            "pos": "n.",
+            "common": "行动；行为；措施",
+            "context": "行动；强调把认识或想法真正付诸实践。本处“taking action”表示“付诸行动”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "making informed choices作出理性选择",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "making",
+          "lemma": "make",
+          "id": "w4-0",
+          "detail": {
+            "ipa": "/meɪkɪŋ/",
+            "pos": "v.",
+            "common": "制作；使；让；作出",
+            "context": "作出；用于选择、决定等行为。本处“making informed choices”表示“作出理性选择”。",
+            "form": "make 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 7,
+          "end": 15,
+          "surface": "informed",
+          "lemma": "informed",
+          "id": "w4-7",
+          "detail": {
+            "ipa": "/ɪnˈfɔːmd/",
+            "pos": "adj.",
+            "common": "了解情况的；有充分信息的；理性的",
+            "context": "了解充分信息的、明智的；用于形容经过了解后作出的选择。本处“making informed choices”表示“作出理性选择”。"
+          },
+          "memory": "inform 通知；告知 → informed 了解情况的；有充分信息的；理性的：别人已经把信息 inform 给你了，你掌握充分信息后再作选择。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/personal-qualities/#word-4",
+          "memoryHeadword": "informed"
+        },
+        {
+          "start": 16,
+          "end": 23,
+          "surface": "choices",
+          "lemma": "choice",
+          "id": "w4-16",
+          "detail": {
+            "ipa": "/tʃɔɪsɪz/",
+            "pos": "n.",
+            "common": "选择；选择权；可供选择的事物",
+            "context": "选择；这里强调经过思考后作出合适的决定。本处“making informed choices”表示“作出理性选择”。",
+            "form": "choice 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "embracing challenges迎接挑战",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "embracing",
+          "lemma": "embrace",
+          "id": "w5-0",
+          "detail": {
+            "ipa": "/ɪmˈbreɪsɪŋ/",
+            "pos": "v.",
+            "common": "拥抱；欣然接受",
+            "context": "欣然接受、迎接；这里指主动面对有价值的挑战。本处“embracing challenges”表示“迎接挑战”。",
+            "form": "embrace 的-ing 形式"
+          },
+          "memory": "brace 支撑；固定：两只胳膊像两个 brace 一样把人环住 → 拥抱；进一步联想主动张开双臂接受新事物 → 欣然接受。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/personal-qualities/#word-5",
+          "memoryHeadword": "embrace"
+        },
+        {
+          "start": 10,
+          "end": 20,
+          "surface": "challenges",
+          "lemma": "challenge",
+          "id": "w5-10",
+          "detail": {
+            "ipa": "/ˈtʃælɪndʒɪz/",
+            "pos": "n.",
+            "common": "挑战；难题；质疑",
+            "context": "有价值的挑战；强调主动面对困难而非回避。本处“embracing challenges”表示“迎接挑战”。",
+            "form": "challenge 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "lifelong learning终身学习",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 8,
+          "surface": "lifelong",
+          "lemma": "lifelong",
+          "id": "w6-0",
+          "detail": {
+            "ipa": "/ˈlaɪflɔːŋ/",
+            "pos": "adj.",
+            "common": "终身的；一生的",
+            "context": "终身的。本处“lifelong learning”表示“终身学习”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 9,
+          "end": 17,
+          "surface": "learning",
+          "lemma": "learn",
+          "id": "w6-9",
+          "detail": {
+            "ipa": "/lɜːrnɪŋ/",
+            "pos": "n.",
+            "common": "学习；学会；得知",
+            "context": "学习、吸收；根据对象指学习知识或借鉴文化智慧。本处“lifelong learning”表示“终身学习”。",
+            "form": "learn 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "independent thinking独立思考",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 11,
+          "surface": "independent",
+          "lemma": "independent",
+          "id": "w7-0",
+          "detail": {
+            "ipa": "/ˌɪndɪˈpendənt/",
+            "pos": "adj.",
+            "common": "独立的；自主的",
+            "context": "独立的。本处“independent thinking”表示“独立思考”。"
+          },
+          "memory": "depend 依靠；依赖：前面加 in- 不，不再 depend、不过度依赖别人 → 独立的；自主的。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/personal-qualities/#word-6",
+          "memoryHeadword": "independent"
+        },
+        {
+          "start": 12,
+          "end": 20,
+          "surface": "thinking",
+          "lemma": "think",
+          "id": "w7-12",
+          "detail": {
+            "ipa": "/θɪŋkɪŋ/",
+            "pos": "n.",
+            "common": "认为；思考；觉得",
+            "context": "想、心想；描述漫画人物内心的想法。本处“independent thinking”表示“独立思考”。",
+            "form": "think 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "01 perseverance  n. 坚持不懈；毅力",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 15,
+          "surface": "perseverance",
+          "lemma": "perseverance",
+          "id": "w8-3",
+          "detail": {
+            "ipa": "/ˌpɜːsɪˈvɪərəns/",
+            "pos": "n.",
+            "common": "坚持不懈；毅力",
+            "context": "坚持不懈；面对困难仍然继续努力的品质。本处“perseverance”表示“坚持不懈／毅力”。"
+          },
+          "memory": "pre 提前 + seven 七 + ance：一件事提前练 seven 七遍，一遍又一遍不放弃 → 坚持不懈；毅力。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/personal-qualities/#word-1",
+          "memoryHeadword": "perseverance"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "02 optimism  n. 乐观；乐观主义",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 11,
+          "surface": "optimism",
+          "lemma": "optimism",
+          "id": "w9-3",
+          "detail": {
+            "ipa": "/ˈɒptɪmɪzəm/",
+            "pos": "n.",
+            "common": "乐观；乐观主义",
+            "context": "乐观。本处“optimism”表示“乐观”。"
+          },
+          "memory": "opt 选择 + im≈I'm 我是 + ism 主义：无论遇到什么，都选择告诉自己“I'm OK” → 乐观；乐观主义。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/personal-qualities/#word-2",
+          "memoryHeadword": "optimism"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "03 discipline  n. 自律；纪律",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 13,
+          "surface": "discipline",
+          "lemma": "discipline",
+          "id": "w10-3",
+          "detail": {
+            "ipa": "/ˈdɪsəplɪn/",
+            "pos": "n.",
+            "common": "自律；纪律",
+            "context": "自律；这是本页单词讲解中的主词。"
+          },
+          "memory": "Dis 不 + cip 说破 + line 线；界线：给自己划好一条 line，严格要求自己不越线 → 自律；纪律。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/personal-qualities/#word-3",
+          "memoryHeadword": "discipline"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "04 informed  adj. 了解情况的；有充分信息的；理性的",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 11,
+          "surface": "informed",
+          "lemma": "informed",
+          "id": "w11-3",
+          "detail": {
+            "ipa": "/ɪnˈfɔːmd/",
+            "pos": "adj.",
+            "common": "了解情况的；有充分信息的；理性的",
+            "context": "了解充分信息的、明智的；用于形容经过了解后作出的选择；这是本页单词讲解中的主词。"
+          },
+          "memory": "inform 通知；告知 → informed 了解情况的；有充分信息的；理性的：别人已经把信息 inform 给你了，你掌握充分信息后再作选择。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/personal-qualities/#word-4",
+          "memoryHeadword": "informed"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "05 embrace  v. 拥抱；欣然接受",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 10,
+          "surface": "embrace",
+          "lemma": "embrace",
+          "id": "w12-3",
+          "detail": {
+            "ipa": "/ɪmˈbreɪs/",
+            "pos": "v.",
+            "common": "拥抱；欣然接受",
+            "context": "欣然接受、迎接；这里指主动面对有价值的挑战；这是本页单词讲解中的主词。"
+          },
+          "memory": "brace 支撑；固定：两只胳膊像两个 brace 一样把人环住 → 拥抱；进一步联想主动张开双臂接受新事物 → 欣然接受。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/personal-qualities/#word-5",
+          "memoryHeadword": "embrace"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "06 independent  adj. 独立的；自主的",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 14,
+          "surface": "independent",
+          "lemma": "independent",
+          "id": "w13-3",
+          "detail": {
+            "ipa": "/ˌɪndɪˈpendənt/",
+            "pos": "adj.",
+            "common": "独立的；自主的",
+            "context": "独立的；这是本页单词讲解中的主词。"
+          },
+          "memory": "depend 依靠；依赖：前面加 in- 不，不再 depend、不过度依赖别人 → 独立的；自主的。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/personal-qualities/#word-6",
+          "memoryHeadword": "independent"
+        }
+      ]
+    }
+  ]
+}

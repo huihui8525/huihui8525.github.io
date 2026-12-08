@@ -1,0 +1,407 @@
+{
+  "route": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/",
+  "blocks": [
+    {
+      "index": 0,
+      "text": "Several forces have probably driven this trend.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "有时间变化 → trend",
+      "items": [
+        {
+          "id": "b0-w0",
+          "start": 8,
+          "end": 14,
+          "surface": "forces",
+          "lemma": "force",
+          "context": "推动变化的力量、因素",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/#word-0",
+          "ipa": "/fɔːs/",
+          "pos": "n./v.",
+          "meaning": "力量；推动因素；迫使",
+          "memory": "force 力量 → force 推动因素：能把一件事情往前推的一股“力”，在原因分析里就是推动因素 → 力量；推动因素。",
+          "sourceWord": "force"
+        },
+        {
+          "id": "b0-w1",
+          "start": 20,
+          "end": 28,
+          "surface": "probably",
+          "lemma": "probably",
+          "context": "可能、大概",
+          "detail": {
+            "ipa": "/ˈprɑːbəbli/",
+            "pos": "adv.",
+            "common": "很可能；大概",
+            "context": "很可能；表示对原因的合理推测，不是完全确定的事实。这里的 probably driven this trend 表示“可能推动了这一趋势”。"
+          }
+        },
+        {
+          "id": "b0-w2",
+          "start": 29,
+          "end": 35,
+          "surface": "driven",
+          "lemma": "drive",
+          "context": "推动、驱动",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/#word-1",
+          "ipa": "/draɪv/",
+          "pos": "v./n.",
+          "meaning": "驱动；推动；驱动力",
+          "memory": "drive 驾驶：开车就是让车动起来，一件事被 drive，就是被推动起来 → 驱动；推动。",
+          "sourceWord": "drive"
+        },
+        {
+          "id": "b0-w3",
+          "start": 41,
+          "end": 46,
+          "surface": "trend",
+          "lemma": "trend",
+          "context": "随时间变化的趋势",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/#word-2",
+          "ipa": "/trend/",
+          "pos": "n.",
+          "meaning": "趋势；走向",
+          "memory": "tr 联想 train 火车 + end 终点：火车一路开到终点，它整体往哪个方向走，就是趋势 → 趋势；走向。",
+          "sourceWord": "trend"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Several factors may account for this pattern.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "无时间变化 → pattern",
+      "items": [
+        {
+          "id": "b1-w0",
+          "start": 8,
+          "end": 15,
+          "surface": "factors",
+          "lemma": "factor",
+          "context": "影响结果的因素",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/#word-3",
+          "ipa": "/ˈfæktəz/",
+          "pos": "n.",
+          "meaning": "因素",
+          "memory": "fact 事实 + or 或者：这个 fact，或者另一个 fact，都可能影响结果，都是因素 → 因素。",
+          "sourceWord": "factors"
+        },
+        {
+          "id": "b1-w1",
+          "start": 20,
+          "end": 27,
+          "surface": "account",
+          "lemma": "account",
+          "context": "解释、说明这些数据形成的原因（account for）",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/#word-4",
+          "ipa": "/əˈkaʊnt fɔː/",
+          "pos": "",
+          "meaning": "占；占据（比例）",
+          "memory": "account 账户；账目：把各项数据都记到账上，看其中这一项占了多少 → 占；占据（比例）。",
+          "sourceWord": "account for"
+        },
+        {
+          "id": "b1-w2",
+          "start": 37,
+          "end": 44,
+          "surface": "pattern",
+          "lemma": "pattern",
+          "context": "数据所呈现的格局、分布情况",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/#word-5",
+          "ipa": "/ˈpætən/",
+          "pos": "n.",
+          "meaning": "模式；规律；格局",
+          "memory": "Pa 啪 + tter 嗒声 + n：啪嗒啪嗒反复出现固定节奏，就形成了一种规律 → 模式；规律；格局。",
+          "sourceWord": "pattern"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Several factors may account for these findings.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "无时间变化 → findings",
+      "items": [
+        {
+          "id": "b2-w0",
+          "start": 8,
+          "end": 15,
+          "surface": "factors",
+          "lemma": "factor",
+          "context": "影响结果的因素",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/#word-3",
+          "ipa": "/ˈfæktəz/",
+          "pos": "n.",
+          "meaning": "因素",
+          "memory": "fact 事实 + or 或者：这个 fact，或者另一个 fact，都可能影响结果，都是因素 → 因素。",
+          "sourceWord": "factors"
+        },
+        {
+          "id": "b2-w1",
+          "start": 20,
+          "end": 27,
+          "surface": "account",
+          "lemma": "account",
+          "context": "解释、说明这些数据形成的原因（account for）",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/#word-4",
+          "ipa": "/əˈkaʊnt fɔː/",
+          "pos": "",
+          "meaning": "占；占据（比例）",
+          "memory": "account 账户；账目：把各项数据都记到账上，看其中这一项占了多少 → 占；占据（比例）。",
+          "sourceWord": "account for"
+        },
+        {
+          "id": "b2-w2",
+          "start": 38,
+          "end": 46,
+          "surface": "findings",
+          "lemma": "finding",
+          "context": "调查结果、研究发现",
+          "detail": {
+            "ipa": "/ˈfaɪndɪŋz/",
+            "pos": "n.",
+            "common": "调查发现；研究结果；裁定",
+            "form": "finding 的复数形式",
+            "context": "调查所发现的结果；强调受访者的看法、评价或反馈。这里的 these findings 表示“这些调查结果”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": " force  n./v. 力量；推动因素；迫使",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b3-w0",
+          "start": 1,
+          "end": 6,
+          "surface": "force",
+          "lemma": "force",
+          "context": "推动变化的力量、因素",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/#word-0",
+          "ipa": "/fɔːs/",
+          "pos": "n./v.",
+          "meaning": "力量；推动因素；迫使",
+          "memory": "force 力量 → force 推动因素：能把一件事情往前推的一股“力”，在原因分析里就是推动因素 → 力量；推动因素。",
+          "sourceWord": "force"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": " drive  v./n. 驱动；推动；驱动力",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b4-w0",
+          "start": 1,
+          "end": 6,
+          "surface": "drive",
+          "lemma": "drive",
+          "context": "推动、驱动",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/#word-1",
+          "ipa": "/draɪv/",
+          "pos": "v./n.",
+          "meaning": "驱动；推动；驱动力",
+          "memory": "drive 驾驶：开车就是让车动起来，一件事被 drive，就是被推动起来 → 驱动；推动。",
+          "sourceWord": "drive"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": " trend  n. 趋势；走向",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b5-w0",
+          "start": 1,
+          "end": 6,
+          "surface": "trend",
+          "lemma": "trend",
+          "context": "随时间变化的趋势",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/#word-2",
+          "ipa": "/trend/",
+          "pos": "n.",
+          "meaning": "趋势；走向",
+          "memory": "tr 联想 train 火车 + end 终点：火车一路开到终点，它整体往哪个方向走，就是趋势 → 趋势；走向。",
+          "sourceWord": "trend"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": " factors  n. 因素",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b6-w0",
+          "start": 1,
+          "end": 8,
+          "surface": "factors",
+          "lemma": "factor",
+          "context": "影响结果的因素",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/#word-3",
+          "ipa": "/ˈfæktəz/",
+          "pos": "n.",
+          "meaning": "因素",
+          "memory": "fact 事实 + or 或者：这个 fact，或者另一个 fact，都可能影响结果，都是因素 → 因素。",
+          "sourceWord": "factors"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": " account for  占；占据（比例）",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b7-w0",
+          "start": 1,
+          "end": 8,
+          "surface": "account",
+          "lemma": "account",
+          "context": "占据某一比例或份额（account for）",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/#word-4",
+          "ipa": "/əˈkaʊnt fɔː/",
+          "pos": "",
+          "meaning": "占；占据（比例）",
+          "memory": "account 账户；账目：把各项数据都记到账上，看其中这一项占了多少 → 占；占据（比例）。",
+          "sourceWord": "account for"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": " pattern  n. 模式；规律；格局",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b8-w0",
+          "start": 1,
+          "end": 8,
+          "surface": "pattern",
+          "lemma": "pattern",
+          "context": "数据所呈现的格局、分布情况",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/#word-5",
+          "ipa": "/ˈpætən/",
+          "pos": "n.",
+          "meaning": "模式；规律；格局",
+          "memory": "Pa 啪 + tter 嗒声 + n：啪嗒啪嗒反复出现固定节奏，就形成了一种规律 → 模式；规律；格局。",
+          "sourceWord": "pattern"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/#word-0",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/",
+      "cardIndex": 0,
+      "heading": "force  n./v. 力量；推动因素；迫使",
+      "word": "force",
+      "lemmas": [
+        "force"
+      ],
+      "ipa": "/fɔːs/",
+      "pos": "n./v.",
+      "meaning": "力量；推动因素；迫使",
+      "memory": "force 力量 → force 推动因素：能把一件事情往前推的一股“力”，在原因分析里就是推动因素 → 力量；推动因素。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/#word-1",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/",
+      "cardIndex": 1,
+      "heading": "drive  v./n. 驱动；推动；驱动力",
+      "word": "drive",
+      "lemmas": [
+        "drive"
+      ],
+      "ipa": "/draɪv/",
+      "pos": "v./n.",
+      "meaning": "驱动；推动；驱动力",
+      "memory": "drive 驾驶：开车就是让车动起来，一件事被 drive，就是被推动起来 → 驱动；推动。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/#word-2",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/",
+      "cardIndex": 2,
+      "heading": "trend  n. 趋势；走向",
+      "word": "trend",
+      "lemmas": [
+        "trend"
+      ],
+      "ipa": "/trend/",
+      "pos": "n.",
+      "meaning": "趋势；走向",
+      "memory": "tr 联想 train 火车 + end 终点：火车一路开到终点，它整体往哪个方向走，就是趋势 → 趋势；走向。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/#word-3",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/",
+      "cardIndex": 3,
+      "heading": "factors  n. 因素",
+      "word": "factors",
+      "lemmas": [
+        "factor"
+      ],
+      "ipa": "/ˈfæktəz/",
+      "pos": "n.",
+      "meaning": "因素",
+      "memory": "fact 事实 + or 或者：这个 fact，或者另一个 fact，都可能影响结果，都是因素 → 因素。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/#word-4",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/",
+      "cardIndex": 4,
+      "heading": "account for  占；占据（比例）",
+      "word": "account for",
+      "lemmas": [
+        "account"
+      ],
+      "ipa": "/əˈkaʊnt fɔː/",
+      "pos": "",
+      "meaning": "占；占据（比例）",
+      "memory": "account 账户；账目：把各项数据都记到账上，看其中这一项占了多少 → 占；占据（比例）。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/#word-5",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-overview/",
+      "cardIndex": 5,
+      "heading": "pattern  n. 模式；规律；格局",
+      "word": "pattern",
+      "lemmas": [
+        "pattern"
+      ],
+      "ipa": "/ˈpætən/",
+      "pos": "n.",
+      "meaning": "模式；规律；格局",
+      "memory": "Pa 啪 + tter 嗒声 + n：啪嗒啪嗒反复出现固定节奏，就形成了一种规律 → 模式；规律；格局。"
+    }
+  ],
+  "detailVersion": "20260911-chart-detail1"
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN"><head><!--bf-offline--><script>window.__BG="../../../../../..";</script><script src="../../../../../../_offline-data.js"></script><script src="../../../../../../_offline-api.js"></script><!--/bf-offline--><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>模考版｜老生十一月至考前规划</title><link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../../../portal.css"><link rel="stylesheet" href="../../../plan.css?v=20261026-3"><link rel="stylesheet" href="../../../mock-plan.css?v=20261026-4-colors1">
+<script defer src="../../../mock-plan-model.js?v=20261026-4"></script><script defer src="../../../mock-plan.js?v=20261026-4"></script>
+</head><body class="plan-page mock-page"><main>
+<a class="back" href="../index.html">返回选择版本</a>
+<section class="overview" aria-labelledby="mock-title"><div class="overview-heading"><span class="kicker">第二阶段 · 老生学习计划</span><h1 id="mock-title">十一月至考前规划 · 模考版</h1><p>先整套模考，再用两周消化</p></div>
+<div class="mock-intro"><p>用2024、2025、2026年三套真题完成三轮模考。每轮模考后，用两周复盘阅读、作文和小三门。</p>
+<nav class="mock-dates" aria-label="三次模考时间">
+<a href="#first-mock"><span>第一次 · 2024年真题</span><strong>10月31日</strong><small>周六 14:00—17:00</small></a>
+<a href="#mock-2025"><span>第二次 · 2025年真题</span><strong>11月14日</strong><small>周六 14:00—17:00</small></a>
+<a href="#mock-2026"><span>第三次 · 2026年真题</span><strong>11月28日</strong><small>周六 14:00—17:00</small></a>
+</nav></div></section>
+<section class="first-mock" id="first-mock" aria-labelledby="first-mock-title"><div><span class="kicker">第一次模考 · 单独安排</span><h2 id="first-mock-title">2024年整套真题模考</h2><p><time datetime="2026-10-31">10月31日 · 周六</time><strong>14:00—17:00</strong></p><small>完成整套真题，保留答卷；11月2日起进入两周复盘。</small></div><div id="first-mock-check"></div></section>
+<section class="schedule-heading"><p>模考后 · 六周消化</p><h2>每周复盘安排</h2><div>2026年11月2日—12月13日</div></section>
+<nav id="mock-week-nav" class="week-nav" aria-label="跳转到周次"></nav>
+<p class="table-hint">手机可左右滑动课表，查看周一至周日的安排。</p>
+<noscript><p class="end-note">请启用浏览器的JavaScript，以查看完整课表并打卡。</p></noscript>
+<div id="mock-weeks"></div>
+<aside class="end-note"><strong>三轮模考，六周复盘，12月13日完成本计划。</strong><p>最后一周周六、周日休息，不再安排下一次模考。</p><small id="mock-save-note">模考版打卡单独保存在当前浏览器。</small></aside>
+<a class="back bottom-back" href="../index.html">返回选择版本</a>
+</main><script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body></html>

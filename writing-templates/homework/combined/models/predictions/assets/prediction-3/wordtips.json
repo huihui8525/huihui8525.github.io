@@ -1,0 +1,6055 @@
+{
+  "version": "predictions-2-3-20261022",
+  "route": "/baoge/reading-review/writing-templates/homework/combined/models/predictions/3/",
+  "blocks": [
+    {
+      "id": "prediction-3-wordblock-01",
+      "text": "spending on cultural and sporting activities",
+      "textSha256": "c30b5f20e71727ea0b5ecb1ecde86280954292e1300975d627da4ed660747e7d",
+      "items": [
+        {
+          "id": "prediction-3-wordblock-01-w001",
+          "surface": "spending",
+          "start": 0,
+          "end": 8,
+          "detail": {
+            "lemma": "spending",
+            "ipa": "/ˈspendɪŋ/",
+            "pos": "n.",
+            "common": "支出；消费",
+            "context": "支出，指居民用于文化娱乐和体育健身的消费"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-01-w002",
+          "surface": "on",
+          "start": 9,
+          "end": 11,
+          "detail": {
+            "lemma": "on",
+            "ipa": "/ɑːn/",
+            "pos": "prep.",
+            "common": "在……上；关于；处于",
+            "context": "在……方面；关于；对……，取决于搭配"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-01-w003",
+          "surface": "cultural",
+          "start": 12,
+          "end": 20,
+          "detail": {
+            "lemma": "cultural",
+            "ipa": "/ˈkʌltʃərəl/",
+            "pos": "adj.",
+            "common": "文化的",
+            "context": "文化的，修饰服务、活动或体验",
+            "phrase": {
+              "text": "cultural and sporting activities",
+              "meaning": "文化和体育活动"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-01-w004",
+          "surface": "and",
+          "start": 21,
+          "end": 24,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分",
+            "phrase": {
+              "text": "cultural and sporting activities",
+              "meaning": "文化和体育活动"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-01-w005",
+          "surface": "sporting",
+          "start": 25,
+          "end": 33,
+          "detail": {
+            "lemma": "sporting",
+            "ipa": "/ˈspɔːrtɪŋ/",
+            "pos": "adj.",
+            "common": "体育的；运动的",
+            "context": "体育的，修饰activities，表示体育活动",
+            "phrase": {
+              "text": "cultural and sporting activities",
+              "meaning": "文化和体育活动"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-01-w006",
+          "surface": "activities",
+          "start": 34,
+          "end": 44,
+          "detail": {
+            "lemma": "activity",
+            "ipa": "/ækˈtɪvətiz/",
+            "pos": "n.",
+            "common": "活动",
+            "context": "活动，指文化、体育和休闲活动",
+            "phrase": {
+              "text": "cultural and sporting activities",
+              "meaning": "文化和体育活动"
+            },
+            "form": "原形：activity"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-3-wordblock-02",
+      "text": "Changes in Per Capita Expenditure on Culture, Sports and Leisure among Residents of a City",
+      "textSha256": "83c1eb7f6a92ed55a249284cd6971a8efe75c5346ddcc6bbfe53ae0ae9d952a3",
+      "items": [
+        {
+          "id": "prediction-3-wordblock-02-w001",
+          "surface": "Changes",
+          "start": 0,
+          "end": 7,
+          "detail": {
+            "lemma": "change",
+            "ipa": "/ˈtʃeɪndʒɪz/",
+            "pos": "n.",
+            "common": "变化；改变",
+            "context": "变化，指图表所示数量、比例或支出的变动",
+            "form": "原形：change"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-02-w002",
+          "surface": "in",
+          "start": 8,
+          "end": 10,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……内；在……方面",
+            "context": "在……中；在……方面"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-02-w003",
+          "surface": "Per",
+          "start": 11,
+          "end": 14,
+          "detail": {
+            "lemma": "per",
+            "ipa": "/pər; pɜːr/",
+            "pos": "prep.",
+            "common": "每；按照",
+            "context": "每，与capita组成per capita，表示人均",
+            "phrase": {
+              "text": "Per Capita Expenditure",
+              "meaning": "人均支出"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-02-w004",
+          "surface": "Capita",
+          "start": 15,
+          "end": 21,
+          "detail": {
+            "lemma": "capita",
+            "ipa": "/ˈkæpɪtə/",
+            "pos": "固定搭配成分",
+            "common": "用于per capita，表示“人均”",
+            "context": "与per连用，表示按每个人平均计算",
+            "phrase": {
+              "text": "Per Capita Expenditure",
+              "meaning": "人均支出"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-02-w005",
+          "surface": "Expenditure",
+          "start": 22,
+          "end": 33,
+          "detail": {
+            "lemma": "expenditure",
+            "ipa": "/ɪkˈspendɪtʃər/",
+            "pos": "n.",
+            "common": "支出；花费",
+            "context": "支出，指居民平均用于文体休闲的消费金额",
+            "phrase": {
+              "text": "Per Capita Expenditure",
+              "meaning": "人均支出"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-02-w006",
+          "surface": "on",
+          "start": 34,
+          "end": 36,
+          "detail": {
+            "lemma": "on",
+            "ipa": "/ɑːn/",
+            "pos": "prep.",
+            "common": "在……上；关于；处于",
+            "context": "在……方面；关于；对……，取决于搭配"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-02-w007",
+          "surface": "Culture",
+          "start": 37,
+          "end": 44,
+          "detail": {
+            "lemma": "culture",
+            "ipa": "/ˈkʌltʃər/",
+            "pos": "n.",
+            "common": "文化",
+            "context": "文化，指文体休闲消费中的文化部分"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-02-w008",
+          "surface": "Sports",
+          "start": 46,
+          "end": 52,
+          "detail": {
+            "lemma": "sport",
+            "ipa": "/spɔːrts/",
+            "pos": "n.",
+            "common": "体育；运动",
+            "context": "体育，与fitness组成“体育健身”这一类别",
+            "form": "原形：sport"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-02-w009",
+          "surface": "and",
+          "start": 53,
+          "end": 56,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-02-w010",
+          "surface": "Leisure",
+          "start": 57,
+          "end": 64,
+          "detail": {
+            "lemma": "leisure",
+            "ipa": "/ˈliːʒər/",
+            "pos": "n.",
+            "common": "闲暇；休闲",
+            "context": "休闲，指居民文化、体育等闲暇活动"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-02-w011",
+          "surface": "among",
+          "start": 65,
+          "end": 70,
+          "detail": {
+            "lemma": "among",
+            "ipa": "/əˈmʌŋ/",
+            "pos": "prep.",
+            "common": "在……之中",
+            "context": "在……群体中，说明调查对象是某市居民"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-02-w012",
+          "surface": "Residents",
+          "start": 71,
+          "end": 80,
+          "detail": {
+            "lemma": "resident",
+            "ipa": "/ˈrezɪdənts/",
+            "pos": "n.",
+            "common": "居民",
+            "context": "居民，指居住在该城市或社区的人们",
+            "form": "原形：resident"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-02-w013",
+          "surface": "of",
+          "start": 81,
+          "end": 83,
+          "detail": {
+            "lemma": "of",
+            "ipa": "/əv; ʌv/",
+            "pos": "prep.",
+            "common": "的；属于；关于",
+            "context": "的；关于，连接名词与其说明内容"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-02-w014",
+          "surface": "a",
+          "start": 84,
+          "end": 85,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个（不定冠词）",
+            "context": "一；一个，表示非特指"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-02-w015",
+          "surface": "City",
+          "start": 86,
+          "end": 90,
+          "detail": {
+            "lemma": "city",
+            "ipa": "/ˈsɪti/",
+            "pos": "n.",
+            "common": "城市",
+            "context": "城市，指统计数据来自的某个城市"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-3-wordblock-03",
+      "text": "culture and entertainment",
+      "textSha256": "d000c2ae171b1fdaa0fdb07518c1690156481c4bb3da92827f70b9e778739ed0",
+      "items": [
+        {
+          "id": "prediction-3-wordblock-03-w001",
+          "surface": "culture",
+          "start": 0,
+          "end": 7,
+          "detail": {
+            "lemma": "culture",
+            "ipa": "/ˈkʌltʃər/",
+            "pos": "n.",
+            "common": "文化",
+            "context": "文化，指文体休闲消费中的文化部分",
+            "phrase": {
+              "text": "culture and entertainment",
+              "meaning": "文化娱乐"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-03-w002",
+          "surface": "and",
+          "start": 8,
+          "end": 11,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分",
+            "phrase": {
+              "text": "culture and entertainment",
+              "meaning": "文化娱乐"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-03-w003",
+          "surface": "entertainment",
+          "start": 12,
+          "end": 25,
+          "detail": {
+            "lemma": "entertainment",
+            "ipa": "/ˌentərˈteɪnmənt/",
+            "pos": "n.",
+            "common": "娱乐",
+            "context": "娱乐，与culture组成“文化娱乐”这一支出类别",
+            "phrase": {
+              "text": "culture and entertainment",
+              "meaning": "文化娱乐"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-3-wordblock-04",
+      "text": "sports and fitness",
+      "textSha256": "967352719a582b58b065f4d41ac50cbfe5b1d72f267764c8a5f391f0f2fee60b",
+      "items": [
+        {
+          "id": "prediction-3-wordblock-04-w001",
+          "surface": "sports",
+          "start": 0,
+          "end": 6,
+          "detail": {
+            "lemma": "sport",
+            "ipa": "/spɔːrts/",
+            "pos": "n.",
+            "common": "体育；运动",
+            "context": "体育，与fitness组成“体育健身”这一类别",
+            "phrase": {
+              "text": "sports and fitness",
+              "meaning": "体育健身"
+            },
+            "form": "原形：sport"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-04-w002",
+          "surface": "and",
+          "start": 7,
+          "end": 10,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分",
+            "phrase": {
+              "text": "sports and fitness",
+              "meaning": "体育健身"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-04-w003",
+          "surface": "fitness",
+          "start": 11,
+          "end": 18,
+          "detail": {
+            "lemma": "fitness",
+            "ipa": "/ˈfɪtnəs/",
+            "pos": "n.",
+            "common": "健康；健身；适合",
+            "context": "健身，指锻炼身体及相关设施或服务",
+            "phrase": {
+              "text": "sports and fitness",
+              "meaning": "体育健身"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-3-wordblock-05",
+      "text": "Several forces have probably driven this trend.",
+      "textSha256": "6333d9652947721f5c230039c1dcba520261e282c2bd1e60aa24e811feb47977",
+      "items": [
+        {
+          "id": "prediction-3-wordblock-05-w001",
+          "surface": "Several",
+          "start": 0,
+          "end": 7,
+          "detail": {
+            "lemma": "several",
+            "ipa": "/ˈsevrəl/",
+            "pos": "det.; pron.",
+            "common": "几个；若干",
+            "context": "若干；几个，修饰原因或因素"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-05-w002",
+          "surface": "forces",
+          "start": 8,
+          "end": 14,
+          "detail": {
+            "lemma": "force",
+            "ipa": "/ˈfɔːrsɪz/",
+            "pos": "n.",
+            "common": "力量；推动因素",
+            "context": "推动因素，指共同促成这一趋势的多方面原因",
+            "form": "原形：force"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-05-w003",
+          "surface": "have",
+          "start": 15,
+          "end": 19,
+          "detail": {
+            "lemma": "have",
+            "ipa": "/həv; hæv/",
+            "pos": "v.; aux.",
+            "common": "有；构成完成时",
+            "context": "助动词，与过去分词构成现在完成时"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-05-w004",
+          "surface": "probably",
+          "start": 20,
+          "end": 28,
+          "detail": {
+            "lemma": "probably",
+            "ipa": "/ˈprɑːbəbli/",
+            "pos": "adv.",
+            "common": "很可能；大概",
+            "context": "很可能，对推动趋势的原因作合理推测"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-05-w005",
+          "surface": "driven",
+          "start": 29,
+          "end": 35,
+          "detail": {
+            "lemma": "drive",
+            "ipa": "/ˈdrɪvən/",
+            "pos": "v.",
+            "common": "推动；驱使",
+            "context": "推动了，指多种力量共同促成这一趋势",
+            "form": "原形：drive"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-05-w006",
+          "surface": "this",
+          "start": 36,
+          "end": 40,
+          "detail": {
+            "lemma": "this",
+            "ipa": "/ðɪs/",
+            "pos": "det.; pron.",
+            "common": "这个；这种",
+            "context": "这一，指图表呈现的上升趋势"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-05-w007",
+          "surface": "trend",
+          "start": 41,
+          "end": 46,
+          "detail": {
+            "lemma": "trend",
+            "ipa": "/trend/",
+            "pos": "n.",
+            "common": "趋势；走向",
+            "context": "趋势，指设施、锻炼比例或消费支出上升的趋势"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-3-wordblock-06",
+      "text": "Several forces have probably driven this trend.",
+      "textSha256": "6333d9652947721f5c230039c1dcba520261e282c2bd1e60aa24e811feb47977",
+      "items": [
+        {
+          "id": "prediction-3-wordblock-06-w001",
+          "surface": "Several",
+          "start": 0,
+          "end": 7,
+          "detail": {
+            "lemma": "several",
+            "ipa": "/ˈsevrəl/",
+            "pos": "det.; pron.",
+            "common": "几个；若干",
+            "context": "若干；几个，修饰原因或因素"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-06-w002",
+          "surface": "forces",
+          "start": 8,
+          "end": 14,
+          "detail": {
+            "lemma": "force",
+            "ipa": "/ˈfɔːrsɪz/",
+            "pos": "n.",
+            "common": "力量；推动因素",
+            "context": "推动因素，指共同促成这一趋势的多方面原因",
+            "form": "原形：force"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-06-w003",
+          "surface": "have",
+          "start": 15,
+          "end": 19,
+          "detail": {
+            "lemma": "have",
+            "ipa": "/həv; hæv/",
+            "pos": "v.; aux.",
+            "common": "有；构成完成时",
+            "context": "助动词，与过去分词构成现在完成时"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-06-w004",
+          "surface": "probably",
+          "start": 20,
+          "end": 28,
+          "detail": {
+            "lemma": "probably",
+            "ipa": "/ˈprɑːbəbli/",
+            "pos": "adv.",
+            "common": "很可能；大概",
+            "context": "很可能，对推动趋势的原因作合理推测"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-06-w005",
+          "surface": "driven",
+          "start": 29,
+          "end": 35,
+          "detail": {
+            "lemma": "drive",
+            "ipa": "/ˈdrɪvən/",
+            "pos": "v.",
+            "common": "推动；驱使",
+            "context": "推动了，指多种力量共同促成这一趋势",
+            "form": "原形：drive"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-06-w006",
+          "surface": "this",
+          "start": 36,
+          "end": 40,
+          "detail": {
+            "lemma": "this",
+            "ipa": "/ðɪs/",
+            "pos": "det.; pron.",
+            "common": "这个；这种",
+            "context": "这一，指图表呈现的上升趋势"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-06-w007",
+          "surface": "trend",
+          "start": 41,
+          "end": 46,
+          "detail": {
+            "lemma": "trend",
+            "ipa": "/trend/",
+            "pos": "n.",
+            "common": "趋势；走向",
+            "context": "趋势，指设施、锻炼比例或消费支出上升的趋势"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-3-wordblock-07",
+      "text": "enriching spiritual lives",
+      "textSha256": "216178a8a1f97536c0195bab77c8156416e40ef1429fa7a9ddc70a9a33cb46b9",
+      "items": [
+        {
+          "id": "prediction-3-wordblock-07-w001",
+          "surface": "enriching",
+          "start": 0,
+          "end": 9,
+          "detail": {
+            "lemma": "enrich",
+            "ipa": "/ɪnˈrɪtʃɪŋ/",
+            "pos": "v.",
+            "common": "丰富；充实",
+            "context": "丰富，指使居民的精神生活更加充实",
+            "phrase": {
+              "text": "enriching spiritual lives",
+              "meaning": "丰富精神生活"
+            },
+            "form": "原形：enrich"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-07-w002",
+          "surface": "spiritual",
+          "start": 10,
+          "end": 19,
+          "detail": {
+            "lemma": "spiritual",
+            "ipa": "/ˈspɪrɪtʃuəl/",
+            "pos": "adj.",
+            "common": "精神的；心灵的",
+            "context": "精神的，修饰lives，指人们的精神生活",
+            "phrase": {
+              "text": "enriching spiritual lives",
+              "meaning": "丰富精神生活"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-07-w003",
+          "surface": "lives",
+          "start": 20,
+          "end": 25,
+          "detail": {
+            "lemma": "life",
+            "ipa": "/laɪvz/",
+            "pos": "n.",
+            "common": "生活；生命（复数）",
+            "context": "生活，是life的复数，指人们的精神生活",
+            "phrase": {
+              "text": "enriching spiritual lives",
+              "meaning": "丰富精神生活"
+            },
+            "form": "原形：life"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-3-wordblock-08",
+      "text": "relieving stress",
+      "textSha256": "ed4e7791ee0c3fc03a1ef592d5fb0ef5cf38b630a07bc60f6688d8786949cd8f",
+      "items": [
+        {
+          "id": "prediction-3-wordblock-08-w001",
+          "surface": "relieving",
+          "start": 0,
+          "end": 9,
+          "detail": {
+            "lemma": "relieve",
+            "ipa": "/rɪˈliːvɪŋ/",
+            "pos": "v.",
+            "common": "缓解；减轻",
+            "context": "缓解，指减轻日常压力",
+            "phrase": {
+              "text": "relieving stress",
+              "meaning": "缓解压力"
+            },
+            "form": "原形：relieve"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-08-w002",
+          "surface": "stress",
+          "start": 10,
+          "end": 16,
+          "detail": {
+            "lemma": "stress",
+            "ipa": "/stres/",
+            "pos": "n.",
+            "common": "压力；重音",
+            "context": "压力，指日常生活中的心理压力",
+            "phrase": {
+              "text": "relieving stress",
+              "meaning": "缓解压力"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-3-wordblock-09",
+      "text": "improving quality of life",
+      "textSha256": "53e233cc410793058549f5334bffe3512af047ed5377723673c125fb26d2c812",
+      "items": [
+        {
+          "id": "prediction-3-wordblock-09-w001",
+          "surface": "improving",
+          "start": 0,
+          "end": 9,
+          "detail": {
+            "lemma": "improve",
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "context": "提高，指改善生活质量",
+            "phrase": {
+              "text": "improving quality of life",
+              "meaning": "提高生活质量"
+            },
+            "form": "原形：improve"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-09-w002",
+          "surface": "quality",
+          "start": 10,
+          "end": 17,
+          "detail": {
+            "lemma": "quality",
+            "ipa": "/ˈkwɑːləti/",
+            "pos": "n.",
+            "common": "质量；品质",
+            "context": "质量，指生活、设施或服务的好坏程度",
+            "phrase": {
+              "text": "improving quality of life",
+              "meaning": "提高生活质量"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-09-w003",
+          "surface": "of",
+          "start": 18,
+          "end": 20,
+          "detail": {
+            "lemma": "of",
+            "ipa": "/əv; ʌv/",
+            "pos": "prep.",
+            "common": "的；属于；关于",
+            "context": "的；关于，连接名词与其说明内容",
+            "phrase": {
+              "text": "improving quality of life",
+              "meaning": "提高生活质量"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-09-w004",
+          "surface": "life",
+          "start": 21,
+          "end": 25,
+          "detail": {
+            "lemma": "life",
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生活；生命",
+            "context": "生活，在quality of life中表示生活质量",
+            "phrase": {
+              "text": "improving quality of life",
+              "meaning": "提高生活质量"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-3-wordblock-10",
+      "text": "The chart presents data concerning changes in per capita expenditure on culture, sports and leisure among residents of a city. As can be seen, per capita spending on culture and entertainment rose from 900 yuan in 2021 to 1,450 yuan in 2025. Meanwhile, the figure for sports and fitness increased from 400 yuan to 950 yuan during the same period.",
+      "textSha256": "de2562110bfc0940e9503a4084e32ecb9a88cbcd0d790762cfb7d0f617be4f5c",
+      "items": [
+        {
+          "id": "prediction-3-wordblock-10-w001",
+          "surface": "The",
+          "start": 0,
+          "end": 3,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w002",
+          "surface": "chart",
+          "start": 4,
+          "end": 9,
+          "detail": {
+            "lemma": "chart",
+            "ipa": "/tʃɑːrt/",
+            "pos": "n.",
+            "common": "图表",
+            "context": "图表，指题干中的文体消费图"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w003",
+          "surface": "presents",
+          "start": 10,
+          "end": 18,
+          "detail": {
+            "lemma": "present",
+            "ipa": "/prɪˈzents/",
+            "pos": "v.",
+            "common": "展示；呈现",
+            "context": "展示，指图表给出相关统计数据",
+            "form": "原形：present"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w004",
+          "surface": "data",
+          "start": 19,
+          "end": 23,
+          "detail": {
+            "lemma": "data",
+            "ipa": "/ˈdeɪtə/",
+            "pos": "n.",
+            "common": "数据；资料；信息",
+            "context": "数据，指图表中的统计信息"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w005",
+          "surface": "concerning",
+          "start": 24,
+          "end": 34,
+          "detail": {
+            "lemma": "concerning",
+            "ipa": "/kənˈsɜːrnɪŋ/",
+            "pos": "prep.",
+            "common": "关于；涉及；就……而言",
+            "context": "关于，引出图表涉及的内容"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w006",
+          "surface": "changes",
+          "start": 35,
+          "end": 42,
+          "detail": {
+            "lemma": "change",
+            "ipa": "/ˈtʃeɪndʒɪz/",
+            "pos": "n.",
+            "common": "变化；改变",
+            "context": "变化，指图表所示数量、比例或支出的变动",
+            "form": "原形：change"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w007",
+          "surface": "in",
+          "start": 43,
+          "end": 45,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……内；在……方面",
+            "context": "在……中；在……方面"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w008",
+          "surface": "per",
+          "start": 46,
+          "end": 49,
+          "detail": {
+            "lemma": "per",
+            "ipa": "/pər; pɜːr/",
+            "pos": "prep.",
+            "common": "每；按照",
+            "context": "每，与capita组成per capita，表示人均",
+            "phrase": {
+              "text": "per capita expenditure",
+              "meaning": "人均支出"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w009",
+          "surface": "capita",
+          "start": 50,
+          "end": 56,
+          "detail": {
+            "lemma": "capita",
+            "ipa": "/ˈkæpɪtə/",
+            "pos": "固定搭配成分",
+            "common": "用于per capita，表示“人均”",
+            "context": "与per连用，表示按每个人平均计算",
+            "phrase": {
+              "text": "per capita expenditure",
+              "meaning": "人均支出"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w010",
+          "surface": "expenditure",
+          "start": 57,
+          "end": 68,
+          "detail": {
+            "lemma": "expenditure",
+            "ipa": "/ɪkˈspendɪtʃər/",
+            "pos": "n.",
+            "common": "支出；花费",
+            "context": "支出，指居民平均用于文体休闲的消费金额",
+            "phrase": {
+              "text": "per capita expenditure",
+              "meaning": "人均支出"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w011",
+          "surface": "on",
+          "start": 69,
+          "end": 71,
+          "detail": {
+            "lemma": "on",
+            "ipa": "/ɑːn/",
+            "pos": "prep.",
+            "common": "在……上；关于；处于",
+            "context": "在……方面；关于；对……，取决于搭配"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w012",
+          "surface": "culture",
+          "start": 72,
+          "end": 79,
+          "detail": {
+            "lemma": "culture",
+            "ipa": "/ˈkʌltʃər/",
+            "pos": "n.",
+            "common": "文化",
+            "context": "文化，指文体休闲消费中的文化部分"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w013",
+          "surface": "sports",
+          "start": 81,
+          "end": 87,
+          "detail": {
+            "lemma": "sport",
+            "ipa": "/spɔːrts/",
+            "pos": "n.",
+            "common": "体育；运动",
+            "context": "体育，与fitness组成“体育健身”这一类别",
+            "form": "原形：sport"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w014",
+          "surface": "and",
+          "start": 88,
+          "end": 91,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w015",
+          "surface": "leisure",
+          "start": 92,
+          "end": 99,
+          "detail": {
+            "lemma": "leisure",
+            "ipa": "/ˈliːʒər/",
+            "pos": "n.",
+            "common": "闲暇；休闲",
+            "context": "休闲，指居民文化、体育等闲暇活动"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w016",
+          "surface": "among",
+          "start": 100,
+          "end": 105,
+          "detail": {
+            "lemma": "among",
+            "ipa": "/əˈmʌŋ/",
+            "pos": "prep.",
+            "common": "在……之中",
+            "context": "在……群体中，说明调查对象是某市居民"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w017",
+          "surface": "residents",
+          "start": 106,
+          "end": 115,
+          "detail": {
+            "lemma": "resident",
+            "ipa": "/ˈrezɪdənts/",
+            "pos": "n.",
+            "common": "居民",
+            "context": "居民，指居住在该城市或社区的人们",
+            "form": "原形：resident"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w018",
+          "surface": "of",
+          "start": 116,
+          "end": 118,
+          "detail": {
+            "lemma": "of",
+            "ipa": "/əv; ʌv/",
+            "pos": "prep.",
+            "common": "的；属于；关于",
+            "context": "的；关于，连接名词与其说明内容"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w019",
+          "surface": "a",
+          "start": 119,
+          "end": 120,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个（不定冠词）",
+            "context": "一；一个，表示非特指"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w020",
+          "surface": "city",
+          "start": 121,
+          "end": 125,
+          "detail": {
+            "lemma": "city",
+            "ipa": "/ˈsɪti/",
+            "pos": "n.",
+            "common": "城市",
+            "context": "城市，指统计数据来自的某个城市"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w021",
+          "surface": "As",
+          "start": 127,
+          "end": 129,
+          "detail": {
+            "lemma": "as",
+            "ipa": "/əz; æz/",
+            "pos": "conj.; prep.",
+            "common": "如同；作为；当……时",
+            "context": "如，在as can be seen中表示“可以看出”",
+            "phrase": {
+              "text": "As can be seen",
+              "meaning": "可以看出"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w022",
+          "surface": "can",
+          "start": 130,
+          "end": 133,
+          "detail": {
+            "lemma": "can",
+            "ipa": "/kən; kæn/",
+            "pos": "modal v.",
+            "common": "能；可以；可能",
+            "context": "能够，表示可能性或能力",
+            "phrase": {
+              "text": "As can be seen",
+              "meaning": "可以看出"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w023",
+          "surface": "be",
+          "start": 134,
+          "end": 136,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动或进行时",
+            "context": "构成被动语态，不单独译为“是”",
+            "phrase": {
+              "text": "As can be seen",
+              "meaning": "可以看出"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w024",
+          "surface": "seen",
+          "start": 137,
+          "end": 141,
+          "detail": {
+            "lemma": "see",
+            "ipa": "/siːn/",
+            "pos": "v.",
+            "common": "看见；看出；理解",
+            "context": "看出，是see的过去分词",
+            "phrase": {
+              "text": "As can be seen",
+              "meaning": "可以看出"
+            },
+            "form": "原形：see"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w025",
+          "surface": "per",
+          "start": 143,
+          "end": 146,
+          "detail": {
+            "lemma": "per",
+            "ipa": "/pər; pɜːr/",
+            "pos": "prep.",
+            "common": "每；按照",
+            "context": "每，与capita组成per capita，表示人均",
+            "phrase": {
+              "text": "per capita spending",
+              "meaning": "人均消费支出"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w026",
+          "surface": "capita",
+          "start": 147,
+          "end": 153,
+          "detail": {
+            "lemma": "capita",
+            "ipa": "/ˈkæpɪtə/",
+            "pos": "固定搭配成分",
+            "common": "用于per capita，表示“人均”",
+            "context": "与per连用，表示按每个人平均计算",
+            "phrase": {
+              "text": "per capita spending",
+              "meaning": "人均消费支出"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w027",
+          "surface": "spending",
+          "start": 154,
+          "end": 162,
+          "detail": {
+            "lemma": "spending",
+            "ipa": "/ˈspendɪŋ/",
+            "pos": "n.",
+            "common": "支出；消费",
+            "context": "支出，指居民用于文化娱乐和体育健身的消费",
+            "phrase": {
+              "text": "per capita spending",
+              "meaning": "人均消费支出"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w028",
+          "surface": "on",
+          "start": 163,
+          "end": 165,
+          "detail": {
+            "lemma": "on",
+            "ipa": "/ɑːn/",
+            "pos": "prep.",
+            "common": "在……上；关于；处于",
+            "context": "在……方面；关于；对……，取决于搭配"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w029",
+          "surface": "culture",
+          "start": 166,
+          "end": 173,
+          "detail": {
+            "lemma": "culture",
+            "ipa": "/ˈkʌltʃər/",
+            "pos": "n.",
+            "common": "文化",
+            "context": "文化，指文体休闲消费中的文化部分",
+            "phrase": {
+              "text": "culture and entertainment",
+              "meaning": "文化娱乐"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w030",
+          "surface": "and",
+          "start": 174,
+          "end": 177,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分",
+            "phrase": {
+              "text": "culture and entertainment",
+              "meaning": "文化娱乐"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w031",
+          "surface": "entertainment",
+          "start": 178,
+          "end": 191,
+          "detail": {
+            "lemma": "entertainment",
+            "ipa": "/ˌentərˈteɪnmənt/",
+            "pos": "n.",
+            "common": "娱乐",
+            "context": "娱乐，与culture组成“文化娱乐”这一支出类别",
+            "phrase": {
+              "text": "culture and entertainment",
+              "meaning": "文化娱乐"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w032",
+          "surface": "rose",
+          "start": 192,
+          "end": 196,
+          "detail": {
+            "lemma": "rise",
+            "ipa": "/roʊz/",
+            "pos": "v.",
+            "common": "上升；增长",
+            "context": "上升了，rise的过去式，说明数量或支出增长",
+            "form": "原形：rise"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w033",
+          "surface": "from",
+          "start": 197,
+          "end": 201,
+          "detail": {
+            "lemma": "from",
+            "ipa": "/frəm; frʌm/",
+            "pos": "prep.",
+            "common": "从；来自；与某些动词搭配引出对象",
+            "context": "从，表示图表数值增长前的起点"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w034",
+          "surface": "yuan",
+          "start": 206,
+          "end": 210,
+          "detail": {
+            "lemma": "yuan",
+            "ipa": "/juˈɑːn/",
+            "pos": "n.",
+            "common": "元（人民币单位）",
+            "context": "元，图表中消费支出的货币单位"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w035",
+          "surface": "in",
+          "start": 211,
+          "end": 213,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……内；在……方面",
+            "context": "在……中；在……方面"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w036",
+          "surface": "to",
+          "start": 219,
+          "end": 221,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "到，表示增长后的数值"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w037",
+          "surface": "yuan",
+          "start": 228,
+          "end": 232,
+          "detail": {
+            "lemma": "yuan",
+            "ipa": "/juˈɑːn/",
+            "pos": "n.",
+            "common": "元（人民币单位）",
+            "context": "元，图表中消费支出的货币单位"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w038",
+          "surface": "in",
+          "start": 233,
+          "end": 235,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……内；在……方面",
+            "context": "在……中；在……方面"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w039",
+          "surface": "Meanwhile",
+          "start": 242,
+          "end": 251,
+          "detail": {
+            "lemma": "meanwhile",
+            "ipa": "/ˈmiːnwaɪl/",
+            "pos": "adv.",
+            "common": "与此同时；同时",
+            "context": "与此同时，转向图表中的另一项数据"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w040",
+          "surface": "the",
+          "start": 253,
+          "end": 256,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w041",
+          "surface": "figure",
+          "start": 257,
+          "end": 263,
+          "detail": {
+            "lemma": "figure",
+            "ipa": "/ˈfɪɡjər/",
+            "pos": "n.",
+            "common": "数字；数值；人物；体形",
+            "context": "数值，这里指体育健身支出金额"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w042",
+          "surface": "for",
+          "start": 264,
+          "end": 267,
+          "detail": {
+            "lemma": "for",
+            "ipa": "/fər; fɔːr/",
+            "pos": "prep.",
+            "common": "对于；为了；对应于",
+            "context": "对于；对应于；用于，具体意思取决于搭配"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w043",
+          "surface": "sports",
+          "start": 268,
+          "end": 274,
+          "detail": {
+            "lemma": "sport",
+            "ipa": "/spɔːrts/",
+            "pos": "n.",
+            "common": "体育；运动",
+            "context": "体育，与fitness组成“体育健身”这一类别",
+            "phrase": {
+              "text": "sports and fitness",
+              "meaning": "体育健身"
+            },
+            "form": "原形：sport"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w044",
+          "surface": "and",
+          "start": 275,
+          "end": 278,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分",
+            "phrase": {
+              "text": "sports and fitness",
+              "meaning": "体育健身"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w045",
+          "surface": "fitness",
+          "start": 279,
+          "end": 286,
+          "detail": {
+            "lemma": "fitness",
+            "ipa": "/ˈfɪtnəs/",
+            "pos": "n.",
+            "common": "健康；健身；适合",
+            "context": "健身，指锻炼身体及相关设施或服务",
+            "phrase": {
+              "text": "sports and fitness",
+              "meaning": "体育健身"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w046",
+          "surface": "increased",
+          "start": 287,
+          "end": 296,
+          "detail": {
+            "lemma": "increase",
+            "ipa": "/ɪnˈkriːst/",
+            "pos": "v.",
+            "common": "增加；上升",
+            "context": "上升了，说明图表中比例或金额的增长",
+            "form": "原形：increase"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w047",
+          "surface": "from",
+          "start": 297,
+          "end": 301,
+          "detail": {
+            "lemma": "from",
+            "ipa": "/frəm; frʌm/",
+            "pos": "prep.",
+            "common": "从；来自；与某些动词搭配引出对象",
+            "context": "从，表示图表数值增长前的起点"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w048",
+          "surface": "yuan",
+          "start": 306,
+          "end": 310,
+          "detail": {
+            "lemma": "yuan",
+            "ipa": "/juˈɑːn/",
+            "pos": "n.",
+            "common": "元（人民币单位）",
+            "context": "元，图表中消费支出的货币单位"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w049",
+          "surface": "to",
+          "start": 311,
+          "end": 313,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "到，表示增长后的数值"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w050",
+          "surface": "yuan",
+          "start": 318,
+          "end": 322,
+          "detail": {
+            "lemma": "yuan",
+            "ipa": "/juˈɑːn/",
+            "pos": "n.",
+            "common": "元（人民币单位）",
+            "context": "元，图表中消费支出的货币单位"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w051",
+          "surface": "during",
+          "start": 323,
+          "end": 329,
+          "detail": {
+            "lemma": "during",
+            "ipa": "/ˈdʊrɪŋ/",
+            "pos": "prep.",
+            "common": "在……期间",
+            "context": "在……期间，表示数据变化发生的时间段",
+            "phrase": {
+              "text": "during the same period",
+              "meaning": "在同一时期"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w052",
+          "surface": "the",
+          "start": 330,
+          "end": 333,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译",
+            "phrase": {
+              "text": "during the same period",
+              "meaning": "在同一时期"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w053",
+          "surface": "same",
+          "start": 334,
+          "end": 338,
+          "detail": {
+            "lemma": "same",
+            "ipa": "/seɪm/",
+            "pos": "adj.",
+            "common": "相同的；同一的",
+            "context": "同一的，指与前一句相同的统计时期",
+            "phrase": {
+              "text": "during the same period",
+              "meaning": "在同一时期"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-10-w054",
+          "surface": "period",
+          "start": 339,
+          "end": 345,
+          "detail": {
+            "lemma": "period",
+            "ipa": "/ˈpɪriəd/",
+            "pos": "n.",
+            "common": "时期；期间",
+            "context": "时期，指前述2021年至2025年的时间段",
+            "phrase": {
+              "text": "during the same period",
+              "meaning": "在同一时期"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-3-wordblock-11",
+      "text": "Several forces have probably driven this trend. First and foremost, the increase in leisure spending can partly be explained by the tangible benefits, including enriching spiritual lives, relieving stress and improving quality of life. At the institutional level, supportive policies and sustained public investment have created favorable conditions for the expansion of cultural and fitness services. Equally important, changing attitudes and priorities regarding leisure have led residents to place greater emphasis on health and cultural experiences.",
+      "textSha256": "cdf1011dbb2052a541bf5c09b6b6c76af0202453c7b62537f7b85fc3fac06512",
+      "items": [
+        {
+          "id": "prediction-3-wordblock-11-w001",
+          "surface": "Several",
+          "start": 0,
+          "end": 7,
+          "detail": {
+            "lemma": "several",
+            "ipa": "/ˈsevrəl/",
+            "pos": "det.; pron.",
+            "common": "几个；若干",
+            "context": "若干；几个，修饰原因或因素"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w002",
+          "surface": "forces",
+          "start": 8,
+          "end": 14,
+          "detail": {
+            "lemma": "force",
+            "ipa": "/ˈfɔːrsɪz/",
+            "pos": "n.",
+            "common": "力量；推动因素",
+            "context": "推动因素，指共同促成这一趋势的多方面原因",
+            "form": "原形：force"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w003",
+          "surface": "have",
+          "start": 15,
+          "end": 19,
+          "detail": {
+            "lemma": "have",
+            "ipa": "/həv; hæv/",
+            "pos": "v.; aux.",
+            "common": "有；构成完成时",
+            "context": "助动词，与过去分词构成现在完成时"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w004",
+          "surface": "probably",
+          "start": 20,
+          "end": 28,
+          "detail": {
+            "lemma": "probably",
+            "ipa": "/ˈprɑːbəbli/",
+            "pos": "adv.",
+            "common": "很可能；大概",
+            "context": "很可能，对推动趋势的原因作合理推测"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w005",
+          "surface": "driven",
+          "start": 29,
+          "end": 35,
+          "detail": {
+            "lemma": "drive",
+            "ipa": "/ˈdrɪvən/",
+            "pos": "v.",
+            "common": "推动；驱使",
+            "context": "推动了，指多种力量共同促成这一趋势",
+            "form": "原形：drive"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w006",
+          "surface": "this",
+          "start": 36,
+          "end": 40,
+          "detail": {
+            "lemma": "this",
+            "ipa": "/ðɪs/",
+            "pos": "det.; pron.",
+            "common": "这个；这种",
+            "context": "这一，指图表呈现的上升趋势"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w007",
+          "surface": "trend",
+          "start": 41,
+          "end": 46,
+          "detail": {
+            "lemma": "trend",
+            "ipa": "/trend/",
+            "pos": "n.",
+            "common": "趋势；走向",
+            "context": "趋势，指设施、锻炼比例或消费支出上升的趋势"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w008",
+          "surface": "First",
+          "start": 48,
+          "end": 53,
+          "detail": {
+            "lemma": "first",
+            "ipa": "/fɜːrst/",
+            "pos": "adv.; adj.",
+            "common": "首先；第一（的）",
+            "context": "首先，在first and foremost中引出首要原因",
+            "phrase": {
+              "text": "First and foremost",
+              "meaning": "首先；首要的是"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w009",
+          "surface": "and",
+          "start": 54,
+          "end": 57,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分",
+            "phrase": {
+              "text": "First and foremost",
+              "meaning": "首先；首要的是"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w010",
+          "surface": "foremost",
+          "start": 58,
+          "end": 66,
+          "detail": {
+            "lemma": "foremost",
+            "ipa": "/ˈfɔːrmoʊst/",
+            "pos": "adv.",
+            "common": "首先；首要地",
+            "context": "首要地，在first and foremost中表示“首先”",
+            "phrase": {
+              "text": "First and foremost",
+              "meaning": "首先；首要的是"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w011",
+          "surface": "the",
+          "start": 68,
+          "end": 71,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w012",
+          "surface": "increase",
+          "start": 72,
+          "end": 80,
+          "detail": {
+            "lemma": "increase",
+            "ipa": "/ˈɪnkriːs/",
+            "pos": "n.",
+            "common": "增加；增长",
+            "context": "增长，指居民休闲消费支出的增加"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w013",
+          "surface": "in",
+          "start": 81,
+          "end": 83,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……内；在……方面",
+            "context": "在……中；在……方面"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w014",
+          "surface": "leisure",
+          "start": 84,
+          "end": 91,
+          "detail": {
+            "lemma": "leisure",
+            "ipa": "/ˈliːʒər/",
+            "pos": "n.",
+            "common": "闲暇；休闲",
+            "context": "休闲，指居民文化、体育等闲暇活动",
+            "phrase": {
+              "text": "leisure spending",
+              "meaning": "休闲消费支出"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w015",
+          "surface": "spending",
+          "start": 92,
+          "end": 100,
+          "detail": {
+            "lemma": "spending",
+            "ipa": "/ˈspendɪŋ/",
+            "pos": "n.",
+            "common": "支出；消费",
+            "context": "支出，指居民用于文化娱乐和体育健身的消费",
+            "phrase": {
+              "text": "leisure spending",
+              "meaning": "休闲消费支出"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w016",
+          "surface": "can",
+          "start": 101,
+          "end": 104,
+          "detail": {
+            "lemma": "can",
+            "ipa": "/kən; kæn/",
+            "pos": "modal v.",
+            "common": "能；可以；可能",
+            "context": "能够，表示可能性或能力",
+            "phrase": {
+              "text": "can partly be explained by",
+              "meaning": "可以部分归因于"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w017",
+          "surface": "partly",
+          "start": 105,
+          "end": 111,
+          "detail": {
+            "lemma": "partly",
+            "ipa": "/ˈpɑːrtli/",
+            "pos": "adv.",
+            "common": "部分地；在一定程度上",
+            "context": "部分地，表示这只是原因的一部分",
+            "phrase": {
+              "text": "can partly be explained by",
+              "meaning": "可以部分归因于"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w018",
+          "surface": "be",
+          "start": 112,
+          "end": 114,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动或进行时",
+            "context": "构成被动语态，不单独译为“是”",
+            "phrase": {
+              "text": "can partly be explained by",
+              "meaning": "可以部分归因于"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w019",
+          "surface": "explained",
+          "start": 115,
+          "end": 124,
+          "detail": {
+            "lemma": "explain",
+            "ipa": "/ɪkˈspleɪnd/",
+            "pos": "v.",
+            "common": "解释；说明；阐明",
+            "context": "得到解释，说明现象产生的原因",
+            "phrase": {
+              "text": "can partly be explained by",
+              "meaning": "可以部分归因于"
+            },
+            "form": "原形：explain"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w020",
+          "surface": "by",
+          "start": 125,
+          "end": 127,
+          "detail": {
+            "lemma": "by",
+            "ipa": "/baɪ/",
+            "pos": "prep.",
+            "common": "被；由；通过；在……旁",
+            "context": "由，在be explained by中引出原因",
+            "phrase": {
+              "text": "can partly be explained by",
+              "meaning": "可以部分归因于"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w021",
+          "surface": "the",
+          "start": 128,
+          "end": 131,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w022",
+          "surface": "tangible",
+          "start": 132,
+          "end": 140,
+          "detail": {
+            "lemma": "tangible",
+            "ipa": "/ˈtændʒəbəl/",
+            "pos": "adj.",
+            "common": "切实的；可感知的；有形的",
+            "context": "切实的、实实在在的，形容具体益处",
+            "phrase": {
+              "text": "tangible benefits",
+              "meaning": "切实的益处"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w023",
+          "surface": "benefits",
+          "start": 141,
+          "end": 149,
+          "detail": {
+            "lemma": "benefit",
+            "ipa": "/ˈbenɪfɪts/",
+            "pos": "n.",
+            "common": "好处；益处；利益",
+            "context": "益处，指健身或休闲活动带来的好处",
+            "phrase": {
+              "text": "tangible benefits",
+              "meaning": "切实的益处"
+            },
+            "form": "原形：benefit"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w024",
+          "surface": "including",
+          "start": 151,
+          "end": 160,
+          "detail": {
+            "lemma": "including",
+            "ipa": "/ɪnˈkluːdɪŋ/",
+            "pos": "prep.",
+            "common": "包括；包含在内",
+            "context": "包括，引出具体的益处"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w025",
+          "surface": "enriching",
+          "start": 161,
+          "end": 170,
+          "detail": {
+            "lemma": "enrich",
+            "ipa": "/ɪnˈrɪtʃɪŋ/",
+            "pos": "v.",
+            "common": "丰富；充实",
+            "context": "丰富，指使居民的精神生活更加充实",
+            "phrase": {
+              "text": "enriching spiritual lives",
+              "meaning": "丰富精神生活"
+            },
+            "form": "原形：enrich"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w026",
+          "surface": "spiritual",
+          "start": 171,
+          "end": 180,
+          "detail": {
+            "lemma": "spiritual",
+            "ipa": "/ˈspɪrɪtʃuəl/",
+            "pos": "adj.",
+            "common": "精神的；心灵的",
+            "context": "精神的，修饰lives，指人们的精神生活",
+            "phrase": {
+              "text": "enriching spiritual lives",
+              "meaning": "丰富精神生活"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w027",
+          "surface": "lives",
+          "start": 181,
+          "end": 186,
+          "detail": {
+            "lemma": "life",
+            "ipa": "/laɪvz/",
+            "pos": "n.",
+            "common": "生活；生命（复数）",
+            "context": "生活，是life的复数，指人们的精神生活",
+            "phrase": {
+              "text": "enriching spiritual lives",
+              "meaning": "丰富精神生活"
+            },
+            "form": "原形：life"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w028",
+          "surface": "relieving",
+          "start": 188,
+          "end": 197,
+          "detail": {
+            "lemma": "relieve",
+            "ipa": "/rɪˈliːvɪŋ/",
+            "pos": "v.",
+            "common": "缓解；减轻",
+            "context": "缓解，指减轻日常压力",
+            "phrase": {
+              "text": "relieving stress",
+              "meaning": "缓解压力"
+            },
+            "form": "原形：relieve"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w029",
+          "surface": "stress",
+          "start": 198,
+          "end": 204,
+          "detail": {
+            "lemma": "stress",
+            "ipa": "/stres/",
+            "pos": "n.",
+            "common": "压力；重音",
+            "context": "压力，指日常生活中的心理压力",
+            "phrase": {
+              "text": "relieving stress",
+              "meaning": "缓解压力"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w030",
+          "surface": "and",
+          "start": 205,
+          "end": 208,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w031",
+          "surface": "improving",
+          "start": 209,
+          "end": 218,
+          "detail": {
+            "lemma": "improve",
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "context": "提高，指改善生活质量",
+            "phrase": {
+              "text": "improving quality of life",
+              "meaning": "提高生活质量"
+            },
+            "form": "原形：improve"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w032",
+          "surface": "quality",
+          "start": 219,
+          "end": 226,
+          "detail": {
+            "lemma": "quality",
+            "ipa": "/ˈkwɑːləti/",
+            "pos": "n.",
+            "common": "质量；品质",
+            "context": "质量，指生活、设施或服务的好坏程度",
+            "phrase": {
+              "text": "improving quality of life",
+              "meaning": "提高生活质量"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w033",
+          "surface": "of",
+          "start": 227,
+          "end": 229,
+          "detail": {
+            "lemma": "of",
+            "ipa": "/əv; ʌv/",
+            "pos": "prep.",
+            "common": "的；属于；关于",
+            "context": "的；关于，连接名词与其说明内容",
+            "phrase": {
+              "text": "improving quality of life",
+              "meaning": "提高生活质量"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w034",
+          "surface": "life",
+          "start": 230,
+          "end": 234,
+          "detail": {
+            "lemma": "life",
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生活；生命",
+            "context": "生活，在quality of life中表示生活质量",
+            "phrase": {
+              "text": "improving quality of life",
+              "meaning": "提高生活质量"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w035",
+          "surface": "At",
+          "start": 236,
+          "end": 238,
+          "detail": {
+            "lemma": "at",
+            "ipa": "/ət; æt/",
+            "pos": "prep.",
+            "common": "在；以；处于",
+            "context": "在……层面，用于说明原因分析的角度",
+            "phrase": {
+              "text": "At the institutional level",
+              "meaning": "在制度层面"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w036",
+          "surface": "the",
+          "start": 239,
+          "end": 242,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译",
+            "phrase": {
+              "text": "At the institutional level",
+              "meaning": "在制度层面"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w037",
+          "surface": "institutional",
+          "start": 243,
+          "end": 256,
+          "detail": {
+            "lemma": "institutional",
+            "ipa": "/ˌɪnstɪˈtuːʃənəl/",
+            "pos": "adj.",
+            "common": "制度的；机构的",
+            "context": "制度的，指政策及公共投入这一层面",
+            "phrase": {
+              "text": "At the institutional level",
+              "meaning": "在制度层面"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w038",
+          "surface": "level",
+          "start": 257,
+          "end": 262,
+          "detail": {
+            "lemma": "level",
+            "ipa": "/ˈlevəl/",
+            "pos": "n.",
+            "common": "水平；层面",
+            "context": "层面，用于从制度或更深层原因分析趋势",
+            "phrase": {
+              "text": "At the institutional level",
+              "meaning": "在制度层面"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w039",
+          "surface": "supportive",
+          "start": 264,
+          "end": 274,
+          "detail": {
+            "lemma": "supportive",
+            "ipa": "/səˈpɔːrtɪv/",
+            "pos": "adj.",
+            "common": "支持的；给予帮助的",
+            "context": "支持性的，形容有助于文体服务发展的政策",
+            "phrase": {
+              "text": "supportive policies",
+              "meaning": "支持性政策"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w040",
+          "surface": "policies",
+          "start": 275,
+          "end": 283,
+          "detail": {
+            "lemma": "policy",
+            "ipa": "/ˈpɑːləsiz/",
+            "pos": "n.",
+            "common": "政策；方针",
+            "context": "政策，指支持社区健身或文体服务发展的政策",
+            "phrase": {
+              "text": "supportive policies",
+              "meaning": "支持性政策"
+            },
+            "form": "原形：policy"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w041",
+          "surface": "and",
+          "start": 284,
+          "end": 287,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w042",
+          "surface": "sustained",
+          "start": 288,
+          "end": 297,
+          "detail": {
+            "lemma": "sustain",
+            "ipa": "/səˈsteɪnd/",
+            "pos": "adj.; v.",
+            "common": "持续的；维持",
+            "context": "持续的，指公共投入保持不断或益处得以持续",
+            "phrase": {
+              "text": "sustained public investment",
+              "meaning": "持续的公共投入"
+            },
+            "form": "原形：sustain"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w043",
+          "surface": "public",
+          "start": 298,
+          "end": 304,
+          "detail": {
+            "lemma": "public",
+            "ipa": "/ˈpʌblɪk/",
+            "pos": "adj.",
+            "common": "公共的；公众的",
+            "context": "公共的，指政府或公共部门的资源投入",
+            "phrase": {
+              "text": "sustained public investment",
+              "meaning": "持续的公共投入"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w044",
+          "surface": "investment",
+          "start": 305,
+          "end": 315,
+          "detail": {
+            "lemma": "investment",
+            "ipa": "/ɪnˈvestmənt/",
+            "pos": "n.",
+            "common": "投资；投入",
+            "context": "投入，指公共部门持续投入资金和资源",
+            "phrase": {
+              "text": "sustained public investment",
+              "meaning": "持续的公共投入"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w045",
+          "surface": "have",
+          "start": 316,
+          "end": 320,
+          "detail": {
+            "lemma": "have",
+            "ipa": "/həv; hæv/",
+            "pos": "v.; aux.",
+            "common": "有；构成完成时",
+            "context": "助动词，与过去分词构成现在完成时"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w046",
+          "surface": "created",
+          "start": 321,
+          "end": 328,
+          "detail": {
+            "lemma": "create",
+            "ipa": "/kriˈeɪtɪd/",
+            "pos": "v.",
+            "common": "创造；产生",
+            "context": "创造了，指政策和公共投入创造有利条件",
+            "form": "原形：create"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w047",
+          "surface": "favorable",
+          "start": 329,
+          "end": 338,
+          "detail": {
+            "lemma": "favorable",
+            "ipa": "/ˈfeɪvərəbəl/",
+            "pos": "adj.",
+            "common": "有利的；赞同的",
+            "context": "有利的，形容支持服务扩展的条件",
+            "phrase": {
+              "text": "favorable conditions",
+              "meaning": "有利条件"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w048",
+          "surface": "conditions",
+          "start": 339,
+          "end": 349,
+          "detail": {
+            "lemma": "condition",
+            "ipa": "/kənˈdɪʃənz/",
+            "pos": "n.",
+            "common": "条件；状况",
+            "context": "条件，指有利于服务扩展的政策与投入环境",
+            "phrase": {
+              "text": "favorable conditions",
+              "meaning": "有利条件"
+            },
+            "form": "原形：condition"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w049",
+          "surface": "for",
+          "start": 350,
+          "end": 353,
+          "detail": {
+            "lemma": "for",
+            "ipa": "/fər; fɔːr/",
+            "pos": "prep.",
+            "common": "对于；为了；对应于",
+            "context": "对于；对应于；用于，具体意思取决于搭配"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w050",
+          "surface": "the",
+          "start": 354,
+          "end": 357,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w051",
+          "surface": "expansion",
+          "start": 358,
+          "end": 367,
+          "detail": {
+            "lemma": "expansion",
+            "ipa": "/ɪkˈspænʃən/",
+            "pos": "n.",
+            "common": "扩展；扩大",
+            "context": "扩展，指健身设施或文体服务的规模扩大"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w052",
+          "surface": "of",
+          "start": 368,
+          "end": 370,
+          "detail": {
+            "lemma": "of",
+            "ipa": "/əv; ʌv/",
+            "pos": "prep.",
+            "common": "的；属于；关于",
+            "context": "的；关于，连接名词与其说明内容"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w053",
+          "surface": "cultural",
+          "start": 371,
+          "end": 379,
+          "detail": {
+            "lemma": "cultural",
+            "ipa": "/ˈkʌltʃərəl/",
+            "pos": "adj.",
+            "common": "文化的",
+            "context": "文化的，修饰服务、活动或体验"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w054",
+          "surface": "and",
+          "start": 380,
+          "end": 383,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w055",
+          "surface": "fitness",
+          "start": 384,
+          "end": 391,
+          "detail": {
+            "lemma": "fitness",
+            "ipa": "/ˈfɪtnəs/",
+            "pos": "n.",
+            "common": "健康；健身；适合",
+            "context": "健身，指锻炼身体及相关设施或服务"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w056",
+          "surface": "services",
+          "start": 392,
+          "end": 400,
+          "detail": {
+            "lemma": "service",
+            "ipa": "/ˈsɜːrvɪsɪz/",
+            "pos": "n.",
+            "common": "服务；服务业；公共事业",
+            "context": "服务，指社区健身或文化休闲服务",
+            "form": "原形：service"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w057",
+          "surface": "Equally",
+          "start": 402,
+          "end": 409,
+          "detail": {
+            "lemma": "equally",
+            "ipa": "/ˈiːkwəli/",
+            "pos": "adv.",
+            "common": "同样地；同等地",
+            "context": "同样地，强调另一个原因也很重要",
+            "phrase": {
+              "text": "Equally important",
+              "meaning": "同样重要的是"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w058",
+          "surface": "important",
+          "start": 410,
+          "end": 419,
+          "detail": {
+            "lemma": "important",
+            "ipa": "/ɪmˈpɔːrtənt/",
+            "pos": "adj.",
+            "common": "重要的；有重大影响的",
+            "context": "重要的，强调原因的重要性",
+            "phrase": {
+              "text": "Equally important",
+              "meaning": "同样重要的是"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w059",
+          "surface": "changing",
+          "start": 421,
+          "end": 429,
+          "detail": {
+            "lemma": "change",
+            "ipa": "/ˈtʃeɪndʒɪŋ/",
+            "pos": "adj.",
+            "common": "变化中的；不断改变的",
+            "context": "变化中的，修饰态度和关注重点",
+            "phrase": {
+              "text": "changing attitudes and priorities",
+              "meaning": "变化中的态度与关注重点"
+            },
+            "form": "原形：change"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w060",
+          "surface": "attitudes",
+          "start": 430,
+          "end": 439,
+          "detail": {
+            "lemma": "attitude",
+            "ipa": "/ˈætɪtuːdz/",
+            "pos": "n.",
+            "common": "态度；看法；姿态",
+            "context": "态度，指居民对健身或休闲的看法",
+            "phrase": {
+              "text": "changing attitudes and priorities",
+              "meaning": "变化中的态度与关注重点"
+            },
+            "form": "原形：attitude"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w061",
+          "surface": "and",
+          "start": 440,
+          "end": 443,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分",
+            "phrase": {
+              "text": "changing attitudes and priorities",
+              "meaning": "变化中的态度与关注重点"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w062",
+          "surface": "priorities",
+          "start": 444,
+          "end": 454,
+          "detail": {
+            "lemma": "priority",
+            "ipa": "/praɪˈɔːrətiz/",
+            "pos": "n.",
+            "common": "优先事项；优先权；重点",
+            "context": "关注重点，指居民优先考虑的健康或休闲需要",
+            "phrase": {
+              "text": "changing attitudes and priorities",
+              "meaning": "变化中的态度与关注重点"
+            },
+            "form": "原形：priority"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w063",
+          "surface": "regarding",
+          "start": 455,
+          "end": 464,
+          "detail": {
+            "lemma": "regarding",
+            "ipa": "/rɪˈɡɑːrdɪŋ/",
+            "pos": "prep.",
+            "common": "关于；就……而言；涉及",
+            "context": "关于，说明态度或关注重点涉及的方面"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w064",
+          "surface": "leisure",
+          "start": 465,
+          "end": 472,
+          "detail": {
+            "lemma": "leisure",
+            "ipa": "/ˈliːʒər/",
+            "pos": "n.",
+            "common": "闲暇；休闲",
+            "context": "休闲，指居民文化、体育等闲暇活动"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w065",
+          "surface": "have",
+          "start": 473,
+          "end": 477,
+          "detail": {
+            "lemma": "have",
+            "ipa": "/həv; hæv/",
+            "pos": "v.; aux.",
+            "common": "有；构成完成时",
+            "context": "助动词，与过去分词构成现在完成时"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w066",
+          "surface": "led",
+          "start": 478,
+          "end": 481,
+          "detail": {
+            "lemma": "lead",
+            "ipa": "/led/",
+            "pos": "v.",
+            "common": "导致了；引领了",
+            "context": "促使、导致，是lead的过去分词",
+            "form": "原形：lead"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w067",
+          "surface": "residents",
+          "start": 482,
+          "end": 491,
+          "detail": {
+            "lemma": "resident",
+            "ipa": "/ˈrezɪdənts/",
+            "pos": "n.",
+            "common": "居民",
+            "context": "居民，指居住在该城市或社区的人们",
+            "form": "原形：resident"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w068",
+          "surface": "to",
+          "start": 492,
+          "end": 494,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "不定式标记，后接动词原形"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w069",
+          "surface": "place",
+          "start": 495,
+          "end": 500,
+          "detail": {
+            "lemma": "place",
+            "ipa": "/pleɪs/",
+            "pos": "v.",
+            "common": "放置；安置；给予",
+            "context": "在place emphasis on中表示“重视”",
+            "phrase": {
+              "text": "place greater emphasis on",
+              "meaning": "更加重视"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w070",
+          "surface": "greater",
+          "start": 501,
+          "end": 508,
+          "detail": {
+            "lemma": "great",
+            "ipa": "/ˈɡreɪtər/",
+            "pos": "adj.",
+            "common": "更大的；大的；程度高的；重要的；出色的",
+            "context": "更大的；更多的，修饰努力或重视程度",
+            "phrase": {
+              "text": "place greater emphasis on",
+              "meaning": "更加重视"
+            },
+            "form": "原形：great"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w071",
+          "surface": "emphasis",
+          "start": 509,
+          "end": 517,
+          "detail": {
+            "lemma": "emphasis",
+            "ipa": "/ˈemfəsɪs/",
+            "pos": "n.",
+            "common": "重视；强调；重点",
+            "context": "重视，指居民更加关注健康或文化体验",
+            "phrase": {
+              "text": "place greater emphasis on",
+              "meaning": "更加重视"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w072",
+          "surface": "on",
+          "start": 518,
+          "end": 520,
+          "detail": {
+            "lemma": "on",
+            "ipa": "/ɑːn/",
+            "pos": "prep.",
+            "common": "在……上；关于；处于",
+            "context": "在……方面；关于；对……，取决于搭配",
+            "phrase": {
+              "text": "place greater emphasis on",
+              "meaning": "更加重视"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w073",
+          "surface": "health",
+          "start": 521,
+          "end": 527,
+          "detail": {
+            "lemma": "health",
+            "ipa": "/helθ/",
+            "pos": "n.",
+            "common": "健康",
+            "context": "健康，指居民的身体健康及对健康的重视"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w074",
+          "surface": "and",
+          "start": 528,
+          "end": 531,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w075",
+          "surface": "cultural",
+          "start": 532,
+          "end": 540,
+          "detail": {
+            "lemma": "cultural",
+            "ipa": "/ˈkʌltʃərəl/",
+            "pos": "adj.",
+            "common": "文化的",
+            "context": "文化的，修饰服务、活动或体验",
+            "phrase": {
+              "text": "cultural experiences",
+              "meaning": "文化体验"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-11-w076",
+          "surface": "experiences",
+          "start": 541,
+          "end": 552,
+          "detail": {
+            "lemma": "experience",
+            "ipa": "/ɪkˈspɪriənsɪz/",
+            "pos": "n.",
+            "common": "经历；体验",
+            "context": "体验，指居民参与文化活动获得的体验",
+            "phrase": {
+              "text": "cultural experiences",
+              "meaning": "文化体验"
+            },
+            "form": "原形：experience"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-3-wordblock-12",
+      "text": "Overall, the trend shown in the chart offers useful insight into the steady growth in leisure spending. Going forward, greater efforts should be made to improve leisure services for residents, so that residents' diverse needs can be better met.",
+      "textSha256": "2da6c8149fb2792f9cd2e75fb98d3c0654da92a9a70ce3bd2c6155d297664925",
+      "items": [
+        {
+          "id": "prediction-3-wordblock-12-w001",
+          "surface": "Overall",
+          "start": 0,
+          "end": 7,
+          "detail": {
+            "lemma": "overall",
+            "ipa": "/ˌoʊvərˈɔːl/",
+            "pos": "adv.",
+            "common": "总的来说；总体上；大体上",
+            "context": "总体而言，引出总结"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w002",
+          "surface": "the",
+          "start": 9,
+          "end": 12,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w003",
+          "surface": "trend",
+          "start": 13,
+          "end": 18,
+          "detail": {
+            "lemma": "trend",
+            "ipa": "/trend/",
+            "pos": "n.",
+            "common": "趋势；走向",
+            "context": "趋势，指设施、锻炼比例或消费支出上升的趋势"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w004",
+          "surface": "shown",
+          "start": 19,
+          "end": 24,
+          "detail": {
+            "lemma": "show",
+            "ipa": "/ʃoʊn/",
+            "pos": "v.",
+            "common": "展示；表明；显示",
+            "context": "呈现、展示，是show的过去分词",
+            "form": "原形：show"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w005",
+          "surface": "in",
+          "start": 25,
+          "end": 27,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……内；在……方面",
+            "context": "在……中；在……方面"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w006",
+          "surface": "the",
+          "start": 28,
+          "end": 31,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w007",
+          "surface": "chart",
+          "start": 32,
+          "end": 37,
+          "detail": {
+            "lemma": "chart",
+            "ipa": "/tʃɑːrt/",
+            "pos": "n.",
+            "common": "图表",
+            "context": "图表，指题干中的文体消费图"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w008",
+          "surface": "offers",
+          "start": 38,
+          "end": 44,
+          "detail": {
+            "lemma": "offer",
+            "ipa": "/ˈɔːfərz/",
+            "pos": "v.",
+            "common": "提供；给予；提出",
+            "context": "提供、带来，第三人称单数形式",
+            "phrase": {
+              "text": "offers useful insight into",
+              "meaning": "有助于深入理解"
+            },
+            "form": "原形：offer"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w009",
+          "surface": "useful",
+          "start": 45,
+          "end": 51,
+          "detail": {
+            "lemma": "useful",
+            "ipa": "/ˈjuːsfəl/",
+            "pos": "adj.",
+            "common": "有用的；有益的；实用的",
+            "context": "有帮助的，形容图表提供的认识",
+            "phrase": {
+              "text": "offers useful insight into",
+              "meaning": "有助于深入理解"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w010",
+          "surface": "insight",
+          "start": 52,
+          "end": 59,
+          "detail": {
+            "lemma": "insight",
+            "ipa": "/ˈɪnsaɪt/",
+            "pos": "n.",
+            "common": "洞察力；深刻见解；深入理解",
+            "context": "深入理解，指图表带来的认识",
+            "phrase": {
+              "text": "offers useful insight into",
+              "meaning": "有助于深入理解"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w011",
+          "surface": "into",
+          "start": 60,
+          "end": 64,
+          "detail": {
+            "lemma": "into",
+            "ipa": "/ˈɪntuː/",
+            "pos": "prep.",
+            "common": "进入；对……；到……里面",
+            "context": "关于、对……，与insight连用表示对某事的理解",
+            "phrase": {
+              "text": "offers useful insight into",
+              "meaning": "有助于深入理解"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w012",
+          "surface": "the",
+          "start": 65,
+          "end": 68,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w013",
+          "surface": "steady",
+          "start": 69,
+          "end": 75,
+          "detail": {
+            "lemma": "steady",
+            "ipa": "/ˈstedi/",
+            "pos": "adj.",
+            "common": "稳定的；持续的",
+            "context": "持续的，形容休闲消费支出的稳定增长",
+            "phrase": {
+              "text": "steady growth",
+              "meaning": "持续增长"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w014",
+          "surface": "growth",
+          "start": 76,
+          "end": 82,
+          "detail": {
+            "lemma": "growth",
+            "ipa": "/ɡroʊθ/",
+            "pos": "n.",
+            "common": "增长；成长；发展",
+            "context": "增长，指休闲消费支出的增长",
+            "phrase": {
+              "text": "steady growth",
+              "meaning": "持续增长"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w015",
+          "surface": "in",
+          "start": 83,
+          "end": 85,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……内；在……方面",
+            "context": "在……中；在……方面"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w016",
+          "surface": "leisure",
+          "start": 86,
+          "end": 93,
+          "detail": {
+            "lemma": "leisure",
+            "ipa": "/ˈliːʒər/",
+            "pos": "n.",
+            "common": "闲暇；休闲",
+            "context": "休闲，指居民文化、体育等闲暇活动",
+            "phrase": {
+              "text": "leisure spending",
+              "meaning": "休闲消费支出"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w017",
+          "surface": "spending",
+          "start": 94,
+          "end": 102,
+          "detail": {
+            "lemma": "spending",
+            "ipa": "/ˈspendɪŋ/",
+            "pos": "n.",
+            "common": "支出；消费",
+            "context": "支出，指居民用于文化娱乐和体育健身的消费",
+            "phrase": {
+              "text": "leisure spending",
+              "meaning": "休闲消费支出"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w018",
+          "surface": "Going",
+          "start": 104,
+          "end": 109,
+          "detail": {
+            "lemma": "go",
+            "ipa": "/ɡoʊɪŋ/",
+            "pos": "v.",
+            "common": "去；前往；进行；进展",
+            "context": "在going forward中表示“今后”",
+            "phrase": {
+              "text": "Going forward",
+              "meaning": "今后；展望未来"
+            },
+            "form": "原形：go"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w019",
+          "surface": "forward",
+          "start": 110,
+          "end": 117,
+          "detail": {
+            "lemma": "forward",
+            "ipa": "/ˈfɔːrwərd/",
+            "pos": "adv.",
+            "common": "向前；向未来；往前",
+            "context": "向前、今后，在going forward中指未来",
+            "phrase": {
+              "text": "Going forward",
+              "meaning": "今后；展望未来"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w020",
+          "surface": "greater",
+          "start": 119,
+          "end": 126,
+          "detail": {
+            "lemma": "great",
+            "ipa": "/ˈɡreɪtər/",
+            "pos": "adj.",
+            "common": "更大的；大的；程度高的；重要的；出色的",
+            "context": "更大的；更多的，修饰努力或重视程度",
+            "phrase": {
+              "text": "greater efforts should be made",
+              "meaning": "应作出更大的努力"
+            },
+            "form": "原形：great"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w021",
+          "surface": "efforts",
+          "start": 127,
+          "end": 134,
+          "detail": {
+            "lemma": "effort",
+            "ipa": "/ˈefərts/",
+            "pos": "n.",
+            "common": "努力；尝试；力气",
+            "context": "努力，指改善设施和文体休闲服务的行动",
+            "phrase": {
+              "text": "greater efforts should be made",
+              "meaning": "应作出更大的努力"
+            },
+            "form": "原形：effort"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w022",
+          "surface": "should",
+          "start": 135,
+          "end": 141,
+          "detail": {
+            "lemma": "should",
+            "ipa": "/ʃəd; ʃʊd/",
+            "pos": "modal v.",
+            "common": "应该；应当",
+            "context": "应当，表示建议",
+            "phrase": {
+              "text": "greater efforts should be made",
+              "meaning": "应作出更大的努力"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w023",
+          "surface": "be",
+          "start": 142,
+          "end": 144,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动或进行时",
+            "context": "构成被动语态，不单独译为“是”",
+            "phrase": {
+              "text": "greater efforts should be made",
+              "meaning": "应作出更大的努力"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w024",
+          "surface": "made",
+          "start": 145,
+          "end": 149,
+          "detail": {
+            "lemma": "make",
+            "ipa": "/meɪd/",
+            "pos": "v.",
+            "common": "制作；使；让；作出",
+            "context": "与efforts搭配，表示作出努力",
+            "phrase": {
+              "text": "greater efforts should be made",
+              "meaning": "应作出更大的努力"
+            },
+            "form": "原形：make"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w025",
+          "surface": "to",
+          "start": 150,
+          "end": 152,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "不定式标记，后接动词原形"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w026",
+          "surface": "improve",
+          "start": 153,
+          "end": 160,
+          "detail": {
+            "lemma": "improve",
+            "ipa": "/ɪmˈpruːv/",
+            "pos": "v.",
+            "common": "改善；提高",
+            "context": "改善，指提升设施质量、使用便利性或休闲服务"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w027",
+          "surface": "leisure",
+          "start": 161,
+          "end": 168,
+          "detail": {
+            "lemma": "leisure",
+            "ipa": "/ˈliːʒər/",
+            "pos": "n.",
+            "common": "闲暇；休闲",
+            "context": "休闲，指居民文化、体育等闲暇活动",
+            "phrase": {
+              "text": "leisure services",
+              "meaning": "休闲服务"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w028",
+          "surface": "services",
+          "start": 169,
+          "end": 177,
+          "detail": {
+            "lemma": "service",
+            "ipa": "/ˈsɜːrvɪsɪz/",
+            "pos": "n.",
+            "common": "服务；服务业；公共事业",
+            "context": "服务，指社区健身或文化休闲服务",
+            "phrase": {
+              "text": "leisure services",
+              "meaning": "休闲服务"
+            },
+            "form": "原形：service"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w029",
+          "surface": "for",
+          "start": 178,
+          "end": 181,
+          "detail": {
+            "lemma": "for",
+            "ipa": "/fər; fɔːr/",
+            "pos": "prep.",
+            "common": "对于；为了；对应于",
+            "context": "对于；对应于；用于，具体意思取决于搭配"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w030",
+          "surface": "residents",
+          "start": 182,
+          "end": 191,
+          "detail": {
+            "lemma": "resident",
+            "ipa": "/ˈrezɪdənts/",
+            "pos": "n.",
+            "common": "居民",
+            "context": "居民，指居住在该城市或社区的人们",
+            "form": "原形：resident"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w031",
+          "surface": "so",
+          "start": 193,
+          "end": 195,
+          "detail": {
+            "lemma": "so",
+            "ipa": "/soʊ/",
+            "pos": "adv.; conj.",
+            "common": "如此；因此；以便",
+            "context": "与that连用，表示“从而；以便”",
+            "phrase": {
+              "text": "so that",
+              "meaning": "从而；以便"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w032",
+          "surface": "that",
+          "start": 196,
+          "end": 200,
+          "detail": {
+            "lemma": "that",
+            "ipa": "/ðət; ðæt/",
+            "pos": "conj.; det.; pron.",
+            "common": "引导从句；那个",
+            "context": "与so组成so that，引出目的或结果",
+            "phrase": {
+              "text": "so that",
+              "meaning": "从而；以便"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w033",
+          "surface": "residents'",
+          "start": 201,
+          "end": 211,
+          "detail": {
+            "lemma": "resident",
+            "ipa": "/ˈrezɪdənts/",
+            "pos": "n. 所有格",
+            "common": "居民的",
+            "context": "居民的，修饰其需求",
+            "form": "原形：resident"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w034",
+          "surface": "diverse",
+          "start": 212,
+          "end": 219,
+          "detail": {
+            "lemma": "diverse",
+            "ipa": "/daɪˈvɜːrs/",
+            "pos": "adj.",
+            "common": "多样的；不同的",
+            "context": "多样化的，形容居民各不相同的需求",
+            "phrase": {
+              "text": "diverse needs",
+              "meaning": "多样化需求"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w035",
+          "surface": "needs",
+          "start": 220,
+          "end": 225,
+          "detail": {
+            "lemma": "need",
+            "ipa": "/niːdz/",
+            "pos": "n.",
+            "common": "需要；需求（复数）",
+            "context": "需求，指居民多种不同的休闲需求",
+            "phrase": {
+              "text": "diverse needs",
+              "meaning": "多样化需求"
+            },
+            "form": "原形：need"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w036",
+          "surface": "can",
+          "start": 226,
+          "end": 229,
+          "detail": {
+            "lemma": "can",
+            "ipa": "/kən; kæn/",
+            "pos": "modal v.",
+            "common": "能；可以；可能",
+            "context": "能够，表示可能性或能力"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w037",
+          "surface": "be",
+          "start": 230,
+          "end": 232,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动或进行时",
+            "context": "构成被动语态，不单独译为“是”"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w038",
+          "surface": "better",
+          "start": 233,
+          "end": 239,
+          "detail": {
+            "lemma": "better",
+            "ipa": "/ˈbetər/",
+            "pos": "adv.",
+            "common": "更好地；更充分地",
+            "context": "更好地，指需求得到更充分满足",
+            "phrase": {
+              "text": "better met",
+              "meaning": "得到更好的满足"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-12-w039",
+          "surface": "met",
+          "start": 240,
+          "end": 243,
+          "detail": {
+            "lemma": "meet",
+            "ipa": "/met/",
+            "pos": "v.",
+            "common": "满足；遇见",
+            "context": "得到满足，指居民多样化需求得到满足",
+            "phrase": {
+              "text": "better met",
+              "meaning": "得到更好的满足"
+            },
+            "form": "原形：meet"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-3-wordblock-13",
+      "text": "The chart presents data concerning changes in per capita expenditure on culture, sports and leisure among residents of a city. As can be seen, per capita spending on culture and entertainment rose from 900 yuan in 2021 to 1,450 yuan in 2025. Meanwhile, the figure for sports and fitness increased from 400 yuan to 950 yuan during the same period.",
+      "textSha256": "de2562110bfc0940e9503a4084e32ecb9a88cbcd0d790762cfb7d0f617be4f5c",
+      "items": [
+        {
+          "id": "prediction-3-wordblock-13-w001",
+          "surface": "The",
+          "start": 0,
+          "end": 3,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w002",
+          "surface": "chart",
+          "start": 4,
+          "end": 9,
+          "detail": {
+            "lemma": "chart",
+            "ipa": "/tʃɑːrt/",
+            "pos": "n.",
+            "common": "图表",
+            "context": "图表，指题干中的文体消费图"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w003",
+          "surface": "presents",
+          "start": 10,
+          "end": 18,
+          "detail": {
+            "lemma": "present",
+            "ipa": "/prɪˈzents/",
+            "pos": "v.",
+            "common": "展示；呈现",
+            "context": "展示，指图表给出相关统计数据",
+            "form": "原形：present"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w004",
+          "surface": "data",
+          "start": 19,
+          "end": 23,
+          "detail": {
+            "lemma": "data",
+            "ipa": "/ˈdeɪtə/",
+            "pos": "n.",
+            "common": "数据；资料；信息",
+            "context": "数据，指图表中的统计信息"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w005",
+          "surface": "concerning",
+          "start": 24,
+          "end": 34,
+          "detail": {
+            "lemma": "concerning",
+            "ipa": "/kənˈsɜːrnɪŋ/",
+            "pos": "prep.",
+            "common": "关于；涉及；就……而言",
+            "context": "关于，引出图表涉及的内容"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w006",
+          "surface": "changes",
+          "start": 35,
+          "end": 42,
+          "detail": {
+            "lemma": "change",
+            "ipa": "/ˈtʃeɪndʒɪz/",
+            "pos": "n.",
+            "common": "变化；改变",
+            "context": "变化，指图表所示数量、比例或支出的变动",
+            "form": "原形：change"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w007",
+          "surface": "in",
+          "start": 43,
+          "end": 45,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……内；在……方面",
+            "context": "在……中；在……方面"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w008",
+          "surface": "per",
+          "start": 46,
+          "end": 49,
+          "detail": {
+            "lemma": "per",
+            "ipa": "/pər; pɜːr/",
+            "pos": "prep.",
+            "common": "每；按照",
+            "context": "每，与capita组成per capita，表示人均",
+            "phrase": {
+              "text": "per capita expenditure",
+              "meaning": "人均支出"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w009",
+          "surface": "capita",
+          "start": 50,
+          "end": 56,
+          "detail": {
+            "lemma": "capita",
+            "ipa": "/ˈkæpɪtə/",
+            "pos": "固定搭配成分",
+            "common": "用于per capita，表示“人均”",
+            "context": "与per连用，表示按每个人平均计算",
+            "phrase": {
+              "text": "per capita expenditure",
+              "meaning": "人均支出"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w010",
+          "surface": "expenditure",
+          "start": 57,
+          "end": 68,
+          "detail": {
+            "lemma": "expenditure",
+            "ipa": "/ɪkˈspendɪtʃər/",
+            "pos": "n.",
+            "common": "支出；花费",
+            "context": "支出，指居民平均用于文体休闲的消费金额",
+            "phrase": {
+              "text": "per capita expenditure",
+              "meaning": "人均支出"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w011",
+          "surface": "on",
+          "start": 69,
+          "end": 71,
+          "detail": {
+            "lemma": "on",
+            "ipa": "/ɑːn/",
+            "pos": "prep.",
+            "common": "在……上；关于；处于",
+            "context": "在……方面；关于；对……，取决于搭配"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w012",
+          "surface": "culture",
+          "start": 72,
+          "end": 79,
+          "detail": {
+            "lemma": "culture",
+            "ipa": "/ˈkʌltʃər/",
+            "pos": "n.",
+            "common": "文化",
+            "context": "文化，指文体休闲消费中的文化部分"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w013",
+          "surface": "sports",
+          "start": 81,
+          "end": 87,
+          "detail": {
+            "lemma": "sport",
+            "ipa": "/spɔːrts/",
+            "pos": "n.",
+            "common": "体育；运动",
+            "context": "体育，与fitness组成“体育健身”这一类别",
+            "form": "原形：sport"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w014",
+          "surface": "and",
+          "start": 88,
+          "end": 91,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w015",
+          "surface": "leisure",
+          "start": 92,
+          "end": 99,
+          "detail": {
+            "lemma": "leisure",
+            "ipa": "/ˈliːʒər/",
+            "pos": "n.",
+            "common": "闲暇；休闲",
+            "context": "休闲，指居民文化、体育等闲暇活动"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w016",
+          "surface": "among",
+          "start": 100,
+          "end": 105,
+          "detail": {
+            "lemma": "among",
+            "ipa": "/əˈmʌŋ/",
+            "pos": "prep.",
+            "common": "在……之中",
+            "context": "在……群体中，说明调查对象是某市居民"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w017",
+          "surface": "residents",
+          "start": 106,
+          "end": 115,
+          "detail": {
+            "lemma": "resident",
+            "ipa": "/ˈrezɪdənts/",
+            "pos": "n.",
+            "common": "居民",
+            "context": "居民，指居住在该城市或社区的人们",
+            "form": "原形：resident"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w018",
+          "surface": "of",
+          "start": 116,
+          "end": 118,
+          "detail": {
+            "lemma": "of",
+            "ipa": "/əv; ʌv/",
+            "pos": "prep.",
+            "common": "的；属于；关于",
+            "context": "的；关于，连接名词与其说明内容"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w019",
+          "surface": "a",
+          "start": 119,
+          "end": 120,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个（不定冠词）",
+            "context": "一；一个，表示非特指"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w020",
+          "surface": "city",
+          "start": 121,
+          "end": 125,
+          "detail": {
+            "lemma": "city",
+            "ipa": "/ˈsɪti/",
+            "pos": "n.",
+            "common": "城市",
+            "context": "城市，指统计数据来自的某个城市"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w021",
+          "surface": "As",
+          "start": 127,
+          "end": 129,
+          "detail": {
+            "lemma": "as",
+            "ipa": "/əz; æz/",
+            "pos": "conj.; prep.",
+            "common": "如同；作为；当……时",
+            "context": "如，在as can be seen中表示“可以看出”",
+            "phrase": {
+              "text": "As can be seen",
+              "meaning": "可以看出"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w022",
+          "surface": "can",
+          "start": 130,
+          "end": 133,
+          "detail": {
+            "lemma": "can",
+            "ipa": "/kən; kæn/",
+            "pos": "modal v.",
+            "common": "能；可以；可能",
+            "context": "能够，表示可能性或能力",
+            "phrase": {
+              "text": "As can be seen",
+              "meaning": "可以看出"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w023",
+          "surface": "be",
+          "start": 134,
+          "end": 136,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动或进行时",
+            "context": "构成被动语态，不单独译为“是”",
+            "phrase": {
+              "text": "As can be seen",
+              "meaning": "可以看出"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w024",
+          "surface": "seen",
+          "start": 137,
+          "end": 141,
+          "detail": {
+            "lemma": "see",
+            "ipa": "/siːn/",
+            "pos": "v.",
+            "common": "看见；看出；理解",
+            "context": "看出，是see的过去分词",
+            "phrase": {
+              "text": "As can be seen",
+              "meaning": "可以看出"
+            },
+            "form": "原形：see"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w025",
+          "surface": "per",
+          "start": 143,
+          "end": 146,
+          "detail": {
+            "lemma": "per",
+            "ipa": "/pər; pɜːr/",
+            "pos": "prep.",
+            "common": "每；按照",
+            "context": "每，与capita组成per capita，表示人均",
+            "phrase": {
+              "text": "per capita spending",
+              "meaning": "人均消费支出"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w026",
+          "surface": "capita",
+          "start": 147,
+          "end": 153,
+          "detail": {
+            "lemma": "capita",
+            "ipa": "/ˈkæpɪtə/",
+            "pos": "固定搭配成分",
+            "common": "用于per capita，表示“人均”",
+            "context": "与per连用，表示按每个人平均计算",
+            "phrase": {
+              "text": "per capita spending",
+              "meaning": "人均消费支出"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w027",
+          "surface": "spending",
+          "start": 154,
+          "end": 162,
+          "detail": {
+            "lemma": "spending",
+            "ipa": "/ˈspendɪŋ/",
+            "pos": "n.",
+            "common": "支出；消费",
+            "context": "支出，指居民用于文化娱乐和体育健身的消费",
+            "phrase": {
+              "text": "per capita spending",
+              "meaning": "人均消费支出"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w028",
+          "surface": "on",
+          "start": 163,
+          "end": 165,
+          "detail": {
+            "lemma": "on",
+            "ipa": "/ɑːn/",
+            "pos": "prep.",
+            "common": "在……上；关于；处于",
+            "context": "在……方面；关于；对……，取决于搭配"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w029",
+          "surface": "culture",
+          "start": 166,
+          "end": 173,
+          "detail": {
+            "lemma": "culture",
+            "ipa": "/ˈkʌltʃər/",
+            "pos": "n.",
+            "common": "文化",
+            "context": "文化，指文体休闲消费中的文化部分",
+            "phrase": {
+              "text": "culture and entertainment",
+              "meaning": "文化娱乐"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w030",
+          "surface": "and",
+          "start": 174,
+          "end": 177,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分",
+            "phrase": {
+              "text": "culture and entertainment",
+              "meaning": "文化娱乐"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w031",
+          "surface": "entertainment",
+          "start": 178,
+          "end": 191,
+          "detail": {
+            "lemma": "entertainment",
+            "ipa": "/ˌentərˈteɪnmənt/",
+            "pos": "n.",
+            "common": "娱乐",
+            "context": "娱乐，与culture组成“文化娱乐”这一支出类别",
+            "phrase": {
+              "text": "culture and entertainment",
+              "meaning": "文化娱乐"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w032",
+          "surface": "rose",
+          "start": 192,
+          "end": 196,
+          "detail": {
+            "lemma": "rise",
+            "ipa": "/roʊz/",
+            "pos": "v.",
+            "common": "上升；增长",
+            "context": "上升了，rise的过去式，说明数量或支出增长",
+            "form": "原形：rise"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w033",
+          "surface": "from",
+          "start": 197,
+          "end": 201,
+          "detail": {
+            "lemma": "from",
+            "ipa": "/frəm; frʌm/",
+            "pos": "prep.",
+            "common": "从；来自；与某些动词搭配引出对象",
+            "context": "从，表示图表数值增长前的起点"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w034",
+          "surface": "yuan",
+          "start": 206,
+          "end": 210,
+          "detail": {
+            "lemma": "yuan",
+            "ipa": "/juˈɑːn/",
+            "pos": "n.",
+            "common": "元（人民币单位）",
+            "context": "元，图表中消费支出的货币单位"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w035",
+          "surface": "in",
+          "start": 211,
+          "end": 213,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……内；在……方面",
+            "context": "在……中；在……方面"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w036",
+          "surface": "to",
+          "start": 219,
+          "end": 221,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "到，表示增长后的数值"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w037",
+          "surface": "yuan",
+          "start": 228,
+          "end": 232,
+          "detail": {
+            "lemma": "yuan",
+            "ipa": "/juˈɑːn/",
+            "pos": "n.",
+            "common": "元（人民币单位）",
+            "context": "元，图表中消费支出的货币单位"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w038",
+          "surface": "in",
+          "start": 233,
+          "end": 235,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……内；在……方面",
+            "context": "在……中；在……方面"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w039",
+          "surface": "Meanwhile",
+          "start": 242,
+          "end": 251,
+          "detail": {
+            "lemma": "meanwhile",
+            "ipa": "/ˈmiːnwaɪl/",
+            "pos": "adv.",
+            "common": "与此同时；同时",
+            "context": "与此同时，转向图表中的另一项数据"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w040",
+          "surface": "the",
+          "start": 253,
+          "end": 256,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w041",
+          "surface": "figure",
+          "start": 257,
+          "end": 263,
+          "detail": {
+            "lemma": "figure",
+            "ipa": "/ˈfɪɡjər/",
+            "pos": "n.",
+            "common": "数字；数值；人物；体形",
+            "context": "数值，这里指体育健身支出金额"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w042",
+          "surface": "for",
+          "start": 264,
+          "end": 267,
+          "detail": {
+            "lemma": "for",
+            "ipa": "/fər; fɔːr/",
+            "pos": "prep.",
+            "common": "对于；为了；对应于",
+            "context": "对于；对应于；用于，具体意思取决于搭配"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w043",
+          "surface": "sports",
+          "start": 268,
+          "end": 274,
+          "detail": {
+            "lemma": "sport",
+            "ipa": "/spɔːrts/",
+            "pos": "n.",
+            "common": "体育；运动",
+            "context": "体育，与fitness组成“体育健身”这一类别",
+            "phrase": {
+              "text": "sports and fitness",
+              "meaning": "体育健身"
+            },
+            "form": "原形：sport"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w044",
+          "surface": "and",
+          "start": 275,
+          "end": 278,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分",
+            "phrase": {
+              "text": "sports and fitness",
+              "meaning": "体育健身"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w045",
+          "surface": "fitness",
+          "start": 279,
+          "end": 286,
+          "detail": {
+            "lemma": "fitness",
+            "ipa": "/ˈfɪtnəs/",
+            "pos": "n.",
+            "common": "健康；健身；适合",
+            "context": "健身，指锻炼身体及相关设施或服务",
+            "phrase": {
+              "text": "sports and fitness",
+              "meaning": "体育健身"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w046",
+          "surface": "increased",
+          "start": 287,
+          "end": 296,
+          "detail": {
+            "lemma": "increase",
+            "ipa": "/ɪnˈkriːst/",
+            "pos": "v.",
+            "common": "增加；上升",
+            "context": "上升了，说明图表中比例或金额的增长",
+            "form": "原形：increase"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w047",
+          "surface": "from",
+          "start": 297,
+          "end": 301,
+          "detail": {
+            "lemma": "from",
+            "ipa": "/frəm; frʌm/",
+            "pos": "prep.",
+            "common": "从；来自；与某些动词搭配引出对象",
+            "context": "从，表示图表数值增长前的起点"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w048",
+          "surface": "yuan",
+          "start": 306,
+          "end": 310,
+          "detail": {
+            "lemma": "yuan",
+            "ipa": "/juˈɑːn/",
+            "pos": "n.",
+            "common": "元（人民币单位）",
+            "context": "元，图表中消费支出的货币单位"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w049",
+          "surface": "to",
+          "start": 311,
+          "end": 313,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "到，表示增长后的数值"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w050",
+          "surface": "yuan",
+          "start": 318,
+          "end": 322,
+          "detail": {
+            "lemma": "yuan",
+            "ipa": "/juˈɑːn/",
+            "pos": "n.",
+            "common": "元（人民币单位）",
+            "context": "元，图表中消费支出的货币单位"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w051",
+          "surface": "during",
+          "start": 323,
+          "end": 329,
+          "detail": {
+            "lemma": "during",
+            "ipa": "/ˈdʊrɪŋ/",
+            "pos": "prep.",
+            "common": "在……期间",
+            "context": "在……期间，表示数据变化发生的时间段",
+            "phrase": {
+              "text": "during the same period",
+              "meaning": "在同一时期"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w052",
+          "surface": "the",
+          "start": 330,
+          "end": 333,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译",
+            "phrase": {
+              "text": "during the same period",
+              "meaning": "在同一时期"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w053",
+          "surface": "same",
+          "start": 334,
+          "end": 338,
+          "detail": {
+            "lemma": "same",
+            "ipa": "/seɪm/",
+            "pos": "adj.",
+            "common": "相同的；同一的",
+            "context": "同一的，指与前一句相同的统计时期",
+            "phrase": {
+              "text": "during the same period",
+              "meaning": "在同一时期"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-13-w054",
+          "surface": "period",
+          "start": 339,
+          "end": 345,
+          "detail": {
+            "lemma": "period",
+            "ipa": "/ˈpɪriəd/",
+            "pos": "n.",
+            "common": "时期；期间",
+            "context": "时期，指前述2021年至2025年的时间段",
+            "phrase": {
+              "text": "during the same period",
+              "meaning": "在同一时期"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-3-wordblock-14",
+      "text": "Several forces have probably driven this trend. First and foremost, the rise in leisure spending can partly be explained by the tangible benefits, including enriching spiritual lives, relieving stress and improving quality of life. Equally important, changing attitudes and priorities regarding leisure have led residents to place greater emphasis on health and cultural experiences. Beyond these immediate benefits, rising household incomes have enabled more people to devote more time and resources to cultural and fitness activities.",
+      "textSha256": "25de1854d2736417666bb9e592d7bc2c7eaceddcce249cd5c24b121d5f7f0fb6",
+      "items": [
+        {
+          "id": "prediction-3-wordblock-14-w001",
+          "surface": "Several",
+          "start": 0,
+          "end": 7,
+          "detail": {
+            "lemma": "several",
+            "ipa": "/ˈsevrəl/",
+            "pos": "det.; pron.",
+            "common": "几个；若干",
+            "context": "若干；几个，修饰原因或因素"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w002",
+          "surface": "forces",
+          "start": 8,
+          "end": 14,
+          "detail": {
+            "lemma": "force",
+            "ipa": "/ˈfɔːrsɪz/",
+            "pos": "n.",
+            "common": "力量；推动因素",
+            "context": "推动因素，指共同促成这一趋势的多方面原因",
+            "form": "原形：force"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w003",
+          "surface": "have",
+          "start": 15,
+          "end": 19,
+          "detail": {
+            "lemma": "have",
+            "ipa": "/həv; hæv/",
+            "pos": "v.; aux.",
+            "common": "有；构成完成时",
+            "context": "助动词，与过去分词构成现在完成时"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w004",
+          "surface": "probably",
+          "start": 20,
+          "end": 28,
+          "detail": {
+            "lemma": "probably",
+            "ipa": "/ˈprɑːbəbli/",
+            "pos": "adv.",
+            "common": "很可能；大概",
+            "context": "很可能，对推动趋势的原因作合理推测"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w005",
+          "surface": "driven",
+          "start": 29,
+          "end": 35,
+          "detail": {
+            "lemma": "drive",
+            "ipa": "/ˈdrɪvən/",
+            "pos": "v.",
+            "common": "推动；驱使",
+            "context": "推动了，指多种力量共同促成这一趋势",
+            "form": "原形：drive"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w006",
+          "surface": "this",
+          "start": 36,
+          "end": 40,
+          "detail": {
+            "lemma": "this",
+            "ipa": "/ðɪs/",
+            "pos": "det.; pron.",
+            "common": "这个；这种",
+            "context": "这一，指图表呈现的上升趋势"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w007",
+          "surface": "trend",
+          "start": 41,
+          "end": 46,
+          "detail": {
+            "lemma": "trend",
+            "ipa": "/trend/",
+            "pos": "n.",
+            "common": "趋势；走向",
+            "context": "趋势，指设施、锻炼比例或消费支出上升的趋势"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w008",
+          "surface": "First",
+          "start": 48,
+          "end": 53,
+          "detail": {
+            "lemma": "first",
+            "ipa": "/fɜːrst/",
+            "pos": "adv.; adj.",
+            "common": "首先；第一（的）",
+            "context": "首先，在first and foremost中引出首要原因",
+            "phrase": {
+              "text": "First and foremost",
+              "meaning": "首先；首要的是"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w009",
+          "surface": "and",
+          "start": 54,
+          "end": 57,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分",
+            "phrase": {
+              "text": "First and foremost",
+              "meaning": "首先；首要的是"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w010",
+          "surface": "foremost",
+          "start": 58,
+          "end": 66,
+          "detail": {
+            "lemma": "foremost",
+            "ipa": "/ˈfɔːrmoʊst/",
+            "pos": "adv.",
+            "common": "首先；首要地",
+            "context": "首要地，在first and foremost中表示“首先”",
+            "phrase": {
+              "text": "First and foremost",
+              "meaning": "首先；首要的是"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w011",
+          "surface": "the",
+          "start": 68,
+          "end": 71,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w012",
+          "surface": "rise",
+          "start": 72,
+          "end": 76,
+          "detail": {
+            "lemma": "rise",
+            "ipa": "/raɪz/",
+            "pos": "n.",
+            "common": "上升；增长",
+            "context": "增长，指休闲消费支出增加"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w013",
+          "surface": "in",
+          "start": 77,
+          "end": 79,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……内；在……方面",
+            "context": "在……中；在……方面"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w014",
+          "surface": "leisure",
+          "start": 80,
+          "end": 87,
+          "detail": {
+            "lemma": "leisure",
+            "ipa": "/ˈliːʒər/",
+            "pos": "n.",
+            "common": "闲暇；休闲",
+            "context": "休闲，指居民文化、体育等闲暇活动",
+            "phrase": {
+              "text": "leisure spending",
+              "meaning": "休闲消费支出"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w015",
+          "surface": "spending",
+          "start": 88,
+          "end": 96,
+          "detail": {
+            "lemma": "spending",
+            "ipa": "/ˈspendɪŋ/",
+            "pos": "n.",
+            "common": "支出；消费",
+            "context": "支出，指居民用于文化娱乐和体育健身的消费",
+            "phrase": {
+              "text": "leisure spending",
+              "meaning": "休闲消费支出"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w016",
+          "surface": "can",
+          "start": 97,
+          "end": 100,
+          "detail": {
+            "lemma": "can",
+            "ipa": "/kən; kæn/",
+            "pos": "modal v.",
+            "common": "能；可以；可能",
+            "context": "能够，表示可能性或能力",
+            "phrase": {
+              "text": "can partly be explained by",
+              "meaning": "可以部分归因于"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w017",
+          "surface": "partly",
+          "start": 101,
+          "end": 107,
+          "detail": {
+            "lemma": "partly",
+            "ipa": "/ˈpɑːrtli/",
+            "pos": "adv.",
+            "common": "部分地；在一定程度上",
+            "context": "部分地，表示这只是原因的一部分",
+            "phrase": {
+              "text": "can partly be explained by",
+              "meaning": "可以部分归因于"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w018",
+          "surface": "be",
+          "start": 108,
+          "end": 110,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动或进行时",
+            "context": "构成被动语态，不单独译为“是”",
+            "phrase": {
+              "text": "can partly be explained by",
+              "meaning": "可以部分归因于"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w019",
+          "surface": "explained",
+          "start": 111,
+          "end": 120,
+          "detail": {
+            "lemma": "explain",
+            "ipa": "/ɪkˈspleɪnd/",
+            "pos": "v.",
+            "common": "解释；说明；阐明",
+            "context": "得到解释，说明现象产生的原因",
+            "phrase": {
+              "text": "can partly be explained by",
+              "meaning": "可以部分归因于"
+            },
+            "form": "原形：explain"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w020",
+          "surface": "by",
+          "start": 121,
+          "end": 123,
+          "detail": {
+            "lemma": "by",
+            "ipa": "/baɪ/",
+            "pos": "prep.",
+            "common": "被；由；通过；在……旁",
+            "context": "由，在be explained by中引出原因",
+            "phrase": {
+              "text": "can partly be explained by",
+              "meaning": "可以部分归因于"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w021",
+          "surface": "the",
+          "start": 124,
+          "end": 127,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w022",
+          "surface": "tangible",
+          "start": 128,
+          "end": 136,
+          "detail": {
+            "lemma": "tangible",
+            "ipa": "/ˈtændʒəbəl/",
+            "pos": "adj.",
+            "common": "切实的；可感知的；有形的",
+            "context": "切实的、实实在在的，形容具体益处",
+            "phrase": {
+              "text": "tangible benefits",
+              "meaning": "切实的益处"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w023",
+          "surface": "benefits",
+          "start": 137,
+          "end": 145,
+          "detail": {
+            "lemma": "benefit",
+            "ipa": "/ˈbenɪfɪts/",
+            "pos": "n.",
+            "common": "好处；益处；利益",
+            "context": "益处，指健身或休闲活动带来的好处",
+            "phrase": {
+              "text": "tangible benefits",
+              "meaning": "切实的益处"
+            },
+            "form": "原形：benefit"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w024",
+          "surface": "including",
+          "start": 147,
+          "end": 156,
+          "detail": {
+            "lemma": "including",
+            "ipa": "/ɪnˈkluːdɪŋ/",
+            "pos": "prep.",
+            "common": "包括；包含在内",
+            "context": "包括，引出具体的益处"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w025",
+          "surface": "enriching",
+          "start": 157,
+          "end": 166,
+          "detail": {
+            "lemma": "enrich",
+            "ipa": "/ɪnˈrɪtʃɪŋ/",
+            "pos": "v.",
+            "common": "丰富；充实",
+            "context": "丰富，指使居民的精神生活更加充实",
+            "phrase": {
+              "text": "enriching spiritual lives",
+              "meaning": "丰富精神生活"
+            },
+            "form": "原形：enrich"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w026",
+          "surface": "spiritual",
+          "start": 167,
+          "end": 176,
+          "detail": {
+            "lemma": "spiritual",
+            "ipa": "/ˈspɪrɪtʃuəl/",
+            "pos": "adj.",
+            "common": "精神的；心灵的",
+            "context": "精神的，修饰lives，指人们的精神生活",
+            "phrase": {
+              "text": "enriching spiritual lives",
+              "meaning": "丰富精神生活"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w027",
+          "surface": "lives",
+          "start": 177,
+          "end": 182,
+          "detail": {
+            "lemma": "life",
+            "ipa": "/laɪvz/",
+            "pos": "n.",
+            "common": "生活；生命（复数）",
+            "context": "生活，是life的复数，指人们的精神生活",
+            "phrase": {
+              "text": "enriching spiritual lives",
+              "meaning": "丰富精神生活"
+            },
+            "form": "原形：life"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w028",
+          "surface": "relieving",
+          "start": 184,
+          "end": 193,
+          "detail": {
+            "lemma": "relieve",
+            "ipa": "/rɪˈliːvɪŋ/",
+            "pos": "v.",
+            "common": "缓解；减轻",
+            "context": "缓解，指减轻日常压力",
+            "phrase": {
+              "text": "relieving stress",
+              "meaning": "缓解压力"
+            },
+            "form": "原形：relieve"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w029",
+          "surface": "stress",
+          "start": 194,
+          "end": 200,
+          "detail": {
+            "lemma": "stress",
+            "ipa": "/stres/",
+            "pos": "n.",
+            "common": "压力；重音",
+            "context": "压力，指日常生活中的心理压力",
+            "phrase": {
+              "text": "relieving stress",
+              "meaning": "缓解压力"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w030",
+          "surface": "and",
+          "start": 201,
+          "end": 204,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w031",
+          "surface": "improving",
+          "start": 205,
+          "end": 214,
+          "detail": {
+            "lemma": "improve",
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "context": "提高，指改善生活质量",
+            "phrase": {
+              "text": "improving quality of life",
+              "meaning": "提高生活质量"
+            },
+            "form": "原形：improve"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w032",
+          "surface": "quality",
+          "start": 215,
+          "end": 222,
+          "detail": {
+            "lemma": "quality",
+            "ipa": "/ˈkwɑːləti/",
+            "pos": "n.",
+            "common": "质量；品质",
+            "context": "质量，指生活、设施或服务的好坏程度",
+            "phrase": {
+              "text": "improving quality of life",
+              "meaning": "提高生活质量"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w033",
+          "surface": "of",
+          "start": 223,
+          "end": 225,
+          "detail": {
+            "lemma": "of",
+            "ipa": "/əv; ʌv/",
+            "pos": "prep.",
+            "common": "的；属于；关于",
+            "context": "的；关于，连接名词与其说明内容",
+            "phrase": {
+              "text": "improving quality of life",
+              "meaning": "提高生活质量"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w034",
+          "surface": "life",
+          "start": 226,
+          "end": 230,
+          "detail": {
+            "lemma": "life",
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生活；生命",
+            "context": "生活，在quality of life中表示生活质量",
+            "phrase": {
+              "text": "improving quality of life",
+              "meaning": "提高生活质量"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w035",
+          "surface": "Equally",
+          "start": 232,
+          "end": 239,
+          "detail": {
+            "lemma": "equally",
+            "ipa": "/ˈiːkwəli/",
+            "pos": "adv.",
+            "common": "同样地；同等地",
+            "context": "同样地，强调另一个原因也很重要",
+            "phrase": {
+              "text": "Equally important",
+              "meaning": "同样重要的是"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w036",
+          "surface": "important",
+          "start": 240,
+          "end": 249,
+          "detail": {
+            "lemma": "important",
+            "ipa": "/ɪmˈpɔːrtənt/",
+            "pos": "adj.",
+            "common": "重要的；有重大影响的",
+            "context": "重要的，强调原因的重要性",
+            "phrase": {
+              "text": "Equally important",
+              "meaning": "同样重要的是"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w037",
+          "surface": "changing",
+          "start": 251,
+          "end": 259,
+          "detail": {
+            "lemma": "change",
+            "ipa": "/ˈtʃeɪndʒɪŋ/",
+            "pos": "adj.",
+            "common": "变化中的；不断改变的",
+            "context": "变化中的，修饰态度和关注重点",
+            "phrase": {
+              "text": "changing attitudes and priorities",
+              "meaning": "变化中的态度与关注重点"
+            },
+            "form": "原形：change"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w038",
+          "surface": "attitudes",
+          "start": 260,
+          "end": 269,
+          "detail": {
+            "lemma": "attitude",
+            "ipa": "/ˈætɪtuːdz/",
+            "pos": "n.",
+            "common": "态度；看法；姿态",
+            "context": "态度，指居民对健身或休闲的看法",
+            "phrase": {
+              "text": "changing attitudes and priorities",
+              "meaning": "变化中的态度与关注重点"
+            },
+            "form": "原形：attitude"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w039",
+          "surface": "and",
+          "start": 270,
+          "end": 273,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分",
+            "phrase": {
+              "text": "changing attitudes and priorities",
+              "meaning": "变化中的态度与关注重点"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w040",
+          "surface": "priorities",
+          "start": 274,
+          "end": 284,
+          "detail": {
+            "lemma": "priority",
+            "ipa": "/praɪˈɔːrətiz/",
+            "pos": "n.",
+            "common": "优先事项；优先权；重点",
+            "context": "关注重点，指居民优先考虑的健康或休闲需要",
+            "phrase": {
+              "text": "changing attitudes and priorities",
+              "meaning": "变化中的态度与关注重点"
+            },
+            "form": "原形：priority"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w041",
+          "surface": "regarding",
+          "start": 285,
+          "end": 294,
+          "detail": {
+            "lemma": "regarding",
+            "ipa": "/rɪˈɡɑːrdɪŋ/",
+            "pos": "prep.",
+            "common": "关于；就……而言；涉及",
+            "context": "关于，说明态度或关注重点涉及的方面"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w042",
+          "surface": "leisure",
+          "start": 295,
+          "end": 302,
+          "detail": {
+            "lemma": "leisure",
+            "ipa": "/ˈliːʒər/",
+            "pos": "n.",
+            "common": "闲暇；休闲",
+            "context": "休闲，指居民文化、体育等闲暇活动"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w043",
+          "surface": "have",
+          "start": 303,
+          "end": 307,
+          "detail": {
+            "lemma": "have",
+            "ipa": "/həv; hæv/",
+            "pos": "v.; aux.",
+            "common": "有；构成完成时",
+            "context": "助动词，与过去分词构成现在完成时"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w044",
+          "surface": "led",
+          "start": 308,
+          "end": 311,
+          "detail": {
+            "lemma": "lead",
+            "ipa": "/led/",
+            "pos": "v.",
+            "common": "导致了；引领了",
+            "context": "促使、导致，是lead的过去分词",
+            "form": "原形：lead"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w045",
+          "surface": "residents",
+          "start": 312,
+          "end": 321,
+          "detail": {
+            "lemma": "resident",
+            "ipa": "/ˈrezɪdənts/",
+            "pos": "n.",
+            "common": "居民",
+            "context": "居民，指居住在该城市或社区的人们",
+            "form": "原形：resident"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w046",
+          "surface": "to",
+          "start": 322,
+          "end": 324,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "不定式标记，后接动词原形"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w047",
+          "surface": "place",
+          "start": 325,
+          "end": 330,
+          "detail": {
+            "lemma": "place",
+            "ipa": "/pleɪs/",
+            "pos": "v.",
+            "common": "放置；安置；给予",
+            "context": "在place emphasis on中表示“重视”",
+            "phrase": {
+              "text": "place greater emphasis on",
+              "meaning": "更加重视"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w048",
+          "surface": "greater",
+          "start": 331,
+          "end": 338,
+          "detail": {
+            "lemma": "great",
+            "ipa": "/ˈɡreɪtər/",
+            "pos": "adj.",
+            "common": "更大的；大的；程度高的；重要的；出色的",
+            "context": "更大的；更多的，修饰努力或重视程度",
+            "phrase": {
+              "text": "place greater emphasis on",
+              "meaning": "更加重视"
+            },
+            "form": "原形：great"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w049",
+          "surface": "emphasis",
+          "start": 339,
+          "end": 347,
+          "detail": {
+            "lemma": "emphasis",
+            "ipa": "/ˈemfəsɪs/",
+            "pos": "n.",
+            "common": "重视；强调；重点",
+            "context": "重视，指居民更加关注健康或文化体验",
+            "phrase": {
+              "text": "place greater emphasis on",
+              "meaning": "更加重视"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w050",
+          "surface": "on",
+          "start": 348,
+          "end": 350,
+          "detail": {
+            "lemma": "on",
+            "ipa": "/ɑːn/",
+            "pos": "prep.",
+            "common": "在……上；关于；处于",
+            "context": "在……方面；关于；对……，取决于搭配",
+            "phrase": {
+              "text": "place greater emphasis on",
+              "meaning": "更加重视"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w051",
+          "surface": "health",
+          "start": 351,
+          "end": 357,
+          "detail": {
+            "lemma": "health",
+            "ipa": "/helθ/",
+            "pos": "n.",
+            "common": "健康",
+            "context": "健康，指居民的身体健康及对健康的重视"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w052",
+          "surface": "and",
+          "start": 358,
+          "end": 361,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w053",
+          "surface": "cultural",
+          "start": 362,
+          "end": 370,
+          "detail": {
+            "lemma": "cultural",
+            "ipa": "/ˈkʌltʃərəl/",
+            "pos": "adj.",
+            "common": "文化的",
+            "context": "文化的，修饰服务、活动或体验",
+            "phrase": {
+              "text": "cultural experiences",
+              "meaning": "文化体验"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w054",
+          "surface": "experiences",
+          "start": 371,
+          "end": 382,
+          "detail": {
+            "lemma": "experience",
+            "ipa": "/ɪkˈspɪriənsɪz/",
+            "pos": "n.",
+            "common": "经历；体验",
+            "context": "体验，指居民参与文化活动获得的体验",
+            "phrase": {
+              "text": "cultural experiences",
+              "meaning": "文化体验"
+            },
+            "form": "原形：experience"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w055",
+          "surface": "Beyond",
+          "start": 384,
+          "end": 390,
+          "detail": {
+            "lemma": "beyond",
+            "ipa": "/bɪˈjɑːnd/",
+            "pos": "prep.",
+            "common": "超出；除……之外",
+            "context": "除了，进一步引出收入和资源条件这一原因",
+            "phrase": {
+              "text": "Beyond these immediate benefits",
+              "meaning": "除了这些直接益处"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w056",
+          "surface": "these",
+          "start": 391,
+          "end": 396,
+          "detail": {
+            "lemma": "these",
+            "ipa": "/ðiːz/",
+            "pos": "det.; pron.",
+            "common": "这些",
+            "context": "这些，指前面列出的直接益处",
+            "phrase": {
+              "text": "Beyond these immediate benefits",
+              "meaning": "除了这些直接益处"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w057",
+          "surface": "immediate",
+          "start": 397,
+          "end": 406,
+          "detail": {
+            "lemma": "immediate",
+            "ipa": "/ɪˈmiːdiət/",
+            "pos": "adj.",
+            "common": "立即的；直接的",
+            "context": "直接的，形容前面所列文体活动带来的益处",
+            "phrase": {
+              "text": "Beyond these immediate benefits",
+              "meaning": "除了这些直接益处"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w058",
+          "surface": "benefits",
+          "start": 407,
+          "end": 415,
+          "detail": {
+            "lemma": "benefit",
+            "ipa": "/ˈbenɪfɪts/",
+            "pos": "n.",
+            "common": "好处；益处；利益",
+            "context": "益处，指健身或休闲活动带来的好处",
+            "phrase": {
+              "text": "Beyond these immediate benefits",
+              "meaning": "除了这些直接益处"
+            },
+            "form": "原形：benefit"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w059",
+          "surface": "rising",
+          "start": 417,
+          "end": 423,
+          "detail": {
+            "lemma": "rise",
+            "ipa": "/ˈraɪzɪŋ/",
+            "pos": "adj.; v.",
+            "common": "上升的；日益增强的",
+            "context": "日益提高的，修饰健康意识或家庭收入",
+            "phrase": {
+              "text": "rising household incomes",
+              "meaning": "不断提高的家庭收入"
+            },
+            "form": "原形：rise"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w060",
+          "surface": "household",
+          "start": 424,
+          "end": 433,
+          "detail": {
+            "lemma": "household",
+            "ipa": "/ˈhaʊshoʊld/",
+            "pos": "n.; adj.",
+            "common": "家庭；家庭的",
+            "context": "家庭的，修饰incomes，表示家庭收入",
+            "phrase": {
+              "text": "rising household incomes",
+              "meaning": "不断提高的家庭收入"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w061",
+          "surface": "incomes",
+          "start": 434,
+          "end": 441,
+          "detail": {
+            "lemma": "income",
+            "ipa": "/ˈɪnkʌmz/",
+            "pos": "n.",
+            "common": "收入",
+            "context": "收入，指不同家庭获得的经济收入",
+            "phrase": {
+              "text": "rising household incomes",
+              "meaning": "不断提高的家庭收入"
+            },
+            "form": "原形：income"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w062",
+          "surface": "have",
+          "start": 442,
+          "end": 446,
+          "detail": {
+            "lemma": "have",
+            "ipa": "/həv; hæv/",
+            "pos": "v.; aux.",
+            "common": "有；构成完成时",
+            "context": "助动词，与过去分词构成现在完成时"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w063",
+          "surface": "enabled",
+          "start": 447,
+          "end": 454,
+          "detail": {
+            "lemma": "enable",
+            "ipa": "/ɪˈneɪbəld/",
+            "pos": "v.",
+            "common": "使能够",
+            "context": "使……能够，指收入提高为参与文体活动提供条件",
+            "form": "原形：enable"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w064",
+          "surface": "more",
+          "start": 455,
+          "end": 459,
+          "detail": {
+            "lemma": "more",
+            "ipa": "/mɔːr/",
+            "pos": "adv.; det.",
+            "common": "更；更多",
+            "context": "更；更多地，具体意思取决于后面的词"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w065",
+          "surface": "people",
+          "start": 460,
+          "end": 466,
+          "detail": {
+            "lemma": "people",
+            "ipa": "/ˈpiːpəl/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "context": "人们，指参加文化和健身活动的居民"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w066",
+          "surface": "to",
+          "start": 467,
+          "end": 469,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "不定式标记，后接动词原形"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w067",
+          "surface": "devote",
+          "start": 470,
+          "end": 476,
+          "detail": {
+            "lemma": "devote",
+            "ipa": "/dɪˈvoʊt/",
+            "pos": "v.",
+            "common": "投入；奉献",
+            "context": "投入，指将时间和资源用于文体活动",
+            "phrase": {
+              "text": "devote more time and resources to",
+              "meaning": "投入更多时间和资源用于"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w068",
+          "surface": "more",
+          "start": 477,
+          "end": 481,
+          "detail": {
+            "lemma": "more",
+            "ipa": "/mɔːr/",
+            "pos": "adv.; det.",
+            "common": "更；更多",
+            "context": "更；更多地，具体意思取决于后面的词",
+            "phrase": {
+              "text": "devote more time and resources to",
+              "meaning": "投入更多时间和资源用于"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w069",
+          "surface": "time",
+          "start": 482,
+          "end": 486,
+          "detail": {
+            "lemma": "time",
+            "ipa": "/taɪm/",
+            "pos": "n.",
+            "common": "时间；次数",
+            "context": "时间，指人们能够投入文体活动的时间",
+            "phrase": {
+              "text": "devote more time and resources to",
+              "meaning": "投入更多时间和资源用于"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w070",
+          "surface": "and",
+          "start": 487,
+          "end": 490,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分",
+            "phrase": {
+              "text": "devote more time and resources to",
+              "meaning": "投入更多时间和资源用于"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w071",
+          "surface": "resources",
+          "start": 491,
+          "end": 500,
+          "detail": {
+            "lemma": "resource",
+            "ipa": "/rɪˈzɔːsɪz/",
+            "pos": "n.",
+            "common": "资源",
+            "context": "资源，指可投入文体活动的资金等条件",
+            "phrase": {
+              "text": "devote more time and resources to",
+              "meaning": "投入更多时间和资源用于"
+            },
+            "form": "原形：resource"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w072",
+          "surface": "to",
+          "start": 501,
+          "end": 503,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "用于，说明时间和资源投入的方向",
+            "phrase": {
+              "text": "devote more time and resources to",
+              "meaning": "投入更多时间和资源用于"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w073",
+          "surface": "cultural",
+          "start": 504,
+          "end": 512,
+          "detail": {
+            "lemma": "cultural",
+            "ipa": "/ˈkʌltʃərəl/",
+            "pos": "adj.",
+            "common": "文化的",
+            "context": "文化的，修饰服务、活动或体验",
+            "phrase": {
+              "text": "cultural and fitness activities",
+              "meaning": "文化与健身活动"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w074",
+          "surface": "and",
+          "start": 513,
+          "end": 516,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列成分",
+            "phrase": {
+              "text": "cultural and fitness activities",
+              "meaning": "文化与健身活动"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w075",
+          "surface": "fitness",
+          "start": 517,
+          "end": 524,
+          "detail": {
+            "lemma": "fitness",
+            "ipa": "/ˈfɪtnəs/",
+            "pos": "n.",
+            "common": "健康；健身；适合",
+            "context": "健身，指锻炼身体及相关设施或服务",
+            "phrase": {
+              "text": "cultural and fitness activities",
+              "meaning": "文化与健身活动"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-14-w076",
+          "surface": "activities",
+          "start": 525,
+          "end": 535,
+          "detail": {
+            "lemma": "activity",
+            "ipa": "/ækˈtɪvətiz/",
+            "pos": "n.",
+            "common": "活动",
+            "context": "活动，指文化、体育和休闲活动",
+            "phrase": {
+              "text": "cultural and fitness activities",
+              "meaning": "文化与健身活动"
+            },
+            "form": "原形：activity"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-3-wordblock-15",
+      "text": "Overall, the trend shown in the chart offers useful insight into the steady growth in leisure spending. Going forward, greater efforts should be made to improve leisure services for residents, so that residents' diverse needs can be better met.",
+      "textSha256": "2da6c8149fb2792f9cd2e75fb98d3c0654da92a9a70ce3bd2c6155d297664925",
+      "items": [
+        {
+          "id": "prediction-3-wordblock-15-w001",
+          "surface": "Overall",
+          "start": 0,
+          "end": 7,
+          "detail": {
+            "lemma": "overall",
+            "ipa": "/ˌoʊvərˈɔːl/",
+            "pos": "adv.",
+            "common": "总的来说；总体上；大体上",
+            "context": "总体而言，引出总结"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w002",
+          "surface": "the",
+          "start": 9,
+          "end": 12,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w003",
+          "surface": "trend",
+          "start": 13,
+          "end": 18,
+          "detail": {
+            "lemma": "trend",
+            "ipa": "/trend/",
+            "pos": "n.",
+            "common": "趋势；走向",
+            "context": "趋势，指设施、锻炼比例或消费支出上升的趋势"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w004",
+          "surface": "shown",
+          "start": 19,
+          "end": 24,
+          "detail": {
+            "lemma": "show",
+            "ipa": "/ʃoʊn/",
+            "pos": "v.",
+            "common": "展示；表明；显示",
+            "context": "呈现、展示，是show的过去分词",
+            "form": "原形：show"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w005",
+          "surface": "in",
+          "start": 25,
+          "end": 27,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……内；在……方面",
+            "context": "在……中；在……方面"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w006",
+          "surface": "the",
+          "start": 28,
+          "end": 31,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w007",
+          "surface": "chart",
+          "start": 32,
+          "end": 37,
+          "detail": {
+            "lemma": "chart",
+            "ipa": "/tʃɑːrt/",
+            "pos": "n.",
+            "common": "图表",
+            "context": "图表，指题干中的文体消费图"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w008",
+          "surface": "offers",
+          "start": 38,
+          "end": 44,
+          "detail": {
+            "lemma": "offer",
+            "ipa": "/ˈɔːfərz/",
+            "pos": "v.",
+            "common": "提供；给予；提出",
+            "context": "提供、带来，第三人称单数形式",
+            "phrase": {
+              "text": "offers useful insight into",
+              "meaning": "有助于深入理解"
+            },
+            "form": "原形：offer"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w009",
+          "surface": "useful",
+          "start": 45,
+          "end": 51,
+          "detail": {
+            "lemma": "useful",
+            "ipa": "/ˈjuːsfəl/",
+            "pos": "adj.",
+            "common": "有用的；有益的；实用的",
+            "context": "有帮助的，形容图表提供的认识",
+            "phrase": {
+              "text": "offers useful insight into",
+              "meaning": "有助于深入理解"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w010",
+          "surface": "insight",
+          "start": 52,
+          "end": 59,
+          "detail": {
+            "lemma": "insight",
+            "ipa": "/ˈɪnsaɪt/",
+            "pos": "n.",
+            "common": "洞察力；深刻见解；深入理解",
+            "context": "深入理解，指图表带来的认识",
+            "phrase": {
+              "text": "offers useful insight into",
+              "meaning": "有助于深入理解"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w011",
+          "surface": "into",
+          "start": 60,
+          "end": 64,
+          "detail": {
+            "lemma": "into",
+            "ipa": "/ˈɪntuː/",
+            "pos": "prep.",
+            "common": "进入；对……；到……里面",
+            "context": "关于、对……，与insight连用表示对某事的理解",
+            "phrase": {
+              "text": "offers useful insight into",
+              "meaning": "有助于深入理解"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w012",
+          "surface": "the",
+          "start": 65,
+          "end": 68,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定具体所指，常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w013",
+          "surface": "steady",
+          "start": 69,
+          "end": 75,
+          "detail": {
+            "lemma": "steady",
+            "ipa": "/ˈstedi/",
+            "pos": "adj.",
+            "common": "稳定的；持续的",
+            "context": "持续的，形容休闲消费支出的稳定增长",
+            "phrase": {
+              "text": "steady growth",
+              "meaning": "持续增长"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w014",
+          "surface": "growth",
+          "start": 76,
+          "end": 82,
+          "detail": {
+            "lemma": "growth",
+            "ipa": "/ɡroʊθ/",
+            "pos": "n.",
+            "common": "增长；成长；发展",
+            "context": "增长，指休闲消费支出的增长",
+            "phrase": {
+              "text": "steady growth",
+              "meaning": "持续增长"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w015",
+          "surface": "in",
+          "start": 83,
+          "end": 85,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……内；在……方面",
+            "context": "在……中；在……方面"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w016",
+          "surface": "leisure",
+          "start": 86,
+          "end": 93,
+          "detail": {
+            "lemma": "leisure",
+            "ipa": "/ˈliːʒər/",
+            "pos": "n.",
+            "common": "闲暇；休闲",
+            "context": "休闲，指居民文化、体育等闲暇活动",
+            "phrase": {
+              "text": "leisure spending",
+              "meaning": "休闲消费支出"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w017",
+          "surface": "spending",
+          "start": 94,
+          "end": 102,
+          "detail": {
+            "lemma": "spending",
+            "ipa": "/ˈspendɪŋ/",
+            "pos": "n.",
+            "common": "支出；消费",
+            "context": "支出，指居民用于文化娱乐和体育健身的消费",
+            "phrase": {
+              "text": "leisure spending",
+              "meaning": "休闲消费支出"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w018",
+          "surface": "Going",
+          "start": 104,
+          "end": 109,
+          "detail": {
+            "lemma": "go",
+            "ipa": "/ɡoʊɪŋ/",
+            "pos": "v.",
+            "common": "去；前往；进行；进展",
+            "context": "在going forward中表示“今后”",
+            "phrase": {
+              "text": "Going forward",
+              "meaning": "今后；展望未来"
+            },
+            "form": "原形：go"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w019",
+          "surface": "forward",
+          "start": 110,
+          "end": 117,
+          "detail": {
+            "lemma": "forward",
+            "ipa": "/ˈfɔːrwərd/",
+            "pos": "adv.",
+            "common": "向前；向未来；往前",
+            "context": "向前、今后，在going forward中指未来",
+            "phrase": {
+              "text": "Going forward",
+              "meaning": "今后；展望未来"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w020",
+          "surface": "greater",
+          "start": 119,
+          "end": 126,
+          "detail": {
+            "lemma": "great",
+            "ipa": "/ˈɡreɪtər/",
+            "pos": "adj.",
+            "common": "更大的；大的；程度高的；重要的；出色的",
+            "context": "更大的；更多的，修饰努力或重视程度",
+            "phrase": {
+              "text": "greater efforts should be made",
+              "meaning": "应作出更大的努力"
+            },
+            "form": "原形：great"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w021",
+          "surface": "efforts",
+          "start": 127,
+          "end": 134,
+          "detail": {
+            "lemma": "effort",
+            "ipa": "/ˈefərts/",
+            "pos": "n.",
+            "common": "努力；尝试；力气",
+            "context": "努力，指改善设施和文体休闲服务的行动",
+            "phrase": {
+              "text": "greater efforts should be made",
+              "meaning": "应作出更大的努力"
+            },
+            "form": "原形：effort"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w022",
+          "surface": "should",
+          "start": 135,
+          "end": 141,
+          "detail": {
+            "lemma": "should",
+            "ipa": "/ʃəd; ʃʊd/",
+            "pos": "modal v.",
+            "common": "应该；应当",
+            "context": "应当，表示建议",
+            "phrase": {
+              "text": "greater efforts should be made",
+              "meaning": "应作出更大的努力"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w023",
+          "surface": "be",
+          "start": 142,
+          "end": 144,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动或进行时",
+            "context": "构成被动语态，不单独译为“是”",
+            "phrase": {
+              "text": "greater efforts should be made",
+              "meaning": "应作出更大的努力"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w024",
+          "surface": "made",
+          "start": 145,
+          "end": 149,
+          "detail": {
+            "lemma": "make",
+            "ipa": "/meɪd/",
+            "pos": "v.",
+            "common": "制作；使；让；作出",
+            "context": "与efforts搭配，表示作出努力",
+            "phrase": {
+              "text": "greater efforts should be made",
+              "meaning": "应作出更大的努力"
+            },
+            "form": "原形：make"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w025",
+          "surface": "to",
+          "start": 150,
+          "end": 152,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "不定式标记，后接动词原形"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w026",
+          "surface": "improve",
+          "start": 153,
+          "end": 160,
+          "detail": {
+            "lemma": "improve",
+            "ipa": "/ɪmˈpruːv/",
+            "pos": "v.",
+            "common": "改善；提高",
+            "context": "改善，指提升设施质量、使用便利性或休闲服务"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w027",
+          "surface": "leisure",
+          "start": 161,
+          "end": 168,
+          "detail": {
+            "lemma": "leisure",
+            "ipa": "/ˈliːʒər/",
+            "pos": "n.",
+            "common": "闲暇；休闲",
+            "context": "休闲，指居民文化、体育等闲暇活动",
+            "phrase": {
+              "text": "leisure services",
+              "meaning": "休闲服务"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w028",
+          "surface": "services",
+          "start": 169,
+          "end": 177,
+          "detail": {
+            "lemma": "service",
+            "ipa": "/ˈsɜːrvɪsɪz/",
+            "pos": "n.",
+            "common": "服务；服务业；公共事业",
+            "context": "服务，指社区健身或文化休闲服务",
+            "phrase": {
+              "text": "leisure services",
+              "meaning": "休闲服务"
+            },
+            "form": "原形：service"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w029",
+          "surface": "for",
+          "start": 178,
+          "end": 181,
+          "detail": {
+            "lemma": "for",
+            "ipa": "/fər; fɔːr/",
+            "pos": "prep.",
+            "common": "对于；为了；对应于",
+            "context": "对于；对应于；用于，具体意思取决于搭配"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w030",
+          "surface": "residents",
+          "start": 182,
+          "end": 191,
+          "detail": {
+            "lemma": "resident",
+            "ipa": "/ˈrezɪdənts/",
+            "pos": "n.",
+            "common": "居民",
+            "context": "居民，指居住在该城市或社区的人们",
+            "form": "原形：resident"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w031",
+          "surface": "so",
+          "start": 193,
+          "end": 195,
+          "detail": {
+            "lemma": "so",
+            "ipa": "/soʊ/",
+            "pos": "adv.; conj.",
+            "common": "如此；因此；以便",
+            "context": "与that连用，表示“从而；以便”",
+            "phrase": {
+              "text": "so that",
+              "meaning": "从而；以便"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w032",
+          "surface": "that",
+          "start": 196,
+          "end": 200,
+          "detail": {
+            "lemma": "that",
+            "ipa": "/ðət; ðæt/",
+            "pos": "conj.; det.; pron.",
+            "common": "引导从句；那个",
+            "context": "与so组成so that，引出目的或结果",
+            "phrase": {
+              "text": "so that",
+              "meaning": "从而；以便"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w033",
+          "surface": "residents'",
+          "start": 201,
+          "end": 211,
+          "detail": {
+            "lemma": "resident",
+            "ipa": "/ˈrezɪdənts/",
+            "pos": "n. 所有格",
+            "common": "居民的",
+            "context": "居民的，修饰其需求",
+            "form": "原形：resident"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w034",
+          "surface": "diverse",
+          "start": 212,
+          "end": 219,
+          "detail": {
+            "lemma": "diverse",
+            "ipa": "/daɪˈvɜːrs/",
+            "pos": "adj.",
+            "common": "多样的；不同的",
+            "context": "多样化的，形容居民各不相同的需求",
+            "phrase": {
+              "text": "diverse needs",
+              "meaning": "多样化需求"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w035",
+          "surface": "needs",
+          "start": 220,
+          "end": 225,
+          "detail": {
+            "lemma": "need",
+            "ipa": "/niːdz/",
+            "pos": "n.",
+            "common": "需要；需求（复数）",
+            "context": "需求，指居民多种不同的休闲需求",
+            "phrase": {
+              "text": "diverse needs",
+              "meaning": "多样化需求"
+            },
+            "form": "原形：need"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w036",
+          "surface": "can",
+          "start": 226,
+          "end": 229,
+          "detail": {
+            "lemma": "can",
+            "ipa": "/kən; kæn/",
+            "pos": "modal v.",
+            "common": "能；可以；可能",
+            "context": "能够，表示可能性或能力"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w037",
+          "surface": "be",
+          "start": 230,
+          "end": 232,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动或进行时",
+            "context": "构成被动语态，不单独译为“是”"
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w038",
+          "surface": "better",
+          "start": 233,
+          "end": 239,
+          "detail": {
+            "lemma": "better",
+            "ipa": "/ˈbetər/",
+            "pos": "adv.",
+            "common": "更好地；更充分地",
+            "context": "更好地，指需求得到更充分满足",
+            "phrase": {
+              "text": "better met",
+              "meaning": "得到更好的满足"
+            }
+          }
+        },
+        {
+          "id": "prediction-3-wordblock-15-w039",
+          "surface": "met",
+          "start": 240,
+          "end": 243,
+          "detail": {
+            "lemma": "meet",
+            "ipa": "/met/",
+            "pos": "v.",
+            "common": "满足；遇见",
+            "context": "得到满足，指居民多样化需求得到满足",
+            "phrase": {
+              "text": "better met",
+              "meaning": "得到更好的满足"
+            },
+            "form": "原形：meet"
+          }
+        }
+      ]
+    }
+  ]
+}

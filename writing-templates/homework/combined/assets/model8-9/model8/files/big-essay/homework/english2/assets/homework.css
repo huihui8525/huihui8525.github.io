@@ -1,0 +1,2 @@
+/* Only the new stream: avoid a lone final character in long mobile headings. */
+.big-homework-page .hero h1 { text-wrap: balance; }

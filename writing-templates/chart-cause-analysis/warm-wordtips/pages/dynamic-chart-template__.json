@@ -1,0 +1,791 @@
+{
+  "route": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+  "blocks": [
+    {
+      "index": 0,
+      "text": "The chart(s)/table present(s) data concerning 【主题T＝中心词＋修饰词】.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "第一句话：引出图表主题",
+      "items": [
+        {
+          "id": "b0-w0",
+          "start": 4,
+          "end": 9,
+          "surface": "chart",
+          "lemma": "chart",
+          "context": "展示数据的图表",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-0",
+          "ipa": "/tʃɑːrt/",
+          "pos": "n.",
+          "meaning": "图表；图示",
+          "memory": "char 查 + t 他：想“查他”的数据，先去看图表 → 图表；图示。",
+          "sourceWord": "chart"
+        },
+        {
+          "id": "b0-w1",
+          "start": 13,
+          "end": 18,
+          "surface": "table",
+          "lemma": "table",
+          "context": "表格",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-1",
+          "ipa": "/ˈteɪbəl/",
+          "pos": "n.",
+          "meaning": "表格",
+          "memory": "table 桌子：表格就像一张桌子，被横线竖线分成一个个小格子 → 表格。",
+          "sourceWord": "table"
+        },
+        {
+          "id": "b0-w2",
+          "start": 19,
+          "end": 26,
+          "surface": "present",
+          "lemma": "present",
+          "context": "展示、呈现",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-2",
+          "ipa": "/prɪˈzent/",
+          "pos": "v.",
+          "meaning": "展示；呈现",
+          "memory": "pre 提前 + sent 送出：提前把数据送到大家眼前，让所有人都能看到 → 展示；呈现。",
+          "sourceWord": "present"
+        },
+        {
+          "id": "b0-w3",
+          "start": 30,
+          "end": 34,
+          "surface": "data",
+          "lemma": "data",
+          "context": "图表展示的数据",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-3",
+          "ipa": "/ˈdeɪtə/",
+          "pos": "n.",
+          "meaning": "数据；资料",
+          "memory": "da 打 + ta 他：“打他”之前先把他的各种资料、数据都查清楚 → 数据；资料。",
+          "sourceWord": "data"
+        },
+        {
+          "id": "b0-w4",
+          "start": 35,
+          "end": 45,
+          "surface": "concerning",
+          "lemma": "concerning",
+          "context": "关于、涉及；引出图表的主题",
+          "detail": {
+            "ipa": "/kənˈsɜːrnɪŋ/",
+            "pos": "prep.",
+            "common": "关于；涉及；就……而言",
+            "context": "关于、涉及；它接在 data 后，引出图表数据所涉及的主题。这里的 data concerning 表示“有关……的数据”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "chart  n. 图表；图示",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "第一句话：引出图表主题",
+      "items": [
+        {
+          "id": "b1-w0",
+          "start": 0,
+          "end": 5,
+          "surface": "chart",
+          "lemma": "chart",
+          "context": "展示数据的图表",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-0",
+          "ipa": "/tʃɑːrt/",
+          "pos": "n.",
+          "meaning": "图表；图示",
+          "memory": "char 查 + t 他：想“查他”的数据，先去看图表 → 图表；图示。",
+          "sourceWord": "chart"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "table  n. 表格",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "第一句话：引出图表主题",
+      "items": [
+        {
+          "id": "b2-w0",
+          "start": 0,
+          "end": 5,
+          "surface": "table",
+          "lemma": "table",
+          "context": "表格",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-1",
+          "ipa": "/ˈteɪbəl/",
+          "pos": "n.",
+          "meaning": "表格",
+          "memory": "table 桌子：表格就像一张桌子，被横线竖线分成一个个小格子 → 表格。",
+          "sourceWord": "table"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "present  v. 展示；呈现",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "第一句话：引出图表主题",
+      "items": [
+        {
+          "id": "b3-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "present",
+          "lemma": "present",
+          "context": "展示、呈现",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-2",
+          "ipa": "/prɪˈzent/",
+          "pos": "v.",
+          "meaning": "展示；呈现",
+          "memory": "pre 提前 + sent 送出：提前把数据送到大家眼前，让所有人都能看到 → 展示；呈现。",
+          "sourceWord": "present"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "data  n. 数据；资料",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "第一句话：引出图表主题",
+      "items": [
+        {
+          "id": "b4-w0",
+          "start": 0,
+          "end": 4,
+          "surface": "data",
+          "lemma": "data",
+          "context": "图表展示的数据",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-3",
+          "ipa": "/ˈdeɪtə/",
+          "pos": "n.",
+          "meaning": "数据；资料",
+          "memory": "da 打 + ta 他：“打他”之前先把他的各种资料、数据都查清楚 → 数据；资料。",
+          "sourceWord": "data"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "As can be seen, the number/percentage of A1 rose/fell from X in 【年份】 to Y in 【年份】.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "第二句话：描述数据的起止变化",
+      "items": [
+        {
+          "id": "b5-w0",
+          "start": 10,
+          "end": 14,
+          "surface": "seen",
+          "lemma": "see",
+          "context": "看出、看到",
+          "detail": {
+            "ipa": "/siːn/",
+            "pos": "v.",
+            "common": "看见；看出；理解",
+            "form": "see 的过去分词；As can be seen 为“可以看出”",
+            "context": "看出、发现；As can be seen 引导读者观察图表中能够直接看到的信息。这里的 As can be seen 表示“可以看出”。"
+          }
+        },
+        {
+          "id": "b5-w1",
+          "start": 20,
+          "end": 26,
+          "surface": "number",
+          "lemma": "number",
+          "context": "数量",
+          "detail": {
+            "ipa": "/ˈnʌmbər/",
+            "pos": "n.",
+            "common": "数量；数目；数字；号码",
+            "context": "数量、数目；the number of 后接统计对象，表示“……的数量”，不是编号。在“seen, the number/percentage of A1”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b5-w2",
+          "start": 27,
+          "end": 37,
+          "surface": "percentage",
+          "lemma": "percentage",
+          "context": "百分比、比例",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-4",
+          "ipa": "/pərˈsentɪdʒ/",
+          "pos": "n.",
+          "meaning": "百分比；比例",
+          "memory": "per 每 + cent 分（一分钱的“分”）+ age 名词后缀：每一“分”都算清楚，看它在整体中占多少 → 百分比；比例。",
+          "sourceWord": "percentage"
+        },
+        {
+          "id": "b5-w3",
+          "start": 44,
+          "end": 48,
+          "surface": "rose",
+          "lemma": "rise",
+          "context": "上升、增加",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-5",
+          "ipa": "/roʊz/",
+          "pos": "v.",
+          "meaning": "上升；增加",
+          "memory": "rise 上升；增加：rose 是 rise 的过去式，图表里表示某个数据已经“上升了” → 上升；增加。",
+          "sourceWord": "rose"
+        },
+        {
+          "id": "b5-w4",
+          "start": 49,
+          "end": 53,
+          "surface": "fell",
+          "lemma": "fall",
+          "context": "下降、减少",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-6",
+          "ipa": "/fel/",
+          "pos": "v.",
+          "meaning": "下降；减少",
+          "memory": "fall n. 秋天；v. 下降；落下：fall 的过去式是 fell，数据从高处“落下来”了 → 下降；减少。",
+          "sourceWord": "fell"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "percentage  n. 百分比；比例",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "第二句话：描述数据的起止变化",
+      "items": [
+        {
+          "id": "b6-w0",
+          "start": 0,
+          "end": 10,
+          "surface": "percentage",
+          "lemma": "percentage",
+          "context": "百分比、比例",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-4",
+          "ipa": "/pərˈsentɪdʒ/",
+          "pos": "n.",
+          "meaning": "百分比；比例",
+          "memory": "per 每 + cent 分（一分钱的“分”）+ age 名词后缀：每一“分”都算清楚，看它在整体中占多少 → 百分比；比例。",
+          "sourceWord": "percentage"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "rose  v. 上升；增加",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "第二句话：描述数据的起止变化",
+      "items": [
+        {
+          "id": "b7-w0",
+          "start": 0,
+          "end": 4,
+          "surface": "rose",
+          "lemma": "rise",
+          "context": "上升、增加",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-5",
+          "ipa": "/roʊz/",
+          "pos": "v.",
+          "meaning": "上升；增加",
+          "memory": "rise 上升；增加：rose 是 rise 的过去式，图表里表示某个数据已经“上升了” → 上升；增加。",
+          "sourceWord": "rose"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "fell  v. 下降；减少",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "第二句话：描述数据的起止变化",
+      "items": [
+        {
+          "id": "b8-w0",
+          "start": 0,
+          "end": 4,
+          "surface": "fell",
+          "lemma": "fall",
+          "context": "下降、减少",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-6",
+          "ipa": "/fel/",
+          "pos": "v.",
+          "meaning": "下降；减少",
+          "memory": "fall n. 秋天；v. 下降；落下：fall 的过去式是 fell，数据从高处“落下来”了 → 下降；减少。",
+          "sourceWord": "fell"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "Meanwhile, the figure(s) for A2 and A3 increased/decreased from X1 and X2 to Y1 and Y2 respectively during the same period.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "第三句话：描述多组数据变化",
+      "items": [
+        {
+          "id": "b9-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "Meanwhile",
+          "lemma": "meanwhile",
+          "context": "与此同时",
+          "detail": {
+            "ipa": "/ˈmiːnwaɪl/",
+            "pos": "adv.",
+            "common": "与此同时；在此期间；另一方面",
+            "context": "与此同时。在“Meanwhile, the figure(s”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b9-w1",
+          "start": 15,
+          "end": 21,
+          "surface": "figure",
+          "lemma": "figure",
+          "context": "图表中的数值、数据",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-7",
+          "ipa": "/ˈfɪɡjər/",
+          "pos": "n.",
+          "meaning": "数字；数据；体型",
+          "memory": "fi 非 + gure 哥：“我看这个 figure、这个身体数据，并非我哥的” → 数字；数据；体型。",
+          "sourceWord": "figure"
+        },
+        {
+          "id": "b9-w2",
+          "start": 39,
+          "end": 48,
+          "surface": "increased",
+          "lemma": "increase",
+          "context": "增加、增长",
+          "detail": {
+            "ipa": "/ɪnˈkriːst/",
+            "pos": "v.",
+            "common": "增加；增长；提高",
+            "form": "increase 的过去式／过去分词",
+            "context": "增加、上升；用过去式描述数据从较低值变为较高值。在“and A3 increased/decreased from X1”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b9-w3",
+          "start": 49,
+          "end": 58,
+          "surface": "decreased",
+          "lemma": "decrease",
+          "context": "减少、下降",
+          "detail": {
+            "ipa": "/dɪˈkriːst/",
+            "pos": "v.",
+            "common": "减少；下降；降低",
+            "form": "decrease 的过去式／过去分词",
+            "context": "下降、减少；用过去式描述数据从较高值变为较低值。在“A3 increased/decreased from X1 and”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b9-w4",
+          "start": 87,
+          "end": 99,
+          "surface": "respectively",
+          "lemma": "respectively",
+          "context": "分别地；与前面的项目按顺序对应",
+          "detail": {
+            "ipa": "/rɪˈspektɪvli/",
+            "pos": "adv.",
+            "common": "分别；各自；按所列顺序一一对应",
+            "context": "分别；按前面列出的项目顺序，与后面的数值一一对应。在“and Y2 respectively during the same”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b9-w5",
+          "start": 100,
+          "end": 106,
+          "surface": "during",
+          "lemma": "during",
+          "context": "在……期间",
+          "detail": {
+            "ipa": "/ˈdʊrɪŋ/",
+            "pos": "prep.",
+            "common": "在……期间；在……过程中的某时",
+            "context": "在……期间。这里的 during the same period 表示“在同一时期”。"
+          }
+        },
+        {
+          "id": "b9-w6",
+          "start": 116,
+          "end": 122,
+          "surface": "period",
+          "lemma": "period",
+          "context": "时期、一段时间",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-8",
+          "ipa": "/ˈpɪriəd/",
+          "pos": "n.",
+          "meaning": "时期；一段时间",
+          "memory": "pe 屁 + rio 鸡尾酒 + d 的：“屁配鸡尾酒的”这一段奇怪经历，发生在我人生中的某一个时期 → 时期；一段时间。",
+          "sourceWord": "period"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "figure  n. 数字；数据；体型",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "第三句话：描述多组数据变化",
+      "items": [
+        {
+          "id": "b10-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "figure",
+          "lemma": "figure",
+          "context": "图表中的数值、数据",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-7",
+          "ipa": "/ˈfɪɡjər/",
+          "pos": "n.",
+          "meaning": "数字；数据；体型",
+          "memory": "fi 非 + gure 哥：“我看这个 figure、这个身体数据，并非我哥的” → 数字；数据；体型。",
+          "sourceWord": "figure"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "period  n. 时期；一段时间",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "第三句话：描述多组数据变化",
+      "items": [
+        {
+          "id": "b11-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "period",
+          "lemma": "period",
+          "context": "时期、一段时间",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-8",
+          "ipa": "/ˈpɪriəd/",
+          "pos": "n.",
+          "meaning": "时期；一段时间",
+          "memory": "pe 屁 + rio 鸡尾酒 + d 的：“屁配鸡尾酒的”这一段奇怪经历，发生在我人生中的某一个时期 → 时期；一段时间。",
+          "sourceWord": "period"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "And the number/percentage of A3 remained stable at 数字/比例 during the same period.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "第四句话：描述数据保持稳定",
+      "items": [
+        {
+          "id": "b12-w0",
+          "start": 8,
+          "end": 14,
+          "surface": "number",
+          "lemma": "number",
+          "context": "数量",
+          "detail": {
+            "ipa": "/ˈnʌmbər/",
+            "pos": "n.",
+            "common": "数量；数目；数字；号码",
+            "context": "数量、数目；the number of 后接统计对象，表示“……的数量”，不是编号。在“And the number/percentage of A3”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b12-w1",
+          "start": 15,
+          "end": 25,
+          "surface": "percentage",
+          "lemma": "percentage",
+          "context": "百分比、比例",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-4",
+          "ipa": "/pərˈsentɪdʒ/",
+          "pos": "n.",
+          "meaning": "百分比；比例",
+          "memory": "per 每 + cent 分（一分钱的“分”）+ age 名词后缀：每一“分”都算清楚，看它在整体中占多少 → 百分比；比例。",
+          "sourceWord": "percentage"
+        },
+        {
+          "id": "b12-w2",
+          "start": 32,
+          "end": 40,
+          "surface": "remained",
+          "lemma": "remain",
+          "context": "保持、仍然处于某种状态",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-9",
+          "ipa": "/rɪˈmeɪn/",
+          "pos": "v.",
+          "meaning": "保持；仍然是；剩余",
+          "memory": "re 再 + main 主要的：再怎么变化，主要的东西 main 还是没有变，依然保持原来的状态 → 保持；仍然是；剩余。",
+          "sourceWord": "remain"
+        },
+        {
+          "id": "b12-w3",
+          "start": 41,
+          "end": 47,
+          "surface": "stable",
+          "lemma": "stable",
+          "context": "稳定的",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-10",
+          "ipa": "/ˈsteɪbəl/",
+          "pos": "adj.",
+          "meaning": "稳定的；平稳的",
+          "memory": "s + table 桌子：一张 table 桌子四条腿稳稳地撑在那里，一点也不晃 → 稳定的；平稳的。",
+          "sourceWord": "stable"
+        },
+        {
+          "id": "b12-w4",
+          "start": 57,
+          "end": 63,
+          "surface": "during",
+          "lemma": "during",
+          "context": "在……期间",
+          "detail": {
+            "ipa": "/ˈdʊrɪŋ/",
+            "pos": "prep.",
+            "common": "在……期间；在……过程中的某时",
+            "context": "在……期间。这里的 during the same period 表示“在同一时期”。"
+          }
+        },
+        {
+          "id": "b12-w5",
+          "start": 73,
+          "end": 79,
+          "surface": "period",
+          "lemma": "period",
+          "context": "时期、一段时间",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-8",
+          "ipa": "/ˈpɪriəd/",
+          "pos": "n.",
+          "meaning": "时期；一段时间",
+          "memory": "pe 屁 + rio 鸡尾酒 + d 的：“屁配鸡尾酒的”这一段奇怪经历，发生在我人生中的某一个时期 → 时期；一段时间。",
+          "sourceWord": "period"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "remain  v. 保持；仍然是；剩余",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "第四句话：描述数据保持稳定",
+      "items": [
+        {
+          "id": "b13-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "remain",
+          "lemma": "remain",
+          "context": "保持、仍然处于某种状态",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-9",
+          "ipa": "/rɪˈmeɪn/",
+          "pos": "v.",
+          "meaning": "保持；仍然是；剩余",
+          "memory": "re 再 + main 主要的：再怎么变化，主要的东西 main 还是没有变，依然保持原来的状态 → 保持；仍然是；剩余。",
+          "sourceWord": "remain"
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "stable  adj. 稳定的；平稳的",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "第四句话：描述数据保持稳定",
+      "items": [
+        {
+          "id": "b14-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "stable",
+          "lemma": "stable",
+          "context": "稳定的",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-10",
+          "ipa": "/ˈsteɪbəl/",
+          "pos": "adj.",
+          "meaning": "稳定的；平稳的",
+          "memory": "s + table 桌子：一张 table 桌子四条腿稳稳地撑在那里，一点也不晃 → 稳定的；平稳的。",
+          "sourceWord": "stable"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-0",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+      "cardIndex": 0,
+      "heading": "chart  n. 图表；图示",
+      "word": "chart",
+      "lemmas": [
+        "chart"
+      ],
+      "ipa": "/tʃɑːrt/",
+      "pos": "n.",
+      "meaning": "图表；图示",
+      "memory": "char 查 + t 他：想“查他”的数据，先去看图表 → 图表；图示。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-1",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+      "cardIndex": 1,
+      "heading": "table  n. 表格",
+      "word": "table",
+      "lemmas": [
+        "table"
+      ],
+      "ipa": "/ˈteɪbəl/",
+      "pos": "n.",
+      "meaning": "表格",
+      "memory": "table 桌子：表格就像一张桌子，被横线竖线分成一个个小格子 → 表格。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-2",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+      "cardIndex": 2,
+      "heading": "present  v. 展示；呈现",
+      "word": "present",
+      "lemmas": [
+        "present"
+      ],
+      "ipa": "/prɪˈzent/",
+      "pos": "v.",
+      "meaning": "展示；呈现",
+      "memory": "pre 提前 + sent 送出：提前把数据送到大家眼前，让所有人都能看到 → 展示；呈现。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-3",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+      "cardIndex": 3,
+      "heading": "data  n. 数据；资料",
+      "word": "data",
+      "lemmas": [
+        "data"
+      ],
+      "ipa": "/ˈdeɪtə/",
+      "pos": "n.",
+      "meaning": "数据；资料",
+      "memory": "da 打 + ta 他：“打他”之前先把他的各种资料、数据都查清楚 → 数据；资料。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-4",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+      "cardIndex": 4,
+      "heading": "percentage  n. 百分比；比例",
+      "word": "percentage",
+      "lemmas": [
+        "percentage"
+      ],
+      "ipa": "/pərˈsentɪdʒ/",
+      "pos": "n.",
+      "meaning": "百分比；比例",
+      "memory": "per 每 + cent 分（一分钱的“分”）+ age 名词后缀：每一“分”都算清楚，看它在整体中占多少 → 百分比；比例。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-5",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+      "cardIndex": 5,
+      "heading": "rose  v. 上升；增加",
+      "word": "rose",
+      "lemmas": [
+        "rise"
+      ],
+      "ipa": "/roʊz/",
+      "pos": "v.",
+      "meaning": "上升；增加",
+      "memory": "rise 上升；增加：rose 是 rise 的过去式，图表里表示某个数据已经“上升了” → 上升；增加。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-6",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+      "cardIndex": 6,
+      "heading": "fell  v. 下降；减少",
+      "word": "fell",
+      "lemmas": [
+        "fall"
+      ],
+      "ipa": "/fel/",
+      "pos": "v.",
+      "meaning": "下降；减少",
+      "memory": "fall n. 秋天；v. 下降；落下：fall 的过去式是 fell，数据从高处“落下来”了 → 下降；减少。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-7",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+      "cardIndex": 7,
+      "heading": "figure  n. 数字；数据；体型",
+      "word": "figure",
+      "lemmas": [
+        "figure"
+      ],
+      "ipa": "/ˈfɪɡjər/",
+      "pos": "n.",
+      "meaning": "数字；数据；体型",
+      "memory": "fi 非 + gure 哥：“我看这个 figure、这个身体数据，并非我哥的” → 数字；数据；体型。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-8",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+      "cardIndex": 8,
+      "heading": "period  n. 时期；一段时间",
+      "word": "period",
+      "lemmas": [
+        "period"
+      ],
+      "ipa": "/ˈpɪriəd/",
+      "pos": "n.",
+      "meaning": "时期；一段时间",
+      "memory": "pe 屁 + rio 鸡尾酒 + d 的：“屁配鸡尾酒的”这一段奇怪经历，发生在我人生中的某一个时期 → 时期；一段时间。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-9",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+      "cardIndex": 9,
+      "heading": "remain  v. 保持；仍然是；剩余",
+      "word": "remain",
+      "lemmas": [
+        "remain"
+      ],
+      "ipa": "/rɪˈmeɪn/",
+      "pos": "v.",
+      "meaning": "保持；仍然是；剩余",
+      "memory": "re 再 + main 主要的：再怎么变化，主要的东西 main 还是没有变，依然保持原来的状态 → 保持；仍然是；剩余。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/#word-10",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/dynamic-chart-template/",
+      "cardIndex": 10,
+      "heading": "stable  adj. 稳定的；平稳的",
+      "word": "stable",
+      "lemmas": [
+        "stable"
+      ],
+      "ipa": "/ˈsteɪbəl/",
+      "pos": "adj.",
+      "meaning": "稳定的；平稳的",
+      "memory": "s + table 桌子：一张 table 桌子四条腿稳稳地撑在那里，一点也不晃 → 稳定的；平稳的。"
+    }
+  ],
+  "detailVersion": "20260911-chart-detail1"
+}

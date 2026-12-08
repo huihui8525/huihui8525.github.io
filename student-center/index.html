@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head><!--bf-offline--><script>window.__BG="../../..";</script><script src="../../../_offline-data.js"></script><script src="../../../_offline-api.js"></script><!--/bf-offline-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>27考研英语学习中心</title>
+    <link rel="stylesheet" href="../portal.css" />
+    <link rel="stylesheet" href="../daily-plan/entry.css?v=20261015-integration1-split-student1" />
+    <script defer src="../daily-plan/custom/entry.js?v=20261015-custom-integration1-split-student1"></script>
+    <link rel="stylesheet" href="../memorization-plan/entry.css?v=20261022-1-split-student1">
+    <script defer src="../memorization-plan/entry.js?v=20261022-1-split-student1"></script>
+  <link rel="stylesheet" href="../ten-day-plan/entry.css"></head>
+  <body>
+    <main>
+      <a class="back" href="../index.html">返回总入口</a>
+      <section class="hero">
+        <span class="kicker">八哥学员内部使用</span>
+        <h1>27考研英语学习中心</h1>
+        <p>这里是通过手机号验证后的学习入口。</p>
+      </section>
+
+      <!-- ten-day-plan-teacher -->
+<section class="sprint-mount" aria-label="考前10天保命40-50分规划">
+<a class="sprint-entry" href="../ten-day-plan/index.html"><span class="sprint-symbol" aria-hidden="true">10</span>
+<div class="sprint-copy"><strong>考前10天保命40-50分规划</strong><small>按英语一、英语二查看每天的听课和练习。</small></div>
+<span class="sprint-arrow" aria-hidden="true">→</span></a></section>
+<section id="daily-plan-entry" class="daily-mount" aria-label="你的每日规划" hidden></section>
+      <section class="memorization-mount" aria-label="我的背诵规划">
+        <a class="memorization-entry" href="../memorization-plan/index.html">
+          <span class="memory-symbol" aria-hidden="true">▲</span>
+          <div class="memory-copy"><strong>我的背诵规划</strong><small>选择开始日期，定制三轮写作带背日程。</small><span class="memory-period" id="memorization-entry-period">第一遍15天 · 第二遍7天 · 第三遍5天</span></div>
+          <span class="memory-arrow" aria-hidden="true">→</span>
+        </a>
+      </section>
+      <!-- reading-synonyms-teacher-entry -->
+<link rel="stylesheet" href="../reading-synonyms/entry.css?v=20261115.teacher.1">
+<section class="synonyms-mount" aria-label="阅读同义词替换">
+  <a class="synonyms-entry" href="../reading-synonyms/index.html?v=20261116.noon.1">
+    <span class="synonyms-symbol" aria-hidden="true">↔</span>
+    <span class="synonyms-copy"><strong>阅读同义词替换</strong><small>14组词汇学习 · 同义词闯关 · 真题闯关</small></span>
+    <span class="synonyms-arrow" aria-hidden="true">→</span>
+  </a>
+</section>
+<!-- /reading-synonyms-teacher-entry -->
+<!-- topic-video-teacher-entry -->
+<section class="synonyms-mount" aria-label="主题词预测视频">
+  <a class="synonyms-entry" href="../topic-videos/index.html">
+    <span class="synonyms-symbol" aria-hidden="true">▶</span>
+    <span class="synonyms-copy"><strong>主题词预测视频</strong><small>六节作文主题词预测课 · 720p</small></span>
+    <span class="synonyms-arrow" aria-hidden="true">→</span>
+  </a>
+</section>
+<!-- /topic-video-teacher-entry --><!-- writing-template-video-entry -->
+<section class="synonyms-mount" aria-label="作文模板讲解视频">
+<a class="synonyms-entry" href="../writing-template-videos/index.html">
+<span class="synonyms-symbol" aria-hidden="true">▶</span>
+<span class="synonyms-copy"><strong>作文模板讲解视频</strong><small>图表 · 漫画 · 书信 · 告示、备忘录、纪要</small></span>
+<span class="synonyms-arrow" aria-hidden="true">→</span></a></section>
+<!-- /writing-template-video-entry -->
+
+<section class="grid" aria-label="学习中心入口">
+        <a class="entry" href="../review/index.html">
+          <span>01</span>
+          <strong>阅读复盘</strong>
+          <small>英语一阅读、英语二阅读、我的错题本、我的生词本。</small>
+        </a>
+
+        <a class="entry" href="../translation/index.html">
+          <span>02</span>
+          <strong>翻译复盘</strong>
+          <small>英语一翻译、英语二翻译逐年复盘。</small>
+        </a>
+
+        <a class="entry" href="../grammar/index.html">
+          <span>03</span>
+          <strong>语法长难句</strong>
+          <small>长难句四步法、基础语法7大专题。</small>
+        </a>
+
+        <a class="entry" href="../core-vocab/index.html">
+          <span>04</span>
+          <strong>核心词汇</strong>
+          <small>形近词、词根词缀、派生词、同义词。</small>
+        </a>
+        <a class="entry" href="../writing-templates/index.html?v=20261010-smilebar-home1-split-student1">
+          <span>05</span>
+          <strong>作文模版</strong>
+          <small>小作文四类模板、作文课后练习。</small>
+        </a>
+        <a class="entry wide" href="../cloze-review/index.html">
+          <span>06</span>
+          <strong>完形复盘</strong>
+          <small>英语一、英语二知识运用逐年精细复盘。</small>
+        </a>
+      </section>
+    </main>
+  <script defer src="../plan-options/entry.js?v=20261119-options1"></script><script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

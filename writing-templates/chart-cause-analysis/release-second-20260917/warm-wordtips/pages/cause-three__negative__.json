@@ -1,0 +1,1183 @@
+{
+  "route": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/negative/",
+  "blocks": [
+    {
+      "index": 0,
+      "text": "Nevertheless, unresolved concerns about A, B and C may discourage people from embracing X and thereby limit its wider adoption.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "负面原因 · 担忧、障碍与限制条件",
+      "items": [
+        {
+          "id": "b0-w0",
+          "start": 0,
+          "end": 12,
+          "surface": "Nevertheless",
+          "lemma": "nevertheless",
+          "context": "不过、然而；转折引出仍存在的担忧和限制。",
+          "sourceId": "cause3-negative-1",
+          "sourceWord": "nevertheless",
+          "ipa": "/ˌnevəðəˈles/",
+          "pos": "adv.",
+          "meaning": "然而；尽管如此",
+          "memory": "never 从不 + the + less 更少：前面即使有困难，也绝不能因此少做，后面继续说另一面 → 然而；尽管如此。"
+        },
+        {
+          "id": "b0-w1",
+          "start": 14,
+          "end": 24,
+          "surface": "unresolved",
+          "lemma": "unresolved",
+          "context": "尚未解决的；修饰 concerns，指仍然存在的担忧。",
+          "sourceId": "cause3-negative-5",
+          "sourceWord": "unresolved",
+          "ipa": "/ˌʌnrɪˈzɒlvd/",
+          "pos": "adj.",
+          "meaning": "未解决的；悬而未决的",
+          "memory": "resolve 解决 + un 不 + ed：还没有被 resolve、没有解决 → 未解决的；悬而未决的。"
+        },
+        {
+          "id": "b0-w2",
+          "start": 25,
+          "end": 33,
+          "surface": "concerns",
+          "lemma": "concern",
+          "context": "担忧；这里指安全、价格、便利性等顾虑。",
+          "detail": {
+            "ipa": "/kənˈsɜːrnz/",
+            "pos": "n.",
+            "common": "担忧；关切；关注的事",
+            "form": "concern 的复数形式",
+            "context": "担忧；这里指安全、价格、便利性等顾虑。"
+          }
+        },
+        {
+          "id": "b0-w3",
+          "start": 34,
+          "end": 39,
+          "surface": "about",
+          "lemma": "about",
+          "context": "关于。",
+          "detail": {
+            "ipa": "/əˈbaʊt/",
+            "pos": "prep.",
+            "common": "关于；涉及；围绕",
+            "context": "关于。"
+          }
+        },
+        {
+          "id": "b0-w4",
+          "start": 55,
+          "end": 65,
+          "surface": "discourage",
+          "lemma": "discourage",
+          "context": "使不愿意、阻碍；discourage people from doing 表示降低人们做某事的意愿。",
+          "sourceId": "cause3-negative-6",
+          "sourceWord": "discourage",
+          "ipa": "/dɪsˈkʌrɪdʒ/",
+          "pos": "v.",
+          "meaning": "阻止；使泄气",
+          "memory": "courage 勇气 + dis 去掉；相反：把一个人的 courage 打掉了，他就不想继续做了 → 阻止；使泄气。"
+        },
+        {
+          "id": "b0-w5",
+          "start": 66,
+          "end": 72,
+          "surface": "people",
+          "lemma": "people",
+          "context": "人们；指作出相关选择或获得收入增长益处的人。",
+          "detail": {
+            "ipa": "/ˈpiːpəl/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "context": "人们；指作出相关选择或获得收入增长益处的人。"
+          }
+        },
+        {
+          "id": "b0-w6",
+          "start": 78,
+          "end": 87,
+          "surface": "embracing",
+          "lemma": "embrace",
+          "context": "接受、愿意采用；这里不是身体上的拥抱。",
+          "sourceId": "cause3-negative-7",
+          "sourceWord": "embrace",
+          "ipa": "/ɪmˈbreɪs/",
+          "pos": "v.",
+          "meaning": "拥抱；接受；欣然接受",
+          "memory": "brace 支撑；箍住：两只手臂像 brace 一样把人环住是拥抱；进一步就是主动接受 → 拥抱；接受；欣然接受。"
+        },
+        {
+          "id": "b0-w7",
+          "start": 94,
+          "end": 101,
+          "surface": "thereby",
+          "lemma": "thereby",
+          "context": "从而；引出前述顾虑造成的结果。",
+          "sourceId": "cause3-negative-8",
+          "sourceWord": "thereby",
+          "ipa": "/ˌðeəˈbaɪ/",
+          "pos": "adv.",
+          "meaning": "从而；因此",
+          "memory": "there 那里 + by 通过；凭借：通过前面那件事，由此产生后面的结果 → 从而；因此。"
+        },
+        {
+          "id": "b0-w8",
+          "start": 102,
+          "end": 107,
+          "surface": "limit",
+          "lemma": "limit",
+          "context": "限制；指阻碍产品或技术进一步普及。",
+          "detail": {
+            "ipa": "/ˈlɪmɪt/",
+            "pos": "v.",
+            "common": "限制；限定",
+            "context": "限制；指阻碍产品或技术进一步普及。"
+          }
+        },
+        {
+          "id": "b0-w9",
+          "start": 112,
+          "end": 117,
+          "surface": "wider",
+          "lemma": "wide",
+          "context": "更广泛的；wider adoption 指更广泛地被采用和普及。",
+          "detail": {
+            "ipa": "/ˈwaɪdər/",
+            "pos": "adj.",
+            "common": "更宽的；更广泛的；范围更大的",
+            "form": "wide 的比较级，表示“范围更广的”",
+            "context": "更广泛的；wider adoption 指更广泛地被采用和普及。"
+          }
+        },
+        {
+          "id": "b0-w10",
+          "start": 118,
+          "end": 126,
+          "surface": "adoption",
+          "lemma": "adoption",
+          "context": "采用、接受；这里指产品或技术被更多人使用，不是收养。",
+          "sourceId": "cause3-negative-3",
+          "sourceWord": "adoption",
+          "ipa": "/əˈdɒpʃn/",
+          "pos": "n.",
+          "meaning": "采用；采纳",
+          "memory": "adopt 采用；采纳 + ion 名词后缀：把一种技术 adopt 了，就是完成了 adoption → 采用；采纳。"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "safety",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "负面原因 · 担忧、障碍与限制条件",
+      "items": [
+        {
+          "id": "b1-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "safety",
+          "lemma": "safety",
+          "context": "安全。此处“safety”表示“安全”。",
+          "detail": {
+            "ipa": "/ˈseɪfti/",
+            "pos": "n.",
+            "common": "安全；安全性；平安",
+            "context": "安全。此处“safety”表示“安全”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "reliability",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "负面原因 · 担忧、障碍与限制条件",
+      "items": [
+        {
+          "id": "b2-w0",
+          "start": 0,
+          "end": 11,
+          "surface": "reliability",
+          "lemma": "reliability",
+          "context": "可靠性。此处“reliability”表示“可靠性”。",
+          "detail": {
+            "ipa": "/rɪˌlaɪəˈbɪləti/",
+            "pos": "n.",
+            "common": "可靠性；可信赖性",
+            "context": "可靠性。此处“reliability”表示“可靠性”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "convenience",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "负面原因 · 担忧、障碍与限制条件",
+      "items": [
+        {
+          "id": "b3-w0",
+          "start": 0,
+          "end": 11,
+          "surface": "convenience",
+          "lemma": "convenience",
+          "context": "便利性；指是否方便参加、使用或获得。此处“convenience”表示“便利性”。",
+          "detail": {
+            "ipa": "/kənˈviːniəns/",
+            "pos": "n.",
+            "common": "便利；方便；便利设施",
+            "context": "便利性；指是否方便参加、使用或获得。此处“convenience”表示“便利性”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "user-friendliness",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "负面原因 · 担忧、障碍与限制条件",
+      "items": [
+        {
+          "id": "b4-w0",
+          "start": 0,
+          "end": 17,
+          "surface": "user-friendliness",
+          "lemma": "user-friendliness",
+          "context": "使用友好性。此处“user-friendliness”表示“易用性”。",
+          "detail": {
+            "ipa": "/ˌjuːzərˈfrendlinəs/",
+            "pos": "n.",
+            "common": "使用友好性；易用性；操作便利性",
+            "context": "使用友好性。此处“user-friendliness”表示“易用性”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "ethical risks",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "负面原因 · 担忧、障碍与限制条件",
+      "items": [
+        {
+          "id": "b5-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "ethical",
+          "lemma": "ethical",
+          "context": "道德的。此处“ethical risks”表示“伦理风险”。",
+          "detail": {
+            "ipa": "/ˈeθɪkəl/",
+            "pos": "adj.",
+            "common": "道德的；符合伦理的",
+            "context": "道德的。此处“ethical risks”表示“伦理风险”。"
+          }
+        },
+        {
+          "id": "b5-w1",
+          "start": 8,
+          "end": 13,
+          "surface": "risks",
+          "lemma": "risk",
+          "context": "风险。此处“ethical risks”表示“伦理风险”。",
+          "detail": {
+            "ipa": "/rɪsks/",
+            "pos": "n.",
+            "common": "风险；危险；隐患",
+            "form": "risk 的复数形式",
+            "context": "风险。此处“ethical risks”表示“伦理风险”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "transparency",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "负面原因 · 担忧、障碍与限制条件",
+      "items": [
+        {
+          "id": "b6-w0",
+          "start": 0,
+          "end": 12,
+          "surface": "transparency",
+          "lemma": "transparency",
+          "context": "透明度。此处“transparency”表示“透明度”。",
+          "detail": {
+            "ipa": "/trænsˈperənsi/",
+            "pos": "n.",
+            "common": "透明度；公开性；透明性",
+            "context": "透明度。此处“transparency”表示“透明度”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "energy consumption",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "负面原因 · 担忧、障碍与限制条件",
+      "items": [
+        {
+          "id": "b7-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "energy",
+          "lemma": "energy",
+          "context": "能源。此处“energy consumption”表示“能源消耗”。",
+          "detail": {
+            "ipa": "/ˈenərdʒi/",
+            "pos": "n.",
+            "common": "能源；能量；精力",
+            "context": "能源。此处“energy consumption”表示“能源消耗”。"
+          }
+        },
+        {
+          "id": "b7-w1",
+          "start": 7,
+          "end": 18,
+          "surface": "consumption",
+          "lemma": "consumption",
+          "context": "消费。此处“energy consumption”表示“能源消耗”。",
+          "detail": {
+            "ipa": "/kənˈsʌmpʃən/",
+            "pos": "n.",
+            "common": "消费；消费量；消耗",
+            "context": "消费。此处“energy consumption”表示“能源消耗”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "environmental costs",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "负面原因 · 担忧、障碍与限制条件",
+      "items": [
+        {
+          "id": "b8-w0",
+          "start": 0,
+          "end": 13,
+          "surface": "environmental",
+          "lemma": "environmental",
+          "context": "环境的。此处“environmental costs”表示“环境成本”。",
+          "detail": {
+            "ipa": "/ɪnˌvaɪrənˈmentəl/",
+            "pos": "adj.",
+            "common": "环境的；有关环境保护的",
+            "context": "环境的。此处“environmental costs”表示“环境成本”。"
+          }
+        },
+        {
+          "id": "b8-w1",
+          "start": 14,
+          "end": 19,
+          "surface": "costs",
+          "lemma": "cost",
+          "context": "成本、费用；这里指作出选择时需要付出的经济成本。此处“environmental costs”表示“环境成本”。",
+          "detail": {
+            "ipa": "/kɔːsts/",
+            "pos": "n.",
+            "common": "费用；成本；代价",
+            "form": "cost 的复数形式",
+            "context": "成本、费用；这里指作出选择时需要付出的经济成本。此处“environmental costs”表示“环境成本”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "price",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "负面原因 · 担忧、障碍与限制条件",
+      "items": [
+        {
+          "id": "b9-w0",
+          "start": 0,
+          "end": 5,
+          "surface": "price",
+          "lemma": "price",
+          "context": "价格。此处“price”表示“价格”。",
+          "detail": {
+            "ipa": "/praɪs/",
+            "pos": "n.",
+            "common": "价格；价钱；代价",
+            "context": "价格。此处“price”表示“价格”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "affordability",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "负面原因 · 担忧、障碍与限制条件",
+      "items": [
+        {
+          "id": "b10-w0",
+          "start": 0,
+          "end": 13,
+          "surface": "affordability",
+          "lemma": "affordability",
+          "context": "可负担性。此处“affordability”表示“可负担性”。",
+          "detail": {
+            "ipa": "/əˌfɔːrdəˈbɪləti/",
+            "pos": "n.",
+            "common": "可负担性；价格的可承受程度",
+            "context": "可负担性。此处“affordability”表示“可负担性”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "accessibility",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "负面原因 · 担忧、障碍与限制条件",
+      "items": [
+        {
+          "id": "b11-w0",
+          "start": 0,
+          "end": 13,
+          "surface": "accessibility",
+          "lemma": "accessibility",
+          "context": "可获得性；这里指相关活动或服务是否容易获得和使用。此处“accessibility”表示“可获得性”。",
+          "detail": {
+            "ipa": "/əkˌsesəˈbɪləti/",
+            "pos": "n.",
+            "common": "可获得性；可及性；使用的便利程度",
+            "context": "可获得性；这里指相关活动或服务是否容易获得和使用。此处“accessibility”表示“可获得性”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "privacy protection",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "负面原因 · 担忧、障碍与限制条件",
+      "items": [
+        {
+          "id": "b12-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "privacy",
+          "lemma": "privacy",
+          "context": "隐私。此处“privacy protection”表示“隐私保护”。",
+          "detail": {
+            "ipa": "/ˈpraɪvəsi/",
+            "pos": "n.",
+            "common": "隐私；私密；不受打扰的状态",
+            "context": "隐私。此处“privacy protection”表示“隐私保护”。"
+          }
+        },
+        {
+          "id": "b12-w1",
+          "start": 8,
+          "end": 18,
+          "surface": "protection",
+          "lemma": "protection",
+          "context": "保护。此处“privacy protection”表示“隐私保护”。",
+          "detail": {
+            "ipa": "/prəˈtekʃən/",
+            "pos": "n.",
+            "common": "保护；防护；保障",
+            "context": "保护。此处“privacy protection”表示“隐私保护”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "data security",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "负面原因 · 担忧、障碍与限制条件",
+      "items": [
+        {
+          "id": "b13-w0",
+          "start": 0,
+          "end": 4,
+          "surface": "data",
+          "lemma": "data",
+          "context": "数据。此处“data security”表示“数据安全”。",
+          "detail": {
+            "ipa": "/ˈdeɪtə/",
+            "pos": "n.",
+            "common": "数据；资料；信息",
+            "form": "首音节读 /deɪ/，a 为双元音 /eɪ/；这里按资料、数据的整体概念使用",
+            "context": "数据。此处“data security”表示“数据安全”。"
+          }
+        },
+        {
+          "id": "b13-w1",
+          "start": 5,
+          "end": 13,
+          "surface": "security",
+          "lemma": "security",
+          "context": "安全。此处“data security”表示“数据安全”。",
+          "detail": {
+            "ipa": "/sɪˈkjʊrəti/",
+            "pos": "n.",
+            "common": "安全；保障；保安",
+            "context": "安全。此处“data security”表示“数据安全”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "elderly-care robots / smart products",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "负面原因 · 担忧、障碍与限制条件",
+      "items": [
+        {
+          "id": "b14-w0",
+          "start": 0,
+          "end": 12,
+          "surface": "elderly-care",
+          "lemma": "elderly-care",
+          "context": "养老的。此处“elderly-care robots / smart products”表示“养老机器人／智能产品”。",
+          "detail": {
+            "ipa": "/ˌeldərliˈker/",
+            "pos": "adj.",
+            "common": "养老的；老年照护的（复合修饰语）",
+            "context": "养老的。此处“elderly-care robots / smart products”表示“养老机器人／智能产品”。"
+          }
+        },
+        {
+          "id": "b14-w1",
+          "start": 13,
+          "end": 19,
+          "surface": "robots",
+          "lemma": "robot",
+          "context": "机器人。此处“elderly-care robots / smart products”表示“养老机器人／智能产品”。",
+          "detail": {
+            "ipa": "/ˈroʊbɑːts/",
+            "pos": "n.",
+            "common": "机器人；自动装置",
+            "form": "robot 的复数形式",
+            "context": "机器人。此处“elderly-care robots / smart products”表示“养老机器人／智能产品”。"
+          }
+        },
+        {
+          "id": "b14-w2",
+          "start": 22,
+          "end": 27,
+          "surface": "smart",
+          "lemma": "smart",
+          "context": "聪明的。此处“elderly-care robots / smart products”表示“养老机器人／智能产品”。",
+          "detail": {
+            "ipa": "/smɑːrt/",
+            "pos": "adj.",
+            "common": "聪明的；智能的；精明的",
+            "context": "聪明的。此处“elderly-care robots / smart products”表示“养老机器人／智能产品”。"
+          }
+        },
+        {
+          "id": "b14-w3",
+          "start": 28,
+          "end": 36,
+          "surface": "products",
+          "lemma": "product",
+          "context": "产品。此处“elderly-care robots / smart products”表示“养老机器人／智能产品”。",
+          "detail": {
+            "ipa": "/ˈprɑːdʌkts/",
+            "pos": "n.",
+            "common": "产品；产物；结果",
+            "form": "product 的复数形式",
+            "context": "产品。此处“elderly-care robots / smart products”表示“养老机器人／智能产品”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "artificial intelligence / digital platforms",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "负面原因 · 担忧、障碍与限制条件",
+      "items": [
+        {
+          "id": "b15-w0",
+          "start": 0,
+          "end": 10,
+          "surface": "artificial",
+          "lemma": "artificial",
+          "context": "人工的。此处“artificial intelligence / digital platforms”表示“人工智能／数字平台”。",
+          "detail": {
+            "ipa": "/ˌɑːrtɪˈfɪʃəl/",
+            "pos": "adj.",
+            "common": "人工的；人造的；非天然的",
+            "context": "人工的。此处“artificial intelligence / digital platforms”表示“人工智能／数字平台”。"
+          }
+        },
+        {
+          "id": "b15-w1",
+          "start": 11,
+          "end": 23,
+          "surface": "intelligence",
+          "lemma": "intelligence",
+          "context": "智力。此处“artificial intelligence / digital platforms”表示“人工智能／数字平台”。",
+          "detail": {
+            "ipa": "/ɪnˈtelɪdʒəns/",
+            "pos": "n.",
+            "common": "智力；智能；情报",
+            "context": "智力。此处“artificial intelligence / digital platforms”表示“人工智能／数字平台”。"
+          }
+        },
+        {
+          "id": "b15-w2",
+          "start": 26,
+          "end": 33,
+          "surface": "digital",
+          "lemma": "digital",
+          "context": "数字的。此处“artificial intelligence / digital platforms”表示“人工智能／数字平台”。",
+          "detail": {
+            "ipa": "/ˈdɪdʒɪtəl/",
+            "pos": "adj.",
+            "common": "数字的；数码的；数字化的",
+            "context": "数字的。此处“artificial intelligence / digital platforms”表示“人工智能／数字平台”。"
+          }
+        },
+        {
+          "id": "b15-w3",
+          "start": 34,
+          "end": 43,
+          "surface": "platforms",
+          "lemma": "platform",
+          "context": "平台。此处“artificial intelligence / digital platforms”表示“人工智能／数字平台”。",
+          "detail": {
+            "ipa": "/ˈplætfɔːrmz/",
+            "pos": "n.",
+            "common": "平台；站台；讲台",
+            "form": "platform 的复数形式",
+            "context": "平台。此处“artificial intelligence / digital platforms”表示“人工智能／数字平台”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": "autonomous driving / medical technology",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "负面原因 · 担忧、障碍与限制条件",
+      "items": [
+        {
+          "id": "b16-w0",
+          "start": 0,
+          "end": 10,
+          "surface": "autonomous",
+          "lemma": "autonomous",
+          "context": "自主的。此处“autonomous driving / medical technology”表示“无人驾驶／医疗科技”。",
+          "detail": {
+            "ipa": "/ɔːˈtɑːnəməs/",
+            "pos": "adj.",
+            "common": "自主的；自治的；自动运行的",
+            "context": "自主的。此处“autonomous driving / medical technology”表示“无人驾驶／医疗科技”。"
+          }
+        },
+        {
+          "id": "b16-w1",
+          "start": 11,
+          "end": 18,
+          "surface": "driving",
+          "lemma": "drive",
+          "context": "驾驶。此处“autonomous driving / medical technology”表示“无人驾驶／医疗科技”。",
+          "detail": {
+            "ipa": "/draɪvɪŋ/",
+            "pos": "v.",
+            "common": "驾驶；推动；驱动",
+            "form": "drive 的 -ing 形式，指驾驶这一活动",
+            "context": "驾驶。此处“autonomous driving / medical technology”表示“无人驾驶／医疗科技”。"
+          }
+        },
+        {
+          "id": "b16-w2",
+          "start": 21,
+          "end": 28,
+          "surface": "medical",
+          "lemma": "medical",
+          "context": "医学的。此处“autonomous driving / medical technology”表示“无人驾驶／医疗科技”。",
+          "detail": {
+            "ipa": "/ˈmedɪkəl/",
+            "pos": "adj.",
+            "common": "医学的；医疗的",
+            "context": "医学的。此处“autonomous driving / medical technology”表示“无人驾驶／医疗科技”。"
+          }
+        },
+        {
+          "id": "b16-w3",
+          "start": 29,
+          "end": 39,
+          "surface": "technology",
+          "lemma": "technology",
+          "context": "技术。此处“autonomous driving / medical technology”表示“无人驾驶／医疗科技”。",
+          "detail": {
+            "ipa": "/tekˈnɑːlədʒi/",
+            "pos": "n.",
+            "common": "技术；科技；工艺",
+            "context": "技术。此处“autonomous driving / medical technology”表示“无人驾驶／医疗科技”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": "green products / new energy",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "负面原因 · 担忧、障碍与限制条件",
+      "items": [
+        {
+          "id": "b17-w0",
+          "start": 0,
+          "end": 5,
+          "surface": "green",
+          "lemma": "green",
+          "context": "绿色的。此处“green products / new energy”表示“绿色产品／新能源”。",
+          "detail": {
+            "ipa": "/ɡriːn/",
+            "pos": "adj.",
+            "common": "绿色的；环保的；不成熟的",
+            "context": "绿色的。此处“green products / new energy”表示“绿色产品／新能源”。"
+          }
+        },
+        {
+          "id": "b17-w1",
+          "start": 6,
+          "end": 14,
+          "surface": "products",
+          "lemma": "product",
+          "context": "产品。此处“green products / new energy”表示“绿色产品／新能源”。",
+          "detail": {
+            "ipa": "/ˈprɑːdʌkts/",
+            "pos": "n.",
+            "common": "产品；产物；结果",
+            "form": "product 的复数形式",
+            "context": "产品。此处“green products / new energy”表示“绿色产品／新能源”。"
+          }
+        },
+        {
+          "id": "b17-w2",
+          "start": 17,
+          "end": 20,
+          "surface": "new",
+          "lemma": "new",
+          "context": "新的。此处“green products / new energy”表示“绿色产品／新能源”。",
+          "detail": {
+            "ipa": "/nuː/",
+            "pos": "adj.",
+            "common": "新的；新近出现的；新颖的",
+            "context": "新的。此处“green products / new energy”表示“绿色产品／新能源”。"
+          }
+        },
+        {
+          "id": "b17-w3",
+          "start": 21,
+          "end": 27,
+          "surface": "energy",
+          "lemma": "energy",
+          "context": "能源。此处“green products / new energy”表示“绿色产品／新能源”。",
+          "detail": {
+            "ipa": "/ˈenərdʒi/",
+            "pos": "n.",
+            "common": "能源；能量；精力",
+            "context": "能源。此处“green products / new energy”表示“绿色产品／新能源”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": "online education / smart services",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "负面原因 · 担忧、障碍与限制条件",
+      "items": [
+        {
+          "id": "b18-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "online",
+          "lemma": "online",
+          "context": "在线的。此处“online education / smart services”表示“在线教育／智能服务”。",
+          "detail": {
+            "ipa": "/ˌɑːnˈlaɪn/",
+            "pos": "adj.",
+            "common": "在线的；网络上的",
+            "context": "在线的。此处“online education / smart services”表示“在线教育／智能服务”。"
+          }
+        },
+        {
+          "id": "b18-w1",
+          "start": 7,
+          "end": 16,
+          "surface": "education",
+          "lemma": "education",
+          "context": "教育。此处“online education / smart services”表示“在线教育／智能服务”。",
+          "detail": {
+            "ipa": "/ˌedʒuˈkeɪʃən/",
+            "pos": "n.",
+            "common": "教育；培养；教育程度",
+            "context": "教育。此处“online education / smart services”表示“在线教育／智能服务”。"
+          }
+        },
+        {
+          "id": "b18-w2",
+          "start": 19,
+          "end": 24,
+          "surface": "smart",
+          "lemma": "smart",
+          "context": "聪明的。此处“online education / smart services”表示“在线教育／智能服务”。",
+          "detail": {
+            "ipa": "/smɑːrt/",
+            "pos": "adj.",
+            "common": "聪明的；智能的；精明的",
+            "context": "聪明的。此处“online education / smart services”表示“在线教育／智能服务”。"
+          }
+        },
+        {
+          "id": "b18-w3",
+          "start": 25,
+          "end": 33,
+          "surface": "services",
+          "lemma": "service",
+          "context": "服务。此处“online education / smart services”表示“在线教育／智能服务”。",
+          "detail": {
+            "ipa": "/ˈsɜːrvɪsɪz/",
+            "pos": "n.",
+            "common": "服务；服务业；公共事业",
+            "form": "service 的复数形式",
+            "context": "服务。此处“online education / smart services”表示“在线教育／智能服务”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "text": " nevertheless  adv. 然而；尽管如此",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b19-w0",
+          "start": 1,
+          "end": 13,
+          "surface": "nevertheless",
+          "lemma": "nevertheless",
+          "context": "然而；尽管如此。",
+          "sourceId": "cause3-negative-1",
+          "sourceWord": "nevertheless",
+          "ipa": "/ˌnevəðəˈles/",
+          "pos": "adv.",
+          "meaning": "然而；尽管如此",
+          "memory": "never 从不 + the + less 更少：前面即使有困难，也绝不能因此少做，后面继续说另一面 → 然而；尽管如此。"
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "text": " rank  v./n. 排名；名次；等级",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b20-w0",
+          "start": 1,
+          "end": 5,
+          "surface": "rank",
+          "lemma": "rank",
+          "context": "排名；名次；等级。",
+          "sourceId": "cause3-negative-2",
+          "sourceWord": "rank",
+          "ipa": "/ræŋk/",
+          "pos": "v./n.",
+          "meaning": "排名；名次；等级",
+          "memory": "bank 银行 → rank 排名；等级：bank 银行会按照信用给客户排 rank →"
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "text": " adoption  n. 采用；采纳",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b21-w0",
+          "start": 1,
+          "end": 9,
+          "surface": "adoption",
+          "lemma": "adoption",
+          "context": "采用；采纳。",
+          "sourceId": "cause3-negative-3",
+          "sourceWord": "adoption",
+          "ipa": "/əˈdɒpʃn/",
+          "pos": "n.",
+          "meaning": "采用；采纳",
+          "memory": "adopt 采用；采纳 + ion 名词后缀：把一种技术 adopt 了，就是完成了 adoption → 采用；采纳。"
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "text": " conditional  adj. 有条件的",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b22-w0",
+          "start": 1,
+          "end": 12,
+          "surface": "conditional",
+          "lemma": "conditional",
+          "context": "有条件的。",
+          "sourceId": "cause3-negative-4",
+          "sourceWord": "conditional",
+          "ipa": "/kənˈdɪʃənl/",
+          "pos": "adj.",
+          "meaning": "有条件的",
+          "memory": "condition 条件 + al 形容词后缀：必须满足 condition 才能实现 → 有条件的。"
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "text": " unresolved  adj. 未解决的；悬而未决的",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b23-w0",
+          "start": 1,
+          "end": 11,
+          "surface": "unresolved",
+          "lemma": "unresolved",
+          "context": "未解决的；悬而未决的。",
+          "sourceId": "cause3-negative-5",
+          "sourceWord": "unresolved",
+          "ipa": "/ˌʌnrɪˈzɒlvd/",
+          "pos": "adj.",
+          "meaning": "未解决的；悬而未决的",
+          "memory": "resolve 解决 + un 不 + ed：还没有被 resolve、没有解决 → 未解决的；悬而未决的。"
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "text": " discourage  v. 阻止；使泄气",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b24-w0",
+          "start": 1,
+          "end": 11,
+          "surface": "discourage",
+          "lemma": "discourage",
+          "context": "阻止；使泄气。",
+          "sourceId": "cause3-negative-6",
+          "sourceWord": "discourage",
+          "ipa": "/dɪsˈkʌrɪdʒ/",
+          "pos": "v.",
+          "meaning": "阻止；使泄气",
+          "memory": "courage 勇气 + dis 去掉；相反：把一个人的 courage 打掉了，他就不想继续做了 → 阻止；使泄气。"
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "text": " embrace  v. 拥抱；接受；欣然接受",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b25-w0",
+          "start": 1,
+          "end": 8,
+          "surface": "embrace",
+          "lemma": "embrace",
+          "context": "拥抱；接受；欣然接受。",
+          "sourceId": "cause3-negative-7",
+          "sourceWord": "embrace",
+          "ipa": "/ɪmˈbreɪs/",
+          "pos": "v.",
+          "meaning": "拥抱；接受；欣然接受",
+          "memory": "brace 支撑；箍住：两只手臂像 brace 一样把人环住是拥抱；进一步就是主动接受 → 拥抱；接受；欣然接受。"
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "text": " thereby  adv. 从而；因此",
+      "kind": "vocabulary",
+      "tag": "H4",
+      "cls": "",
+      "section": "单词详解",
+      "items": [
+        {
+          "id": "b26-w0",
+          "start": 1,
+          "end": 8,
+          "surface": "thereby",
+          "lemma": "thereby",
+          "context": "从而；因此。",
+          "sourceId": "cause3-negative-8",
+          "sourceWord": "thereby",
+          "ipa": "/ˌðeəˈbaɪ/",
+          "pos": "adv.",
+          "meaning": "从而；因此",
+          "memory": "there 那里 + by 通过；凭借：通过前面那件事，由此产生后面的结果 → 从而；因此。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "word": "nevertheless",
+      "ipa": "/ˌnevəðəˈles/",
+      "pos": "adv.",
+      "meaning": "然而；尽管如此",
+      "memory": "never 从不 + the + less 更少：前面即使有困难，也绝不能因此少做，后面继续说另一面 → 然而；尽管如此。",
+      "sourceIndex": 715,
+      "id": "cause3-negative-1",
+      "category": "negative",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/negative/",
+      "cardIndex": 0
+    },
+    {
+      "word": "unresolved",
+      "ipa": "/ˌʌnrɪˈzɒlvd/",
+      "pos": "adj.",
+      "meaning": "未解决的；悬而未决的",
+      "memory": "resolve 解决 + un 不 + ed：还没有被 resolve、没有解决 → 未解决的；悬而未决的。",
+      "sourceIndex": 723,
+      "id": "cause3-negative-5",
+      "category": "negative",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/negative/",
+      "cardIndex": 4
+    },
+    {
+      "word": "discourage",
+      "ipa": "/dɪsˈkʌrɪdʒ/",
+      "pos": "v.",
+      "meaning": "阻止；使泄气",
+      "memory": "courage 勇气 + dis 去掉；相反：把一个人的 courage 打掉了，他就不想继续做了 → 阻止；使泄气。",
+      "sourceIndex": 725,
+      "id": "cause3-negative-6",
+      "category": "negative",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/negative/",
+      "cardIndex": 5
+    },
+    {
+      "word": "embrace",
+      "ipa": "/ɪmˈbreɪs/",
+      "pos": "v.",
+      "meaning": "拥抱；接受；欣然接受",
+      "memory": "brace 支撑；箍住：两只手臂像 brace 一样把人环住是拥抱；进一步就是主动接受 → 拥抱；接受；欣然接受。",
+      "sourceIndex": 727,
+      "id": "cause3-negative-7",
+      "category": "negative",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/negative/",
+      "cardIndex": 6
+    },
+    {
+      "word": "thereby",
+      "ipa": "/ˌðeəˈbaɪ/",
+      "pos": "adv.",
+      "meaning": "从而；因此",
+      "memory": "there 那里 + by 通过；凭借：通过前面那件事，由此产生后面的结果 → 从而；因此。",
+      "sourceIndex": 729,
+      "id": "cause3-negative-8",
+      "category": "negative",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/negative/",
+      "cardIndex": 7
+    },
+    {
+      "word": "adoption",
+      "ipa": "/əˈdɒpʃn/",
+      "pos": "n.",
+      "meaning": "采用；采纳",
+      "memory": "adopt 采用；采纳 + ion 名词后缀：把一种技术 adopt 了，就是完成了 adoption → 采用；采纳。",
+      "sourceIndex": 719,
+      "id": "cause3-negative-3",
+      "category": "negative",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/negative/",
+      "cardIndex": 2
+    },
+    {
+      "word": "rank",
+      "ipa": "/ræŋk/",
+      "pos": "v./n.",
+      "meaning": "排名；名次；等级",
+      "memory": "bank 银行 → rank 排名；等级：bank 银行会按照信用给客户排 rank →",
+      "sourceIndex": 717,
+      "id": "cause3-negative-2",
+      "category": "negative",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/negative/",
+      "cardIndex": 1
+    },
+    {
+      "word": "conditional",
+      "ipa": "/kənˈdɪʃənl/",
+      "pos": "adj.",
+      "meaning": "有条件的",
+      "memory": "condition 条件 + al 形容词后缀：必须满足 condition 才能实现 → 有条件的。",
+      "sourceIndex": 721,
+      "id": "cause3-negative-4",
+      "category": "negative",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/cause-three/negative/",
+      "cardIndex": 3
+    }
+  ],
+  "detailVersion": "20260917-cause3-1"
+}

@@ -1,0 +1,1021 @@
+{
+  "route": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-exams/english2-2026/",
+  "blocks": [
+    {
+      "index": 0,
+      "text": "The chart(s)/table present(s) data concerning 【主题T＝中心词＋修饰词】.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b0-w0",
+          "start": 4,
+          "end": 9,
+          "surface": "chart",
+          "lemma": "chart",
+          "context": "展示数据的图表",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-0",
+          "ipa": "/tʃɑːrt/",
+          "pos": "n.",
+          "meaning": "图表；图示",
+          "memory": "char 查 + t 他：想“查他”的数据，先去看图表 → 图表；图示。",
+          "sourceWord": "Chart"
+        },
+        {
+          "id": "b0-w1",
+          "start": 13,
+          "end": 18,
+          "surface": "table",
+          "lemma": "table",
+          "context": "表格",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-1",
+          "ipa": "/ˈteɪbəl/",
+          "pos": "n.",
+          "meaning": "表格",
+          "memory": "table 桌子：表格就像一张桌子，被横线竖线分成一个个小格子 → 表格。",
+          "sourceWord": "Table"
+        },
+        {
+          "id": "b0-w2",
+          "start": 19,
+          "end": 26,
+          "surface": "present",
+          "lemma": "present",
+          "context": "展示、呈现",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-2",
+          "ipa": "/prɪˈzent/",
+          "pos": "v.",
+          "meaning": "展示；呈现",
+          "memory": "pre 提前 + sent 送出：提前把数据送到大家眼前，让所有人都能看到 → 展示；呈现。",
+          "sourceWord": "Present"
+        },
+        {
+          "id": "b0-w3",
+          "start": 30,
+          "end": 34,
+          "surface": "data",
+          "lemma": "data",
+          "context": "图表展示的数据",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-3",
+          "ipa": "/ˈdeɪtə/",
+          "pos": "n.",
+          "meaning": "数据；资料",
+          "memory": "da 打 + ta 他：“打他”之前先把他的各种资料、数据都查清楚 → 数据；资料。",
+          "sourceWord": "Data"
+        },
+        {
+          "id": "b0-w4",
+          "start": 35,
+          "end": 45,
+          "surface": "concerning",
+          "lemma": "concerning",
+          "context": "关于、涉及；引出图表的主题",
+          "detail": {
+            "ipa": "/kənˈsɜːrnɪŋ/",
+            "pos": "prep.",
+            "common": "关于；涉及；就……而言",
+            "context": "关于、涉及；它接在 data 后，引出图表数据所涉及的主题。这里的 data concerning 表示“有关……的数据”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "As can be seen, A1 ranks first at 比例%, followed by A2 at 比例%, A3 at 比例% and A4 at 比例%.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b1-w0",
+          "start": 10,
+          "end": 14,
+          "surface": "seen",
+          "lemma": "see",
+          "context": "看出、看到",
+          "detail": {
+            "ipa": "/siːn/",
+            "pos": "v.",
+            "common": "看见；看出；理解",
+            "form": "see 的过去分词；As can be seen 为“可以看出”",
+            "context": "看出、发现；As can be seen 引导读者观察图表中能够直接看到的信息。这里的 As can be seen 表示“可以看出”。"
+          }
+        },
+        {
+          "id": "b1-w1",
+          "start": 19,
+          "end": 24,
+          "surface": "ranks",
+          "lemma": "rank",
+          "context": "排名、位列",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-4",
+          "ipa": "/ræŋk/",
+          "pos": "v.",
+          "meaning": "排名；位列",
+          "memory": "bank 银行：bank 把开头的 b 换成 r 就是 rank，各家银行按实力排个名次 → 排名；位列。",
+          "sourceWord": "Rank"
+        },
+        {
+          "id": "b1-w2",
+          "start": 39,
+          "end": 47,
+          "surface": "followed",
+          "lemma": "follow",
+          "context": "紧随其后、位居其后",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-5",
+          "ipa": "/ˈfɑːloʊ/",
+          "pos": "v.",
+          "meaning": "跟随；位居其后",
+          "memory": "fo 佛 + low 低的：佛走在前面，你低着头跟在后面 → 跟随；位居其后。",
+          "sourceWord": "Follow"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Meanwhile/by contrast, the figure for B1 is the highest/lowest at 比例%, with B2 and B3 following at 比例% and 比例% respectively.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b2-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "Meanwhile",
+          "lemma": "meanwhile",
+          "context": "与此同时",
+          "detail": {
+            "ipa": "/ˈmiːnwaɪl/",
+            "pos": "adv.",
+            "common": "与此同时；在此期间；另一方面",
+            "context": "与此同时。在“Meanwhile/by contrast, the”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b2-w1",
+          "start": 13,
+          "end": 21,
+          "surface": "contrast",
+          "lemma": "contrast",
+          "context": "对比（by contrast：相比之下）",
+          "detail": {
+            "ipa": "/ˈkɑːntræst/",
+            "pos": "n.",
+            "common": "对比；差异；对照",
+            "context": "对比（by contrast：相比之下）。这里的 by contrast 表示“相比之下”。"
+          }
+        },
+        {
+          "id": "b2-w2",
+          "start": 27,
+          "end": 33,
+          "surface": "figure",
+          "lemma": "figure",
+          "context": "图表中的数值、数据",
+          "detail": {
+            "ipa": "/ˈfɪɡjər/",
+            "pos": "n.",
+            "common": "数字；数值；人物；体形",
+            "context": "图表中某一项目对应的数据或数值，不是人物或体形。在“contrast, the figure for B1 is”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b2-w3",
+          "start": 48,
+          "end": 55,
+          "surface": "highest",
+          "lemma": "high",
+          "context": "最高的",
+          "detail": {
+            "ipa": "/ˈhaɪɪst/",
+            "pos": "adj.",
+            "common": "最高的；程度最高的；数值最大的",
+            "form": "high 的最高级，表示“最高的”",
+            "context": "最高的；说明该项数值高于其他项目。在“is the highest/lowest at 比例%, with”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b2-w4",
+          "start": 56,
+          "end": 62,
+          "surface": "lowest",
+          "lemma": "low",
+          "context": "最低的",
+          "detail": {
+            "ipa": "/ˈloʊɪst/",
+            "pos": "adj.",
+            "common": "最低的；程度最低的；数值最小的",
+            "form": "low 的最高级，表示“最低的”",
+            "context": "最低的；说明该项数值低于其他项目。在“the highest/lowest at 比例%, with B2”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b2-w5",
+          "start": 86,
+          "end": 95,
+          "surface": "following",
+          "lemma": "follow",
+          "context": "紧随其后、位居其后",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-5",
+          "ipa": "/ˈfɑːloʊ/",
+          "pos": "v.",
+          "meaning": "跟随；位居其后",
+          "memory": "fo 佛 + low 低的：佛走在前面，你低着头跟在后面 → 跟随；位居其后。",
+          "sourceWord": "Follow"
+        },
+        {
+          "id": "b2-w6",
+          "start": 111,
+          "end": 123,
+          "surface": "respectively",
+          "lemma": "respectively",
+          "context": "分别地；与前面的项目按顺序对应",
+          "detail": {
+            "ipa": "/rɪˈspektɪvli/",
+            "pos": "adv.",
+            "common": "分别；各自；按所列顺序一一对应",
+            "context": "分别；按前面列出的项目顺序，与后面的数值一一对应。在“at 比例% and 比例% respectively”中使用这个意思。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "英文：people's views on the value of children’s outdoor activities",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "exam-fill-en",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b3-w0",
+          "start": 3,
+          "end": 11,
+          "surface": "people's",
+          "lemma": "people",
+          "context": "人们",
+          "detail": {
+            "ipa": "/ˈpiːpəlz/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "form": "people 的所有格，表示“人们的”",
+            "context": "人们。这里的 people's views 表示“人们的看法”。"
+          }
+        },
+        {
+          "id": "b3-w1",
+          "start": 12,
+          "end": 17,
+          "surface": "views",
+          "lemma": "view",
+          "context": "看法、观点",
+          "detail": {
+            "ipa": "/vjuːz/",
+            "pos": "n.",
+            "common": "看法；观点；视野；景色",
+            "form": "view 的复数形式",
+            "context": "受访者的看法或评价，不是景色或视野。这里的 people's views 表示“人们的看法”。"
+          }
+        },
+        {
+          "id": "b3-w2",
+          "start": 25,
+          "end": 30,
+          "surface": "value",
+          "lemma": "value",
+          "context": "价值",
+          "detail": {
+            "ipa": "/ˈvæljuː/",
+            "pos": "n.",
+            "common": "价值；重要性；数值",
+            "context": "价值。"
+          }
+        },
+        {
+          "id": "b3-w3",
+          "start": 34,
+          "end": 44,
+          "surface": "children’s",
+          "lemma": "child",
+          "context": "儿童、孩子",
+          "detail": {
+            "ipa": "/ˈtʃɪldrənz/",
+            "pos": "n.",
+            "common": "孩子；儿童；子女",
+            "form": "children 的所有格，表示“孩子们的”",
+            "context": "儿童、孩子。"
+          }
+        },
+        {
+          "id": "b3-w4",
+          "start": 45,
+          "end": 52,
+          "surface": "outdoor",
+          "lemma": "outdoor",
+          "context": "户外的",
+          "detail": {
+            "ipa": "/ˈaʊtdɔːr/",
+            "pos": "adj.",
+            "common": "户外的；室外的",
+            "context": "户外的。这里的 outdoor activities 表示“户外活动”。"
+          }
+        },
+        {
+          "id": "b3-w5",
+          "start": 53,
+          "end": 63,
+          "surface": "activities",
+          "lemma": "activity",
+          "context": "活动",
+          "detail": {
+            "ipa": "/ækˈtɪvətiz/",
+            "pos": "n.",
+            "common": "活动；行动；活跃状态",
+            "form": "activity 的复数形式",
+            "context": "活动。这里的 outdoor activities 表示“户外活动”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "satisfying curiosity",
+      "kind": "expression",
+      "tag": "SPAN",
+      "cls": "exam-fill-en-text",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b4-w0",
+          "start": 0,
+          "end": 10,
+          "surface": "satisfying",
+          "lemma": "satisfy",
+          "context": "满足",
+          "detail": {
+            "ipa": "/ˈsætɪsfaɪɪŋ/",
+            "pos": "v.",
+            "common": "满足；使满意；符合（要求）",
+            "form": "satisfy 的 -ing 形式，表示相应动作或持续状态",
+            "context": "满足。这里的 satisfying curiosity 表示“满足好奇心”。"
+          }
+        },
+        {
+          "id": "b4-w1",
+          "start": 11,
+          "end": 20,
+          "surface": "curiosity",
+          "lemma": "curiosity",
+          "context": "好奇心",
+          "detail": {
+            "ipa": "/ˌkjʊriˈɑːsəti/",
+            "pos": "n.",
+            "common": "好奇心；求知欲；奇物",
+            "context": "好奇心；此处是户外活动可以满足的一种求知需求。这里的 satisfying curiosity 表示“满足好奇心”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "improving observation",
+      "kind": "expression",
+      "tag": "SPAN",
+      "cls": "exam-fill-en-text",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b5-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "improving",
+          "lemma": "improve",
+          "context": "改善、提高",
+          "detail": {
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "form": "improve 的 -ing 形式，表示相应动作或持续状态",
+            "context": "改善、提高。这里的 improving observation 表示“提高观察力”。"
+          }
+        },
+        {
+          "id": "b5-w1",
+          "start": 10,
+          "end": 21,
+          "surface": "observation",
+          "lemma": "observation",
+          "context": "观察力、观察能力",
+          "detail": {
+            "ipa": "/ˌɑːbzərˈveɪʃən/",
+            "pos": "n.",
+            "common": "观察；观察力；观察结果",
+            "context": "观察力；这里强调儿童观察和认识周围事物的能力。这里的 improving observation 表示“提高观察力”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "enhancing physical fitness",
+      "kind": "expression",
+      "tag": "SPAN",
+      "cls": "exam-fill-en-text",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b6-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "enhancing",
+          "lemma": "enhance",
+          "context": "增强、提升",
+          "detail": {
+            "ipa": "/ɪnˈhænsɪŋ/",
+            "pos": "v.",
+            "common": "增强；提高；改善",
+            "form": "enhance 的 -ing 形式，表示相应动作或持续状态",
+            "context": "增强、提升。在“enhancing physical fitness”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b6-w1",
+          "start": 10,
+          "end": 18,
+          "surface": "physical",
+          "lemma": "physical",
+          "context": "身体方面的",
+          "detail": {
+            "ipa": "/ˈfɪzɪkəl/",
+            "pos": "adj.",
+            "common": "身体的；物质的；物理的",
+            "context": "身体方面的。这里的 physical fitness 表示“体能；身体健康”。"
+          }
+        },
+        {
+          "id": "b6-w2",
+          "start": 19,
+          "end": 26,
+          "surface": "fitness",
+          "lemma": "fitness",
+          "context": "身体健康、健身",
+          "detail": {
+            "ipa": "/ˈfɪtnəs/",
+            "pos": "n.",
+            "common": "身体健康；体能；适合程度",
+            "context": "身体健康或体能；与 physical 搭配时强调身体状态。这里的 physical fitness 表示“体能；身体健康”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "enhancing parent-child interaction",
+      "kind": "expression",
+      "tag": "SPAN",
+      "cls": "exam-fill-en-text",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b7-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "enhancing",
+          "lemma": "enhance",
+          "context": "增强、提升",
+          "detail": {
+            "ipa": "/ɪnˈhænsɪŋ/",
+            "pos": "v.",
+            "common": "增强；提高；改善",
+            "form": "enhance 的 -ing 形式，表示相应动作或持续状态",
+            "context": "增强、提升。在“enhancing parent-child interaction”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b7-w1",
+          "start": 10,
+          "end": 22,
+          "surface": "parent-child",
+          "lemma": "parent-child",
+          "context": "亲子之间的",
+          "detail": {
+            "ipa": "/ˌperəntˈtʃaɪld/",
+            "pos": "adj.",
+            "common": "亲子的；父母与子女之间的",
+            "context": "亲子之间的。这里的 parent-child interaction 表示“亲子互动”。"
+          }
+        },
+        {
+          "id": "b7-w2",
+          "start": 23,
+          "end": 34,
+          "surface": "interaction",
+          "lemma": "interaction",
+          "context": "互动、交流",
+          "detail": {
+            "ipa": "/ˌɪntərˈækʃən/",
+            "pos": "n.",
+            "common": "互动；交流；相互作用",
+            "context": "互动、交流。这里的 parent-child interaction 表示“亲子互动”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "The chart presents data concerning people's views on the value of children’s outdoor activities.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "",
+      "section": "范文与翻译",
+      "items": [
+        {
+          "id": "b8-w0",
+          "start": 4,
+          "end": 9,
+          "surface": "chart",
+          "lemma": "chart",
+          "context": "展示数据的图表",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-0",
+          "ipa": "/tʃɑːrt/",
+          "pos": "n.",
+          "meaning": "图表；图示",
+          "memory": "char 查 + t 他：想“查他”的数据，先去看图表 → 图表；图示。",
+          "sourceWord": "Chart"
+        },
+        {
+          "id": "b8-w1",
+          "start": 10,
+          "end": 18,
+          "surface": "presents",
+          "lemma": "present",
+          "context": "展示、呈现",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-2",
+          "ipa": "/prɪˈzent/",
+          "pos": "v.",
+          "meaning": "展示；呈现",
+          "memory": "pre 提前 + sent 送出：提前把数据送到大家眼前，让所有人都能看到 → 展示；呈现。",
+          "sourceWord": "Present"
+        },
+        {
+          "id": "b8-w2",
+          "start": 19,
+          "end": 23,
+          "surface": "data",
+          "lemma": "data",
+          "context": "图表展示的数据",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-3",
+          "ipa": "/ˈdeɪtə/",
+          "pos": "n.",
+          "meaning": "数据；资料",
+          "memory": "da 打 + ta 他：“打他”之前先把他的各种资料、数据都查清楚 → 数据；资料。",
+          "sourceWord": "Data"
+        },
+        {
+          "id": "b8-w3",
+          "start": 24,
+          "end": 34,
+          "surface": "concerning",
+          "lemma": "concerning",
+          "context": "关于、涉及；引出图表的主题",
+          "detail": {
+            "ipa": "/kənˈsɜːrnɪŋ/",
+            "pos": "prep.",
+            "common": "关于；涉及；就……而言",
+            "context": "关于、涉及；它接在 data 后，引出图表数据所涉及的主题。这里的 data concerning 表示“有关……的数据”。"
+          }
+        },
+        {
+          "id": "b8-w4",
+          "start": 35,
+          "end": 43,
+          "surface": "people's",
+          "lemma": "people",
+          "context": "人们",
+          "detail": {
+            "ipa": "/ˈpiːpəlz/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "form": "people 的所有格，表示“人们的”",
+            "context": "人们。这里的 people's views 表示“人们的看法”。"
+          }
+        },
+        {
+          "id": "b8-w5",
+          "start": 44,
+          "end": 49,
+          "surface": "views",
+          "lemma": "view",
+          "context": "看法、观点",
+          "detail": {
+            "ipa": "/vjuːz/",
+            "pos": "n.",
+            "common": "看法；观点；视野；景色",
+            "form": "view 的复数形式",
+            "context": "受访者的看法或评价，不是景色或视野。这里的 people's views 表示“人们的看法”。"
+          }
+        },
+        {
+          "id": "b8-w6",
+          "start": 57,
+          "end": 62,
+          "surface": "value",
+          "lemma": "value",
+          "context": "价值",
+          "detail": {
+            "ipa": "/ˈvæljuː/",
+            "pos": "n.",
+            "common": "价值；重要性；数值",
+            "context": "价值。"
+          }
+        },
+        {
+          "id": "b8-w7",
+          "start": 66,
+          "end": 76,
+          "surface": "children’s",
+          "lemma": "child",
+          "context": "儿童、孩子",
+          "detail": {
+            "ipa": "/ˈtʃɪldrənz/",
+            "pos": "n.",
+            "common": "孩子；儿童；子女",
+            "form": "children 的所有格，表示“孩子们的”",
+            "context": "儿童、孩子。"
+          }
+        },
+        {
+          "id": "b8-w8",
+          "start": 77,
+          "end": 84,
+          "surface": "outdoor",
+          "lemma": "outdoor",
+          "context": "户外的",
+          "detail": {
+            "ipa": "/ˈaʊtdɔːr/",
+            "pos": "adj.",
+            "common": "户外的；室外的",
+            "context": "户外的。这里的 outdoor activities 表示“户外活动”。"
+          }
+        },
+        {
+          "id": "b8-w9",
+          "start": 85,
+          "end": 95,
+          "surface": "activities",
+          "lemma": "activity",
+          "context": "活动",
+          "detail": {
+            "ipa": "/ækˈtɪvətiz/",
+            "pos": "n.",
+            "common": "活动；行动；活跃状态",
+            "form": "activity 的复数形式",
+            "context": "活动。这里的 outdoor activities 表示“户外活动”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "As can be seen, satisfying curiosity ranks first at 54.6%, followed by improving observation at 54.5% and enhancing physical fitness at 37.2%.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "",
+      "section": "范文与翻译",
+      "items": [
+        {
+          "id": "b9-w0",
+          "start": 10,
+          "end": 14,
+          "surface": "seen",
+          "lemma": "see",
+          "context": "看出、看到",
+          "detail": {
+            "ipa": "/siːn/",
+            "pos": "v.",
+            "common": "看见；看出；理解",
+            "form": "see 的过去分词；As can be seen 为“可以看出”",
+            "context": "看出、发现；As can be seen 引导读者观察图表中能够直接看到的信息。这里的 As can be seen 表示“可以看出”。"
+          }
+        },
+        {
+          "id": "b9-w1",
+          "start": 16,
+          "end": 26,
+          "surface": "satisfying",
+          "lemma": "satisfy",
+          "context": "满足",
+          "detail": {
+            "ipa": "/ˈsætɪsfaɪɪŋ/",
+            "pos": "v.",
+            "common": "满足；使满意；符合（要求）",
+            "form": "satisfy 的 -ing 形式，表示相应动作或持续状态",
+            "context": "满足。这里的 satisfying curiosity 表示“满足好奇心”。"
+          }
+        },
+        {
+          "id": "b9-w2",
+          "start": 27,
+          "end": 36,
+          "surface": "curiosity",
+          "lemma": "curiosity",
+          "context": "好奇心",
+          "detail": {
+            "ipa": "/ˌkjʊriˈɑːsəti/",
+            "pos": "n.",
+            "common": "好奇心；求知欲；奇物",
+            "context": "好奇心；此处是户外活动可以满足的一种求知需求。这里的 satisfying curiosity 表示“满足好奇心”。"
+          }
+        },
+        {
+          "id": "b9-w3",
+          "start": 37,
+          "end": 42,
+          "surface": "ranks",
+          "lemma": "rank",
+          "context": "排名、位列",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-4",
+          "ipa": "/ræŋk/",
+          "pos": "v.",
+          "meaning": "排名；位列",
+          "memory": "bank 银行：bank 把开头的 b 换成 r 就是 rank，各家银行按实力排个名次 → 排名；位列。",
+          "sourceWord": "Rank"
+        },
+        {
+          "id": "b9-w4",
+          "start": 59,
+          "end": 67,
+          "surface": "followed",
+          "lemma": "follow",
+          "context": "紧随其后、位居其后",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-5",
+          "ipa": "/ˈfɑːloʊ/",
+          "pos": "v.",
+          "meaning": "跟随；位居其后",
+          "memory": "fo 佛 + low 低的：佛走在前面，你低着头跟在后面 → 跟随；位居其后。",
+          "sourceWord": "Follow"
+        },
+        {
+          "id": "b9-w5",
+          "start": 71,
+          "end": 80,
+          "surface": "improving",
+          "lemma": "improve",
+          "context": "改善、提高",
+          "detail": {
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "form": "improve 的 -ing 形式，表示相应动作或持续状态",
+            "context": "改善、提高。这里的 improving observation 表示“提高观察力”。"
+          }
+        },
+        {
+          "id": "b9-w6",
+          "start": 81,
+          "end": 92,
+          "surface": "observation",
+          "lemma": "observation",
+          "context": "观察力、观察能力",
+          "detail": {
+            "ipa": "/ˌɑːbzərˈveɪʃən/",
+            "pos": "n.",
+            "common": "观察；观察力；观察结果",
+            "context": "观察力；这里强调儿童观察和认识周围事物的能力。这里的 improving observation 表示“提高观察力”。"
+          }
+        },
+        {
+          "id": "b9-w7",
+          "start": 106,
+          "end": 115,
+          "surface": "enhancing",
+          "lemma": "enhance",
+          "context": "增强、提升",
+          "detail": {
+            "ipa": "/ɪnˈhænsɪŋ/",
+            "pos": "v.",
+            "common": "增强；提高；改善",
+            "form": "enhance 的 -ing 形式，表示相应动作或持续状态",
+            "context": "增强、提升。在“54.5% and enhancing physical fitness at”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b9-w8",
+          "start": 116,
+          "end": 124,
+          "surface": "physical",
+          "lemma": "physical",
+          "context": "身体方面的",
+          "detail": {
+            "ipa": "/ˈfɪzɪkəl/",
+            "pos": "adj.",
+            "common": "身体的；物质的；物理的",
+            "context": "身体方面的。这里的 physical fitness 表示“体能；身体健康”。"
+          }
+        },
+        {
+          "id": "b9-w9",
+          "start": 125,
+          "end": 132,
+          "surface": "fitness",
+          "lemma": "fitness",
+          "context": "身体健康、健身",
+          "detail": {
+            "ipa": "/ˈfɪtnəs/",
+            "pos": "n.",
+            "common": "身体健康；体能；适合程度",
+            "context": "身体健康或体能；与 physical 搭配时强调身体状态。这里的 physical fitness 表示“体能；身体健康”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "Meanwhile, the figure for enhancing parent-child interaction is the lowest at 33.2%.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "",
+      "section": "范文与翻译",
+      "items": [
+        {
+          "id": "b10-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "Meanwhile",
+          "lemma": "meanwhile",
+          "context": "与此同时",
+          "detail": {
+            "ipa": "/ˈmiːnwaɪl/",
+            "pos": "adv.",
+            "common": "与此同时；在此期间；另一方面",
+            "context": "与此同时。在“Meanwhile, the figure for”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b10-w1",
+          "start": 15,
+          "end": 21,
+          "surface": "figure",
+          "lemma": "figure",
+          "context": "图表中的数值、数据",
+          "detail": {
+            "ipa": "/ˈfɪɡjər/",
+            "pos": "n.",
+            "common": "数字；数值；人物；体形",
+            "context": "图表中某一项目对应的数据或数值，不是人物或体形。在“Meanwhile, the figure for enhancing parent-child”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b10-w2",
+          "start": 26,
+          "end": 35,
+          "surface": "enhancing",
+          "lemma": "enhance",
+          "context": "增强、提升",
+          "detail": {
+            "ipa": "/ɪnˈhænsɪŋ/",
+            "pos": "v.",
+            "common": "增强；提高；改善",
+            "form": "enhance 的 -ing 形式，表示相应动作或持续状态",
+            "context": "增强、提升。在“figure for enhancing parent-child interaction is”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b10-w3",
+          "start": 36,
+          "end": 48,
+          "surface": "parent-child",
+          "lemma": "parent-child",
+          "context": "亲子之间的",
+          "detail": {
+            "ipa": "/ˌperəntˈtʃaɪld/",
+            "pos": "adj.",
+            "common": "亲子的；父母与子女之间的",
+            "context": "亲子之间的。这里的 parent-child interaction 表示“亲子互动”。"
+          }
+        },
+        {
+          "id": "b10-w4",
+          "start": 49,
+          "end": 60,
+          "surface": "interaction",
+          "lemma": "interaction",
+          "context": "互动、交流",
+          "detail": {
+            "ipa": "/ˌɪntərˈækʃən/",
+            "pos": "n.",
+            "common": "互动；交流；相互作用",
+            "context": "互动、交流。这里的 parent-child interaction 表示“亲子互动”。"
+          }
+        },
+        {
+          "id": "b10-w5",
+          "start": 68,
+          "end": 74,
+          "surface": "lowest",
+          "lemma": "low",
+          "context": "最低的",
+          "detail": {
+            "ipa": "/ˈloʊɪst/",
+            "pos": "adj.",
+            "common": "最低的；程度最低的；数值最小的",
+            "form": "low 的最高级，表示“最低的”",
+            "context": "最低的；说明该项数值低于其他项目。在“is the lowest at 33.2%”中使用这个意思。"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-0",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+      "cardIndex": 0,
+      "heading": "Chart  n. 图表；图示",
+      "word": "Chart",
+      "lemmas": [
+        "chart"
+      ],
+      "ipa": "/tʃɑːrt/",
+      "pos": "n.",
+      "meaning": "图表；图示",
+      "memory": "char 查 + t 他：想“查他”的数据，先去看图表 → 图表；图示。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-1",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+      "cardIndex": 1,
+      "heading": "Table  n. 表格",
+      "word": "Table",
+      "lemmas": [
+        "table"
+      ],
+      "ipa": "/ˈteɪbəl/",
+      "pos": "n.",
+      "meaning": "表格",
+      "memory": "table 桌子：表格就像一张桌子，被横线竖线分成一个个小格子 → 表格。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-2",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+      "cardIndex": 2,
+      "heading": "Present  v. 展示；呈现",
+      "word": "Present",
+      "lemmas": [
+        "present"
+      ],
+      "ipa": "/prɪˈzent/",
+      "pos": "v.",
+      "meaning": "展示；呈现",
+      "memory": "pre 提前 + sent 送出：提前把数据送到大家眼前，让所有人都能看到 → 展示；呈现。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-3",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+      "cardIndex": 3,
+      "heading": "Data  n. 数据；资料",
+      "word": "Data",
+      "lemmas": [
+        "data"
+      ],
+      "ipa": "/ˈdeɪtə/",
+      "pos": "n.",
+      "meaning": "数据；资料",
+      "memory": "da 打 + ta 他：“打他”之前先把他的各种资料、数据都查清楚 → 数据；资料。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-4",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+      "cardIndex": 4,
+      "heading": "Rank  v. 排名；位列",
+      "word": "Rank",
+      "lemmas": [
+        "rank"
+      ],
+      "ipa": "/ræŋk/",
+      "pos": "v.",
+      "meaning": "排名；位列",
+      "memory": "bank 银行：bank 把开头的 b 换成 r 就是 rank，各家银行按实力排个名次 → 排名；位列。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-5",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+      "cardIndex": 5,
+      "heading": "Follow  v. 跟随；位居其后",
+      "word": "Follow",
+      "lemmas": [
+        "follow"
+      ],
+      "ipa": "/ˈfɑːloʊ/",
+      "pos": "v.",
+      "meaning": "跟随；位居其后",
+      "memory": "fo 佛 + low 低的：佛走在前面，你低着头跟在后面 → 跟随；位居其后。"
+    }
+  ],
+  "detailVersion": "20260911-chart-detail1"
+}

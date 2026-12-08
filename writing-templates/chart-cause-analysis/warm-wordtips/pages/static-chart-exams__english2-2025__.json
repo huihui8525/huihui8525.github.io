@@ -1,0 +1,1059 @@
+{
+  "route": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-exams/english2-2025/",
+  "blocks": [
+    {
+      "index": 0,
+      "text": "The chart(s)/table present(s) data concerning 【主题T＝中心词＋修饰词】.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b0-w0",
+          "start": 4,
+          "end": 9,
+          "surface": "chart",
+          "lemma": "chart",
+          "context": "展示数据的图表",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-0",
+          "ipa": "/tʃɑːrt/",
+          "pos": "n.",
+          "meaning": "图表；图示",
+          "memory": "char 查 + t 他：想“查他”的数据，先去看图表 → 图表；图示。",
+          "sourceWord": "Chart"
+        },
+        {
+          "id": "b0-w1",
+          "start": 13,
+          "end": 18,
+          "surface": "table",
+          "lemma": "table",
+          "context": "表格",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-1",
+          "ipa": "/ˈteɪbəl/",
+          "pos": "n.",
+          "meaning": "表格",
+          "memory": "table 桌子：表格就像一张桌子，被横线竖线分成一个个小格子 → 表格。",
+          "sourceWord": "Table"
+        },
+        {
+          "id": "b0-w2",
+          "start": 19,
+          "end": 26,
+          "surface": "present",
+          "lemma": "present",
+          "context": "展示、呈现",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-2",
+          "ipa": "/prɪˈzent/",
+          "pos": "v.",
+          "meaning": "展示；呈现",
+          "memory": "pre 提前 + sent 送出：提前把数据送到大家眼前，让所有人都能看到 → 展示；呈现。",
+          "sourceWord": "Present"
+        },
+        {
+          "id": "b0-w3",
+          "start": 30,
+          "end": 34,
+          "surface": "data",
+          "lemma": "data",
+          "context": "图表展示的数据",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-3",
+          "ipa": "/ˈdeɪtə/",
+          "pos": "n.",
+          "meaning": "数据；资料",
+          "memory": "da 打 + ta 他：“打他”之前先把他的各种资料、数据都查清楚 → 数据；资料。",
+          "sourceWord": "Data"
+        },
+        {
+          "id": "b0-w4",
+          "start": 35,
+          "end": 45,
+          "surface": "concerning",
+          "lemma": "concerning",
+          "context": "关于、涉及；引出图表的主题",
+          "detail": {
+            "ipa": "/kənˈsɜːrnɪŋ/",
+            "pos": "prep.",
+            "common": "关于；涉及；就……而言",
+            "context": "关于、涉及；它接在 data 后，引出图表数据所涉及的主题。这里的 data concerning 表示“有关……的数据”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "As can be seen, A1 ranks first at 比例%, followed by A2 at 比例%, A3 at 比例% and A4 at 比例%.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b1-w0",
+          "start": 10,
+          "end": 14,
+          "surface": "seen",
+          "lemma": "see",
+          "context": "看出、看到",
+          "detail": {
+            "ipa": "/siːn/",
+            "pos": "v.",
+            "common": "看见；看出；理解",
+            "form": "see 的过去分词；As can be seen 为“可以看出”",
+            "context": "看出、发现；As can be seen 引导读者观察图表中能够直接看到的信息。这里的 As can be seen 表示“可以看出”。"
+          }
+        },
+        {
+          "id": "b1-w1",
+          "start": 19,
+          "end": 24,
+          "surface": "ranks",
+          "lemma": "rank",
+          "context": "排名、位列",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-4",
+          "ipa": "/ræŋk/",
+          "pos": "v.",
+          "meaning": "排名；位列",
+          "memory": "bank 银行：bank 把开头的 b 换成 r 就是 rank，各家银行按实力排个名次 → 排名；位列。",
+          "sourceWord": "Rank"
+        },
+        {
+          "id": "b1-w2",
+          "start": 39,
+          "end": 47,
+          "surface": "followed",
+          "lemma": "follow",
+          "context": "紧随其后、位居其后",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-5",
+          "ipa": "/ˈfɑːloʊ/",
+          "pos": "v.",
+          "meaning": "跟随；位居其后",
+          "memory": "fo 佛 + low 低的：佛走在前面，你低着头跟在后面 → 跟随；位居其后。",
+          "sourceWord": "Follow"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Meanwhile/by contrast, the figure for B1 is the highest/lowest at 比例%, with B2 and B3 following at 比例% and 比例% respectively.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b2-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "Meanwhile",
+          "lemma": "meanwhile",
+          "context": "与此同时",
+          "detail": {
+            "ipa": "/ˈmiːnwaɪl/",
+            "pos": "adv.",
+            "common": "与此同时；在此期间；另一方面",
+            "context": "与此同时。在“Meanwhile/by contrast, the”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b2-w1",
+          "start": 13,
+          "end": 21,
+          "surface": "contrast",
+          "lemma": "contrast",
+          "context": "对比（by contrast：相比之下）",
+          "detail": {
+            "ipa": "/ˈkɑːntræst/",
+            "pos": "n.",
+            "common": "对比；差异；对照",
+            "context": "对比（by contrast：相比之下）。这里的 by contrast 表示“相比之下”。"
+          }
+        },
+        {
+          "id": "b2-w2",
+          "start": 27,
+          "end": 33,
+          "surface": "figure",
+          "lemma": "figure",
+          "context": "图表中的数值、数据",
+          "detail": {
+            "ipa": "/ˈfɪɡjər/",
+            "pos": "n.",
+            "common": "数字；数值；人物；体形",
+            "context": "图表中某一项目对应的数据或数值，不是人物或体形。在“contrast, the figure for B1 is”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b2-w3",
+          "start": 48,
+          "end": 55,
+          "surface": "highest",
+          "lemma": "high",
+          "context": "最高的",
+          "detail": {
+            "ipa": "/ˈhaɪɪst/",
+            "pos": "adj.",
+            "common": "最高的；程度最高的；数值最大的",
+            "form": "high 的最高级，表示“最高的”",
+            "context": "最高的；说明该项数值高于其他项目。在“is the highest/lowest at 比例%, with”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b2-w4",
+          "start": 56,
+          "end": 62,
+          "surface": "lowest",
+          "lemma": "low",
+          "context": "最低的",
+          "detail": {
+            "ipa": "/ˈloʊɪst/",
+            "pos": "adj.",
+            "common": "最低的；程度最低的；数值最小的",
+            "form": "low 的最高级，表示“最低的”",
+            "context": "最低的；说明该项数值低于其他项目。在“the highest/lowest at 比例%, with B2”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b2-w5",
+          "start": 86,
+          "end": 95,
+          "surface": "following",
+          "lemma": "follow",
+          "context": "紧随其后、位居其后",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-5",
+          "ipa": "/ˈfɑːloʊ/",
+          "pos": "v.",
+          "meaning": "跟随；位居其后",
+          "memory": "fo 佛 + low 低的：佛走在前面，你低着头跟在后面 → 跟随；位居其后。",
+          "sourceWord": "Follow"
+        },
+        {
+          "id": "b2-w6",
+          "start": 111,
+          "end": 123,
+          "surface": "respectively",
+          "lemma": "respectively",
+          "context": "分别地；与前面的项目按顺序对应",
+          "detail": {
+            "ipa": "/rɪˈspektɪvli/",
+            "pos": "adv.",
+            "common": "分别；各自；按所列顺序一一对应",
+            "context": "分别；按前面列出的项目顺序，与后面的数值一一对应。在“at 比例% and 比例% respectively”中使用这个意思。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "英文：the main daily leisure activities of elderly people in a community",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "exam-fill-en",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b3-w0",
+          "start": 7,
+          "end": 11,
+          "surface": "main",
+          "lemma": "main",
+          "context": "主要的",
+          "detail": {
+            "ipa": "/meɪn/",
+            "pos": "adj.",
+            "common": "主要的；最重要的",
+            "context": "主要的。在“the main daily leisure activities”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b3-w1",
+          "start": 12,
+          "end": 17,
+          "surface": "daily",
+          "lemma": "daily",
+          "context": "日常的、每天的",
+          "detail": {
+            "ipa": "/ˈdeɪli/",
+            "pos": "adj.",
+            "common": "每天的；日常的",
+            "context": "日常的、每天的。这里的 daily leisure activities 表示“日常休闲活动”。"
+          }
+        },
+        {
+          "id": "b3-w2",
+          "start": 18,
+          "end": 25,
+          "surface": "leisure",
+          "lemma": "leisure",
+          "context": "休闲",
+          "detail": {
+            "ipa": "/ˈliːʒər/",
+            "pos": "n.",
+            "common": "闲暇；空闲时间；休闲",
+            "context": "休闲。这里的 daily leisure activities 表示“日常休闲活动”。"
+          }
+        },
+        {
+          "id": "b3-w3",
+          "start": 26,
+          "end": 36,
+          "surface": "activities",
+          "lemma": "activity",
+          "context": "活动",
+          "detail": {
+            "ipa": "/ækˈtɪvətiz/",
+            "pos": "n.",
+            "common": "活动；行动；活跃状态",
+            "form": "activity 的复数形式",
+            "context": "活动。这里的 daily leisure activities 表示“日常休闲活动”。"
+          }
+        },
+        {
+          "id": "b3-w4",
+          "start": 40,
+          "end": 47,
+          "surface": "elderly",
+          "lemma": "elderly",
+          "context": "年长的、老年人",
+          "detail": {
+            "ipa": "/ˈeldərli/",
+            "pos": "adj.",
+            "common": "年长的；上了年纪的",
+            "context": "年长的、老年人。这里的 elderly people 表示“老年人”。"
+          }
+        },
+        {
+          "id": "b3-w5",
+          "start": 48,
+          "end": 54,
+          "surface": "people",
+          "lemma": "people",
+          "context": "人们",
+          "detail": {
+            "ipa": "/ˈpiːpəl/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "context": "人们。这里的 elderly people 表示“老年人”。"
+          }
+        },
+        {
+          "id": "b3-w6",
+          "start": 60,
+          "end": 69,
+          "surface": "community",
+          "lemma": "community",
+          "context": "社区",
+          "detail": {
+            "ipa": "/kəˈmjuːnəti/",
+            "pos": "n.",
+            "common": "社区；群体；共同体",
+            "context": "社区。在“in a community”中使用这个意思。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "watching TV",
+      "kind": "expression",
+      "tag": "SPAN",
+      "cls": "exam-fill-en-text",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b4-w0",
+          "start": 0,
+          "end": 8,
+          "surface": "watching",
+          "lemma": "watch",
+          "context": "观看",
+          "detail": {
+            "ipa": "/wɑːtʃɪŋ/",
+            "pos": "v.",
+            "common": "观看；注视；留意",
+            "form": "watch 的 -ing 形式，表示相应动作或持续状态",
+            "context": "观看。这里的 watching TV 表示“看电视”。"
+          }
+        },
+        {
+          "id": "b4-w1",
+          "start": 9,
+          "end": 11,
+          "surface": "TV",
+          "lemma": "TV",
+          "context": "电视",
+          "detail": {
+            "ipa": "/ˌtiːˈviː/",
+            "pos": "n.",
+            "common": "电视；电视节目（television 的缩写）",
+            "context": "电视。这里的 watching TV 表示“看电视”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "taking a walk",
+      "kind": "expression",
+      "tag": "SPAN",
+      "cls": "exam-fill-en-text",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b5-w0",
+          "start": 0,
+          "end": 6,
+          "surface": "taking",
+          "lemma": "take",
+          "context": "进行；taking a walk整体表示散步",
+          "detail": {
+            "ipa": "/teɪkɪŋ/",
+            "pos": "v.",
+            "common": "拿；采取；进行；花费",
+            "form": "take 的 -ing 形式，表示相应动作或持续状态",
+            "context": "进行；taking a walk整体表示散步。这里的 taking a walk 表示“散步”。"
+          }
+        },
+        {
+          "id": "b5-w1",
+          "start": 9,
+          "end": 13,
+          "surface": "walk",
+          "lemma": "walk",
+          "context": "散步",
+          "detail": {
+            "ipa": "/wɔːk/",
+            "pos": "n.",
+            "common": "散步；步行；步行路程",
+            "context": "散步。这里的 taking a walk 表示“散步”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "growing flowers",
+      "kind": "expression",
+      "tag": "SPAN",
+      "cls": "exam-fill-en-text",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b6-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "growing",
+          "lemma": "grow",
+          "context": "种植；growing flowers表示养花",
+          "detail": {
+            "ipa": "/ɡroʊɪŋ/",
+            "pos": "v.",
+            "common": "增长；成长；种植",
+            "form": "grow 的 -ing 形式，在 growing flowers 中表示“种植”",
+            "context": "种植；growing flowers 是“养花”这一休闲活动。这里的 growing flowers 表示“养花”。"
+          }
+        },
+        {
+          "id": "b6-w1",
+          "start": 8,
+          "end": 15,
+          "surface": "flowers",
+          "lemma": "flower",
+          "context": "花卉",
+          "detail": {
+            "ipa": "/ˈflaʊərz/",
+            "pos": "n.",
+            "common": "花；开花植物",
+            "form": "flower 的复数形式",
+            "context": "花卉。这里的 growing flowers 表示“养花”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "reading books",
+      "kind": "expression",
+      "tag": "SPAN",
+      "cls": "exam-fill-en-text",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b7-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "reading",
+          "lemma": "read",
+          "context": "阅读",
+          "detail": {
+            "ipa": "/riːdɪŋ/",
+            "pos": "v.",
+            "common": "阅读；读懂；读出",
+            "form": "read 的 -ing 形式，表示相应动作或持续状态",
+            "context": "阅读。这里的 reading books 表示“读书”。"
+          }
+        },
+        {
+          "id": "b7-w1",
+          "start": 8,
+          "end": 13,
+          "surface": "books",
+          "lemma": "book",
+          "context": "书籍",
+          "detail": {
+            "ipa": "/bʊks/",
+            "pos": "n.",
+            "common": "书；书籍；本子",
+            "form": "book 的复数形式",
+            "context": "书籍。这里的 reading books 表示“读书”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "playing chess",
+      "kind": "expression",
+      "tag": "SPAN",
+      "cls": "exam-fill-en-text",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b8-w0",
+          "start": 0,
+          "end": 7,
+          "surface": "playing",
+          "lemma": "play",
+          "context": "进行；playing chess整体表示下棋",
+          "detail": {
+            "ipa": "/pleɪɪŋ/",
+            "pos": "v.",
+            "common": "玩；进行（球类或棋类活动）；演奏",
+            "form": "play 的 -ing 形式，表示相应动作或持续状态",
+            "context": "进行；playing chess整体表示下棋。这里的 playing chess 表示“下棋”。"
+          }
+        },
+        {
+          "id": "b8-w1",
+          "start": 8,
+          "end": 13,
+          "surface": "chess",
+          "lemma": "chess",
+          "context": "棋类游戏（play chess指下棋）",
+          "detail": {
+            "ipa": "/tʃes/",
+            "pos": "n.",
+            "common": "国际象棋",
+            "context": "棋类活动；playing chess 在本题中对应“下棋”这一休闲方式。这里的 playing chess 表示“下棋”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "The chart presents data concerning the main daily leisure activities of elderly people in a community.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "",
+      "section": "范文与翻译",
+      "items": [
+        {
+          "id": "b9-w0",
+          "start": 4,
+          "end": 9,
+          "surface": "chart",
+          "lemma": "chart",
+          "context": "展示数据的图表",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-0",
+          "ipa": "/tʃɑːrt/",
+          "pos": "n.",
+          "meaning": "图表；图示",
+          "memory": "char 查 + t 他：想“查他”的数据，先去看图表 → 图表；图示。",
+          "sourceWord": "Chart"
+        },
+        {
+          "id": "b9-w1",
+          "start": 10,
+          "end": 18,
+          "surface": "presents",
+          "lemma": "present",
+          "context": "展示、呈现",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-2",
+          "ipa": "/prɪˈzent/",
+          "pos": "v.",
+          "meaning": "展示；呈现",
+          "memory": "pre 提前 + sent 送出：提前把数据送到大家眼前，让所有人都能看到 → 展示；呈现。",
+          "sourceWord": "Present"
+        },
+        {
+          "id": "b9-w2",
+          "start": 19,
+          "end": 23,
+          "surface": "data",
+          "lemma": "data",
+          "context": "图表展示的数据",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-3",
+          "ipa": "/ˈdeɪtə/",
+          "pos": "n.",
+          "meaning": "数据；资料",
+          "memory": "da 打 + ta 他：“打他”之前先把他的各种资料、数据都查清楚 → 数据；资料。",
+          "sourceWord": "Data"
+        },
+        {
+          "id": "b9-w3",
+          "start": 24,
+          "end": 34,
+          "surface": "concerning",
+          "lemma": "concerning",
+          "context": "关于、涉及；引出图表的主题",
+          "detail": {
+            "ipa": "/kənˈsɜːrnɪŋ/",
+            "pos": "prep.",
+            "common": "关于；涉及；就……而言",
+            "context": "关于、涉及；它接在 data 后，引出图表数据所涉及的主题。这里的 data concerning 表示“有关……的数据”。"
+          }
+        },
+        {
+          "id": "b9-w4",
+          "start": 39,
+          "end": 43,
+          "surface": "main",
+          "lemma": "main",
+          "context": "主要的",
+          "detail": {
+            "ipa": "/meɪn/",
+            "pos": "adj.",
+            "common": "主要的；最重要的",
+            "context": "主要的。在“concerning the main daily leisure activities”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b9-w5",
+          "start": 44,
+          "end": 49,
+          "surface": "daily",
+          "lemma": "daily",
+          "context": "日常的、每天的",
+          "detail": {
+            "ipa": "/ˈdeɪli/",
+            "pos": "adj.",
+            "common": "每天的；日常的",
+            "context": "日常的、每天的。这里的 daily leisure activities 表示“日常休闲活动”。"
+          }
+        },
+        {
+          "id": "b9-w6",
+          "start": 50,
+          "end": 57,
+          "surface": "leisure",
+          "lemma": "leisure",
+          "context": "休闲",
+          "detail": {
+            "ipa": "/ˈliːʒər/",
+            "pos": "n.",
+            "common": "闲暇；空闲时间；休闲",
+            "context": "休闲。这里的 daily leisure activities 表示“日常休闲活动”。"
+          }
+        },
+        {
+          "id": "b9-w7",
+          "start": 58,
+          "end": 68,
+          "surface": "activities",
+          "lemma": "activity",
+          "context": "活动",
+          "detail": {
+            "ipa": "/ækˈtɪvətiz/",
+            "pos": "n.",
+            "common": "活动；行动；活跃状态",
+            "form": "activity 的复数形式",
+            "context": "活动。这里的 daily leisure activities 表示“日常休闲活动”。"
+          }
+        },
+        {
+          "id": "b9-w8",
+          "start": 72,
+          "end": 79,
+          "surface": "elderly",
+          "lemma": "elderly",
+          "context": "年长的、老年人",
+          "detail": {
+            "ipa": "/ˈeldərli/",
+            "pos": "adj.",
+            "common": "年长的；上了年纪的",
+            "context": "年长的、老年人。这里的 elderly people 表示“老年人”。"
+          }
+        },
+        {
+          "id": "b9-w9",
+          "start": 80,
+          "end": 86,
+          "surface": "people",
+          "lemma": "people",
+          "context": "人们",
+          "detail": {
+            "ipa": "/ˈpiːpəl/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "context": "人们。这里的 elderly people 表示“老年人”。"
+          }
+        },
+        {
+          "id": "b9-w10",
+          "start": 92,
+          "end": 101,
+          "surface": "community",
+          "lemma": "community",
+          "context": "社区",
+          "detail": {
+            "ipa": "/kəˈmjuːnəti/",
+            "pos": "n.",
+            "common": "社区；群体；共同体",
+            "context": "社区。在“in a community”中使用这个意思。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "As can be seen, watching TV ranks first at 90.8%, followed by taking a walk at 68.3%, growing flowers at 34.7% and reading books at 31.8%.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "",
+      "section": "范文与翻译",
+      "items": [
+        {
+          "id": "b10-w0",
+          "start": 10,
+          "end": 14,
+          "surface": "seen",
+          "lemma": "see",
+          "context": "看出、看到",
+          "detail": {
+            "ipa": "/siːn/",
+            "pos": "v.",
+            "common": "看见；看出；理解",
+            "form": "see 的过去分词；As can be seen 为“可以看出”",
+            "context": "看出、发现；As can be seen 引导读者观察图表中能够直接看到的信息。这里的 As can be seen 表示“可以看出”。"
+          }
+        },
+        {
+          "id": "b10-w1",
+          "start": 16,
+          "end": 24,
+          "surface": "watching",
+          "lemma": "watch",
+          "context": "观看",
+          "detail": {
+            "ipa": "/wɑːtʃɪŋ/",
+            "pos": "v.",
+            "common": "观看；注视；留意",
+            "form": "watch 的 -ing 形式，表示相应动作或持续状态",
+            "context": "观看。这里的 watching TV 表示“看电视”。"
+          }
+        },
+        {
+          "id": "b10-w2",
+          "start": 25,
+          "end": 27,
+          "surface": "TV",
+          "lemma": "TV",
+          "context": "电视",
+          "detail": {
+            "ipa": "/ˌtiːˈviː/",
+            "pos": "n.",
+            "common": "电视；电视节目（television 的缩写）",
+            "context": "电视。这里的 watching TV 表示“看电视”。"
+          }
+        },
+        {
+          "id": "b10-w3",
+          "start": 28,
+          "end": 33,
+          "surface": "ranks",
+          "lemma": "rank",
+          "context": "排名、位列",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-4",
+          "ipa": "/ræŋk/",
+          "pos": "v.",
+          "meaning": "排名；位列",
+          "memory": "bank 银行：bank 把开头的 b 换成 r 就是 rank，各家银行按实力排个名次 → 排名；位列。",
+          "sourceWord": "Rank"
+        },
+        {
+          "id": "b10-w4",
+          "start": 50,
+          "end": 58,
+          "surface": "followed",
+          "lemma": "follow",
+          "context": "紧随其后、位居其后",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-5",
+          "ipa": "/ˈfɑːloʊ/",
+          "pos": "v.",
+          "meaning": "跟随；位居其后",
+          "memory": "fo 佛 + low 低的：佛走在前面，你低着头跟在后面 → 跟随；位居其后。",
+          "sourceWord": "Follow"
+        },
+        {
+          "id": "b10-w5",
+          "start": 62,
+          "end": 68,
+          "surface": "taking",
+          "lemma": "take",
+          "context": "进行；taking a walk整体表示散步",
+          "detail": {
+            "ipa": "/teɪkɪŋ/",
+            "pos": "v.",
+            "common": "拿；采取；进行；花费",
+            "form": "take 的 -ing 形式，表示相应动作或持续状态",
+            "context": "进行；taking a walk整体表示散步。这里的 taking a walk 表示“散步”。"
+          }
+        },
+        {
+          "id": "b10-w6",
+          "start": 71,
+          "end": 75,
+          "surface": "walk",
+          "lemma": "walk",
+          "context": "散步",
+          "detail": {
+            "ipa": "/wɔːk/",
+            "pos": "n.",
+            "common": "散步；步行；步行路程",
+            "context": "散步。这里的 taking a walk 表示“散步”。"
+          }
+        },
+        {
+          "id": "b10-w7",
+          "start": 86,
+          "end": 93,
+          "surface": "growing",
+          "lemma": "grow",
+          "context": "种植；growing flowers表示养花",
+          "detail": {
+            "ipa": "/ɡroʊɪŋ/",
+            "pos": "v.",
+            "common": "增长；成长；种植",
+            "form": "grow 的 -ing 形式，在 growing flowers 中表示“种植”",
+            "context": "种植；growing flowers 是“养花”这一休闲活动。这里的 growing flowers 表示“养花”。"
+          }
+        },
+        {
+          "id": "b10-w8",
+          "start": 94,
+          "end": 101,
+          "surface": "flowers",
+          "lemma": "flower",
+          "context": "花卉",
+          "detail": {
+            "ipa": "/ˈflaʊərz/",
+            "pos": "n.",
+            "common": "花；开花植物",
+            "form": "flower 的复数形式",
+            "context": "花卉。这里的 growing flowers 表示“养花”。"
+          }
+        },
+        {
+          "id": "b10-w9",
+          "start": 115,
+          "end": 122,
+          "surface": "reading",
+          "lemma": "read",
+          "context": "阅读",
+          "detail": {
+            "ipa": "/riːdɪŋ/",
+            "pos": "v.",
+            "common": "阅读；读懂；读出",
+            "form": "read 的 -ing 形式，表示相应动作或持续状态",
+            "context": "阅读。这里的 reading books 表示“读书”。"
+          }
+        },
+        {
+          "id": "b10-w10",
+          "start": 123,
+          "end": 128,
+          "surface": "books",
+          "lemma": "book",
+          "context": "书籍",
+          "detail": {
+            "ipa": "/bʊks/",
+            "pos": "n.",
+            "common": "书；书籍；本子",
+            "form": "book 的复数形式",
+            "context": "书籍。这里的 reading books 表示“读书”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "Meanwhile, the figure for playing chess is the lowest at 18.4%.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "",
+      "section": "范文与翻译",
+      "items": [
+        {
+          "id": "b11-w0",
+          "start": 0,
+          "end": 9,
+          "surface": "Meanwhile",
+          "lemma": "meanwhile",
+          "context": "与此同时",
+          "detail": {
+            "ipa": "/ˈmiːnwaɪl/",
+            "pos": "adv.",
+            "common": "与此同时；在此期间；另一方面",
+            "context": "与此同时。在“Meanwhile, the figure for”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b11-w1",
+          "start": 15,
+          "end": 21,
+          "surface": "figure",
+          "lemma": "figure",
+          "context": "图表中的数值、数据",
+          "detail": {
+            "ipa": "/ˈfɪɡjər/",
+            "pos": "n.",
+            "common": "数字；数值；人物；体形",
+            "context": "图表中某一项目对应的数据或数值，不是人物或体形。在“Meanwhile, the figure for playing chess”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b11-w2",
+          "start": 26,
+          "end": 33,
+          "surface": "playing",
+          "lemma": "play",
+          "context": "进行；playing chess整体表示下棋",
+          "detail": {
+            "ipa": "/pleɪɪŋ/",
+            "pos": "v.",
+            "common": "玩；进行（球类或棋类活动）；演奏",
+            "form": "play 的 -ing 形式，表示相应动作或持续状态",
+            "context": "进行；playing chess整体表示下棋。这里的 playing chess 表示“下棋”。"
+          }
+        },
+        {
+          "id": "b11-w3",
+          "start": 34,
+          "end": 39,
+          "surface": "chess",
+          "lemma": "chess",
+          "context": "棋类游戏（play chess指下棋）",
+          "detail": {
+            "ipa": "/tʃes/",
+            "pos": "n.",
+            "common": "国际象棋",
+            "context": "棋类活动；playing chess 在本题中对应“下棋”这一休闲方式。这里的 playing chess 表示“下棋”。"
+          }
+        },
+        {
+          "id": "b11-w4",
+          "start": 47,
+          "end": 53,
+          "surface": "lowest",
+          "lemma": "low",
+          "context": "最低的",
+          "detail": {
+            "ipa": "/ˈloʊɪst/",
+            "pos": "adj.",
+            "common": "最低的；程度最低的；数值最小的",
+            "form": "low 的最高级，表示“最低的”",
+            "context": "最低的；说明该项数值低于其他项目。在“is the lowest at 18.4%”中使用这个意思。"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-0",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+      "cardIndex": 0,
+      "heading": "Chart  n. 图表；图示",
+      "word": "Chart",
+      "lemmas": [
+        "chart"
+      ],
+      "ipa": "/tʃɑːrt/",
+      "pos": "n.",
+      "meaning": "图表；图示",
+      "memory": "char 查 + t 他：想“查他”的数据，先去看图表 → 图表；图示。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-1",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+      "cardIndex": 1,
+      "heading": "Table  n. 表格",
+      "word": "Table",
+      "lemmas": [
+        "table"
+      ],
+      "ipa": "/ˈteɪbəl/",
+      "pos": "n.",
+      "meaning": "表格",
+      "memory": "table 桌子：表格就像一张桌子，被横线竖线分成一个个小格子 → 表格。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-2",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+      "cardIndex": 2,
+      "heading": "Present  v. 展示；呈现",
+      "word": "Present",
+      "lemmas": [
+        "present"
+      ],
+      "ipa": "/prɪˈzent/",
+      "pos": "v.",
+      "meaning": "展示；呈现",
+      "memory": "pre 提前 + sent 送出：提前把数据送到大家眼前，让所有人都能看到 → 展示；呈现。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-3",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+      "cardIndex": 3,
+      "heading": "Data  n. 数据；资料",
+      "word": "Data",
+      "lemmas": [
+        "data"
+      ],
+      "ipa": "/ˈdeɪtə/",
+      "pos": "n.",
+      "meaning": "数据；资料",
+      "memory": "da 打 + ta 他：“打他”之前先把他的各种资料、数据都查清楚 → 数据；资料。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-4",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+      "cardIndex": 4,
+      "heading": "Rank  v. 排名；位列",
+      "word": "Rank",
+      "lemmas": [
+        "rank"
+      ],
+      "ipa": "/ræŋk/",
+      "pos": "v.",
+      "meaning": "排名；位列",
+      "memory": "bank 银行：bank 把开头的 b 换成 r 就是 rank，各家银行按实力排个名次 → 排名；位列。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/#word-5",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/static-chart-template/",
+      "cardIndex": 5,
+      "heading": "Follow  v. 跟随；位居其后",
+      "word": "Follow",
+      "lemmas": [
+        "follow"
+      ],
+      "ipa": "/ˈfɑːloʊ/",
+      "pos": "v.",
+      "meaning": "跟随；位居其后",
+      "memory": "fo 佛 + low 低的：佛走在前面，你低着头跟在后面 → 跟随；位居其后。"
+    }
+  ],
+  "detailVersion": "20260911-chart-detail1"
+}

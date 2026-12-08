@@ -1,0 +1,754 @@
+{
+  "version": "20260911-small-warm1",
+  "route": "/baoge/reading-review/writing-templates/small-essay/homework/models/recommendation-2011/",
+  "sources": [],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "Dear Tom,",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "Dear",
+          "lemma": "dear",
+          "id": "w0-0",
+          "detail": {
+            "ipa": "/dɪr/",
+            "pos": "adj.",
+            "common": "亲爱的；珍贵的",
+            "context": "用于书信称呼，表示礼貌和亲切。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "I am very glad to know that you like watching movies, and I am writing this letter to recommend Forrest Gump to you.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 5,
+          "end": 9,
+          "surface": "very",
+          "lemma": "very",
+          "id": "w1-5",
+          "detail": {
+            "ipa": "/ˈveri/",
+            "pos": "adv.",
+            "common": "非常；很",
+            "context": "修饰 glad，表示非常高兴。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "glad",
+          "lemma": "glad",
+          "id": "w1-10",
+          "detail": {
+            "ipa": "/ɡlæd/",
+            "pos": "adj.",
+            "common": "高兴的；乐意的",
+            "context": "写信人得知对方的情况后感到高兴。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 18,
+          "end": 22,
+          "surface": "know",
+          "lemma": "know",
+          "id": "w1-18",
+          "detail": {
+            "ipa": "/noʊ/",
+            "pos": "v.",
+            "common": "知道；了解",
+            "context": "得知对方喜欢看电影。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 32,
+          "end": 36,
+          "surface": "like",
+          "lemma": "like",
+          "id": "w1-32",
+          "detail": {
+            "ipa": "/laɪk/",
+            "pos": "v.",
+            "common": "喜欢",
+            "context": "喜欢看电影；这里不是介词“像”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 37,
+          "end": 45,
+          "surface": "watching",
+          "lemma": "watch",
+          "id": "w1-37",
+          "detail": {
+            "ipa": "/ˈwɑːtʃɪŋ/",
+            "pos": "v.",
+            "common": "观看；注视；留意",
+            "context": "watching movies 表示看电影。",
+            "form": "watch 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 46,
+          "end": 52,
+          "surface": "movies",
+          "lemma": "movie",
+          "id": "w1-46",
+          "detail": {
+            "ipa": "/ˈmuːviz/",
+            "pos": "n.",
+            "common": "电影",
+            "context": "对方平时喜欢看的电影。",
+            "form": "movie 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 63,
+          "end": 70,
+          "surface": "writing",
+          "lemma": "write",
+          "id": "w1-63",
+          "detail": {
+            "ipa": "/ˈraɪtɪŋ/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写这封推荐信，向对方推荐《阿甘正传》。",
+            "form": "write 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 76,
+          "end": 82,
+          "surface": "letter",
+          "lemma": "letter",
+          "id": "w1-76",
+          "detail": {
+            "ipa": "/ˈletər/",
+            "pos": "n.",
+            "common": "信；字母",
+            "context": "此处指写给对方的信，不是字母。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 86,
+          "end": 95,
+          "surface": "recommend",
+          "lemma": "recommend",
+          "id": "w1-86",
+          "detail": {
+            "ipa": "/ˌrekəˈmend/",
+            "pos": "v.",
+            "common": "推荐；建议",
+            "context": "向对方推荐电影《阿甘正传》。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "The reasons for recommending Forrest Gump to you are as follows. First and foremost, it can bring you numerous benefits, such as broadening your horizons, helping you relax and bringing you inspiration. In addition, the movie is widely recognized and enjoys a good reputation. Last but not least, it is so interesting and meaningful that it never fails to attract me and leave a deep impression on me.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 11,
+          "surface": "reasons",
+          "lemma": "reason",
+          "id": "w2-4",
+          "detail": {
+            "ipa": "/ˈriːzənz/",
+            "pos": "n.",
+            "common": "原因；理由",
+            "context": "推荐《阿甘正传》的理由。",
+            "form": "reason 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 16,
+          "end": 28,
+          "surface": "recommending",
+          "lemma": "recommend",
+          "id": "w2-16",
+          "detail": {
+            "ipa": "/ˌrekəˈmendɪŋ/",
+            "pos": "v.",
+            "common": "推荐；建议",
+            "context": "接在 for 后，表示推荐这部电影这件事。",
+            "form": "recommend 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 56,
+          "end": 63,
+          "surface": "follows",
+          "lemma": "follow",
+          "id": "w2-56",
+          "detail": {
+            "ipa": "/ˈfɑːloʊz/",
+            "pos": "v.",
+            "common": "跟随；接着出现；遵循",
+            "context": "as follows 是固定表达，表示“如下”，引出推荐理由。",
+            "form": "follow 的 第三人称单数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 75,
+          "end": 83,
+          "surface": "foremost",
+          "lemma": "foremost",
+          "id": "w2-75",
+          "detail": {
+            "ipa": "/ˈfɔːrmoʊst/",
+            "pos": "adv.",
+            "common": "首先；最重要地",
+            "context": "first and foremost 表示“首先，最重要的是”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 92,
+          "end": 97,
+          "surface": "bring",
+          "lemma": "bring",
+          "id": "w2-92",
+          "detail": {
+            "ipa": "/brɪŋ/",
+            "pos": "v.",
+            "common": "带来；拿来",
+            "context": "观看《阿甘正传》能给对方带来许多益处。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 102,
+          "end": 110,
+          "surface": "numerous",
+          "lemma": "numerous",
+          "id": "w2-102",
+          "detail": {
+            "ipa": "/ˈnuːmərəs/",
+            "pos": "adj.",
+            "common": "许多的；众多的",
+            "context": "numerous benefits 表示许多益处。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 111,
+          "end": 119,
+          "surface": "benefits",
+          "lemma": "benefit",
+          "id": "w2-111",
+          "detail": {
+            "ipa": "/ˈbenɪfɪts/",
+            "pos": "n.",
+            "common": "好处；益处；利益",
+            "context": "观看电影带来的好处，包括开阔视野、放松和获得启发。",
+            "form": "benefit 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 129,
+          "end": 139,
+          "surface": "broadening",
+          "lemma": "broaden",
+          "id": "w2-129",
+          "detail": {
+            "ipa": "/ˈbrɔːdənɪŋ/",
+            "pos": "v.",
+            "common": "拓宽；扩大",
+            "context": "broadening your horizons 表示开阔你的眼界。",
+            "form": "broaden 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 145,
+          "end": 153,
+          "surface": "horizons",
+          "lemma": "horizon",
+          "id": "w2-145",
+          "detail": {
+            "ipa": "/həˈraɪzənz/",
+            "pos": "n.",
+            "common": "地平线；视野；眼界",
+            "context": "broaden your horizons 中表示眼界、见识，不是实际的地平线。",
+            "form": "horizon 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 155,
+          "end": 162,
+          "surface": "helping",
+          "lemma": "help",
+          "id": "w2-155",
+          "detail": {
+            "ipa": "/ˈhelpɪŋ/",
+            "pos": "v.",
+            "common": "帮助",
+            "context": "电影帮助你放松身心。",
+            "form": "help 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 167,
+          "end": 172,
+          "surface": "relax",
+          "lemma": "relax",
+          "id": "w2-167",
+          "detail": {
+            "ipa": "/rɪˈlæks/",
+            "pos": "v.",
+            "common": "放松；休息",
+            "context": "通过观看电影放松心情。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 177,
+          "end": 185,
+          "surface": "bringing",
+          "lemma": "bring",
+          "id": "w2-177",
+          "detail": {
+            "ipa": "/ˈbrɪŋɪŋ/",
+            "pos": "v.",
+            "common": "带来；拿来",
+            "context": "这部电影给你带来启发。",
+            "form": "bring 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 190,
+          "end": 201,
+          "surface": "inspiration",
+          "lemma": "inspiration",
+          "id": "w2-190",
+          "detail": {
+            "ipa": "/ˌɪnspəˈreɪʃən/",
+            "pos": "n.",
+            "common": "灵感；启发；鼓舞",
+            "context": "从电影中获得的启发和鼓舞。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 206,
+          "end": 214,
+          "surface": "addition",
+          "lemma": "addition",
+          "id": "w2-206",
+          "detail": {
+            "ipa": "/əˈdɪʃən/",
+            "pos": "n.",
+            "common": "增加；添加物",
+            "context": "in addition 是固定搭配，整体表示“此外”，引出另一点。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 220,
+          "end": 225,
+          "surface": "movie",
+          "lemma": "movie",
+          "id": "w2-220",
+          "detail": {
+            "ipa": "/ˈmuːvi/",
+            "pos": "n.",
+            "common": "电影",
+            "context": "此处特指推荐的《阿甘正传》。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 229,
+          "end": 235,
+          "surface": "widely",
+          "lemma": "widely",
+          "id": "w2-229",
+          "detail": {
+            "ipa": "/ˈwaɪdli/",
+            "pos": "adv.",
+            "common": "广泛地；普遍地",
+            "context": "修饰 recognized，表示这部电影获得广泛认可。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 236,
+          "end": 246,
+          "surface": "recognized",
+          "lemma": "recognize",
+          "id": "w2-236",
+          "detail": {
+            "ipa": "/ˈrekəɡnaɪzd/",
+            "pos": "v.",
+            "common": "认出；认可；承认",
+            "context": "is widely recognized 表示这部电影广受认可，不是认出某个人。",
+            "form": "recognize 的 过去式／过去分词"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 251,
+          "end": 257,
+          "surface": "enjoys",
+          "lemma": "enjoy",
+          "id": "w2-251",
+          "detail": {
+            "ipa": "/ɪnˈdʒɔɪz/",
+            "pos": "v.",
+            "common": "享受；喜欢；享有",
+            "context": "enjoys a good reputation 表示享有良好的声誉。",
+            "form": "enjoy 的 第三人称单数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 260,
+          "end": 264,
+          "surface": "good",
+          "lemma": "good",
+          "id": "w2-260",
+          "detail": {
+            "ipa": "/ɡʊd/",
+            "pos": "adj.",
+            "common": "好的；优秀的",
+            "context": "good reputation 表示好口碑、良好的声誉。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 265,
+          "end": 275,
+          "surface": "reputation",
+          "lemma": "reputation",
+          "id": "w2-265",
+          "detail": {
+            "ipa": "/ˌrepjəˈteɪʃən/",
+            "pos": "n.",
+            "common": "名声；声誉",
+            "context": "观众对这部电影的评价和口碑。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 306,
+          "end": 317,
+          "surface": "interesting",
+          "lemma": "interesting",
+          "id": "w2-306",
+          "detail": {
+            "ipa": "/ˈɪntrəstɪŋ/",
+            "pos": "adj.",
+            "common": "有趣的；引人入胜的",
+            "context": "这部电影很有趣、能吸引观众。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 322,
+          "end": 332,
+          "surface": "meaningful",
+          "lemma": "meaningful",
+          "id": "w2-322",
+          "detail": {
+            "ipa": "/ˈmiːnɪŋfəl/",
+            "pos": "adj.",
+            "common": "有意义的；意味深长的",
+            "context": "这部电影有内涵，能让人有所收获。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 341,
+          "end": 346,
+          "surface": "never",
+          "lemma": "never",
+          "id": "w2-341",
+          "detail": {
+            "ipa": "/ˈnevər/",
+            "pos": "adv.",
+            "common": "从不；绝不",
+            "context": "never fails to 整体表示“总能”，说明电影每次都能吸引我。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 347,
+          "end": 352,
+          "surface": "fails",
+          "lemma": "fail",
+          "id": "w2-347",
+          "detail": {
+            "ipa": "/feɪlz/",
+            "pos": "v.",
+            "common": "未能做到；失败；不及格",
+            "context": "never fails to attract me 表示总能吸引我，注意 never 带来的否定。",
+            "form": "fail 的 第三人称单数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 356,
+          "end": 363,
+          "surface": "attract",
+          "lemma": "attract",
+          "id": "w2-356",
+          "detail": {
+            "ipa": "/əˈtrækt/",
+            "pos": "v.",
+            "common": "吸引",
+            "context": "电影吸引我的注意和兴趣。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 371,
+          "end": 376,
+          "surface": "leave",
+          "lemma": "leave",
+          "id": "w2-371",
+          "detail": {
+            "ipa": "/liːv/",
+            "pos": "v.",
+            "common": "离开；留下",
+            "context": "leave a deep impression on me 表示给我留下深刻印象，不是离开。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 379,
+          "end": 383,
+          "surface": "deep",
+          "lemma": "deep",
+          "id": "w2-379",
+          "detail": {
+            "ipa": "/diːp/",
+            "pos": "adj.",
+            "common": "深的；深刻的",
+            "context": "deep impression 表示深刻的印象。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 384,
+          "end": 394,
+          "surface": "impression",
+          "lemma": "impression",
+          "id": "w2-384",
+          "detail": {
+            "ipa": "/ɪmˈpreʃən/",
+            "pos": "n.",
+            "common": "印象；感想",
+            "context": "这部电影给我留下的深刻印象。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "I sincerely hope that you can accept my recommendation. I'm looking forward to hearing from you.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 11,
+          "surface": "sincerely",
+          "lemma": "sincerely",
+          "id": "w3-2",
+          "detail": {
+            "ipa": "/sɪnˈsɪrli/",
+            "pos": "adv.",
+            "common": "真诚地；诚挚地",
+            "context": "真诚地希望对方接受这份电影推荐。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 12,
+          "end": 16,
+          "surface": "hope",
+          "lemma": "hope",
+          "id": "w3-12",
+          "detail": {
+            "ipa": "/hoʊp/",
+            "pos": "v.",
+            "common": "希望；期望",
+            "context": "希望收信人接受自己提出的电影推荐。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 30,
+          "end": 36,
+          "surface": "accept",
+          "lemma": "accept",
+          "id": "w3-30",
+          "detail": {
+            "ipa": "/əkˈsept/",
+            "pos": "v.",
+            "common": "接受；同意",
+            "context": "接受观看《阿甘正传》的推荐。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 40,
+          "end": 54,
+          "surface": "recommendation",
+          "lemma": "recommendation",
+          "id": "w3-40",
+          "detail": {
+            "ipa": "/ˌrekəmenˈdeɪʃən/",
+            "pos": "n.",
+            "common": "推荐；建议",
+            "context": "写信人提出的观看《阿甘正传》的推荐。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 60,
+          "end": 67,
+          "surface": "looking",
+          "lemma": "look",
+          "id": "w3-60",
+          "detail": {
+            "ipa": "/ˈlʊkɪŋ/",
+            "pos": "v.",
+            "common": "看；看起来；期待",
+            "context": "这里属于 look forward to，整体意思是“期待”，不是单独的“看”。",
+            "form": "look 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 68,
+          "end": 75,
+          "surface": "forward",
+          "lemma": "forward",
+          "id": "w3-68",
+          "detail": {
+            "ipa": "/ˈfɔːrwərd/",
+            "pos": "adv.",
+            "common": "向前；往前",
+            "context": "look forward to 是固定搭配，表示“期待”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 79,
+          "end": 86,
+          "surface": "hearing",
+          "lemma": "hear",
+          "id": "w3-79",
+          "detail": {
+            "ipa": "/ˈhɪrɪŋ/",
+            "pos": "v.",
+            "common": "听见；听说；得知",
+            "context": "hear from you 表示收到您的来信或回复；这里接在 look forward to 后。",
+            "form": "hear 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Yours sincerely,",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 6,
+          "end": 15,
+          "surface": "sincerely",
+          "lemma": "sincerely",
+          "id": "w4-6",
+          "detail": {
+            "ipa": "/sɪnˈsɪrli/",
+            "pos": "adv.",
+            "common": "真诚地；诚挚地",
+            "context": "Yours sincerely 是正式书信的结束语，表达诚挚之意。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Li Ming",
+      "kind": "sentence",
+      "items": []
+    }
+  ]
+}

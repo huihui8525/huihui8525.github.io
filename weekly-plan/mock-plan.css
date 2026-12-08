@@ -1,0 +1,40 @@
+.mock-intro { padding:22px 26px 26px; }
+.mock-intro>p { font-size:16px; line-height:1.9; color:#46594b; }
+.mock-dates { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; margin-top:20px; }
+.mock-dates a { display:block; padding:18px; border:1px solid #c3d9cf; border-radius:9px; background:#f3f8f2; text-decoration:none; color:#005e53; }
+.mock-dates span,.mock-dates strong,.mock-dates small { display:block; }
+.mock-dates span { font-size:14px; line-height:1.7; }
+.mock-dates strong { font-size:25px; line-height:1.6; margin:7px 0; }
+.mock-dates small { color:#5d705f; font-size:14px; line-height:1.6; }
+.first-mock { display:flex; align-items:center; gap:24px; justify-content:space-between; margin:0 0 28px; padding:25px; background:#fff1e2; border:1px solid #d6b487; border-left:5px solid #a43a2f; border-radius:10px; scroll-margin-top:18px; }
+.first-mock h2 { font-size:26px; color:#8b352a; line-height:1.6; margin:10px 0; }
+.first-mock p { display:flex; flex-wrap:wrap; gap:10px 20px; font-size:18px; line-height:1.7; color:#704c35; }
+.first-mock p strong { font-size:22px; color:#a43a2f; }
+.first-mock small { display:block; margin-top:10px; font-size:14px; line-height:1.8; color:#715e4b; }
+#first-mock-check { min-width:100px; border:1px solid #cfbba3; border-radius:6px; background:#fffaf4; overflow:hidden; }
+.mock-week-focus { background:#e8f2ec; color:#285c4b; padding:10px 14px; font-size:16px; font-weight:700; text-align:center; }
+.mock-exam { background:#fff0f2; color:#b71934; scroll-margin-top:20px; }
+/* One color per task type; regular-plan styles remain unchanged. */
+.mock-page td.writing { background:#eaf3ff; color:#0d54a0; }
+.mock-page td.review { background:#f1f8e7; color:#26792d; }
+.mock-page td.essay-review { background:#f3ecfb; color:#6c3a94; }
+.mock-page td.essay-review[data-task-id$=":small"] { background:#fff2e3; color:#9a4a06; }
+.mock-page td.minor { background:#e7f7f8; color:#006877; }
+.mock-page td.minor[data-task-id$=":cloze"] { background:#fff9da; color:#806100; }
+.rest { background:#f2f2ed; color:#757b6f; }
+.rest .task-focus { font-size:17px; }
+.rest-check { display:block; padding:13px; color:#85867d; font-size:14px; }
+.mock-page .minor .task-type { font-size:18px; }
+@media(max-width:620px) {
+ .mock-intro { padding:18px 16px; }
+ .mock-dates { grid-template-columns:1fr; gap:10px; }
+ .mock-dates a { display:grid; grid-template-columns:1fr auto; align-items:center; gap:3px 12px; padding:14px; }
+ .mock-dates strong { grid-column:2; grid-row:1 / 3; font-size:22px; margin:0; }
+ .mock-dates small { grid-column:1; }
+ .first-mock { display:block; padding:18px; }
+ .first-mock h2 { font-size:23px; }
+ .first-mock p { display:block; font-size:17px; }
+ .first-mock p strong { display:block; margin-top:4px; }
+ #first-mock-check { margin-top:16px; }
+ .mock-week-focus { font-size:15px; }
+}

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><!--bf-offline--><script>window.__BG="../../../..";</script><script src="../../../../_offline-data.js"></script><script src="../../../../_offline-api.js"></script><!--/bf-offline-->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eef3ff">
+  <title>合并版带背｜写作带背音频</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css?v=20261006-smallessay1">
+</head>
+<body>
+  <main class="shell">
+    <a class="back" href="index.html">返回写作带背音频</a>
+    <header class="hero">
+      <span class="eyebrow">05 作文模版 · 合并版</span>
+      <h1>合并版带背</h1>
+      <p>按模板连续听。图表分英语1、英语2两个版本。</p>
+    </header>
+    <section class="panel" aria-labelledby="chart-title">
+      <div class="panel-head">
+        <span class="step-number">1</span>
+        <div><h2 id="chart-title">模板1 图表原因分析</h2><p>第1、2、3、4、5次连续播放；第三次按英语版本选择</p></div>
+      </div>
+      <div class="lesson-list">
+        <a class="lesson-row" href="./lesson.html?id=chart-e1&amp;mode=combined&amp;v=20261006-smallessay1"><span><strong>模板1 图表原因分析（英语1）</strong><small>第1次 → 第2次 → 第3次英一 → 第4次 → 第5次</small></span><span class="arrow" aria-hidden="true">›</span></a>
+        <a class="lesson-row" href="./lesson.html?id=chart-e2&amp;mode=combined&amp;v=20261006-smallessay1"><span><strong>模板1 图表原因分析（英语2）</strong><small>第1次 → 第2次 → 第3次英二 → 第4次 → 第5次</small></span><span class="arrow" aria-hidden="true">›</span></a>
+      </div>
+    </section>
+    <section class="panel" aria-labelledby="cartoon-title">
+      <div class="panel-head">
+        <span class="step-number">2</span>
+        <div><h2 id="cartoon-title">模板2 漫画意义分析</h2><p>第6、7、8次连续播放</p></div>
+      </div>
+      <a class="lesson-row" href="./lesson.html?id=cartoon&amp;mode=combined&amp;v=20261006-smallessay1"><span><strong>模板2 漫画意义分析</strong><small>第6次 → 第7次 → 第8次</small></span><span class="arrow" aria-hidden="true">›</span></a>
+    </section>
+    <section class="panel" aria-labelledby="small-title">
+      <div class="panel-head">
+        <span class="step-number">3</span>
+        <div><h2 id="small-title">小作文模板</h2><p>第9—14次连续播放，第15次仅在拆分版</p></div>
+      </div>
+      <a class="lesson-row" href="./lesson.html?id=small-essay&amp;mode=combined&amp;v=20261006-smallessay1"><span><strong>小作文模板</strong><small>第9次 → 第10次 → 第11次 → 第12次 → 第13次 → 第14次</small></span><span class="arrow" aria-hidden="true">›</span></a>
+    </section>
+  </main>
+  <script src="./background-bridge.js?v=20261010-full2" defer></script>
+<script>
+(function () {
+  if (window.__baogeReadingReviewSessionCheck) return;
+  window.__baogeReadingReviewSessionCheck = true;
+  var kicked = false;
+  async function checkReadingReviewSession() {
+    if (kicked) return;
+    try {
+      var resp = await fetch('/baoge/reading-review/session-check', { credentials: 'same-origin', cache: 'no-store' });
+      if (resp.status === 401 || resp.status === 403) {
+        kicked = true;
+        window.location.replace('../../student-center/index.html?reason=session_expired');
+      }
+    } catch (err) { }
+  }
+  window.setInterval(checkReadingReviewSession, 60000);
+})();
+</script>
+</body>
+</html>

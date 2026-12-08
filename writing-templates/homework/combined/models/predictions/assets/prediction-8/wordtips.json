@@ -1,0 +1,6897 @@
+{
+  "version": "20261102-large789-wordtips1",
+  "route": "/baoge/reading-review/writing-templates/homework/combined/models/predictions/8/",
+  "blocks": [
+    {
+      "id": "prediction-8-wordblock-001",
+      "text": "education should give students opportunities to learn through action, discussion and reflection, rather than reward the collection of correct answers alone",
+      "textSha256": "2502accc064dcbb197a699f98768d997c87f3cf480b56d52d38125d728a92b92",
+      "items": [
+        {
+          "id": "prediction-8-wordblock-001-w001",
+          "surface": "education",
+          "start": 0,
+          "end": 9,
+          "detail": {
+            "lemma": "education",
+            "ipa": "/ˌedʒuˈkeɪʃən/",
+            "pos": "n.",
+            "common": "教育",
+            "context": "教育"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-001-w002",
+          "surface": "should",
+          "start": 10,
+          "end": 16,
+          "detail": {
+            "lemma": "should",
+            "ipa": "/ʃəd; ʃʊd/",
+            "pos": "modal v.",
+            "common": "应该；应当",
+            "context": "应该；应当，提出作者的主张或建议"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-001-w003",
+          "surface": "give",
+          "start": 17,
+          "end": 21,
+          "detail": {
+            "lemma": "give",
+            "ipa": "/ɡɪv/",
+            "pos": "v.",
+            "common": "给予；提供",
+            "context": "给予；提供"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-001-w004",
+          "surface": "students",
+          "start": 22,
+          "end": 30,
+          "detail": {
+            "lemma": "student",
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生；学习者",
+            "context": "学生，指学习和实践的参与者",
+            "form": "原形：student"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-001-w005",
+          "surface": "opportunities",
+          "start": 31,
+          "end": 44,
+          "detail": {
+            "lemma": "opportunity",
+            "ipa": "/ˌɑːpərˈtuːnətiz/",
+            "pos": "n. 复数",
+            "common": "机会",
+            "context": "机会",
+            "form": "原形：opportunity"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-001-w006",
+          "surface": "to",
+          "start": 45,
+          "end": 47,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "动词不定式标记，后接动词原形"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-001-w007",
+          "surface": "learn",
+          "start": 48,
+          "end": 53,
+          "detail": {
+            "lemma": "learn",
+            "ipa": "/lɜːrn/",
+            "pos": "v.",
+            "common": "学习；学会",
+            "context": "学习；学会"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-001-w008",
+          "surface": "through",
+          "start": 54,
+          "end": 61,
+          "detail": {
+            "lemma": "through",
+            "ipa": "/θruː/",
+            "pos": "prep.",
+            "common": "通过；凭借",
+            "context": "通过；凭借"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-001-w009",
+          "surface": "action",
+          "start": 62,
+          "end": 68,
+          "detail": {
+            "lemma": "action",
+            "ipa": "/ˈækʃən/",
+            "pos": "n.",
+            "common": "行动；实践",
+            "context": "行动；实践"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-001-w010",
+          "surface": "discussion",
+          "start": 70,
+          "end": 80,
+          "detail": {
+            "lemma": "discussion",
+            "ipa": "/dɪˈskʌʃən/",
+            "pos": "n.",
+            "common": "讨论；论述",
+            "context": "讨论或论述；根据所在句子指小组讨论或本文上面的论述"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-001-w011",
+          "surface": "and",
+          "start": 81,
+          "end": 84,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列的成分"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-001-w012",
+          "surface": "reflection",
+          "start": 85,
+          "end": 95,
+          "detail": {
+            "lemma": "reflection",
+            "ipa": "/rɪˈflekʃən/",
+            "pos": "n.",
+            "common": "反思；思考",
+            "context": "反思；思考"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-001-w013",
+          "surface": "rather",
+          "start": 97,
+          "end": 103,
+          "detail": {
+            "lemma": "rather",
+            "ipa": "/ˈræðər/",
+            "pos": "adv.",
+            "common": "相反；宁可；更确切地说",
+            "context": "与 than 连用，表示“而不是”",
+            "phrase": {
+              "text": "rather than",
+              "meaning": "而不是"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-001-w014",
+          "surface": "than",
+          "start": 104,
+          "end": 108,
+          "detail": {
+            "lemma": "than",
+            "ipa": "/ðən; ðæn/",
+            "pos": "conj.; prep.",
+            "common": "比；用于比较",
+            "context": "比；用于比较",
+            "phrase": {
+              "text": "rather than",
+              "meaning": "而不是"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-001-w015",
+          "surface": "reward",
+          "start": 109,
+          "end": 115,
+          "detail": {
+            "lemma": "reward",
+            "ipa": "/rɪˈwɔːrd/",
+            "pos": "v.",
+            "common": "奖励；给予回报",
+            "context": "奖励；给予回报"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-001-w016",
+          "surface": "the",
+          "start": 116,
+          "end": 119,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定已知或明确所指的人和事物，通常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-001-w017",
+          "surface": "collection",
+          "start": 120,
+          "end": 130,
+          "detail": {
+            "lemma": "collection",
+            "ipa": "/kəˈlekʃən/",
+            "pos": "n.",
+            "common": "收集；积累；收藏",
+            "context": "积累，指积累正确答案"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-001-w018",
+          "surface": "of",
+          "start": 131,
+          "end": 133,
+          "detail": {
+            "lemma": "of",
+            "ipa": "/əv; ʌv/",
+            "pos": "prep.",
+            "common": "的；属于；关于",
+            "context": "的；关于，用于连接名词与说明成分"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-001-w019",
+          "surface": "correct",
+          "start": 134,
+          "end": 141,
+          "detail": {
+            "lemma": "correct",
+            "ipa": "/kəˈrekt/",
+            "pos": "adj.",
+            "common": "正确的",
+            "context": "正确的",
+            "phrase": {
+              "text": "correct answers",
+              "meaning": "正确答案"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-001-w020",
+          "surface": "answers",
+          "start": 142,
+          "end": 149,
+          "detail": {
+            "lemma": "answer",
+            "ipa": "/ˈænsərz/",
+            "pos": "n. 复数",
+            "common": "答案；回答",
+            "context": "答案；回答",
+            "phrase": {
+              "text": "correct answers",
+              "meaning": "正确答案"
+            },
+            "form": "原形：answer"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-001-w021",
+          "surface": "alone",
+          "start": 150,
+          "end": 155,
+          "detail": {
+            "lemma": "alone",
+            "ipa": "/əˈloʊn/",
+            "pos": "adv.",
+            "common": "仅仅；独自",
+            "context": "仅仅；独自"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-8-wordblock-002",
+      "text": "learning through practice and reflection",
+      "textSha256": "fd73c9065867d8671fdb142f79773297764b69b017bf7998de97e3de16790676",
+      "items": [
+        {
+          "id": "prediction-8-wordblock-002-w001",
+          "surface": "learning",
+          "start": 0,
+          "end": 8,
+          "detail": {
+            "lemma": "learn",
+            "ipa": "/lɜːrnɪŋ/",
+            "pos": "n.",
+            "common": "学习；学会；得知",
+            "context": "学习，强调学习过程与方式",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            },
+            "form": "原形：learn"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-002-w002",
+          "surface": "through",
+          "start": 9,
+          "end": 16,
+          "detail": {
+            "lemma": "through",
+            "ipa": "/θruː/",
+            "pos": "prep.",
+            "common": "通过；凭借",
+            "context": "通过；凭借",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-002-w003",
+          "surface": "practice",
+          "start": 17,
+          "end": 25,
+          "detail": {
+            "lemma": "practice",
+            "ipa": "/ˈpræktɪs/",
+            "pos": "n.",
+            "common": "实践；练习",
+            "context": "实践；练习",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-002-w004",
+          "surface": "and",
+          "start": 26,
+          "end": 29,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列的成分",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-002-w005",
+          "surface": "reflection",
+          "start": 30,
+          "end": 40,
+          "detail": {
+            "lemma": "reflection",
+            "ipa": "/rɪˈflekʃən/",
+            "pos": "n.",
+            "common": "反思；思考",
+            "context": "反思；思考",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-8-wordblock-003",
+      "text": "improving practical skills",
+      "textSha256": "614afbee020a47246630df673decb035b6ee8ec8f9151dd669c47fc7dcd714be",
+      "items": [
+        {
+          "id": "prediction-8-wordblock-003-w001",
+          "surface": "improving",
+          "start": 0,
+          "end": 9,
+          "detail": {
+            "lemma": "improve",
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "context": "提高；改善，指提升知识、技能或效率等",
+            "phrase": {
+              "text": "improving practical skills",
+              "meaning": "提升实践技能"
+            },
+            "form": "原形：improve"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-003-w002",
+          "surface": "practical",
+          "start": 10,
+          "end": 19,
+          "detail": {
+            "lemma": "practical",
+            "ipa": "/ˈpræktɪkəl/",
+            "pos": "adj.",
+            "common": "实践的；实际的",
+            "context": "实践的；实际的",
+            "phrase": {
+              "text": "improving practical skills",
+              "meaning": "提升实践技能"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-003-w003",
+          "surface": "skills",
+          "start": 20,
+          "end": 26,
+          "detail": {
+            "lemma": "skill",
+            "ipa": "/skɪlz/",
+            "pos": "n. 复数",
+            "common": "技能；技艺",
+            "context": "技能；技艺",
+            "phrase": {
+              "text": "improving practical skills",
+              "meaning": "提升实践技能"
+            },
+            "form": "原形：skill"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-8-wordblock-004",
+      "text": "acquiring practical experience",
+      "textSha256": "f56e87bbb2671a6a0e350256f073f189604ffcce983a69fd8c68949c3a66f15a",
+      "items": [
+        {
+          "id": "prediction-8-wordblock-004-w001",
+          "surface": "acquiring",
+          "start": 0,
+          "end": 9,
+          "detail": {
+            "lemma": "acquire",
+            "ipa": "/əˈkwaɪərɪŋ/",
+            "pos": "v. -ing形式",
+            "common": "获得；学到",
+            "context": "获得；学到",
+            "phrase": {
+              "text": "acquiring practical experience",
+              "meaning": "获得实践经验"
+            },
+            "form": "原形：acquire"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-004-w002",
+          "surface": "practical",
+          "start": 10,
+          "end": 19,
+          "detail": {
+            "lemma": "practical",
+            "ipa": "/ˈpræktɪkəl/",
+            "pos": "adj.",
+            "common": "实践的；实际的",
+            "context": "实践的；实际的",
+            "phrase": {
+              "text": "acquiring practical experience",
+              "meaning": "获得实践经验"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-004-w003",
+          "surface": "experience",
+          "start": 20,
+          "end": 30,
+          "detail": {
+            "lemma": "experience",
+            "ipa": "/ɪkˈspɪriəns/",
+            "pos": "n.",
+            "common": "经验；经历",
+            "context": "经验；经历",
+            "phrase": {
+              "text": "acquiring practical experience",
+              "meaning": "获得实践经验"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-8-wordblock-005",
+      "text": "realizing one's full potential",
+      "textSha256": "ce900cc21437234fb90f51f5300e440aee4489362df6ce9786f84e09ede2e824",
+      "items": [
+        {
+          "id": "prediction-8-wordblock-005-w001",
+          "surface": "realizing",
+          "start": 0,
+          "end": 9,
+          "detail": {
+            "lemma": "realize",
+            "ipa": "/ˈriːəlaɪzɪŋ/",
+            "pos": "v. -ing形式",
+            "common": "实现；发挥",
+            "context": "发挥；实现，指充分发挥个人潜能",
+            "phrase": {
+              "text": "realizing one's full potential",
+              "meaning": "充分发挥个人潜能"
+            },
+            "form": "原形：realize"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-005-w002",
+          "surface": "one's",
+          "start": 10,
+          "end": 15,
+          "detail": {
+            "lemma": "one",
+            "ipa": "/wʌnz/",
+            "pos": "代词所有格",
+            "common": "某人的；个人的",
+            "context": "某人的；个人的",
+            "phrase": {
+              "text": "realizing one's full potential",
+              "meaning": "充分发挥个人潜能"
+            },
+            "form": "原形：one"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-005-w003",
+          "surface": "full",
+          "start": 16,
+          "end": 20,
+          "detail": {
+            "lemma": "full",
+            "ipa": "/fʊl/",
+            "pos": "adj.",
+            "common": "全部的；充分的",
+            "context": "充分的，在 full potential 中指个人全部潜能",
+            "phrase": {
+              "text": "realizing one's full potential",
+              "meaning": "充分发挥个人潜能"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-005-w004",
+          "surface": "potential",
+          "start": 21,
+          "end": 30,
+          "detail": {
+            "lemma": "potential",
+            "ipa": "/pəˈtenʃəl/",
+            "pos": "n.",
+            "common": "潜能；潜力",
+            "context": "潜能；潜力",
+            "phrase": {
+              "text": "realizing one's full potential",
+              "meaning": "充分发挥个人潜能"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-8-wordblock-006",
+      "text": "share ideas",
+      "textSha256": "d634ce32efd293a8bf682738b30a3a84376ab00c0fbec200ac5e60445cc436aa",
+      "items": [
+        {
+          "id": "prediction-8-wordblock-006-w001",
+          "surface": "share",
+          "start": 0,
+          "end": 5,
+          "detail": {
+            "lemma": "share",
+            "ipa": "/ʃer/",
+            "pos": "v.",
+            "common": "分享；共同使用",
+            "context": "分享，指与同学交流想法",
+            "phrase": {
+              "text": "share ideas",
+              "meaning": "分享想法"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-006-w002",
+          "surface": "ideas",
+          "start": 6,
+          "end": 11,
+          "detail": {
+            "lemma": "idea",
+            "ipa": "/aɪˈdiːəz/",
+            "pos": "n. 复数",
+            "common": "想法；观点",
+            "context": "想法；观点",
+            "phrase": {
+              "text": "share ideas",
+              "meaning": "分享想法"
+            },
+            "form": "原形：idea"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-8-wordblock-007",
+      "text": "get useful advice",
+      "textSha256": "e1c9240534f40a190181dbe8da73c0d524ac73b8faf77ef5d9ae017201e8d123",
+      "items": [
+        {
+          "id": "prediction-8-wordblock-007-w001",
+          "surface": "get",
+          "start": 0,
+          "end": 3,
+          "detail": {
+            "lemma": "get",
+            "ipa": "/ɡet/",
+            "pos": "v.",
+            "common": "得到；获得",
+            "context": "得到；获得",
+            "phrase": {
+              "text": "get useful advice",
+              "meaning": "获得有用的建议"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-007-w002",
+          "surface": "useful",
+          "start": 4,
+          "end": 10,
+          "detail": {
+            "lemma": "useful",
+            "ipa": "/ˈjuːsfəl/",
+            "pos": "adj.",
+            "common": "有用的；有益的；实用的",
+            "context": "有用的；有帮助的，形容知识、建议等的实际价值",
+            "phrase": {
+              "text": "get useful advice",
+              "meaning": "获得有用的建议"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-007-w003",
+          "surface": "advice",
+          "start": 11,
+          "end": 17,
+          "detail": {
+            "lemma": "advice",
+            "ipa": "/ədˈvaɪs/",
+            "pos": "n.",
+            "common": "建议；忠告",
+            "context": "建议；忠告",
+            "phrase": {
+              "text": "get useful advice",
+              "meaning": "获得有用的建议"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-8-wordblock-008",
+      "text": "build trust with classmates",
+      "textSha256": "d6219f15ed149eeeca4fccfdfa0a7f64fa0aa2dae602e32cab2143a396528a59",
+      "items": [
+        {
+          "id": "prediction-8-wordblock-008-w001",
+          "surface": "build",
+          "start": 0,
+          "end": 5,
+          "detail": {
+            "lemma": "build",
+            "ipa": "/bɪld/",
+            "pos": "v.",
+            "common": "建立；建造",
+            "context": "建立；建造",
+            "phrase": {
+              "text": "build trust with classmates",
+              "meaning": "与同学建立信任"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-008-w002",
+          "surface": "trust",
+          "start": 6,
+          "end": 11,
+          "detail": {
+            "lemma": "trust",
+            "ipa": "/trʌst/",
+            "pos": "n.",
+            "common": "信任",
+            "context": "信任",
+            "phrase": {
+              "text": "build trust with classmates",
+              "meaning": "与同学建立信任"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-008-w003",
+          "surface": "with",
+          "start": 12,
+          "end": 16,
+          "detail": {
+            "lemma": "with",
+            "ipa": "/wɪð; wɪθ/",
+            "pos": "prep.",
+            "common": "和；与；带有；伴随",
+            "context": "与；带着；用，具体由所在结构确定",
+            "phrase": {
+              "text": "build trust with classmates",
+              "meaning": "与同学建立信任"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-008-w004",
+          "surface": "classmates",
+          "start": 17,
+          "end": 27,
+          "detail": {
+            "lemma": "classmate",
+            "ipa": "/ˈklæsmeɪts/",
+            "pos": "n. 复数",
+            "common": "同学",
+            "context": "同学",
+            "phrase": {
+              "text": "build trust with classmates",
+              "meaning": "与同学建立信任"
+            },
+            "form": "原形：classmate"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-8-wordblock-009",
+      "text": "learning becomes more useful when students put ideas into practice, discuss difficulties with others and reflect on what their experience has taught them",
+      "textSha256": "3721cd071742c383e3954a6e4949b98eb1079cda31e474a3485035c346a2ae64",
+      "items": [
+        {
+          "id": "prediction-8-wordblock-009-w001",
+          "surface": "learning",
+          "start": 0,
+          "end": 8,
+          "detail": {
+            "lemma": "learn",
+            "ipa": "/lɜːrnɪŋ/",
+            "pos": "n.",
+            "common": "学习；学会；得知",
+            "context": "学习，强调学习过程与方式",
+            "form": "原形：learn"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-009-w002",
+          "surface": "becomes",
+          "start": 9,
+          "end": 16,
+          "detail": {
+            "lemma": "become",
+            "ipa": "/bɪˈkʌmz/",
+            "pos": "v.",
+            "common": "变得；成为",
+            "context": "变得；成为",
+            "form": "原形：become"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-009-w003",
+          "surface": "more",
+          "start": 17,
+          "end": 21,
+          "detail": {
+            "lemma": "more",
+            "ipa": "/mɔːr/",
+            "pos": "adv.; det.",
+            "common": "更；更多",
+            "context": "更；更多，表示程度或数量的增加"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-009-w004",
+          "surface": "useful",
+          "start": 22,
+          "end": 28,
+          "detail": {
+            "lemma": "useful",
+            "ipa": "/ˈjuːsfəl/",
+            "pos": "adj.",
+            "common": "有用的；有益的；实用的",
+            "context": "有用的；有帮助的，形容知识、建议等的实际价值"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-009-w005",
+          "surface": "when",
+          "start": 29,
+          "end": 33,
+          "detail": {
+            "lemma": "when",
+            "ipa": "/wen/",
+            "pos": "conj.; adv.",
+            "common": "当……时；什么时候",
+            "context": "当……时，引出条件或时间"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-009-w006",
+          "surface": "students",
+          "start": 34,
+          "end": 42,
+          "detail": {
+            "lemma": "student",
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生；学习者",
+            "context": "学生，指学习和实践的参与者",
+            "form": "原形：student"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-009-w007",
+          "surface": "put",
+          "start": 43,
+          "end": 46,
+          "detail": {
+            "lemma": "put",
+            "ipa": "/pʊt/",
+            "pos": "v.",
+            "common": "放；使处于某种状态",
+            "context": "放；使处于某种状态",
+            "phrase": {
+              "text": "put ideas into practice",
+              "meaning": "将想法付诸实践"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-009-w008",
+          "surface": "ideas",
+          "start": 47,
+          "end": 52,
+          "detail": {
+            "lemma": "idea",
+            "ipa": "/aɪˈdiːəz/",
+            "pos": "n. 复数",
+            "common": "想法；观点",
+            "context": "想法；观点",
+            "phrase": {
+              "text": "put ideas into practice",
+              "meaning": "将想法付诸实践"
+            },
+            "form": "原形：idea"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-009-w009",
+          "surface": "into",
+          "start": 53,
+          "end": 57,
+          "detail": {
+            "lemma": "into",
+            "ipa": "/ˈɪntuː/",
+            "pos": "prep.",
+            "common": "进入；对……；到……里面",
+            "context": "进入；转为，常与 put 或 translate 组成“落实、转化为”",
+            "phrase": {
+              "text": "put ideas into practice",
+              "meaning": "将想法付诸实践"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-009-w010",
+          "surface": "practice",
+          "start": 58,
+          "end": 66,
+          "detail": {
+            "lemma": "practice",
+            "ipa": "/ˈpræktɪs/",
+            "pos": "n.",
+            "common": "实践；练习",
+            "context": "实践；练习",
+            "phrase": {
+              "text": "put ideas into practice",
+              "meaning": "将想法付诸实践"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-009-w011",
+          "surface": "discuss",
+          "start": 68,
+          "end": 75,
+          "detail": {
+            "lemma": "discuss",
+            "ipa": "/dɪˈskʌs/",
+            "pos": "v.",
+            "common": "讨论",
+            "context": "讨论"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-009-w012",
+          "surface": "difficulties",
+          "start": 76,
+          "end": 88,
+          "detail": {
+            "lemma": "difficulty",
+            "ipa": "/ˈdɪfɪkəltiz/",
+            "pos": "n. 复数",
+            "common": "困难；难题",
+            "context": "困难；难题",
+            "form": "原形：difficulty"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-009-w013",
+          "surface": "with",
+          "start": 89,
+          "end": 93,
+          "detail": {
+            "lemma": "with",
+            "ipa": "/wɪð; wɪθ/",
+            "pos": "prep.",
+            "common": "和；与；带有；伴随",
+            "context": "与；带着；用，具体由所在结构确定"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-009-w014",
+          "surface": "others",
+          "start": 94,
+          "end": 100,
+          "detail": {
+            "lemma": "other",
+            "ipa": "/ˈʌðərz/",
+            "pos": "pron.",
+            "common": "其他人",
+            "context": "其他人，用于与前文提到的人作比较",
+            "form": "原形：other"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-009-w015",
+          "surface": "and",
+          "start": 101,
+          "end": 104,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列的成分"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-009-w016",
+          "surface": "reflect",
+          "start": 105,
+          "end": 112,
+          "detail": {
+            "lemma": "reflect",
+            "ipa": "/rɪˈflekt/",
+            "pos": "v.",
+            "common": "反思；认真思考",
+            "context": "反思；认真思考"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-009-w017",
+          "surface": "on",
+          "start": 113,
+          "end": 115,
+          "detail": {
+            "lemma": "on",
+            "ipa": "/ɑːn/",
+            "pos": "prep.",
+            "common": "在……上；关于；处于",
+            "context": "关于，与 reflect 连用，引出需要反思的内容"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-009-w018",
+          "surface": "what",
+          "start": 116,
+          "end": 120,
+          "detail": {
+            "lemma": "what",
+            "ipa": "/wʌt/",
+            "pos": "代词",
+            "common": "什么；所……的事物",
+            "context": "什么；所……的事物"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-009-w019",
+          "surface": "their",
+          "start": 121,
+          "end": 126,
+          "detail": {
+            "lemma": "their",
+            "ipa": "/ðer/",
+            "pos": "det.",
+            "common": "他们的；她们的；它们的",
+            "context": "他们的，指前文提到的人"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-009-w020",
+          "surface": "experience",
+          "start": 127,
+          "end": 137,
+          "detail": {
+            "lemma": "experience",
+            "ipa": "/ɪkˈspɪriəns/",
+            "pos": "n.",
+            "common": "经验；经历",
+            "context": "经验；经历"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-009-w021",
+          "surface": "has",
+          "start": 138,
+          "end": 141,
+          "detail": {
+            "lemma": "have",
+            "ipa": "/həz; hæz/",
+            "pos": "aux.; v.",
+            "common": "有；构成现在完成时",
+            "context": "助动词，与过去分词构成现在完成时",
+            "form": "原形：have"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-009-w022",
+          "surface": "taught",
+          "start": 142,
+          "end": 148,
+          "detail": {
+            "lemma": "teach",
+            "ipa": "/tɔːt/",
+            "pos": "v. 过去式/过去分词",
+            "common": "教会；使学到",
+            "context": "教会；使学到",
+            "form": "原形：teach"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-009-w023",
+          "surface": "them",
+          "start": 149,
+          "end": 153,
+          "detail": {
+            "lemma": "they",
+            "ipa": "/ðəm; ðem/",
+            "pos": "pron.",
+            "common": "他们；它们（宾格）",
+            "context": "他们；它们（宾格）",
+            "form": "原形：they"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-8-wordblock-010",
+      "text": "learning through practice and reflection",
+      "textSha256": "fd73c9065867d8671fdb142f79773297764b69b017bf7998de97e3de16790676",
+      "items": [
+        {
+          "id": "prediction-8-wordblock-010-w001",
+          "surface": "learning",
+          "start": 0,
+          "end": 8,
+          "detail": {
+            "lemma": "learn",
+            "ipa": "/lɜːrnɪŋ/",
+            "pos": "n.",
+            "common": "学习；学会；得知",
+            "context": "学习，强调学习过程与方式",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            },
+            "form": "原形：learn"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-010-w002",
+          "surface": "through",
+          "start": 9,
+          "end": 16,
+          "detail": {
+            "lemma": "through",
+            "ipa": "/θruː/",
+            "pos": "prep.",
+            "common": "通过；凭借",
+            "context": "通过；凭借",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-010-w003",
+          "surface": "practice",
+          "start": 17,
+          "end": 25,
+          "detail": {
+            "lemma": "practice",
+            "ipa": "/ˈpræktɪs/",
+            "pos": "n.",
+            "common": "实践；练习",
+            "context": "实践；练习",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-010-w004",
+          "surface": "and",
+          "start": 26,
+          "end": 29,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列的成分",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-010-w005",
+          "surface": "reflection",
+          "start": 30,
+          "end": 40,
+          "detail": {
+            "lemma": "reflection",
+            "ipa": "/rɪˈflekʃən/",
+            "pos": "n.",
+            "common": "反思；思考",
+            "context": "反思；思考",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-8-wordblock-011",
+      "text": "improving practical skills",
+      "textSha256": "614afbee020a47246630df673decb035b6ee8ec8f9151dd669c47fc7dcd714be",
+      "items": [
+        {
+          "id": "prediction-8-wordblock-011-w001",
+          "surface": "improving",
+          "start": 0,
+          "end": 9,
+          "detail": {
+            "lemma": "improve",
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "context": "提高；改善，指提升知识、技能或效率等",
+            "phrase": {
+              "text": "improving practical skills",
+              "meaning": "提升实践技能"
+            },
+            "form": "原形：improve"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-011-w002",
+          "surface": "practical",
+          "start": 10,
+          "end": 19,
+          "detail": {
+            "lemma": "practical",
+            "ipa": "/ˈpræktɪkəl/",
+            "pos": "adj.",
+            "common": "实践的；实际的",
+            "context": "实践的；实际的",
+            "phrase": {
+              "text": "improving practical skills",
+              "meaning": "提升实践技能"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-011-w003",
+          "surface": "skills",
+          "start": 20,
+          "end": 26,
+          "detail": {
+            "lemma": "skill",
+            "ipa": "/skɪlz/",
+            "pos": "n. 复数",
+            "common": "技能；技艺",
+            "context": "技能；技艺",
+            "phrase": {
+              "text": "improving practical skills",
+              "meaning": "提升实践技能"
+            },
+            "form": "原形：skill"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-8-wordblock-012",
+      "text": "acquiring practical experience",
+      "textSha256": "f56e87bbb2671a6a0e350256f073f189604ffcce983a69fd8c68949c3a66f15a",
+      "items": [
+        {
+          "id": "prediction-8-wordblock-012-w001",
+          "surface": "acquiring",
+          "start": 0,
+          "end": 9,
+          "detail": {
+            "lemma": "acquire",
+            "ipa": "/əˈkwaɪərɪŋ/",
+            "pos": "v. -ing形式",
+            "common": "获得；学到",
+            "context": "获得；学到",
+            "phrase": {
+              "text": "acquiring practical experience",
+              "meaning": "获得实践经验"
+            },
+            "form": "原形：acquire"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-012-w002",
+          "surface": "practical",
+          "start": 10,
+          "end": 19,
+          "detail": {
+            "lemma": "practical",
+            "ipa": "/ˈpræktɪkəl/",
+            "pos": "adj.",
+            "common": "实践的；实际的",
+            "context": "实践的；实际的",
+            "phrase": {
+              "text": "acquiring practical experience",
+              "meaning": "获得实践经验"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-012-w003",
+          "surface": "experience",
+          "start": 20,
+          "end": 30,
+          "detail": {
+            "lemma": "experience",
+            "ipa": "/ɪkˈspɪriəns/",
+            "pos": "n.",
+            "common": "经验；经历",
+            "context": "经验；经历",
+            "phrase": {
+              "text": "acquiring practical experience",
+              "meaning": "获得实践经验"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-8-wordblock-013",
+      "text": "realizing one's full potential",
+      "textSha256": "ce900cc21437234fb90f51f5300e440aee4489362df6ce9786f84e09ede2e824",
+      "items": [
+        {
+          "id": "prediction-8-wordblock-013-w001",
+          "surface": "realizing",
+          "start": 0,
+          "end": 9,
+          "detail": {
+            "lemma": "realize",
+            "ipa": "/ˈriːəlaɪzɪŋ/",
+            "pos": "v. -ing形式",
+            "common": "实现；发挥",
+            "context": "发挥；实现，指充分发挥个人潜能",
+            "phrase": {
+              "text": "realizing one's full potential",
+              "meaning": "充分发挥个人潜能"
+            },
+            "form": "原形：realize"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-013-w002",
+          "surface": "one's",
+          "start": 10,
+          "end": 15,
+          "detail": {
+            "lemma": "one",
+            "ipa": "/wʌnz/",
+            "pos": "代词所有格",
+            "common": "某人的；个人的",
+            "context": "某人的；个人的",
+            "phrase": {
+              "text": "realizing one's full potential",
+              "meaning": "充分发挥个人潜能"
+            },
+            "form": "原形：one"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-013-w003",
+          "surface": "full",
+          "start": 16,
+          "end": 20,
+          "detail": {
+            "lemma": "full",
+            "ipa": "/fʊl/",
+            "pos": "adj.",
+            "common": "全部的；充分的",
+            "context": "充分的，在 full potential 中指个人全部潜能",
+            "phrase": {
+              "text": "realizing one's full potential",
+              "meaning": "充分发挥个人潜能"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-013-w004",
+          "surface": "potential",
+          "start": 21,
+          "end": 30,
+          "detail": {
+            "lemma": "potential",
+            "ipa": "/pəˈtenʃəl/",
+            "pos": "n.",
+            "common": "潜能；潜力",
+            "context": "潜能；潜力",
+            "phrase": {
+              "text": "realizing one's full potential",
+              "meaning": "充分发挥个人潜能"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-8-wordblock-014",
+      "text": "apply a formula to a problem",
+      "textSha256": "9e33b6f008e59837d7b8ee62cafbf4ccb05c3020ab26b5587237b01778f8c26d",
+      "items": [
+        {
+          "id": "prediction-8-wordblock-014-w001",
+          "surface": "apply",
+          "start": 0,
+          "end": 5,
+          "detail": {
+            "lemma": "apply",
+            "ipa": "/əˈplaɪ/",
+            "pos": "v.",
+            "common": "应用；运用",
+            "context": "应用；运用",
+            "phrase": {
+              "text": "apply a formula to a problem",
+              "meaning": "将公式用于一道题目"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-014-w002",
+          "surface": "a",
+          "start": 6,
+          "end": 7,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个（不定冠词）",
+            "context": "一；一个，用于泛指某个人、事物或某种现象",
+            "phrase": {
+              "text": "apply a formula to a problem",
+              "meaning": "将公式用于一道题目"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-014-w003",
+          "surface": "formula",
+          "start": 8,
+          "end": 15,
+          "detail": {
+            "lemma": "formula",
+            "ipa": "/ˈfɔːrmjələ/",
+            "pos": "n.",
+            "common": "公式",
+            "context": "公式",
+            "phrase": {
+              "text": "apply a formula to a problem",
+              "meaning": "将公式用于一道题目"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-014-w004",
+          "surface": "to",
+          "start": 16,
+          "end": 18,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "介词，连接动作所指向的对象或内容",
+            "phrase": {
+              "text": "apply a formula to a problem",
+              "meaning": "将公式用于一道题目"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-014-w005",
+          "surface": "a",
+          "start": 19,
+          "end": 20,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个（不定冠词）",
+            "context": "一；一个，用于泛指某个人、事物或某种现象",
+            "phrase": {
+              "text": "apply a formula to a problem",
+              "meaning": "将公式用于一道题目"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-014-w006",
+          "surface": "problem",
+          "start": 21,
+          "end": 28,
+          "detail": {
+            "lemma": "problem",
+            "ipa": "/ˈprɑːbləm/",
+            "pos": "n.",
+            "common": "问题；难题",
+            "context": "问题；难题",
+            "phrase": {
+              "text": "apply a formula to a problem",
+              "meaning": "将公式用于一道题目"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-8-wordblock-015",
+      "text": "identify mistakes",
+      "textSha256": "84fb0a23a705d100e704e831137cfa44109437e435e7eeec0ece324db8119256",
+      "items": [
+        {
+          "id": "prediction-8-wordblock-015-w001",
+          "surface": "identify",
+          "start": 0,
+          "end": 8,
+          "detail": {
+            "lemma": "identify",
+            "ipa": "/aɪˈdentɪfaɪ/",
+            "pos": "v.",
+            "common": "识别；找出",
+            "context": "识别；找出",
+            "phrase": {
+              "text": "identify mistakes",
+              "meaning": "找出错误"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-015-w002",
+          "surface": "mistakes",
+          "start": 9,
+          "end": 17,
+          "detail": {
+            "lemma": "mistake",
+            "ipa": "/mɪˈsteɪks/",
+            "pos": "n. 复数",
+            "common": "错误",
+            "context": "错误",
+            "phrase": {
+              "text": "identify mistakes",
+              "meaning": "找出错误"
+            },
+            "form": "原形：mistake"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-8-wordblock-016",
+      "text": "revise solutions",
+      "textSha256": "bc6a0ea53c1bee3af7e033c7961fbaae73d1c43d393138305ea2af8a03897ed6",
+      "items": [
+        {
+          "id": "prediction-8-wordblock-016-w001",
+          "surface": "revise",
+          "start": 0,
+          "end": 6,
+          "detail": {
+            "lemma": "revise",
+            "ipa": "/rɪˈvaɪz/",
+            "pos": "v.",
+            "common": "修改；修正",
+            "context": "修改；修正",
+            "phrase": {
+              "text": "revise solutions",
+              "meaning": "修改解题方案"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-016-w002",
+          "surface": "solutions",
+          "start": 7,
+          "end": 16,
+          "detail": {
+            "lemma": "solution",
+            "ipa": "/səˈluːʃənz/",
+            "pos": "n. 复数",
+            "common": "解决办法；解题方案",
+            "context": "解决办法；解题方案",
+            "phrase": {
+              "text": "revise solutions",
+              "meaning": "修改解题方案"
+            },
+            "form": "原形：solution"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-8-wordblock-017",
+      "text": "The author argues that education should give students opportunities to learn through action, discussion and reflection, rather than reward the collection of correct answers alone. I largely agree with this view.",
+      "textSha256": "c5c618b188c6f81b8ea1ae444df71b554bd11d75c258f9393a4ef6170779360b",
+      "items": [
+        {
+          "id": "prediction-8-wordblock-017-w001",
+          "surface": "The",
+          "start": 0,
+          "end": 3,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定已知或明确所指的人和事物，通常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-017-w002",
+          "surface": "author",
+          "start": 4,
+          "end": 10,
+          "detail": {
+            "lemma": "author",
+            "ipa": "/ˈɔːθər/",
+            "pos": "n.",
+            "common": "作者",
+            "context": "作者"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-017-w003",
+          "surface": "argues",
+          "start": 11,
+          "end": 17,
+          "detail": {
+            "lemma": "argue",
+            "ipa": "/ˈɑːrɡjuːz/",
+            "pos": "v.",
+            "common": "主张；论证",
+            "context": "主张；论证",
+            "form": "原形：argue"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-017-w004",
+          "surface": "that",
+          "start": 18,
+          "end": 22,
+          "detail": {
+            "lemma": "that",
+            "ipa": "/ðət; ðæt/",
+            "pos": "conj.; det.; pron.",
+            "common": "引导从句；那个",
+            "context": "引导从句，或在固定表达中指代前文内容"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-017-w005",
+          "surface": "education",
+          "start": 23,
+          "end": 32,
+          "detail": {
+            "lemma": "education",
+            "ipa": "/ˌedʒuˈkeɪʃən/",
+            "pos": "n.",
+            "common": "教育",
+            "context": "教育"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-017-w006",
+          "surface": "should",
+          "start": 33,
+          "end": 39,
+          "detail": {
+            "lemma": "should",
+            "ipa": "/ʃəd; ʃʊd/",
+            "pos": "modal v.",
+            "common": "应该；应当",
+            "context": "应该；应当，提出作者的主张或建议"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-017-w007",
+          "surface": "give",
+          "start": 40,
+          "end": 44,
+          "detail": {
+            "lemma": "give",
+            "ipa": "/ɡɪv/",
+            "pos": "v.",
+            "common": "给予；提供",
+            "context": "给予；提供"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-017-w008",
+          "surface": "students",
+          "start": 45,
+          "end": 53,
+          "detail": {
+            "lemma": "student",
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生；学习者",
+            "context": "学生，指学习和实践的参与者",
+            "form": "原形：student"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-017-w009",
+          "surface": "opportunities",
+          "start": 54,
+          "end": 67,
+          "detail": {
+            "lemma": "opportunity",
+            "ipa": "/ˌɑːpərˈtuːnətiz/",
+            "pos": "n. 复数",
+            "common": "机会",
+            "context": "机会",
+            "form": "原形：opportunity"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-017-w010",
+          "surface": "to",
+          "start": 68,
+          "end": 70,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "动词不定式标记，后接动词原形"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-017-w011",
+          "surface": "learn",
+          "start": 71,
+          "end": 76,
+          "detail": {
+            "lemma": "learn",
+            "ipa": "/lɜːrn/",
+            "pos": "v.",
+            "common": "学习；学会",
+            "context": "学习；学会"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-017-w012",
+          "surface": "through",
+          "start": 77,
+          "end": 84,
+          "detail": {
+            "lemma": "through",
+            "ipa": "/θruː/",
+            "pos": "prep.",
+            "common": "通过；凭借",
+            "context": "通过；凭借"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-017-w013",
+          "surface": "action",
+          "start": 85,
+          "end": 91,
+          "detail": {
+            "lemma": "action",
+            "ipa": "/ˈækʃən/",
+            "pos": "n.",
+            "common": "行动；实践",
+            "context": "行动；实践"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-017-w014",
+          "surface": "discussion",
+          "start": 93,
+          "end": 103,
+          "detail": {
+            "lemma": "discussion",
+            "ipa": "/dɪˈskʌʃən/",
+            "pos": "n.",
+            "common": "讨论；论述",
+            "context": "讨论或论述；根据所在句子指小组讨论或本文上面的论述"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-017-w015",
+          "surface": "and",
+          "start": 104,
+          "end": 107,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列的成分"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-017-w016",
+          "surface": "reflection",
+          "start": 108,
+          "end": 118,
+          "detail": {
+            "lemma": "reflection",
+            "ipa": "/rɪˈflekʃən/",
+            "pos": "n.",
+            "common": "反思；思考",
+            "context": "反思；思考"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-017-w017",
+          "surface": "rather",
+          "start": 120,
+          "end": 126,
+          "detail": {
+            "lemma": "rather",
+            "ipa": "/ˈræðər/",
+            "pos": "adv.",
+            "common": "相反；宁可；更确切地说",
+            "context": "与 than 连用，表示“而不是”",
+            "phrase": {
+              "text": "rather than",
+              "meaning": "而不是"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-017-w018",
+          "surface": "than",
+          "start": 127,
+          "end": 131,
+          "detail": {
+            "lemma": "than",
+            "ipa": "/ðən; ðæn/",
+            "pos": "conj.; prep.",
+            "common": "比；用于比较",
+            "context": "比；用于比较",
+            "phrase": {
+              "text": "rather than",
+              "meaning": "而不是"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-017-w019",
+          "surface": "reward",
+          "start": 132,
+          "end": 138,
+          "detail": {
+            "lemma": "reward",
+            "ipa": "/rɪˈwɔːrd/",
+            "pos": "v.",
+            "common": "奖励；给予回报",
+            "context": "奖励；给予回报"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-017-w020",
+          "surface": "the",
+          "start": 139,
+          "end": 142,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定已知或明确所指的人和事物，通常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-017-w021",
+          "surface": "collection",
+          "start": 143,
+          "end": 153,
+          "detail": {
+            "lemma": "collection",
+            "ipa": "/kəˈlekʃən/",
+            "pos": "n.",
+            "common": "收集；积累；收藏",
+            "context": "积累，指积累正确答案"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-017-w022",
+          "surface": "of",
+          "start": 154,
+          "end": 156,
+          "detail": {
+            "lemma": "of",
+            "ipa": "/əv; ʌv/",
+            "pos": "prep.",
+            "common": "的；属于；关于",
+            "context": "的；关于，用于连接名词与说明成分"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-017-w023",
+          "surface": "correct",
+          "start": 157,
+          "end": 164,
+          "detail": {
+            "lemma": "correct",
+            "ipa": "/kəˈrekt/",
+            "pos": "adj.",
+            "common": "正确的",
+            "context": "正确的",
+            "phrase": {
+              "text": "correct answers",
+              "meaning": "正确答案"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-017-w024",
+          "surface": "answers",
+          "start": 165,
+          "end": 172,
+          "detail": {
+            "lemma": "answer",
+            "ipa": "/ˈænsərz/",
+            "pos": "n. 复数",
+            "common": "答案；回答",
+            "context": "答案；回答",
+            "phrase": {
+              "text": "correct answers",
+              "meaning": "正确答案"
+            },
+            "form": "原形：answer"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-017-w025",
+          "surface": "alone",
+          "start": 173,
+          "end": 178,
+          "detail": {
+            "lemma": "alone",
+            "ipa": "/əˈloʊn/",
+            "pos": "adv.",
+            "common": "仅仅；独自",
+            "context": "仅仅；独自"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-017-w026",
+          "surface": "I",
+          "start": 180,
+          "end": 181,
+          "detail": {
+            "lemma": "I",
+            "ipa": "/aɪ/",
+            "pos": "pron.",
+            "common": "我",
+            "context": "我，表示作者立场或漫画人物的自述"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-017-w027",
+          "surface": "largely",
+          "start": 182,
+          "end": 189,
+          "detail": {
+            "lemma": "largely",
+            "ipa": "/ˈlɑːrdʒli/",
+            "pos": "adv.",
+            "common": "在很大程度上",
+            "context": "在很大程度上"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-017-w028",
+          "surface": "agree",
+          "start": 190,
+          "end": 195,
+          "detail": {
+            "lemma": "agree",
+            "ipa": "/əˈɡriː/",
+            "pos": "v.",
+            "common": "同意；赞同",
+            "context": "同意；赞同"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-017-w029",
+          "surface": "with",
+          "start": 196,
+          "end": 200,
+          "detail": {
+            "lemma": "with",
+            "ipa": "/wɪð; wɪθ/",
+            "pos": "prep.",
+            "common": "和；与；带有；伴随",
+            "context": "与；带着；用，具体由所在结构确定"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-017-w030",
+          "surface": "this",
+          "start": 201,
+          "end": 205,
+          "detail": {
+            "lemma": "this",
+            "ipa": "/ðɪs/",
+            "pos": "det.; pron.",
+            "common": "这个；这种",
+            "context": "这；这一，指前文提到的内容"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-017-w031",
+          "surface": "view",
+          "start": 206,
+          "end": 210,
+          "detail": {
+            "lemma": "view",
+            "ipa": "/vjuː/",
+            "pos": "n.",
+            "common": "观点；看法；景象",
+            "context": "观点；看法；景象"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-8-wordblock-018",
+      "text": "First and foremost, the value of learning through practice and reflection lies in the wide-ranging benefits it can bring, including improving practical skills, acquiring practical experience and realizing one's full potential. A growing body of research suggests that people who place greater emphasis on learning through practice and reflection often perform better than others in terms of personal growth, career development and quality of life. For example, in an online group discussion, this can help a student share ideas, get useful advice and build trust with classmates while working together on a difficult task.",
+      "textSha256": "c092f03441838ae8c1024052cd7312987536914eea697035bea8305b01a02c40",
+      "items": [
+        {
+          "id": "prediction-8-wordblock-018-w001",
+          "surface": "First",
+          "start": 0,
+          "end": 5,
+          "detail": {
+            "lemma": "first",
+            "ipa": "/fɜːrst/",
+            "pos": "adv.; adj.",
+            "common": "首先；第一（的）",
+            "context": "首先，说明行动或论述的先后顺序",
+            "phrase": {
+              "text": "First and foremost",
+              "meaning": "首先；首要的是"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w002",
+          "surface": "and",
+          "start": 6,
+          "end": 9,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列的成分",
+            "phrase": {
+              "text": "First and foremost",
+              "meaning": "首先；首要的是"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w003",
+          "surface": "foremost",
+          "start": 10,
+          "end": 18,
+          "detail": {
+            "lemma": "foremost",
+            "ipa": "/ˈfɔːrmoʊst/",
+            "pos": "adv.",
+            "common": "首先；首要地",
+            "context": "首要地，与 first and foremost 连用表示“首先”",
+            "phrase": {
+              "text": "First and foremost",
+              "meaning": "首先；首要的是"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w004",
+          "surface": "the",
+          "start": 20,
+          "end": 23,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定已知或明确所指的人和事物，通常不单独翻译",
+            "phrase": {
+              "text": "the value of",
+              "meaning": "……的价值"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w005",
+          "surface": "value",
+          "start": 24,
+          "end": 29,
+          "detail": {
+            "lemma": "value",
+            "ipa": "/ˈvæljuː/",
+            "pos": "n.",
+            "common": "价值",
+            "context": "价值",
+            "phrase": {
+              "text": "the value of",
+              "meaning": "……的价值"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w006",
+          "surface": "of",
+          "start": 30,
+          "end": 32,
+          "detail": {
+            "lemma": "of",
+            "ipa": "/əv; ʌv/",
+            "pos": "prep.",
+            "common": "的；属于；关于",
+            "context": "的；关于，用于连接名词与说明成分",
+            "phrase": {
+              "text": "the value of",
+              "meaning": "……的价值"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w007",
+          "surface": "learning",
+          "start": 33,
+          "end": 41,
+          "detail": {
+            "lemma": "learn",
+            "ipa": "/lɜːrnɪŋ/",
+            "pos": "n.",
+            "common": "学习；学会；得知",
+            "context": "学习，强调学习过程与方式",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            },
+            "form": "原形：learn"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w008",
+          "surface": "through",
+          "start": 42,
+          "end": 49,
+          "detail": {
+            "lemma": "through",
+            "ipa": "/θruː/",
+            "pos": "prep.",
+            "common": "通过；凭借",
+            "context": "通过；凭借",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w009",
+          "surface": "practice",
+          "start": 50,
+          "end": 58,
+          "detail": {
+            "lemma": "practice",
+            "ipa": "/ˈpræktɪs/",
+            "pos": "n.",
+            "common": "实践；练习",
+            "context": "实践；练习",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w010",
+          "surface": "and",
+          "start": 59,
+          "end": 62,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列的成分",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w011",
+          "surface": "reflection",
+          "start": 63,
+          "end": 73,
+          "detail": {
+            "lemma": "reflection",
+            "ipa": "/rɪˈflekʃən/",
+            "pos": "n.",
+            "common": "反思；思考",
+            "context": "反思；思考",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w012",
+          "surface": "lies",
+          "start": 74,
+          "end": 78,
+          "detail": {
+            "lemma": "lie",
+            "ipa": "/laɪz/",
+            "pos": "v.",
+            "common": "在于；位于",
+            "context": "在于，与 in 连用说明价值所在",
+            "phrase": {
+              "text": "lies in",
+              "meaning": "在于"
+            },
+            "form": "原形：lie"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w013",
+          "surface": "in",
+          "start": 79,
+          "end": 81,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……内；在……方面",
+            "context": "在……中；在……方面，具体由所在搭配确定",
+            "phrase": {
+              "text": "lies in",
+              "meaning": "在于"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w014",
+          "surface": "the",
+          "start": 82,
+          "end": 85,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定已知或明确所指的人和事物，通常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w015",
+          "surface": "wide-ranging",
+          "start": 86,
+          "end": 98,
+          "detail": {
+            "lemma": "wide-ranging",
+            "ipa": "/ˌwaɪd ˈreɪndʒɪŋ/",
+            "pos": "adj.",
+            "common": "广泛的；涉及多方面的",
+            "context": "广泛的；涉及多方面的",
+            "phrase": {
+              "text": "wide-ranging benefits",
+              "meaning": "广泛的益处"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w016",
+          "surface": "benefits",
+          "start": 99,
+          "end": 107,
+          "detail": {
+            "lemma": "benefit",
+            "ipa": "/ˈbenɪfɪts/",
+            "pos": "n.",
+            "common": "好处；益处；利益",
+            "context": "益处，指本题所讨论的做法带来的好处",
+            "phrase": {
+              "text": "wide-ranging benefits",
+              "meaning": "广泛的益处"
+            },
+            "form": "原形：benefit"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w017",
+          "surface": "it",
+          "start": 108,
+          "end": 110,
+          "detail": {
+            "lemma": "it",
+            "ipa": "/ɪt/",
+            "pos": "pron.",
+            "common": "它；可作形式主语",
+            "context": "它，指前面所述的做法或主题"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w018",
+          "surface": "can",
+          "start": 111,
+          "end": 114,
+          "detail": {
+            "lemma": "can",
+            "ipa": "/kən; kæn/",
+            "pos": "modal v.",
+            "common": "能；可以；可能",
+            "context": "能够；可以，表示能力或可能性"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w019",
+          "surface": "bring",
+          "start": 115,
+          "end": 120,
+          "detail": {
+            "lemma": "bring",
+            "ipa": "/brɪŋ/",
+            "pos": "v.",
+            "common": "带来",
+            "context": "带来，指带来益处"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w020",
+          "surface": "including",
+          "start": 122,
+          "end": 131,
+          "detail": {
+            "lemma": "including",
+            "ipa": "/ɪnˈkluːdɪŋ/",
+            "pos": "prep.",
+            "common": "包括；包含在内",
+            "context": "包括，引出具体益处"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w021",
+          "surface": "improving",
+          "start": 132,
+          "end": 141,
+          "detail": {
+            "lemma": "improve",
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "context": "提高；改善，指提升知识、技能或效率等",
+            "phrase": {
+              "text": "improving practical skills",
+              "meaning": "提升实践技能"
+            },
+            "form": "原形：improve"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w022",
+          "surface": "practical",
+          "start": 142,
+          "end": 151,
+          "detail": {
+            "lemma": "practical",
+            "ipa": "/ˈpræktɪkəl/",
+            "pos": "adj.",
+            "common": "实践的；实际的",
+            "context": "实践的；实际的",
+            "phrase": {
+              "text": "improving practical skills",
+              "meaning": "提升实践技能"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w023",
+          "surface": "skills",
+          "start": 152,
+          "end": 158,
+          "detail": {
+            "lemma": "skill",
+            "ipa": "/skɪlz/",
+            "pos": "n. 复数",
+            "common": "技能；技艺",
+            "context": "技能；技艺",
+            "phrase": {
+              "text": "improving practical skills",
+              "meaning": "提升实践技能"
+            },
+            "form": "原形：skill"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w024",
+          "surface": "acquiring",
+          "start": 160,
+          "end": 169,
+          "detail": {
+            "lemma": "acquire",
+            "ipa": "/əˈkwaɪərɪŋ/",
+            "pos": "v. -ing形式",
+            "common": "获得；学到",
+            "context": "获得；学到",
+            "phrase": {
+              "text": "acquiring practical experience",
+              "meaning": "获得实践经验"
+            },
+            "form": "原形：acquire"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w025",
+          "surface": "practical",
+          "start": 170,
+          "end": 179,
+          "detail": {
+            "lemma": "practical",
+            "ipa": "/ˈpræktɪkəl/",
+            "pos": "adj.",
+            "common": "实践的；实际的",
+            "context": "实践的；实际的",
+            "phrase": {
+              "text": "acquiring practical experience",
+              "meaning": "获得实践经验"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w026",
+          "surface": "experience",
+          "start": 180,
+          "end": 190,
+          "detail": {
+            "lemma": "experience",
+            "ipa": "/ɪkˈspɪriəns/",
+            "pos": "n.",
+            "common": "经验；经历",
+            "context": "经验；经历",
+            "phrase": {
+              "text": "acquiring practical experience",
+              "meaning": "获得实践经验"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w027",
+          "surface": "and",
+          "start": 191,
+          "end": 194,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列的成分"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w028",
+          "surface": "realizing",
+          "start": 195,
+          "end": 204,
+          "detail": {
+            "lemma": "realize",
+            "ipa": "/ˈriːəlaɪzɪŋ/",
+            "pos": "v. -ing形式",
+            "common": "实现；发挥",
+            "context": "发挥；实现，指充分发挥个人潜能",
+            "phrase": {
+              "text": "realizing one's full potential",
+              "meaning": "充分发挥个人潜能"
+            },
+            "form": "原形：realize"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w029",
+          "surface": "one's",
+          "start": 205,
+          "end": 210,
+          "detail": {
+            "lemma": "one",
+            "ipa": "/wʌnz/",
+            "pos": "代词所有格",
+            "common": "某人的；个人的",
+            "context": "某人的；个人的",
+            "phrase": {
+              "text": "realizing one's full potential",
+              "meaning": "充分发挥个人潜能"
+            },
+            "form": "原形：one"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w030",
+          "surface": "full",
+          "start": 211,
+          "end": 215,
+          "detail": {
+            "lemma": "full",
+            "ipa": "/fʊl/",
+            "pos": "adj.",
+            "common": "全部的；充分的",
+            "context": "充分的，在 full potential 中指个人全部潜能",
+            "phrase": {
+              "text": "realizing one's full potential",
+              "meaning": "充分发挥个人潜能"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w031",
+          "surface": "potential",
+          "start": 216,
+          "end": 225,
+          "detail": {
+            "lemma": "potential",
+            "ipa": "/pəˈtenʃəl/",
+            "pos": "n.",
+            "common": "潜能；潜力",
+            "context": "潜能；潜力",
+            "phrase": {
+              "text": "realizing one's full potential",
+              "meaning": "充分发挥个人潜能"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w032",
+          "surface": "A",
+          "start": 227,
+          "end": 228,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个（不定冠词）",
+            "context": "一；一个，用于泛指某个人、事物或某种现象",
+            "phrase": {
+              "text": "A growing body of research",
+              "meaning": "越来越多的研究"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w033",
+          "surface": "growing",
+          "start": 229,
+          "end": 236,
+          "detail": {
+            "lemma": "grow",
+            "ipa": "/ˈɡroʊɪŋ/",
+            "pos": "adj.; v.",
+            "common": "增长的；日益增加的",
+            "context": "日益增加的，形容研究的数量不断增多",
+            "phrase": {
+              "text": "A growing body of research",
+              "meaning": "越来越多的研究"
+            },
+            "form": "原形：grow"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w034",
+          "surface": "body",
+          "start": 237,
+          "end": 241,
+          "detail": {
+            "lemma": "body",
+            "ipa": "/ˈbɑːdi/",
+            "pos": "n.",
+            "common": "主体；一批；大量",
+            "context": "一批；大量。在 a growing body of research 中指越来越多的研究",
+            "phrase": {
+              "text": "A growing body of research",
+              "meaning": "越来越多的研究"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w035",
+          "surface": "of",
+          "start": 242,
+          "end": 244,
+          "detail": {
+            "lemma": "of",
+            "ipa": "/əv; ʌv/",
+            "pos": "prep.",
+            "common": "的；属于；关于",
+            "context": "的；关于，用于连接名词与说明成分",
+            "phrase": {
+              "text": "A growing body of research",
+              "meaning": "越来越多的研究"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w036",
+          "surface": "research",
+          "start": 245,
+          "end": 253,
+          "detail": {
+            "lemma": "research",
+            "ipa": "/rɪˈsɜːrtʃ/",
+            "pos": "n.",
+            "common": "研究",
+            "context": "研究",
+            "phrase": {
+              "text": "A growing body of research",
+              "meaning": "越来越多的研究"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w037",
+          "surface": "suggests",
+          "start": 254,
+          "end": 262,
+          "detail": {
+            "lemma": "suggest",
+            "ipa": "/səˈdʒests/",
+            "pos": "v.",
+            "common": "表明；暗示；建议",
+            "context": "表明，说明研究得出的结论",
+            "form": "原形：suggest"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w038",
+          "surface": "that",
+          "start": 263,
+          "end": 267,
+          "detail": {
+            "lemma": "that",
+            "ipa": "/ðət; ðæt/",
+            "pos": "conj.; det.; pron.",
+            "common": "引导从句；那个",
+            "context": "引导从句，或在固定表达中指代前文内容"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w039",
+          "surface": "people",
+          "start": 268,
+          "end": 274,
+          "detail": {
+            "lemma": "people",
+            "ipa": "/ˈpiːpəl/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "context": "人们，指关注或践行相关做法的人"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w040",
+          "surface": "who",
+          "start": 275,
+          "end": 278,
+          "detail": {
+            "lemma": "who",
+            "ipa": "/huː/",
+            "pos": "关系代词",
+            "common": "谁；引导指人的定语从句",
+            "context": "关系代词，引导说明人的定语从句"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w041",
+          "surface": "place",
+          "start": 279,
+          "end": 284,
+          "detail": {
+            "lemma": "place",
+            "ipa": "/pleɪs/",
+            "pos": "v.",
+            "common": "放置；安置；给予",
+            "context": "给予；施加，在 place emphasis on 中表示重视",
+            "phrase": {
+              "text": "place greater emphasis on",
+              "meaning": "更加重视"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w042",
+          "surface": "greater",
+          "start": 285,
+          "end": 292,
+          "detail": {
+            "lemma": "great",
+            "ipa": "/ˈɡreɪtər/",
+            "pos": "adj.",
+            "common": "更大的；大的；程度高的；重要的；出色的",
+            "context": "更多的；更大的，修饰重视程度",
+            "phrase": {
+              "text": "place greater emphasis on",
+              "meaning": "更加重视"
+            },
+            "form": "原形：great"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w043",
+          "surface": "emphasis",
+          "start": 293,
+          "end": 301,
+          "detail": {
+            "lemma": "emphasis",
+            "ipa": "/ˈemfəsɪs/",
+            "pos": "n.",
+            "common": "重视；强调；重点",
+            "context": "重视，常用于 place emphasis on",
+            "phrase": {
+              "text": "place greater emphasis on",
+              "meaning": "更加重视"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w044",
+          "surface": "on",
+          "start": 302,
+          "end": 304,
+          "detail": {
+            "lemma": "on",
+            "ipa": "/ɑːn/",
+            "pos": "prep.",
+            "common": "在……上；关于；处于",
+            "context": "在……上；对于，具体由所在搭配确定",
+            "phrase": {
+              "text": "place greater emphasis on",
+              "meaning": "更加重视"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w045",
+          "surface": "learning",
+          "start": 305,
+          "end": 313,
+          "detail": {
+            "lemma": "learn",
+            "ipa": "/lɜːrnɪŋ/",
+            "pos": "n.",
+            "common": "学习；学会；得知",
+            "context": "学习，强调学习过程与方式",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            },
+            "form": "原形：learn"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w046",
+          "surface": "through",
+          "start": 314,
+          "end": 321,
+          "detail": {
+            "lemma": "through",
+            "ipa": "/θruː/",
+            "pos": "prep.",
+            "common": "通过；凭借",
+            "context": "通过；凭借",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w047",
+          "surface": "practice",
+          "start": 322,
+          "end": 330,
+          "detail": {
+            "lemma": "practice",
+            "ipa": "/ˈpræktɪs/",
+            "pos": "n.",
+            "common": "实践；练习",
+            "context": "实践；练习",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w048",
+          "surface": "and",
+          "start": 331,
+          "end": 334,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列的成分",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w049",
+          "surface": "reflection",
+          "start": 335,
+          "end": 345,
+          "detail": {
+            "lemma": "reflection",
+            "ipa": "/rɪˈflekʃən/",
+            "pos": "n.",
+            "common": "反思；思考",
+            "context": "反思；思考",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w050",
+          "surface": "often",
+          "start": 346,
+          "end": 351,
+          "detail": {
+            "lemma": "often",
+            "ipa": "/ˈɔːfən/",
+            "pos": "adv.",
+            "common": "常常；往往",
+            "context": "常常；往往"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w051",
+          "surface": "perform",
+          "start": 352,
+          "end": 359,
+          "detail": {
+            "lemma": "perform",
+            "ipa": "/pərˈfɔːrm/",
+            "pos": "v.",
+            "common": "表现；履行；表演",
+            "context": "表现，在 perform better 中表示表现更好",
+            "phrase": {
+              "text": "perform better than others",
+              "meaning": "比其他人表现得更好"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w052",
+          "surface": "better",
+          "start": 360,
+          "end": 366,
+          "detail": {
+            "lemma": "better",
+            "ipa": "/ˈbetər/",
+            "pos": "adv.",
+            "common": "更好地；更充分地",
+            "context": "更好地，描述人、社会或国家的表现",
+            "phrase": {
+              "text": "perform better than others",
+              "meaning": "比其他人表现得更好"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w053",
+          "surface": "than",
+          "start": 367,
+          "end": 371,
+          "detail": {
+            "lemma": "than",
+            "ipa": "/ðən; ðæn/",
+            "pos": "conj.; prep.",
+            "common": "比；用于比较",
+            "context": "比；用于比较",
+            "phrase": {
+              "text": "perform better than others",
+              "meaning": "比其他人表现得更好"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w054",
+          "surface": "others",
+          "start": 372,
+          "end": 378,
+          "detail": {
+            "lemma": "other",
+            "ipa": "/ˈʌðərz/",
+            "pos": "pron.",
+            "common": "其他人",
+            "context": "其他人，用于与前文提到的人作比较",
+            "phrase": {
+              "text": "perform better than others",
+              "meaning": "比其他人表现得更好"
+            },
+            "form": "原形：other"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w055",
+          "surface": "in",
+          "start": 379,
+          "end": 381,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……内；在……方面",
+            "context": "在……中；在……方面，具体由所在搭配确定",
+            "phrase": {
+              "text": "in terms of",
+              "meaning": "在……方面"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w056",
+          "surface": "terms",
+          "start": 382,
+          "end": 387,
+          "detail": {
+            "lemma": "term",
+            "ipa": "/tɜːrmz/",
+            "pos": "n. 复数",
+            "common": "方面；术语；条件",
+            "context": "方面，在 in terms of 中表示“在……方面”",
+            "phrase": {
+              "text": "in terms of",
+              "meaning": "在……方面"
+            },
+            "form": "原形：term"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w057",
+          "surface": "of",
+          "start": 388,
+          "end": 390,
+          "detail": {
+            "lemma": "of",
+            "ipa": "/əv; ʌv/",
+            "pos": "prep.",
+            "common": "的；属于；关于",
+            "context": "的；关于，用于连接名词与说明成分",
+            "phrase": {
+              "text": "in terms of",
+              "meaning": "在……方面"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w058",
+          "surface": "personal",
+          "start": 391,
+          "end": 399,
+          "detail": {
+            "lemma": "personal",
+            "ipa": "/ˈpɜːrsənəl/",
+            "pos": "adj.",
+            "common": "个人的",
+            "context": "个人的",
+            "phrase": {
+              "text": "personal growth",
+              "meaning": "个人成长"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w059",
+          "surface": "growth",
+          "start": 400,
+          "end": 406,
+          "detail": {
+            "lemma": "growth",
+            "ipa": "/ɡroʊθ/",
+            "pos": "n.",
+            "common": "增长；成长；发展",
+            "context": "成长，在 personal growth 中指个人成长",
+            "phrase": {
+              "text": "personal growth",
+              "meaning": "个人成长"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w060",
+          "surface": "career",
+          "start": 408,
+          "end": 414,
+          "detail": {
+            "lemma": "career",
+            "ipa": "/kəˈrɪr/",
+            "pos": "n.",
+            "common": "职业；事业",
+            "context": "职业；事业，在 career development 中指职业发展",
+            "phrase": {
+              "text": "career development",
+              "meaning": "职业发展"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w061",
+          "surface": "development",
+          "start": 415,
+          "end": 426,
+          "detail": {
+            "lemma": "development",
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展，具体指职业发展或可持续发展",
+            "phrase": {
+              "text": "career development",
+              "meaning": "职业发展"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w062",
+          "surface": "and",
+          "start": 427,
+          "end": 430,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列的成分"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w063",
+          "surface": "quality",
+          "start": 431,
+          "end": 438,
+          "detail": {
+            "lemma": "quality",
+            "ipa": "/ˈkwɑːləti/",
+            "pos": "n.",
+            "common": "质量；品质",
+            "context": "质量，在 quality of life 中表示生活质量",
+            "phrase": {
+              "text": "quality of life",
+              "meaning": "生活质量"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w064",
+          "surface": "of",
+          "start": 439,
+          "end": 441,
+          "detail": {
+            "lemma": "of",
+            "ipa": "/əv; ʌv/",
+            "pos": "prep.",
+            "common": "的；属于；关于",
+            "context": "的；关于，用于连接名词与说明成分",
+            "phrase": {
+              "text": "quality of life",
+              "meaning": "生活质量"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w065",
+          "surface": "life",
+          "start": 442,
+          "end": 446,
+          "detail": {
+            "lemma": "life",
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生活；生命",
+            "context": "生活，在 quality of life 中指生活质量",
+            "phrase": {
+              "text": "quality of life",
+              "meaning": "生活质量"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w066",
+          "surface": "For",
+          "start": 448,
+          "end": 451,
+          "detail": {
+            "lemma": "for",
+            "ipa": "/fər; fɔːr/",
+            "pos": "prep.",
+            "common": "对于；为了；对应于",
+            "context": "对于；为了，具体由所在搭配确定",
+            "phrase": {
+              "text": "For example",
+              "meaning": "例如"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w067",
+          "surface": "example",
+          "start": 452,
+          "end": 459,
+          "detail": {
+            "lemma": "example",
+            "ipa": "/ɪɡˈzæmpəl/",
+            "pos": "n.",
+            "common": "例子；实例",
+            "context": "例子；实例",
+            "phrase": {
+              "text": "For example",
+              "meaning": "例如"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w068",
+          "surface": "in",
+          "start": 461,
+          "end": 463,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……内；在……方面",
+            "context": "在……中；在……方面，具体由所在搭配确定"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w069",
+          "surface": "an",
+          "start": 464,
+          "end": 466,
+          "detail": {
+            "lemma": "an",
+            "ipa": "/ən; æn/",
+            "pos": "art.",
+            "common": "一；一个",
+            "context": "一；一个，用于元音音素开头的词前"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w070",
+          "surface": "online",
+          "start": 467,
+          "end": 473,
+          "detail": {
+            "lemma": "online",
+            "ipa": "/ˌɑːnˈlaɪn/",
+            "pos": "adj.; adv.",
+            "common": "在线的；在线地",
+            "context": "在线的；在线地"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w071",
+          "surface": "group",
+          "start": 474,
+          "end": 479,
+          "detail": {
+            "lemma": "group",
+            "ipa": "/ɡruːp/",
+            "pos": "n.",
+            "common": "小组；群体",
+            "context": "小组；群体",
+            "phrase": {
+              "text": "group discussion",
+              "meaning": "小组讨论"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w072",
+          "surface": "discussion",
+          "start": 480,
+          "end": 490,
+          "detail": {
+            "lemma": "discussion",
+            "ipa": "/dɪˈskʌʃən/",
+            "pos": "n.",
+            "common": "讨论；论述",
+            "context": "讨论，指同学之间的小组交流",
+            "phrase": {
+              "text": "group discussion",
+              "meaning": "小组讨论"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w073",
+          "surface": "this",
+          "start": 492,
+          "end": 496,
+          "detail": {
+            "lemma": "this",
+            "ipa": "/ðɪs/",
+            "pos": "det.; pron.",
+            "common": "这个；这种",
+            "context": "这；这一，指前文提到的内容"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w074",
+          "surface": "can",
+          "start": 497,
+          "end": 500,
+          "detail": {
+            "lemma": "can",
+            "ipa": "/kən; kæn/",
+            "pos": "modal v.",
+            "common": "能；可以；可能",
+            "context": "能够；可以，表示能力或可能性"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w075",
+          "surface": "help",
+          "start": 501,
+          "end": 505,
+          "detail": {
+            "lemma": "help",
+            "ipa": "/help/",
+            "pos": "v.",
+            "common": "帮助",
+            "context": "帮助，指有助于学习或实践"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w076",
+          "surface": "a",
+          "start": 506,
+          "end": 507,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个（不定冠词）",
+            "context": "一；一个，用于泛指某个人、事物或某种现象"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w077",
+          "surface": "student",
+          "start": 508,
+          "end": 515,
+          "detail": {
+            "lemma": "student",
+            "ipa": "/ˈstuːdənt/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w078",
+          "surface": "share",
+          "start": 516,
+          "end": 521,
+          "detail": {
+            "lemma": "share",
+            "ipa": "/ʃer/",
+            "pos": "v.",
+            "common": "分享；共同使用",
+            "context": "分享，指与同学交流想法",
+            "phrase": {
+              "text": "share ideas",
+              "meaning": "分享想法"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w079",
+          "surface": "ideas",
+          "start": 522,
+          "end": 527,
+          "detail": {
+            "lemma": "idea",
+            "ipa": "/aɪˈdiːəz/",
+            "pos": "n. 复数",
+            "common": "想法；观点",
+            "context": "想法；观点",
+            "phrase": {
+              "text": "share ideas",
+              "meaning": "分享想法"
+            },
+            "form": "原形：idea"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w080",
+          "surface": "get",
+          "start": 529,
+          "end": 532,
+          "detail": {
+            "lemma": "get",
+            "ipa": "/ɡet/",
+            "pos": "v.",
+            "common": "得到；获得",
+            "context": "得到；获得",
+            "phrase": {
+              "text": "get useful advice",
+              "meaning": "获得有用的建议"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w081",
+          "surface": "useful",
+          "start": 533,
+          "end": 539,
+          "detail": {
+            "lemma": "useful",
+            "ipa": "/ˈjuːsfəl/",
+            "pos": "adj.",
+            "common": "有用的；有益的；实用的",
+            "context": "有用的；有帮助的，形容知识、建议等的实际价值",
+            "phrase": {
+              "text": "get useful advice",
+              "meaning": "获得有用的建议"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w082",
+          "surface": "advice",
+          "start": 540,
+          "end": 546,
+          "detail": {
+            "lemma": "advice",
+            "ipa": "/ədˈvaɪs/",
+            "pos": "n.",
+            "common": "建议；忠告",
+            "context": "建议；忠告",
+            "phrase": {
+              "text": "get useful advice",
+              "meaning": "获得有用的建议"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w083",
+          "surface": "and",
+          "start": 547,
+          "end": 550,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列的成分"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w084",
+          "surface": "build",
+          "start": 551,
+          "end": 556,
+          "detail": {
+            "lemma": "build",
+            "ipa": "/bɪld/",
+            "pos": "v.",
+            "common": "建立；建造",
+            "context": "建立；建造",
+            "phrase": {
+              "text": "build trust with classmates",
+              "meaning": "与同学建立信任"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w085",
+          "surface": "trust",
+          "start": 557,
+          "end": 562,
+          "detail": {
+            "lemma": "trust",
+            "ipa": "/trʌst/",
+            "pos": "n.",
+            "common": "信任",
+            "context": "信任",
+            "phrase": {
+              "text": "build trust with classmates",
+              "meaning": "与同学建立信任"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w086",
+          "surface": "with",
+          "start": 563,
+          "end": 567,
+          "detail": {
+            "lemma": "with",
+            "ipa": "/wɪð; wɪθ/",
+            "pos": "prep.",
+            "common": "和；与；带有；伴随",
+            "context": "与；带着；用，具体由所在结构确定",
+            "phrase": {
+              "text": "build trust with classmates",
+              "meaning": "与同学建立信任"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w087",
+          "surface": "classmates",
+          "start": 568,
+          "end": 578,
+          "detail": {
+            "lemma": "classmate",
+            "ipa": "/ˈklæsmeɪts/",
+            "pos": "n. 复数",
+            "common": "同学",
+            "context": "同学",
+            "phrase": {
+              "text": "build trust with classmates",
+              "meaning": "与同学建立信任"
+            },
+            "form": "原形：classmate"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w088",
+          "surface": "while",
+          "start": 579,
+          "end": 584,
+          "detail": {
+            "lemma": "while",
+            "ipa": "/waɪl/",
+            "pos": "conj.",
+            "common": "同时；当……时；然而",
+            "context": "当……时；与此同时"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w089",
+          "surface": "working",
+          "start": 585,
+          "end": 592,
+          "detail": {
+            "lemma": "work",
+            "ipa": "/ˈwɜːrkɪŋ/",
+            "pos": "v. -ing形式",
+            "common": "工作；合作处理",
+            "context": "工作；合作处理",
+            "phrase": {
+              "text": "working together",
+              "meaning": "共同合作"
+            },
+            "form": "原形：work"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w090",
+          "surface": "together",
+          "start": 593,
+          "end": 601,
+          "detail": {
+            "lemma": "together",
+            "ipa": "/təˈɡeðər/",
+            "pos": "adv.",
+            "common": "一起；共同；综合起来",
+            "context": "一起；共同；综合起来",
+            "phrase": {
+              "text": "working together",
+              "meaning": "共同合作"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w091",
+          "surface": "on",
+          "start": 602,
+          "end": 604,
+          "detail": {
+            "lemma": "on",
+            "ipa": "/ɑːn/",
+            "pos": "prep.",
+            "common": "在……上；关于；处于",
+            "context": "在……上；对于，具体由所在搭配确定"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w092",
+          "surface": "a",
+          "start": 605,
+          "end": 606,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个（不定冠词）",
+            "context": "一；一个，用于泛指某个人、事物或某种现象"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w093",
+          "surface": "difficult",
+          "start": 607,
+          "end": 616,
+          "detail": {
+            "lemma": "difficult",
+            "ipa": "/ˈdɪfɪkəlt/",
+            "pos": "adj.",
+            "common": "困难的；有难度的",
+            "context": "困难的；有难度的"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-018-w094",
+          "surface": "task",
+          "start": 617,
+          "end": 621,
+          "detail": {
+            "lemma": "task",
+            "ipa": "/tæsk/",
+            "pos": "n.",
+            "common": "任务",
+            "context": "任务"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-8-wordblock-019",
+      "text": "Taken together, the discussion above highlights both the importance of the topic mentioned above and the need for sustained practical commitment. The key is to translate this recognition into practice. In this way, the benefits can be more fully realized over time.",
+      "textSha256": "65212c771481aedf56fc423aefb31d83ad82c0bf606522e9ba15e0f3bb60ac46",
+      "items": [
+        {
+          "id": "prediction-8-wordblock-019-w001",
+          "surface": "Taken",
+          "start": 0,
+          "end": 5,
+          "detail": {
+            "lemma": "take",
+            "ipa": "/ˈteɪkən/",
+            "pos": "v. 过去分词",
+            "common": "考虑；拿；取",
+            "context": "与 together 连用，表示综合考虑前面的内容",
+            "phrase": {
+              "text": "Taken together",
+              "meaning": "综合来看"
+            },
+            "form": "原形：take"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w002",
+          "surface": "together",
+          "start": 6,
+          "end": 14,
+          "detail": {
+            "lemma": "together",
+            "ipa": "/təˈɡeðər/",
+            "pos": "adv.",
+            "common": "一起；共同；综合起来",
+            "context": "一起；共同；综合起来",
+            "phrase": {
+              "text": "Taken together",
+              "meaning": "综合来看"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w003",
+          "surface": "the",
+          "start": 16,
+          "end": 19,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定已知或明确所指的人和事物，通常不单独翻译",
+            "phrase": {
+              "text": "the discussion above",
+              "meaning": "上述论述"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w004",
+          "surface": "discussion",
+          "start": 20,
+          "end": 30,
+          "detail": {
+            "lemma": "discussion",
+            "ipa": "/dɪˈskʌʃən/",
+            "pos": "n.",
+            "common": "讨论；论述",
+            "context": "论述，指本文上面已经讨论的内容",
+            "phrase": {
+              "text": "the discussion above",
+              "meaning": "上述论述"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w005",
+          "surface": "above",
+          "start": 31,
+          "end": 36,
+          "detail": {
+            "lemma": "above",
+            "ipa": "/əˈbʌv/",
+            "pos": "adv.",
+            "common": "在上面；前文提到的",
+            "context": "前面提到的，指上文的论述或话题",
+            "phrase": {
+              "text": "the discussion above",
+              "meaning": "上述论述"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w006",
+          "surface": "highlights",
+          "start": 37,
+          "end": 47,
+          "detail": {
+            "lemma": "highlight",
+            "ipa": "/ˈhaɪlaɪts/",
+            "pos": "v.",
+            "common": "强调；突出",
+            "context": "强调；突出",
+            "form": "原形：highlight"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w007",
+          "surface": "both",
+          "start": 48,
+          "end": 52,
+          "detail": {
+            "lemma": "both",
+            "ipa": "/boʊθ/",
+            "pos": "限定词；连词",
+            "common": "两者都；和……都",
+            "context": "两者都。在 both ... and ... 中同时强调两方面",
+            "phrase": {
+              "text": "both the importance of",
+              "meaning": "既强调……的重要性"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w008",
+          "surface": "the",
+          "start": 53,
+          "end": 56,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定已知或明确所指的人和事物，通常不单独翻译",
+            "phrase": {
+              "text": "both the importance of",
+              "meaning": "既强调……的重要性"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w009",
+          "surface": "importance",
+          "start": 57,
+          "end": 67,
+          "detail": {
+            "lemma": "importance",
+            "ipa": "/ɪmˈpɔːrtəns/",
+            "pos": "n.",
+            "common": "重要性",
+            "context": "重要性",
+            "phrase": {
+              "text": "both the importance of",
+              "meaning": "既强调……的重要性"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w010",
+          "surface": "of",
+          "start": 68,
+          "end": 70,
+          "detail": {
+            "lemma": "of",
+            "ipa": "/əv; ʌv/",
+            "pos": "prep.",
+            "common": "的；属于；关于",
+            "context": "的；关于，用于连接名词与说明成分",
+            "phrase": {
+              "text": "both the importance of",
+              "meaning": "既强调……的重要性"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w011",
+          "surface": "the",
+          "start": 71,
+          "end": 74,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定已知或明确所指的人和事物，通常不单独翻译",
+            "phrase": {
+              "text": "the topic mentioned above",
+              "meaning": "上文提到的主题"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w012",
+          "surface": "topic",
+          "start": 75,
+          "end": 80,
+          "detail": {
+            "lemma": "topic",
+            "ipa": "/ˈtɑːpɪk/",
+            "pos": "n.",
+            "common": "话题；主题",
+            "context": "话题；主题",
+            "phrase": {
+              "text": "the topic mentioned above",
+              "meaning": "上文提到的主题"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w013",
+          "surface": "mentioned",
+          "start": 81,
+          "end": 90,
+          "detail": {
+            "lemma": "mention",
+            "ipa": "/ˈmenʃənd/",
+            "pos": "v. 过去分词",
+            "common": "提到；提及",
+            "context": "提到；提及",
+            "phrase": {
+              "text": "the topic mentioned above",
+              "meaning": "上文提到的主题"
+            },
+            "form": "原形：mention"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w014",
+          "surface": "above",
+          "start": 91,
+          "end": 96,
+          "detail": {
+            "lemma": "above",
+            "ipa": "/əˈbʌv/",
+            "pos": "adv.",
+            "common": "在上面；前文提到的",
+            "context": "前面提到的，指上文的论述或话题",
+            "phrase": {
+              "text": "the topic mentioned above",
+              "meaning": "上文提到的主题"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w015",
+          "surface": "and",
+          "start": 97,
+          "end": 100,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列的成分"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w016",
+          "surface": "the",
+          "start": 101,
+          "end": 104,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定已知或明确所指的人和事物，通常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w017",
+          "surface": "need",
+          "start": 105,
+          "end": 109,
+          "detail": {
+            "lemma": "need",
+            "ipa": "/niːd/",
+            "pos": "n.",
+            "common": "需要；需求",
+            "context": "需要，指持续进行实践的必要性"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w018",
+          "surface": "for",
+          "start": 110,
+          "end": 113,
+          "detail": {
+            "lemma": "for",
+            "ipa": "/fər; fɔːr/",
+            "pos": "prep.",
+            "common": "对于；为了；对应于",
+            "context": "对于；为了，具体由所在搭配确定"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w019",
+          "surface": "sustained",
+          "start": 114,
+          "end": 123,
+          "detail": {
+            "lemma": "sustain",
+            "ipa": "/səˈsteɪnd/",
+            "pos": "adj.",
+            "common": "持续的；持久的",
+            "context": "持续的，指持续投入实践",
+            "phrase": {
+              "text": "sustained practical commitment",
+              "meaning": "持续投入实践"
+            },
+            "form": "原形：sustain"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w020",
+          "surface": "practical",
+          "start": 124,
+          "end": 133,
+          "detail": {
+            "lemma": "practical",
+            "ipa": "/ˈpræktɪkəl/",
+            "pos": "adj.",
+            "common": "实践的；实际的",
+            "context": "实践的；实际的",
+            "phrase": {
+              "text": "sustained practical commitment",
+              "meaning": "持续投入实践"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w021",
+          "surface": "commitment",
+          "start": 134,
+          "end": 144,
+          "detail": {
+            "lemma": "commitment",
+            "ipa": "/kəˈmɪtmənt/",
+            "pos": "n.",
+            "common": "投入；承诺",
+            "context": "投入，指持续付诸实践的努力",
+            "phrase": {
+              "text": "sustained practical commitment",
+              "meaning": "持续投入实践"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w022",
+          "surface": "The",
+          "start": 146,
+          "end": 149,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定已知或明确所指的人和事物，通常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w023",
+          "surface": "key",
+          "start": 150,
+          "end": 153,
+          "detail": {
+            "lemma": "key",
+            "ipa": "/kiː/",
+            "pos": "n.",
+            "common": "关键；钥匙",
+            "context": "关键，在 the key is to ... 中引出落实方法"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w024",
+          "surface": "is",
+          "start": 154,
+          "end": 156,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/ɪz/",
+            "pos": "v.",
+            "common": "是；be的第三人称单数形式",
+            "context": "be 的现在时第三人称单数形式，表示状态或构成进行时、被动语态",
+            "form": "原形：be"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w025",
+          "surface": "to",
+          "start": 157,
+          "end": 159,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "动词不定式标记，后接动词原形"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w026",
+          "surface": "translate",
+          "start": 160,
+          "end": 169,
+          "detail": {
+            "lemma": "translate",
+            "ipa": "/trænsˈleɪt/",
+            "pos": "v.",
+            "common": "转化；翻译",
+            "context": "转化，在 translate ... into practice 中指把认识付诸实践",
+            "phrase": {
+              "text": "translate this recognition into practice",
+              "meaning": "把这一认识转化为实践"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w027",
+          "surface": "this",
+          "start": 170,
+          "end": 174,
+          "detail": {
+            "lemma": "this",
+            "ipa": "/ðɪs/",
+            "pos": "det.; pron.",
+            "common": "这个；这种",
+            "context": "这；这一，指前文提到的内容",
+            "phrase": {
+              "text": "translate this recognition into practice",
+              "meaning": "把这一认识转化为实践"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w028",
+          "surface": "recognition",
+          "start": 175,
+          "end": 186,
+          "detail": {
+            "lemma": "recognition",
+            "ipa": "/ˌrekəɡˈnɪʃən/",
+            "pos": "n.",
+            "common": "认识；认可",
+            "context": "认识，指对主题重要性的认识",
+            "phrase": {
+              "text": "translate this recognition into practice",
+              "meaning": "把这一认识转化为实践"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w029",
+          "surface": "into",
+          "start": 187,
+          "end": 191,
+          "detail": {
+            "lemma": "into",
+            "ipa": "/ˈɪntuː/",
+            "pos": "prep.",
+            "common": "进入；对……；到……里面",
+            "context": "进入；转为，常与 put 或 translate 组成“落实、转化为”",
+            "phrase": {
+              "text": "translate this recognition into practice",
+              "meaning": "把这一认识转化为实践"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w030",
+          "surface": "practice",
+          "start": 192,
+          "end": 200,
+          "detail": {
+            "lemma": "practice",
+            "ipa": "/ˈpræktɪs/",
+            "pos": "n.",
+            "common": "实践；练习",
+            "context": "实践；练习",
+            "phrase": {
+              "text": "translate this recognition into practice",
+              "meaning": "把这一认识转化为实践"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w031",
+          "surface": "In",
+          "start": 202,
+          "end": 204,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……内；在……方面",
+            "context": "在……中；在……方面，具体由所在搭配确定",
+            "phrase": {
+              "text": "In this way",
+              "meaning": "通过这种方式"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w032",
+          "surface": "this",
+          "start": 205,
+          "end": 209,
+          "detail": {
+            "lemma": "this",
+            "ipa": "/ðɪs/",
+            "pos": "det.; pron.",
+            "common": "这个；这种",
+            "context": "这；这一，指前文提到的内容",
+            "phrase": {
+              "text": "In this way",
+              "meaning": "通过这种方式"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w033",
+          "surface": "way",
+          "start": 210,
+          "end": 213,
+          "detail": {
+            "lemma": "way",
+            "ipa": "/weɪ/",
+            "pos": "n.",
+            "common": "方式；方法",
+            "context": "方式；方法",
+            "phrase": {
+              "text": "In this way",
+              "meaning": "通过这种方式"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w034",
+          "surface": "the",
+          "start": 215,
+          "end": 218,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定已知或明确所指的人和事物，通常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w035",
+          "surface": "benefits",
+          "start": 219,
+          "end": 227,
+          "detail": {
+            "lemma": "benefit",
+            "ipa": "/ˈbenɪfɪts/",
+            "pos": "n.",
+            "common": "好处；益处；利益",
+            "context": "益处，指本题所讨论的做法带来的好处",
+            "form": "原形：benefit"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w036",
+          "surface": "can",
+          "start": 228,
+          "end": 231,
+          "detail": {
+            "lemma": "can",
+            "ipa": "/kən; kæn/",
+            "pos": "modal v.",
+            "common": "能；可以；可能",
+            "context": "能够；可以，表示能力或可能性"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w037",
+          "surface": "be",
+          "start": 232,
+          "end": 234,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动或进行时",
+            "context": "be 动词原形，表示状态或与过去分词构成被动语态"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w038",
+          "surface": "more",
+          "start": 235,
+          "end": 239,
+          "detail": {
+            "lemma": "more",
+            "ipa": "/mɔːr/",
+            "pos": "adv.; det.",
+            "common": "更；更多",
+            "context": "更；更多，表示程度或数量的增加",
+            "phrase": {
+              "text": "more fully realized",
+              "meaning": "得到更充分的实现"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w039",
+          "surface": "fully",
+          "start": 240,
+          "end": 245,
+          "detail": {
+            "lemma": "fully",
+            "ipa": "/ˈfʊli/",
+            "pos": "adv.",
+            "common": "充分地；完全地",
+            "context": "充分地，指益处得到充分实现",
+            "phrase": {
+              "text": "more fully realized",
+              "meaning": "得到更充分的实现"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w040",
+          "surface": "realized",
+          "start": 246,
+          "end": 254,
+          "detail": {
+            "lemma": "realize",
+            "ipa": "/ˈriːəlaɪzd/",
+            "pos": "v.",
+            "common": "实现；意识到",
+            "context": "实现，指益处得到充分实现",
+            "phrase": {
+              "text": "more fully realized",
+              "meaning": "得到更充分的实现"
+            },
+            "form": "原形：realize"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w041",
+          "surface": "over",
+          "start": 255,
+          "end": 259,
+          "detail": {
+            "lemma": "over",
+            "ipa": "/ˈoʊvər/",
+            "pos": "prep.",
+            "common": "在……期间；随着",
+            "context": "随着；经过，在 over time 中表示随着时间推移",
+            "phrase": {
+              "text": "over time",
+              "meaning": "随着时间推移"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-019-w042",
+          "surface": "time",
+          "start": 260,
+          "end": 264,
+          "detail": {
+            "lemma": "time",
+            "ipa": "/taɪm/",
+            "pos": "n.",
+            "common": "时间；次数",
+            "context": "时间，在 over time 中表示随着时间推移",
+            "phrase": {
+              "text": "over time",
+              "meaning": "随着时间推移"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-8-wordblock-020",
+      "text": "The author argues that learning becomes more useful when students put ideas into practice, discuss difficulties with others and reflect on what their experience has taught them. I largely agree with this view.",
+      "textSha256": "2fd61fc081703c2cd2246d972518420b9549163248fe3a2a07d32e689b05f7b7",
+      "items": [
+        {
+          "id": "prediction-8-wordblock-020-w001",
+          "surface": "The",
+          "start": 0,
+          "end": 3,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定已知或明确所指的人和事物，通常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-020-w002",
+          "surface": "author",
+          "start": 4,
+          "end": 10,
+          "detail": {
+            "lemma": "author",
+            "ipa": "/ˈɔːθər/",
+            "pos": "n.",
+            "common": "作者",
+            "context": "作者"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-020-w003",
+          "surface": "argues",
+          "start": 11,
+          "end": 17,
+          "detail": {
+            "lemma": "argue",
+            "ipa": "/ˈɑːrɡjuːz/",
+            "pos": "v.",
+            "common": "主张；论证",
+            "context": "主张；论证",
+            "form": "原形：argue"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-020-w004",
+          "surface": "that",
+          "start": 18,
+          "end": 22,
+          "detail": {
+            "lemma": "that",
+            "ipa": "/ðət; ðæt/",
+            "pos": "conj.; det.; pron.",
+            "common": "引导从句；那个",
+            "context": "引导从句，或在固定表达中指代前文内容"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-020-w005",
+          "surface": "learning",
+          "start": 23,
+          "end": 31,
+          "detail": {
+            "lemma": "learn",
+            "ipa": "/lɜːrnɪŋ/",
+            "pos": "n.",
+            "common": "学习；学会；得知",
+            "context": "学习，强调学习过程与方式",
+            "form": "原形：learn"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-020-w006",
+          "surface": "becomes",
+          "start": 32,
+          "end": 39,
+          "detail": {
+            "lemma": "become",
+            "ipa": "/bɪˈkʌmz/",
+            "pos": "v.",
+            "common": "变得；成为",
+            "context": "变得；成为",
+            "form": "原形：become"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-020-w007",
+          "surface": "more",
+          "start": 40,
+          "end": 44,
+          "detail": {
+            "lemma": "more",
+            "ipa": "/mɔːr/",
+            "pos": "adv.; det.",
+            "common": "更；更多",
+            "context": "更；更多，表示程度或数量的增加"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-020-w008",
+          "surface": "useful",
+          "start": 45,
+          "end": 51,
+          "detail": {
+            "lemma": "useful",
+            "ipa": "/ˈjuːsfəl/",
+            "pos": "adj.",
+            "common": "有用的；有益的；实用的",
+            "context": "有用的；有帮助的，形容知识、建议等的实际价值"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-020-w009",
+          "surface": "when",
+          "start": 52,
+          "end": 56,
+          "detail": {
+            "lemma": "when",
+            "ipa": "/wen/",
+            "pos": "conj.; adv.",
+            "common": "当……时；什么时候",
+            "context": "当……时，引出条件或时间"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-020-w010",
+          "surface": "students",
+          "start": 57,
+          "end": 65,
+          "detail": {
+            "lemma": "student",
+            "ipa": "/ˈstuːdənts/",
+            "pos": "n.",
+            "common": "学生；学习者",
+            "context": "学生，指学习和实践的参与者",
+            "form": "原形：student"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-020-w011",
+          "surface": "put",
+          "start": 66,
+          "end": 69,
+          "detail": {
+            "lemma": "put",
+            "ipa": "/pʊt/",
+            "pos": "v.",
+            "common": "放；使处于某种状态",
+            "context": "放；使处于某种状态",
+            "phrase": {
+              "text": "put ideas into practice",
+              "meaning": "将想法付诸实践"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-020-w012",
+          "surface": "ideas",
+          "start": 70,
+          "end": 75,
+          "detail": {
+            "lemma": "idea",
+            "ipa": "/aɪˈdiːəz/",
+            "pos": "n. 复数",
+            "common": "想法；观点",
+            "context": "想法；观点",
+            "phrase": {
+              "text": "put ideas into practice",
+              "meaning": "将想法付诸实践"
+            },
+            "form": "原形：idea"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-020-w013",
+          "surface": "into",
+          "start": 76,
+          "end": 80,
+          "detail": {
+            "lemma": "into",
+            "ipa": "/ˈɪntuː/",
+            "pos": "prep.",
+            "common": "进入；对……；到……里面",
+            "context": "进入；转为，常与 put 或 translate 组成“落实、转化为”",
+            "phrase": {
+              "text": "put ideas into practice",
+              "meaning": "将想法付诸实践"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-020-w014",
+          "surface": "practice",
+          "start": 81,
+          "end": 89,
+          "detail": {
+            "lemma": "practice",
+            "ipa": "/ˈpræktɪs/",
+            "pos": "n.",
+            "common": "实践；练习",
+            "context": "实践；练习",
+            "phrase": {
+              "text": "put ideas into practice",
+              "meaning": "将想法付诸实践"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-020-w015",
+          "surface": "discuss",
+          "start": 91,
+          "end": 98,
+          "detail": {
+            "lemma": "discuss",
+            "ipa": "/dɪˈskʌs/",
+            "pos": "v.",
+            "common": "讨论",
+            "context": "讨论"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-020-w016",
+          "surface": "difficulties",
+          "start": 99,
+          "end": 111,
+          "detail": {
+            "lemma": "difficulty",
+            "ipa": "/ˈdɪfɪkəltiz/",
+            "pos": "n. 复数",
+            "common": "困难；难题",
+            "context": "困难；难题",
+            "form": "原形：difficulty"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-020-w017",
+          "surface": "with",
+          "start": 112,
+          "end": 116,
+          "detail": {
+            "lemma": "with",
+            "ipa": "/wɪð; wɪθ/",
+            "pos": "prep.",
+            "common": "和；与；带有；伴随",
+            "context": "与；带着；用，具体由所在结构确定"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-020-w018",
+          "surface": "others",
+          "start": 117,
+          "end": 123,
+          "detail": {
+            "lemma": "other",
+            "ipa": "/ˈʌðərz/",
+            "pos": "pron.",
+            "common": "其他人",
+            "context": "其他人，用于与前文提到的人作比较",
+            "form": "原形：other"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-020-w019",
+          "surface": "and",
+          "start": 124,
+          "end": 127,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列的成分"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-020-w020",
+          "surface": "reflect",
+          "start": 128,
+          "end": 135,
+          "detail": {
+            "lemma": "reflect",
+            "ipa": "/rɪˈflekt/",
+            "pos": "v.",
+            "common": "反思；认真思考",
+            "context": "反思；认真思考"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-020-w021",
+          "surface": "on",
+          "start": 136,
+          "end": 138,
+          "detail": {
+            "lemma": "on",
+            "ipa": "/ɑːn/",
+            "pos": "prep.",
+            "common": "在……上；关于；处于",
+            "context": "关于，与 reflect 连用，引出需要反思的内容"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-020-w022",
+          "surface": "what",
+          "start": 139,
+          "end": 143,
+          "detail": {
+            "lemma": "what",
+            "ipa": "/wʌt/",
+            "pos": "代词",
+            "common": "什么；所……的事物",
+            "context": "什么；所……的事物"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-020-w023",
+          "surface": "their",
+          "start": 144,
+          "end": 149,
+          "detail": {
+            "lemma": "their",
+            "ipa": "/ðer/",
+            "pos": "det.",
+            "common": "他们的；她们的；它们的",
+            "context": "他们的，指前文提到的人"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-020-w024",
+          "surface": "experience",
+          "start": 150,
+          "end": 160,
+          "detail": {
+            "lemma": "experience",
+            "ipa": "/ɪkˈspɪriəns/",
+            "pos": "n.",
+            "common": "经验；经历",
+            "context": "经验；经历"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-020-w025",
+          "surface": "has",
+          "start": 161,
+          "end": 164,
+          "detail": {
+            "lemma": "have",
+            "ipa": "/həz; hæz/",
+            "pos": "aux.; v.",
+            "common": "有；构成现在完成时",
+            "context": "助动词，与过去分词构成现在完成时",
+            "form": "原形：have"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-020-w026",
+          "surface": "taught",
+          "start": 165,
+          "end": 171,
+          "detail": {
+            "lemma": "teach",
+            "ipa": "/tɔːt/",
+            "pos": "v. 过去式/过去分词",
+            "common": "教会；使学到",
+            "context": "教会；使学到",
+            "form": "原形：teach"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-020-w027",
+          "surface": "them",
+          "start": 172,
+          "end": 176,
+          "detail": {
+            "lemma": "they",
+            "ipa": "/ðəm; ðem/",
+            "pos": "pron.",
+            "common": "他们；它们（宾格）",
+            "context": "他们；它们（宾格）",
+            "form": "原形：they"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-020-w028",
+          "surface": "I",
+          "start": 178,
+          "end": 179,
+          "detail": {
+            "lemma": "I",
+            "ipa": "/aɪ/",
+            "pos": "pron.",
+            "common": "我",
+            "context": "我，表示作者立场或漫画人物的自述"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-020-w029",
+          "surface": "largely",
+          "start": 180,
+          "end": 187,
+          "detail": {
+            "lemma": "largely",
+            "ipa": "/ˈlɑːrdʒli/",
+            "pos": "adv.",
+            "common": "在很大程度上",
+            "context": "在很大程度上"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-020-w030",
+          "surface": "agree",
+          "start": 188,
+          "end": 193,
+          "detail": {
+            "lemma": "agree",
+            "ipa": "/əˈɡriː/",
+            "pos": "v.",
+            "common": "同意；赞同",
+            "context": "同意；赞同"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-020-w031",
+          "surface": "with",
+          "start": 194,
+          "end": 198,
+          "detail": {
+            "lemma": "with",
+            "ipa": "/wɪð; wɪθ/",
+            "pos": "prep.",
+            "common": "和；与；带有；伴随",
+            "context": "与；带着；用，具体由所在结构确定"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-020-w032",
+          "surface": "this",
+          "start": 199,
+          "end": 203,
+          "detail": {
+            "lemma": "this",
+            "ipa": "/ðɪs/",
+            "pos": "det.; pron.",
+            "common": "这个；这种",
+            "context": "这；这一，指前文提到的内容"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-020-w033",
+          "surface": "view",
+          "start": 204,
+          "end": 208,
+          "detail": {
+            "lemma": "view",
+            "ipa": "/vjuː/",
+            "pos": "n.",
+            "common": "观点；看法；景象",
+            "context": "观点；看法；景象"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-8-wordblock-021",
+      "text": "First and foremost, the value of learning through practice and reflection lies in the wide-ranging benefits it can bring, including improving practical skills, acquiring practical experience and realizing one's full potential. A growing body of research suggests that people who place greater emphasis on learning through practice and reflection often perform better than others in terms of personal growth, career development and quality of life. For example, in an online group discussion, this can help a student apply a formula to a problem, identify mistakes and revise solutions while working together on a difficult task.",
+      "textSha256": "aad758dd143f8e7b3923e13f9b15d5310eabab4f6b58038adff26fd1f9c86966",
+      "items": [
+        {
+          "id": "prediction-8-wordblock-021-w001",
+          "surface": "First",
+          "start": 0,
+          "end": 5,
+          "detail": {
+            "lemma": "first",
+            "ipa": "/fɜːrst/",
+            "pos": "adv.; adj.",
+            "common": "首先；第一（的）",
+            "context": "首先，说明行动或论述的先后顺序",
+            "phrase": {
+              "text": "First and foremost",
+              "meaning": "首先；首要的是"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w002",
+          "surface": "and",
+          "start": 6,
+          "end": 9,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列的成分",
+            "phrase": {
+              "text": "First and foremost",
+              "meaning": "首先；首要的是"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w003",
+          "surface": "foremost",
+          "start": 10,
+          "end": 18,
+          "detail": {
+            "lemma": "foremost",
+            "ipa": "/ˈfɔːrmoʊst/",
+            "pos": "adv.",
+            "common": "首先；首要地",
+            "context": "首要地，与 first and foremost 连用表示“首先”",
+            "phrase": {
+              "text": "First and foremost",
+              "meaning": "首先；首要的是"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w004",
+          "surface": "the",
+          "start": 20,
+          "end": 23,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定已知或明确所指的人和事物，通常不单独翻译",
+            "phrase": {
+              "text": "the value of",
+              "meaning": "……的价值"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w005",
+          "surface": "value",
+          "start": 24,
+          "end": 29,
+          "detail": {
+            "lemma": "value",
+            "ipa": "/ˈvæljuː/",
+            "pos": "n.",
+            "common": "价值",
+            "context": "价值",
+            "phrase": {
+              "text": "the value of",
+              "meaning": "……的价值"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w006",
+          "surface": "of",
+          "start": 30,
+          "end": 32,
+          "detail": {
+            "lemma": "of",
+            "ipa": "/əv; ʌv/",
+            "pos": "prep.",
+            "common": "的；属于；关于",
+            "context": "的；关于，用于连接名词与说明成分",
+            "phrase": {
+              "text": "the value of",
+              "meaning": "……的价值"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w007",
+          "surface": "learning",
+          "start": 33,
+          "end": 41,
+          "detail": {
+            "lemma": "learn",
+            "ipa": "/lɜːrnɪŋ/",
+            "pos": "n.",
+            "common": "学习；学会；得知",
+            "context": "学习，强调学习过程与方式",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            },
+            "form": "原形：learn"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w008",
+          "surface": "through",
+          "start": 42,
+          "end": 49,
+          "detail": {
+            "lemma": "through",
+            "ipa": "/θruː/",
+            "pos": "prep.",
+            "common": "通过；凭借",
+            "context": "通过；凭借",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w009",
+          "surface": "practice",
+          "start": 50,
+          "end": 58,
+          "detail": {
+            "lemma": "practice",
+            "ipa": "/ˈpræktɪs/",
+            "pos": "n.",
+            "common": "实践；练习",
+            "context": "实践；练习",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w010",
+          "surface": "and",
+          "start": 59,
+          "end": 62,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列的成分",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w011",
+          "surface": "reflection",
+          "start": 63,
+          "end": 73,
+          "detail": {
+            "lemma": "reflection",
+            "ipa": "/rɪˈflekʃən/",
+            "pos": "n.",
+            "common": "反思；思考",
+            "context": "反思；思考",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w012",
+          "surface": "lies",
+          "start": 74,
+          "end": 78,
+          "detail": {
+            "lemma": "lie",
+            "ipa": "/laɪz/",
+            "pos": "v.",
+            "common": "在于；位于",
+            "context": "在于，与 in 连用说明价值所在",
+            "phrase": {
+              "text": "lies in",
+              "meaning": "在于"
+            },
+            "form": "原形：lie"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w013",
+          "surface": "in",
+          "start": 79,
+          "end": 81,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……内；在……方面",
+            "context": "在……中；在……方面，具体由所在搭配确定",
+            "phrase": {
+              "text": "lies in",
+              "meaning": "在于"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w014",
+          "surface": "the",
+          "start": 82,
+          "end": 85,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定已知或明确所指的人和事物，通常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w015",
+          "surface": "wide-ranging",
+          "start": 86,
+          "end": 98,
+          "detail": {
+            "lemma": "wide-ranging",
+            "ipa": "/ˌwaɪd ˈreɪndʒɪŋ/",
+            "pos": "adj.",
+            "common": "广泛的；涉及多方面的",
+            "context": "广泛的；涉及多方面的",
+            "phrase": {
+              "text": "wide-ranging benefits",
+              "meaning": "广泛的益处"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w016",
+          "surface": "benefits",
+          "start": 99,
+          "end": 107,
+          "detail": {
+            "lemma": "benefit",
+            "ipa": "/ˈbenɪfɪts/",
+            "pos": "n.",
+            "common": "好处；益处；利益",
+            "context": "益处，指本题所讨论的做法带来的好处",
+            "phrase": {
+              "text": "wide-ranging benefits",
+              "meaning": "广泛的益处"
+            },
+            "form": "原形：benefit"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w017",
+          "surface": "it",
+          "start": 108,
+          "end": 110,
+          "detail": {
+            "lemma": "it",
+            "ipa": "/ɪt/",
+            "pos": "pron.",
+            "common": "它；可作形式主语",
+            "context": "它，指前面所述的做法或主题"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w018",
+          "surface": "can",
+          "start": 111,
+          "end": 114,
+          "detail": {
+            "lemma": "can",
+            "ipa": "/kən; kæn/",
+            "pos": "modal v.",
+            "common": "能；可以；可能",
+            "context": "能够；可以，表示能力或可能性"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w019",
+          "surface": "bring",
+          "start": 115,
+          "end": 120,
+          "detail": {
+            "lemma": "bring",
+            "ipa": "/brɪŋ/",
+            "pos": "v.",
+            "common": "带来",
+            "context": "带来，指带来益处"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w020",
+          "surface": "including",
+          "start": 122,
+          "end": 131,
+          "detail": {
+            "lemma": "including",
+            "ipa": "/ɪnˈkluːdɪŋ/",
+            "pos": "prep.",
+            "common": "包括；包含在内",
+            "context": "包括，引出具体益处"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w021",
+          "surface": "improving",
+          "start": 132,
+          "end": 141,
+          "detail": {
+            "lemma": "improve",
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "context": "提高；改善，指提升知识、技能或效率等",
+            "phrase": {
+              "text": "improving practical skills",
+              "meaning": "提升实践技能"
+            },
+            "form": "原形：improve"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w022",
+          "surface": "practical",
+          "start": 142,
+          "end": 151,
+          "detail": {
+            "lemma": "practical",
+            "ipa": "/ˈpræktɪkəl/",
+            "pos": "adj.",
+            "common": "实践的；实际的",
+            "context": "实践的；实际的",
+            "phrase": {
+              "text": "improving practical skills",
+              "meaning": "提升实践技能"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w023",
+          "surface": "skills",
+          "start": 152,
+          "end": 158,
+          "detail": {
+            "lemma": "skill",
+            "ipa": "/skɪlz/",
+            "pos": "n. 复数",
+            "common": "技能；技艺",
+            "context": "技能；技艺",
+            "phrase": {
+              "text": "improving practical skills",
+              "meaning": "提升实践技能"
+            },
+            "form": "原形：skill"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w024",
+          "surface": "acquiring",
+          "start": 160,
+          "end": 169,
+          "detail": {
+            "lemma": "acquire",
+            "ipa": "/əˈkwaɪərɪŋ/",
+            "pos": "v. -ing形式",
+            "common": "获得；学到",
+            "context": "获得；学到",
+            "phrase": {
+              "text": "acquiring practical experience",
+              "meaning": "获得实践经验"
+            },
+            "form": "原形：acquire"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w025",
+          "surface": "practical",
+          "start": 170,
+          "end": 179,
+          "detail": {
+            "lemma": "practical",
+            "ipa": "/ˈpræktɪkəl/",
+            "pos": "adj.",
+            "common": "实践的；实际的",
+            "context": "实践的；实际的",
+            "phrase": {
+              "text": "acquiring practical experience",
+              "meaning": "获得实践经验"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w026",
+          "surface": "experience",
+          "start": 180,
+          "end": 190,
+          "detail": {
+            "lemma": "experience",
+            "ipa": "/ɪkˈspɪriəns/",
+            "pos": "n.",
+            "common": "经验；经历",
+            "context": "经验；经历",
+            "phrase": {
+              "text": "acquiring practical experience",
+              "meaning": "获得实践经验"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w027",
+          "surface": "and",
+          "start": 191,
+          "end": 194,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列的成分"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w028",
+          "surface": "realizing",
+          "start": 195,
+          "end": 204,
+          "detail": {
+            "lemma": "realize",
+            "ipa": "/ˈriːəlaɪzɪŋ/",
+            "pos": "v. -ing形式",
+            "common": "实现；发挥",
+            "context": "发挥；实现，指充分发挥个人潜能",
+            "phrase": {
+              "text": "realizing one's full potential",
+              "meaning": "充分发挥个人潜能"
+            },
+            "form": "原形：realize"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w029",
+          "surface": "one's",
+          "start": 205,
+          "end": 210,
+          "detail": {
+            "lemma": "one",
+            "ipa": "/wʌnz/",
+            "pos": "代词所有格",
+            "common": "某人的；个人的",
+            "context": "某人的；个人的",
+            "phrase": {
+              "text": "realizing one's full potential",
+              "meaning": "充分发挥个人潜能"
+            },
+            "form": "原形：one"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w030",
+          "surface": "full",
+          "start": 211,
+          "end": 215,
+          "detail": {
+            "lemma": "full",
+            "ipa": "/fʊl/",
+            "pos": "adj.",
+            "common": "全部的；充分的",
+            "context": "充分的，在 full potential 中指个人全部潜能",
+            "phrase": {
+              "text": "realizing one's full potential",
+              "meaning": "充分发挥个人潜能"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w031",
+          "surface": "potential",
+          "start": 216,
+          "end": 225,
+          "detail": {
+            "lemma": "potential",
+            "ipa": "/pəˈtenʃəl/",
+            "pos": "n.",
+            "common": "潜能；潜力",
+            "context": "潜能；潜力",
+            "phrase": {
+              "text": "realizing one's full potential",
+              "meaning": "充分发挥个人潜能"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w032",
+          "surface": "A",
+          "start": 227,
+          "end": 228,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个（不定冠词）",
+            "context": "一；一个，用于泛指某个人、事物或某种现象",
+            "phrase": {
+              "text": "A growing body of research",
+              "meaning": "越来越多的研究"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w033",
+          "surface": "growing",
+          "start": 229,
+          "end": 236,
+          "detail": {
+            "lemma": "grow",
+            "ipa": "/ˈɡroʊɪŋ/",
+            "pos": "adj.; v.",
+            "common": "增长的；日益增加的",
+            "context": "日益增加的，形容研究的数量不断增多",
+            "phrase": {
+              "text": "A growing body of research",
+              "meaning": "越来越多的研究"
+            },
+            "form": "原形：grow"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w034",
+          "surface": "body",
+          "start": 237,
+          "end": 241,
+          "detail": {
+            "lemma": "body",
+            "ipa": "/ˈbɑːdi/",
+            "pos": "n.",
+            "common": "主体；一批；大量",
+            "context": "一批；大量。在 a growing body of research 中指越来越多的研究",
+            "phrase": {
+              "text": "A growing body of research",
+              "meaning": "越来越多的研究"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w035",
+          "surface": "of",
+          "start": 242,
+          "end": 244,
+          "detail": {
+            "lemma": "of",
+            "ipa": "/əv; ʌv/",
+            "pos": "prep.",
+            "common": "的；属于；关于",
+            "context": "的；关于，用于连接名词与说明成分",
+            "phrase": {
+              "text": "A growing body of research",
+              "meaning": "越来越多的研究"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w036",
+          "surface": "research",
+          "start": 245,
+          "end": 253,
+          "detail": {
+            "lemma": "research",
+            "ipa": "/rɪˈsɜːrtʃ/",
+            "pos": "n.",
+            "common": "研究",
+            "context": "研究",
+            "phrase": {
+              "text": "A growing body of research",
+              "meaning": "越来越多的研究"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w037",
+          "surface": "suggests",
+          "start": 254,
+          "end": 262,
+          "detail": {
+            "lemma": "suggest",
+            "ipa": "/səˈdʒests/",
+            "pos": "v.",
+            "common": "表明；暗示；建议",
+            "context": "表明，说明研究得出的结论",
+            "form": "原形：suggest"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w038",
+          "surface": "that",
+          "start": 263,
+          "end": 267,
+          "detail": {
+            "lemma": "that",
+            "ipa": "/ðət; ðæt/",
+            "pos": "conj.; det.; pron.",
+            "common": "引导从句；那个",
+            "context": "引导从句，或在固定表达中指代前文内容"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w039",
+          "surface": "people",
+          "start": 268,
+          "end": 274,
+          "detail": {
+            "lemma": "people",
+            "ipa": "/ˈpiːpəl/",
+            "pos": "n.",
+            "common": "人；人们；民族",
+            "context": "人们，指关注或践行相关做法的人"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w040",
+          "surface": "who",
+          "start": 275,
+          "end": 278,
+          "detail": {
+            "lemma": "who",
+            "ipa": "/huː/",
+            "pos": "关系代词",
+            "common": "谁；引导指人的定语从句",
+            "context": "关系代词，引导说明人的定语从句"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w041",
+          "surface": "place",
+          "start": 279,
+          "end": 284,
+          "detail": {
+            "lemma": "place",
+            "ipa": "/pleɪs/",
+            "pos": "v.",
+            "common": "放置；安置；给予",
+            "context": "给予；施加，在 place emphasis on 中表示重视",
+            "phrase": {
+              "text": "place greater emphasis on",
+              "meaning": "更加重视"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w042",
+          "surface": "greater",
+          "start": 285,
+          "end": 292,
+          "detail": {
+            "lemma": "great",
+            "ipa": "/ˈɡreɪtər/",
+            "pos": "adj.",
+            "common": "更大的；大的；程度高的；重要的；出色的",
+            "context": "更多的；更大的，修饰重视程度",
+            "phrase": {
+              "text": "place greater emphasis on",
+              "meaning": "更加重视"
+            },
+            "form": "原形：great"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w043",
+          "surface": "emphasis",
+          "start": 293,
+          "end": 301,
+          "detail": {
+            "lemma": "emphasis",
+            "ipa": "/ˈemfəsɪs/",
+            "pos": "n.",
+            "common": "重视；强调；重点",
+            "context": "重视，常用于 place emphasis on",
+            "phrase": {
+              "text": "place greater emphasis on",
+              "meaning": "更加重视"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w044",
+          "surface": "on",
+          "start": 302,
+          "end": 304,
+          "detail": {
+            "lemma": "on",
+            "ipa": "/ɑːn/",
+            "pos": "prep.",
+            "common": "在……上；关于；处于",
+            "context": "在……上；对于，具体由所在搭配确定",
+            "phrase": {
+              "text": "place greater emphasis on",
+              "meaning": "更加重视"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w045",
+          "surface": "learning",
+          "start": 305,
+          "end": 313,
+          "detail": {
+            "lemma": "learn",
+            "ipa": "/lɜːrnɪŋ/",
+            "pos": "n.",
+            "common": "学习；学会；得知",
+            "context": "学习，强调学习过程与方式",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            },
+            "form": "原形：learn"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w046",
+          "surface": "through",
+          "start": 314,
+          "end": 321,
+          "detail": {
+            "lemma": "through",
+            "ipa": "/θruː/",
+            "pos": "prep.",
+            "common": "通过；凭借",
+            "context": "通过；凭借",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w047",
+          "surface": "practice",
+          "start": 322,
+          "end": 330,
+          "detail": {
+            "lemma": "practice",
+            "ipa": "/ˈpræktɪs/",
+            "pos": "n.",
+            "common": "实践；练习",
+            "context": "实践；练习",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w048",
+          "surface": "and",
+          "start": 331,
+          "end": 334,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列的成分",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w049",
+          "surface": "reflection",
+          "start": 335,
+          "end": 345,
+          "detail": {
+            "lemma": "reflection",
+            "ipa": "/rɪˈflekʃən/",
+            "pos": "n.",
+            "common": "反思；思考",
+            "context": "反思；思考",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w050",
+          "surface": "often",
+          "start": 346,
+          "end": 351,
+          "detail": {
+            "lemma": "often",
+            "ipa": "/ˈɔːfən/",
+            "pos": "adv.",
+            "common": "常常；往往",
+            "context": "常常；往往"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w051",
+          "surface": "perform",
+          "start": 352,
+          "end": 359,
+          "detail": {
+            "lemma": "perform",
+            "ipa": "/pərˈfɔːrm/",
+            "pos": "v.",
+            "common": "表现；履行；表演",
+            "context": "表现，在 perform better 中表示表现更好",
+            "phrase": {
+              "text": "perform better than others",
+              "meaning": "比其他人表现得更好"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w052",
+          "surface": "better",
+          "start": 360,
+          "end": 366,
+          "detail": {
+            "lemma": "better",
+            "ipa": "/ˈbetər/",
+            "pos": "adv.",
+            "common": "更好地；更充分地",
+            "context": "更好地，描述人、社会或国家的表现",
+            "phrase": {
+              "text": "perform better than others",
+              "meaning": "比其他人表现得更好"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w053",
+          "surface": "than",
+          "start": 367,
+          "end": 371,
+          "detail": {
+            "lemma": "than",
+            "ipa": "/ðən; ðæn/",
+            "pos": "conj.; prep.",
+            "common": "比；用于比较",
+            "context": "比；用于比较",
+            "phrase": {
+              "text": "perform better than others",
+              "meaning": "比其他人表现得更好"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w054",
+          "surface": "others",
+          "start": 372,
+          "end": 378,
+          "detail": {
+            "lemma": "other",
+            "ipa": "/ˈʌðərz/",
+            "pos": "pron.",
+            "common": "其他人",
+            "context": "其他人，用于与前文提到的人作比较",
+            "phrase": {
+              "text": "perform better than others",
+              "meaning": "比其他人表现得更好"
+            },
+            "form": "原形：other"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w055",
+          "surface": "in",
+          "start": 379,
+          "end": 381,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……内；在……方面",
+            "context": "在……中；在……方面，具体由所在搭配确定",
+            "phrase": {
+              "text": "in terms of",
+              "meaning": "在……方面"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w056",
+          "surface": "terms",
+          "start": 382,
+          "end": 387,
+          "detail": {
+            "lemma": "term",
+            "ipa": "/tɜːrmz/",
+            "pos": "n. 复数",
+            "common": "方面；术语；条件",
+            "context": "方面，在 in terms of 中表示“在……方面”",
+            "phrase": {
+              "text": "in terms of",
+              "meaning": "在……方面"
+            },
+            "form": "原形：term"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w057",
+          "surface": "of",
+          "start": 388,
+          "end": 390,
+          "detail": {
+            "lemma": "of",
+            "ipa": "/əv; ʌv/",
+            "pos": "prep.",
+            "common": "的；属于；关于",
+            "context": "的；关于，用于连接名词与说明成分",
+            "phrase": {
+              "text": "in terms of",
+              "meaning": "在……方面"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w058",
+          "surface": "personal",
+          "start": 391,
+          "end": 399,
+          "detail": {
+            "lemma": "personal",
+            "ipa": "/ˈpɜːrsənəl/",
+            "pos": "adj.",
+            "common": "个人的",
+            "context": "个人的",
+            "phrase": {
+              "text": "personal growth",
+              "meaning": "个人成长"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w059",
+          "surface": "growth",
+          "start": 400,
+          "end": 406,
+          "detail": {
+            "lemma": "growth",
+            "ipa": "/ɡroʊθ/",
+            "pos": "n.",
+            "common": "增长；成长；发展",
+            "context": "成长，在 personal growth 中指个人成长",
+            "phrase": {
+              "text": "personal growth",
+              "meaning": "个人成长"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w060",
+          "surface": "career",
+          "start": 408,
+          "end": 414,
+          "detail": {
+            "lemma": "career",
+            "ipa": "/kəˈrɪr/",
+            "pos": "n.",
+            "common": "职业；事业",
+            "context": "职业；事业，在 career development 中指职业发展",
+            "phrase": {
+              "text": "career development",
+              "meaning": "职业发展"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w061",
+          "surface": "development",
+          "start": 415,
+          "end": 426,
+          "detail": {
+            "lemma": "development",
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展，具体指职业发展或可持续发展",
+            "phrase": {
+              "text": "career development",
+              "meaning": "职业发展"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w062",
+          "surface": "and",
+          "start": 427,
+          "end": 430,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列的成分"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w063",
+          "surface": "quality",
+          "start": 431,
+          "end": 438,
+          "detail": {
+            "lemma": "quality",
+            "ipa": "/ˈkwɑːləti/",
+            "pos": "n.",
+            "common": "质量；品质",
+            "context": "质量，在 quality of life 中表示生活质量",
+            "phrase": {
+              "text": "quality of life",
+              "meaning": "生活质量"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w064",
+          "surface": "of",
+          "start": 439,
+          "end": 441,
+          "detail": {
+            "lemma": "of",
+            "ipa": "/əv; ʌv/",
+            "pos": "prep.",
+            "common": "的；属于；关于",
+            "context": "的；关于，用于连接名词与说明成分",
+            "phrase": {
+              "text": "quality of life",
+              "meaning": "生活质量"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w065",
+          "surface": "life",
+          "start": 442,
+          "end": 446,
+          "detail": {
+            "lemma": "life",
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生活；生命",
+            "context": "生活，在 quality of life 中指生活质量",
+            "phrase": {
+              "text": "quality of life",
+              "meaning": "生活质量"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w066",
+          "surface": "For",
+          "start": 448,
+          "end": 451,
+          "detail": {
+            "lemma": "for",
+            "ipa": "/fər; fɔːr/",
+            "pos": "prep.",
+            "common": "对于；为了；对应于",
+            "context": "对于；为了，具体由所在搭配确定",
+            "phrase": {
+              "text": "For example",
+              "meaning": "例如"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w067",
+          "surface": "example",
+          "start": 452,
+          "end": 459,
+          "detail": {
+            "lemma": "example",
+            "ipa": "/ɪɡˈzæmpəl/",
+            "pos": "n.",
+            "common": "例子；实例",
+            "context": "例子；实例",
+            "phrase": {
+              "text": "For example",
+              "meaning": "例如"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w068",
+          "surface": "in",
+          "start": 461,
+          "end": 463,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……内；在……方面",
+            "context": "在……中；在……方面，具体由所在搭配确定"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w069",
+          "surface": "an",
+          "start": 464,
+          "end": 466,
+          "detail": {
+            "lemma": "an",
+            "ipa": "/ən; æn/",
+            "pos": "art.",
+            "common": "一；一个",
+            "context": "一；一个，用于元音音素开头的词前"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w070",
+          "surface": "online",
+          "start": 467,
+          "end": 473,
+          "detail": {
+            "lemma": "online",
+            "ipa": "/ˌɑːnˈlaɪn/",
+            "pos": "adj.; adv.",
+            "common": "在线的；在线地",
+            "context": "在线的；在线地"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w071",
+          "surface": "group",
+          "start": 474,
+          "end": 479,
+          "detail": {
+            "lemma": "group",
+            "ipa": "/ɡruːp/",
+            "pos": "n.",
+            "common": "小组；群体",
+            "context": "小组；群体",
+            "phrase": {
+              "text": "group discussion",
+              "meaning": "小组讨论"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w072",
+          "surface": "discussion",
+          "start": 480,
+          "end": 490,
+          "detail": {
+            "lemma": "discussion",
+            "ipa": "/dɪˈskʌʃən/",
+            "pos": "n.",
+            "common": "讨论；论述",
+            "context": "讨论，指同学之间的小组交流",
+            "phrase": {
+              "text": "group discussion",
+              "meaning": "小组讨论"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w073",
+          "surface": "this",
+          "start": 492,
+          "end": 496,
+          "detail": {
+            "lemma": "this",
+            "ipa": "/ðɪs/",
+            "pos": "det.; pron.",
+            "common": "这个；这种",
+            "context": "这；这一，指前文提到的内容"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w074",
+          "surface": "can",
+          "start": 497,
+          "end": 500,
+          "detail": {
+            "lemma": "can",
+            "ipa": "/kən; kæn/",
+            "pos": "modal v.",
+            "common": "能；可以；可能",
+            "context": "能够；可以，表示能力或可能性"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w075",
+          "surface": "help",
+          "start": 501,
+          "end": 505,
+          "detail": {
+            "lemma": "help",
+            "ipa": "/help/",
+            "pos": "v.",
+            "common": "帮助",
+            "context": "帮助，指有助于学习或实践"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w076",
+          "surface": "a",
+          "start": 506,
+          "end": 507,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个（不定冠词）",
+            "context": "一；一个，用于泛指某个人、事物或某种现象"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w077",
+          "surface": "student",
+          "start": 508,
+          "end": 515,
+          "detail": {
+            "lemma": "student",
+            "ipa": "/ˈstuːdənt/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w078",
+          "surface": "apply",
+          "start": 516,
+          "end": 521,
+          "detail": {
+            "lemma": "apply",
+            "ipa": "/əˈplaɪ/",
+            "pos": "v.",
+            "common": "应用；运用",
+            "context": "应用；运用",
+            "phrase": {
+              "text": "apply a formula to a problem",
+              "meaning": "将公式用于一道题目"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w079",
+          "surface": "a",
+          "start": 522,
+          "end": 523,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个（不定冠词）",
+            "context": "一；一个，用于泛指某个人、事物或某种现象",
+            "phrase": {
+              "text": "apply a formula to a problem",
+              "meaning": "将公式用于一道题目"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w080",
+          "surface": "formula",
+          "start": 524,
+          "end": 531,
+          "detail": {
+            "lemma": "formula",
+            "ipa": "/ˈfɔːrmjələ/",
+            "pos": "n.",
+            "common": "公式",
+            "context": "公式",
+            "phrase": {
+              "text": "apply a formula to a problem",
+              "meaning": "将公式用于一道题目"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w081",
+          "surface": "to",
+          "start": 532,
+          "end": 534,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "介词，连接动作所指向的对象或内容",
+            "phrase": {
+              "text": "apply a formula to a problem",
+              "meaning": "将公式用于一道题目"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w082",
+          "surface": "a",
+          "start": 535,
+          "end": 536,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个（不定冠词）",
+            "context": "一；一个，用于泛指某个人、事物或某种现象",
+            "phrase": {
+              "text": "apply a formula to a problem",
+              "meaning": "将公式用于一道题目"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w083",
+          "surface": "problem",
+          "start": 537,
+          "end": 544,
+          "detail": {
+            "lemma": "problem",
+            "ipa": "/ˈprɑːbləm/",
+            "pos": "n.",
+            "common": "问题；难题",
+            "context": "问题；难题",
+            "phrase": {
+              "text": "apply a formula to a problem",
+              "meaning": "将公式用于一道题目"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w084",
+          "surface": "identify",
+          "start": 546,
+          "end": 554,
+          "detail": {
+            "lemma": "identify",
+            "ipa": "/aɪˈdentɪfaɪ/",
+            "pos": "v.",
+            "common": "识别；找出",
+            "context": "识别；找出",
+            "phrase": {
+              "text": "identify mistakes",
+              "meaning": "找出错误"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w085",
+          "surface": "mistakes",
+          "start": 555,
+          "end": 563,
+          "detail": {
+            "lemma": "mistake",
+            "ipa": "/mɪˈsteɪks/",
+            "pos": "n. 复数",
+            "common": "错误",
+            "context": "错误",
+            "phrase": {
+              "text": "identify mistakes",
+              "meaning": "找出错误"
+            },
+            "form": "原形：mistake"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w086",
+          "surface": "and",
+          "start": 564,
+          "end": 567,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列的成分"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w087",
+          "surface": "revise",
+          "start": 568,
+          "end": 574,
+          "detail": {
+            "lemma": "revise",
+            "ipa": "/rɪˈvaɪz/",
+            "pos": "v.",
+            "common": "修改；修正",
+            "context": "修改；修正",
+            "phrase": {
+              "text": "revise solutions",
+              "meaning": "修改解题方案"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w088",
+          "surface": "solutions",
+          "start": 575,
+          "end": 584,
+          "detail": {
+            "lemma": "solution",
+            "ipa": "/səˈluːʃənz/",
+            "pos": "n. 复数",
+            "common": "解决办法；解题方案",
+            "context": "解决办法；解题方案",
+            "phrase": {
+              "text": "revise solutions",
+              "meaning": "修改解题方案"
+            },
+            "form": "原形：solution"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w089",
+          "surface": "while",
+          "start": 585,
+          "end": 590,
+          "detail": {
+            "lemma": "while",
+            "ipa": "/waɪl/",
+            "pos": "conj.",
+            "common": "同时；当……时；然而",
+            "context": "当……时；与此同时"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w090",
+          "surface": "working",
+          "start": 591,
+          "end": 598,
+          "detail": {
+            "lemma": "work",
+            "ipa": "/ˈwɜːrkɪŋ/",
+            "pos": "v. -ing形式",
+            "common": "工作；合作处理",
+            "context": "工作；合作处理",
+            "phrase": {
+              "text": "working together",
+              "meaning": "共同合作"
+            },
+            "form": "原形：work"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w091",
+          "surface": "together",
+          "start": 599,
+          "end": 607,
+          "detail": {
+            "lemma": "together",
+            "ipa": "/təˈɡeðər/",
+            "pos": "adv.",
+            "common": "一起；共同；综合起来",
+            "context": "一起；共同；综合起来",
+            "phrase": {
+              "text": "working together",
+              "meaning": "共同合作"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w092",
+          "surface": "on",
+          "start": 608,
+          "end": 610,
+          "detail": {
+            "lemma": "on",
+            "ipa": "/ɑːn/",
+            "pos": "prep.",
+            "common": "在……上；关于；处于",
+            "context": "在……上；对于，具体由所在搭配确定"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w093",
+          "surface": "a",
+          "start": 611,
+          "end": 612,
+          "detail": {
+            "lemma": "a",
+            "ipa": "/ə; eɪ/",
+            "pos": "art.",
+            "common": "一；一个（不定冠词）",
+            "context": "一；一个，用于泛指某个人、事物或某种现象"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w094",
+          "surface": "difficult",
+          "start": 613,
+          "end": 622,
+          "detail": {
+            "lemma": "difficult",
+            "ipa": "/ˈdɪfɪkəlt/",
+            "pos": "adj.",
+            "common": "困难的；有难度的",
+            "context": "困难的；有难度的"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-021-w095",
+          "surface": "task",
+          "start": 623,
+          "end": 627,
+          "detail": {
+            "lemma": "task",
+            "ipa": "/tæsk/",
+            "pos": "n.",
+            "common": "任务",
+            "context": "任务"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prediction-8-wordblock-022",
+      "text": "Taken together, the discussion above highlights both the importance of learning through practice and reflection and the need for sustained practical commitment. The key is to translate this recognition into practice. In this way, the benefits can be more fully realized over time.",
+      "textSha256": "3be9c4faeeb125a63993fac045ce8b94c108450cb7ca45983caafc4343ba0f93",
+      "items": [
+        {
+          "id": "prediction-8-wordblock-022-w001",
+          "surface": "Taken",
+          "start": 0,
+          "end": 5,
+          "detail": {
+            "lemma": "take",
+            "ipa": "/ˈteɪkən/",
+            "pos": "v. 过去分词",
+            "common": "考虑；拿；取",
+            "context": "与 together 连用，表示综合考虑前面的内容",
+            "phrase": {
+              "text": "Taken together",
+              "meaning": "综合来看"
+            },
+            "form": "原形：take"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w002",
+          "surface": "together",
+          "start": 6,
+          "end": 14,
+          "detail": {
+            "lemma": "together",
+            "ipa": "/təˈɡeðər/",
+            "pos": "adv.",
+            "common": "一起；共同；综合起来",
+            "context": "一起；共同；综合起来",
+            "phrase": {
+              "text": "Taken together",
+              "meaning": "综合来看"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w003",
+          "surface": "the",
+          "start": 16,
+          "end": 19,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定已知或明确所指的人和事物，通常不单独翻译",
+            "phrase": {
+              "text": "the discussion above",
+              "meaning": "上述论述"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w004",
+          "surface": "discussion",
+          "start": 20,
+          "end": 30,
+          "detail": {
+            "lemma": "discussion",
+            "ipa": "/dɪˈskʌʃən/",
+            "pos": "n.",
+            "common": "讨论；论述",
+            "context": "论述，指本文上面已经讨论的内容",
+            "phrase": {
+              "text": "the discussion above",
+              "meaning": "上述论述"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w005",
+          "surface": "above",
+          "start": 31,
+          "end": 36,
+          "detail": {
+            "lemma": "above",
+            "ipa": "/əˈbʌv/",
+            "pos": "adv.",
+            "common": "在上面；前文提到的",
+            "context": "前面提到的，指上文的论述或话题",
+            "phrase": {
+              "text": "the discussion above",
+              "meaning": "上述论述"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w006",
+          "surface": "highlights",
+          "start": 37,
+          "end": 47,
+          "detail": {
+            "lemma": "highlight",
+            "ipa": "/ˈhaɪlaɪts/",
+            "pos": "v.",
+            "common": "强调；突出",
+            "context": "强调；突出",
+            "form": "原形：highlight"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w007",
+          "surface": "both",
+          "start": 48,
+          "end": 52,
+          "detail": {
+            "lemma": "both",
+            "ipa": "/boʊθ/",
+            "pos": "限定词；连词",
+            "common": "两者都；和……都",
+            "context": "两者都。在 both ... and ... 中同时强调两方面",
+            "phrase": {
+              "text": "both the importance of",
+              "meaning": "既强调……的重要性"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w008",
+          "surface": "the",
+          "start": 53,
+          "end": 56,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定已知或明确所指的人和事物，通常不单独翻译",
+            "phrase": {
+              "text": "both the importance of",
+              "meaning": "既强调……的重要性"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w009",
+          "surface": "importance",
+          "start": 57,
+          "end": 67,
+          "detail": {
+            "lemma": "importance",
+            "ipa": "/ɪmˈpɔːrtəns/",
+            "pos": "n.",
+            "common": "重要性",
+            "context": "重要性",
+            "phrase": {
+              "text": "both the importance of",
+              "meaning": "既强调……的重要性"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w010",
+          "surface": "of",
+          "start": 68,
+          "end": 70,
+          "detail": {
+            "lemma": "of",
+            "ipa": "/əv; ʌv/",
+            "pos": "prep.",
+            "common": "的；属于；关于",
+            "context": "的；关于，用于连接名词与说明成分",
+            "phrase": {
+              "text": "both the importance of",
+              "meaning": "既强调……的重要性"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w011",
+          "surface": "learning",
+          "start": 71,
+          "end": 79,
+          "detail": {
+            "lemma": "learn",
+            "ipa": "/lɜːrnɪŋ/",
+            "pos": "n.",
+            "common": "学习；学会；得知",
+            "context": "学习，强调学习过程与方式",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            },
+            "form": "原形：learn"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w012",
+          "surface": "through",
+          "start": 80,
+          "end": 87,
+          "detail": {
+            "lemma": "through",
+            "ipa": "/θruː/",
+            "pos": "prep.",
+            "common": "通过；凭借",
+            "context": "通过；凭借",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w013",
+          "surface": "practice",
+          "start": 88,
+          "end": 96,
+          "detail": {
+            "lemma": "practice",
+            "ipa": "/ˈpræktɪs/",
+            "pos": "n.",
+            "common": "实践；练习",
+            "context": "实践；练习",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w014",
+          "surface": "and",
+          "start": 97,
+          "end": 100,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列的成分",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w015",
+          "surface": "reflection",
+          "start": 101,
+          "end": 111,
+          "detail": {
+            "lemma": "reflection",
+            "ipa": "/rɪˈflekʃən/",
+            "pos": "n.",
+            "common": "反思；思考",
+            "context": "反思；思考",
+            "phrase": {
+              "text": "learning through practice and reflection",
+              "meaning": "通过实践与反思进行学习"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w016",
+          "surface": "and",
+          "start": 112,
+          "end": 115,
+          "detail": {
+            "lemma": "and",
+            "ipa": "/ənd; ænd/",
+            "pos": "conj.",
+            "common": "和；并且",
+            "context": "和；并且，连接并列的成分"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w017",
+          "surface": "the",
+          "start": 116,
+          "end": 119,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定已知或明确所指的人和事物，通常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w018",
+          "surface": "need",
+          "start": 120,
+          "end": 124,
+          "detail": {
+            "lemma": "need",
+            "ipa": "/niːd/",
+            "pos": "n.",
+            "common": "需要；需求",
+            "context": "需要，指持续进行实践的必要性"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w019",
+          "surface": "for",
+          "start": 125,
+          "end": 128,
+          "detail": {
+            "lemma": "for",
+            "ipa": "/fər; fɔːr/",
+            "pos": "prep.",
+            "common": "对于；为了；对应于",
+            "context": "对于；为了，具体由所在搭配确定"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w020",
+          "surface": "sustained",
+          "start": 129,
+          "end": 138,
+          "detail": {
+            "lemma": "sustain",
+            "ipa": "/səˈsteɪnd/",
+            "pos": "adj.",
+            "common": "持续的；持久的",
+            "context": "持续的，指持续投入实践",
+            "phrase": {
+              "text": "sustained practical commitment",
+              "meaning": "持续投入实践"
+            },
+            "form": "原形：sustain"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w021",
+          "surface": "practical",
+          "start": 139,
+          "end": 148,
+          "detail": {
+            "lemma": "practical",
+            "ipa": "/ˈpræktɪkəl/",
+            "pos": "adj.",
+            "common": "实践的；实际的",
+            "context": "实践的；实际的",
+            "phrase": {
+              "text": "sustained practical commitment",
+              "meaning": "持续投入实践"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w022",
+          "surface": "commitment",
+          "start": 149,
+          "end": 159,
+          "detail": {
+            "lemma": "commitment",
+            "ipa": "/kəˈmɪtmənt/",
+            "pos": "n.",
+            "common": "投入；承诺",
+            "context": "投入，指持续付诸实践的努力",
+            "phrase": {
+              "text": "sustained practical commitment",
+              "meaning": "持续投入实践"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w023",
+          "surface": "The",
+          "start": 161,
+          "end": 164,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定已知或明确所指的人和事物，通常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w024",
+          "surface": "key",
+          "start": 165,
+          "end": 168,
+          "detail": {
+            "lemma": "key",
+            "ipa": "/kiː/",
+            "pos": "n.",
+            "common": "关键；钥匙",
+            "context": "关键，在 the key is to ... 中引出落实方法"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w025",
+          "surface": "is",
+          "start": 169,
+          "end": 171,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/ɪz/",
+            "pos": "v.",
+            "common": "是；be的第三人称单数形式",
+            "context": "be 的现在时第三人称单数形式，表示状态或构成进行时、被动语态",
+            "form": "原形：be"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w026",
+          "surface": "to",
+          "start": 172,
+          "end": 174,
+          "detail": {
+            "lemma": "to",
+            "ipa": "/tuː/",
+            "pos": "prep.; 不定式标记",
+            "common": "向；到；引出动词不定式",
+            "context": "动词不定式标记，后接动词原形"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w027",
+          "surface": "translate",
+          "start": 175,
+          "end": 184,
+          "detail": {
+            "lemma": "translate",
+            "ipa": "/trænsˈleɪt/",
+            "pos": "v.",
+            "common": "转化；翻译",
+            "context": "转化，在 translate ... into practice 中指把认识付诸实践",
+            "phrase": {
+              "text": "translate this recognition into practice",
+              "meaning": "把这一认识转化为实践"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w028",
+          "surface": "this",
+          "start": 185,
+          "end": 189,
+          "detail": {
+            "lemma": "this",
+            "ipa": "/ðɪs/",
+            "pos": "det.; pron.",
+            "common": "这个；这种",
+            "context": "这；这一，指前文提到的内容",
+            "phrase": {
+              "text": "translate this recognition into practice",
+              "meaning": "把这一认识转化为实践"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w029",
+          "surface": "recognition",
+          "start": 190,
+          "end": 201,
+          "detail": {
+            "lemma": "recognition",
+            "ipa": "/ˌrekəɡˈnɪʃən/",
+            "pos": "n.",
+            "common": "认识；认可",
+            "context": "认识，指对主题重要性的认识",
+            "phrase": {
+              "text": "translate this recognition into practice",
+              "meaning": "把这一认识转化为实践"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w030",
+          "surface": "into",
+          "start": 202,
+          "end": 206,
+          "detail": {
+            "lemma": "into",
+            "ipa": "/ˈɪntuː/",
+            "pos": "prep.",
+            "common": "进入；对……；到……里面",
+            "context": "进入；转为，常与 put 或 translate 组成“落实、转化为”",
+            "phrase": {
+              "text": "translate this recognition into practice",
+              "meaning": "把这一认识转化为实践"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w031",
+          "surface": "practice",
+          "start": 207,
+          "end": 215,
+          "detail": {
+            "lemma": "practice",
+            "ipa": "/ˈpræktɪs/",
+            "pos": "n.",
+            "common": "实践；练习",
+            "context": "实践；练习",
+            "phrase": {
+              "text": "translate this recognition into practice",
+              "meaning": "把这一认识转化为实践"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w032",
+          "surface": "In",
+          "start": 217,
+          "end": 219,
+          "detail": {
+            "lemma": "in",
+            "ipa": "/ɪn/",
+            "pos": "prep.",
+            "common": "在……内；在……方面",
+            "context": "在……中；在……方面，具体由所在搭配确定",
+            "phrase": {
+              "text": "In this way",
+              "meaning": "通过这种方式"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w033",
+          "surface": "this",
+          "start": 220,
+          "end": 224,
+          "detail": {
+            "lemma": "this",
+            "ipa": "/ðɪs/",
+            "pos": "det.; pron.",
+            "common": "这个；这种",
+            "context": "这；这一，指前文提到的内容",
+            "phrase": {
+              "text": "In this way",
+              "meaning": "通过这种方式"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w034",
+          "surface": "way",
+          "start": 225,
+          "end": 228,
+          "detail": {
+            "lemma": "way",
+            "ipa": "/weɪ/",
+            "pos": "n.",
+            "common": "方式；方法",
+            "context": "方式；方法",
+            "phrase": {
+              "text": "In this way",
+              "meaning": "通过这种方式"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w035",
+          "surface": "the",
+          "start": 230,
+          "end": 233,
+          "detail": {
+            "lemma": "the",
+            "ipa": "/ðə; ðiː/",
+            "pos": "art.",
+            "common": "这；该（定冠词）",
+            "context": "定冠词，限定已知或明确所指的人和事物，通常不单独翻译"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w036",
+          "surface": "benefits",
+          "start": 234,
+          "end": 242,
+          "detail": {
+            "lemma": "benefit",
+            "ipa": "/ˈbenɪfɪts/",
+            "pos": "n.",
+            "common": "好处；益处；利益",
+            "context": "益处，指本题所讨论的做法带来的好处",
+            "form": "原形：benefit"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w037",
+          "surface": "can",
+          "start": 243,
+          "end": 246,
+          "detail": {
+            "lemma": "can",
+            "ipa": "/kən; kæn/",
+            "pos": "modal v.",
+            "common": "能；可以；可能",
+            "context": "能够；可以，表示能力或可能性"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w038",
+          "surface": "be",
+          "start": 247,
+          "end": 249,
+          "detail": {
+            "lemma": "be",
+            "ipa": "/biː/",
+            "pos": "v.; aux.",
+            "common": "是；成为；构成被动或进行时",
+            "context": "be 动词原形，表示状态或与过去分词构成被动语态"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w039",
+          "surface": "more",
+          "start": 250,
+          "end": 254,
+          "detail": {
+            "lemma": "more",
+            "ipa": "/mɔːr/",
+            "pos": "adv.; det.",
+            "common": "更；更多",
+            "context": "更；更多，表示程度或数量的增加",
+            "phrase": {
+              "text": "more fully realized",
+              "meaning": "得到更充分的实现"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w040",
+          "surface": "fully",
+          "start": 255,
+          "end": 260,
+          "detail": {
+            "lemma": "fully",
+            "ipa": "/ˈfʊli/",
+            "pos": "adv.",
+            "common": "充分地；完全地",
+            "context": "充分地，指益处得到充分实现",
+            "phrase": {
+              "text": "more fully realized",
+              "meaning": "得到更充分的实现"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w041",
+          "surface": "realized",
+          "start": 261,
+          "end": 269,
+          "detail": {
+            "lemma": "realize",
+            "ipa": "/ˈriːəlaɪzd/",
+            "pos": "v.",
+            "common": "实现；意识到",
+            "context": "实现，指益处得到充分实现",
+            "phrase": {
+              "text": "more fully realized",
+              "meaning": "得到更充分的实现"
+            },
+            "form": "原形：realize"
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w042",
+          "surface": "over",
+          "start": 270,
+          "end": 274,
+          "detail": {
+            "lemma": "over",
+            "ipa": "/ˈoʊvər/",
+            "pos": "prep.",
+            "common": "在……期间；随着",
+            "context": "随着；经过，在 over time 中表示随着时间推移",
+            "phrase": {
+              "text": "over time",
+              "meaning": "随着时间推移"
+            }
+          }
+        },
+        {
+          "id": "prediction-8-wordblock-022-w043",
+          "surface": "time",
+          "start": 275,
+          "end": 279,
+          "detail": {
+            "lemma": "time",
+            "ipa": "/taɪm/",
+            "pos": "n.",
+            "common": "时间；次数",
+            "context": "时间，在 over time 中表示随着时间推移",
+            "phrase": {
+              "text": "over time",
+              "meaning": "随着时间推移"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

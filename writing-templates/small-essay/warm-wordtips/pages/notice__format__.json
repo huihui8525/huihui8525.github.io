@@ -1,0 +1,109 @@
+{
+  "version": "20260911-small-warm1",
+  "route": "/baoge/reading-review/writing-templates/small-essay/notice/format/",
+  "sources": [],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "Notice",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "Notice",
+          "lemma": "notice",
+          "id": "w0-0",
+          "detail": {
+            "ipa": "/ˈnoʊtɪs/",
+            "pos": "n.",
+            "common": "通知；告示；注意",
+            "context": "通知。此处用于“Notice”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "May 1st, 2026",
+      "kind": "sentence",
+      "items": []
+    },
+    {
+      "index": 2,
+      "text": "The Student Union",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 11,
+          "surface": "Student",
+          "lemma": "student",
+          "id": "w2-4",
+          "detail": {
+            "ipa": "/ˈstuːdənt/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生。本处 The Student Union 表示“学生会”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 12,
+          "end": 17,
+          "surface": "Union",
+          "lemma": "union",
+          "id": "w2-12",
+          "detail": {
+            "ipa": "/ˈjuːnjən/",
+            "pos": "n.",
+            "common": "联合；协会；工会",
+            "context": "联合。本处 The Student Union 表示“学生会”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "落款：题干有机构名就直接使用；无机构名时，可以写 The Student Union。",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 29,
+          "end": 36,
+          "surface": "Student",
+          "lemma": "student",
+          "id": "w3-29",
+          "detail": {
+            "ipa": "/ˈstuːdənt/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生。本处 The Student Union 表示“学生会”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 37,
+          "end": 42,
+          "surface": "Union",
+          "lemma": "union",
+          "id": "w3-37",
+          "detail": {
+            "ipa": "/ˈjuːnjən/",
+            "pos": "n.",
+            "common": "联合；协会；工会",
+            "context": "联合。本处 The Student Union 表示“学生会”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    }
+  ]
+}

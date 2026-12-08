@@ -1,0 +1,1265 @@
+{
+  "version": "20260911-small-warm1",
+  "route": "/baoge/reading-review/writing-templates/small-essay/letter/body/opening/",
+  "sources": [],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "I am Li Ming, a student of our university, and",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 16,
+          "end": 23,
+          "surface": "student",
+          "lemma": "student",
+          "id": "w0-16",
+          "detail": {
+            "ipa": "/ˈstuːdənt/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生。本处 a student of our university 表示“我们学校的一名学生”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 31,
+          "end": 41,
+          "surface": "university",
+          "lemma": "university",
+          "id": "w0-31",
+          "detail": {
+            "ipa": "/ˌjuːnɪˈvɜːrsəti/",
+            "pos": "n.",
+            "common": "大学",
+            "context": "大学。本处 a student of our university 表示“我们学校的一名学生”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "I am Li Ming, the president of the Student Union, and",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 18,
+          "end": 27,
+          "surface": "president",
+          "lemma": "president",
+          "id": "w1-18",
+          "detail": {
+            "ipa": "/ˈprezɪdənt/",
+            "pos": "n.",
+            "common": "主席；会长；总统",
+            "context": "主席。本处 the president of the Student Union 表示“学生会主席”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 35,
+          "end": 42,
+          "surface": "Student",
+          "lemma": "student",
+          "id": "w1-35",
+          "detail": {
+            "ipa": "/ˈstuːdənt/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生。本处 the president of the Student Union 表示“学生会主席”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 43,
+          "end": 48,
+          "surface": "Union",
+          "lemma": "union",
+          "id": "w1-43",
+          "detail": {
+            "ipa": "/ˈjuːnjən/",
+            "pos": "n.",
+            "common": "联合；协会；工会",
+            "context": "联合。本处 the president of the Student Union 表示“学生会主席”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "I am Li Ming, a student/a fan/customer who 定从..., and",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 16,
+          "end": 23,
+          "surface": "student",
+          "lemma": "student",
+          "id": "w2-16",
+          "detail": {
+            "ipa": "/ˈstuːdənt/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生。此处用于“a student/a fan”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 26,
+          "end": 29,
+          "surface": "fan",
+          "lemma": "fan",
+          "id": "w2-26",
+          "detail": {
+            "ipa": "/fæn/",
+            "pos": "n.",
+            "common": "爱好者；迷；风扇",
+            "context": "爱好者。此处用于“a fan/customer who”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 30,
+          "end": 38,
+          "surface": "customer",
+          "lemma": "customer",
+          "id": "w2-30",
+          "detail": {
+            "ipa": "/ˈkʌstəmər/",
+            "pos": "n.",
+            "common": "顾客；客户",
+            "context": "顾客。此处用于“fan/customer who 定从..., and”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "I am very glad/sorry that...（题干信息）, and",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 5,
+          "end": 9,
+          "surface": "very",
+          "lemma": "very",
+          "id": "w3-5",
+          "detail": {
+            "ipa": "/ˈveri/",
+            "pos": "adv.",
+            "common": "非常；很",
+            "context": "非常。此处用于“am very glad/sorry”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "glad",
+          "lemma": "glad",
+          "id": "w3-10",
+          "detail": {
+            "ipa": "/ɡlæd/",
+            "pos": "adj.",
+            "common": "高兴的；乐意的",
+            "context": "高兴的。此处用于“very glad/sorry that”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 15,
+          "end": 20,
+          "surface": "sorry",
+          "lemma": "sorry",
+          "id": "w3-15",
+          "detail": {
+            "ipa": "/ˈsɑːri/",
+            "pos": "adj.",
+            "common": "抱歉的；遗憾的",
+            "context": "抱歉的。此处用于“glad/sorry that...（题干信息）, and”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "I am very glad/sorry to hear/know/receive...（题干信息）, and",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 5,
+          "end": 9,
+          "surface": "very",
+          "lemma": "very",
+          "id": "w4-5",
+          "detail": {
+            "ipa": "/ˈveri/",
+            "pos": "adv.",
+            "common": "非常；很",
+            "context": "非常。此处用于“am very glad/sorry”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "glad",
+          "lemma": "glad",
+          "id": "w4-10",
+          "detail": {
+            "ipa": "/ɡlæd/",
+            "pos": "adj.",
+            "common": "高兴的；乐意的",
+            "context": "高兴的。此处用于“very glad/sorry to”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 15,
+          "end": 20,
+          "surface": "sorry",
+          "lemma": "sorry",
+          "id": "w4-15",
+          "detail": {
+            "ipa": "/ˈsɑːri/",
+            "pos": "adj.",
+            "common": "抱歉的；遗憾的",
+            "context": "抱歉的。此处用于“glad/sorry to hear”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 24,
+          "end": 28,
+          "surface": "hear",
+          "lemma": "hear",
+          "id": "w4-24",
+          "detail": {
+            "ipa": "/hɪr/",
+            "pos": "v.",
+            "common": "听见；听说；得知",
+            "context": "听见。此处用于“to hear/know/receive”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 29,
+          "end": 33,
+          "surface": "know",
+          "lemma": "know",
+          "id": "w4-29",
+          "detail": {
+            "ipa": "/noʊ/",
+            "pos": "v.",
+            "common": "知道；了解",
+            "context": "知道。此处用于“hear/know/receive...（题干信息）, and”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 34,
+          "end": 41,
+          "surface": "receive",
+          "lemma": "receive",
+          "id": "w4-34",
+          "detail": {
+            "ipa": "/rɪˈsiːv/",
+            "pos": "v.",
+            "common": "收到；接收",
+            "context": "收到；指收到对方来信、邮件、视频或其他材料。此处用于“know/receive...（题干信息）, and”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "I am very glad that this letter has found its way to your attention, and",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 5,
+          "end": 9,
+          "surface": "very",
+          "lemma": "very",
+          "id": "w5-5",
+          "detail": {
+            "ipa": "/ˈveri/",
+            "pos": "adv.",
+            "common": "非常；很",
+            "context": "非常。此处用于“am very glad that”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "glad",
+          "lemma": "glad",
+          "id": "w5-10",
+          "detail": {
+            "ipa": "/ɡlæd/",
+            "pos": "adj.",
+            "common": "高兴的；乐意的",
+            "context": "高兴的。此处用于“very glad that this”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 25,
+          "end": 31,
+          "surface": "letter",
+          "lemma": "letter",
+          "id": "w5-25",
+          "detail": {
+            "ipa": "/ˈletər/",
+            "pos": "n.",
+            "common": "信；字母",
+            "context": "信。此处用于“this letter has found”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "surface": "found",
+          "lemma": "find",
+          "id": "w5-36",
+          "detail": {
+            "ipa": "/faʊnd/",
+            "pos": "v.",
+            "common": "找到；发现",
+            "context": "送到、到达；find its way to 表示最终到达某处，此处指信件获得关注。本处 has found its way to your attention 表示“送到你眼前并受到你的关注，表示你读到了这封信”。",
+            "form": "find 的不规则变化形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 46,
+          "end": 49,
+          "surface": "way",
+          "lemma": "way",
+          "id": "w5-46",
+          "detail": {
+            "ipa": "/weɪ/",
+            "pos": "n.",
+            "common": "方式；方法；道路；方向",
+            "context": "方式。本处 has found its way to your attention 表示“送到你眼前并受到你的关注，表示你读到了这封信”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 58,
+          "end": 67,
+          "surface": "attention",
+          "lemma": "attention",
+          "id": "w5-58",
+          "detail": {
+            "ipa": "/əˈtenʃən/",
+            "pos": "n.",
+            "common": "注意；关注；处理",
+            "context": "注意。本处 has found its way to your attention 表示“送到你眼前并受到你的关注，表示你读到了这封信”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "I am writing this letter/this email",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 5,
+          "end": 12,
+          "surface": "writing",
+          "lemma": "write",
+          "id": "w6-5",
+          "detail": {
+            "ipa": "/ˈraɪtɪŋ/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。本处 am writing this letter 表示“写这封信，接下来说明写信目的”。",
+            "form": "write 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 18,
+          "end": 24,
+          "surface": "letter",
+          "lemma": "letter",
+          "id": "w6-18",
+          "detail": {
+            "ipa": "/ˈletər/",
+            "pos": "n.",
+            "common": "信；字母",
+            "context": "信。本处 am writing this letter 表示“写这封信，接下来说明写信目的”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 30,
+          "end": 35,
+          "surface": "email",
+          "lemma": "email",
+          "id": "w6-30",
+          "detail": {
+            "ipa": "/ˈiːmeɪl/",
+            "pos": "n.",
+            "common": "电子邮件",
+            "context": "电子邮件。此处用于“this email”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Thanks for your email.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "Thanks",
+          "lemma": "thanks",
+          "id": "w7-0",
+          "detail": {
+            "ipa": "/θæŋks/",
+            "pos": "n.",
+            "common": "感谢；谢意",
+            "context": "感谢。本处 Thanks for your email 表示“感谢你的邮件”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 16,
+          "end": 21,
+          "surface": "email",
+          "lemma": "email",
+          "id": "w7-16",
+          "detail": {
+            "ipa": "/ˈiːmeɪl/",
+            "pos": "n.",
+            "common": "电子邮件",
+            "context": "电子邮件。本处 Thanks for your email 表示“感谢你的邮件”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "I would be happy to share some details/suggestions with you.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 11,
+          "end": 16,
+          "surface": "happy",
+          "lemma": "happy",
+          "id": "w8-11",
+          "detail": {
+            "ipa": "/ˈhæpi/",
+            "pos": "adj.",
+            "common": "高兴的；乐意的",
+            "context": "高兴的。本处 happy to share some details 表示“乐意分享一些具体信息”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 20,
+          "end": 25,
+          "surface": "share",
+          "lemma": "share",
+          "id": "w8-20",
+          "detail": {
+            "ipa": "/ʃer/",
+            "pos": "v.",
+            "common": "分享；共同使用",
+            "context": "分享。本处 happy to share some details 表示“乐意分享一些具体信息”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 31,
+          "end": 38,
+          "surface": "details",
+          "lemma": "detail",
+          "id": "w8-31",
+          "detail": {
+            "ipa": "/ˈdiːteɪlz/",
+            "pos": "n.",
+            "common": "细节；具体信息",
+            "context": "细节。本处 happy to share some details 表示“乐意分享一些具体信息”。",
+            "form": "detail 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 39,
+          "end": 50,
+          "surface": "suggestions",
+          "lemma": "suggestion",
+          "id": "w8-39",
+          "detail": {
+            "ipa": "/səˈdʒestʃənz/",
+            "pos": "n.",
+            "common": "建议；提议",
+            "context": "建议。此处用于“details/suggestions with you”这一表达。",
+            "form": "suggestion 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "注意：根据题干选择 details 或 suggestions；如需回复其他内容，可把它替换为题干中的具体信息。",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 10,
+          "end": 17,
+          "surface": "details",
+          "lemma": "detail",
+          "id": "w9-10",
+          "detail": {
+            "ipa": "/ˈdiːteɪlz/",
+            "pos": "n.",
+            "common": "细节；具体信息",
+            "context": "细节。此处用于“details 或 suggestions”这一表达。",
+            "form": "detail 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 20,
+          "end": 31,
+          "surface": "suggestions",
+          "lemma": "suggestion",
+          "id": "w9-20",
+          "detail": {
+            "ipa": "/səˈdʒestʃənz/",
+            "pos": "n.",
+            "common": "建议；提议",
+            "context": "建议。此处用于“details 或 suggestions”这一表达。",
+            "form": "suggestion 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "to extend my sincere gratitude/apology/congratulations/welcome to you because + 句子 / for + 短语",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 9,
+          "surface": "extend",
+          "lemma": "extend",
+          "id": "w10-3",
+          "detail": {
+            "ipa": "/ɪkˈstend/",
+            "pos": "v.",
+            "common": "延长；扩展",
+            "context": "延长。本处 to extend my sincere gratitude 表示“表达我诚挚的感谢”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 13,
+          "end": 20,
+          "surface": "sincere",
+          "lemma": "sincere",
+          "id": "w10-13",
+          "detail": {
+            "ipa": "/sɪnˈsɪr/",
+            "pos": "adj.",
+            "common": "真诚的；诚挚的",
+            "context": "真诚的。本处 to extend my sincere gratitude 表示“表达我诚挚的感谢”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 21,
+          "end": 30,
+          "surface": "gratitude",
+          "lemma": "gratitude",
+          "id": "w10-21",
+          "detail": {
+            "ipa": "/ˈɡrætɪtuːd/",
+            "pos": "n.",
+            "common": "感激；谢意",
+            "context": "感激。本处 to extend my sincere gratitude 表示“表达我诚挚的感谢”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 31,
+          "end": 38,
+          "surface": "apology",
+          "lemma": "apology",
+          "id": "w10-31",
+          "detail": {
+            "ipa": "/əˈpɑːlədʒi/",
+            "pos": "n.",
+            "common": "道歉；歉意",
+            "context": "道歉、歉意；对自己的过错表示抱歉。此处用于“gratitude/apology/congratulations/welcome”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 39,
+          "end": 54,
+          "surface": "congratulations",
+          "lemma": "congratulations",
+          "id": "w10-39",
+          "detail": {
+            "ipa": "/kənˌɡrætʃəˈleɪʃənz/",
+            "pos": "n.",
+            "common": "祝贺；贺词",
+            "context": "祝贺。此处用于“apology/congratulations/welcome to”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 55,
+          "end": 62,
+          "surface": "welcome",
+          "lemma": "welcome",
+          "id": "w10-55",
+          "detail": {
+            "ipa": "/ˈwelkəm/",
+            "pos": "n.",
+            "common": "欢迎；迎接",
+            "context": "欢迎。此处用于“congratulations/welcome to you”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "to make some useful suggestions about n + 名词 / doing + 短语",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 7,
+          "surface": "make",
+          "lemma": "make",
+          "id": "w11-3",
+          "detail": {
+            "ipa": "/meɪk/",
+            "pos": "v.",
+            "common": "制作；使得；作出",
+            "context": "作出、提出；在此搭配中表示作出某种安排或行动。本处 make some useful suggestions 表示“提出一些实用建议”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 13,
+          "end": 19,
+          "surface": "useful",
+          "lemma": "useful",
+          "id": "w11-13",
+          "detail": {
+            "ipa": "/ˈjuːsfəl/",
+            "pos": "adj.",
+            "common": "有用的；实用的",
+            "context": "有用的。本处 make some useful suggestions 表示“提出一些实用建议”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 20,
+          "end": 31,
+          "surface": "suggestions",
+          "lemma": "suggestion",
+          "id": "w11-20",
+          "detail": {
+            "ipa": "/səˈdʒestʃənz/",
+            "pos": "n.",
+            "common": "建议；提议",
+            "context": "建议。本处 make some useful suggestions 表示“提出一些实用建议”。",
+            "form": "suggestion 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "to recommend you 东西—名字",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 12,
+          "surface": "recommend",
+          "lemma": "recommend",
+          "id": "w12-3",
+          "detail": {
+            "ipa": "/ˌrekəˈmend/",
+            "pos": "v.",
+            "common": "推荐；建议",
+            "context": "推荐。此处用于“to recommend you”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "a song—Faded / a major—Clinical Medicine / a food—Peking Roast Duck / a person—Tom",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 6,
+          "surface": "song",
+          "lemma": "song",
+          "id": "w13-2",
+          "detail": {
+            "ipa": "/sɔːŋ/",
+            "pos": "n.",
+            "common": "歌曲",
+            "context": "歌曲。此处用于“a song—Faded / a”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 17,
+          "end": 22,
+          "surface": "major",
+          "lemma": "major",
+          "id": "w13-17",
+          "detail": {
+            "ipa": "/ˈmeɪdʒər/",
+            "pos": "n.",
+            "common": "专业；主修科目",
+            "context": "专业；此处示例是向对方推荐临床医学这一大学专业。此处用于“a major—Clinical Medicine”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 23,
+          "end": 31,
+          "surface": "Clinical",
+          "lemma": "clinical",
+          "id": "w13-23",
+          "detail": {
+            "ipa": "/ˈklɪnɪkəl/",
+            "pos": "adj.",
+            "common": "临床的；临床诊疗的",
+            "context": "临床的。本处 Clinical Medicine 表示“临床医学”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 32,
+          "end": 40,
+          "surface": "Medicine",
+          "lemma": "medicine",
+          "id": "w13-32",
+          "detail": {
+            "ipa": "/ˈmedɪsən/",
+            "pos": "n.",
+            "common": "医学；药物",
+            "context": "医学。本处 Clinical Medicine 表示“临床医学”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 45,
+          "end": 49,
+          "surface": "food",
+          "lemma": "food",
+          "id": "w13-45",
+          "detail": {
+            "ipa": "/fuːd/",
+            "pos": "n.",
+            "common": "食物；食品",
+            "context": "食物。此处用于“a food—Peking Roast”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 57,
+          "end": 62,
+          "surface": "Roast",
+          "lemma": "roast",
+          "id": "w13-57",
+          "detail": {
+            "ipa": "/roʊst/",
+            "pos": "adj./v.",
+            "common": "烤制的；烘烤",
+            "context": "烤制的。本处 Roast Duck 表示“烤鸭”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 63,
+          "end": 67,
+          "surface": "Duck",
+          "lemma": "duck",
+          "id": "w13-63",
+          "detail": {
+            "ipa": "/dʌk/",
+            "pos": "n.",
+            "common": "鸭；鸭肉",
+            "context": "鸭。本处 Roast Duck 表示“烤鸭”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 72,
+          "end": 78,
+          "surface": "person",
+          "lemma": "person",
+          "id": "w13-72",
+          "detail": {
+            "ipa": "/ˈpɜːrsən/",
+            "pos": "n.",
+            "common": "人；个人",
+            "context": "人。此处用于“a person—Tom”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "to invite you (1) to attend + 活动　(2) to be + 身份 + of + 活动",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 9,
+          "surface": "invite",
+          "lemma": "invite",
+          "id": "w14-3",
+          "detail": {
+            "ipa": "/ɪnˈvaɪt/",
+            "pos": "v.",
+            "common": "邀请",
+            "context": "邀请。此处用于“to invite you (1) to”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 21,
+          "end": 27,
+          "surface": "attend",
+          "lemma": "attend",
+          "id": "w14-21",
+          "detail": {
+            "ipa": "/əˈtend/",
+            "pos": "v.",
+            "common": "参加；出席",
+            "context": "参加。此处用于“to attend + 活动　(2) to be”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "to apply for a job as an English teacher / admission to a university / scholarship / a project",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 8,
+          "surface": "apply",
+          "lemma": "apply",
+          "id": "w15-3",
+          "detail": {
+            "ipa": "/əˈplaɪ/",
+            "pos": "v.",
+            "common": "申请；应用；适用",
+            "context": "申请。本处 apply for a job 表示“申请一个工作职位”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 15,
+          "end": 18,
+          "surface": "job",
+          "lemma": "job",
+          "id": "w15-15",
+          "detail": {
+            "ipa": "/dʒɑːb/",
+            "pos": "n.",
+            "common": "工作；职位；任务",
+            "context": "工作。本处 apply for a job 表示“申请一个工作职位”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 25,
+          "end": 32,
+          "surface": "English",
+          "lemma": "english",
+          "id": "w15-25",
+          "detail": {
+            "ipa": "/ˈɪŋɡlɪʃ/",
+            "pos": "adj.",
+            "common": "英语的；英国的",
+            "context": "英语的；用来说明后面名词的语言或学科属性。本处 an English teacher 表示“一名英语教师”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 33,
+          "end": 40,
+          "surface": "teacher",
+          "lemma": "teacher",
+          "id": "w15-33",
+          "detail": {
+            "ipa": "/ˈtiːtʃər/",
+            "pos": "n.",
+            "common": "教师；老师",
+            "context": "教师。本处 an English teacher 表示“一名英语教师”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 43,
+          "end": 52,
+          "surface": "admission",
+          "lemma": "admission",
+          "id": "w15-43",
+          "detail": {
+            "ipa": "/ədˈmɪʃən/",
+            "pos": "n.",
+            "common": "准许入学；进入；承认",
+            "context": "准许入学。本处 admission to a university 表示“大学入学资格”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 58,
+          "end": 68,
+          "surface": "university",
+          "lemma": "university",
+          "id": "w15-58",
+          "detail": {
+            "ipa": "/ˌjuːnɪˈvɜːrsəti/",
+            "pos": "n.",
+            "common": "大学",
+            "context": "大学。本处 admission to a university 表示“大学入学资格”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 71,
+          "end": 82,
+          "surface": "scholarship",
+          "lemma": "scholarship",
+          "id": "w15-71",
+          "detail": {
+            "ipa": "/ˈskɑːlərʃɪp/",
+            "pos": "n.",
+            "common": "奖学金；学问",
+            "context": "奖学金。此处用于“university / scholarship / a project”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 87,
+          "end": 94,
+          "surface": "project",
+          "lemma": "project",
+          "id": "w15-87",
+          "detail": {
+            "ipa": "/ˈprɑːdʒekt/",
+            "pos": "n.",
+            "common": "项目；研究计划",
+            "context": "项目。此处用于“a project”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": "to ask if you could give me information/suggestions about n + 名词 / doing + 短语",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 6,
+          "surface": "ask",
+          "lemma": "ask",
+          "id": "w16-3",
+          "detail": {
+            "ipa": "/æsk/",
+            "pos": "v.",
+            "common": "询问；请求；要求",
+            "context": "询问。此处用于“to ask if you”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 20,
+          "end": 24,
+          "surface": "give",
+          "lemma": "give",
+          "id": "w16-20",
+          "detail": {
+            "ipa": "/ɡɪv/",
+            "pos": "v.",
+            "common": "给；提供；作出",
+            "context": "给出、提供；此处用于提出建议、理由或信息。此处用于“could give me information”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 28,
+          "end": 39,
+          "surface": "information",
+          "lemma": "information",
+          "id": "w16-28",
+          "detail": {
+            "ipa": "/ˌɪnfərˈmeɪʃən/",
+            "pos": "n.",
+            "common": "信息；资料",
+            "context": "信息。此处用于“me information/suggestions about”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 40,
+          "end": 51,
+          "surface": "suggestions",
+          "lemma": "suggestion",
+          "id": "w16-40",
+          "detail": {
+            "ipa": "/səˈdʒestʃənz/",
+            "pos": "n.",
+            "common": "建议；提议",
+            "context": "建议。此处用于“information/suggestions about n”这一表达。",
+            "form": "suggestion 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": "to ask if you could 题干信息.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 6,
+          "surface": "ask",
+          "lemma": "ask",
+          "id": "w17-3",
+          "detail": {
+            "ipa": "/æsk/",
+            "pos": "v.",
+            "common": "询问；请求；要求",
+            "context": "询问。此处用于“to ask if you”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": "to tell/inform you about X. — to tell you my decision to quit",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 7,
+          "surface": "tell",
+          "lemma": "tell",
+          "id": "w18-3",
+          "detail": {
+            "ipa": "/tel/",
+            "pos": "v.",
+            "common": "告诉；讲述；辨别",
+            "context": "告诉。此处用于“to tell/inform you”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 8,
+          "end": 14,
+          "surface": "inform",
+          "lemma": "inform",
+          "id": "w18-8",
+          "detail": {
+            "ipa": "/ɪnˈfɔːrm/",
+            "pos": "v.",
+            "common": "通知；告知",
+            "context": "通知。此处用于“tell/inform you about”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 33,
+          "end": 37,
+          "surface": "tell",
+          "lemma": "tell",
+          "id": "w18-33",
+          "detail": {
+            "ipa": "/tel/",
+            "pos": "v.",
+            "common": "告诉；讲述；辨别",
+            "context": "告诉。此处用于“to tell you my”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 45,
+          "end": 53,
+          "surface": "decision",
+          "lemma": "decision",
+          "id": "w18-45",
+          "detail": {
+            "ipa": "/dɪˈsɪʒən/",
+            "pos": "n.",
+            "common": "决定；决策；判断",
+            "context": "决定。本处 my decision to quit 表示“我辞职的决定”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 57,
+          "end": 61,
+          "surface": "quit",
+          "lemma": "quit",
+          "id": "w18-57",
+          "detail": {
+            "ipa": "/kwɪt/",
+            "pos": "v.",
+            "common": "辞去；退出；停止",
+            "context": "辞去。本处 my decision to quit 表示“我辞职的决定”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "text": "to make a complaint about X = 商品／服务",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 3,
+          "end": 7,
+          "surface": "make",
+          "lemma": "make",
+          "id": "w19-3",
+          "detail": {
+            "ipa": "/meɪk/",
+            "pos": "v.",
+            "common": "制作；使得；作出",
+            "context": "作出、提出；在此搭配中表示作出某种安排或行动。本处 make a complaint 表示“提出投诉”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 10,
+          "end": 19,
+          "surface": "complaint",
+          "lemma": "complaint",
+          "id": "w19-10",
+          "detail": {
+            "ipa": "/kəmˈpleɪnt/",
+            "pos": "n.",
+            "common": "投诉；抱怨；不满",
+            "context": "投诉。本处 make a complaint 表示“提出投诉”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    }
+  ]
+}

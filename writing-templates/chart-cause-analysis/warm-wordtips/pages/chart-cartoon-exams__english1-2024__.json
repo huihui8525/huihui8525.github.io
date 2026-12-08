@@ -1,0 +1,1147 @@
+{
+  "route": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-exams/english1-2024/",
+  "blocks": [
+    {
+      "index": 0,
+      "text": "The picture shows that 【对象】 is doing 【动作】 and saying/thinking “【文字】”.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b0-w0",
+          "start": 4,
+          "end": 11,
+          "surface": "picture",
+          "lemma": "picture",
+          "context": "漫画、图画",
+          "detail": {
+            "ipa": "/ˈpɪktʃər/",
+            "pos": "n.",
+            "common": "图片；画面；照片；形象",
+            "context": "漫画、图画。这里的 The picture shows 表示“画面显示”。"
+          }
+        },
+        {
+          "id": "b0-w1",
+          "start": 12,
+          "end": 17,
+          "surface": "shows",
+          "lemma": "show",
+          "context": "显示、展示",
+          "detail": {
+            "ipa": "/ʃoʊz/",
+            "pos": "v.",
+            "common": "展示；表明；显示",
+            "form": "show 的第三人称单数形式",
+            "context": "显示、展示。这里的 The picture shows 表示“画面显示”。"
+          }
+        },
+        {
+          "id": "b0-w2",
+          "start": 46,
+          "end": 52,
+          "surface": "saying",
+          "lemma": "say",
+          "context": "说、表达",
+          "detail": {
+            "ipa": "/seɪɪŋ/",
+            "pos": "v.",
+            "common": "说；表达；写着",
+            "form": "say 的 -ing 形式，表示相应动作或持续状态",
+            "context": "说、表达。"
+          }
+        },
+        {
+          "id": "b0-w3",
+          "start": 53,
+          "end": 61,
+          "surface": "thinking",
+          "lemma": "thinking",
+          "context": "思考、思维",
+          "detail": {
+            "ipa": "/ˈθɪŋkɪŋ/",
+            "pos": "v.",
+            "common": "想；思考；认为",
+            "form": "think /θɪŋk/ 的现在分词，承接前面的 is",
+            "context": "正在想；描述漫画人物脑海中的想法，与 saying 对应。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "The chart shows that the number/percentage of A rose/fell from X in 【年份1】 to Y in 【年份2】.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b1-w0",
+          "start": 4,
+          "end": 9,
+          "surface": "chart",
+          "lemma": "chart",
+          "context": "展示数据的图表",
+          "detail": {
+            "ipa": "/tʃɑːrt/",
+            "pos": "n.",
+            "common": "图表；图示；示意图",
+            "context": "展示数据的图表。这里的 The chart shows 表示“图表显示”。"
+          }
+        },
+        {
+          "id": "b1-w1",
+          "start": 10,
+          "end": 15,
+          "surface": "shows",
+          "lemma": "show",
+          "context": "显示、展示",
+          "detail": {
+            "ipa": "/ʃoʊz/",
+            "pos": "v.",
+            "common": "展示；表明；显示",
+            "form": "show 的第三人称单数形式",
+            "context": "显示、展示。这里的 The chart shows 表示“图表显示”。"
+          }
+        },
+        {
+          "id": "b1-w2",
+          "start": 25,
+          "end": 31,
+          "surface": "number",
+          "lemma": "number",
+          "context": "数量",
+          "detail": {
+            "ipa": "/ˈnʌmbər/",
+            "pos": "n.",
+            "common": "数量；数目；数字；号码",
+            "context": "数量、数目；the number of 后接统计对象，表示“……的数量”，不是编号。在“that the number/percentage of A”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b1-w3",
+          "start": 32,
+          "end": 42,
+          "surface": "percentage",
+          "lemma": "percentage",
+          "context": "百分比、比例",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-0",
+          "ipa": "/pərˈsentɪdʒ/",
+          "pos": "n.",
+          "meaning": "百分比；比例",
+          "memory": "per 每 + cent 分（一分钱的“分”）+ age 名词后缀：每一“分”都算清楚，看它在整体中占多少 → 百分比；比例。",
+          "sourceWord": "percentage"
+        },
+        {
+          "id": "b1-w4",
+          "start": 48,
+          "end": 52,
+          "surface": "rose",
+          "lemma": "rise",
+          "context": "上升、增加",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-1",
+          "ipa": "/roʊz/",
+          "pos": "v.",
+          "meaning": "上升；增加",
+          "memory": "rise 上升；增加：rose 是 rise 的过去式，图表里表示某个数据已经“上升了” → 上升；增加。",
+          "sourceWord": "rose"
+        },
+        {
+          "id": "b1-w5",
+          "start": 53,
+          "end": 57,
+          "surface": "fell",
+          "lemma": "fall",
+          "context": "下降、减少",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-2",
+          "ipa": "/fel/",
+          "pos": "v.",
+          "meaning": "下降；减少",
+          "memory": "fall n. 秋天；v. 下降；落下：fall 的过去式是 fell，数据从高处“落下来”了 → 下降；减少。",
+          "sourceWord": "fell"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "This visual-numerical combination makes the message about 【主题】 more convincing.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "template-en",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b2-w0",
+          "start": 5,
+          "end": 11,
+          "surface": "visual",
+          "lemma": "visual",
+          "context": "视觉的、图像的",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-5",
+          "ipa": "/ˈvɪʒuəl/",
+          "pos": "adj.",
+          "meaning": "视觉的；视力的",
+          "memory": "vis 看 + ual 形容词后缀：跟“看”有关的，就是视觉上的 → 视觉的；视力的。",
+          "sourceWord": "visual"
+        },
+        {
+          "id": "b2-w1",
+          "start": 12,
+          "end": 21,
+          "surface": "numerical",
+          "lemma": "numerical",
+          "context": "数字的、数值的",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-6",
+          "ipa": "/nuːˈmerɪkəl/",
+          "pos": "adj.",
+          "meaning": "数字的；数值的",
+          "memory": "number 数字；数量：numerical 和 number 都跟“数字”有关，用数字来表示的 → 数字的；数值的。",
+          "sourceWord": "numerical"
+        },
+        {
+          "id": "b2-w2",
+          "start": 22,
+          "end": 33,
+          "surface": "combination",
+          "lemma": "combination",
+          "context": "结合、组合",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-7",
+          "ipa": "/ˌkɑːmbɪˈneɪʃən/",
+          "pos": "n.",
+          "meaning": "结合；组合",
+          "memory": "combine 结合；组合 + ation 名词后缀：把两个东西 combine 到一起，形成一个整体 → 结合；组合。",
+          "sourceWord": "combination"
+        },
+        {
+          "id": "b2-w3",
+          "start": 34,
+          "end": 39,
+          "surface": "makes",
+          "lemma": "make",
+          "context": "使、让",
+          "detail": {
+            "ipa": "/meɪks/",
+            "pos": "v.",
+            "common": "制作；使；让；作出",
+            "form": "make 的第三人称单数形式",
+            "context": "使、让；连接对象与它产生的结果或状态。在“visual-numerical combination makes the message about”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b2-w4",
+          "start": 44,
+          "end": 51,
+          "surface": "message",
+          "lemma": "message",
+          "context": "传达的信息、主旨",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-8",
+          "ipa": "/ˈmesɪdʒ/",
+          "pos": "n.",
+          "meaning": "信息；消息",
+          "memory": "mess 混乱；脏乱 + age 时代：在一个 mess、乱糟糟的时代里，突然收到一条重要消息 → 信息；消息。",
+          "sourceWord": "message"
+        },
+        {
+          "id": "b2-w5",
+          "start": 52,
+          "end": 57,
+          "surface": "about",
+          "lemma": "about",
+          "context": "关于、涉及",
+          "detail": {
+            "ipa": "/əˈbaʊt/",
+            "pos": "prep.",
+            "common": "关于；涉及；围绕",
+            "context": "关于、涉及。在“the message about 【主题】 more convincing”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b2-w6",
+          "start": 68,
+          "end": 78,
+          "surface": "convincing",
+          "lemma": "convincing",
+          "context": "有说服力的",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-9",
+          "ipa": "/kənˈvɪnsɪŋ/",
+          "pos": "adj.",
+          "meaning": "令人信服的；有说服力的",
+          "memory": "con 一起 + vince 联想 win“赢” + ing：一个说法把大家一起“赢”过来，让大家都相信它 → 令人信服的；有说服力的。",
+          "sourceWord": "convincing"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "a resident",
+      "kind": "expression",
+      "tag": "SPAN",
+      "cls": "exam-fill-en-text",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b3-w0",
+          "start": 2,
+          "end": 10,
+          "surface": "resident",
+          "lemma": "resident",
+          "context": "居民",
+          "detail": {
+            "ipa": "/ˈrezɪdənt/",
+            "pos": "n.",
+            "common": "居民；住户；居住者",
+            "context": "居民。在“a resident”中使用这个意思。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "praising a newly built park near his home",
+      "kind": "expression",
+      "tag": "SPAN",
+      "cls": "exam-fill-en-text",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b4-w0",
+          "start": 0,
+          "end": 8,
+          "surface": "praising",
+          "lemma": "praise",
+          "context": "赞扬、称赞",
+          "detail": {
+            "ipa": "/preɪzɪŋ/",
+            "pos": "v.",
+            "common": "赞扬；称赞；表扬",
+            "form": "praise 的 -ing 形式，表示相应动作或持续状态",
+            "context": "赞扬、称赞。在“praising a newly built”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b4-w1",
+          "start": 11,
+          "end": 16,
+          "surface": "newly",
+          "lemma": "newly",
+          "context": "新近、最近",
+          "detail": {
+            "ipa": "/ˈnuːli/",
+            "pos": "adv.",
+            "common": "新近；最近；刚刚",
+            "context": "新近、最近。这里的 newly built park 表示“新建的公园”。"
+          }
+        },
+        {
+          "id": "b4-w2",
+          "start": 17,
+          "end": 22,
+          "surface": "built",
+          "lemma": "build",
+          "context": "建造、建成",
+          "detail": {
+            "ipa": "/bɪlt/",
+            "pos": "v.",
+            "common": "建造；建立；逐步增强",
+            "form": "build 的过去分词；newly built 作 park 的前置定语，表示“新建的”",
+            "context": "建造、建成。这里的 newly built park 表示“新建的公园”。"
+          }
+        },
+        {
+          "id": "b4-w3",
+          "start": 23,
+          "end": 27,
+          "surface": "park",
+          "lemma": "park",
+          "context": "公园",
+          "detail": {
+            "ipa": "/pɑːrk/",
+            "pos": "n.",
+            "common": "公园；园区",
+            "context": "公园。这里的 newly built park 表示“新建的公园”。"
+          }
+        },
+        {
+          "id": "b4-w4",
+          "start": 37,
+          "end": 41,
+          "surface": "home",
+          "lemma": "home",
+          "context": "家、家中",
+          "detail": {
+            "ipa": "/hoʊm/",
+            "pos": "n.",
+            "common": "家；住所；居住地",
+            "context": "家、家中。这里的 near his home 表示“在他家附近”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "The new park near my home is really nice.",
+      "kind": "expression",
+      "tag": "SPAN",
+      "cls": "exam-fill-en-text",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b5-w0",
+          "start": 4,
+          "end": 7,
+          "surface": "new",
+          "lemma": "new",
+          "context": "新的",
+          "detail": {
+            "ipa": "/nuː/",
+            "pos": "adj.",
+            "common": "新的；新近出现的；新颖的",
+            "context": "新的。在“The new park near my”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b5-w1",
+          "start": 8,
+          "end": 12,
+          "surface": "park",
+          "lemma": "park",
+          "context": "公园",
+          "detail": {
+            "ipa": "/pɑːrk/",
+            "pos": "n.",
+            "common": "公园；园区",
+            "context": "公园。在“The new park near my home”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b5-w2",
+          "start": 21,
+          "end": 25,
+          "surface": "home",
+          "lemma": "home",
+          "context": "家、家中",
+          "detail": {
+            "ipa": "/hoʊm/",
+            "pos": "n.",
+            "common": "家；住所；居住地",
+            "context": "家、家中。这里的 near my home 表示“在我家附近”。"
+          }
+        },
+        {
+          "id": "b5-w3",
+          "start": 29,
+          "end": 35,
+          "surface": "really",
+          "lemma": "really",
+          "context": "确实、真的",
+          "detail": {
+            "ipa": "/ˈriːəli/",
+            "pos": "adv.",
+            "common": "真正地；非常；确实",
+            "context": "确实、真的。这里的 really nice 表示“确实很好；很令人满意”。"
+          }
+        },
+        {
+          "id": "b5-w4",
+          "start": 36,
+          "end": 40,
+          "surface": "nice",
+          "lemma": "nice",
+          "context": "不错的、好的",
+          "detail": {
+            "ipa": "/naɪs/",
+            "pos": "adj.",
+            "common": "令人愉快的；美好的；友好的",
+            "context": "不错的、好的。这里的 really nice 表示“确实很好；很令人满意”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "parks in the city",
+      "kind": "expression",
+      "tag": "SPAN",
+      "cls": "exam-fill-en-text",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b6-w0",
+          "start": 0,
+          "end": 5,
+          "surface": "parks",
+          "lemma": "park",
+          "context": "公园",
+          "detail": {
+            "ipa": "/pɑːrks/",
+            "pos": "n.",
+            "common": "公园；园区",
+            "form": "park 的复数形式",
+            "context": "公园。这里的 parks in the city 表示“该市的公园”。"
+          }
+        },
+        {
+          "id": "b6-w1",
+          "start": 13,
+          "end": 17,
+          "surface": "city",
+          "lemma": "city",
+          "context": "城市",
+          "detail": {
+            "ipa": "/ˈsɪti/",
+            "pos": "n.",
+            "common": "城市；都市",
+            "context": "城市。这里的 parks in the city 表示“该市的公园”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "406 in 2020",
+      "kind": "expression",
+      "tag": "SPAN",
+      "cls": "exam-fill-en-text",
+      "section": "三句模版与本题填入内容",
+      "items": []
+    },
+    {
+      "index": 8,
+      "text": "670 in 2022",
+      "kind": "expression",
+      "tag": "SPAN",
+      "cls": "exam-fill-en-text",
+      "section": "三句模版与本题填入内容",
+      "items": []
+    },
+    {
+      "index": 9,
+      "text": "英文：the development of urban parks",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "exam-fill-en",
+      "section": "三句模版与本题填入内容",
+      "items": [
+        {
+          "id": "b9-w0",
+          "start": 7,
+          "end": 18,
+          "surface": "development",
+          "lemma": "development",
+          "context": "发展",
+          "detail": {
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展。在“the development of urban parks”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b9-w1",
+          "start": 22,
+          "end": 27,
+          "surface": "urban",
+          "lemma": "urban",
+          "context": "城市的",
+          "detail": {
+            "ipa": "/ˈɜːrbən/",
+            "pos": "adj.",
+            "common": "城市的；都市的",
+            "context": "城市的。这里的 urban parks 表示“城市公园”。"
+          }
+        },
+        {
+          "id": "b9-w2",
+          "start": 28,
+          "end": 33,
+          "surface": "parks",
+          "lemma": "park",
+          "context": "公园",
+          "detail": {
+            "ipa": "/pɑːrks/",
+            "pos": "n.",
+            "common": "公园；园区",
+            "form": "park 的复数形式",
+            "context": "公园。这里的 urban parks 表示“城市公园”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "The picture shows that a resident is praising a newly built park near his home and saying, “The new park near my home is really nice.”",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "",
+      "section": "范文与翻译",
+      "items": [
+        {
+          "id": "b10-w0",
+          "start": 4,
+          "end": 11,
+          "surface": "picture",
+          "lemma": "picture",
+          "context": "漫画、图画",
+          "detail": {
+            "ipa": "/ˈpɪktʃər/",
+            "pos": "n.",
+            "common": "图片；画面；照片；形象",
+            "context": "漫画、图画。这里的 The picture shows 表示“画面显示”。"
+          }
+        },
+        {
+          "id": "b10-w1",
+          "start": 12,
+          "end": 17,
+          "surface": "shows",
+          "lemma": "show",
+          "context": "显示、展示",
+          "detail": {
+            "ipa": "/ʃoʊz/",
+            "pos": "v.",
+            "common": "展示；表明；显示",
+            "form": "show 的第三人称单数形式",
+            "context": "显示、展示。这里的 The picture shows 表示“画面显示”。"
+          }
+        },
+        {
+          "id": "b10-w2",
+          "start": 25,
+          "end": 33,
+          "surface": "resident",
+          "lemma": "resident",
+          "context": "居民",
+          "detail": {
+            "ipa": "/ˈrezɪdənt/",
+            "pos": "n.",
+            "common": "居民；住户；居住者",
+            "context": "居民。在“that a resident is praising a”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b10-w3",
+          "start": 37,
+          "end": 45,
+          "surface": "praising",
+          "lemma": "praise",
+          "context": "赞扬、称赞",
+          "detail": {
+            "ipa": "/preɪzɪŋ/",
+            "pos": "v.",
+            "common": "赞扬；称赞；表扬",
+            "form": "praise 的 -ing 形式，表示相应动作或持续状态",
+            "context": "赞扬、称赞。在“resident is praising a newly built”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b10-w4",
+          "start": 48,
+          "end": 53,
+          "surface": "newly",
+          "lemma": "newly",
+          "context": "新近、最近",
+          "detail": {
+            "ipa": "/ˈnuːli/",
+            "pos": "adv.",
+            "common": "新近；最近；刚刚",
+            "context": "新近、最近。这里的 newly built park 表示“新建的公园”。"
+          }
+        },
+        {
+          "id": "b10-w5",
+          "start": 54,
+          "end": 59,
+          "surface": "built",
+          "lemma": "build",
+          "context": "建造、建成",
+          "detail": {
+            "ipa": "/bɪlt/",
+            "pos": "v.",
+            "common": "建造；建立；逐步增强",
+            "form": "build 的过去分词；newly built 作 park 的前置定语，表示“新建的”",
+            "context": "建造、建成。这里的 newly built park 表示“新建的公园”。"
+          }
+        },
+        {
+          "id": "b10-w6",
+          "start": 60,
+          "end": 64,
+          "surface": "park",
+          "lemma": "park",
+          "context": "公园",
+          "detail": {
+            "ipa": "/pɑːrk/",
+            "pos": "n.",
+            "common": "公园；园区",
+            "context": "公园。这里的 newly built park 表示“新建的公园”。"
+          }
+        },
+        {
+          "id": "b10-w7",
+          "start": 74,
+          "end": 78,
+          "surface": "home",
+          "lemma": "home",
+          "context": "家、家中",
+          "detail": {
+            "ipa": "/hoʊm/",
+            "pos": "n.",
+            "common": "家；住所；居住地",
+            "context": "家、家中。这里的 near his home 表示“在他家附近”。"
+          }
+        },
+        {
+          "id": "b10-w8",
+          "start": 83,
+          "end": 89,
+          "surface": "saying",
+          "lemma": "say",
+          "context": "说、表达",
+          "detail": {
+            "ipa": "/seɪɪŋ/",
+            "pos": "v.",
+            "common": "说；表达；写着",
+            "form": "say 的 -ing 形式，表示相应动作或持续状态",
+            "context": "说、表达。"
+          }
+        },
+        {
+          "id": "b10-w9",
+          "start": 96,
+          "end": 99,
+          "surface": "new",
+          "lemma": "new",
+          "context": "新的",
+          "detail": {
+            "ipa": "/nuː/",
+            "pos": "adj.",
+            "common": "新的；新近出现的；新颖的",
+            "context": "新的。"
+          }
+        },
+        {
+          "id": "b10-w10",
+          "start": 100,
+          "end": 104,
+          "surface": "park",
+          "lemma": "park",
+          "context": "公园",
+          "detail": {
+            "ipa": "/pɑːrk/",
+            "pos": "n.",
+            "common": "公园；园区",
+            "context": "公园。在“The new park near my home”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b10-w11",
+          "start": 113,
+          "end": 117,
+          "surface": "home",
+          "lemma": "home",
+          "context": "家、家中",
+          "detail": {
+            "ipa": "/hoʊm/",
+            "pos": "n.",
+            "common": "家；住所；居住地",
+            "context": "家、家中。这里的 near my home 表示“在我家附近”。"
+          }
+        },
+        {
+          "id": "b10-w12",
+          "start": 121,
+          "end": 127,
+          "surface": "really",
+          "lemma": "really",
+          "context": "确实、真的",
+          "detail": {
+            "ipa": "/ˈriːəli/",
+            "pos": "adv.",
+            "common": "真正地；非常；确实",
+            "context": "确实、真的。这里的 really nice 表示“确实很好；很令人满意”。"
+          }
+        },
+        {
+          "id": "b10-w13",
+          "start": 128,
+          "end": 132,
+          "surface": "nice",
+          "lemma": "nice",
+          "context": "不错的、好的",
+          "detail": {
+            "ipa": "/naɪs/",
+            "pos": "adj.",
+            "common": "令人愉快的；美好的；友好的",
+            "context": "不错的、好的。这里的 really nice 表示“确实很好；很令人满意”。"
+          }
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "The chart shows that the number of parks in the city rose from 406 in 2020 to 670 in 2022.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "",
+      "section": "范文与翻译",
+      "items": [
+        {
+          "id": "b11-w0",
+          "start": 4,
+          "end": 9,
+          "surface": "chart",
+          "lemma": "chart",
+          "context": "展示数据的图表",
+          "detail": {
+            "ipa": "/tʃɑːrt/",
+            "pos": "n.",
+            "common": "图表；图示；示意图",
+            "context": "展示数据的图表。这里的 The chart shows 表示“图表显示”。"
+          }
+        },
+        {
+          "id": "b11-w1",
+          "start": 10,
+          "end": 15,
+          "surface": "shows",
+          "lemma": "show",
+          "context": "显示、展示",
+          "detail": {
+            "ipa": "/ʃoʊz/",
+            "pos": "v.",
+            "common": "展示；表明；显示",
+            "form": "show 的第三人称单数形式",
+            "context": "显示、展示。这里的 The chart shows 表示“图表显示”。"
+          }
+        },
+        {
+          "id": "b11-w2",
+          "start": 25,
+          "end": 31,
+          "surface": "number",
+          "lemma": "number",
+          "context": "数量",
+          "detail": {
+            "ipa": "/ˈnʌmbər/",
+            "pos": "n.",
+            "common": "数量；数目；数字；号码",
+            "context": "数量、数目；the number of 后接统计对象，表示“……的数量”，不是编号。在“that the number of parks in”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b11-w3",
+          "start": 35,
+          "end": 40,
+          "surface": "parks",
+          "lemma": "park",
+          "context": "公园",
+          "detail": {
+            "ipa": "/pɑːrks/",
+            "pos": "n.",
+            "common": "公园；园区",
+            "form": "park 的复数形式",
+            "context": "公园。这里的 parks in the city 表示“该市的公园”。"
+          }
+        },
+        {
+          "id": "b11-w4",
+          "start": 48,
+          "end": 52,
+          "surface": "city",
+          "lemma": "city",
+          "context": "城市",
+          "detail": {
+            "ipa": "/ˈsɪti/",
+            "pos": "n.",
+            "common": "城市；都市",
+            "context": "城市。这里的 parks in the city 表示“该市的公园”。"
+          }
+        },
+        {
+          "id": "b11-w5",
+          "start": 53,
+          "end": 57,
+          "surface": "rose",
+          "lemma": "rise",
+          "context": "上升、增加",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-1",
+          "ipa": "/roʊz/",
+          "pos": "v.",
+          "meaning": "上升；增加",
+          "memory": "rise 上升；增加：rose 是 rise 的过去式，图表里表示某个数据已经“上升了” → 上升；增加。",
+          "sourceWord": "rose"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "This visual-numerical combination makes the message about the development of urban parks more convincing.",
+      "kind": "expression",
+      "tag": "P",
+      "cls": "",
+      "section": "范文与翻译",
+      "items": [
+        {
+          "id": "b12-w0",
+          "start": 5,
+          "end": 11,
+          "surface": "visual",
+          "lemma": "visual",
+          "context": "视觉的、图像的",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-5",
+          "ipa": "/ˈvɪʒuəl/",
+          "pos": "adj.",
+          "meaning": "视觉的；视力的",
+          "memory": "vis 看 + ual 形容词后缀：跟“看”有关的，就是视觉上的 → 视觉的；视力的。",
+          "sourceWord": "visual"
+        },
+        {
+          "id": "b12-w1",
+          "start": 12,
+          "end": 21,
+          "surface": "numerical",
+          "lemma": "numerical",
+          "context": "数字的、数值的",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-6",
+          "ipa": "/nuːˈmerɪkəl/",
+          "pos": "adj.",
+          "meaning": "数字的；数值的",
+          "memory": "number 数字；数量：numerical 和 number 都跟“数字”有关，用数字来表示的 → 数字的；数值的。",
+          "sourceWord": "numerical"
+        },
+        {
+          "id": "b12-w2",
+          "start": 22,
+          "end": 33,
+          "surface": "combination",
+          "lemma": "combination",
+          "context": "结合、组合",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-7",
+          "ipa": "/ˌkɑːmbɪˈneɪʃən/",
+          "pos": "n.",
+          "meaning": "结合；组合",
+          "memory": "combine 结合；组合 + ation 名词后缀：把两个东西 combine 到一起，形成一个整体 → 结合；组合。",
+          "sourceWord": "combination"
+        },
+        {
+          "id": "b12-w3",
+          "start": 34,
+          "end": 39,
+          "surface": "makes",
+          "lemma": "make",
+          "context": "使、让",
+          "detail": {
+            "ipa": "/meɪks/",
+            "pos": "v.",
+            "common": "制作；使；让；作出",
+            "form": "make 的第三人称单数形式",
+            "context": "使、让；连接对象与它产生的结果或状态。在“visual-numerical combination makes the message about”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b12-w4",
+          "start": 44,
+          "end": 51,
+          "surface": "message",
+          "lemma": "message",
+          "context": "传达的信息、主旨",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-8",
+          "ipa": "/ˈmesɪdʒ/",
+          "pos": "n.",
+          "meaning": "信息；消息",
+          "memory": "mess 混乱；脏乱 + age 时代：在一个 mess、乱糟糟的时代里，突然收到一条重要消息 → 信息；消息。",
+          "sourceWord": "message"
+        },
+        {
+          "id": "b12-w5",
+          "start": 52,
+          "end": 57,
+          "surface": "about",
+          "lemma": "about",
+          "context": "关于、涉及",
+          "detail": {
+            "ipa": "/əˈbaʊt/",
+            "pos": "prep.",
+            "common": "关于；涉及；围绕",
+            "context": "关于、涉及。在“the message about the development of”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b12-w6",
+          "start": 62,
+          "end": 73,
+          "surface": "development",
+          "lemma": "development",
+          "context": "发展",
+          "detail": {
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展。在“about the development of urban parks”中使用这个意思。"
+          }
+        },
+        {
+          "id": "b12-w7",
+          "start": 77,
+          "end": 82,
+          "surface": "urban",
+          "lemma": "urban",
+          "context": "城市的",
+          "detail": {
+            "ipa": "/ˈɜːrbən/",
+            "pos": "adj.",
+            "common": "城市的；都市的",
+            "context": "城市的。这里的 urban parks 表示“城市公园”。"
+          }
+        },
+        {
+          "id": "b12-w8",
+          "start": 83,
+          "end": 88,
+          "surface": "parks",
+          "lemma": "park",
+          "context": "公园",
+          "detail": {
+            "ipa": "/pɑːrks/",
+            "pos": "n.",
+            "common": "公园；园区",
+            "form": "park 的复数形式",
+            "context": "公园。这里的 urban parks 表示“城市公园”。"
+          }
+        },
+        {
+          "id": "b12-w9",
+          "start": 94,
+          "end": 104,
+          "surface": "convincing",
+          "lemma": "convincing",
+          "context": "有说服力的",
+          "sourceId": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-9",
+          "ipa": "/kənˈvɪnsɪŋ/",
+          "pos": "adj.",
+          "meaning": "令人信服的；有说服力的",
+          "memory": "con 一起 + vince 联想 win“赢” + ing：一个说法把大家一起“赢”过来，让大家都相信它 → 令人信服的；有说服力的。",
+          "sourceWord": "convincing"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-0",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/",
+      "cardIndex": 0,
+      "heading": "percentage  n. 百分比；比例",
+      "word": "percentage",
+      "lemmas": [
+        "percentage"
+      ],
+      "ipa": "/pərˈsentɪdʒ/",
+      "pos": "n.",
+      "meaning": "百分比；比例",
+      "memory": "per 每 + cent 分（一分钱的“分”）+ age 名词后缀：每一“分”都算清楚，看它在整体中占多少 → 百分比；比例。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-1",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/",
+      "cardIndex": 1,
+      "heading": "rose  v. 上升；增加",
+      "word": "rose",
+      "lemmas": [
+        "rise"
+      ],
+      "ipa": "/roʊz/",
+      "pos": "v.",
+      "meaning": "上升；增加",
+      "memory": "rise 上升；增加：rose 是 rise 的过去式，图表里表示某个数据已经“上升了” → 上升；增加。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-2",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/",
+      "cardIndex": 2,
+      "heading": "fell  v. 下降；减少",
+      "word": "fell",
+      "lemmas": [
+        "fall"
+      ],
+      "ipa": "/fel/",
+      "pos": "v.",
+      "meaning": "下降；减少",
+      "memory": "fall n. 秋天；v. 下降；落下：fall 的过去式是 fell，数据从高处“落下来”了 → 下降；减少。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-5",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/",
+      "cardIndex": 5,
+      "heading": "visual  adj. 视觉的；视力的",
+      "word": "visual",
+      "lemmas": [
+        "visual"
+      ],
+      "ipa": "/ˈvɪʒuəl/",
+      "pos": "adj.",
+      "meaning": "视觉的；视力的",
+      "memory": "vis 看 + ual 形容词后缀：跟“看”有关的，就是视觉上的 → 视觉的；视力的。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-6",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/",
+      "cardIndex": 6,
+      "heading": "numerical  adj. 数字的；数值的",
+      "word": "numerical",
+      "lemmas": [
+        "numerical"
+      ],
+      "ipa": "/nuːˈmerɪkəl/",
+      "pos": "adj.",
+      "meaning": "数字的；数值的",
+      "memory": "number 数字；数量：numerical 和 number 都跟“数字”有关，用数字来表示的 → 数字的；数值的。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-7",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/",
+      "cardIndex": 7,
+      "heading": "combination  n. 结合；组合",
+      "word": "combination",
+      "lemmas": [
+        "combination"
+      ],
+      "ipa": "/ˌkɑːmbɪˈneɪʃən/",
+      "pos": "n.",
+      "meaning": "结合；组合",
+      "memory": "combine 结合；组合 + ation 名词后缀：把两个东西 combine 到一起，形成一个整体 → 结合；组合。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-8",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/",
+      "cardIndex": 8,
+      "heading": "message  n. 信息；消息",
+      "word": "message",
+      "lemmas": [
+        "message"
+      ],
+      "ipa": "/ˈmesɪdʒ/",
+      "pos": "n.",
+      "meaning": "信息；消息",
+      "memory": "mess 混乱；脏乱 + age 时代：在一个 mess、乱糟糟的时代里，突然收到一条重要消息 → 信息；消息。"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/#word-9",
+      "page": "/baoge/reading-review/writing-templates/chart-cause-analysis/chart-cartoon-template/",
+      "cardIndex": 9,
+      "heading": "convincing  adj. 令人信服的；有说服力的",
+      "word": "convincing",
+      "lemmas": [
+        "convincing"
+      ],
+      "ipa": "/kənˈvɪnsɪŋ/",
+      "pos": "adj.",
+      "meaning": "令人信服的；有说服力的",
+      "memory": "con 一起 + vince 联想 win“赢” + ing：一个说法把大家一起“赢”过来，让大家都相信它 → 令人信服的；有说服力的。"
+    }
+  ],
+  "detailVersion": "20260911-chart-detail1"
+}

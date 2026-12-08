@@ -1,0 +1,15 @@
+.prediction-page .prediction-leadread{margin:0 0 20px}
+.prediction-page .prediction-leadread-button{border:1px solid #c9b48e;border-radius:20px;background:#f8efde;color:#79532d;padding:9px 17px;font:600 14px/1.4 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;cursor:pointer;min-height:40px}
+.prediction-page .prediction-leadread-button[aria-expanded=true]{background:#795b36;color:white}
+.prediction-page .prediction-leadread-button:disabled{opacity:.6;cursor:wait}
+.prediction-page .prediction-leadread-panel{margin-top:12px;padding:12px;background:#faf5ea;border-radius:12px}
+.prediction-page .prediction-leadread-panel audio{display:block;width:100%;height:46px;min-width:0}
+.prediction-page .prediction-audio-status{font-size:13px;color:#9a4d35;margin:8px 0 0}
+@media(max-width:600px){.prediction-page .prediction-leadread-button{min-height:44px}}
+
+.prediction-sentence-reading{margin:14px 0;border-top:1px solid #e7e1d8;padding-top:12px}
+.prediction-sentence-reading summary{cursor:pointer;font-weight:700;color:#295b67}
+.prediction-sentence-row{padding:12px 0;border-bottom:1px solid #eee8df}
+.prediction-sentence-row .sentence-label{font-size:13px;color:#716b63;margin:0 0 5px}
+.prediction-sentence-row .sentence-text{font-family:Georgia,'Times New Roman',serif;line-height:1.7;margin:0 0 7px}
+.prediction-sentence-audio{width:100%;max-width:430px;height:42px;display:block}

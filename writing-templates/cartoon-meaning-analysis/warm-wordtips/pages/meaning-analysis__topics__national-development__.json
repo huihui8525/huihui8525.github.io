@@ -1,0 +1,387 @@
+{
+  "version": "20260911-cartoon-warm1",
+  "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/national-development/",
+  "sources": [
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/national-development/#word-1",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/national-development/",
+      "lemma": "technological",
+      "memory": "technology 科技；技术：与 technology 有关的 → 科技的；技术的。",
+      "head": "01 technological /ˌteknəˈlɒdʒɪkəl/ adj. 科技的；技术的"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/national-development/#word-2",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/national-development/",
+      "lemma": "rural",
+      "memory": "rural≈“乳肉”：牛奶的“乳”和各种“肉”都让人联想到农场和乡村 → 农村的；乡村的。",
+      "head": "02 rural /ˈrʊərəl/ adj. 农村的；乡村的"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/national-development/#word-3",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/national-development/",
+      "lemma": "revitalization",
+      "memory": "re 再次 + vital 有活力的 + -ization ……化：让一个地方重新变得 vital、重新充满活力 → 振兴；复兴。",
+      "head": "03 revitalization /ˌriːˌvaɪtəlaɪˈzeɪʃən/ n. 振兴；复兴"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/national-development/#word-4",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/national-development/",
+      "lemma": "reliance",
+      "memory": "rely 依靠；依赖 → reliance 依靠；依赖：由 rely 变成名词，表示对某人或某物的依靠 → 依靠；依赖。",
+      "head": "04 reliance /rɪˈlaɪəns/ n. 依靠；依赖"
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "technological innovation科技创新",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 13,
+          "surface": "technological",
+          "lemma": "technological",
+          "id": "w0-0",
+          "detail": {
+            "ipa": "/ˌteknəˈlɒdʒɪkəl/",
+            "pos": "adj.",
+            "common": "科技的；技术的",
+            "context": "科技的。本处“technological innovation”表示“科技创新”。"
+          },
+          "memory": "technology 科技；技术：与 technology 有关的 → 科技的；技术的。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/national-development/#word-1",
+          "memoryHeadword": "technological"
+        },
+        {
+          "start": 14,
+          "end": 24,
+          "surface": "innovation",
+          "lemma": "innovation",
+          "id": "w0-14",
+          "detail": {
+            "ipa": "/ˌɪnəˈveɪʃən/",
+            "pos": "n.",
+            "common": "创新；革新",
+            "context": "创新。本处“technological innovation”表示“科技创新”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "infrastructure development基础设施发展",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 14,
+          "surface": "infrastructure",
+          "lemma": "infrastructure",
+          "id": "w1-0",
+          "detail": {
+            "ipa": "/ˈɪnfrəstrʌktʃər/",
+            "pos": "n.",
+            "common": "基础设施；基础建设",
+            "context": "基础设施。本处“infrastructure development”表示“基础设施发展”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 15,
+          "end": 26,
+          "surface": "development",
+          "lemma": "development",
+          "id": "w1-15",
+          "detail": {
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展；根据所在话题指个人、社会、文化或国家发展。本处“infrastructure development”表示“基础设施发展”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "improving public services改善公共服务",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 9,
+          "surface": "improving",
+          "lemma": "improve",
+          "id": "w2-0",
+          "detail": {
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "context": "改善。本处“improving public services”表示“改善公共服务”。",
+            "form": "improve 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 10,
+          "end": 16,
+          "surface": "public",
+          "lemma": "public",
+          "id": "w2-10",
+          "detail": {
+            "ipa": "/ˈpʌblɪk/",
+            "pos": "adj.",
+            "common": "公众的；公共的；公开的",
+            "context": "公众的。本处“improving public services”表示“改善公共服务”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 17,
+          "end": 25,
+          "surface": "services",
+          "lemma": "service",
+          "id": "w2-17",
+          "detail": {
+            "ipa": "/ˈsɜːrvɪsɪz/",
+            "pos": "n.",
+            "common": "服务；服务业；公共事业",
+            "context": "服务。本处“improving public services”表示“改善公共服务”。",
+            "form": "service 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "rural revitalization乡村振兴",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 5,
+          "surface": "rural",
+          "lemma": "rural",
+          "id": "w3-0",
+          "detail": {
+            "ipa": "/ˈrʊərəl/",
+            "pos": "adj.",
+            "common": "农村的；乡村的",
+            "context": "农村的。本处“rural revitalization”表示“乡村振兴”。"
+          },
+          "memory": "rural≈“乳肉”：牛奶的“乳”和各种“肉”都让人联想到农场和乡村 → 农村的；乡村的。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/national-development/#word-2",
+          "memoryHeadword": "rural"
+        },
+        {
+          "start": 6,
+          "end": 20,
+          "surface": "revitalization",
+          "lemma": "revitalization",
+          "id": "w3-6",
+          "detail": {
+            "ipa": "/ˌriːˌvaɪtəlaɪˈzeɪʃən/",
+            "pos": "n.",
+            "common": "振兴；复兴",
+            "context": "振兴。本处“rural revitalization”表示“乡村振兴”。"
+          },
+          "memory": "re 再次 + vital 有活力的 + -ization ……化：让一个地方重新变得 vital、重新充满活力 → 振兴；复兴。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/national-development/#word-3",
+          "memoryHeadword": "revitalization"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "scientific and technological self-reliance科技自立自强",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 10,
+          "surface": "scientific",
+          "lemma": "scientific",
+          "id": "w4-0",
+          "detail": {
+            "ipa": "/ˌsaɪənˈtɪfɪk/",
+            "pos": "adj.",
+            "common": "科学的；符合科学方法的",
+            "context": "科学的。本处“scientific and technological self-reliance”表示“科技自立自强”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 15,
+          "end": 28,
+          "surface": "technological",
+          "lemma": "technological",
+          "id": "w4-15",
+          "detail": {
+            "ipa": "/ˌteknəˈlɒdʒɪkəl/",
+            "pos": "adj.",
+            "common": "科技的；技术的",
+            "context": "科技的。本处“scientific and technological self-reliance”表示“科技自立自强”。"
+          },
+          "memory": "technology 科技；技术：与 technology 有关的 → 科技的；技术的。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/national-development/#word-1",
+          "memoryHeadword": "technological"
+        },
+        {
+          "start": 29,
+          "end": 42,
+          "surface": "self-reliance",
+          "lemma": "self-reliance",
+          "id": "w4-29",
+          "detail": {
+            "ipa": "/ˌself rɪˈlaɪəns/",
+            "pos": "n.",
+            "common": "自立；自力更生",
+            "context": "自立。本处“scientific and technological self-reliance”表示“科技自立自强”。"
+          },
+          "memory": "rely 依靠；依赖 → reliance 依靠；依赖：由 rely 变成名词，表示对某人或某物的依靠 → 依靠；依赖。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/national-development/#word-4",
+          "memoryHeadword": "reliance"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "high-quality development高质量发展",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 0,
+          "end": 12,
+          "surface": "high-quality",
+          "lemma": "high-quality",
+          "id": "w5-0",
+          "detail": {
+            "ipa": "/ˌhaɪˈkwɑːləti/",
+            "pos": "adj.",
+            "common": "高质量的；优质的",
+            "context": "高质量的。本处“high-quality development”表示“高质量发展”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 13,
+          "end": 24,
+          "surface": "development",
+          "lemma": "development",
+          "id": "w5-13",
+          "detail": {
+            "ipa": "/dɪˈveləpmənt/",
+            "pos": "n.",
+            "common": "发展；成长；开发；进展",
+            "context": "发展；根据所在话题指个人、社会、文化或国家发展。本处“high-quality development”表示“高质量发展”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "01 technological  adj. 科技的；技术的",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 16,
+          "surface": "technological",
+          "lemma": "technological",
+          "id": "w6-3",
+          "detail": {
+            "ipa": "/ˌteknəˈlɒdʒɪkəl/",
+            "pos": "adj.",
+            "common": "科技的；技术的",
+            "context": "科技的；这是本页单词讲解中的主词。"
+          },
+          "memory": "technology 科技；技术：与 technology 有关的 → 科技的；技术的。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/national-development/#word-1",
+          "memoryHeadword": "technological"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "02 rural  adj. 农村的；乡村的",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 8,
+          "surface": "rural",
+          "lemma": "rural",
+          "id": "w7-3",
+          "detail": {
+            "ipa": "/ˈrʊərəl/",
+            "pos": "adj.",
+            "common": "农村的；乡村的",
+            "context": "农村的；这是本页单词讲解中的主词。"
+          },
+          "memory": "rural≈“乳肉”：牛奶的“乳”和各种“肉”都让人联想到农场和乡村 → 农村的；乡村的。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/national-development/#word-2",
+          "memoryHeadword": "rural"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "03 revitalization  n. 振兴；复兴",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 17,
+          "surface": "revitalization",
+          "lemma": "revitalization",
+          "id": "w8-3",
+          "detail": {
+            "ipa": "/ˌriːˌvaɪtəlaɪˈzeɪʃən/",
+            "pos": "n.",
+            "common": "振兴；复兴",
+            "context": "振兴；这是本页单词讲解中的主词。"
+          },
+          "memory": "re 再次 + vital 有活力的 + -ization ……化：让一个地方重新变得 vital、重新充满活力 → 振兴；复兴。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/national-development/#word-3",
+          "memoryHeadword": "revitalization"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "04 reliance  n. 依靠；依赖",
+      "kind": "vocab",
+      "items": [
+        {
+          "start": 3,
+          "end": 11,
+          "surface": "reliance",
+          "lemma": "reliance",
+          "id": "w9-3",
+          "detail": {
+            "ipa": "/rɪˈlaɪəns/",
+            "pos": "n.",
+            "common": "依靠；依赖",
+            "context": "依靠；self-reliance 中强调依靠自身力量；这是本页单词讲解中的主词。"
+          },
+          "memory": "rely 依靠；依赖 → reliance 依靠；依赖：由 rely 变成名词，表示对某人或某物的依靠 → 依靠；依赖。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/national-development/#word-4",
+          "memoryHeadword": "reliance"
+        }
+      ]
+    }
+  ]
+}

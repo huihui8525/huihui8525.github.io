@@ -1,0 +1,90 @@
+/* Letter compact V1.1: this file is imported by exactly eleven approved pages. */
+html[data-small-warm] body.letter-compact main { padding:16px 16px 48px; }
+html[data-small-warm] body.letter-compact .hero { padding:10px 2px 8px;margin-bottom:6px; }
+html[data-small-warm] body.letter-compact .hero h1 { margin:6px 0; }
+html[data-small-warm] body.letter-compact .back { margin-bottom:6px; }
+html[data-small-warm] body.letter-compact .small-hint { margin:0 2px 10px; }
+html[data-small-warm] body.letter-compact :is(.letter-detail-stack,.plugin-practice-stack) { gap:12px; }
+html[data-small-warm] body.letter-compact :is(.letter-detail-head,.letter-flow-head) { padding:11px 12px 0;gap:8px; }
+html[data-small-warm] body.letter-compact :is(.letter-detail-body,.letter-flow-body) { padding:10px 12px;gap:8px; }
+html[data-small-warm] body.letter-compact :is(.letter-example-list,.letter-exam-list,.letter-bilingual-list) { gap:8px; }
+html[data-small-warm] body.letter-compact .small-expression { line-height:1.55;margin-top:0;margin-bottom:0; }
+html[data-small-warm] body.letter-compact .small-expression.small-phrase { line-height:1.45; }
+html[data-small-warm] body.letter-compact .small-expression.small-directions { line-height:1.6; }
+html[data-small-warm] body.letter-compact .small-expression.small-instruction { line-height:1.55; }
+html[data-small-warm] body.letter-compact :is(.letter-cn,.plugin-cn) { margin:3px 0 0;line-height:1.55;font-size:13px; }
+html[data-small-warm] body.letter-compact .compact-pair { display:block;min-width:0;margin:0; }
+html[data-small-warm] body.letter-compact .compact-pair>.small-expression { margin:0; }
+html[data-small-warm] body.letter-compact .compact-pair>:is(.letter-cn,.plugin-cn) { display:block;margin:3px 0 0;padding:0;border:0; }
+html[data-small-warm] body.letter-compact .compact-pair+.compact-pair { margin-top:8px; }
+html[data-small-warm] body.letter-compact :is(.letter-example,.letter-bilingual-line) { padding:7px 8px; }
+html[data-small-warm] body.letter-compact .letter-bilingual-line { border:0;border-radius:0;background:none;padding:5px 0; }
+html[data-small-warm] body.letter-compact .letter-bilingual-line+.letter-bilingual-line { border-top:1px solid #dbe2e4; }
+html[data-small-warm] body.letter-compact .letter-opening-group { padding:8px 9px; }
+html[data-small-warm] body.letter-compact .letter-opening-group h3 { margin:0 0 3px;line-height:1.5; }
+html[data-small-warm] body.letter-compact .letter-writing-grid { grid-template-columns:1fr;gap:8px; }
+html[data-small-warm] body.letter-compact :is(.letter-note,.letter-copy,.plugin-hints,.plugin-universal) { padding:6px 8px;margin:6px 0;line-height:1.55; }
+html[data-small-warm] body.letter-compact .letter-purpose-list { gap:0; }
+html[data-small-warm] body.letter-compact .letter-purpose-item { padding:8px 0;gap:7px;border:0;border-radius:0;background:none; }
+html[data-small-warm] body.letter-compact .letter-purpose-item+.letter-purpose-item { border-top:1px solid #dce7df; }
+html[data-small-warm] body.letter-compact .letter-purpose-item>div>strong { margin-bottom:3px;color:#47705a; }
+html[data-small-warm] body.letter-compact .letter-purpose-item>span { background:#e7f0e9;color:#47705a; }
+html[data-small-warm] body.letter-compact .letter-purpose-sample { margin-top:4px;padding-top:4px; }
+html[data-small-warm] body.letter-compact .letter-framework { gap:0; }
+html[data-small-warm] body.letter-compact .letter-flow-arrow { height:12px;line-height:12px;margin:0;font-size:12px; }
+html[data-small-warm] body.letter-compact .letter-framework-band { padding:7px 8px;gap:3px; }
+html[data-small-warm] body.letter-compact .letter-framework-band>strong { margin:0;line-height:1.5; }
+html[data-small-warm] body.letter-compact .letter-framework-band p+p { margin-top:5px; }
+html[data-small-warm] body.letter-compact .letter-framework-band-purpose p { font-size:14px;line-height:1.6; }
+html[data-small-warm] body.letter-compact .letter-framework-closing { gap:6px; }
+html[data-small-warm] body.letter-compact .letter-framework-plugin-grid { gap:5px; }
+html[data-small-warm] body.letter-compact .letter-framework-plugin-grid .letter-plugin-card { min-height:44px;padding:5px; }
+/* Reuse exactly three group colors, without overriding filled-word emphasis. */
+html[data-small-warm] body.letter-compact :is(.letter-framework-band-intro,.letter-tone-blue,.letter-tone-green) { background:#f0f5f8;border-color:#d3e1e9;border-left-color:#85a9be; }
+html[data-small-warm] body.letter-compact :is(.letter-framework-band-intro>strong,.letter-tone-blue h3,.letter-tone-green h3) { color:#42677d; }
+html[data-small-warm] body.letter-compact :is(.letter-framework-band-writing,.letter-tone-orange,.letter-tone-purple) { background:#fbf1e7;border-color:#ead9c5;border-left-color:#c99b6c; }
+html[data-small-warm] body.letter-compact :is(.letter-framework-band-writing>strong,.letter-tone-orange h3,.letter-tone-purple h3) { color:#90623a; }
+html[data-small-warm] body.letter-compact .letter-framework-band-purpose { background:#f0f6f1;border-color:#d6e3d8;border-left-color:#89ad92; }
+html[data-small-warm] body.letter-compact .letter-framework-band-purpose>strong { color:#47705a; }
+html[data-small-warm] body.letter-compact.letter-opening-page .letter-detail-card:nth-child(1)>.letter-detail-head { background:#f0f5f8;border-radius:15px 15px 0 0;padding-bottom:8px; }
+html[data-small-warm] body.letter-compact.letter-opening-page .letter-detail-card:nth-child(2)>.letter-detail-head { background:#fbf1e7;border-radius:15px 15px 0 0;padding-bottom:8px; }
+html[data-small-warm] body.letter-compact.letter-opening-page .letter-detail-card:nth-child(3)>.letter-detail-head { background:#f0f6f1;border-radius:15px 15px 0 0;padding-bottom:8px; }
+html[data-small-warm] body.letter-compact.letter-opening-page .letter-detail-card:nth-child(1)>.letter-detail-head :is(h2,.letter-card-index) { color:#42677d; }
+html[data-small-warm] body.letter-compact.letter-opening-page .letter-detail-card:nth-child(2)>.letter-detail-head :is(h2,.letter-card-index) { color:#90623a; }
+html[data-small-warm] body.letter-compact.letter-opening-page .letter-detail-card:nth-child(3)>.letter-detail-head :is(h2,.letter-card-index) { color:#47705a; }
+/* Topic signals and replacement phrases read as compact rows, not tiled boxes. */
+/* Older numbered templates use spans, not paragraphs; keep the same legible type. */
+html[data-small-warm] body.letter-compact :is(.letter-numbered-list,.letter-bullet-list) { margin:0;padding-left:1.35em; }
+html[data-small-warm] body.letter-compact :is(.letter-numbered-list,.letter-bullet-list)>li { margin:0 0 8px;padding:0; }
+html[data-small-warm] body.letter-compact :is(.letter-numbered-list,.letter-bullet-list)>li>.letter-en { display:block;font:inherit;text-align:justify;text-align-last:left; }
+html[data-small-warm] body.letter-compact :is(.letter-numbered-list,.letter-bullet-list)>li>.letter-cn { display:block;margin:3px 0 0; }
+html[data-small-warm] body.letter-compact :is(.letter-numbered-list,.letter-bullet-list)>li>br { display:none; }
+html[data-small-warm] body.letter-compact :is(.letter-signal-grid,.letter-material-grid) { display:block;margin:6px 0;border:1px solid #e8dfcd;border-radius:9px;background:#fcf9f2;padding:2px 8px; }
+html[data-small-warm] body.letter-compact :is(.letter-signal,.letter-material) { display:block;border:0;border-radius:0;background:transparent;padding:6px 0;margin:0; }
+html[data-small-warm] body.letter-compact :is(.letter-signal+.letter-signal,.letter-material+.letter-material) { border-top:1px solid #e9e3d8; }
+html[data-small-warm] body.letter-compact .letter-signal>:is(strong,span) { display:inline; }
+html[data-small-warm] body.letter-compact .letter-signal>span { font-size:13px;line-height:1.55; }
+html[data-small-warm] body.letter-compact .letter-material>strong { margin-bottom:3px; }
+html[data-small-warm] body.letter-compact .letter-phrase-list p { display:block;padding:4px 0;margin:0;line-height:1.5; }
+html[data-small-warm] body.letter-compact .letter-phrase-list small { display:inline;margin-left:.4em;font-size:13px; }
+html[data-small-warm] body.letter-compact .letter-phrase-list span.small-expression { display:inline; }
+html[data-small-warm] body.letter-compact :is(.letter-material,.letter-signal,.letter-phrase-list p)>.small-audio-row { display:inline-flex;margin:0 0 0 6px;vertical-align:middle; }
+html[data-small-warm] body.letter-compact .compact-mnemonic { display:grid;grid-template-columns:23px minmax(0,1fr);gap:6px;align-items:baseline; }
+html[data-small-warm] body.letter-compact .compact-mnemonic>strong { font:700 17px/1.5 Georgia,serif;text-transform:uppercase;color:#96633e;margin:0; }
+html[data-small-warm] body.letter-compact .compact-mnemonic-copy { min-width:0;line-height:1.45; }
+html[data-small-warm] body.letter-compact .compact-mnemonic-copy>br { display:none; }
+html[data-small-warm] body.letter-compact .compact-mnemonic-copy>.letter-cn { display:inline-block;white-space:nowrap;margin-left:.4em; }
+html[data-small-warm] body.letter-compact .compact-mnemonic-copy>.small-audio-row { display:inline-flex;margin:0 0 0 6px;vertical-align:middle; }
+html[data-small-warm] body.letter-compact :is(.inline-heading,.plugin-subheading) { margin:8px 0 4px;line-height:1.5; }
+html[data-small-warm] body.letter-compact .letter-exam-head { padding:8px 10px; }
+html[data-small-warm] body.letter-compact .letter-exam-directions { padding:8px 10px; }
+html[data-small-warm] body.letter-compact .letter-exam-directions p+p { margin-top:5px; }
+html[data-small-warm] body.letter-compact .plugin-practice-body { padding:8px 10px; }
+html[data-small-warm] body.letter-compact .plugin-sentences>li { padding:0 0 6px;margin:0 0 6px; }
+html[data-small-warm] body.letter-compact .plugin-sentences>li:last-child { padding-bottom:0;margin-bottom:0; }
+html[data-small-warm] body.letter-compact .small-audio-row { gap:4px;margin:2px 0 0;min-width:0; }
+html[data-small-warm] body.letter-compact .small-audio-row button { min-height:44px;padding:3px 9px;line-height:1.4; }
+html[data-small-warm] body.letter-compact .w2-audio-panel { padding:5px;margin:2px 0 0; }
+html[data-small-warm] body.letter-compact .w2-audio-panel[hidden] { display:none; }
+@media(min-width:700px){html[data-small-warm] body.letter-compact main{padding:22px 24px 56px}}
+@media(max-width:350px){html[data-small-warm] body.letter-compact main{padding:14px 10px 42px}html[data-small-warm] body.letter-compact :is(.letter-detail-body,.letter-flow-body){padding:9px 10px}}

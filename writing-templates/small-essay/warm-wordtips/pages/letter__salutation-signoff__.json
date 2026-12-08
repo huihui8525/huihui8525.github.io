@@ -1,0 +1,131 @@
+{
+  "version": "20260911-small-warm1",
+  "route": "/baoge/reading-review/writing-templates/small-essay/letter/salutation-signoff/",
+  "sources": [],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "Dear Sir or Madam,",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "Dear",
+          "lemma": "dear",
+          "id": "w0-0",
+          "detail": {
+            "ipa": "/dɪr/",
+            "pos": "adj.",
+            "common": "亲爱的；珍贵的",
+            "context": "亲爱的、尊敬的；用于信件开头的礼貌称呼。本处 Dear Sir or Madam 表示“在不知道收信人姓名时使用的正式称呼：尊敬的先生或女士”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 5,
+          "end": 8,
+          "surface": "Sir",
+          "lemma": "sir",
+          "id": "w0-5",
+          "detail": {
+            "ipa": "/sɜːr/",
+            "pos": "n.",
+            "common": "先生",
+            "context": "先生。本处 Dear Sir or Madam 表示“在不知道收信人姓名时使用的正式称呼：尊敬的先生或女士”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 12,
+          "end": 17,
+          "surface": "Madam",
+          "lemma": "madam",
+          "id": "w0-12",
+          "detail": {
+            "ipa": "/ˈmædəm/",
+            "pos": "n.",
+            "common": "女士；夫人",
+            "context": "女士。本处 Dear Sir or Madam 表示“在不知道收信人姓名时使用的正式称呼：尊敬的先生或女士”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Dear 人名,",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "Dear",
+          "lemma": "dear",
+          "id": "w1-0",
+          "detail": {
+            "ipa": "/dɪr/",
+            "pos": "adj.",
+            "common": "亲爱的；珍贵的",
+            "context": "亲爱的、尊敬的；用于信件开头的礼貌称呼。此处用于“Dear”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Dear 集体名,",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "Dear",
+          "lemma": "dear",
+          "id": "w2-0",
+          "detail": {
+            "ipa": "/dɪr/",
+            "pos": "adj.",
+            "common": "亲爱的；珍贵的",
+            "context": "亲爱的、尊敬的；用于信件开头的礼貌称呼。此处用于“Dear”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Yours sincerely,",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 6,
+          "end": 15,
+          "surface": "sincerely",
+          "lemma": "sincerely",
+          "id": "w3-6",
+          "detail": {
+            "ipa": "/sɪnˈsɪrli/",
+            "pos": "adv.",
+            "common": "真诚地；诚挚地",
+            "context": "真诚地；正文中表示诚恳态度，落款 Yours sincerely 则是礼貌结尾。本处 Yours sincerely 表示“书信结尾的礼貌用语，相当于“此致／谨上””。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Li Ming / Zhang Wei",
+      "kind": "sentence",
+      "items": []
+    }
+  ]
+}

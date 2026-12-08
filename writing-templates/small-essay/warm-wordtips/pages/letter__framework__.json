@@ -1,0 +1,434 @@
+{
+  "version": "20260911-small-warm1",
+  "route": "/baoge/reading-review/writing-templates/small-essay/letter/framework/",
+  "sources": [],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "Dear Sir or Madam / XX（写给谁）：",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 4,
+          "surface": "Dear",
+          "lemma": "dear",
+          "id": "w0-0",
+          "detail": {
+            "ipa": "/dɪr/",
+            "pos": "adj.",
+            "common": "亲爱的；珍贵的",
+            "context": "亲爱的、尊敬的；用于信件开头的礼貌称呼。本处 Dear Sir or Madam 表示“在不知道收信人姓名时使用的正式称呼：尊敬的先生或女士”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 5,
+          "end": 8,
+          "surface": "Sir",
+          "lemma": "sir",
+          "id": "w0-5",
+          "detail": {
+            "ipa": "/sɜːr/",
+            "pos": "n.",
+            "common": "先生",
+            "context": "先生。本处 Dear Sir or Madam 表示“在不知道收信人姓名时使用的正式称呼：尊敬的先生或女士”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 12,
+          "end": 17,
+          "surface": "Madam",
+          "lemma": "madam",
+          "id": "w0-12",
+          "detail": {
+            "ipa": "/ˈmædəm/",
+            "pos": "n.",
+            "common": "女士；夫人",
+            "context": "女士。本处 Dear Sir or Madam 表示“在不知道收信人姓名时使用的正式称呼：尊敬的先生或女士”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "I am Li Ming, a student of our university, and",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 16,
+          "end": 23,
+          "surface": "student",
+          "lemma": "student",
+          "id": "w1-16",
+          "detail": {
+            "ipa": "/ˈstuːdənt/",
+            "pos": "n.",
+            "common": "学生",
+            "context": "学生。本处 a student of our university 表示“我们学校的一名学生”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 31,
+          "end": 41,
+          "surface": "university",
+          "lemma": "university",
+          "id": "w1-31",
+          "detail": {
+            "ipa": "/ˌjuːnɪˈvɜːrsəti/",
+            "pos": "n.",
+            "common": "大学",
+            "context": "大学。本处 a student of our university 表示“我们学校的一名学生”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "I am very glad/sorry that...（题干信息）, and",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 5,
+          "end": 9,
+          "surface": "very",
+          "lemma": "very",
+          "id": "w2-5",
+          "detail": {
+            "ipa": "/ˈveri/",
+            "pos": "adv.",
+            "common": "非常；很",
+            "context": "非常。此处用于“am very glad/sorry”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "surface": "glad",
+          "lemma": "glad",
+          "id": "w2-10",
+          "detail": {
+            "ipa": "/ɡlæd/",
+            "pos": "adj.",
+            "common": "高兴的；乐意的",
+            "context": "高兴的。此处用于“very glad/sorry that”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 15,
+          "end": 20,
+          "surface": "sorry",
+          "lemma": "sorry",
+          "id": "w2-15",
+          "detail": {
+            "ipa": "/ˈsɑːri/",
+            "pos": "adj.",
+            "common": "抱歉的；遗憾的",
+            "context": "抱歉的。此处用于“glad/sorry that...（题干信息）, and”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "I am writing this letter / this email",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 5,
+          "end": 12,
+          "surface": "writing",
+          "lemma": "write",
+          "id": "w3-5",
+          "detail": {
+            "ipa": "/ˈraɪtɪŋ/",
+            "pos": "v.",
+            "common": "写；写信；撰写",
+            "context": "写。本处 am writing this letter 表示“写这封信，接下来说明写信目的”。",
+            "form": "write 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 18,
+          "end": 24,
+          "surface": "letter",
+          "lemma": "letter",
+          "id": "w3-18",
+          "detail": {
+            "ipa": "/ˈletər/",
+            "pos": "n.",
+            "common": "信；字母",
+            "context": "信。本处 am writing this letter 表示“写这封信，接下来说明写信目的”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 32,
+          "end": 37,
+          "surface": "email",
+          "lemma": "email",
+          "id": "w3-32",
+          "detail": {
+            "ipa": "/ˈiːmeɪl/",
+            "pos": "n.",
+            "common": "电子邮件",
+            "context": "电子邮件。此处用于“this email”这一表达。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Thanks for your email. I would be happy to share some details / suggestions with you.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 0,
+          "end": 6,
+          "surface": "Thanks",
+          "lemma": "thanks",
+          "id": "w4-0",
+          "detail": {
+            "ipa": "/θæŋks/",
+            "pos": "n.",
+            "common": "感谢；谢意",
+            "context": "感谢。本处 Thanks for your email 表示“感谢你的邮件”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 16,
+          "end": 21,
+          "surface": "email",
+          "lemma": "email",
+          "id": "w4-16",
+          "detail": {
+            "ipa": "/ˈiːmeɪl/",
+            "pos": "n.",
+            "common": "电子邮件",
+            "context": "电子邮件。本处 Thanks for your email 表示“感谢你的邮件”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "surface": "happy",
+          "lemma": "happy",
+          "id": "w4-34",
+          "detail": {
+            "ipa": "/ˈhæpi/",
+            "pos": "adj.",
+            "common": "高兴的；乐意的",
+            "context": "高兴的。本处 happy to share some details 表示“乐意分享一些具体信息”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 43,
+          "end": 48,
+          "surface": "share",
+          "lemma": "share",
+          "id": "w4-43",
+          "detail": {
+            "ipa": "/ʃer/",
+            "pos": "v.",
+            "common": "分享；共同使用",
+            "context": "分享。本处 happy to share some details 表示“乐意分享一些具体信息”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 54,
+          "end": 61,
+          "surface": "details",
+          "lemma": "detail",
+          "id": "w4-54",
+          "detail": {
+            "ipa": "/ˈdiːteɪlz/",
+            "pos": "n.",
+            "common": "细节；具体信息",
+            "context": "细节。本处 happy to share some details 表示“乐意分享一些具体信息”。",
+            "form": "detail 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 64,
+          "end": 75,
+          "surface": "suggestions",
+          "lemma": "suggestion",
+          "id": "w4-64",
+          "detail": {
+            "ipa": "/səˈdʒestʃənz/",
+            "pos": "n.",
+            "common": "建议；提议",
+            "context": "建议。此处用于“details / suggestions with you”这一表达。",
+            "form": "suggestion 的 复数形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "I sincerely hope that you can accept my X.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 2,
+          "end": 11,
+          "surface": "sincerely",
+          "lemma": "sincerely",
+          "id": "w5-2",
+          "detail": {
+            "ipa": "/sɪnˈsɪrli/",
+            "pos": "adv.",
+            "common": "真诚地；诚挚地",
+            "context": "真诚地；正文中表示诚恳态度，落款 Yours sincerely 则是礼貌结尾。本处 sincerely hope 表示“真诚地希望”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 12,
+          "end": 16,
+          "surface": "hope",
+          "lemma": "hope",
+          "id": "w5-12",
+          "detail": {
+            "ipa": "/hoʊp/",
+            "pos": "v.",
+            "common": "希望；期望",
+            "context": "希望。本处 sincerely hope 表示“真诚地希望”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 30,
+          "end": 36,
+          "surface": "accept",
+          "lemma": "accept",
+          "id": "w5-30",
+          "detail": {
+            "ipa": "/əkˈsept/",
+            "pos": "v.",
+            "common": "接受；同意",
+            "context": "接受。本处 accept my X 表示“接受我提出的具体邀请、建议或请求等”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "I'm looking forward to hearing from you.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 4,
+          "end": 11,
+          "surface": "looking",
+          "lemma": "look",
+          "id": "w6-4",
+          "detail": {
+            "ipa": "/ˈlʊkɪŋ/",
+            "pos": "v.",
+            "common": "看；看起来；期待",
+            "context": "看。本处 looking forward to hearing from you 表示“期待收到你的回复”。",
+            "form": "look 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 12,
+          "end": 19,
+          "surface": "forward",
+          "lemma": "forward",
+          "id": "w6-12",
+          "detail": {
+            "ipa": "/ˈfɔːrwərd/",
+            "pos": "adv.",
+            "common": "向前；往前",
+            "context": "在 look forward to 中表达期待；不是让对方往前走。本处 looking forward to hearing from you 表示“期待收到你的回复”。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        },
+        {
+          "start": 23,
+          "end": 30,
+          "surface": "hearing",
+          "lemma": "hear",
+          "id": "w6-23",
+          "detail": {
+            "ipa": "/ˈhɪrɪŋ/",
+            "pos": "v.",
+            "common": "听见；听说；得知",
+            "context": "听见。本处 looking forward to hearing from you 表示“期待收到你的回复”。",
+            "form": "hear 的 -ing 形式"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Yours sincerely,",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 6,
+          "end": 15,
+          "surface": "sincerely",
+          "lemma": "sincerely",
+          "id": "w7-6",
+          "detail": {
+            "ipa": "/sɪnˈsɪrli/",
+            "pos": "adv.",
+            "common": "真诚地；诚挚地",
+            "context": "真诚地；正文中表示诚恳态度，落款 Yours sincerely 则是礼貌结尾。本处 Yours sincerely 表示“书信结尾的礼貌用语，相当于“此致／谨上””。"
+          },
+          "source": "local-reviewed-lexicon",
+          "memory": null
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "Li Ming / Zhang Wei",
+      "kind": "sentence",
+      "items": []
+    }
+  ]
+}

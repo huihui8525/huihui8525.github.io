@@ -1,0 +1,830 @@
+{
+  "id": "small-prediction-2",
+  "number": 2,
+  "title": "中国博物馆参观",
+  "category": "advice",
+  "prompt": [
+    {
+      "id": "prompt-1",
+      "text": "47. Directions: Read the following email from your friend Jack and write him a reply.",
+      "translation": "47. 写作要求：阅读下面你的朋友杰克发来的邮件，并给他写一封回信。",
+      "tokens": [
+        {
+          "id": "p1-w1",
+          "surface": "Directions",
+          "key": "directions",
+          "start": 4,
+          "end": 14,
+          "meaning": "写作要求；题目说明",
+          "note": ""
+        },
+        {
+          "id": "p1-w2",
+          "surface": "Read",
+          "key": "read",
+          "start": 16,
+          "end": 20,
+          "meaning": "阅读",
+          "note": ""
+        },
+        {
+          "id": "p1-w3",
+          "surface": "the",
+          "key": "the",
+          "start": 21,
+          "end": 24,
+          "meaning": "这；这些（定冠词，指特定的人或事物）",
+          "note": ""
+        },
+        {
+          "id": "p1-w4",
+          "surface": "following",
+          "key": "following",
+          "start": 25,
+          "end": 34,
+          "meaning": "下面的；接下来的",
+          "note": ""
+        },
+        {
+          "id": "p1-w5",
+          "surface": "email",
+          "key": "email",
+          "start": 35,
+          "end": 40,
+          "meaning": "电子邮件",
+          "note": ""
+        },
+        {
+          "id": "p1-w6",
+          "surface": "from",
+          "key": "from",
+          "start": 41,
+          "end": 45,
+          "meaning": "来自",
+          "note": ""
+        },
+        {
+          "id": "p1-w7",
+          "surface": "your",
+          "key": "your",
+          "start": 46,
+          "end": 50,
+          "meaning": "你的",
+          "note": ""
+        },
+        {
+          "id": "p1-w8",
+          "surface": "friend",
+          "key": "friend",
+          "start": 51,
+          "end": 57,
+          "meaning": "朋友",
+          "note": ""
+        },
+        {
+          "id": "p1-w9",
+          "surface": "Jack",
+          "key": "jack",
+          "start": 58,
+          "end": 62,
+          "meaning": "杰克（人名）",
+          "note": ""
+        },
+        {
+          "id": "p1-w10",
+          "surface": "and",
+          "key": "and",
+          "start": 63,
+          "end": 66,
+          "meaning": "和；并且",
+          "note": ""
+        },
+        {
+          "id": "p1-w11",
+          "surface": "write",
+          "key": "write",
+          "start": 67,
+          "end": 72,
+          "meaning": "写",
+          "note": ""
+        },
+        {
+          "id": "p1-w12",
+          "surface": "him",
+          "key": "him",
+          "start": 73,
+          "end": 76,
+          "meaning": "他；给他（此处指杰克）",
+          "note": ""
+        },
+        {
+          "id": "p1-w13",
+          "surface": "a",
+          "key": "a",
+          "start": 77,
+          "end": 78,
+          "meaning": "一；一个（不定冠词）",
+          "note": ""
+        },
+        {
+          "id": "p1-w14",
+          "surface": "reply",
+          "key": "reply",
+          "start": 79,
+          "end": 84,
+          "meaning": "回信；回复",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "prompt-2",
+      "text": "Dear Li Ming,",
+      "translation": "亲爱的李明：",
+      "tokens": [
+        {
+          "id": "p2-w1",
+          "surface": "Dear",
+          "key": "dear",
+          "start": 0,
+          "end": 4,
+          "meaning": "亲爱的（邮件称呼）",
+          "note": ""
+        },
+        {
+          "id": "p2-w2",
+          "surface": "Li",
+          "key": "li",
+          "start": 5,
+          "end": 7,
+          "meaning": "李（姓氏；Li Ming为“李明”）",
+          "note": ""
+        },
+        {
+          "id": "p2-w3",
+          "surface": "Ming",
+          "key": "ming",
+          "start": 8,
+          "end": 12,
+          "meaning": "明（名字；Li Ming为“李明”）",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "prompt-3",
+      "text": "I am planning to visit a local history museum to learn about Chinese culture, but this will be my first visit. Could you give me some advice on preparing for the visit and making the most of it? What should I bring?",
+      "translation": "我打算参观当地的一家历史博物馆，了解中国文化，但这将是我第一次参观。关于参观前的准备，以及如何充分利用这次参观机会，你能给我一些建议吗？我应该带些什么？",
+      "tokens": [
+        {
+          "id": "p3-w1",
+          "surface": "I",
+          "key": "i",
+          "start": 0,
+          "end": 1,
+          "meaning": "我",
+          "note": ""
+        },
+        {
+          "id": "p3-w2",
+          "surface": "am",
+          "key": "am",
+          "start": 2,
+          "end": 4,
+          "meaning": "是；与I连用的be动词形式",
+          "note": ""
+        },
+        {
+          "id": "p3-w3",
+          "surface": "planning",
+          "key": "planning",
+          "start": 5,
+          "end": 13,
+          "meaning": "计划；打算（plan的-ing形式）",
+          "note": ""
+        },
+        {
+          "id": "p3-w4",
+          "surface": "to",
+          "key": "to",
+          "start": 14,
+          "end": 16,
+          "meaning": "用于动词原形前，或表示“向；给”等",
+          "note": ""
+        },
+        {
+          "id": "p3-w5",
+          "surface": "visit",
+          "key": "visit",
+          "start": 17,
+          "end": 22,
+          "meaning": "参观；访问",
+          "note": ""
+        },
+        {
+          "id": "p3-w6",
+          "surface": "a",
+          "key": "a",
+          "start": 23,
+          "end": 24,
+          "meaning": "一；一个（不定冠词）",
+          "note": ""
+        },
+        {
+          "id": "p3-w7",
+          "surface": "local",
+          "key": "local",
+          "start": 25,
+          "end": 30,
+          "meaning": "当地的",
+          "note": ""
+        },
+        {
+          "id": "p3-w8",
+          "surface": "history",
+          "key": "history",
+          "start": 31,
+          "end": 38,
+          "meaning": "历史",
+          "note": ""
+        },
+        {
+          "id": "p3-w9",
+          "surface": "museum",
+          "key": "museum",
+          "start": 39,
+          "end": 45,
+          "meaning": "博物馆",
+          "note": ""
+        },
+        {
+          "id": "p3-w10",
+          "surface": "to",
+          "key": "to",
+          "start": 46,
+          "end": 48,
+          "meaning": "用于动词原形前，或表示“向；给”等",
+          "note": ""
+        },
+        {
+          "id": "p3-w11",
+          "surface": "learn",
+          "key": "learn",
+          "start": 49,
+          "end": 54,
+          "meaning": "了解；学习",
+          "note": ""
+        },
+        {
+          "id": "p3-w12",
+          "surface": "about",
+          "key": "about",
+          "start": 55,
+          "end": 60,
+          "meaning": "关于",
+          "note": ""
+        },
+        {
+          "id": "p3-w13",
+          "surface": "Chinese",
+          "key": "chinese",
+          "start": 61,
+          "end": 68,
+          "meaning": "中国的；中国人的",
+          "note": ""
+        },
+        {
+          "id": "p3-w14",
+          "surface": "culture",
+          "key": "culture",
+          "start": 69,
+          "end": 76,
+          "meaning": "文化",
+          "note": ""
+        },
+        {
+          "id": "p3-w15",
+          "surface": "but",
+          "key": "but",
+          "start": 78,
+          "end": 81,
+          "meaning": "但是",
+          "note": ""
+        },
+        {
+          "id": "p3-w16",
+          "surface": "this",
+          "key": "this",
+          "start": 82,
+          "end": 86,
+          "meaning": "这；这次",
+          "note": ""
+        },
+        {
+          "id": "p3-w17",
+          "surface": "will",
+          "key": "will",
+          "start": 87,
+          "end": 91,
+          "meaning": "将；将会",
+          "note": ""
+        },
+        {
+          "id": "p3-w18",
+          "surface": "be",
+          "key": "be",
+          "start": 92,
+          "end": 94,
+          "meaning": "是；be动词原形，也可用于构成时态或语态",
+          "note": ""
+        },
+        {
+          "id": "p3-w19",
+          "surface": "my",
+          "key": "my",
+          "start": 95,
+          "end": 97,
+          "meaning": "我的",
+          "note": ""
+        },
+        {
+          "id": "p3-w20",
+          "surface": "first",
+          "key": "first",
+          "start": 98,
+          "end": 103,
+          "meaning": "第一次的；首次的",
+          "note": ""
+        },
+        {
+          "id": "p3-w21",
+          "surface": "visit",
+          "key": "visit",
+          "start": 104,
+          "end": 109,
+          "meaning": "参观；访问",
+          "note": ""
+        },
+        {
+          "id": "p3-w22",
+          "surface": "Could",
+          "key": "could",
+          "start": 111,
+          "end": 116,
+          "meaning": "能；可以（用于委婉请求）",
+          "note": ""
+        },
+        {
+          "id": "p3-w23",
+          "surface": "you",
+          "key": "you",
+          "start": 117,
+          "end": 120,
+          "meaning": "你",
+          "note": ""
+        },
+        {
+          "id": "p3-w24",
+          "surface": "give",
+          "key": "give",
+          "start": 121,
+          "end": 125,
+          "meaning": "给；提供",
+          "note": ""
+        },
+        {
+          "id": "p3-w25",
+          "surface": "me",
+          "key": "me",
+          "start": 126,
+          "end": 128,
+          "meaning": "我；给我",
+          "note": ""
+        },
+        {
+          "id": "p3-w26",
+          "surface": "some",
+          "key": "some",
+          "start": 129,
+          "end": 133,
+          "meaning": "一些",
+          "note": ""
+        },
+        {
+          "id": "p3-w27",
+          "surface": "advice",
+          "key": "advice",
+          "start": 134,
+          "end": 140,
+          "meaning": "建议（不可数名词）",
+          "note": ""
+        },
+        {
+          "id": "p3-w28",
+          "surface": "on",
+          "key": "on",
+          "start": 141,
+          "end": 143,
+          "meaning": "关于；就……而言",
+          "note": "advice on：关于……的建议。"
+        },
+        {
+          "id": "p3-w29",
+          "surface": "preparing",
+          "key": "preparing",
+          "start": 144,
+          "end": 153,
+          "meaning": "准备（prepare的-ing形式）",
+          "note": ""
+        },
+        {
+          "id": "p3-w30",
+          "surface": "for",
+          "key": "for",
+          "start": 154,
+          "end": 157,
+          "meaning": "为……做准备",
+          "note": "prepare for：为……做准备。"
+        },
+        {
+          "id": "p3-w31",
+          "surface": "the",
+          "key": "the",
+          "start": 158,
+          "end": 161,
+          "meaning": "这；这些（定冠词，指特定的人或事物）",
+          "note": ""
+        },
+        {
+          "id": "p3-w32",
+          "surface": "visit",
+          "key": "visit",
+          "start": 162,
+          "end": 167,
+          "meaning": "参观；访问",
+          "note": ""
+        },
+        {
+          "id": "p3-w33",
+          "surface": "and",
+          "key": "and",
+          "start": 168,
+          "end": 171,
+          "meaning": "和；并且",
+          "note": ""
+        },
+        {
+          "id": "p3-w34",
+          "surface": "making",
+          "key": "making",
+          "start": 172,
+          "end": 178,
+          "meaning": "充分利用（making the most of）",
+          "note": "make the most of：充分利用。"
+        },
+        {
+          "id": "p3-w35",
+          "surface": "the",
+          "key": "the",
+          "start": 179,
+          "end": 182,
+          "meaning": "这；这些（定冠词，指特定的人或事物）",
+          "note": "make the most of：充分利用。"
+        },
+        {
+          "id": "p3-w36",
+          "surface": "most",
+          "key": "most",
+          "start": 183,
+          "end": 187,
+          "meaning": "最大程度；这里make the most of表示“充分利用”",
+          "note": "make the most of：充分利用。"
+        },
+        {
+          "id": "p3-w37",
+          "surface": "of",
+          "key": "of",
+          "start": 188,
+          "end": 190,
+          "meaning": "……的",
+          "note": "make the most of：充分利用。"
+        },
+        {
+          "id": "p3-w38",
+          "surface": "it",
+          "key": "it",
+          "start": 191,
+          "end": 193,
+          "meaning": "它；这件事（指前文提到的活动、展览等）",
+          "note": ""
+        },
+        {
+          "id": "p3-w39",
+          "surface": "What",
+          "key": "what",
+          "start": 195,
+          "end": 199,
+          "meaning": "什么；哪些",
+          "note": ""
+        },
+        {
+          "id": "p3-w40",
+          "surface": "should",
+          "key": "should",
+          "start": 200,
+          "end": 206,
+          "meaning": "应该",
+          "note": ""
+        },
+        {
+          "id": "p3-w41",
+          "surface": "I",
+          "key": "i",
+          "start": 207,
+          "end": 208,
+          "meaning": "我",
+          "note": ""
+        },
+        {
+          "id": "p3-w42",
+          "surface": "bring",
+          "key": "bring",
+          "start": 209,
+          "end": 214,
+          "meaning": "带来；带上",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "prompt-4",
+      "text": "Yours,\nJack",
+      "translation": "祝好！\n杰克",
+      "tokens": [
+        {
+          "id": "p4-w1",
+          "surface": "Yours",
+          "key": "yours",
+          "start": 0,
+          "end": 5,
+          "meaning": "祝好；此致（邮件结尾用语）",
+          "note": ""
+        },
+        {
+          "id": "p4-w2",
+          "surface": "Jack",
+          "key": "jack",
+          "start": 7,
+          "end": 11,
+          "meaning": "杰克（人名）",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "prompt-5",
+      "text": "Write your answer in about 100 words on the ANSWER SHEET.\nDo not use your own name in your email; use “Li Ming” instead. (10 points)",
+      "translation": "请在答题卡上用约100个英语单词作答。\n邮件中不要使用你自己的姓名，请用“Li Ming”代替。（10分）",
+      "tokens": [
+        {
+          "id": "p5-w1",
+          "surface": "Write",
+          "key": "write",
+          "start": 0,
+          "end": 5,
+          "meaning": "写",
+          "note": ""
+        },
+        {
+          "id": "p5-w2",
+          "surface": "your",
+          "key": "your",
+          "start": 6,
+          "end": 10,
+          "meaning": "你的",
+          "note": ""
+        },
+        {
+          "id": "p5-w3",
+          "surface": "answer",
+          "key": "answer",
+          "start": 11,
+          "end": 17,
+          "meaning": "答案；作答",
+          "note": ""
+        },
+        {
+          "id": "p5-w4",
+          "surface": "in",
+          "key": "in",
+          "start": 18,
+          "end": 20,
+          "meaning": "用；以",
+          "note": "in about 100 words：用约100个英语单词。"
+        },
+        {
+          "id": "p5-w5",
+          "surface": "about",
+          "key": "about",
+          "start": 21,
+          "end": 26,
+          "meaning": "大约",
+          "note": "in about 100 words：用约100个英语单词。"
+        },
+        {
+          "id": "p5-w6",
+          "surface": "words",
+          "key": "words",
+          "start": 31,
+          "end": 36,
+          "meaning": "单词；词（word的复数）",
+          "note": "in about 100 words：用约100个英语单词。"
+        },
+        {
+          "id": "p5-w7",
+          "surface": "on",
+          "key": "on",
+          "start": 37,
+          "end": 39,
+          "meaning": "在……上；关于",
+          "note": ""
+        },
+        {
+          "id": "p5-w8",
+          "surface": "the",
+          "key": "the",
+          "start": 40,
+          "end": 43,
+          "meaning": "这；这些（定冠词，指特定的人或事物）",
+          "note": ""
+        },
+        {
+          "id": "p5-w9",
+          "surface": "ANSWER",
+          "key": "answer",
+          "start": 44,
+          "end": 50,
+          "meaning": "答题；答案",
+          "note": "ANSWER SHEET：答题卡。"
+        },
+        {
+          "id": "p5-w10",
+          "surface": "SHEET",
+          "key": "sheet",
+          "start": 51,
+          "end": 56,
+          "meaning": "纸；表格；整个短语指“答题卡”",
+          "note": "ANSWER SHEET：答题卡。"
+        },
+        {
+          "id": "p5-w11",
+          "surface": "Do",
+          "key": "do",
+          "start": 58,
+          "end": 60,
+          "meaning": "助动词；用于疑问句或否定句",
+          "note": ""
+        },
+        {
+          "id": "p5-w12",
+          "surface": "not",
+          "key": "not",
+          "start": 61,
+          "end": 64,
+          "meaning": "不；不要",
+          "note": ""
+        },
+        {
+          "id": "p5-w13",
+          "surface": "use",
+          "key": "use",
+          "start": 65,
+          "end": 68,
+          "meaning": "使用",
+          "note": ""
+        },
+        {
+          "id": "p5-w14",
+          "surface": "your",
+          "key": "your",
+          "start": 69,
+          "end": 73,
+          "meaning": "你的",
+          "note": ""
+        },
+        {
+          "id": "p5-w15",
+          "surface": "own",
+          "key": "own",
+          "start": 74,
+          "end": 77,
+          "meaning": "自己的",
+          "note": ""
+        },
+        {
+          "id": "p5-w16",
+          "surface": "name",
+          "key": "name",
+          "start": 78,
+          "end": 82,
+          "meaning": "姓名；名字",
+          "note": ""
+        },
+        {
+          "id": "p5-w17",
+          "surface": "in",
+          "key": "in",
+          "start": 83,
+          "end": 85,
+          "meaning": "在……中",
+          "note": "in your email：在你的邮件中。"
+        },
+        {
+          "id": "p5-w18",
+          "surface": "your",
+          "key": "your",
+          "start": 86,
+          "end": 90,
+          "meaning": "你的",
+          "note": ""
+        },
+        {
+          "id": "p5-w19",
+          "surface": "email",
+          "key": "email",
+          "start": 91,
+          "end": 96,
+          "meaning": "电子邮件",
+          "note": ""
+        },
+        {
+          "id": "p5-w20",
+          "surface": "use",
+          "key": "use",
+          "start": 98,
+          "end": 101,
+          "meaning": "使用",
+          "note": ""
+        },
+        {
+          "id": "p5-w21",
+          "surface": "Li",
+          "key": "li",
+          "start": 103,
+          "end": 105,
+          "meaning": "李（姓氏；Li Ming为“李明”）",
+          "note": ""
+        },
+        {
+          "id": "p5-w22",
+          "surface": "Ming",
+          "key": "ming",
+          "start": 106,
+          "end": 110,
+          "meaning": "明（名字；Li Ming为“李明”）",
+          "note": ""
+        },
+        {
+          "id": "p5-w23",
+          "surface": "instead",
+          "key": "instead",
+          "start": 112,
+          "end": 119,
+          "meaning": "代替；作为替代",
+          "note": ""
+        },
+        {
+          "id": "p5-w24",
+          "surface": "points",
+          "key": "points",
+          "start": 125,
+          "end": 131,
+          "meaning": "分；分数（point的复数）",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "lesson": {
+    "paragraphs": [
+      "建议主题  visiting the history museum  参观历史博物馆",
+      "基础版三条建议",
+      "1. make preparations in advance  提前做好准备",
+      "2. actively seek help from others  主动向他人寻求帮助",
+      "3. prepare your student ID and a notebook  准备学生证和笔记本",
+      "高阶版四条建议",
+      "1. check the booking requirements  查看预约要求",
+      "2. download the museum guide  下载博物馆导览",
+      "3. follow the recommended route  沿推荐路线参观",
+      "4. prepare your booking confirmation and student ID  准备预约凭证和学生证",
+      "记忆方法",
+      "3. recommend  /ˌrekəˈmend/ v. 推荐；建议",
+      "近形联想：comment“评论”，末尾 t 换成 d → commend“称赞”。",
+      "加上 re → recommend：re 联想“反复”，大家反复给好评的东西 → 推荐。",
+      "4. route  /ruːt/ n. 路线；路程",
+      "拼音联想：rou＝肉，te＝特：为了吃肉，特意选了一条经过烤肉店的路线。",
+      "5. confirmation  /ˌkɒnfəˈmeɪʃən/ n. 确认；证实",
+      "抓住里面的 firm“牢固的”：原来事情还没定，核实之后，把它“定牢了” → 确认；证实。"
+    ]
+  }
+}

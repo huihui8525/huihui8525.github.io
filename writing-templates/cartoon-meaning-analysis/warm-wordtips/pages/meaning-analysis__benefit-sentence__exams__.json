@@ -1,0 +1,2109 @@
+{
+  "version": "20260911-cartoon-warm1",
+  "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/benefit-sentence/exams/",
+  "sources": [
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-1",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/",
+      "lemma": "preserve",
+      "memory": "pre 提前 + serve 服务；照料：珍贵的传统文化要提前好好“照料”，才能把它完整保存下来 → 保护；保存；传承。",
+      "head": "01 preserve /prɪˈzɜːv/ v. 保护；保存；传承"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-3",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/",
+      "lemma": "promote",
+      "memory": "pro 向前 + mote/move≈动：往前推、推到大家面前，让更多人看到 → 推动；推广；促进。",
+      "head": "03 promote /prəˈməʊt/ v. 促进；推动；推广"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-2",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/",
+      "lemma": "traditional",
+      "memory": "tradition 传统 + -al ……的：和 tradition 有关的 → 传统的。",
+      "head": "02 traditional /trəˈdɪʃənəl/ adj. 传统的"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-4",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/",
+      "lemma": "strengthen",
+      "memory": "strength 力量；强度 + -en 使……：使某物更有 strength、更有力量 → 加强；增强。",
+      "head": "04 strengthen /ˈstreŋθən/ v. 加强；增强"
+    },
+    {
+      "id": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/personal-qualities/#word-3",
+      "route": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/personal-qualities/",
+      "lemma": "discipline",
+      "memory": "Dis 不 + cip 说破 + line 线；界线：给自己划好一条 line，严格要求自己不越线 → 自律；纪律。",
+      "head": "03 discipline /ˈdɪsəplɪn/ n. 自律；纪律"
+    }
+  ],
+  "blocks": [
+    {
+      "index": 0,
+      "text": "Tpreserving and promoting traditional culture保护并弘扬传统文化",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 1,
+          "end": 11,
+          "surface": "preserving",
+          "lemma": "preserve",
+          "id": "w0-1",
+          "detail": {
+            "ipa": "/prɪˈzɜːvɪŋ/",
+            "pos": "v.",
+            "common": "保护；保存；传承",
+            "context": "保护、保存、传承；使传统文化不致流失。本处“preserving and promoting traditional culture”表示“传承和弘扬传统文化”。",
+            "form": "preserve 的-ing 形式"
+          },
+          "memory": "pre 提前 + serve 服务；照料：珍贵的传统文化要提前好好“照料”，才能把它完整保存下来 → 保护；保存；传承。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-1",
+          "memoryHeadword": "preserve"
+        },
+        {
+          "start": 16,
+          "end": 25,
+          "surface": "promoting",
+          "lemma": "promote",
+          "id": "w0-16",
+          "detail": {
+            "ipa": "/prəˈməʊtɪŋ/",
+            "pos": "v.",
+            "common": "促进；推动；推广",
+            "context": "弘扬、推动；这里指推动传统文化传承或文化交流。本处“preserving and promoting traditional culture”表示“传承和弘扬传统文化”。",
+            "form": "promote 的-ing 形式"
+          },
+          "memory": "pro 向前 + mote/move≈动：往前推、推到大家面前，让更多人看到 → 推动；推广；促进。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-3",
+          "memoryHeadword": "promote"
+        },
+        {
+          "start": 26,
+          "end": 37,
+          "surface": "traditional",
+          "lemma": "traditional",
+          "id": "w0-26",
+          "detail": {
+            "ipa": "/trəˈdɪʃənəl/",
+            "pos": "adj.",
+            "common": "传统的",
+            "context": "传统的。本处“preserving and promoting traditional culture”表示“传承和弘扬传统文化”。"
+          },
+          "memory": "tradition 传统 + -al ……的：和 tradition 有关的 → 传统的。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-2",
+          "memoryHeadword": "traditional"
+        },
+        {
+          "start": 38,
+          "end": 45,
+          "surface": "culture",
+          "lemma": "culture",
+          "id": "w0-38",
+          "detail": {
+            "ipa": "/ˈkʌltʃər/",
+            "pos": "n.",
+            "common": "文化；文明；习俗",
+            "context": "文化；这里讨论文化的传承、保护、交流或吸收。本处“preserving and promoting traditional culture”表示“传承和弘扬传统文化”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "A增强文化自信strengthening cultural confidence",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 7,
+          "end": 20,
+          "surface": "strengthening",
+          "lemma": "strengthen",
+          "id": "w1-7",
+          "detail": {
+            "ipa": "/ˈstreŋθənɪŋ/",
+            "pos": "v.",
+            "common": "加强；增强",
+            "context": "加强。本处“strengthening cultural confidence”表示“增强文化自信”。",
+            "form": "strengthen 的-ing 形式"
+          },
+          "memory": "strength 力量；强度 + -en 使……：使某物更有 strength、更有力量 → 加强；增强。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-4",
+          "memoryHeadword": "strengthen"
+        },
+        {
+          "start": 21,
+          "end": 29,
+          "surface": "cultural",
+          "lemma": "cultural",
+          "id": "w1-21",
+          "detail": {
+            "ipa": "/ˈkʌltʃərəl/",
+            "pos": "adj.",
+            "common": "文化的；与文化或艺术有关的",
+            "context": "文化的。本处“strengthening cultural confidence”表示“增强文化自信”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 30,
+          "end": 40,
+          "surface": "confidence",
+          "lemma": "confidence",
+          "id": "w1-30",
+          "detail": {
+            "ipa": "/ˈkɑːnfɪdəns/",
+            "pos": "n.",
+            "common": "信心；自信；信任",
+            "context": "自信；这里尤其指对自身文化价值的信心。本处“strengthening cultural confidence”表示“增强文化自信”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "B提升民族凝聚力enhancing national cohesion",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 8,
+          "end": 17,
+          "surface": "enhancing",
+          "lemma": "enhance",
+          "id": "w2-8",
+          "detail": {
+            "ipa": "/ɪnˈhænsɪŋ/",
+            "pos": "v.",
+            "common": "增强；提高；改善",
+            "context": "提升、增强；使凝聚力等积极品质更强。本处“enhancing national cohesion”表示“提升民族凝聚力”。",
+            "form": "enhance 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 18,
+          "end": 26,
+          "surface": "national",
+          "lemma": "national",
+          "id": "w2-18",
+          "detail": {
+            "ipa": "/ˈnæʃənəl/",
+            "pos": "adj.",
+            "common": "国家的；民族的；全国的",
+            "context": "国家的。本处“enhancing national cohesion”表示“提升民族凝聚力”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 27,
+          "end": 35,
+          "surface": "cohesion",
+          "lemma": "cohesion",
+          "id": "w2-27",
+          "detail": {
+            "ipa": "/koʊˈhiːʒən/",
+            "pos": "n.",
+            "common": "凝聚力；结合",
+            "context": "凝聚力；指社会或民族成员团结一致的程度。本处“enhancing national cohesion”表示“提升民族凝聚力”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "C丰富当代文化生活enriching contemporary cultural life",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 9,
+          "end": 18,
+          "surface": "enriching",
+          "lemma": "enrich",
+          "id": "w3-9",
+          "detail": {
+            "ipa": "/ɪnˈrɪtʃɪŋ/",
+            "pos": "v.",
+            "common": "丰富；充实；使更有价值",
+            "context": "丰富；使文化生活、多样性或认识更加充实。本处“enriching contemporary cultural life”表示“丰富当代文化生活”。",
+            "form": "enrich 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 19,
+          "end": 31,
+          "surface": "contemporary",
+          "lemma": "contemporary",
+          "id": "w3-19",
+          "detail": {
+            "ipa": "/kənˈtempəreri/",
+            "pos": "adj.",
+            "common": "当代的；同时代的",
+            "context": "当代的。本处“enriching contemporary cultural life”表示“丰富当代文化生活”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 32,
+          "end": 40,
+          "surface": "cultural",
+          "lemma": "cultural",
+          "id": "w3-32",
+          "detail": {
+            "ipa": "/ˈkʌltʃərəl/",
+            "pos": "adj.",
+            "common": "文化的；与文化或艺术有关的",
+            "context": "文化的。本处“enriching contemporary cultural life”表示“丰富当代文化生活”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 41,
+          "end": 45,
+          "surface": "life",
+          "lemma": "life",
+          "id": "w3-41",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生命；生活；人生",
+            "context": "生活、人生；这里不是单纯的生物生命。本处“enriching contemporary cultural life”表示“丰富当代文化生活”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "More specifically, the value of preserving and promoting traditional culture lies in the wide-ranging benefits it can bring, including strengthening cultural confidence, enhancing national cohesion and enriching contemporary cultural life.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 5,
+          "end": 17,
+          "surface": "specifically",
+          "lemma": "specifically",
+          "id": "w4-5",
+          "detail": {
+            "ipa": "/spəˈsɪfɪkli/",
+            "pos": "adv.",
+            "common": "具体地；明确地；特意地",
+            "context": "具体地说；用于进一步说明主题能带来哪些益处。本处“more specifically”表示“更具体地说”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 23,
+          "end": 28,
+          "surface": "value",
+          "lemma": "value",
+          "id": "w4-23",
+          "detail": {
+            "ipa": "/ˈvæljuː/",
+            "pos": "n.",
+            "common": "价值；重要性；数值",
+            "context": "价值、作用；指主题为什么值得重视。本处“the value of”表示“……的价值”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 32,
+          "end": 42,
+          "surface": "preserving",
+          "lemma": "preserve",
+          "id": "w4-32",
+          "detail": {
+            "ipa": "/prɪˈzɜːvɪŋ/",
+            "pos": "v.",
+            "common": "保护；保存；传承",
+            "context": "保护、保存、传承；使传统文化不致流失。本处“preserving and promoting traditional culture”表示“传承和弘扬传统文化”。",
+            "form": "preserve 的-ing 形式"
+          },
+          "memory": "pre 提前 + serve 服务；照料：珍贵的传统文化要提前好好“照料”，才能把它完整保存下来 → 保护；保存；传承。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-1",
+          "memoryHeadword": "preserve"
+        },
+        {
+          "start": 47,
+          "end": 56,
+          "surface": "promoting",
+          "lemma": "promote",
+          "id": "w4-47",
+          "detail": {
+            "ipa": "/prəˈməʊtɪŋ/",
+            "pos": "v.",
+            "common": "促进；推动；推广",
+            "context": "弘扬、推动；这里指推动传统文化传承或文化交流。本处“preserving and promoting traditional culture”表示“传承和弘扬传统文化”。",
+            "form": "promote 的-ing 形式"
+          },
+          "memory": "pro 向前 + mote/move≈动：往前推、推到大家面前，让更多人看到 → 推动；推广；促进。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-3",
+          "memoryHeadword": "promote"
+        },
+        {
+          "start": 57,
+          "end": 68,
+          "surface": "traditional",
+          "lemma": "traditional",
+          "id": "w4-57",
+          "detail": {
+            "ipa": "/trəˈdɪʃənəl/",
+            "pos": "adj.",
+            "common": "传统的",
+            "context": "传统的。本处“preserving and promoting traditional culture”表示“传承和弘扬传统文化”。"
+          },
+          "memory": "tradition 传统 + -al ……的：和 tradition 有关的 → 传统的。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-2",
+          "memoryHeadword": "traditional"
+        },
+        {
+          "start": 69,
+          "end": 76,
+          "surface": "culture",
+          "lemma": "culture",
+          "id": "w4-69",
+          "detail": {
+            "ipa": "/ˈkʌltʃər/",
+            "pos": "n.",
+            "common": "文化；文明；习俗",
+            "context": "文化；这里讨论文化的传承、保护、交流或吸收。本处“preserving and promoting traditional culture”表示“传承和弘扬传统文化”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 77,
+          "end": 81,
+          "surface": "lies",
+          "lemma": "lie",
+          "id": "w4-77",
+          "detail": {
+            "ipa": "/laɪz/",
+            "pos": "v.",
+            "common": "位于；在于；躺；说谎",
+            "context": "在于、体现在；lies in 引出主题价值的具体表现。本处“lies in”表示“在于；体现在”。",
+            "form": "lie 的第三人称单数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 89,
+          "end": 101,
+          "surface": "wide-ranging",
+          "lemma": "wide-ranging",
+          "id": "w4-89",
+          "detail": {
+            "ipa": "/ˌwaɪd ˈreɪndʒɪŋ/",
+            "pos": "adj.",
+            "common": "广泛的；涉及范围广的",
+            "context": "广泛的。本处“wide-ranging benefits”表示“广泛的益处”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 102,
+          "end": 110,
+          "surface": "benefits",
+          "lemma": "benefit",
+          "id": "w4-102",
+          "detail": {
+            "ipa": "/ˈbenɪfɪts/",
+            "pos": "n.",
+            "common": "好处；益处；利益",
+            "context": "益处、好处；指主题能够带来的积极作用。本处“wide-ranging benefits”表示“广泛的益处”。",
+            "form": "benefit 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 118,
+          "end": 123,
+          "surface": "bring",
+          "lemma": "bring",
+          "id": "w4-118",
+          "detail": {
+            "ipa": "/brɪŋ/",
+            "pos": "v.",
+            "common": "带来；带到；引起",
+            "context": "带来。本处“it can bring”表示“它能够带来”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 125,
+          "end": 134,
+          "surface": "including",
+          "lemma": "including",
+          "id": "w4-125",
+          "detail": {
+            "ipa": "/ɪnˈkluːdɪŋ/",
+            "pos": "prep.",
+            "common": "包括；包含在内",
+            "context": "包括。本处“including”表示“包括”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 135,
+          "end": 148,
+          "surface": "strengthening",
+          "lemma": "strengthen",
+          "id": "w4-135",
+          "detail": {
+            "ipa": "/ˈstreŋθənɪŋ/",
+            "pos": "v.",
+            "common": "加强；增强",
+            "context": "加强。本处“strengthening cultural confidence”表示“增强文化自信”。",
+            "form": "strengthen 的-ing 形式"
+          },
+          "memory": "strength 力量；强度 + -en 使……：使某物更有 strength、更有力量 → 加强；增强。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/culture/#word-4",
+          "memoryHeadword": "strengthen"
+        },
+        {
+          "start": 149,
+          "end": 157,
+          "surface": "cultural",
+          "lemma": "cultural",
+          "id": "w4-149",
+          "detail": {
+            "ipa": "/ˈkʌltʃərəl/",
+            "pos": "adj.",
+            "common": "文化的；与文化或艺术有关的",
+            "context": "文化的。本处“strengthening cultural confidence”表示“增强文化自信”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 158,
+          "end": 168,
+          "surface": "confidence",
+          "lemma": "confidence",
+          "id": "w4-158",
+          "detail": {
+            "ipa": "/ˈkɑːnfɪdəns/",
+            "pos": "n.",
+            "common": "信心；自信；信任",
+            "context": "自信；这里尤其指对自身文化价值的信心。本处“strengthening cultural confidence”表示“增强文化自信”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 170,
+          "end": 179,
+          "surface": "enhancing",
+          "lemma": "enhance",
+          "id": "w4-170",
+          "detail": {
+            "ipa": "/ɪnˈhænsɪŋ/",
+            "pos": "v.",
+            "common": "增强；提高；改善",
+            "context": "提升、增强；使凝聚力等积极品质更强。本处“enhancing national cohesion”表示“提升民族凝聚力”。",
+            "form": "enhance 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 180,
+          "end": 188,
+          "surface": "national",
+          "lemma": "national",
+          "id": "w4-180",
+          "detail": {
+            "ipa": "/ˈnæʃənəl/",
+            "pos": "adj.",
+            "common": "国家的；民族的；全国的",
+            "context": "国家的。本处“enhancing national cohesion”表示“提升民族凝聚力”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 189,
+          "end": 197,
+          "surface": "cohesion",
+          "lemma": "cohesion",
+          "id": "w4-189",
+          "detail": {
+            "ipa": "/koʊˈhiːʒən/",
+            "pos": "n.",
+            "common": "凝聚力；结合",
+            "context": "凝聚力；指社会或民族成员团结一致的程度。本处“enhancing national cohesion”表示“提升民族凝聚力”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 202,
+          "end": 211,
+          "surface": "enriching",
+          "lemma": "enrich",
+          "id": "w4-202",
+          "detail": {
+            "ipa": "/ɪnˈrɪtʃɪŋ/",
+            "pos": "v.",
+            "common": "丰富；充实；使更有价值",
+            "context": "丰富；使文化生活、多样性或认识更加充实。本处“enriching contemporary cultural life”表示“丰富当代文化生活”。",
+            "form": "enrich 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 212,
+          "end": 224,
+          "surface": "contemporary",
+          "lemma": "contemporary",
+          "id": "w4-212",
+          "detail": {
+            "ipa": "/kənˈtempəreri/",
+            "pos": "adj.",
+            "common": "当代的；同时代的",
+            "context": "当代的。本处“enriching contemporary cultural life”表示“丰富当代文化生活”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 225,
+          "end": 233,
+          "surface": "cultural",
+          "lemma": "cultural",
+          "id": "w4-225",
+          "detail": {
+            "ipa": "/ˈkʌltʃərəl/",
+            "pos": "adj.",
+            "common": "文化的；与文化或艺术有关的",
+            "context": "文化的。本处“enriching contemporary cultural life”表示“丰富当代文化生活”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 234,
+          "end": 238,
+          "surface": "life",
+          "lemma": "life",
+          "id": "w4-234",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生命；生活；人生",
+            "context": "生活、人生；这里不是单纯的生物生命。本处“enriching contemporary cultural life”表示“丰富当代文化生活”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Tlearning beyond one's own field学习本专业之外的知识",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 1,
+          "end": 9,
+          "surface": "learning",
+          "lemma": "learn",
+          "id": "w5-1",
+          "detail": {
+            "ipa": "/lɜːrnɪŋ/",
+            "pos": "v.",
+            "common": "学习；学会；得知",
+            "context": "学习、吸收；根据对象指学习知识或借鉴文化智慧。本处“learning beyond one's own field”表示“学习本专业之外的知识”。",
+            "form": "learn 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 10,
+          "end": 16,
+          "surface": "beyond",
+          "lemma": "beyond",
+          "id": "w5-10",
+          "detail": {
+            "ipa": "/bɪˈjɑːnd/",
+            "pos": "prep.",
+            "common": "超出；在……之外；除了……以外",
+            "context": "超出。本处“learning beyond one's own field”表示“学习本专业之外的知识”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 27,
+          "end": 32,
+          "surface": "field",
+          "lemma": "field",
+          "id": "w5-27",
+          "detail": {
+            "ipa": "/fiːld/",
+            "pos": "n.",
+            "common": "领域；专业；田野",
+            "context": "领域、专业；这里不是田地，而是知识或学习领域。本处“learning beyond one's own field”表示“学习本专业之外的知识”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "A学习更多内容learning more things",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 7,
+          "end": 15,
+          "surface": "learning",
+          "lemma": "learn",
+          "id": "w6-7",
+          "detail": {
+            "ipa": "/lɜːrnɪŋ/",
+            "pos": "v.",
+            "common": "学习；学会；得知",
+            "context": "学习、吸收；根据对象指学习知识或借鉴文化智慧。本处“learning more things”表示“学习更多内容”。",
+            "form": "learn 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 21,
+          "end": 27,
+          "surface": "things",
+          "lemma": "thing",
+          "id": "w6-21",
+          "detail": {
+            "ipa": "/θɪŋz/",
+            "pos": "n.",
+            "common": "事情；事物；东西",
+            "context": "事情。本处“learning more things”表示“学习更多内容”。",
+            "form": "thing 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "B开阔视野broadening our horizons",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 5,
+          "end": 15,
+          "surface": "broadening",
+          "lemma": "broaden",
+          "id": "w7-5",
+          "detail": {
+            "ipa": "/ˈbrɔːdənɪŋ/",
+            "pos": "v.",
+            "common": "拓宽；扩大；增长（知识、阅历等）",
+            "context": "拓宽。本处“broadening our horizons”表示“开阔视野”。",
+            "form": "broaden 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 20,
+          "end": 28,
+          "surface": "horizons",
+          "lemma": "horizon",
+          "id": "w7-20",
+          "detail": {
+            "ipa": "/həˈraɪzənz/",
+            "pos": "n.",
+            "common": "地平线；视野；眼界",
+            "context": "眼界、视野；broaden horizons 是开阔眼界。本处“broadening our horizons”表示“开阔视野”。",
+            "form": "horizon 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "C获取更多先进知识acquiring more advanced knowledge",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 9,
+          "end": 18,
+          "surface": "acquiring",
+          "lemma": "acquire",
+          "id": "w8-9",
+          "detail": {
+            "ipa": "/əˈkwaɪərɪŋ/",
+            "pos": "v.",
+            "common": "获得；购得；学到",
+            "context": "获得；指获得知识、动力或更好的发展前景。本处“acquiring more advanced knowledge”表示“获取更多先进知识”。",
+            "form": "acquire 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 24,
+          "end": 32,
+          "surface": "advanced",
+          "lemma": "advance",
+          "id": "w8-24",
+          "detail": {
+            "ipa": "/ədˈvænst/",
+            "pos": "adj.",
+            "common": "先进的；高级的",
+            "context": "先进的；形容所获取的知识。本处“acquiring more advanced knowledge”表示“获取更多先进知识”。",
+            "form": "advance 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 33,
+          "end": 42,
+          "surface": "knowledge",
+          "lemma": "knowledge",
+          "id": "w8-33",
+          "detail": {
+            "ipa": "/ˈnɑːlɪdʒ/",
+            "pos": "n.",
+            "common": "知识；学问；了解",
+            "context": "知识；强调获取新知或把已有知识用于实践。本处“acquiring more advanced knowledge”表示“获取更多先进知识”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "More specifically, the value of learning beyond one's own field lies in the wide-ranging benefits it can bring, including learning more things, broadening our horizons and acquiring more advanced knowledge.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 5,
+          "end": 17,
+          "surface": "specifically",
+          "lemma": "specifically",
+          "id": "w9-5",
+          "detail": {
+            "ipa": "/spəˈsɪfɪkli/",
+            "pos": "adv.",
+            "common": "具体地；明确地；特意地",
+            "context": "具体地说；用于进一步说明主题能带来哪些益处。本处“more specifically”表示“更具体地说”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 23,
+          "end": 28,
+          "surface": "value",
+          "lemma": "value",
+          "id": "w9-23",
+          "detail": {
+            "ipa": "/ˈvæljuː/",
+            "pos": "n.",
+            "common": "价值；重要性；数值",
+            "context": "价值、作用；指主题为什么值得重视。本处“the value of”表示“……的价值”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 32,
+          "end": 40,
+          "surface": "learning",
+          "lemma": "learn",
+          "id": "w9-32",
+          "detail": {
+            "ipa": "/lɜːrnɪŋ/",
+            "pos": "v.",
+            "common": "学习；学会；得知",
+            "context": "学习、吸收；根据对象指学习知识或借鉴文化智慧。本处“learning beyond one's own field”表示“学习本专业之外的知识”。",
+            "form": "learn 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 41,
+          "end": 47,
+          "surface": "beyond",
+          "lemma": "beyond",
+          "id": "w9-41",
+          "detail": {
+            "ipa": "/bɪˈjɑːnd/",
+            "pos": "prep.",
+            "common": "超出；在……之外；除了……以外",
+            "context": "超出。本处“learning beyond one's own field”表示“学习本专业之外的知识”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 58,
+          "end": 63,
+          "surface": "field",
+          "lemma": "field",
+          "id": "w9-58",
+          "detail": {
+            "ipa": "/fiːld/",
+            "pos": "n.",
+            "common": "领域；专业；田野",
+            "context": "领域、专业；这里不是田地，而是知识或学习领域。本处“learning beyond one's own field”表示“学习本专业之外的知识”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 64,
+          "end": 68,
+          "surface": "lies",
+          "lemma": "lie",
+          "id": "w9-64",
+          "detail": {
+            "ipa": "/laɪz/",
+            "pos": "v.",
+            "common": "位于；在于；躺；说谎",
+            "context": "在于、体现在；lies in 引出主题价值的具体表现。本处“lies in”表示“在于；体现在”。",
+            "form": "lie 的第三人称单数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 76,
+          "end": 88,
+          "surface": "wide-ranging",
+          "lemma": "wide-ranging",
+          "id": "w9-76",
+          "detail": {
+            "ipa": "/ˌwaɪd ˈreɪndʒɪŋ/",
+            "pos": "adj.",
+            "common": "广泛的；涉及范围广的",
+            "context": "广泛的。本处“wide-ranging benefits”表示“广泛的益处”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 89,
+          "end": 97,
+          "surface": "benefits",
+          "lemma": "benefit",
+          "id": "w9-89",
+          "detail": {
+            "ipa": "/ˈbenɪfɪts/",
+            "pos": "n.",
+            "common": "好处；益处；利益",
+            "context": "益处、好处；指主题能够带来的积极作用。本处“wide-ranging benefits”表示“广泛的益处”。",
+            "form": "benefit 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 105,
+          "end": 110,
+          "surface": "bring",
+          "lemma": "bring",
+          "id": "w9-105",
+          "detail": {
+            "ipa": "/brɪŋ/",
+            "pos": "v.",
+            "common": "带来；带到；引起",
+            "context": "带来。本处“it can bring”表示“它能够带来”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 112,
+          "end": 121,
+          "surface": "including",
+          "lemma": "including",
+          "id": "w9-112",
+          "detail": {
+            "ipa": "/ɪnˈkluːdɪŋ/",
+            "pos": "prep.",
+            "common": "包括；包含在内",
+            "context": "包括。本处“including”表示“包括”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 122,
+          "end": 130,
+          "surface": "learning",
+          "lemma": "learn",
+          "id": "w9-122",
+          "detail": {
+            "ipa": "/lɜːrnɪŋ/",
+            "pos": "v.",
+            "common": "学习；学会；得知",
+            "context": "学习、吸收；根据对象指学习知识或借鉴文化智慧。本处“learning more things”表示“学习更多内容”。",
+            "form": "learn 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 136,
+          "end": 142,
+          "surface": "things",
+          "lemma": "thing",
+          "id": "w9-136",
+          "detail": {
+            "ipa": "/θɪŋz/",
+            "pos": "n.",
+            "common": "事情；事物；东西",
+            "context": "事情。本处“learning more things”表示“学习更多内容”。",
+            "form": "thing 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 144,
+          "end": 154,
+          "surface": "broadening",
+          "lemma": "broaden",
+          "id": "w9-144",
+          "detail": {
+            "ipa": "/ˈbrɔːdənɪŋ/",
+            "pos": "v.",
+            "common": "拓宽；扩大；增长（知识、阅历等）",
+            "context": "拓宽。本处“broadening our horizons”表示“开阔视野”。",
+            "form": "broaden 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 159,
+          "end": 167,
+          "surface": "horizons",
+          "lemma": "horizon",
+          "id": "w9-159",
+          "detail": {
+            "ipa": "/həˈraɪzənz/",
+            "pos": "n.",
+            "common": "地平线；视野；眼界",
+            "context": "眼界、视野；broaden horizons 是开阔眼界。本处“broadening our horizons”表示“开阔视野”。",
+            "form": "horizon 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 172,
+          "end": 181,
+          "surface": "acquiring",
+          "lemma": "acquire",
+          "id": "w9-172",
+          "detail": {
+            "ipa": "/əˈkwaɪərɪŋ/",
+            "pos": "v.",
+            "common": "获得；购得；学到",
+            "context": "获得；指获得知识、动力或更好的发展前景。本处“acquiring more advanced knowledge”表示“获取更多先进知识”。",
+            "form": "acquire 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 187,
+          "end": 195,
+          "surface": "advanced",
+          "lemma": "advance",
+          "id": "w9-187",
+          "detail": {
+            "ipa": "/ədˈvænst/",
+            "pos": "adj.",
+            "common": "先进的；高级的",
+            "context": "先进的；形容所获取的知识。本处“acquiring more advanced knowledge”表示“获取更多先进知识”。",
+            "form": "advance 的过去式／过去分词"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 196,
+          "end": 205,
+          "surface": "knowledge",
+          "lemma": "knowledge",
+          "id": "w9-196",
+          "detail": {
+            "ipa": "/ˈnɑːlɪdʒ/",
+            "pos": "n.",
+            "common": "知识；学问；了解",
+            "context": "知识；强调获取新知或把已有知识用于实践。本处“acquiring more advanced knowledge”表示“获取更多先进知识”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "Tpursuing one's genuine interests追求自己真正的兴趣",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 1,
+          "end": 9,
+          "surface": "pursuing",
+          "lemma": "pursue",
+          "id": "w10-1",
+          "detail": {
+            "ipa": "/pərˈsuːɪŋ/",
+            "pos": "v.",
+            "common": "追求；继续进行；从事",
+            "context": "追求。本处“pursuing one's genuine interests”表示“追求自己真正的兴趣”。",
+            "form": "pursue 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 16,
+          "end": 23,
+          "surface": "genuine",
+          "lemma": "genuine",
+          "id": "w10-16",
+          "detail": {
+            "ipa": "/ˈdʒenjuɪn/",
+            "pos": "adj.",
+            "common": "真正的；真诚的",
+            "context": "真正的、发自内心的；指自己真正感兴趣的事。本处“pursuing one's genuine interests”表示“追求自己真正的兴趣”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 24,
+          "end": 33,
+          "surface": "interests",
+          "lemma": "interest",
+          "id": "w10-24",
+          "detail": {
+            "ipa": "/ˈɪntrəsts/",
+            "pos": "n.",
+            "common": "兴趣；利益；利息",
+            "context": "兴趣；这里指发自内心的爱好，不是利息或利益。本处“pursuing one's genuine interests”表示“追求自己真正的兴趣”。",
+            "form": "interest 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "A获得职业与生活中的更好前景acquiring better prospects in both career and life",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 14,
+          "end": 23,
+          "surface": "acquiring",
+          "lemma": "acquire",
+          "id": "w11-14",
+          "detail": {
+            "ipa": "/əˈkwaɪərɪŋ/",
+            "pos": "v.",
+            "common": "获得；购得；学到",
+            "context": "获得；指获得知识、动力或更好的发展前景。本处“acquiring better prospects in both career and life”表示“获得职业与生活中的更好前景”。",
+            "form": "acquire 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 24,
+          "end": 30,
+          "surface": "better",
+          "lemma": "better",
+          "id": "w11-24",
+          "detail": {
+            "ipa": "/ˈbetər/",
+            "pos": "adj./adv.",
+            "common": "更好的；更合适的；更好地",
+            "context": "更好的。本处“acquiring better prospects in both career and life”表示“获得职业与生活中的更好前景”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 31,
+          "end": 40,
+          "surface": "prospects",
+          "lemma": "prospect",
+          "id": "w11-31",
+          "detail": {
+            "ipa": "/ˈprɑːspekts/",
+            "pos": "n.",
+            "common": "前景；前途；可能性",
+            "context": "前景、前途；指职业或生活中未来的发展机会。本处“acquiring better prospects in both career and life”表示“获得职业与生活中的更好前景”。",
+            "form": "prospect 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 49,
+          "end": 55,
+          "surface": "career",
+          "lemma": "career",
+          "id": "w11-49",
+          "detail": {
+            "ipa": "/kəˈrɪr/",
+            "pos": "n.",
+            "common": "职业；事业；职业生涯",
+            "context": "职业生涯；与 life 并列，讨论工作和人生前景。本处“acquiring better prospects in both career and life”表示“获得职业与生活中的更好前景”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 60,
+          "end": 64,
+          "surface": "life",
+          "lemma": "life",
+          "id": "w11-60",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生命；生活；人生",
+            "context": "生活、人生；这里不是单纯的生物生命。本处“acquiring better prospects in both career and life”表示“获得职业与生活中的更好前景”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "B提高竞争力improving competitiveness",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 6,
+          "end": 15,
+          "surface": "improving",
+          "lemma": "improve",
+          "id": "w12-6",
+          "detail": {
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "context": "改善。本处“improving competitiveness”表示“提高竞争力”。",
+            "form": "improve 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 16,
+          "end": 31,
+          "surface": "competitiveness",
+          "lemma": "competitiveness",
+          "id": "w12-16",
+          "detail": {
+            "ipa": "/kəmˈpetətɪvnəs/",
+            "pos": "n.",
+            "common": "竞争力；竞争能力；好胜心",
+            "context": "竞争力；指个人或国家在发展中的竞争优势。本处“improving competitiveness”表示“提高竞争力”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "C实现个人潜能realizing our potential",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 7,
+          "end": 16,
+          "surface": "realizing",
+          "lemma": "realize",
+          "id": "w13-7",
+          "detail": {
+            "ipa": "/ˈriːəlaɪzɪŋ/",
+            "pos": "v.",
+            "common": "实现；意识到",
+            "context": "实现、发挥；根据对象指发挥潜能、实现益处或发展目标。本处“realizing our potential”表示“实现个人潜能”。",
+            "form": "realize 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 21,
+          "end": 30,
+          "surface": "potential",
+          "lemma": "potential",
+          "id": "w13-21",
+          "detail": {
+            "ipa": "/pəˈtenʃəl/",
+            "pos": "n.",
+            "common": "潜能；潜力；潜在的",
+            "context": "潜能；尚待发挥和实现的个人能力。本处“realizing our potential”表示“实现个人潜能”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "More specifically, the value of pursuing one's genuine interests lies in the wide-ranging benefits it can bring, including acquiring better prospects in both career and life, improving competitiveness and realizing our potential.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 5,
+          "end": 17,
+          "surface": "specifically",
+          "lemma": "specifically",
+          "id": "w14-5",
+          "detail": {
+            "ipa": "/spəˈsɪfɪkli/",
+            "pos": "adv.",
+            "common": "具体地；明确地；特意地",
+            "context": "具体地说；用于进一步说明主题能带来哪些益处。本处“more specifically”表示“更具体地说”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 23,
+          "end": 28,
+          "surface": "value",
+          "lemma": "value",
+          "id": "w14-23",
+          "detail": {
+            "ipa": "/ˈvæljuː/",
+            "pos": "n.",
+            "common": "价值；重要性；数值",
+            "context": "价值、作用；指主题为什么值得重视。本处“the value of”表示“……的价值”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 32,
+          "end": 40,
+          "surface": "pursuing",
+          "lemma": "pursue",
+          "id": "w14-32",
+          "detail": {
+            "ipa": "/pərˈsuːɪŋ/",
+            "pos": "v.",
+            "common": "追求；继续进行；从事",
+            "context": "追求。本处“pursuing one's genuine interests”表示“追求自己真正的兴趣”。",
+            "form": "pursue 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 47,
+          "end": 54,
+          "surface": "genuine",
+          "lemma": "genuine",
+          "id": "w14-47",
+          "detail": {
+            "ipa": "/ˈdʒenjuɪn/",
+            "pos": "adj.",
+            "common": "真正的；真诚的",
+            "context": "真正的、发自内心的；指自己真正感兴趣的事。本处“pursuing one's genuine interests”表示“追求自己真正的兴趣”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 55,
+          "end": 64,
+          "surface": "interests",
+          "lemma": "interest",
+          "id": "w14-55",
+          "detail": {
+            "ipa": "/ˈɪntrəsts/",
+            "pos": "n.",
+            "common": "兴趣；利益；利息",
+            "context": "兴趣；这里指发自内心的爱好，不是利息或利益。本处“pursuing one's genuine interests”表示“追求自己真正的兴趣”。",
+            "form": "interest 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 65,
+          "end": 69,
+          "surface": "lies",
+          "lemma": "lie",
+          "id": "w14-65",
+          "detail": {
+            "ipa": "/laɪz/",
+            "pos": "v.",
+            "common": "位于；在于；躺；说谎",
+            "context": "在于、体现在；lies in 引出主题价值的具体表现。本处“lies in”表示“在于；体现在”。",
+            "form": "lie 的第三人称单数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 77,
+          "end": 89,
+          "surface": "wide-ranging",
+          "lemma": "wide-ranging",
+          "id": "w14-77",
+          "detail": {
+            "ipa": "/ˌwaɪd ˈreɪndʒɪŋ/",
+            "pos": "adj.",
+            "common": "广泛的；涉及范围广的",
+            "context": "广泛的。本处“wide-ranging benefits”表示“广泛的益处”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 90,
+          "end": 98,
+          "surface": "benefits",
+          "lemma": "benefit",
+          "id": "w14-90",
+          "detail": {
+            "ipa": "/ˈbenɪfɪts/",
+            "pos": "n.",
+            "common": "好处；益处；利益",
+            "context": "益处、好处；指主题能够带来的积极作用。本处“wide-ranging benefits”表示“广泛的益处”。",
+            "form": "benefit 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 106,
+          "end": 111,
+          "surface": "bring",
+          "lemma": "bring",
+          "id": "w14-106",
+          "detail": {
+            "ipa": "/brɪŋ/",
+            "pos": "v.",
+            "common": "带来；带到；引起",
+            "context": "带来。本处“it can bring”表示“它能够带来”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 113,
+          "end": 122,
+          "surface": "including",
+          "lemma": "including",
+          "id": "w14-113",
+          "detail": {
+            "ipa": "/ɪnˈkluːdɪŋ/",
+            "pos": "prep.",
+            "common": "包括；包含在内",
+            "context": "包括。本处“including”表示“包括”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 123,
+          "end": 132,
+          "surface": "acquiring",
+          "lemma": "acquire",
+          "id": "w14-123",
+          "detail": {
+            "ipa": "/əˈkwaɪərɪŋ/",
+            "pos": "v.",
+            "common": "获得；购得；学到",
+            "context": "获得；指获得知识、动力或更好的发展前景。本处“acquiring better prospects in both career and life”表示“获得职业与生活中的更好前景”。",
+            "form": "acquire 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 133,
+          "end": 139,
+          "surface": "better",
+          "lemma": "better",
+          "id": "w14-133",
+          "detail": {
+            "ipa": "/ˈbetər/",
+            "pos": "adj./adv.",
+            "common": "更好的；更合适的；更好地",
+            "context": "更好的。本处“acquiring better prospects in both career and life”表示“获得职业与生活中的更好前景”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 140,
+          "end": 149,
+          "surface": "prospects",
+          "lemma": "prospect",
+          "id": "w14-140",
+          "detail": {
+            "ipa": "/ˈprɑːspekts/",
+            "pos": "n.",
+            "common": "前景；前途；可能性",
+            "context": "前景、前途；指职业或生活中未来的发展机会。本处“acquiring better prospects in both career and life”表示“获得职业与生活中的更好前景”。",
+            "form": "prospect 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 158,
+          "end": 164,
+          "surface": "career",
+          "lemma": "career",
+          "id": "w14-158",
+          "detail": {
+            "ipa": "/kəˈrɪr/",
+            "pos": "n.",
+            "common": "职业；事业；职业生涯",
+            "context": "职业生涯；与 life 并列，讨论工作和人生前景。本处“acquiring better prospects in both career and life”表示“获得职业与生活中的更好前景”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 169,
+          "end": 173,
+          "surface": "life",
+          "lemma": "life",
+          "id": "w14-169",
+          "detail": {
+            "ipa": "/laɪf/",
+            "pos": "n.",
+            "common": "生命；生活；人生",
+            "context": "生活、人生；这里不是单纯的生物生命。本处“acquiring better prospects in both career and life”表示“获得职业与生活中的更好前景”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 175,
+          "end": 184,
+          "surface": "improving",
+          "lemma": "improve",
+          "id": "w14-175",
+          "detail": {
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "context": "改善。本处“improving competitiveness”表示“提高竞争力”。",
+            "form": "improve 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 185,
+          "end": 200,
+          "surface": "competitiveness",
+          "lemma": "competitiveness",
+          "id": "w14-185",
+          "detail": {
+            "ipa": "/kəmˈpetətɪvnəs/",
+            "pos": "n.",
+            "common": "竞争力；竞争能力；好胜心",
+            "context": "竞争力；指个人或国家在发展中的竞争优势。本处“improving competitiveness”表示“提高竞争力”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 205,
+          "end": 214,
+          "surface": "realizing",
+          "lemma": "realize",
+          "id": "w14-205",
+          "detail": {
+            "ipa": "/ˈriːəlaɪzɪŋ/",
+            "pos": "v.",
+            "common": "实现；意识到",
+            "context": "实现、发挥；根据对象指发挥潜能、实现益处或发展目标。本处“realizing our potential”表示“实现个人潜能”。",
+            "form": "realize 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 219,
+          "end": 228,
+          "surface": "potential",
+          "lemma": "potential",
+          "id": "w14-219",
+          "detail": {
+            "ipa": "/pəˈtenʃəl/",
+            "pos": "n.",
+            "common": "潜能；潜力；潜在的",
+            "context": "潜能；尚待发挥和实现的个人能力。本处“realizing our potential”表示“实现个人潜能”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "Tdeveloping disciplined work habits养成自律的做事习惯",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 1,
+          "end": 11,
+          "surface": "developing",
+          "lemma": "develop",
+          "id": "w15-1",
+          "detail": {
+            "ipa": "/dɪˈveləpɪŋ/",
+            "pos": "v.",
+            "common": "发展；培养；逐渐出现",
+            "context": "养成；这里指培养自律的做事习惯。本处“developing disciplined work habits”表示“养成自律的做事习惯”。",
+            "form": "develop 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 12,
+          "end": 23,
+          "surface": "disciplined",
+          "lemma": "discipline",
+          "id": "w15-12",
+          "detail": {
+            "ipa": "/ˈdɪsəplɪnd/",
+            "pos": "adj.",
+            "common": "自律的；有纪律的",
+            "context": "自律的；用来描述良好的做事习惯。本处“developing disciplined work habits”表示“养成自律的做事习惯”。",
+            "form": "discipline 的过去式／过去分词"
+          },
+          "memory": "Dis 不 + cip 说破 + line 线；界线：给自己划好一条 line，严格要求自己不越线 → 自律；纪律。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/personal-qualities/#word-3",
+          "memoryHeadword": "discipline"
+        },
+        {
+          "start": 24,
+          "end": 28,
+          "surface": "work",
+          "lemma": "work",
+          "id": "w15-24",
+          "detail": {
+            "ipa": "/wɜːrk/",
+            "pos": "v./n.",
+            "common": "工作；运转；作品；工作任务",
+            "context": "工作、做事；这里讨论做事习惯、学习工作效率或应完成的任务。本处“developing disciplined work habits”表示“养成自律的做事习惯”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "surface": "habits",
+          "lemma": "habit",
+          "id": "w15-29",
+          "detail": {
+            "ipa": "/ˈhæbɪts/",
+            "pos": "n.",
+            "common": "习惯",
+            "context": "习惯。本处“developing disciplined work habits”表示“养成自律的做事习惯”。",
+            "form": "habit 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": "A提高专注力improving concentration",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 6,
+          "end": 15,
+          "surface": "improving",
+          "lemma": "improve",
+          "id": "w16-6",
+          "detail": {
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "context": "改善。本处“improving concentration”表示“提高专注力”。",
+            "form": "improve 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 16,
+          "end": 29,
+          "surface": "concentration",
+          "lemma": "concentration",
+          "id": "w16-16",
+          "detail": {
+            "ipa": "/ˌkɑːnsənˈtreɪʃən/",
+            "pos": "n.",
+            "common": "专注；集中；浓度",
+            "context": "专注力；在学习、工作或应对压力时集中注意的能力。本处“improving concentration”表示“提高专注力”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": "B提高学习或工作效率improving study or work efficiency",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 10,
+          "end": 19,
+          "surface": "improving",
+          "lemma": "improve",
+          "id": "w17-10",
+          "detail": {
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "context": "改善。本处“improving study or work efficiency”表示“提高学习或工作效率”。",
+            "form": "improve 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 20,
+          "end": 25,
+          "surface": "study",
+          "lemma": "study",
+          "id": "w17-20",
+          "detail": {
+            "ipa": "/ˈstʌdi/",
+            "pos": "n.",
+            "common": "学习；研究；学业",
+            "context": "学习。本处“improving study or work efficiency”表示“提高学习或工作效率”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 29,
+          "end": 33,
+          "surface": "work",
+          "lemma": "work",
+          "id": "w17-29",
+          "detail": {
+            "ipa": "/wɜːrk/",
+            "pos": "v./n.",
+            "common": "工作；运转；作品；工作任务",
+            "context": "工作、做事；这里讨论做事习惯、学习工作效率或应完成的任务。本处“improving study or work efficiency”表示“提高学习或工作效率”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 34,
+          "end": 44,
+          "surface": "efficiency",
+          "lemma": "efficiency",
+          "id": "w17-34",
+          "detail": {
+            "ipa": "/ɪˈfɪʃənsi/",
+            "pos": "n.",
+            "common": "效率；效能",
+            "context": "效率。本处“improving study or work efficiency”表示“提高学习或工作效率”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": "C实现个人潜能realizing our potential",
+      "kind": "phrase",
+      "items": [
+        {
+          "start": 7,
+          "end": 16,
+          "surface": "realizing",
+          "lemma": "realize",
+          "id": "w18-7",
+          "detail": {
+            "ipa": "/ˈriːəlaɪzɪŋ/",
+            "pos": "v.",
+            "common": "实现；意识到",
+            "context": "实现、发挥；根据对象指发挥潜能、实现益处或发展目标。本处“realizing our potential”表示“实现个人潜能”。",
+            "form": "realize 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 21,
+          "end": 30,
+          "surface": "potential",
+          "lemma": "potential",
+          "id": "w18-21",
+          "detail": {
+            "ipa": "/pəˈtenʃəl/",
+            "pos": "n.",
+            "common": "潜能；潜力；潜在的",
+            "context": "潜能；尚待发挥和实现的个人能力。本处“realizing our potential”表示“实现个人潜能”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "text": "More specifically, the value of developing disciplined work habits lies in the wide-ranging benefits it can bring, including improving concentration, improving study or work efficiency and realizing our potential.",
+      "kind": "sentence",
+      "items": [
+        {
+          "start": 5,
+          "end": 17,
+          "surface": "specifically",
+          "lemma": "specifically",
+          "id": "w19-5",
+          "detail": {
+            "ipa": "/spəˈsɪfɪkli/",
+            "pos": "adv.",
+            "common": "具体地；明确地；特意地",
+            "context": "具体地说；用于进一步说明主题能带来哪些益处。本处“more specifically”表示“更具体地说”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 23,
+          "end": 28,
+          "surface": "value",
+          "lemma": "value",
+          "id": "w19-23",
+          "detail": {
+            "ipa": "/ˈvæljuː/",
+            "pos": "n.",
+            "common": "价值；重要性；数值",
+            "context": "价值、作用；指主题为什么值得重视。本处“the value of”表示“……的价值”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 32,
+          "end": 42,
+          "surface": "developing",
+          "lemma": "develop",
+          "id": "w19-32",
+          "detail": {
+            "ipa": "/dɪˈveləpɪŋ/",
+            "pos": "v.",
+            "common": "发展；培养；逐渐出现",
+            "context": "养成；这里指培养自律的做事习惯。本处“developing disciplined work habits”表示“养成自律的做事习惯”。",
+            "form": "develop 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 43,
+          "end": 54,
+          "surface": "disciplined",
+          "lemma": "discipline",
+          "id": "w19-43",
+          "detail": {
+            "ipa": "/ˈdɪsəplɪnd/",
+            "pos": "adj.",
+            "common": "自律的；有纪律的",
+            "context": "自律的；用来描述良好的做事习惯。本处“developing disciplined work habits”表示“养成自律的做事习惯”。",
+            "form": "discipline 的过去式／过去分词"
+          },
+          "memory": "Dis 不 + cip 说破 + line 线；界线：给自己划好一条 line，严格要求自己不越线 → 自律；纪律。",
+          "sourceId": "/baoge/reading-review/writing-templates/cartoon-meaning-analysis/meaning-analysis/topics/personal-qualities/#word-3",
+          "memoryHeadword": "discipline"
+        },
+        {
+          "start": 55,
+          "end": 59,
+          "surface": "work",
+          "lemma": "work",
+          "id": "w19-55",
+          "detail": {
+            "ipa": "/wɜːrk/",
+            "pos": "v./n.",
+            "common": "工作；运转；作品；工作任务",
+            "context": "工作、做事；这里讨论做事习惯、学习工作效率或应完成的任务。本处“developing disciplined work habits”表示“养成自律的做事习惯”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 60,
+          "end": 66,
+          "surface": "habits",
+          "lemma": "habit",
+          "id": "w19-60",
+          "detail": {
+            "ipa": "/ˈhæbɪts/",
+            "pos": "n.",
+            "common": "习惯",
+            "context": "习惯。本处“developing disciplined work habits”表示“养成自律的做事习惯”。",
+            "form": "habit 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 67,
+          "end": 71,
+          "surface": "lies",
+          "lemma": "lie",
+          "id": "w19-67",
+          "detail": {
+            "ipa": "/laɪz/",
+            "pos": "v.",
+            "common": "位于；在于；躺；说谎",
+            "context": "在于、体现在；lies in 引出主题价值的具体表现。本处“lies in”表示“在于；体现在”。",
+            "form": "lie 的第三人称单数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 79,
+          "end": 91,
+          "surface": "wide-ranging",
+          "lemma": "wide-ranging",
+          "id": "w19-79",
+          "detail": {
+            "ipa": "/ˌwaɪd ˈreɪndʒɪŋ/",
+            "pos": "adj.",
+            "common": "广泛的；涉及范围广的",
+            "context": "广泛的。本处“wide-ranging benefits”表示“广泛的益处”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 92,
+          "end": 100,
+          "surface": "benefits",
+          "lemma": "benefit",
+          "id": "w19-92",
+          "detail": {
+            "ipa": "/ˈbenɪfɪts/",
+            "pos": "n.",
+            "common": "好处；益处；利益",
+            "context": "益处、好处；指主题能够带来的积极作用。本处“wide-ranging benefits”表示“广泛的益处”。",
+            "form": "benefit 的复数形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 108,
+          "end": 113,
+          "surface": "bring",
+          "lemma": "bring",
+          "id": "w19-108",
+          "detail": {
+            "ipa": "/brɪŋ/",
+            "pos": "v.",
+            "common": "带来；带到；引起",
+            "context": "带来。本处“it can bring”表示“它能够带来”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 115,
+          "end": 124,
+          "surface": "including",
+          "lemma": "including",
+          "id": "w19-115",
+          "detail": {
+            "ipa": "/ɪnˈkluːdɪŋ/",
+            "pos": "prep.",
+            "common": "包括；包含在内",
+            "context": "包括。本处“including”表示“包括”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 125,
+          "end": 134,
+          "surface": "improving",
+          "lemma": "improve",
+          "id": "w19-125",
+          "detail": {
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "context": "改善。本处“improving concentration”表示“提高专注力”。",
+            "form": "improve 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 135,
+          "end": 148,
+          "surface": "concentration",
+          "lemma": "concentration",
+          "id": "w19-135",
+          "detail": {
+            "ipa": "/ˌkɑːnsənˈtreɪʃən/",
+            "pos": "n.",
+            "common": "专注；集中；浓度",
+            "context": "专注力；在学习、工作或应对压力时集中注意的能力。本处“improving concentration”表示“提高专注力”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 150,
+          "end": 159,
+          "surface": "improving",
+          "lemma": "improve",
+          "id": "w19-150",
+          "detail": {
+            "ipa": "/ɪmˈpruːvɪŋ/",
+            "pos": "v.",
+            "common": "改善；提高；改进",
+            "context": "改善。本处“improving study or work efficiency”表示“提高学习或工作效率”。",
+            "form": "improve 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 160,
+          "end": 165,
+          "surface": "study",
+          "lemma": "study",
+          "id": "w19-160",
+          "detail": {
+            "ipa": "/ˈstʌdi/",
+            "pos": "n.",
+            "common": "学习；研究；学业",
+            "context": "学习。本处“improving study or work efficiency”表示“提高学习或工作效率”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 169,
+          "end": 173,
+          "surface": "work",
+          "lemma": "work",
+          "id": "w19-169",
+          "detail": {
+            "ipa": "/wɜːrk/",
+            "pos": "v./n.",
+            "common": "工作；运转；作品；工作任务",
+            "context": "工作、做事；这里讨论做事习惯、学习工作效率或应完成的任务。本处“improving study or work efficiency”表示“提高学习或工作效率”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 174,
+          "end": 184,
+          "surface": "efficiency",
+          "lemma": "efficiency",
+          "id": "w19-174",
+          "detail": {
+            "ipa": "/ɪˈfɪʃənsi/",
+            "pos": "n.",
+            "common": "效率；效能",
+            "context": "效率。本处“improving study or work efficiency”表示“提高学习或工作效率”。"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 189,
+          "end": 198,
+          "surface": "realizing",
+          "lemma": "realize",
+          "id": "w19-189",
+          "detail": {
+            "ipa": "/ˈriːəlaɪzɪŋ/",
+            "pos": "v.",
+            "common": "实现；意识到",
+            "context": "实现、发挥；根据对象指发挥潜能、实现益处或发展目标。本处“realizing our potential”表示“实现个人潜能”。",
+            "form": "realize 的-ing 形式"
+          },
+          "memory": null,
+          "sourceId": null
+        },
+        {
+          "start": 203,
+          "end": 212,
+          "surface": "potential",
+          "lemma": "potential",
+          "id": "w19-203",
+          "detail": {
+            "ipa": "/pəˈtenʃəl/",
+            "pos": "n.",
+            "common": "潜能；潜力；潜在的",
+            "context": "潜能；尚待发挥和实现的个人能力。本处“realizing our potential”表示“实现个人潜能”。"
+          },
+          "memory": null,
+          "sourceId": null
+        }
+      ]
+    }
+  ]
+}
